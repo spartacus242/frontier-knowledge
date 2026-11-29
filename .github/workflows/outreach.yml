@@ -1,0 +1,33 @@
+# Rebuilds outreach/QUEUE.md and outreach/drafts/ (verify/outreach.py) when the ledger, the results or the sent log
+# change, and commits them. It only writes files: nothing here emails or contacts anyone (ANNOUNCEMENTS.md). A
+# maintainer sends each note in person and records it in outreach/SENT.md.
+name: outreach
+on:
+  push:
+    branches: [main]
+    paths: ["ledger/unasked-ledger.md", "ledger/INDEX.md", "answer/results.json", "answer/submissions/**",
+            "outreach/SENT.md", "verify/outreach.py", ".github/workflows/outreach.yml"]
+  schedule:
+    - cron: "41 6 * * *"     # daily as well: a record merged by a bot's token does not trigger the push event
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: outreach
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # the drafts link the ledger at its last commit, which a shallow clone cannot see
+      - name: rebuild the outreach queue
+        run: |
+          python3 -I verify/outreach.py
+          git config user.name "unasked-desk[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outreach
+          git diff --cached --quiet || { git commit -m "desk: rebuild the outreach queue"; git pull --rebase -q; git push; }

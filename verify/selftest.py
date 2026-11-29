@@ -197,6 +197,45 @@ good = (v1, v2, v3, v4, v5) == ("REJECTED", "FAULT", "FAULT", "ACCEPTED", "REJEC
 print("ok   verdicts: marked with the commit they judged, a FAULT retried in one comment, files cleaned up, the sweep's rules" if good
       else f"FAIL verdict markers {(v1, v2, v3, v4, v5)} {dues} posted={len(posted)} edited={len(edited)} gone={gone, gone2, kept}")
 if not good: FAILS.append(("sweep", "", ""))
+# --- the feed and the outreach queue: ladder wording, and nothing a maintainer must check left to a guess ---
+import xml.etree.ElementTree as ET, feed as FD, outreach as OR
+words_ok = (FD.claim_title("21 new terms of OEIS A1, for n = 80 to 100. The published terms stop at 79.", 1)
+            == "21 terms of OEIS A1, for n = 80 to 100"
+            and FD.claim_title("First proof of X. More.", 1) == "A claim on the results tracker"
+            and FD.claim_title("A new bound. More.", 4) == "A new bound"
+            and not FD.feed_text_ok("We solved it", 2) and FD.feed_text_ok("We solved it", 3)
+            and FD.feed_text_ok("Confirmed inside the project: G(3,9) = 49", 1))
+fx = subprocess.run([sys.executable, "-I", f"{R}/verify/feed.py"], capture_output=True, text=True)
+NS = {"a": "http://www.w3.org/2005/Atom"}
+try:
+    root = ET.fromstring(fx.stdout)
+    ents = root.findall("a:entry", NS)
+    claims_ok = all(FD.feed_text_ok(e.find("a:title", NS).text + " " + e.find("a:summary", NS).text, 0)
+                    for e in ents if ":claim/" in e.find("a:id", NS).text and "/rung-3" not in e.find("a:id", NS).text
+                    and "/rung-4" not in e.find("a:id", NS).text)
+    ids = [e.find("a:id", NS).text for e in ents]
+    feed_ok = fx.returncode == 0 and len(ents) >= 1 and len(set(ids)) == len(ids) and claims_ok
+except ET.ParseError:
+    feed_ok = False
+body = ("Novelty — nearest prior formulations (3, with sources): P1. Smith J, Doe A (2020), \"A paper\", J Foo 1:2 "
+        "(opened). / P2 — de Vries BS, Roe K. \"Another\", 2021. / P3 (closest) — \"Untitled report\", 2019.\n"
+        "Novelty — how this differs from each: text\n")
+ppl = OR.people_for(body)
+names_ok = [p["name"] for p in ppl] == ["Smith", "de Vries", ""] and ppl[2]["work"].startswith('"Untitled report"')
+note = OR.question_note({"headline": "Q?", "question": "Q?", "record": "R"}, ppl[0])
+note_ok = "Dear [title] Smith," in note and "@" not in note and not FD.NEVER_BEFORE_REVIEW.search(note.replace("Our search", ""))
+po_ok = OR.posers("G(3,9) = 49. Brown, Landman and Robertson's 2007 table (arXiv:0706.4420) prints 48.") \
+    == "Brown, Landman and Robertson"
+os.makedirs(f"{R}/outreach", exist_ok=True)
+open(f"{R}/outreach/SENT.md", "w").write("| Item | Person | Sent | Reply | Notes |\n|---|---|---|---|---|\n"
+                                          "| UQ-20261015-04 | Bowers | 2026-12-01 | | |\n")
+OR.OUT = f"{R}/outreach"
+sent_ok = OR.sent_log() == {"UQ-20261015-04": [{"person": "Bowers", "sent": "2026-12-01", "reply": ""}]}
+good = words_ok and feed_ok and names_ok and note_ok and po_ok and sent_ok
+print("ok   feed: ladder words only, no early announcement words, unique ids; outreach: names from the record, drafts only"
+      if good else f"FAIL feed/outreach words={words_ok} feed={feed_ok} names={[p['name'] for p in ppl]} note={note_ok} "
+                   f"posers={po_ok} sent={sent_ok}")
+if not good: FAILS.append(("feed-outreach", "", fx.stderr[-300:]))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)
