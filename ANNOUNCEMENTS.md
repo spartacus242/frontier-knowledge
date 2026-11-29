@@ -56,6 +56,16 @@ Learned societies are not contacted. They publish journals and run meetings; the
 email. Outside contact is made by a maintainer in person. No automated job or agent in this project emails anyone,
 and contributors are asked not to write to researchers in the project's name.
 
+Two things help a maintainer do this without anyone being written to automatically (see `outreach/README.md`):
+
+- **The feed.** `https://frontierknowledge.org/feed.xml` carries every question the ledger admits and every claim at
+  its current rung, in the ladder's words above. It is the results tracker in a form feed readers can follow, so it
+  reports status and is not an announcement. A claim's entry below rung 3 never uses a word from the list at the end
+  of this file; `verify/feed.py` refuses to build one that would.
+- **The outreach queue.** `outreach/QUEUE.md` suggests, for each admitted question, the first authors of the
+  closest prior work its own record cites, and for each claim at rung 2 the people it names as posers, each with a
+  draft note. They are drafts: a maintainer sends each one personally and records it in `outreach/SENT.md`.
+
 ## Credit
 
 Everyone whose accepted record bears on a claim is credited on that claim, from the first record and at every

@@ -7,7 +7,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["site/**", "verify/site_data.py", "verify/questions_data.py", "problems/**", "ledger/routed-open-problems.md", ".github/workflows/pages.yml"]
+    paths: ["site/**", "verify/site_data.py", "verify/questions_data.py", "verify/feed.py", "problems/**", "ledger/routed-open-problems.md", ".github/workflows/pages.yml"]
   workflow_run:
     workflows: [advance]
     types: [completed]
@@ -47,6 +47,8 @@ jobs:
         run: python3 -I verify/site_data.py > site/data.js
       - name: rebuild the open-questions list from the same records
         run: python3 -I verify/questions_data.py > site/questions-data.js
+      - name: rebuild the feed of admitted questions and claim status (feed.xml) from the same records
+        run: python3 -I verify/feed.py > site/feed.xml
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

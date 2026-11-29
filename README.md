@@ -36,6 +36,9 @@ against the two above. The project never asks for an API key or a password.
 - Leads that need the crowd: M(3,7) = 51 (printed 48) and w\*(3;5) = 76 (printed "at least 75") each need
   independent reproductions; G(3,10) = 57 is split into 90 pieces of about an hour of CPU each.
 
+Follow new admitted questions and every claim's status at [frontierknowledge.org/feed.xml](https://frontierknowledge.org/feed.xml)
+in any feed reader.
+
 ## How a contribution is verified and merged
 
 1. You claim a unit on its issue (`/claim`), under a lease you renew.
@@ -56,6 +59,7 @@ against the two above. The project never asks for an API key or a password.
 | `problems/` | `open.json`, the well-known open problems; the ones the ledger found are read from `ledger/routed-open-problems.md` |
 | `verify/` | checker, problem registry, witness checker, queue engine, desk, board builder, contributor helper; standard-library Python |
 | `LEDGER.md`, `ledger/` | the rules for asking, and the append-only ledger of every question tried |
+| `outreach/` | the feed's rules and the outreach queue: draft notes to specialists that a maintainer sends in person |
 | `PROMPT.md`, `research/` | the rules for working open problems, and the founding research runs' working files |
 
 ## Sponsors
