@@ -1,0 +1,158 @@
+{
+  "unit": "Q-GEN-7",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 2891387,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T19:42:26.633Z",
+  "finished": "2026-11-30T19:45:05.071169+00:00",
+  "candidates": [
+    {
+      "domain": "Biology - plant population ecology",
+      "generation_method": "Presupposition inversion",
+      "question": "Can changing only the persistence of wet and dry years reverse the invasion growth rate of a rare seed-banking annual plant in the two-species model below, even when both species germinate at constant rates?",
+      "alternatives": [
+        "Can the same rainfall histogram favor opposite invasion outcomes when the years are clustered differently?",
+        "Can resident population memory alone make the invasion exponent cross zero as rainfall persistence increases?"
+      ],
+      "motivation": "Experiments on desert annuals motivate different fecundity responses to moisture. A sign reversal in this model would establish that a resident's response to runs of favorable years is sufficient to alter invasion predictions, even without an environmental germination cue.",
+      "presuppositions": [
+        "A two-state stationary symmetric Markov chain E gives wet and dry years with probability q of repeating the current state, where 1/2 <= q < 1.",
+        "For species i, seed density has update N_i'=N_i[s_i(1-g_i)+g_i f_i(E)/(1+g_1 N_1+g_2 N_2)]. The constants s_i and g_i are in (0,1), both fecundities are positive, and f_1 is higher in wet years while f_2 is higher in dry years.",
+        "Species 1 is the resident. Require its zero-density multiplier to exceed one in each state. Evaluate the expected log of species 2's multiplier in the positive stationary resident regime."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the sign of an invasion exponent in a specified stochastic competition model.",
+        "deletion_test": "Yes. The recurrence and rainfall law determine the invasion exponent without an observational protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Exhibit one fixed set of vital rates and two q values giving strictly opposite invasion signs with rigorous error bounds, or prove that no such pair exists.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1016/j.tpb.2013.10.007",
+          "first_author": "Holt",
+          "year": 2014,
+          "title": "Variation in moisture duration as a driver of coexistence by the storage effect in desert annual plants"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - disordered magnetism",
+      "generation_method": "Symmetry and its breaking",
+      "question": "Does the spin mismatch caused by cycling a square-lattice random-field Ising magnet from H=1 down to H=-1 and back scale linearly in the density of antiferromagnetic bonds as that density tends to zero?",
+      "alternatives": [
+        "Can isolated antiferromagnetic bonds produce an extensive first-order return-point memory defect?",
+        "At small bond defect probability p, is the density of nonreturning spins comparable to p?"
+      ],
+      "motivation": "The ferromagnetic model exhibits return-point memory. Introducing frustration breaks the order property behind that result. The small-density scaling would distinguish a local instability from a failure that requires multiple defects or strongly amplified avalanches.",
+      "presuppositions": [
+        "Use an L-by-L periodic square lattice with iid standard Gaussian site fields, iid bonds J=-1 with probability p and J=+1 otherwise, and energy -sum J s_i s_j - sum (h_i+H)s_i.",
+        "Start from negative saturation and raise H quasistatically to 1. Then lower to -1 and raise to 1. At each instability hold H fixed and flip the spin yielding the largest strict energy decrease until stable. Take one-sided limits through switching thresholds and use a fixed site ordering for ties.",
+        "Compare first and second stable configurations at H=1. Set d_L(p) to the expected mismatching fraction. Take the large-L limit before the dilute limit, using upper and lower limits if needed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the scaling of microscopic memory failure in a specific driven disordered magnet.",
+        "deletion_test": "Yes. The Hamiltonian, quenched disorder and dynamics fix the mismatch observable.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove constants 0<c<C with cp <= liminf_L d_L(p) <= limsup_L d_L(p) <= Cp for sufficiently small p, or establish a violation of one of those orders along p tending to zero.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.70.3347",
+          "first_author": "Sethna",
+          "year": 1993,
+          "title": "Hysteresis and hierarchies: Dynamics of disorder-driven first-order phase transformations"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - stochastic geometry",
+      "generation_method": "Pattern continuation",
+      "question": "In a planar Poisson gas of independent Brownian particles, does the conditional probability that a tagged Delaunay edge first disappears by time t, divided by sqrt(t), converge to a finite strictly positive constant as t tends to zero?",
+      "alternatives": [
+        "Does the lifetime law of an initially present tagged edge have a square-root lower tail?",
+        "Does the first short-time Delaunay edge failure rate have a finite nonzero coefficient on the Brownian displacement scale?"
+      ],
+      "motivation": "Mobile Poisson graphs furnish a setting in which spatial randomness persists while local neighbors evolve. A Delaunay edge has an existence condition over all disks through its endpoints. Its short-time stability tests whether nearly cocircular local configurations dominate changes even when possible witnessing disks extend far away.",
+      "presuppositions": [
+        "Start with a unit-intensity planar Poisson process and add tagged points at (0,0) and (1,0). Every point follows independent standard planar Brownian motion.",
+        "At any time distinct tagged points form an edge if some open disk through both has empty interior. Condition on that event at time zero, and take the infimum of subsequent times without an edge, assigning infinity if there are none."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the short-time first exit law of adjacency in a moving random tessellation.",
+        "deletion_test": "Yes. The marked Poisson law and Euclidean empty-disk predicate determine the first disappearance time.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a positive finite limit, with a characterization sufficient to calculate it, or show a different order or failure of convergence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1008.0075",
+          "first_author": "Peres",
+          "year": 2010,
+          "title": "Mobile Geometric Graphs: Detection, Coverage and Percolation"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - quantum information dynamics",
+      "generation_method": "Limits",
+      "question": "Does the time for boundary measurements to remove half the expected reference entropy from a one-dimensional Clifford circuit island, divided by island length, converge to a finite positive constant?",
+      "alternatives": [
+        "Is there a well-defined linear half-purification time for a circuit monitored only through its two boundary ancillas?",
+        "Do boundary-only measurements evacuate a fixed extensive fraction of reference entropy at a limiting rate in a random Clifford chain?"
+      ],
+      "motivation": "Dynamical purification distinguishes regimes of information retention in monitored circuits. With two fixed readout sites, the circuit must transport information to the boundary, and each outcome has at most one bit of entropy. The half-purification time tests whether the circuit sustains a positive rate despite these transport and readout constraints.",
+      "presuppositions": [
+        "Use a chain of n even interior qubits with one ancilla at each end. A period consists of the two alternating nearest-neighbor matching layers. Each occupied bond gets an independent uniformly random two-qubit Clifford.",
+        "Initially each interior qubit forms a Bell pair with a separate inert reference and both ancillas are in |0>. After each layer measure both ancillas in the Z basis and reset to |0> with the outcomes recorded.",
+        "Use base-two entropy of the reference conditioned on all gates and outcomes, then average over those variables. The time is the first whole period at which that mean is at most n/2."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about information loss through boundary measurements in a specified random quantum channel.",
+        "deletion_test": "Yes. The gates, readout rules and initial state determine the conditional entropy law.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to a finite positive constant and characterize it, or prove superlinear growth or a failure of convergence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1905.05195",
+          "first_author": "Gullans",
+          "year": 2019,
+          "title": "Dynamical purification phase transitions induced by quantum measurements"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - interacting particle systems on trees",
+      "generation_method": "Empty cell",
+      "question": "For the frog model on the full binary tree of height h with independent Poisson(100) sleepers per vertex, does the cover time divided by its median converge in probability to one as h tends to infinity?",
+      "alternatives": [
+        "Does the relative width of the cover-time distribution vanish in a fixed high-density binary-tree frog model?",
+        "For every fixed epsilon>0, does the probability of finishing outside a relative epsilon window around the median go to zero?"
+      ],
+      "motivation": "Cover-time results identify fast regimes at sufficiently high particle density. Relative concentration would tell whether a single characteristic time describes typical runs in an explicit model, despite common ancestry among particles and dependencies between the last leaves visited.",
+      "presuppositions": [
+        "All walkers follow independent discrete-time simple random walks, moving simultaneously each tick on the finite tree with no outside neighbors.",
+        "One walker starts active at the root. Poisson sleepers at the root activate at time zero and other sleepers activate at first visit and move starting the following tick.",
+        "The cover time is the first tick by which all vertices have been visited. Use the smallest integer median."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the magnitude of sample-to-sample fluctuations in the coverage of a finite tree by an activation process.",
+        "deletion_test": "Yes. The tree, random walks and activation law define the distribution independently of an experiment.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability or give fixed positive epsilon and delta and infinitely many heights with probability at least delta of falling outside the stated window.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1802.03428",
+          "first_author": "Hoffman",
+          "year": 2018,
+          "title": "Cover time for the frog model on trees"
+        }
+      ]
+    }
+  ]
+}
