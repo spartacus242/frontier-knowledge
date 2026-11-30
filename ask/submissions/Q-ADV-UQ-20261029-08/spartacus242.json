@@ -1,0 +1,317 @@
+{
+  "unit": "Q-ADV-UQ-20261029-08",
+  "handle": "spartacus242",
+  "statement_sha256": "f2f9a6f1cee58256fd8bd1c3faa962c967dcb117585674f626844d70b48e913c",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 2454282,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:02:12.609Z",
+  "finished": "2026-11-30T18:05:39.515025+00:00",
+  "restatement": "Among objects still live at a given age, does the chance of losing reachability over the next increment of heap allocation vary with position in the run or with when those objects entered? If it varies, does either off-age axis show departures from linear drift?",
+  "depth": {
+    "completion": "The answer would be a fact about how the reachability-loss rate of live objects varies within actual executions.",
+    "survives_deletion": true,
+    "result": "Pass"
+  },
+  "disguise_queries": [
+    {
+      "query": "heap allocation liveness intensity counting process object death bytes allocation trace Kaplan Meier stratified execution phase programming languages",
+      "returned": "The combined sweep surfaced generic GC and lifetime-aware collection. No risk-set regression for heap traces appeared in the returned lead results."
+    },
+    {
+      "query": "garbage collection heap object reclamation survival analysis time varying covariates allocation site trace proportional hazards",
+      "returned": "The combined sweep produced lifetime-aware GC and generic survival leads. It did not surface a same-age, cross-period heap-rate test."
+    },
+    {
+      "query": "manufacturing reliability vintage calendar age failure intensity second differences drift age period cohort identifiability Lexis exposure",
+      "returned": "Kruopis and Levulien\u0117 (2009) estimate failure intensity by equipment age and calendar date. The opened article concerns product failures, not heap observations."
+    },
+    {
+      "query": "Nielsen mortality age period cohort testing age-only linear drift deviations curvature Biometrika identification age period cohort Kuang",
+      "returned": "Nielsen's 2014 working paper gives nested age and age-drift models and an empirical example. The statistical distinction is established."
+    },
+    {
+      "query": "Java heap \"reclamation\" \"survival\" program phases object lifetime pretenuring dynamic phase workload PDF",
+      "returned": "The combined sweep returned primarily other survival-analysis results. A targeted follow-up reached Java pretenuring studies and a primary patent disclosure."
+    },
+    {
+      "query": "liveness trace \"demise\" objects allocation birth phase Merlin Hertz exact lifetime bytes pdf",
+      "returned": "Merlin and later exact-death trace work are available. The opened Merlin paper gives tracing and visualization rather than a risk-set regression."
+    },
+    {
+      "query": "cohort object lifecycle heap \"retention\" region memory data path epochs Yak ROLP phase lifetime profiling pdf",
+      "returned": "The combined sweep yielded no direct fitted heap analogue. A targeted ROLP follow-up found distribution tables by allocation context and survived collections."
+    },
+    {
+      "query": "recurrent event multiplicative intensity common shocks batch failures tied event times cluster robust risk sets Lin Wei Andersen Gill pdf",
+      "returned": "The returned recurrent-event literature treats dependent failure times and risk sets. Multiple terminal object deaths sharing a program action require a different sampling unit from repeated failures of one subject."
+    },
+    {
+      "query": "heap object lifetime profile program phase prediction distribution dies allocation time age allocation site generational GC phase Jones Ryder PDF",
+      "returned": "Opened Jones and Ryder's Java demographics study and Blackburn et al.'s Pretuning for Java. Both have age-by-death-time visualizations, and both observe death through forced collections at 64 KB intervals."
+    },
+    {
+      "query": "\"Dynamic adaptive tenuring of objects\" allocation phase normalized hazard citations sampling Java compiler",
+      "returned": "Opened WO2001088701A2. Disclosure explicitly connects allocation phases to sampled lifetime differences and phase-specific policy, without an exact-death APC comparison."
+    },
+    {
+      "query": "\"Properties of Age-Based Automatic Memory Reclamation Algorithms\" Stefanovic dissertation pdf",
+      "returned": "Opened the dissertation text, Sections 5.4.3.1\u20135.4.3.3. Exact demise maps display word death by heap position and allocation time. Cohort-like live volumes appear in separate profiles, and position mortality is time-averaged."
+    },
+    {
+      "query": "\"Infant Mortality and Generational Garbage Collection\" Baker 1993 \"pdf\" OR \"html\" original",
+      "returned": "Opened the author text. It gives a constant-hazard counterexample to a qualitative generational claim, without fitting phase-varying hazard to a trace."
+    }
+  ],
+  "attacks": {
+    "triviality": {
+      "status": "Partial",
+      "argument": "Objection. The generic statistical analysis is available off the shelf, and phase-sensitive heap lifetime is already recognized. Best response. Neither recognition nor an available model tells whether an age-only rate is adequate on a specific exact-death trace, which shapes remain after age, or whether changes are consequential. Existing examples make the qualitative yes direction foreseeable for some programs, but the exact empirical answer still requires comparable risk sets and measured effects.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "url:https://www.nuffield.ox.ac.uk/economics/Papers/2014/apc_deviance.pdf",
+            "first_author": "Nielsen",
+            "year": 2014,
+            "title": "Deviance analysis of age-period-cohort models"
+          },
+          "quote": "A further reduction to the age-drift model, p = 0.96, cannot be rejected.",
+          "locus": "Sections 5.2 and 5.5, equations (5.4)\u2013(5.5) and Belgian lung cancer example"
+        },
+        {
+          "citation": {
+            "id": "url:https://patents.google.com/patent/WO2001088701A2/en",
+            "first_author": "Agesen",
+            "year": 2001,
+            "title": "Dynamic adaptive tenuring of objects"
+          },
+          "quote": "phase behavior affects sampled lifetimes",
+          "locus": "Disclosure of the invention, paragraph beginning In some realizations"
+        }
+      ],
+      "own_reasoning": false
+    },
+    "disguise": {
+      "status": "Partial",
+      "argument": "Objection. In reliability vocabulary this is calendar and production-vintage variation in a service-age failure intensity. In runtime vocabulary it is phase-specific pretenuring and age-at-death profiling. Agesen et al. explicitly disclose phase-sensitive lifetimes on an allocation clock. Stefanovi\u0107's dissertation jointly supplies exact demise maps and live volume by allocation segment, closer to numerator and denominator than a death scatterplot alone. Best response. The dissertation uses word-position and volume, then averages its position-mortality summary across run time. The patent discloses a sampler and policy. Blackburn's age-by-death-time scatterplot uses collector-detected death. ROLP follows allocation contexts by collection count. None of the opened sources reports the exact trace, object-risk-set comparison and separately estimable drift/curvature tests together. Broad qualitative novelty cannot carry the candidate. The specific application remains unlocated in this bounded sweep.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "url:https://patents.google.com/patent/WO2001088701A2/en",
+            "first_author": "Agesen",
+            "year": 2001,
+            "title": "Dynamic adaptive tenuring of objects"
+          },
+          "quote": "phase behavior affects sampled lifetimes",
+          "locus": "Disclosure of the invention, paragraph beginning In some realizations"
+        },
+        {
+          "citation": {
+            "id": "url:https://www.academia.edu/62666783/Properties_of_age_based_automatic_memory_reclamation_algorithms",
+            "first_author": "Stefanovi\u0107",
+            "year": 1999,
+            "title": "Properties of Age-Based Automatic Memory Reclamation Algorithms"
+          },
+          "quote": "The height of a band indicates the currently surviving amount of data from a given segment of allocation.",
+          "locus": "Section 5.4.3.2, pp. 124\u2013125, with Sections 5.4.3.1 and 5.4.3.3"
+        },
+        {
+          "citation": {
+            "id": "url:https://people.cs.umass.edu/~moss/papers/oopsla-2001-pretenure.pdf",
+            "first_author": "Blackburn",
+            "year": 2001,
+            "title": "Pretuning for Java"
+          },
+          "quote": "one point is plotted for each object\u2019s age and time of death",
+          "locus": "Figure 1 and Object Lifetime Profiling, p. 343"
+        },
+        {
+          "citation": {
+            "id": "arxiv:1804.00702",
+            "first_author": "Bruno",
+            "year": 2018,
+            "title": "ROLP: Runtime Object Lifetime Profiling for Big Data Memory Management"
+          },
+          "quote": "Object lifetimes are measured in number of survived collections.",
+          "locus": "Section 3.3"
+        }
+      ],
+      "own_reasoning": false
+    },
+    "combinatorial_novelty": {
+      "status": "Partial",
+      "argument": "Objection. Relabeling the three APC axes and running a standard deviance table would be a routine domain transfer. Best response. A byte-allocation clock has irregular jumps, multiple deaths can share one action, and data support can be triangular, sparse or structurally empty. Computing object-time exposure, checking estimability on observed cells and defining the population for uncertainty are substantive interface problems. The contribution would be a measured conditional rate and verified limits on prediction, not a new APC method.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1145/1133651.1133654",
+            "first_author": "Hertz",
+            "year": 2006,
+            "title": "Generating Object Lifetime Traces With Merlin"
+          },
+          "quote": "includes the birth and death time of all objects, measured in bytes allocated",
+          "locus": "Introduction and Section 6.1, University at Buffalo author PDF"
+        },
+        {
+          "citation": {
+            "id": "url:https://par.nsf.gov/servlets/purl/10073830",
+            "first_author": "Veroy",
+            "year": 2017,
+            "title": "Garbology: A Study of How Java Objects Die"
+          },
+          "quote": "While all objects in a garbage cluster die at the same time, they are all allocated at different times.",
+          "locus": "Section 3.6, paragraph before Section 3.6.1"
+        },
+        {
+          "citation": {
+            "id": "url:https://www.nuffield.ox.ac.uk/economics/Papers/2014/apc_deviance.pdf",
+            "first_author": "Nielsen",
+            "year": 2014,
+            "title": "Deviance analysis of age-period-cohort models"
+          },
+          "quote": "A further reduction to the age-drift model, p = 0.96, cannot be rejected.",
+          "locus": "Sections 5.2 and 5.5, equations (5.4)\u2013(5.5) and Belgian lung cancer example"
+        }
+      ],
+      "own_reasoning": false
+    },
+    "presupposition_failure": {
+      "status": "Partial",
+      "argument": "Objection and grades. TRUE, exact reachability loss is operationally obtainable at the declared clock resolution in a suitable runtime. TRUE, p=c+a by arithmetic for original timestamps. TRUE CONDITIONALLY, standard second differences are estimable on an adequate equal-step APC lattice. CONTESTED, arbitrary traced workloads have the required support. Even a common increment does not restore rank where exposures are zero. FALSE for independent object-level sampling in the documented shared-action clusters, and CONTESTED for the nominal independent-Poisson likelihood-ratio calibration in a general trace. TRUE that death time requires no separate hand-labeled phase rule. UNVERIFIED for a particular dataset until cell geometry, at-risk object-time units, edge/censoring handling and design rank are declared. Best response. Use the exact event/exposure geometry or an explicit common lattice, verify rank for estimable contrasts and define independent runs or a defensible dependence model. These can preserve the empirical estimand. No false premise defeats all possible implementations.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1145/1133651.1133654",
+            "first_author": "Hertz",
+            "year": 2006,
+            "title": "Generating Object Lifetime Traces With Merlin"
+          },
+          "quote": "includes the birth and death time of all objects, measured in bytes allocated",
+          "locus": "Introduction and Section 6.1, University at Buffalo author PDF"
+        },
+        {
+          "citation": {
+            "id": "url:https://bendixcarstensen.com/APC/Holford.1983.pdf",
+            "first_author": "Holford",
+            "year": 1983,
+            "title": "The Estimation of Age, Period and Cohort Effects for Vital Rates"
+          },
+          "quote": "When age and period intervals have different widths, further aliasing occurs.",
+          "locus": "Summary and Section 2, including the overlapping-cohort construction"
+        },
+        {
+          "citation": {
+            "id": "url:https://par.nsf.gov/servlets/purl/10073830",
+            "first_author": "Veroy",
+            "year": 2017,
+            "title": "Garbology: A Study of How Java Objects Die"
+          },
+          "quote": "While all objects in a garbage cluster die at the same time, they are all allocated at different times.",
+          "locus": "Section 3.6, paragraph before Section 3.6.1"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "vagueness": {
+      "status": "Unresolved",
+      "argument": "Objection. The literal alternatives omit a plausible outcome. On positive-exposure cells take log hazard g(a)+b*c with b nonzero. At fixed age different allocation epochs have different rates. The two off-age second-difference sequences nevertheless both vanish. Since c=p-a, the same surface is (g(a)-b*a)+b*p, confirming the drift is estimable as a change at fixed age while its attribution to period versus cohort is not. Best response. The stated age-only likelihood comparison and the supplied age-plus-drift fit can detect this third outcome, but the written answer rule still says zero off-age curvature vindicates age-only. An explicit three-way decision rule is needed. Compare age-only to age-plus-drift and age-plus-drift to full APC, distinguish non-rejection from evidence of a negligible effect, and report insufficient support separately. This preserves the measurable question.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "url:https://www.nuffield.ox.ac.uk/economics/Papers/2014/apc_deviance.pdf",
+            "first_author": "Nielsen",
+            "year": 2014,
+            "title": "Deviance analysis of age-period-cohort models"
+          },
+          "quote": "A further reduction to the age-drift model, p = 0.96, cannot be rejected.",
+          "locus": "Sections 5.2 and 5.5, equations (5.4)\u2013(5.5) and Belgian lung cancer example"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "significance_inflation": {
+      "status": "Unresolved",
+      "argument": "Objection. Detectable off-age structure is a property of the fitted rate surface. It does not show that an online collector can observe the predictor cheaply, act before the relevant deaths, or improve bytes copied, pause time or heap headroom. Moving composition gives a counterexample to a mechanistic reading. If two stable allocation sites have age-only hazards but their risk-set proportions change, the pooled hazard changes at fixed age with no within-site phase effect. Also, age-only includes a constant hazard and by itself cannot establish an advantage for generational separation. Best response. Runtime implementers are a real audience. A paired held-out comparison using allocation-site composition and predictors available at decision time would establish whether the extra signal improves lifetime prediction or a collector objective. The supplied significance claim does not establish that connection.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "arxiv:1804.00702",
+            "first_author": "Bruno",
+            "year": 2018,
+            "title": "ROLP: Runtime Object Lifetime Profiling for Big Data Memory Management"
+          },
+          "quote": "Object lifetimes are measured in number of survived collections.",
+          "locus": "Section 3.3"
+        },
+        {
+          "citation": {
+            "id": "url:https://www.plover.com/misc/hbaker-archive/YoungGen.html",
+            "first_author": "Baker",
+            "year": 1993,
+            "title": "'Infant Mortality' and Generational Garbage Collection"
+          },
+          "quote": "the decay rate for each generation is proportional to the size of the generation",
+          "locus": "Radioactive Decay Model of Object Lifetimes, constant-hazard example"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "reason_for_silence": {
+      "status": "Partial",
+      "argument": "Objection. There is no case for a recent invention of either tool. The 1999 dissertation already offers exact demise maps and cohort-like profiles, and demographic analysis already offers the relevant statistical distinction. Best response. The original exact-tracing overhead and the fact that decision-oriented work such as ROLP can use cheaper collection-age/survival summaries are documented. They give a credible disciplinary and cost incentive for doing different analyses. That mechanism is an inference and does not establish historical absence.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "url:https://www.academia.edu/62666783/Properties_of_age_based_automatic_memory_reclamation_algorithms",
+            "first_author": "Stefanovi\u0107",
+            "year": 1999,
+            "title": "Properties of Age-Based Automatic Memory Reclamation Algorithms"
+          },
+          "quote": "The height of a band indicates the currently surviving amount of data from a given segment of allocation.",
+          "locus": "Section 5.4.3.2, pp. 124\u2013125, with Sections 5.4.3.1 and 5.4.3.3"
+        },
+        {
+          "citation": {
+            "id": "doi:10.1145/1133651.1133654",
+            "first_author": "Hertz",
+            "year": 2006,
+            "title": "Generating Object Lifetime Traces With Merlin"
+          },
+          "quote": "70 to 300 times slower than an untraced program",
+          "locus": "Introduction, SPECjvm98 and other programs in the original study"
+        },
+        {
+          "citation": {
+            "id": "arxiv:1804.00702",
+            "first_author": "Bruno",
+            "year": 2018,
+            "title": "ROLP: Runtime Object Lifetime Profiling for Big Data Memory Management"
+          },
+          "quote": "Object lifetimes are measured in number of survived collections.",
+          "locus": "Section 3.3"
+        }
+      ],
+      "own_reasoning": false
+    },
+    "dissolution": {
+      "status": "Partial",
+      "argument": "Objection. The report could collapse to a predictable finding of some nonstationarity plus a conventional order-dependent allocation of fit. Best response. A fixed risk-set rate contrast across execution at the same age is a property of the traced process. Drift and model-nested curvature tests remain meaningful on declared support. The six ordering-specific reductions are descriptive and overlapping. They should corroborate neither a unique allocation nor a causal decomposition. Material effects and uncertainty across runs and window definitions keep the test substantive.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "url:https://www.nuffield.ox.ac.uk/economics/Papers/2014/apc_deviance.pdf",
+            "first_author": "Nielsen",
+            "year": 2014,
+            "title": "Deviance analysis of age-period-cohort models"
+          },
+          "quote": "A further reduction to the age-drift model, p = 0.96, cannot be rejected.",
+          "locus": "Sections 5.2 and 5.5, equations (5.4)\u2013(5.5) and Belgian lung cancer example"
+        }
+      ],
+      "own_reasoning": true
+    }
+  },
+  "recommended": "Provisional"
+}
