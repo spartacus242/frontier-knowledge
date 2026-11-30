@@ -57,7 +57,7 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 ## Where help is needed first
 
-Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
+Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
 **Ask** (49 open)
 
@@ -80,11 +80,11 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 1 | `A-REP-G39-49` | Reproduce: G(3,9) = 49 (the 2007 table prints 48) | 0 of 2 |
 | 2 | `A-REP-M37-51` | Reproduce: M(3,7) = 51 (a 2007 table prints 48) | 0 of 3 |
 | 3 | `A-REP-W35-76` | Reproduce: w*(3;5) <= 76 (the 2007 table prints >= 75) | 0 of 3 |
-| 4 | `A-PIECE-G310-57-1-10` | G(3,10) = 57? Piece: first gaps (1, 10) | 1 of 2 |
-| 4 | `A-PIECE-G310-57-1-2` | G(3,10) = 57? Piece: first gaps (1, 2) | 0 of 2 |
-| 4 | `A-PIECE-G310-57-1-3` | G(3,10) = 57? Piece: first gaps (1, 3) | 0 of 2 |
-| 4 | `A-PIECE-G310-57-1-4` | G(3,10) = 57? Piece: first gaps (1, 4) | 0 of 2 |
-| 4 | `A-PIECE-G310-57-1-5` | G(3,10) = 57? Piece: first gaps (1, 5) | 0 of 2 |
+| 300 | `A-OPEN-UQ-20261015-02` | Open problem: Does the palindromic gap pdg(2;3,t) = w(2;3,t) − q(t) attain 0 infinitely often? Computabl | 0 of 2 |
+| 300 | `A-OPEN-UQ-20261015-08` | Open problem: Does leaderboard-based LLM capability structure (inter-benchmark correlations, general-fac | 0 of 2 |
+| 300 | `A-OPEN-UQ-20261016-22` | Open problem: Two residuals only, after the published work is subtracted. (a) Is the order in which indi | 0 of 2 |
+| 300 | `A-OPEN-UQ-20261016-29` | Open problem: Over a plasmid repository's sequenced catalogue, how many distinct citing publications are | 0 of 2 |
+| 300 | `A-OPEN-UQ-20261017-05` | Open problem: Does exposure to the expected value — an analyst's knowledge of a preexisting recommended | 0 of 2 |
 | | | and 96 more | |
 
 ## Open problems to swarm on
