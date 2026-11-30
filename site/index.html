@@ -41,29 +41,81 @@
   .hero-links a { color: var(--night-ink); text-decoration: none; border-bottom: 1px solid rgba(244, 163, 64, .6); padding-bottom: 1px; }
   .hero-links a:hover { color: var(--glow); }
   .viz-wrap { position: relative; }
-  #edge { display: block; width: 100%; height: auto; touch-action: manipulation; }
+  #edge { display: block; width: 100%; height: auto; max-height: 520px; touch-action: manipulation; }
   #edge .stars circle { fill: #c9d4ee; }
-  #edge .far text { fill: #8a98b8; opacity: .38; font-family: var(--serif); }
-  #edge .known-label { fill: #5a2a04; opacity: .55; letter-spacing: .3em; font: 700 15px ui-sans-serif, system-ui, sans-serif; }
-  #edge .fact { fill: #fff6e6; }
+  #edge .far text { fill: #8a98b8; opacity: .34; font-family: var(--serif); }
+  #edge .dividers line { stroke: #5a2a04; stroke-opacity: .28; stroke-width: 1; }
+  #edge .field-label { font: 700 10px ui-sans-serif, system-ui, sans-serif; letter-spacing: .12em; paint-order: stroke; stroke: #3a1a02; stroke-width: 2.6px; stroke-opacity: .55; }
+  #edge .threads path { fill: none; stroke-width: 1.3; stroke-opacity: .32; stroke-linecap: round; }
+  #edge .threads path.fresh { stroke-width: 2; stroke-opacity: .95; }
+  #edge .fact { cursor: pointer; }
+  #edge .fact .f-hit { fill: transparent; }
+  #edge .fact .f-dot { fill: #fff6e6; stroke: var(--fc); stroke-width: 1.4; }
+  #edge .fact.sel .f-dot { r: 5.5px; fill: var(--fc); stroke: #fff; }
+  #edge .ripple { fill: none; stroke-width: 2; }
   #edge .q { cursor: pointer; outline: none; transition: opacity .4s; }
-  #edge .q .q-ring { fill: rgba(10, 16, 32, .78); stroke: #ffd08a; stroke-width: 1.6; transition: r .2s, fill .2s; }
-  #edge .q text { fill: #ffd08a; font: 700 18px var(--serif); pointer-events: none; }
-  #edge .q:hover .q-ring, #edge .q:focus-visible .q-ring { fill: #f4a340; r: 20px; }
-  #edge .q:hover text, #edge .q:focus-visible text { fill: #14213d; }
+  #edge .q .q-hit { fill: transparent; }
+  #edge .q .q-ring { fill: rgba(10, 16, 32, .82); stroke: var(--fc, #ffd08a); stroke-width: 1.8; transition: r .2s, fill .2s; }
+  #edge .q text { fill: var(--fc, #ffd08a); font: 700 18px var(--serif); pointer-events: none; }
+  #edge .q:hover .q-ring, #edge .q:focus-visible .q-ring, #edge .q.sel .q-ring { fill: var(--fc, #f4a340); r: 20px; }
+  #edge .q:hover text, #edge .q:focus-visible text, #edge .q.sel text { fill: #14213d; }
   #edge .q:focus-visible .q-ring { stroke: #fff; stroke-width: 3; }
+  #edge .q.frontier .q-ring { stroke-dasharray: 3 3; fill: rgba(10, 16, 32, .5); }
+  #edge .q.frontier text { fill: #eef0f5; }
+  #edge .q.frontier.sel .q-ring, #edge .q.frontier:hover .q-ring { fill: #eef0f5; }
+  #edge .q.frontier.sel text, #edge .q.frontier:hover text { fill: #14213d; }
   #edge .q.gone { opacity: 0; pointer-events: none; }
   @media (prefers-reduced-motion: no-preference) {
     #edge .q .q-ring { animation: breathe 3.2s ease-in-out infinite; }
     #edge .q.fresh .q-ring { animation: pop .6s cubic-bezier(.2, 1.6, .4, 1) both, breathe 3.2s ease-in-out .6s infinite; }
     #edge .stars { animation: twinkle 7s ease-in-out infinite alternate; }
+    #edge .threads path { transition: stroke-opacity 1.6s ease, stroke-width 1.6s ease; }
+    #edge .threads path.fresh { stroke-dasharray: 1; animation: draw-in 1s ease-out both; }
+    #edge .ripple { animation: ripple 1.3s ease-out both; }
   }
   @keyframes breathe { 50% { stroke-opacity: .45; } }
   @keyframes pop { from { r: 2px; } }
   @keyframes twinkle { to { opacity: .55; } }
+  @keyframes draw-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes ripple { from { r: 4px; stroke-opacity: .9; } to { r: 34px; stroke-opacity: 0; } }
   .viz-cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin: 4px 0 0; font-size: 14px; color: var(--night-muted); min-height: 34px; }
   .viz-cap b { color: var(--glow); }
   .viz-cap button { background: transparent; color: var(--night-ink); border: 1px solid var(--night-line); border-radius: 8px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  /* the card that shows the chosen question */
+  .qcard { margin-top: 6px; background: rgba(255, 255, 255, .045); border: 1px solid var(--night-line); border-radius: 16px; padding: 16px 18px; min-height: 230px; color: var(--night-ink); }
+  .qcard .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--fc); flex: none; }
+  .qc-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; margin: 0 0 6px; font-size: 13px; color: var(--night-muted); }
+  .qc-field { display: inline-flex; align-items: center; gap: 6px; color: var(--fc); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; }
+  .qc-q { font: 600 clamp(19px, 2.2vw, 22px)/1.25 var(--serif); margin: 0 0 4px; text-wrap: balance; }
+  .qc-q:focus { outline: none; }
+  .qc-q .qmark { color: var(--glow); }
+  .qc-by { margin: 0 0 12px; font-size: 14px; color: var(--night-muted); }
+  .qc-help { margin: 8px 0 0; font-size: 15px; color: var(--night-muted); max-width: 34em; }
+  .qc-reveal { position: relative; display: block; width: 100%; text-align: left; background: rgba(255, 208, 138, .04); border: 1px dashed rgba(255, 208, 138, .4); border-radius: 12px; padding: 12px 14px; color: var(--night-ink); font: inherit; font-size: 16px; line-height: 1.5; cursor: pointer; overflow: hidden; }
+  .qc-reveal:hover { border-color: var(--glow); background: rgba(255, 208, 138, .08); }
+  .qc-reveal .haze { display: block; filter: blur(7px); opacity: .75; user-select: none; -webkit-user-select: none; }
+  .qc-reveal .qc-tap { position: absolute; inset: 0; display: grid; place-items: center; font: 600 14px ui-sans-serif, system-ui, sans-serif; color: var(--glow); letter-spacing: .02em; }
+  .qc-ans { border-radius: 12px; padding: 2px 0 0; }
+  .qc-ans:focus { outline: none; }
+  .qc-ans p { margin: 0; }
+  .qc-ans .qc-a { font-size: 16px; line-height: 1.55; }
+  .qc-who { margin-top: 6px !important; font-size: 14px; color: var(--night-muted); }
+  .qc-open { display: inline-block; font: 700 11.5px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #14213d; background: #eef0f5; border-radius: 999px; padding: 5px 9px; margin-bottom: 8px !important; }
+  .qc-h { margin: 14px 0 6px; font: 700 11.5px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--night-muted); }
+  .qc-chips { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .qc-chip { display: inline-flex; align-items: baseline; gap: 7px; max-width: 100%; text-align: left; background: transparent; color: var(--night-ink); border: 1px solid var(--night-line); border-radius: 10px; padding: 6px 10px; font: inherit; font-size: 14px; line-height: 1.35; cursor: pointer; }
+  .qc-chip:hover { border-color: var(--fc); }
+  .qc-chip .dot { transform: translateY(-1px); }
+  .qc-chip-f { color: var(--fc); font-weight: 600; white-space: nowrap; }
+  .qc-tag { font-size: 11px; color: var(--night-muted); border: 1px solid var(--night-line); border-radius: 999px; padding: 0 6px; margin-left: 2px; white-space: nowrap; }
+  .qc-src { margin: 14px 0 0; font-size: 13px; }
+  .qc-src a { color: var(--night-muted); }
+  .qc-src a:hover { color: var(--glow); }
+  @media (prefers-reduced-motion: no-preference) {
+    .qc-reveal .haze { transition: filter .5s ease; }
+    .qc-ans { transition: filter .6s ease, opacity .6s ease; }
+    .qc-ans.clearing { filter: blur(7px); opacity: .6; }
+  }
 
   /* ---- live numbers ---- */
   .pulse { background: var(--night-2); color: var(--night-ink); border-top: 1px solid var(--night-line); }
@@ -297,8 +349,9 @@
       </div>
 
       <div class="viz-wrap">
-        <svg id="edge" viewBox="0 0 600 540" role="group" aria-label="The known as a lit region in the dark, with open questions on its edge. Each question is a button: answer one and the known grows."></svg>
-        <p class="viz-cap"><span id="edge-status" aria-live="polite">Tap a <b>?</b> to answer it.</span> <button type="button" id="edge-reset" hidden>Start over</button></p>
+        <svg id="edge" viewBox="0 0 600 540" role="group" aria-label="What we know, as a lit region split into eight fields, with real questions from history on its edge. Each question is a button that opens it in the card below the map."></svg>
+        <p class="viz-cap"><span id="edge-status" aria-live="polite">Tap a <b>?</b> to read a question from history.</span> <button type="button" id="edge-reset" hidden>Start over</button></p>
+        <div class="qcard" id="qcard" aria-label="The chosen question"></div>
       </div>
     </div>
   </section>
@@ -600,7 +653,8 @@
   </div>
 </footer>
 
-<script src="edge.js?v=4"></script>
+<script src="history.js?v=1"></script>
+<script src="edge.js?v=5"></script>
 <script src="data.js"></script>
 <script src="board.js?v=6"></script>
 </body>
