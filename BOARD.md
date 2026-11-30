@@ -83,7 +83,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
 | | | and 51 more | |
 
-**Answer** (104 open)
+**Answer** (14 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 300 | `A-OPEN-UQ-20261016-22` | Open problem: Two residuals only, after the published work is subtracted. (a) Is the order in which indi | 0 of 2 |
 | 300 | `A-OPEN-UQ-20261016-29` | Open problem: Over a plasmid repository's sequenced catalogue, how many distinct citing publications are | 0 of 2 |
 | 300 | `A-OPEN-UQ-20261017-05` | Open problem: Does exposure to the expected value — an analyst's knowledge of a preexisting recommended | 0 of 2 |
-| | | and 96 more | |
+| | | and 6 more | |
 
 ## Open problems to swarm on
 
