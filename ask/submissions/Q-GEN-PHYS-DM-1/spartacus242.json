@@ -1,0 +1,199 @@
+{
+  "unit": "Q-GEN-PHYS-DM-1",
+  "handle": "spartacus242",
+  "statement_sha256": "d0d2dfb4933f26434c56744858488ccc1ad949de5071c4ed7adf70257e299265",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 4283887,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:52:38.394Z",
+  "finished": "2026-11-30T18:55:36.944941+00:00",
+  "candidates": [
+    {
+      "domain": "Physics - self-interacting dark matter and halo dynamics",
+      "generation_method": "Presupposition inversion",
+      "question": "In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the fourth angular moment of escaping debris after first passage?",
+      "alternatives": [
+        "Can the directions of escaped dark matter retain information about scattering angles that a matched viscosity cross section leaves unspecified?",
+        "Does a matched transport cross section also match the fourth angular moment of outgoing matter in the first-passage debris field?"
+      ],
+      "motivation": "Halo-merger calculations find that angular scattering laws can produce different offsets and morphologies at matched transport strength. The escape cut selects a particular region of postcollision phase space. The fourth angular moment provides a way to test whether that selection retains information in a higher angular moment of the microscopic kernel.",
+      "presuppositions": [
+        "Start two identical isotropic collisionless Plummer equilibria of mass M and scale radius a from rest at center separation 8a, with no baryons or angular momentum. Define the time origin by first coincident passage of their centers in the collisionless control.",
+        "Use elastic equal-mass scattering with the symmetric center-of-mass kernel d\u03c3/d\u03a9 = \u03c3\u2080[1+\u03b5 P\u2084(cos \u03b8)]/(4\u03c0) for small |\u03b5|. Orthogonality keeps both the total cross section and the sin\u00b2\u03b8-weighted viscosity cross section fixed.",
+        "At time 2 sqrt(a\u00b3/GM) after first passage, count mass at radius greater than 4a from the system center with outward radial velocity and positive instantaneous energy in the total potential normalized at infinity. Weight each mass element by P\u2084 of its radial-direction cosine to the collision axis and divide by 2M.",
+        "Take an optically thin limit in \u03c4\u2080=(\u03c3\u2080/m)M/(\u03c0a\u00b2), and evaluate the change to first order in \u03b5 at zero."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the angular composition of escaping matter after a dark-halo collision.",
+        "deletion_test": "Yes. The scattering law and gravitational evolution fix the debris moment without a telescope or analysis protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine whether the derivative of the debris moment with respect to \u03b5, divided by \u03c4\u2080, has a nonzero limit as \u03c4\u2080 tends to zero. Compute its sign and magnitude or show cancellation in the specified merger.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2109.10035",
+          "first_author": "Fischer",
+          "year": 2021,
+          "title": "Unequal-mass mergers of dark matter haloes with rare and frequent self-interactions"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A nonzero fourth-moment response would establish that merger debris can retain information about the angular dependence of dark-matter scattering even when two cross sections used to summarize collisions agree. A zero result would constrain this proposed route to distinguishing interaction kernels."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - ultralight dark matter and stellar dynamics",
+      "generation_method": "Unlinked literatures",
+      "question": "In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one shear time in the short wave-correlation-time limit?",
+      "alternatives": [
+        "Do two streams at different guiding centers retain a common velocity imprint on the scale of the ultralight field's wavelength once their orbital advection differs?",
+        "Is the coherence scale of the stellar response controlled by the wave field or erased by differential streaming?"
+      ],
+      "motivation": "Wave interference in a virialized ultralight halo drives fluctuations in individual stellar streams. Two streams traversing the same evolving gravitational field may also share a signal. A dependence on their separation tests spatial coherence of the force rather than just the amount of single-stream heating.",
+      "presuppositions": [
+        "Use a nonrelativistic complex Gaussian random-wave field with independent plane-wave amplitudes and an isotropic Maxwellian mode-velocity distribution of one-dimensional dispersion \u03c3. Let \u2113=\u210f/(m\u03c3) and \u03c4=\u2113/\u03c3. Obtain the fluctuating force from Poisson's equation after removing the mean density.",
+        "Use two infinitely thin coeval test-particle lines at distinct fixed guiding-center coordinates separated by d, with unperturbed motion along the lines set by a local flat-rotation-curve shear of magnitude \u03a9. Work to first order in the fluctuating force and neglect stellar self-gravity.",
+        "Integrate radial acceleration along each unperturbed trajectory for time T=1/\u03a9. At longitudinal wavenumber k=1/\u2113 use the magnitude-squared coherence |P\u2081\u2082|\u00b2/(P\u2081\u2081P\u2082\u2082) of the two velocity-kick fields in initial comoving stream coordinates.",
+        "Define the half-coherence separation as the infimum of positive d at which this statistic is at most one half, with infinity assigned if there is no crossing. Take \u03a9\u03c4\u21920 at fixed \u03a9T in a local model with the outer scale large compared with \u2113."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how wave-induced gravitational fluctuations drive correlated motions in nearby stellar structures.",
+        "deletion_test": "Yes. The wave density, gravity and tracer trajectories determine the coherence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Derive the limiting separation-dependent coherence and show whether the first half-coherence crossing divided by \u2113 has a finite positive limit. If it does, determine the constant under these assumptions.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2011.13141",
+          "first_author": "Dalal",
+          "year": 2020,
+          "title": "Don't cross the streams: caustics from Fuzzy Dark Matter"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A predicted separation scale tied to the de Broglie wavelength would supply a differential gravitational signature of ultralight wave dark matter and a potential mass diagnostic. A washed-out scale would delimit when joint stellar motions can provide that evidence."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - collisionless warm dark matter and halo formation",
+      "generation_method": "Pattern continuation",
+      "question": "For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change in the shape of the primordial velocity distribution?",
+      "alternatives": [
+        "Can a freshly collapsed warm-dark-matter halo retain a structural signature of higher velocity moments when its initial phase-space ceiling and rms speed are identical?",
+        "Is the inner structure after this controlled collisionless collapse insensitive to the velocity-distribution shape once the usual initial phase-space proxies are fixed?"
+      ],
+      "motivation": "Warm relic simulations connect residual velocity and the fine-grained phase-space ceiling to halo cores. A ceiling bounds packing and need not determine how much mass occupies the highest phase-space densities. A controlled Vlasov comparison would test whether phase-space constraints based on a few initial scalars miss information about the primordial momentum distribution.",
+      "presuppositions": [
+        "Use isolated, Newtonian, spherically symmetric Vlasov\u2013Poisson collapse from a uniform spatial sphere of mass M and radius R. There is no baryonic potential or initial bulk flow.",
+        "Inside the sphere, take f\u03b5(v) proportional to e^(\u2212u)[1+\u03b5 u(u\u00b2\u22127u+35/4)], with u=|v|\u00b2/(2s\u00b2) and \u03b5\u22650 sufficiently small. The perturbation integrates to zero with both the three-dimensional velocity measure and its |v|\u00b2 weighting. It vanishes at u=0 and preserves the peak for sufficiently small \u03b5.",
+        "Choose s so that twice the initial kinetic energy divided by the absolute gravitational potential energy is 0.1. Let t_dyn=sqrt(R\u00b3/GM). Use the radius enclosing 1% of the initial mass, averaged from 15 to 20 t_dyn, as a defined measure of inner structure.",
+        "Convergence refers to the collisionless continuum solution. The comparison isolates the post-collapse effect and makes no assumption that the two distributions generate identical cosmological transfer functions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the survival or loss of primordial velocity-distribution information during collisionless collapse.",
+        "deletion_test": "Yes. The two prescribed initial phase-space densities and gravitational evolution define the physical profiles.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine the one-sided derivative at \u03b5=0 of the time-averaged inner radius in units of R, including whether it is zero. Control spatial and velocity resolution or obtain an analytic response bound.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1202.1282",
+          "first_author": "Maccio'",
+          "year": 2012,
+          "title": "Cores in warm dark matter haloes: a Catch 22 problem"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A nonzero response would show that halo structure can retain information about the primordial momentum distribution beyond common bulk and phase-space bounds. This would motivate tests of whether different warm relic production mechanisms can leave separable halo signatures."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - compact dark matter and gravitational microlensing",
+      "generation_method": "Empty cell",
+      "question": "For extended primordial-black-hole clusters in a thin Galactic lens screen, what angular and time-lag dependence remains in the connected microlensing event-pair rate after matching the single-event rate and duration distribution to an unclustered population?",
+      "alternatives": [
+        "Can two compact-lens populations with identical single-star microlensing statistics be distinguished by which neighboring stars are lensed at related times?",
+        "Does a cluster leave an angular and temporal correlation in microlensing above the repeat-event signal of an individual moving lens?"
+      ],
+      "motivation": "Primordial-black-hole clustering can alter microlensing counts and durations, but those single-event statistics do not retain which stellar sightlines are affected together. A moving extended cluster can give multiple lenses a shared position and bulk velocity. That gives a possible joint signature even when the one-event distribution is held fixed.",
+      "presuppositions": [
+        "Use equal-mass primordial black holes in a constant-distance thin screen, point stars at a common larger distance and low aggregate microlensing optical depth. Cluster centers form a homogeneous Poisson process in the screen.",
+        "Let each center have N\u22652 members sampled from an isotropic phase-space equilibrium Plummer model with fixed scale radius r_c and a common center transverse velocity drawn from an isotropic Gaussian law. Work where projected intra-cluster optical depth is also small enough for single-lens event counting.",
+        "An event is an individual Einstein-radius crossing with a defined time of closest approach. Take the distinct-star connected pair rate as a function of angular separation and lag.",
+        "The control has independently positioned lenses with the same surface density and the same marginal transverse-velocity distribution. Include or subtract the repeated-lensing contribution from a single object consistently in both ensembles."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about correlated gravitational-lensing events arising from the spatial and kinematic organization of compact dark objects.",
+        "deletion_test": "Yes. The source positions and motions of the compact masses fix their lensing event-pair statistics.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Calculate the leading excess connected pair rate and its scales relative to r_c divided by the lens distance and the cluster crossing time. Show where its dependence on angular separation and lag survives, or provide a bound showing that it vanishes in the stated limit.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2203.04209",
+          "first_author": "Gorton",
+          "year": 2022,
+          "title": "Effect of clustering on primordial black hole microlensing constraints"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A surviving excess would characterize a joint gravitational signature of a clustered compact-object contribution to dark matter that is absent from an unclustered control matched in one-event properties. A null bound would restrict the usefulness of event pairs for testing that contribution."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - particle dark matter and indirect detection",
+      "generation_method": "Limits",
+      "question": "For a fixed spherical Hernquist dark-matter halo, can constant velocity anisotropy make the normalized radial Doppler-width profiles of an s-wave and a p-wave two-photon annihilation line arbitrarily close?",
+      "alternatives": [
+        "Within the same equilibrium density profile, can changing orbital anisotropy hide the difference between velocity-independent and velocity-weighted annihilation in the radial shape of a photon line?",
+        "Does linewidth as a function of projected radius distinguish the two annihilation laws after allowing anisotropy and an overall width normalization to vary?"
+      ],
+      "motivation": "Velocity-dependent effective J-factors weight the relative speeds of annihilating pairs. The leading photon Doppler shift instead depends on the pair's center-of-mass velocity component. The radial linewidth samples both through the pair distribution and could in principle constrain the interaction law even with uncertain absolute flux.",
+      "presuppositions": [
+        "Use a self-consistent spherical Hernquist density and potential with scale radius a and no baryons. Use nonrotating constant-anisotropy distribution functions f(E,L)=L^(\u22122\u03b2)g\u03b2(E) reproducing that density, with \u03b2 in [\u22120.5,0.4] and admissible nonnegative f.",
+        "Weight independent velocity pairs at each location by 1 or by |v\u2081\u2212v\u2082|\u00b2 for s-wave or p-wave annihilation. Use the first-order nonrelativistic line shift from the pair center-of-mass velocity and integrate the emissivity along each sightline.",
+        "Let W(R) be the intrinsic standard deviation of fractional photon energy in the projected line at radius R. Normalize each profile by W(a), so the test is independent of overall line intensity and velocity scale.",
+        "Allow a different \u03b2 for each annihilation law and compare the profiles on R/a in [0.2,3]."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether two microscopic annihilation laws produce distinguishable intrinsic spectra in a gravitating dark halo.",
+        "deletion_test": "Yes. Particle velocities and the annihilation kernel fix the emitted line shape independently of an instrument.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Calculate or bound the infimum over the two admissible anisotropies of the supremum difference between normalized width profiles on the specified radial interval. Show it is positive or construct parameter choices that make it arbitrarily small.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1909.13197",
+          "first_author": "Boddy",
+          "year": 2019,
+          "title": "Effective J-factors for Milky Way dwarf spheroidal galaxies with velocity-dependent annihilation"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "If the profile families are separated, an intrinsic line detection could constrain the velocity dependence of the underlying dark-matter annihilation even when orbital anisotropy is uncertain within the chosen family. An overlap would demonstrate a concrete microphysical degeneracy."
+        }
+      ]
+    }
+  ]
+}
