@@ -126,6 +126,40 @@ b = subprocess.run([sys.executable, "-I", f"{R}/verify/board.py"], capture_outpu
 good = b.returncode == 0 and "Provisional" in b.stdout and "**Supported**: 2 of 2" in b.stdout
 print("ok   board builds and shows the frontier flag as supported" if good else "FAIL board")
 if not good: FAILS.append(("board", "", b.stderr))
+
+# The board's question counts (site_data.py): every candidate tried, from the ledger and from the crowd pipeline in
+# ask/, each counted once. The walk filed two rounds of five and judged one candidate Provisional; the copy has no
+# ledger. Then a ledger entry for that judged candidate (its headline reworded, its canonical question unchanged)
+# and one unrelated entry are added: the judged candidate must count once, from the ledger, and the chart must run
+# to the data date. (The round toward the open problem reused the same five question texts, so its first candidate
+# matches that entry too and stops counting from ask/: 2 ledger entries and 8 candidates.)
+import datetime
+def site_numbers():
+    out = subprocess.run([sys.executable, "-I", f"{R}/verify/site_data.py"], capture_output=True, text=True).stdout
+    d = json.loads(out[out.index("=") + 1:].strip().rstrip(";")) if "=" in out else {"ledger": {"totals": {}, "by_day": []}}
+    return d["ledger"]["totals"], d["ledger"]["by_day"]
+t1, days1 = site_numbers()
+os.makedirs(f"{R}/ledger/tools", exist_ok=True)
+shutil.copy(f"{SRC}/ledger/tools/make-index.py", f"{R}/ledger/tools/make-index.py")
+entry = lambda i, st, head, canon: (f"ID: UQ-20261101-0{i}\nDate: 2026-11-01\nStatus: {st}\nDomain(s): Mathematics\n"
+                                    f"Question (headline): {head}\nQuestion (canonical): {canon}\n")
+with open(f"{R}/ledger/unasked-ledger.md", "w") as f:
+    f.write("# Ledger\n\n" + entry(1, "Rejected", "An unrelated question about colourings that was rejected long ago?",
+                                     "An unrelated question about colourings that was rejected long ago?")
+            + "\n---\n\n" + entry(2, "Provisional", "A reworded headline for the first candidate, as a judge might write it?",
+                                   cands[0]["question"]) + "\n---\n")
+subprocess.run([sys.executable, "-I", f"{R}/ledger/tools/make-index.py"], capture_output=True, text=True)
+t2, days2 = site_numbers()
+shutil.rmtree(f"{R}/ledger")   # later steps run on the copy without a ledger, as before
+today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+good = (t1.get("tried") == 10 and t1.get("Provisional") == 1 and t1.get("checking") == 9 and t1.get("standing") == 10
+        and t2.get("tried") == 10 and t2.get("Provisional") == 1 and t2.get("Rejected") == 1 and t2.get("checking") == 8
+        and t2.get("standing") == 9 and days2 and days2[0]["date"] == "2026-11-01" and days2[-1]["date"] == today
+        and len(days2) == (datetime.date.fromisoformat(today) - datetime.date(2026, 11, 1)).days + 1
+        and sum(d["tried"] for d in days2) == 10 and sum(d["surviving"] for d in days2) == 9)
+print("ok   question counts: crowd candidates count as tried and standing until a verdict, a judged one counts once "
+      "when its ledger entry lands, and the chart runs to the data date" if good else f"FAIL question counts {t1} {t2}")
+if not good: FAILS.append(("question-counts", "", ""))
 # Typical cost: a median over contributors, each counted once. carol alone filed the three ask-verify records above,
 # so the seed figure still stands; made-up rows then check the median, the per-model figure and the wording.
 sys.path.insert(0, f"{R}/verify"); import costs as C

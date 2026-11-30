@@ -4,7 +4,7 @@
     python3 verify/site_data.py > site/data.js
 
 Like BOARD.md, everything here is computed from files in this repository: the queues, the accepted records,
-answer/results.json, the ledger index and MAINTAINERS. Nothing is an agent's own account of its work, and the page
+answer/results.json, the ledger and MAINTAINERS. Nothing is an agent's own account of its work, and the page
 shows nothing that this file does not carry.
 
 Optional keys this script passes through when a unit or a result has them, so other work can add them without a
@@ -19,6 +19,7 @@ change here:
 - answer/open-problems.json, if it exists: a list of {"field", "title", ...} shown per field
 """
 import datetime
+import importlib.util
 import json
 import os
 import re
@@ -51,7 +52,65 @@ def ledger_rows():
             m = re.match(r"^\| (UQ-(\d{4})(\d{2})(\d{2})-\d+) \| (\w+) \| (.*?) \| (.*) \|\s*$", line)
             if m:
                 rows.append({"id": m.group(1), "date": "-".join(m.group(2, 3, 4)), "status": m.group(5),
-                             "field": field_of(m.group(6))})
+                             "field": field_of(m.group(6)), "question": m.group(7)})
+    return rows
+
+
+def norm_question(q):
+    """A question's text for comparison: no version marker, case or spacing, and no closing punctuation."""
+    q = re.sub(r"^\[[^\]]*\]\s*", "", (q or "").replace("\\|", "|").strip())
+    q = re.sub(r"^\((?:V\d|R\d|Gate)[^)]*\)\s*", "", q)
+    return " ".join(q.lower().split()).rstrip(" ?.")
+
+
+def ledger_matcher(led):
+    """A test for "this question already has a ledger entry". The judge of a crowd question appends its entry to
+    ledger/unasked-ledger.md, so a judged candidate must then be counted from the ledger and not a second time from
+    ask/. An entry's canonical question is the candidate's question unchanged (LEDGER.md, Gate 0); its headline may be
+    reworded, so both are compared, and the index's cut text (200 characters) as a prefix when the full ledger is not
+    checked out."""
+    full, cut = set(), {norm_question(r.get("question")) for r in led}
+    src = os.path.join(U.ROOT, "ledger", "unasked-ledger.md")
+    tool = os.path.join(U.ROOT, "ledger", "tools", "make-index.py")
+    if os.path.exists(src) and os.path.exists(tool):
+        spec = importlib.util.spec_from_file_location("make_index", tool)
+        mi = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mi)
+        for _, body in re.findall(r"^ID:\s*(UQ-\S+)\n(.*?)(?=\n---\n|\Z)", open(src, encoding="utf-8").read(),
+                                  re.S | re.M):
+            full.update(norm_question(mi.field(body, k)) for k in ("Question (canonical)", "Question (headline)"))
+    full.discard("")
+    cut = {c for c in cut if len(c) >= 40}
+
+    def known(q):
+        q = norm_question(q)
+        return q in full or any(q.startswith(c) for c in cut)
+    return known
+
+
+def pipeline_rows(units, known, today):
+    """Every candidate proposed in the crowd asking pipeline (ask/, Q-GEN rounds of five) that has no ledger entry
+    yet, one row each, dated by the day its round was filed. Its status is its judge's verdict (Q-JDG) once there is
+    one, and "checking" until then: research, adversaries and source checks only recommend, the judge decides, so a
+    candidate is still standing until a verdict rejects it. A record with no usable date counts on the data date."""
+    rows = []
+    for uid in sorted(units):
+        if units[uid]["type"] != "ask-generate":
+            continue
+        s = U.subs(uid)
+        if not s:
+            continue
+        n = uid[len("Q-GEN-"):]
+        rec = next(iter(s.values()))      # the record that opened the research units (units.py, advance)
+        day = next((d for d in (str(rec.get(k, ""))[:10] for k in ("finished", "started"))
+                    if re.match(r"^\d{4}-\d{2}-\d{2}$", d)), today)
+        for k, c in enumerate(rec.get("candidates", []), 1):
+            if not isinstance(c, dict) or known(c.get("question", "")):
+                continue
+            jdg = f"Q-JDG-{n}-{k}"
+            verdict = next(iter(U.subs(jdg).values()), {}).get("status") if jdg in units else None
+            rows.append({"id": f"Q-RES-{n}-{k}", "date": day, "status": verdict or "checking",
+                         "field": field_of(c.get("domain"))})
     return rows
 
 
@@ -233,22 +292,36 @@ def main():
                 days[day] = days.get(day, 0) + 1
     board = sorted(people.values(), key=lambda p: (-p["conclusive"], -p["records"], p["handle"].lower()))
 
-    by_field = {f: {"field": f, "Validated": 0, "Provisional": 0, "Rejected": 0, "other": 0} for f in FIELDS}
+    # Every candidate question tried: the founding pipeline's ledger entries (ledger/INDEX.md, to 2026-10-30, and any
+    # entry a judge appends since) and the crowd pipeline's candidates that have no entry yet (ask/). A candidate is
+    # still standing until a verdict rejects it; "checking" counts those with no verdict yet.
+    now = datetime.datetime.now(datetime.timezone.utc)
+    tried_rows = led + pipeline_rows(units, ledger_matcher(led), now.date().isoformat())
+    by_field = {f: {"field": f, "Validated": 0, "Provisional": 0, "checking": 0, "Rejected": 0, "other": 0}
+                for f in FIELDS}
     timeline = {}
-    totals = {"tried": len(led), "Validated": 0, "Provisional": 0, "Rejected": 0}
-    for r in led:
-        key = r["status"] if r["status"] in ("Validated", "Provisional", "Rejected") else "other"
+    totals = {"tried": len(tried_rows), "Validated": 0, "Provisional": 0, "checking": 0, "Rejected": 0}
+    for r in tried_rows:
+        key = r["status"] if r["status"] in ("Validated", "Provisional", "checking", "Rejected") else "other"
         by_field[r["field"]][key] += 1
         if key != "other":
             totals[key] += 1
         d = timeline.setdefault(r["date"], {"date": r["date"], "tried": 0, "surviving": 0})
         d["tried"] += 1
-        d["surviving"] += key in ("Validated", "Provisional")
+        d["surviving"] += key in ("Validated", "Provisional", "checking")
+    totals["standing"] = totals["Validated"] + totals["Provisional"] + totals["checking"]
+    # One point per day up to the data date, so the chart runs to today and stays flat on days nothing changed.
+    if timeline:
+        day = datetime.date.fromisoformat(min(timeline))
+        last = max(datetime.date.fromisoformat(max(timeline)), now.date())
+        while day <= last:
+            timeline.setdefault(day.isoformat(), {"date": day.isoformat(), "tried": 0, "surviving": 0})
+            day += datetime.timedelta(days=1)
 
     problems_path = os.path.join(U.ROOT, "answer", "open-problems.json")
     res = results(units)
     data = {
-        "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "generated": now.strftime("%Y-%m-%d %H:%M UTC"),
         "units": {"total": len(units), "done": sum(t["done"] for t in by_type.values()),
                   "retired": sum(t["retired"] for t in by_type.values()),
                   "by_type": sorted(by_type.values(), key=lambda t: (t["area"], t["type"]))},
