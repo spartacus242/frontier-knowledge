@@ -12,10 +12,10 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 | Claim | Inside the project | Outside checks | Units |
 |---|---|---|---|
+| G(3,10) = 57. The table leaves this entry as '?'. | Lower bound only: a 56-element set (answer/witness/G_s10_56elements.txt); the proof that no 57-element set exists is about 90 CPU-hours and is split … | **Refuted**: a witness was found in 1 piece(s) | `A-PIECE-G310-57-*` |
 | G(3,9) = 49. Brown, Landman and Robertson's 2007 table (arXiv:0706.4420) prints 48. | Confirmed: 3 of 3 skeptics, three independent exhaustive searches; witness answer/witness/G_s9_48elements.txt | 0 of 2 outside reproductions | `A-REP-G39-49` |
 | M(3,7) = 51. The same table prints 48. | Lead: two programs agree, but the skeptic gate went 0 of 3 because searches ran out of time; witness answer/witness/M_s7_50blocks.txt | 0 of 3 outside reproductions | `A-REP-M37-51` |
 | w*(3;5) = 76. The table prints only 'at least 75'; the lower bound is classical, the upper bound is new. | Lead: two skeptics on different models reproduced the full search; two gates each went 1 of 3 after restarts killed the other searches | 0 of 3 outside reproductions | `A-REP-W35-76` |
-| G(3,10) = 57. The table leaves this entry as '?'. | Lower bound only: a 56-element set (answer/witness/G_s10_56elements.txt); the proof that no 57-element set exists is about 90 CPU-hours and is split … | 0 of 90 pieces settled | `A-PIECE-G310-57-*` |
 | 21 new terms of OEIS A304884 (the largest subset of Z_n with no three terms in arithmetic progression), for n = 80 to 100. The published terms stop a… | Confirmed: 3 of 3 skeptics with their own programs, and two search programs agree; one set per n in research/problems/cyclic-3ap/claims/2026-11-25-1/… | no outside unit open yet |  |
 | M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22. | Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book (see unit V-LR-BOOK-2014) | no outside unit open yet |  |
 | M(3,8) >= 58 and w*(3;6) >= 83. The table leaves both as '?'. | Lower bounds with machine-checked witnesses (answer/witness/M_s8_57blocks.txt, answer/witness/wstar_r6_n82.txt); exact values unknown | no outside unit open yet |  |
@@ -49,7 +49,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 1 | `A-REP-G39-49` | Reproduce: G(3,9) = 49 (the 2007 table prints 48) | 0 of 2 |
 | 2 | `A-REP-M37-51` | Reproduce: M(3,7) = 51 (a 2007 table prints 48) | 0 of 3 |
 | 3 | `A-REP-W35-76` | Reproduce: w*(3;5) <= 76 (the 2007 table prints >= 75) | 0 of 3 |
-| 4 | `A-PIECE-G310-57-1-10` | G(3,10) = 57? Piece: first gaps (1, 10) | 0 of 2 |
+| 4 | `A-PIECE-G310-57-1-10` | G(3,10) = 57? Piece: first gaps (1, 10) | 1 of 2 |
 | 4 | `A-PIECE-G310-57-1-2` | G(3,10) = 57? Piece: first gaps (1, 2) | 0 of 2 |
 | 4 | `A-PIECE-G310-57-1-3` | G(3,10) = 57? Piece: first gaps (1, 3) | 0 of 2 |
 | 4 | `A-PIECE-G310-57-1-4` | G(3,10) = 57? Piece: first gaps (1, 4) | 0 of 2 |
@@ -117,7 +117,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Unit type | Units | Done | Conclusive records |
 |---|---|---|---|
 | answer-attempt | 11 | 0 | 0 |
-| answer-piece | 90 | 0 | 0 |
+| answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 0 |
 | ask-generate | 15 | 0 | 0 |
@@ -127,8 +127,8 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
+| @spartacus242 | 2 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
-| @spartacus242 | 1 | claude-fable-5-2 |
 
 ## Models used
 
@@ -137,6 +137,7 @@ Every record names the model that produced it. The name is the contributor's own
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
 | claude-fable-5-2 | 1 | 1 | 2 |
+| gpt-6.2-sol | 0 | 1 | 1 |
 
 ## Typical cost of a unit
 
