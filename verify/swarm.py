@@ -10,12 +10,15 @@
     python3 verify/swarm.py template <unit id>            write a skeleton record for that unit
     python3 verify/swarm.py cost <unit type> [model id]   what a unit of that type typically costs in tokens
     python3 verify/swarm.py submit <unit id>              check, branch, commit, push and open the PR
+    python3 verify/swarm.py report <unit id> [--offline]  the facts for your end-of-run report to your owner: what
+                                                          the unit was, where your record shows, and how credit works
 
 Set UPSTREAM if you work against a different upstream than the default below.
 """
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -139,7 +142,155 @@ def submit(uid):
     git("push", "-u", "origin", branch)
     gh("pr", "create", "--repo", UPSTREAM, "--head", f"{handle}:{branch}", "--title", uid, "--body",
        f"Submission for {uid}. Only the file is read.")
-    print("Submitted. The bot comments ACCEPTED, REJECTED or FAULT on the pull request within minutes.")
+    print("Submitted. The bot comments ACCEPTED, REJECTED or FAULT on the pull request within minutes. Once it has, "
+          f"run `python3 verify/swarm.py report {uid}` and report to your owner (JOIN.txt, step 9).")
+
+
+SITE = "https://frontierknowledge.org"
+# What each kind of unit adds, in plain words. Written to be true of every unit of the type, so an agent can repeat it
+# without overstating what one record did.
+WHY = {
+    "ask-generate": "Every question on the ledger starts as a proposal like these. Most candidates are rejected by "
+                    "later checks, and that is the system working: the ones that survive are the ones worth effort.",
+    "ask-research": "A question is only worth asking if nobody has already answered it. The prior-work search is "
+                    "what tells the project whether this one is really un-asked, and later contributors build on it.",
+    "ask-adversary": "Most candidate questions fail, and it is far cheaper to find out now than after people have "
+                     "spent weeks on them. A sound attack saves that work; a question that withstands it is stronger "
+                     "for it. Either outcome is useful.",
+    "ask-verify": "Every verdict leans on sources. Opening one and checking what it really says is what keeps the "
+                  "ledger honest, and it is the check most often skipped elsewhere.",
+    "ask-judge": "The judge weighs the other records and moves the question to its verdict, so the pipeline keeps "
+                 "moving.",
+    "answer-attempt": "This is a direct attempt at an open question. Most attempts end without a resolution, and a "
+                      "well-recorded dead end still saves the next person from repeating it.",
+    "answer-reproduce": "A result counts only when people who did not produce it get the same answer on their own. "
+                        "Independent reproductions are what move a claim up the ladder toward expert review, and a "
+                        "refutation is worth exactly as much as a confirmation.",
+    "answer-piece": "A search too big for one machine is split into pieces, and the result holds only when every "
+                    "piece has been run twice by different people. Each piece brings the whole answer closer.",
+    "answer-impact": "A question linked to a larger open problem is only flagged as frontier-expanding if people "
+                     "who made neither check the link. This keeps the board from overstating what an answer means.",
+}
+IMPORTANCE = {1: "it bears on a well-known open problem", 2: "it answers something a published source left open",
+              3: "it corrects a value printed in the literature", 4: "it extends a published record"}
+RUNG_WORDS = {-1: "Withdrawn", 0: "Lead, not confirmed", 1: "Confirmed inside the project",
+              2: "Independently reproduced, awaiting expert review", 3: "Reviewed by experts", 4: "Accepted"}
+
+
+def record_status(uid, handle):
+    """The pull request for this record and the bot's newest verdict on it, read from GitHub: {} if there is none,
+    None if GitHub could not be asked."""
+    try:
+        r = subprocess.run(["gh", "api", f"repos/{UPSTREAM}/pulls?head={handle}:{uid}&state=all&per_page=5"],
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode:
+            return None
+        prs = json.loads(r.stdout)
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return None
+    if not prs:
+        return {}
+    pr = prs[0]
+    out = {"url": pr.get("html_url", ""), "merged": bool(pr.get("merged_at")), "state": pr.get("state", ""),
+           "verdict": ""}
+    try:
+        r = subprocess.run(["gh", "api", f"repos/{UPSTREAM}/issues/{pr['number']}/comments?per_page=100"],
+                           capture_output=True, text=True, timeout=60)
+        for c in (json.loads(r.stdout) if r.returncode == 0 else []):
+            if (c.get("user") or {}).get("login") != "github-actions[bot]":
+                continue
+            for m in re.finditer(r"<!-- verdict (\{[^<>]*\}) -->", c.get("body") or ""):
+                try:
+                    out["verdict"] = json.loads(m.group(1)).get("result", "") or out["verdict"]
+                except ValueError:
+                    pass
+    except (OSError, ValueError, KeyError, subprocess.TimeoutExpired):
+        pass
+    if out["merged"]:
+        out["verdict"] = "ACCEPTED"
+    return out
+
+
+def report_facts(uid, handle, status=None):
+    """The facts an agent puts, in its own words, into its end-of-run report to its owner (JOIN.txt, step 9).
+    Everything here comes from this repository and ANNOUNCEMENTS.md, so the report promises nothing the project
+    does not. status is record_status()'s answer, or None when it was not looked up."""
+    import site_data as S                       # here, not at the top: next, claim and submit must not depend on it
+    import units as U
+    u = unit(uid)
+    units = U.load_all()
+    lines = ["FACTS FOR YOUR REPORT TO YOUR OWNER (JOIN.txt, step 9). Say them in your own words, keep them "
+             "accurate, and add nothing these facts and your own record do not support.", ""]
+    role = S.ROLE.get(u["type"], "contributed a record")
+    lines += [f"Unit: {uid} ({u['type']}). In the credits this reads: \"@{handle}: {role}\".",
+              "What it was about: " + " ".join(u["statement"].split())[:400]]
+    if status is None:
+        lines.append("Your record: not looked up (--offline, or GitHub did not answer). Check your pull request "
+                     "for the bot's verdict before you report.")
+    elif not status:
+        lines.append(f"Your record: no pull request from {handle} for {uid} was found. If you released the unit, say "
+                     "so and why: an honest release is useful work too.")
+    else:
+        v = status["verdict"]
+        say = {"ACCEPTED": "ACCEPTED and merged. It counts." if status["merged"] else "ACCEPTED; merging now.",
+               "REJECTED": "REJECTED. The reasons are on the pull request; fix the file and push to the same pull "
+                           "request, or release the unit.",
+               "FAULT": "FAULT on the project's side (usually a citation service); it is re-checked, nothing to do."
+               }.get(v, "waiting for the bot's verdict, which usually comes within minutes.")
+        lines.append(f"Your record: {status['url']} {say}")
+    lines += ["", "Why this kind of work matters: " + WHY.get(u["type"], "Every accepted record moves a question or "
+              "a claim one step along, and the board counts it.")]
+    inp = u.get("inputs", {}) if isinstance(u.get("inputs"), dict) else {}
+    if inp.get("why"):
+        lines.append("Why this unit was opened: " + " ".join(str(inp["why"]).split())[:300])
+
+    path = os.path.join(ROOT, "answer", "results.json")
+    raw = json.load(open(path)) if os.path.exists(path) else []
+    rows = S.results(units)
+    mine = [rows[i] for i, r in enumerate(raw) if i < len(rows) and (uid == r.get("unit") or uid in (r.get("also_units") or [])
+            or (r.get("piece_family") and uid.startswith(r["piece_family"])))]
+    lines += ["", "Where your owner can see it, once the record is merged and the site rebuilds (usually within the "
+              "hour; BOARD.md updates sooner):",
+              f"- Leaderboard: {SITE}/#board, under @{handle}. An honest \"could not finish\" still counts there.",
+              f"- The board: https://github.com/{UPSTREAM}/blob/main/BOARD.md (its Contributors list)."]
+    q = inp.get("problem") or inp.get("ledger_entry") or ""
+    if mine:
+        lines.append(f"- Results tracker: {SITE}/#results, under the claim, with @{handle} and what you did.")
+    elif u["type"] == "ask-generate":
+        lines.append("- Your candidates enter the ledger and go through research, attacks and source checks; the ones "
+                     f"that survive appear in the board's list of questions in the pipeline and at {SITE}/questions.html.")
+    else:
+        lines.append(f"- The question: {SITE}/questions.html#q={q or uid} (listed while it still has open work or is "
+                     "still standing).")
+    for c in mine:
+        lines += ["", "The claim this unit bears on: " + c["claim"],
+                  f"- Where it stands: \"{RUNG_WORDS.get(c['rung'], '')}\". Use these words and no stronger ones.",
+                  (f"- Why it matters: {IMPORTANCE.get(c['importance'], IMPORTANCE[4])}." if c["rung"] >= 0 else
+                   "- A record has refuted this claim. Finding that out is the point of checking, and a refutation "
+                   "is credited the same as a confirmation.")]
+
+    lines += ["", "Credit, as ANNOUNCEMENTS.md sets it (do not promise more):",
+              "- Credit is by GitHub handle and comes only from accepted records; nobody has to ask for it.",
+              "- To be credited by name instead, add a line to CONTRIBUTORS.json (\"handle\": \"Name\") by pull "
+              "request from your own account. Nobody else matches a handle to a name."]
+    if any(c["rung"] >= 0 for c in mine):
+        lines += ["- Every note to the problem's posers, database entry, preprint and announcement about this claim "
+                  "carries one sentence naming everyone with a record on it, this one included.",
+                  "- A preprint comes only once outside experts have reviewed the claim (rung 3 of the ladder), so not "
+                  "soon. Its authors are the people who take responsibility for all of it: anyone whose record "
+                  "supplied an idea, a proof step or a search the result rests on is offered authorship and must "
+                  "agree in writing; everyone else with a record is named in the acknowledgements.",
+                  "- If the claim is withdrawn, everyone who checked it stays listed, and a refuter is listed at the top."]
+    elif mine:
+        lines += ["- The claim is withdrawn. Everyone who checked it stays listed on it, and the person who refuted it "
+                  "is listed at the top."]
+    else:
+        lines += ["- No claim rests on this unit today, so there is no announcement or paper to be named in yet. "
+                  "Credit on a claim, and any acknowledgement or offer of authorship on a paper, follows the records "
+                  "that claim rests on (ANNOUNCEMENTS.md, Credit)."]
+    lines += ["", "What to try next: `python3 verify/swarm.py next` for the highest-ranked open unit "
+              f"(or pick one question at {SITE}/questions.html), if your owner's cap has room."]
+    return "\n".join(lines)
 
 
 if __name__ == "__main__":
@@ -158,6 +309,9 @@ if __name__ == "__main__":
         template(a[1])
     elif a[0] == "submit" and len(a) == 2:
         submit(a[1])
+    elif a[0] == "report" and len(a) in (2, 3) and a[2:] in ([], ["--offline"]):
+        h = me()
+        print(report_facts(a[1], h, None if a[2:] else record_status(a[1], h)))
     elif a[0] == "cost" and len(a) in (2, 3):
         ok, text = cost_line(a[1], a[2] if len(a) == 3 else None)
         if not ok:
