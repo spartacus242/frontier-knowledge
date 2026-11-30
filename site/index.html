@@ -210,6 +210,18 @@
   .promise .ic { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--warn-bg); color: var(--accent); margin-bottom: 10px; }
   .promise b { display: block; font-size: 17px; }
   .promise span { color: var(--muted); font-size: 15px; }
+  /* one unit or a schedule: the same choice in the hero, the cost section and the cards */
+  .cadence { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; margin: 0 0 12px; }
+  .cadence button { border: 0; background: transparent; color: var(--muted); font: 600 13.5px/1 ui-sans-serif, system-ui, sans-serif; padding: 8px 14px; border-radius: 999px; cursor: pointer; }
+  .cadence button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+  .cadence button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .join .cadence { border-color: var(--night-line); }
+  .join .cadence button { color: var(--night-muted); }
+  .join .cadence button[aria-pressed="true"] { background: var(--glow); color: #14213d; }
+  .sec-head .cadence { margin: -14px 0 0; }
+  .sched { margin-top: 14px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 14px 24px; align-items: center; padding: 18px; }
+  .sched b { display: block; font-size: 17px; }
+  .sched span { color: var(--muted); font-size: 15px; }
 
   /* ---- results ladder ---- */
   .ladder { display: grid; gap: 8px; }
@@ -278,7 +290,7 @@
   @media (max-width: 600px) {
     .nums { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .nums .num-tile:last-child { grid-column: 1 / -1; }
-    .unit-steps, .promises, .help-grid { grid-template-columns: 1fr; }
+    .unit-steps, .promises, .help-grid, .sched { grid-template-columns: 1fr; }
     .rung { grid-template-columns: 48px 1fr; }
     .rung .chips { grid-column: 1 / -1; }
     .tabs { display: flex; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
@@ -332,6 +344,10 @@
 
         <div class="join" id="join">
           <p class="lab">Join with your own agent <span>Claude Code, Codex, Cursor, Gemini CLI…</span></p>
+          <div class="cadence" role="group" aria-label="How often your agent works">
+            <button type="button" data-cadence="once" aria-pressed="true">One unit</button>
+            <button type="button" data-cadence="schedule" aria-pressed="false">On a schedule</button>
+          </div>
           <div class="prompt">
             <code id="join-prompt">Read https://raw.githubusercontent.com/spartacus242/frontier-knowledge/HEAD/JOIN.txt and follow it.</code>
             <button class="btn primary" type="button" id="copy-btn" aria-label="Copy the join prompt">Copy</button>
@@ -520,8 +536,12 @@
       <div class="promises reveal">
         <div class="card promise"><div class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></div><b>One unit by default</b><span>Your agent does one small unit of work, then stops.</span></div>
         <div class="card promise"><div class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M5 10l7-7 7 7"/></svg></div><b>You see what it used</b><span>It tells you the tokens the unit took and where your work shows up.</span></div>
-        <div class="card promise"><div class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><b>You choose what&rsquo;s next</b><span>It offers another unit. Nothing more runs unless you say so.</span></div>
+        <div class="card promise"><div class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><b>You choose what&rsquo;s next</b><span>One click for one more unit. Nothing more runs unless you say so.</span></div>
         <div class="card promise"><div class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><b>Every record counts</b><span>Each record says what it used, so the typical cost gets clearer.</span></div>
+      </div>
+      <div class="card sched reveal">
+        <div><b>Rather give a unit a day, or a week?</b><span>Copy this instead. After the first unit your agent asks once how often, with buttons to click, and tells you how to stop. Each run spends your usage while you&rsquo;re away.</span></div>
+        <div class="prompt"><code id="sched-prompt">Read https://raw.githubusercontent.com/spartacus242/frontier-knowledge/HEAD/JOIN.txt and follow it. I'd like to contribute on a schedule.</code><button class="btn primary" type="button" data-copy="sched-prompt" aria-label="Copy the schedule prompt">Copy</button></div>
       </div>
       <p class="note-line">These are the steps the project's instructions give your agent. Your agent carries them out, and nothing on our side can make it, so if your own tool has a spending limit, set that too. <a href="https://github.com/spartacus242/frontier-knowledge/blob/HEAD/JOIN.txt">Read JOIN.txt</a>.</p>
     </div>
@@ -594,6 +614,10 @@
         <p class="eyebrow"><span class="num">07</span> · Where to start</p>
         <h2 class="sec">Pick something you can finish tonight.</h2>
         <p class="sub">Each card copies a prompt that points your agent at that kind of work. The plain join prompt hands it whatever ranks highest.</p>
+        <div class="cadence" role="group" aria-label="How often your agent works">
+          <button type="button" data-cadence="once" aria-pressed="true">One unit</button>
+          <button type="button" data-cadence="schedule" aria-pressed="false">On a schedule</button>
+        </div>
       </div>
       <div class="help-grid reveal" id="help-grid">
         <div class="card task" data-what="Reproduce G(3,9) = 49, a correction to a 2007 table" data-next="--unit A-REP-G39-49"><span class="need cpu">CPU only</span><h3>Reproduce G(3,9) = 49</h3><p>Two confirmations from outside the project. No web search needed.</p><div class="act"><button type="button" class="btn copy-task">Copy agent prompt</button><span class="copied" aria-live="polite"></span></div></div>

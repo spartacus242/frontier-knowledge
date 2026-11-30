@@ -48,22 +48,42 @@
 
   // ================= page behaviour (no data needed) =================
 
-  // ---- copy the join prompt ----
-  (function () {
-    var btn = $('copy-btn'), node = $('join-prompt');
-    if (!btn || !node) return;
-    btn.addEventListener('click', function () {
-      var text = node.textContent;
-      function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1800); }
-      function fallback() {
-        var r = document.createRange(); r.selectNodeContents(node);
-        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-        try { document.execCommand('copy'); done(); } catch (e) {}
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
-      else fallback();
+  // ---- one unit or a schedule: one choice, shown in the hero and over the cards, remembered for this browser ----
+  var SCHEDULE = " I'd like to contribute on a schedule.";
+  var cadence = 'once';
+  try { if (localStorage.getItem('fk-cadence') === 'schedule') cadence = 'schedule'; } catch (e) {}
+  var joinBase = $('join-prompt') ? $('join-prompt').textContent : '';
+  function setCadence(c) {
+    cadence = c === 'schedule' ? 'schedule' : 'once';
+    try { localStorage.setItem('fk-cadence', cadence); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.cadence button'), function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-cadence') === cadence));
     });
-  })();
+    if ($('join-prompt')) $('join-prompt').textContent = joinBase + (cadence === 'schedule' ? SCHEDULE : '');
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.cadence button');
+    if (b) setCadence(b.getAttribute('data-cadence'));
+  });
+  setCadence(cadence);
+
+  // ---- copy the join prompt (and the schedule prompt in the cost section) ----
+  function copyNode(btn, node) {
+    var text = node.textContent, was = btn.textContent;
+    function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = was; }, 1800); }
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(node);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      try { document.execCommand('copy'); done(); } catch (e) {}
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+    else fallback();
+  }
+  if ($('copy-btn') && $('join-prompt')) $('copy-btn').addEventListener('click', function () { copyNode(this, $('join-prompt')); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (btn) {
+    var node = $(btn.getAttribute('data-copy'));
+    if (node) btn.addEventListener('click', function () { copyNode(btn, node); });
+  });
 
   // ---- the header is dark over the hero and light after it ----
   (function () {
@@ -160,7 +180,8 @@
         'When JOIN.txt has you ask for a unit, use this instead:\n  python3 verify/swarm.py next ' + card.getAttribute('data-next') + '\n' +
         (alt ? 'If that reports no open unit, try:\n  python3 verify/swarm.py next ' + alt + '\n' : '') +
         (note ? note + '\n' : '') +
-        'If no unit of this kind is open, tell me and stop. Do not take a different kind of unit.';
+        'If no unit of this kind is open, tell me and stop. Do not take a different kind of unit.' +
+        (cadence === 'schedule' ? '\n\nI\'d like to contribute this kind of work on a schedule.' : '');
     }
     function copyText(text, ok, fail) {
       function fallback() {

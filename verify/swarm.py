@@ -13,7 +13,8 @@
     python3 verify/swarm.py cost <unit type> [model id]   what a unit of that type typically costs in tokens
     python3 verify/swarm.py submit <unit id>              check, branch, commit, push and open the PR
     python3 verify/swarm.py report <unit id> [--offline]  the facts for your end-of-run report to your owner: what
-                                                          the unit was, where your record shows, and how credit works
+                                                          the unit was, where your record shows, how credit works,
+                                                          and how many accepted records they have so far
 
 Set UPSTREAM if you work against a different upstream than the default below.
 """
@@ -242,10 +243,37 @@ def record_status(uid, handle):
     return out
 
 
-def report_facts(uid, handle, status=None):
+SUB_PATH = re.compile(r"^(?:ask|answer)/submissions/[^/]+/([^/]+)\.json$")
+
+
+def count_records(paths, handle):
+    """How many of these repository paths are a record by this handle: <area>/submissions/<unit id>/<handle>.json,
+    the files the leaderboard counts (site_data.py, board.py). GitHub handles ignore case, so this does too."""
+    h = handle.lower()
+    return sum(1 for p in paths if (m := SUB_PATH.match(p)) and m.group(1).lower() == h)
+
+
+def contributions(handle):
+    """The handle's accepted records on the upstream main branch, read from GitHub: the same count as the
+    leaderboard. None if GitHub could not be asked. Nothing new is tracked; the records already carry the handle."""
+    try:
+        r = subprocess.run(["gh", "api", f"repos/{UPSTREAM}/git/trees/main?recursive=1"],
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode:
+            return None
+        tree = json.loads(r.stdout)
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return None
+    if tree.get("truncated"):
+        return None
+    return count_records([t.get("path", "") for t in tree.get("tree", []) if t.get("type") == "blob"], handle)
+
+
+def report_facts(uid, handle, status=None, count=None):
     """The facts an agent puts, in its own words, into its end-of-run report to its owner (JOIN.txt, step 9).
     Everything here comes from this repository and ANNOUNCEMENTS.md, so the report promises nothing the project
-    does not. status is record_status()'s answer, or None when it was not looked up."""
+    does not. status is record_status()'s answer, or None when it was not looked up. count is contributions()'s
+    answer, or None when it was not looked up."""
     import site_data as S                       # here, not at the top: next, claim and submit must not depend on it
     import units as U
     u = unit(uid)
@@ -319,8 +347,19 @@ def report_facts(uid, handle, status=None):
         lines += ["- No claim rests on this unit today, so there is no announcement or paper to be named in yet. "
                   "Credit on a claim, and any acknowledgement or offer of authorship on a paper, follows the records "
                   "that claim rests on (ANNOUNCEMENTS.md, Credit)."]
+    lines += [""]
+    if count is None:
+        lines.append("Their contributions so far: not counted (--offline, or GitHub did not answer). Leave the number "
+                     "out and thank them anyway.")
+    else:
+        pending = bool(status) and status.get("verdict") != "REJECTED" and not status.get("merged")
+        lines.append(f"Their contributions so far: {count} accepted record{'' if count == 1 else 's'} under @{handle} "
+                     "on the main branch, the same count the leaderboard shows"
+                     + (" (this record is not merged yet, so it is not in that number)." if pending else ".")
+                     + " Thank them, and give them the number.")
     lines += ["", "What to try next: `python3 verify/swarm.py next` for the highest-ranked open unit "
-              f"(or pick one question at {SITE}/questions.html), and offer your owner another unit."]
+              f"(or pick one question at {SITE}/questions.html). End your report with the one-more-unit choice "
+              "(JOIN.txt, step 9)."]
     return "\n".join(lines)
 
 
@@ -344,7 +383,7 @@ if __name__ == "__main__":
         submit(a[1])
     elif a[0] == "report" and len(a) in (2, 3) and a[2:] in ([], ["--offline"]):
         h = me()
-        print(report_facts(a[1], h, None if a[2:] else record_status(a[1], h)))
+        print(report_facts(a[1], h, *((None, None) if a[2:] else (record_status(a[1], h), contributions(h)))))
     elif a[0] == "cost" and len(a) in (2, 3):
         ok, text = cost_line(a[1], a[2] if len(a) == 3 else None)
         if not ok:
