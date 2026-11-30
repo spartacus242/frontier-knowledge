@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha",
+  "statement": "For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one size-2C LRU cache as C tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - caching and stochastic performance",
+      "generation_method": "Presupposition inversion",
+      "question": "For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one size-2C LRU cache as C tends to infinity?",
+      "alternatives": [
+        "With the same number of object slots, what leading miss-rate constant distinguishes a two-level LRU tandem from a single LRU under Zipf demand?",
+        "Does LRU miss filtering cause a persistent multiplicative origin-traffic penalty or benefit relative to a pooled LRU of twice the size?"
+      ],
+      "motivation": "Known single-cache asymptotics and analyses of the LRU miss stream make pooled cache capacity a natural baseline. In a tandem the lower cache is driven by an endogenous filtered stream and duplicates consume some of the total capacity. An exact comparison would distinguish the loss of effective capacity from the temporal information carried by misses when deciding whether to pool the same storage.",
+      "presuppositions": [
+        "Requests are i.i.d. on positive integers with probability i^(-α)/ζ(α). All objects have equal size.",
+        "The first cache is accessed on every request and the second only on a first-cache miss. Returned content is inserted or refreshed at every cache visited, using exact LRU. Upstream hits leave the second cache unchanged.",
+        "An origin miss is a request that misses both levels. Stationarity is the two-sided request-stream construction after warmup. There is no prefetching, invalidation or TTL."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about origin-traffic behavior of two precisely defined cache architectures under a common stochastic workload.",
+        "deletion_test": "Yes. The cache update rules and request law determine the stationary miss probabilities without any measurement convention.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the leading ratio as a function of α, including its relation to one, or show that the ratio fails to converge for some specified α.",
+      "seed_sources": [
+        {
+          "id": "url:https://www.researchgate.net/publication/220654323_Characterizing_the_miss_sequence_of_the_LRU_cache",
+          "first_author": "Jelenkovic",
+          "year": 2008,
+          "title": "Characterizing the miss sequence of the LRU cache"
+        }
+      ]
+    },
+    "area": "Computer science - caching and stochastic performance"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1"
+  ],
+  "statement_sha256": "8526ff7c738d07ca3638e5c70f396bf7bcaef39609c565defc7d9de8df294c0e"
+}

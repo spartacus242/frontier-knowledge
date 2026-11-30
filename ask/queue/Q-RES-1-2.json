@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav",
+  "statement": "In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - stochastic processes and self-organized criticality",
+      "generation_method": "Pattern continuation",
+      "question": "In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity?",
+      "alternatives": [
+        "Does a macroscopic terminal sandpile wave retain a uniformly positive chance of having a penultimate wave on at least the same radial scale?",
+        "Does requiring the last two waves to reach the same radius change the order of the terminal-wave radial tail?"
+      ],
+      "motivation": "Bhupatiraju, Hanson and Járai construct the joint infinite-volume law of any fixed number of final waves and give tail bounds. Work on successive-wave sizes addresses neighboring-wave dependence. The simultaneous radial event for the terminal pair probes whether the final-wave tail describes an isolated excursion or retains a comparable tail when one more large wave is required. The distinction matters to arguments that infer avalanche geometry from one wave.",
+      "presuppositions": [
+        "Sample the uniform recurrent state in square boxes with wired sink and add one grain at the origin.",
+        "Use the last two waves in stabilization, with radius measured by maximum l-infinity distance of a toppled vertex from the origin. Give a missing wave radius zero.",
+        "Take the box limit before the large-radius limit and condition only where the terminal-wave tail is positive."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the dependence between the two terminal waves of a random avalanche.",
+        "deletion_test": "Yes. The stationary measure, toppling rule and wave decomposition define these radii.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a uniform positive lower bound on the joint tail divided by the final-wave tail for all sufficiently large radii, or find an unbounded sequence of radii along which that ratio goes to zero.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1602.06475",
+          "first_author": "Bhupatiraju",
+          "year": 2016,
+          "title": "Inequalities for critical exponents in d-dimensional sandpiles"
+        }
+      ]
+    },
+    "area": "Mathematics - stochastic processes and self-organized criticality"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1"
+  ],
+  "statement_sha256": "d1154c6758cf90ee3f2209a73eefa90378e442f1372d8ff382247f7294008104"
+}

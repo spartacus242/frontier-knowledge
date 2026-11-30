@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl",
+  "statement": "For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limit?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - additive combinatorics and reconfiguration",
+      "generation_method": "Limits",
+      "question": "For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limit?",
+      "alternatives": [
+        "How dense can the sparsest point remain while one maximum modular sum-free set is transformed into its double?",
+        "At what asymptotic cardinality floor do the middle-third sum-free set and its doubled image become connected by single-residue moves?"
+      ],
+      "motivation": "Deshouillers and Lev's containment theorem shows that sets near maximum size have rigid dilation structure. It does not directly give the density at which two distinct extremizers become connected by local moves. A sharp transition would extend static stability into a constraint on the geometry of the state space and distinguish the largest sets that can connect different dilation classes.",
+      "presuppositions": [
+        "Use subsets of the additive group of prime order and forbid all x+y=z, including x=y.",
+        "Dilation is modulo p. A move adds or deletes one residue and every intermediate set must remain sum-free.",
+        "The maximum is over finite paths, which always exist through the empty set. The endpoints are included in the minimum."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the connectivity of dense sum-free subsets of prime-order cyclic groups under local changes.",
+        "deletion_test": "Yes. Every finite state graph and its maximal bottleneck value are determined by modular addition alone.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove asymptotically matching lower and upper bounds on the path floor divided by p, with paths witnessing lower bounds and disconnection witnessing upper bounds, or prove distinct subsequential limits.",
+      "seed_sources": [
+        {
+          "id": "arxiv:0705.4536",
+          "first_author": "Deshouillers",
+          "year": 2007,
+          "title": "Refined bound for sum-free sets in groups of prime order"
+        }
+      ]
+    },
+    "area": "Mathematics - additive combinatorics and reconfiguration"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1"
+  ],
+  "statement_sha256": "70184f94868cc7f0d9dda92067af776ecd6cb68429a6ba7f399e669a9f901306"
+}

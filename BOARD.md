@@ -22,13 +22,19 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 ## New questions in the pipeline
 
-No swarm question has been proposed yet. `Q-GEN-1` is open.
+| Question | Area | Stage | Survival | Sources supporting | Contributors |
+|---|---|---|---|---|---|
+| Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely? | Mathematics - probability and percolation | waiting for research |  | 0/0 |  |
+| In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity? | Mathematics - stochastic processes and self-organized criticality | waiting for research |  | 0/0 |  |
+| For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limi… | Mathematics - additive combinatorics and reconfiguration | waiting for research |  | 0/0 |  |
+| For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one s… | Computer science - caching and stochastic performance | waiting for research |  | 0/0 |  |
+| In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middl… | Mathematics - random sorting networks | waiting for research |  | 0/0 |  |
 
 ## Where help is needed first
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
 
-**Ask** (19 open)
+**Ask** (24 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -36,11 +42,11 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
-| 40 | `Q-GEN-1` | Ask: five un-asked questions, in mathematics, physics, computer science, biology or medicine | 0 of 1 |
-| 45 | `Q-GEN-BIO-DIVERSITY-1` | Ask toward an open problem: Species diversity | 0 of 1 |
-| 45 | `Q-GEN-BIO-ORIGIN-1` | Ask toward an open problem: The origin of life | 0 of 1 |
-| 45 | `Q-GEN-BIO-REGEN-1` | Ask toward an open problem: Organ regeneration | 0 of 1 |
-| | | and 11 more | |
+| 30 | `Q-RES-1-1` | Research: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 1 |
+| 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
+| 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
+| 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
+| | | and 16 more | |
 
 **Answer** (104 open)
 
@@ -120,14 +126,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 15 | 0 | 0 |
+| ask-generate | 16 | 1 | 1 |
+| ask-research | 5 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 4 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 5 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -136,7 +143,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 2 | 1 | 1 |
+| gpt-6.2-sol | 3 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit

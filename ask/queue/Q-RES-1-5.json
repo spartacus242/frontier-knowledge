@@ -1,0 +1,49 @@
+{
+  "id": "Q-RES-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a uniformly random n-wire sorting network, do the local swap point processes ",
+  "statement": "In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middle-bond local limit?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random sorting networks",
+      "generation_method": "Empty cell",
+      "question": "In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middle-bond local limit?",
+      "alternatives": [
+        "Does the same bulk neighborhood forget its microscopic swap pattern when observed at two macroscopically separated interior times?",
+        "Do bounded local swap-pattern observables at quarter-time and three-quarter-time asymptotically factor in expectation?"
+      ],
+      "motivation": "The bulk sorting-network limit is mixing under spatial shifts and has stationary time increments. Those facts determine neither decorrelation across widely separated times at one bond nor the joint limit along the finite network's global progression. A proof or counterexample would establish whether local autonomy can coexist with the long-range constraint that all particle trajectories end in reversed order.",
+      "presuppositions": [
+        "Sample uniformly from reduced adjacent-transposition words for the reverse permutation on n wires.",
+        "Set N=n(n−1)/2 and middle bond k=floor(n/2). At each center floor(N/4) and floor(3N/4), keep a fixed finite number of neighboring bonds and a time window of ±Tn swaps for fixed T. Translate the center to zero and divide relative times by n.",
+        "Compare unlabeled swap point processes, without using original particle labels. Test all fixed window radii and lengths."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether local swap configurations retain dependence across macroscopic time separation in a random reduced word.",
+        "deletion_test": "Yes. The uniform distribution on reduced words fixes all joint swap-pattern probabilities.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove product joint convergence in every fixed window, or exhibit two bounded continuity-set observables on fixed windows with asymptotic covariance bounded away from zero along a subsequence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1702.08368",
+          "first_author": "Angel",
+          "year": 2017,
+          "title": "The Local Limit of Random Sorting Networks"
+        },
+        {
+          "id": "arxiv:1702.07895",
+          "first_author": "Gorin",
+          "year": 2017,
+          "title": "Random sorting networks: local statistics via random matrix laws"
+        }
+      ]
+    },
+    "area": "Mathematics - random sorting networks"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1"
+  ],
+  "statement_sha256": "3ddd65f3f628568dcf99b1676a70550fdf69742a633940ee70aa01f9dfe82dfe"
+}

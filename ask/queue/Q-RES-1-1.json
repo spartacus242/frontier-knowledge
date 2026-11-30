@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does the subgraph of the square lattice consisting of edges present in exactly o",
+  "statement": "Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - probability and percolation",
+      "generation_method": "Symmetry and its breaking",
+      "question": "Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely?",
+      "alternatives": [
+        "Can an infinite nearest-neighbor path run along edges on which two independent square-lattice uniform spanning trees disagree?",
+        "Is the probability that the disagreement cluster of the origin is unbounded positive?"
+      ],
+      "motivation": "Each edge is in the square-lattice uniform spanning tree with probability one half. Planar tree duality also gives a duality symmetry for the disagreement configuration, which has the same one-edge density as critical independent bond percolation. Constraints within each tree couple the disagreement edges. Determining connectivity would test how much planar critical behavior is forced by duality when dependence comes from two random trees.",
+      "presuppositions": [
+        "Both trees are sampled independently from the wired box limit on the unweighted nearest-neighbor square lattice.",
+        "A disagreement component uses undirected edges belonging to one and only one tree. All lattice vertices, including isolated ones, are retained.",
+        "The origin-probability formulation uses countability and translation invariance. The almost-sure formulation uses ergodicity of the joint tree law."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about infinite connectivity in a particular random subgraph of the square lattice.",
+        "deletion_test": "Yes. Two trees and their edge disagreement determine the connectivity event independently of any literature or observation protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the origin-to-box-boundary connection probability tends to zero or is bounded below uniformly as the box radius grows in the infinite-volume law.",
+      "seed_sources": [
+        {
+          "id": "url:https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf",
+          "first_author": "Lyons",
+          "year": 2016,
+          "title": "Probability on Trees and Networks"
+        }
+      ]
+    },
+    "area": "Mathematics - probability and percolation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1"
+  ],
+  "statement_sha256": "ab29ad61e9f88aad619fef442e6d178843b9c58032f6ff8a76329a186539fd5b"
+}
