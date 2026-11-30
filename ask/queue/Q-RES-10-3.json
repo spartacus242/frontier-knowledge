@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-10-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During subacute stroke rehabilitation, does overnight retention of a practiced p",
+  "statement": "During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within the same patient?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - stroke rehabilitation and sleep",
+      "question": "During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within the same patient?",
+      "alternatives": [
+        "Do nights with a shift in spindle activity toward the injured hemisphere precede better retention?",
+        "At fixed bilateral spindle activity, does its lateral distribution predict which practice gains survive until morning?"
+      ],
+      "motivation": "If consolidation tracks the balance between hemispheres, total sleep duration or whole-scalp spindle counts could miss an important source of variation in recovery. The question concerns retention of a specific acquired skill.",
+      "presuppositions": [
+        "Follow adults with a first unilateral subcortical ischemic stroke and measurable hand movement across repeated training nights. Use counterbalanced equivalent sequences and fixed evening and morning test times.",
+        "Define retention as morning minus end-of-training performance at matched accuracy. Measure N2 spindle density over homologous sensorimotor sites with consistent referencing. Model within-person variation in the side difference at fixed bilateral mean, evening performance, N2 duration and time since stroke."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about lateralized sleep physiology and overnight retention during stroke recovery.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the signed within-patient association and its uncertainty in an independent cohort, with an untrained sequence as a specificity control. An interval excluding a prespecified meaningful positive effect would bound this proposed marker. The endpoint is predictive."
+    },
+    "area": "Medicine - stroke rehabilitation and sleep"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10"
+  ],
+  "statement_sha256": "0af298d4336d43a99f3cba90194d7deea12433823c466179658fcb1a159c82f0"
+}

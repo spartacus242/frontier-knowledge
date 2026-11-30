@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-10-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In desert ants trained on two homeward routes with a common junction, does the o",
+  "statement": "In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - animal navigation",
+      "question": "In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted?",
+      "alternatives": [
+        "Can reversing two familiar views switch a homing ant's choice at an otherwise identical fork?",
+        "Can a sequence distinguish two routes when both use the same landmarks and the current scene gives no route-specific cue?"
+      ],
+      "motivation": "An animal might select its next action from its current view or maintain a memory of the route segment it has just traversed. Reusing both views on both routes tests whether their order supplies context.",
+      "presuppositions": [
+        "Train individually marked Melophorus bagoti on balanced routes with sequences ABX and BAX predicting opposite rewarded exits at an identical junction. X is the same final approach in both sequences.",
+        "Test unrewarded zero-vector ants with equal delays, travel distances and approach bearings. Rotate and clean the apparatus and counterbalance view identities and exit assignments across ants."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about sequence-dependent retrieval of a navigational decision.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the within-ant difference in trained-exit choice when ABX replaces BAX, with counterbalanced assignments. Replicated reversal of preference supports order-dependent retrieval. A precise equivalence result after verified route learning bounds its contribution."
+    },
+    "area": "Biology - animal navigation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10"
+  ],
+  "statement_sha256": "fbd5e8cd5ea7ee20ff46270017cbd01c50b86a7dea55ddebab29a8f1435a966a"
+}

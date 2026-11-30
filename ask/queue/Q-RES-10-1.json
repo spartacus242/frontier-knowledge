@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-10-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur",
+  "statement": "After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant ecophysiology",
+      "question": "After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first?",
+      "alternatives": [
+        "Does drought history alter stomatal response speed in leaves formed entirely after recovery?",
+        "Do pre-existing and newly formed leaves differ in the priming effect relative to their respective age-matched controls?"
+      ],
+      "motivation": "A leaf-local carryover and a persistent whole-plant signal predict different protection for foliage produced between droughts. Separating the two would clarify which part of a growing canopy inherits drought experience.",
+      "presuppositions": [
+        "Compare previously dried and continuously watered plants of the same accession. Tag leaf cohorts and verify that the new cohort initiated after recovery. Match leaf developmental stage within each treatment contrast.",
+        "Require recovery of predawn water potential and baseline conductance. During rechallenge compare the time to half baseline stomatal conductance under matched leaf water-potential trajectories, light and evaporative demand."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence of drought experience across leaf development.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the treatment effect separately in both cohorts and their interaction. Local confinement requires faster closure in old leaves and equivalence within a prespecified biologically meaningful margin in new leaves. A reproducible acceleration in new leaves rules out confinement."
+    },
+    "area": "Biology - plant ecophysiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10"
+  ],
+  "statement_sha256": "b807f7a680ee5a5504d83a8ad31f89dc1f01821a51c4bda337b86bc7b1c39298"
+}

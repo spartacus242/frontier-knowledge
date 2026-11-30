@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-10-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does an orthogonal shear cycle erase a cyclically trained granular packing's mem",
+  "statement": "Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental granular mechanics",
+      "question": "Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric?",
+      "alternatives": [
+        "Can a packing retain its trained contact orientation after losing its amplitude-selective readout?",
+        "As transverse excursion increases, which disappears first: the original-amplitude response or the contact anisotropy aligned with training?"
+      ],
+      "motivation": "These two observables probe different aspects of a trained packing. Distinct erasure thresholds would constrain theories that attribute amplitude memory entirely to the mean contact orientation.",
+      "presuppositions": [
+        "Use replicate frictional sphere packings at fixed confining pressure, grain properties and quasistatic rate. Train with repeated symmetric xy shear of amplitude A to a stationary cyclic response. Apply one symmetric xz cycle of amplitude B and return to zero strain.",
+        "Use separate replicas for destructive readouts. Measure amplitude memory by the change of slope near A in residual particle displacement versus xy probe amplitude relative to untrained controls. Measure fabric by projection of the contact-normal tensor onto its trained deviatoric direction before probing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relative stability of two memories in a sheared granular solid.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Map both mean signals versus B/A, normalized by their trained B=0 excess above untrained controls. Compare the first half-height crossings with uncertainties and repeat at two system sizes. Coincident, reversed or absent crossings would contradict or limit the proposed ordering."
+    },
+    "area": "Physics - experimental granular mechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10"
+  ],
+  "statement_sha256": "d7b76e309646fb3e7d2191bde7553e17d2db73b3006c92bf40fca88cf01360f6"
+}

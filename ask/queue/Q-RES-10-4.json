@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-10-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In early medial knee osteoarthritis, does cartilage loss over two years concentr",
+  "statement": "In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded and loaded?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - knee osteoarthritis",
+      "question": "In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded and loaded?",
+      "alternatives": [
+        "Does transient loss of meniscal coverage identify where cartilage will thin in the same knee?",
+        "Within one medial tibial plateau, is thinning faster in dynamically uncovered cartilage than in nearby persistently covered cartilage?"
+      ],
+      "motivation": "An unloaded image can show similar meniscal coverage over regions that experience different protection during standing. A spatially localized association would help distinguish a focal pathway of degeneration from a whole-knee marker of severity.",
+      "presuppositions": [
+        "Enroll knees with early medial disease, preserved baseline cartilage and no prior meniscal surgery. Register standardized loaded and unloaded baseline images to the same tibial bone surface.",
+        "Compare regions within a knee matched on baseline thickness, distance to the plateau rim and anteroposterior position. Quantify subsequent thickness change from unloaded scans at the same time of day, with readers blinded to coverage. Restrict inference to regions with suitable matches."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial distribution of subsequent cartilage loss in osteoarthritic knees.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the paired difference in annualized thinning with knee-level uncertainty and repeat-scan error bounds. Replication of excess thinning supports the association. Precision excluding a clinically meaningful difference would constrain its importance."
+    },
+    "area": "Medicine - knee osteoarthritis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10"
+  ],
+  "statement_sha256": "471792b786d9f507ba5649509f6a06dd0218e5dc2bc8ad73307e4cb4c48f7747"
+}
