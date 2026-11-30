@@ -1,0 +1,104 @@
+{
+  "unit": "Q-GEN-8",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 282681,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T20:59:11.765Z",
+  "finished": "2026-11-30T21:00:15.287672+00:00",
+  "candidates": [
+    {
+      "domain": "Computer science - stable matching",
+      "question": "For two independent uniform strict preference markets coupled by redrawing just one proposer's list, is the expected number of changed partners in proposer-optimal stable matching bounded uniformly in market size?",
+      "alternatives": [
+        "Can a single redrawn ranking change an unbounded mean number of assignments?",
+        "Is the expected Hamming distance between the two matchings O(1)?"
+      ],
+      "motivation": "A local preference revision can trigger a rejection chain. Its final displacement measures the stability of a cleared market to private revisions.",
+      "presuppositions": [
+        "Each market has n proposers and n receivers with complete independent uniform rankings. Choose the redrawn proposer uniformly, reuse every other list, and count receivers with different final partners."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the number of partners displaced by one preference revision.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a size-independent expectation bound or derive a divergent lower bound along an infinite subsequence."
+    },
+    {
+      "domain": "Mathematics - planar random walks",
+      "question": "For two simple random walks coupled to agree until their first exit from the disk of radius R/2 and then continued independently to exit radius R, what is the decay exponent for their chronological loop erasures to have different first edges?",
+      "alternatives": [
+        "At what power of R does independent outer continuation change the initial loop-erased step?",
+        "How sensitive is the innermost direction to a branch in the walk at half the outer radius?"
+      ],
+      "motivation": "A distant continuation can erase a microscopic choice made at the origin. Its influence tests how fast local structure stabilizes as the observation radius grows.",
+      "presuppositions": [
+        "Both start at the origin on the square lattice. Stop at the first vertex at Euclidean distance at least the stated radius. Perform chronological loop erasure separately on each complete stopped path."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of the first edge under a distant change of trajectory.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine the limit of minus log disagreement probability divided by log R, including zero or infinity, or prove it fails to exist."
+    },
+    {
+      "domain": "Computer science - hashing and allocation",
+      "question": "When a uniformly chosen key is deleted and the allocation is replayed from scratch in two-choice balanced allocation, does the expected number of later keys that change bins have a finite limit as the load grows after the large-system limit?",
+      "alternatives": [
+        "Does the average replay displacement saturate at high load?",
+        "Can exact replay after one random deletion produce unbounded expected reassignment in the iterated limit?"
+      ],
+      "motivation": "Two allocations can differ by just one ball in their load vectors while many individual placements have changed. The latter quantity measures how much reassignment a deletion can force under exact replay.",
+      "presuppositions": [
+        "Allocate floor(an) keys in arrival order to n empty bins. Each key samples two ordered iid uniform bins and uses the less occupied bin, choosing the first on ties. Draw one key uniformly for deletion and preserve all other choices and their order during replay."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the propagation of allocation changes after a deletion.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine whether lim_(a to infinity) lim_(n to infinity) E[number of surviving keys assigned differently] exists and is finite, proving divergence or nonconvergence if appropriate."
+    },
+    {
+      "domain": "Mathematics - bootstrap percolation",
+      "question": "At the median two-neighbor bootstrap-percolation threshold on a square torus, does conditioning on complete occupation leave a probability bounded away from zero that deleting a single initially occupied site can prevent complete occupation?",
+      "alternatives": [
+        "Does a typical successful critical seed set have a positive chance of containing a deletion-pivotal site?",
+        "Is the conditional probability of at least one indispensable seed uniformly positive for large side lengths?"
+      ],
+      "motivation": "The answer distinguishes configurations whose growth depends on an indispensable seed from configurations with redundant routes to spanning. Mean pivotal counts alone can be dominated by rare configurations.",
+      "presuppositions": [
+        "On an L by L square torus sample independent initial occupation with parameter p_L chosen to give spanning probability one half. Occupied sites persist. Repeatedly occupy sites with at least two occupied nearest neighbors. The deleted site may be occupied again under these same rules."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the redundancy of critical spanning seed sets.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the liminf of the conditional probability is positive, or construct a sequence of side lengths on which it tends to zero."
+    },
+    {
+      "domain": "Mathematics - random partitions",
+      "question": "For a uniform integer partition of n, does the number of distinct part sizes that occur both in the partition and in its conjugate concentrate around a deterministic constant times sqrt(n), and what is that constant?",
+      "alternatives": [
+        "What fraction on the square-root scale of possible row lengths also appear as column heights?",
+        "Does the rescaled overlap of the row and column size supports obey a law of large numbers?"
+      ],
+      "motivation": "Conjugation preserves the uniform law but pairs the rows and columns of the same random diagram. Shared sizes measure microscopic dependence which a macroscopic limit shape alone does not specify.",
+      "presuppositions": [
+        "Choose uniformly among all unordered partitions of n. Conjugation transposes the Ferrers diagram. Count each positive size only once regardless of multiplicity in either diagram."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the overlap of row and column size supports.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability of the overlap divided by sqrt(n) and identify its value, or exhibit a failure of deterministic convergence."
+    }
+  ]
+}
