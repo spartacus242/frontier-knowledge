@@ -12,5 +12,6 @@
     "expected_cost": "under 2 CPU-hours with a most-constrained-block-first backtracking search using the mirror symmetry; about 32 CPU-hours for plain backtracking"
   },
   "statement_sha256": "ab1146534cd88f214842b7ec666ee6d3df316e488330e490546a2b6cae67d578",
-  "priority": 2
+  "priority": 2,
+  "family": "arXiv:0706.4420 Table 1"
 }

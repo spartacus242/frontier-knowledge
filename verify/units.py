@@ -24,7 +24,8 @@ Open problems (problems/, verify/problems.py):
     Q-GEN-<PROBLEM>-r  five smaller un-asked questions that bear on one well-known open problem; then as Q-GEN-n
     A-OPEN-<UQ id>     a direct attempt at a routed open problem that has a computable part
     A-IMP-<unit>       two people who did not make the claim say whether an answer advances the problem it is linked to
-Every unit has a priority (lower = first); contributors are handed the highest-priority open unit.
+Every unit has a priority (lower = first); contributors are handed the highest-priority open unit. A unit that adds a
+new value to a settled family (PROMPT.md, "Stopping rule") goes after all other work unless it is linked to an open problem.
 """
 import hashlib
 import json
@@ -67,8 +68,43 @@ OPEN_PRIORITY = 300   # direct attempts at routed open problems come after the q
 SCORE = {"Resolved": 1.0, "Partial": 0.5, "Unverified": 0.25, "Unresolved": 0.0}
 
 
+# PROMPT.md, "Stopping rule". A family is one published table or one sequence: the values it lists and the next values
+# of the same function. Once the results tracker (answer/results.json) holds SETTLED_AFTER claims in a family, the
+# family is settled, and a unit that would add a new value to it goes after all other work unless it is linked to an
+# open problem in problems/ by a relation that could change that problem. "evidence" alone is not enough: one more
+# value is always evidence. Reproductions and source checks of claims already made keep their place.
+SETTLED_AFTER = 3
+FOLLOW_ON_PRIORITY = 900
+FOLLOW_ON_TYPES = ("answer-piece", "answer-attempt")
+STRONG_RELATIONS = ("would settle", "would bound", "special case", "method")
+
+
+def settled_families():
+    """The families with at least SETTLED_AFTER claims on the results tracker."""
+    path = os.path.join(ROOT, "answer", "results.json")
+    count = {}
+    for r in (json.load(open(path)) if os.path.exists(path) else []):
+        if r.get("family"):
+            count[r["family"]] = count.get(r["family"], 0) + 1
+    return {f for f, n in count.items() if n >= SETTLED_AFTER}
+
+
+def strong_link(u):
+    """A link to a listed open problem that says how a new value could change it, by more than adding evidence."""
+    probs = P.load(ROOT)
+    return any(l.get("problem") in probs and l.get("relation") in STRONG_RELATIONS and str(l.get("how", "")).strip()
+               for l in u.get("bears_on", []))
+
+
+def follow_on_held(u):
+    """A new value in a settled family with no strong link: worked only after everything else."""
+    return bool(u.get("family")) and u["type"] in FOLLOW_ON_TYPES and u["family"] in settled_families() \
+        and not strong_link(u)
+
+
 def priority(u):
-    return u.get("priority", DEFAULT_PRIORITY.get(u["type"], 500))
+    base = u.get("priority", DEFAULT_PRIORITY.get(u["type"], 500))
+    return max(base, FOLLOW_ON_PRIORITY) if follow_on_held(u) else base
 
 
 def survival(adversary_records):
@@ -167,11 +203,15 @@ LEDGER_ADV = {
 }
 
 
+# The family of the project's first results: Table 1 of Brown, Landman and Robertson, arXiv:0706.4420 (G, M and w*).
+BLR_TABLE = "arXiv:0706.4420 Table 1"
+
+
 def seed():
     ids = []
     # --- Answer loop: independent reproductions of the research workstream's open leads ---
     ids.append(write({
-        "id": "A-REP-M37-51", "type": "answer-reproduce", "replicas": 3, "priority": 2,
+        "id": "A-REP-M37-51", "type": "answer-reproduce", "replicas": 3, "priority": 2, "family": BLR_TABLE,
         "title": "Reproduce: M(3,7) = 51 (a 2007 table prints 48)",
         "statement": "There is no choice of one integer from each of the 51 blocks [7i, 7i+6], i = 0..50, such that no three "
                      "chosen integers form an arithmetic progression. (A valid choice from 50 blocks exists, so this "
@@ -183,7 +223,7 @@ def seed():
                                     "mirror symmetry; about 32 CPU-hours for plain backtracking"},
     }))
     ids.append(write({
-        "id": "A-REP-W35-76", "type": "answer-reproduce", "replicas": 3, "priority": 3,
+        "id": "A-REP-W35-76", "type": "answer-reproduce", "replicas": 3, "priority": 3, "family": BLR_TABLE,
         "title": "Reproduce: w*(3;5) <= 76 (the 2007 table prints >= 75)",
         "statement": "Every colouring of 1..76 with 5 colours contains x, x+d, x+2d (d >= 1) whose colours c1, c2, c3 satisfy "
                      "c1 + c3 = 2*c2. (The matching lower bound w*(3;5) >= 76 is classical; only this upper bound is new.)",
@@ -193,7 +233,7 @@ def seed():
                                     "make your run resumable, since a restart should cost only the pieces in flight"},
     }))
     ids.append(write({
-        "id": "A-REP-G39-49", "type": "answer-reproduce", "replicas": 2, "priority": 1,
+        "id": "A-REP-G39-49", "type": "answer-reproduce", "replicas": 2, "priority": 1, "family": BLR_TABLE,
         "title": "Reproduce: G(3,9) = 49 (the 2007 table prints 48)",
         "statement": "There is no set of 49 integers whose consecutive gaps are all at most 9 and which contains no three "
                      "terms in arithmetic progression. (A 48-element set exists, so this is G(3,9) = 49; three independent "
@@ -209,7 +249,7 @@ def seed():
             if a == b:
                 continue  # {0, a, 2a} is itself an arithmetic progression
             ids.append(write({
-                "id": f"A-PIECE-G310-57-{a}-{b}", "type": "answer-piece", "replicas": 2, "priority": 4,
+                "id": f"A-PIECE-G310-57-{a}-{b}", "type": "answer-piece", "replicas": 2, "priority": 4, "family": BLR_TABLE,
                 "title": f"G(3,10) = 57? Piece: first gaps ({a}, {b})",
                 "statement": f"Decide by exhaustive search whether there is a set 0 = x1 < x2 < ... < x57 of 57 integers with "
                              f"every consecutive gap in 1..10, no three elements in arithmetic progression, x2 - x1 = {a} "

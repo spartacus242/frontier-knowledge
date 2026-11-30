@@ -12,6 +12,13 @@ R = os.path.join(tempfile.mkdtemp(), "repo")
 shutil.copytree(SRC, R, ignore=shutil.ignore_patterns(".git", "submissions", "research", "ledger", "docs"))
 with open(os.path.join(R, "MAINTAINERS"), "w") as f:
     f.write("selftest-maintainer\n")
+# Start from the seeded queue, not the live one: the swarm's own progress (Q-RES-1-1 opened by the real Q-GEN-1, say)
+# would otherwise collide with the units this test opens.
+for q in ("ask/queue", "answer/queue"):
+    for n in os.listdir(f"{R}/{q}"):
+        if n.endswith(".json"): os.remove(f"{R}/{q}/{n}")
+for cmd in ("seed", "seed-problems"):
+    subprocess.run([sys.executable, "-I", f"{R}/verify/units.py", cmd], capture_output=True, text=True, check=True)
 FAILS = []
 def ar(uid): return "answer" if uid.startswith("A-") else "ask"
 def sha(uid): return json.load(open(f"{R}/{ar(uid)}/queue/{uid}.json"))["statement_sha256"]
@@ -236,6 +243,22 @@ print("ok   feed: ladder words only, no early announcement words, unique ids; ou
       if good else f"FAIL feed/outreach words={words_ok} feed={feed_ok} names={[p['name'] for p in ppl]} note={note_ok} "
                    f"posers={po_ok} sent={sent_ok}")
 if not good: FAILS.append(("feed-outreach", "", fx.stderr[-300:]))
+# --- stopping rule (PROMPT.md): a new value in a settled family goes last unless a strong link says why it matters ---
+import units as UN
+uq = UN.load_all()
+piece = uq["A-PIECE-G310-57-5-3"]
+lk = lambda rel, how="Its value would bound the density at which the conjecture's statement can first fail.": \
+    [{"problem": "OP-MATH-ERDOS-AP", "relation": rel, "how": how}]
+good = (UN.BLR_TABLE in UN.settled_families() and "OEIS A304884" not in UN.settled_families()
+        and UN.priority(piece) == UN.FOLLOW_ON_PRIORITY
+        and UN.priority(dict(piece, bears_on=lk("evidence"))) == UN.FOLLOW_ON_PRIORITY      # one more value is always evidence
+        and UN.priority(dict(piece, bears_on=lk("would bound", " "))) == UN.FOLLOW_ON_PRIORITY  # a link must say how
+        and UN.priority(dict(piece, bears_on=lk("would bound"))) == 4
+        and UN.priority(dict(piece, family="OEIS A304884")) == 4                           # one claim: not settled
+        and UN.priority(uq["A-REP-G39-49"]) == 1 and UN.priority(uq["V-LR-BOOK-2014"]) == UN.DEFAULT_PRIORITY["ask-verify"])
+print("ok   stopping rule: unlinked new values in a settled family go last; reproductions and library checks keep their place"
+      if good else "FAIL stopping rule")
+if not good: FAILS.append(("stopping-rule", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)
