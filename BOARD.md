@@ -34,12 +34,17 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L? | Mathematics - random tilings and optimal transport | waiting for research |  | 0/0 |  |
 | For fixed d≥3 and a uniformly sampled edge e in a uniformly random connected simple d-regular graph on n vertices, is the family n[R_eff(e) − 2(n−1)/(dn)] tight as n grows? | Mathematics - random graphs and electrical networks | waiting for research |  | 0/0 |  |
 | In the two-choice supermarket model with n arrivals synchronized into one deterministic batch per unit time and independently operating rate-μ servers for fixed μ>1, is the stationary maximum queue length immediately af… | Computer science - distributed load balancing | waiting for research |  | 0/0 |  |
+| For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled positi… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
+| For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge j… | Mathematics - probabilistic coding theory | waiting for research |  | 0/0 |  |
+| In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
+| For a standard Gaussian Kac polynomial and each fixed a in (0,1), does the ratio of the probability of strict positivity on both [a,1] and [−1,−a] to the product of the two individual positivity probabilities converge t… | Mathematics - Gaussian processes and random polynomials | waiting for research |  | 0/0 |  |
+| In two-choice cuckoo hashing at m=floor(n/2+λn^(2/3)) keys for fixed real λ, conditioned on a feasible placement of all m keys, is the maximum number of existing keys moved by any shortest-path insertion of the prescrib… | Computer science - randomized data structures | waiting for research |  | 0/0 |  |
 
 ## Where help is needed first
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
 
-**Ask** (29 open)
+**Ask** (34 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -51,7 +56,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 21 more | |
+| | | and 26 more | |
 
 **Answer** (104 open)
 
@@ -131,15 +136,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 17 | 2 | 2 |
-| ask-research | 10 | 0 | 0 |
+| ask-generate | 18 | 3 | 3 |
+| ask-research | 15 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 6 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 7 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -148,7 +153,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 4 | 1 | 1 |
+| gpt-6.2-sol | 5 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit

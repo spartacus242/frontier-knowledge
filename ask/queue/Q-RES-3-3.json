@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-3-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In equilibrium symmetric simple exclusion on the infinite square lattice, does t",
+  "statement": "In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate Gaussian?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - nonequilibrium statistical mechanics",
+      "generation_method": "Presupposition inversion",
+      "question": "In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate Gaussian?",
+      "alternatives": [
+        "Does the logarithmic current enhancement of an open counting segment persist with a Gaussian law when the observation length and diffusion length grow together?",
+        "What is the diffusive-time fluctuation law of the particle flux through a long finite counting slit in unbounded planar exclusion?"
+      ],
+      "motivation": "Exact finite-geometry results show that endpoint circulation gives partial currents a logarithmic variance enhancement. Sending the slit length to infinity while observing for its diffusion time changes the order of limits and leaves long-wavelength modes potentially relevant. A limit law would clarify when a Gaussian flux description remains valid for an open counting surface.",
+      "presuppositions": [
+        "Run exclusion on Z² with independent rate-one clocks on each undirected nearest-neighbor bond. An event exchanges the endpoints' occupations.",
+        "Start from the Bernoulli product measure of a fixed density ρ in (0,1). Count left-to-right particle moves minus right-to-left moves across the horizontal bonds from (0,j) to (1,j) for 1≤j≤L.",
+        "The slit is a counting surface only and does not alter the jump rates. Observe in infinite volume for time L² and then send L to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about particle-current fluctuations across an open segment in a diffusive lattice gas.",
+        "deletion_test": "Yes. The specified equilibrium state and transition law determine the integrated flux.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a central limit theorem at the stated scale with finite positive variance, or demonstrate degeneracy, a different subsequential limit, or non-tightness at that normalization.",
+      "seed_sources": [
+        {
+          "id": "arxiv:0709.0444",
+          "first_author": "Bodineau",
+          "year": 2007,
+          "title": "Vortices in the two-dimensional Simple Exclusion Process"
+        }
+      ]
+    },
+    "area": "Physics - nonequilibrium statistical mechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-3"
+  ],
+  "statement_sha256": "d053d44e44746bbc9aa03be408807ba68923d0cda0ea9c742e3a143798e80762"
+}

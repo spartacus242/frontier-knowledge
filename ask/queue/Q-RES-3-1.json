@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-3-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a planar walk with independent standard Gaussian increments, what is the lim",
+  "statement": "For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled position among times 0 through n?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - stochastic geometry",
+      "generation_method": "Limits",
+      "question": "For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled position among times 0 through n?",
+      "alternatives": [
+        "What polynomial scale describes the worst single-point loss of area in the convex hull of a Gaussian walk?",
+        "How strongly can one sampled location control the area enclosed by a long planar walk?"
+      ],
+      "motivation": "Limit laws for the overall hull describe its macroscopic shape. A single extreme sampled position may also support a cap whose area is set by the joint geometry of its two supporting edges and the replacement points. The largest such cap measures how the hull distributes its area among individual observations.",
+      "presuppositions": [
+        "Start the walk at zero and use covariance I_2 for each increment. Delete a sampled point from the hull input without changing any other walk position.",
+        "Take the maximum of the nonnegative area differences over all n+1 deletions, including the endpoints.",
+        "The logarithm includes one so the proposed exponent also covers bounded or subpolynomial losses."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the concentration of convex-hull area near individual extreme points of a random walk.",
+        "deletion_test": "Yes. The random walk law and Euclidean geometry define every area loss.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Find an exponent γ and show that the probability of |log(1+D_n)/log n−γ| exceeding any fixed ε goes to zero, or prove that no deterministic γ has this property.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1803.08293",
+          "first_author": "McRedmond",
+          "year": 2018,
+          "title": "The convex hull of a planar random walk: perimeter, diameter, and shape"
+        }
+      ]
+    },
+    "area": "Mathematics - stochastic geometry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-3"
+  ],
+  "statement_sha256": "bf98e46b45dd7561fc98d3e6bda86996a4d5a2a8427085ce5522d65830ce9057"
+}

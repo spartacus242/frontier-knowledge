@@ -1,0 +1,44 @@
+{
+  "id": "Q-RES-3-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In two-choice cuckoo hashing at m=floor(n/2+λn^(2/3)) keys for fixed real λ, con",
+  "statement": "In two-choice cuckoo hashing at m=floor(n/2+λn^(2/3)) keys for fixed real λ, conditioned on a feasible placement of all m keys, is the maximum number of existing keys moved by any shortest-path insertion of the prescribed online process of order n^(1/3) in probability?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - randomized data structures",
+      "generation_method": "Theory collision",
+      "question": "In two-choice cuckoo hashing at m=floor(n/2+λn^(2/3)) keys for fixed real λ, conditioned on a feasible placement of all m keys, is the maximum number of existing keys moved by any shortest-path insertion of the prescribed online process of order n^(1/3) in probability?",
+      "alternatives": [
+        "How large is the longest minimal relocation encountered while successfully building a two-choice table in its critical load window?",
+        "Does the critical graph diameter scale govern the worst insertion among those made before reaching a feasible near-threshold cuckoo table?"
+      ],
+      "motivation": "Critical graph components can have large diameters even when every key is placeable. A shortest-path insertion sees the distance to the current vacancy, whose location depends on earlier placements. Establishing the extreme relocation scale would separate feasibility guarantees from latency guarantees near the load threshold.",
+      "presuppositions": [
+        "Use one table of n unit-capacity slots. Each arriving key receives an independently uniform unordered pair of distinct slots. Parallel key edges are allowed.",
+        "Start empty and always augment along a shortest relocation path from either candidate slot to a vacant slot in the current placement. Resolve ties deterministically in lexicographic order on slot labels and then key arrival indices.",
+        "Condition on a feasible orientation of the final multigraph, which implies feasibility of every prefix. Count only moves of previously present keys, and take the maximum over all m insertions.",
+        "Order in probability means the normalized maximum is tight and bounded away from zero in probability under the conditional law."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about extreme relocation distances of an online placement process operating on a critical random graph.",
+        "deletion_test": "Yes. The random slot pairs and the insertion rule determine the move counts exactly.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove conditional tightness and lower tightness after division by n^(1/3), or establish a failure of one of those conclusions for a specified fixed λ.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1006.1231",
+          "first_author": "Fountoulakis",
+          "year": 2010,
+          "title": "On the Insertion Time of Cuckoo Hashing"
+        }
+      ]
+    },
+    "area": "Computer science - randomized data structures"
+  },
+  "distinct_from_units": [
+    "Q-GEN-3"
+  ],
+  "statement_sha256": "a99b932aa595f9d236e57fca59567ca30f7b208fe6b621dfad6f48ef92402983"
+}

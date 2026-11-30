@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-3-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a uniform random binary affine code at a radius where each ball contains λ c",
+  "statement": "For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge jointly to the bivariate Poisson law whose shared component has mean 2δλ, where r_n/n tends to δ in (0,1/2)?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - probabilistic coding theory",
+      "generation_method": "Pattern continuation",
+      "question": "For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge jointly to the bivariate Poisson law whose shared component has mean 2δλ, where r_n/n tends to δ in (0,1/2)?",
+      "alternatives": [
+        "Near the covering threshold for a fixed received word, does moving that word by one bit preserve exactly the dependence predicted by overlap of the two decoding balls?",
+        "Do rare codeword counts in adjacent decoding balls behave like counts of independent uniform points on the exclusive and shared parts of the balls?"
+      ],
+      "motivation": "Random linear-code minimum distance can approximate an independent extreme-value calculation despite linear dependencies. Two neighboring Hamming balls have a nonvanishing relative intersection, and affine dependencies can also link distinct codewords. The joint law distinguishes ordinary geometric overlap from additional local dependence introduced by code structure.",
+      "presuppositions": [
+        "Draw a uniform k_n-dimensional linear subspace of F_2^n and translate it by an independent uniformly sampled vector.",
+        "Use the balls centered at zero and the first coordinate vector, both of radius r_n. Take admissible sequences with r_n/n→δ and 2^(k_n−n) times the ball volume tending to λ in (0,∞).",
+        "The proposed law is (U+W,V+W) for independent Poisson variables with means (1−2δ)λ, (1−2δ)λ and 2δλ. The mean of W comes from the asymptotic overlap fraction."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how nearby points in the Hamming cube share near codewords from a random affine subspace.",
+        "deletion_test": "Yes. The two Hamming balls and the subspace law specify the count distribution.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence of the two counts to the specified law along every admissible sequence, or exhibit an admissible sequence whose joint probabilities have a different limit or fail to converge.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1912.12833",
+          "first_author": "Hao",
+          "year": 2019,
+          "title": "Distribution of the minimal distance of random linear codes"
+        }
+      ]
+    },
+    "area": "Mathematics - probabilistic coding theory"
+  },
+  "distinct_from_units": [
+    "Q-GEN-3"
+  ],
+  "statement_sha256": "ea64827fd77265c7c7540de0eb3680bb138b8aee2063822a6de0d3db0afcfa9b"
+}

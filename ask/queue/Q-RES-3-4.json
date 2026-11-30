@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-3-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a standard Gaussian Kac polynomial and each fixed a in (0,1), does the ratio",
+  "statement": "For a standard Gaussian Kac polynomial and each fixed a in (0,1), does the ratio of the probability of strict positivity on both [a,1] and [−1,−a] to the product of the two individual positivity probabilities converge to a finite strictly positive function of a?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - Gaussian processes and random polynomials",
+      "generation_method": "Empty cell",
+      "question": "For a standard Gaussian Kac polynomial and each fixed a in (0,1), does the ratio of the probability of strict positivity on both [a,1] and [−1,−a] to the product of the two individual positivity probabilities converge to a finite strictly positive function of a?",
+      "alternatives": [
+        "When a Gaussian Kac polynomial stays positive near both real endpoints of the unit interval, is the leading correction to multiplying the two persistence probabilities a constant?",
+        "Does the shared coefficient sequence leave only a bounded multiplicative dependence between the two distant real-edge positivity events?"
+      ],
+      "motivation": "Persistence results for random polynomials control the dominant exponent of long zero-free intervals. Opposite edges involve the same coefficients with alternating signs at one edge. Their interior correlations can change the prefactor even if the leading exponents decouple. The ratio is a test of residual dependence that logarithmic exponent results cannot detect.",
+      "presuppositions": [
+        "Use P_n(x)=Σ_{j=0}^n g_j x^j with independent N(0,1) coefficients.",
+        "Define positivity pointwise throughout each closed interval, including its endpoints. Take n to infinity for fixed a without identifying no-zero events with a fixed sign.",
+        "Both marginal events have positive probability at every finite n."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the joint long-interval positivity of two parts of one random analytic curve.",
+        "deletion_test": "Yes. The Gaussian coefficient law makes each event and the probability ratio well-defined.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish a finite nonzero limit, with an expression or provable bounds as a function of a, or show failure of the claim for a fixed a.",
+      "seed_sources": [
+        {
+          "id": "arxiv:math/0006113",
+          "first_author": "Dembo",
+          "year": 2000,
+          "title": "Random polynomials having few or no real zeros"
+        }
+      ]
+    },
+    "area": "Mathematics - Gaussian processes and random polynomials"
+  },
+  "distinct_from_units": [
+    "Q-GEN-3"
+  ],
+  "statement_sha256": "5df68a47788c975c4684cbdcaeed70bbd5cc22ebe0c46d50652b284b1c4ad805"
+}
