@@ -1,0 +1,109 @@
+{
+  "unit": "Q-GEN-9",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 165089,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T21:08:24.213Z",
+  "finished": "2026-11-30T21:09:08.715835+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - random convex geometry",
+      "question": "For two Gaussian walks with increment correlation one half, what is the decay exponent for their lower convex minorants to share a vertex in the middle third of their common time interval?",
+      "alternatives": [
+        "How often is the same bulk time exposed from below on both walk graphs?",
+        "At what power of the walk length does the probability of a shared bulk support time decay?"
+      ],
+      "presuppositions": [
+        "At each integer time take an independent bivariate Gaussian increment of zero mean, unit marginal variances and correlation 1/2. Start both walks at zero and stop at time n.",
+        "Take the lower convex hull of each time-height point set. The event requires a common integer vertex time between n/3 and 2n/3, inclusive."
+      ],
+      "motivation": "Common supporting times measure which features of a noisy cumulative signal survive a correlated perturbation. The two supporting slopes may differ, so simple comparisons of simultaneous minima do not determine this probability.",
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of exposed bulk vertices under correlated noise",
+        "deletion_test": "Yes. The stability of exposed bulk vertices under correlated noise is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Identify the limit of minus log event probability divided by log n, or prove that this ratio fails to converge."
+    },
+    {
+      "domain": "Mathematics - probabilistic combinatorics",
+      "question": "In a uniform rooted plane full binary tree with n leaves, what is the asymptotic order of the probability that removing one uniformly chosen leaf lowers the Horton-Strahler number of the root?",
+      "alternatives": [
+        "How sensitive is the register number of a Catalan tree to one random pruning?",
+        "At what rate does a uniformly marked leaf control the tree's root order?"
+      ],
+      "presuppositions": [
+        "Every ordered full binary tree shape with n leaves has equal probability. Delete the marked leaf and suppress its parent, promoting its sibling subtree, including at the root.",
+        "A leaf has order one. A parent takes the larger child order if they differ, and one plus their common order otherwise."
+      ],
+      "motivation": "The root order measures the register requirement of a binary expression tree under optimal evaluation. Its marginal distribution does not determine how often a local simplification changes that requirement.",
+      "depth": {
+        "object_test": "The answer would be a fact about the sensitivity of a tree's register requirement to pruning",
+        "deletion_test": "Yes. The sensitivity of a tree's register requirement to pruning is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Give matching upper and lower bounds up to fixed constant factors, allowing oscillations with tree size."
+    },
+    {
+      "domain": "Computer science - prefix coding",
+      "question": "For n symbols with iid exponential weights, does the fraction of sibling leaf pairs in a Huffman tree that remain siblings after one weight is redrawn converge to one in probability?",
+      "alternatives": [
+        "Does a single random frequency revision preserve almost all bottom-level pairings?",
+        "Can one resampling break a positive fraction of the original sibling pairs with probability bounded away from zero?"
+      ],
+      "presuppositions": [
+        "Choose the revised label uniformly. Redraw its weight independently from the same unit-rate exponential law. Use unnormalized weights in both runs.",
+        "Repeatedly merge the two lowest weights. Count unordered pairs of original labels sharing a parent, dividing the number surviving by the original number of such pairs. Ties have probability zero."
+      ],
+      "motivation": "Optimal code lengths can stay nearly unchanged while the decoding tree changes. Sibling survival measures structural stability at the level of individual symbols, where a revised merge order can propagate through many pairings.",
+      "depth": {
+        "object_test": "The answer would be a fact about the sensitivity of Huffman sibling relationships to frequency fluctuations",
+        "deletion_test": "Yes. The sensitivity of Huffman sibling relationships to frequency fluctuations is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to one, or find fixed positive epsilon and delta and infinitely many n with probability at least delta of losing a fraction epsilon."
+    },
+    {
+      "domain": "Mathematics - Euclidean optimization",
+      "question": "In the minimum-total-length bipartite matching of two independent samples of n uniform points in the unit square, what is the asymptotic order of the expected number of matched segments crossing the vertical midline?",
+      "alternatives": [
+        "How much traffic crosses a fixed bisector in optimal planar bipartite transport?",
+        "Is midline traffic of the same order as the square-root count imbalance, or does two-way traffic increase its order?"
+      ],
+      "presuppositions": [
+        "Each color has exactly n iid uniform points. Match every red point to a distinct blue point using Euclidean length as cost. Break ties lexicographically by sample labels.",
+        "Count a segment if its endpoints lie in opposite open half-squares. Count crossings in either direction."
+      ],
+      "motivation": "The imbalance between the two halves forces transport of square-root order, but opposite-direction crossings cancel from that lower bound. Determining gross traffic would connect multiscale transport costs to the burden on a particular interface.",
+      "depth": {
+        "object_test": "The answer would be a fact about the gross flow across a spatial interface in an optimal random matching",
+        "deletion_test": "Yes. The gross flow across a spatial interface in an optimal random matching is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove matching asymptotic upper and lower bounds up to multiplicative constants, including any growing logarithmic factor."
+    },
+    {
+      "domain": "Mathematics - random partial orders",
+      "question": "For n iid uniform points in the unit cube, does the largest number of previously dominated points exposed by deleting a single maximal point, divided by log log n, converge in probability to a positive finite constant?",
+      "alternatives": [
+        "How large is the greatest one-point exposure on a random three-dimensional Pareto frontier?",
+        "Is the worst single deletion governed by a deterministic double-logarithmic scale?"
+      ],
+      "presuppositions": [
+        "Use coordinatewise dominance, larger in each coordinate, with equality events of probability zero. For each original maximal point delete it alone and count newly maximal points among the survivors.",
+        "Maximize the count over original maximal points. Use natural logarithms and n tending to infinity."
+      ],
+      "motivation": "A frontier can contain many maxima that conceal no uniquely dominated points and a few that conceal large groups. The worst deletion quantifies how much information the frontier can hide behind one apparent optimum.",
+      "depth": {
+        "object_test": "The answer would be a fact about the extremal exposure created by deleting a Pareto optimum",
+        "deletion_test": "Yes. The extremal exposure created by deleting a Pareto optimum is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine the limit and its value or disprove convergence to a positive finite constant by bounds or limiting fluctuations."
+    }
+  ]
+}
