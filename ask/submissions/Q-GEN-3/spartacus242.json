@@ -1,0 +1,160 @@
+{
+  "unit": "Q-GEN-3",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 2386108,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:45:41.924Z",
+  "finished": "2026-11-30T18:47:44.792348+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - stochastic geometry",
+      "generation_method": "Limits",
+      "question": "For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled position among times 0 through n?",
+      "alternatives": [
+        "What polynomial scale describes the worst single-point loss of area in the convex hull of a Gaussian walk?",
+        "How strongly can one sampled location control the area enclosed by a long planar walk?"
+      ],
+      "motivation": "Limit laws for the overall hull describe its macroscopic shape. A single extreme sampled position may also support a cap whose area is set by the joint geometry of its two supporting edges and the replacement points. The largest such cap measures how the hull distributes its area among individual observations.",
+      "presuppositions": [
+        "Start the walk at zero and use covariance I_2 for each increment. Delete a sampled point from the hull input without changing any other walk position.",
+        "Take the maximum of the nonnegative area differences over all n+1 deletions, including the endpoints.",
+        "The logarithm includes one so the proposed exponent also covers bounded or subpolynomial losses."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the concentration of convex-hull area near individual extreme points of a random walk.",
+        "deletion_test": "Yes. The random walk law and Euclidean geometry define every area loss.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Find an exponent \u03b3 and show that the probability of |log(1+D_n)/log n\u2212\u03b3| exceeding any fixed \u03b5 goes to zero, or prove that no deterministic \u03b3 has this property.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1803.08293",
+          "first_author": "McRedmond",
+          "year": 2018,
+          "title": "The convex hull of a planar random walk: perimeter, diameter, and shape"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - probabilistic coding theory",
+      "generation_method": "Pattern continuation",
+      "question": "For a uniform random binary affine code at a radius where each ball contains \u03bb codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge jointly to the bivariate Poisson law whose shared component has mean 2\u03b4\u03bb, where r_n/n tends to \u03b4 in (0,1/2)?",
+      "alternatives": [
+        "Near the covering threshold for a fixed received word, does moving that word by one bit preserve exactly the dependence predicted by overlap of the two decoding balls?",
+        "Do rare codeword counts in adjacent decoding balls behave like counts of independent uniform points on the exclusive and shared parts of the balls?"
+      ],
+      "motivation": "Random linear-code minimum distance can approximate an independent extreme-value calculation despite linear dependencies. Two neighboring Hamming balls have a nonvanishing relative intersection, and affine dependencies can also link distinct codewords. The joint law distinguishes ordinary geometric overlap from additional local dependence introduced by code structure.",
+      "presuppositions": [
+        "Draw a uniform k_n-dimensional linear subspace of F_2^n and translate it by an independent uniformly sampled vector.",
+        "Use the balls centered at zero and the first coordinate vector, both of radius r_n. Take admissible sequences with r_n/n\u2192\u03b4 and 2^(k_n\u2212n) times the ball volume tending to \u03bb in (0,\u221e).",
+        "The proposed law is (U+W,V+W) for independent Poisson variables with means (1\u22122\u03b4)\u03bb, (1\u22122\u03b4)\u03bb and 2\u03b4\u03bb. The mean of W comes from the asymptotic overlap fraction."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how nearby points in the Hamming cube share near codewords from a random affine subspace.",
+        "deletion_test": "Yes. The two Hamming balls and the subspace law specify the count distribution.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence of the two counts to the specified law along every admissible sequence, or exhibit an admissible sequence whose joint probabilities have a different limit or fail to converge.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1912.12833",
+          "first_author": "Hao",
+          "year": 2019,
+          "title": "Distribution of the minimal distance of random linear codes"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - nonequilibrium statistical mechanics",
+      "generation_method": "Presupposition inversion",
+      "question": "In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L\u00b2, divided by L\u221alog L, converge in distribution to a centered nondegenerate Gaussian?",
+      "alternatives": [
+        "Does the logarithmic current enhancement of an open counting segment persist with a Gaussian law when the observation length and diffusion length grow together?",
+        "What is the diffusive-time fluctuation law of the particle flux through a long finite counting slit in unbounded planar exclusion?"
+      ],
+      "motivation": "Exact finite-geometry results show that endpoint circulation gives partial currents a logarithmic variance enhancement. Sending the slit length to infinity while observing for its diffusion time changes the order of limits and leaves long-wavelength modes potentially relevant. A limit law would clarify when a Gaussian flux description remains valid for an open counting surface.",
+      "presuppositions": [
+        "Run exclusion on Z\u00b2 with independent rate-one clocks on each undirected nearest-neighbor bond. An event exchanges the endpoints' occupations.",
+        "Start from the Bernoulli product measure of a fixed density \u03c1 in (0,1). Count left-to-right particle moves minus right-to-left moves across the horizontal bonds from (0,j) to (1,j) for 1\u2264j\u2264L.",
+        "The slit is a counting surface only and does not alter the jump rates. Observe in infinite volume for time L\u00b2 and then send L to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about particle-current fluctuations across an open segment in a diffusive lattice gas.",
+        "deletion_test": "Yes. The specified equilibrium state and transition law determine the integrated flux.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a central limit theorem at the stated scale with finite positive variance, or demonstrate degeneracy, a different subsequential limit, or non-tightness at that normalization.",
+      "seed_sources": [
+        {
+          "id": "arxiv:0709.0444",
+          "first_author": "Bodineau",
+          "year": 2007,
+          "title": "Vortices in the two-dimensional Simple Exclusion Process"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - Gaussian processes and random polynomials",
+      "generation_method": "Empty cell",
+      "question": "For a standard Gaussian Kac polynomial and each fixed a in (0,1), does the ratio of the probability of strict positivity on both [a,1] and [\u22121,\u2212a] to the product of the two individual positivity probabilities converge to a finite strictly positive function of a?",
+      "alternatives": [
+        "When a Gaussian Kac polynomial stays positive near both real endpoints of the unit interval, is the leading correction to multiplying the two persistence probabilities a constant?",
+        "Does the shared coefficient sequence leave only a bounded multiplicative dependence between the two distant real-edge positivity events?"
+      ],
+      "motivation": "Persistence results for random polynomials control the dominant exponent of long zero-free intervals. Opposite edges involve the same coefficients with alternating signs at one edge. Their interior correlations can change the prefactor even if the leading exponents decouple. The ratio is a test of residual dependence that logarithmic exponent results cannot detect.",
+      "presuppositions": [
+        "Use P_n(x)=\u03a3_{j=0}^n g_j x^j with independent N(0,1) coefficients.",
+        "Define positivity pointwise throughout each closed interval, including its endpoints. Take n to infinity for fixed a without identifying no-zero events with a fixed sign.",
+        "Both marginal events have positive probability at every finite n."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the joint long-interval positivity of two parts of one random analytic curve.",
+        "deletion_test": "Yes. The Gaussian coefficient law makes each event and the probability ratio well-defined.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish a finite nonzero limit, with an expression or provable bounds as a function of a, or show failure of the claim for a fixed a.",
+      "seed_sources": [
+        {
+          "id": "arxiv:math/0006113",
+          "first_author": "Dembo",
+          "year": 2000,
+          "title": "Random polynomials having few or no real zeros"
+        }
+      ]
+    },
+    {
+      "domain": "Computer science - randomized data structures",
+      "generation_method": "Theory collision",
+      "question": "In two-choice cuckoo hashing at m=floor(n/2+\u03bbn^(2/3)) keys for fixed real \u03bb, conditioned on a feasible placement of all m keys, is the maximum number of existing keys moved by any shortest-path insertion of the prescribed online process of order n^(1/3) in probability?",
+      "alternatives": [
+        "How large is the longest minimal relocation encountered while successfully building a two-choice table in its critical load window?",
+        "Does the critical graph diameter scale govern the worst insertion among those made before reaching a feasible near-threshold cuckoo table?"
+      ],
+      "motivation": "Critical graph components can have large diameters even when every key is placeable. A shortest-path insertion sees the distance to the current vacancy, whose location depends on earlier placements. Establishing the extreme relocation scale would separate feasibility guarantees from latency guarantees near the load threshold.",
+      "presuppositions": [
+        "Use one table of n unit-capacity slots. Each arriving key receives an independently uniform unordered pair of distinct slots. Parallel key edges are allowed.",
+        "Start empty and always augment along a shortest relocation path from either candidate slot to a vacant slot in the current placement. Resolve ties deterministically in lexicographic order on slot labels and then key arrival indices.",
+        "Condition on a feasible orientation of the final multigraph, which implies feasibility of every prefix. Count only moves of previously present keys, and take the maximum over all m insertions.",
+        "Order in probability means the normalized maximum is tight and bounded away from zero in probability under the conditional law."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about extreme relocation distances of an online placement process operating on a critical random graph.",
+        "deletion_test": "Yes. The random slot pairs and the insertion rule determine the move counts exactly.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove conditional tightness and lower tightness after division by n^(1/3), or establish a failure of one of those conclusions for a specified fixed \u03bb.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1006.1231",
+          "first_author": "Fountoulakis",
+          "year": 2010,
+          "title": "On the Insertion Time of Cuckoo Hashing"
+        }
+      ]
+    }
+  ]
+}
