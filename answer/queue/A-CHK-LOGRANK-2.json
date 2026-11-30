@@ -5,14 +5,17 @@
   "priority": 32,
   "field": "Computer science - communication complexity",
   "title": "Check: Log-rank: the top-level argument and its constants",
-  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf; not peer reviewed), at Section 3.1, pages 12-15 (Theorem 3.1, Lemmas 3.2 and 3.3); Proposition A.3, page 35: Check the reduction from Theorem 1.1 to Theorem 3.1 and the top-level induction of Section 3.1, including how the constants C = 2^38 and C' = 750C are carried, and how ranks below R0 = ceil(e^(4*10^6)) are handled. The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf, sha256 9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9), at Section 3.1, pages 12-15 (Theorem 3.1, Lemmas 3.2 and 3.3); Proposition A.3, page 35: Check the reduction from Theorem 1.1 to Theorem 3.1 and the top-level induction of Section 3.1, including how the constants C = 2^38 and C' = 750C are carried, and how ranks below R0 = ceil(e^(4*10^6)) are handled. The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-LOGRANK",
     "kind": "referee",
     "locus": "Section 3.1, pages 12-15 (Theorem 3.1, Lemmas 3.2 and 3.3); Proposition A.3, page 35",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture",
     "prior_work": "Lovett (2016) O(sqrt(r) log r); Sudakov and Tomon (2023) O(sqrt(r)); the lower bound of Goos, Pitassi and Watson.",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "f2648c235acf53fad957bf4814267a535131234a71f6c6b3509fa122bab0750a"
+  "statement_sha256": "a5d72a7613d8db471f5ce82548ee8c3a68725c3a54bcef3f16cecb7fe01ae719"
 }

@@ -5,14 +5,17 @@
   "priority": 70,
   "field": "Mathematics - graph theory",
   "title": "Check: Is the linear-density edge reconstruction claim new?",
-  "statement": "In \"Unconditional Edge Reconstruction of Simple Graphs of Linear Density\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf; not peer reviewed), at Theorem 1.1 and Section 1; References, page 46: Compare the main theorem with Muller (1977, J. Combin. Theory Ser. B 22), Lovasz (1972) and later work on edge reconstruction. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: Every finite simple graph on n >= 4 vertices with at least 1000 n edges is determined up to isomorphism by its edge-deck, that is, it is edge-reconstructible (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"Unconditional Edge Reconstruction of Simple Graphs of Linear Density\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction/paper.pdf, sha256 170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196), at Theorem 1.1 and Section 1; References, page 46: Compare the main theorem with Muller (1977, J. Combin. Theory Ser. B 22), Lovasz (1972) and later work on edge reconstruction. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: Every finite simple graph on n >= 4 vertices with at least 1000 n edges is determined up to isomorphism by its edge-deck, that is, it is edge-reconstructible (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-EDGE",
     "kind": "literature",
     "locus": "Theorem 1.1 and Section 1; References, page 46",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction",
     "prior_work": "Muller (1977, J. Combin. Theory Ser. B 22), edge-reconstructible when m > n log2 n; Lovasz (1972), when m > n(n-1)/4.",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "c161dea6ac4d1f2159867b6c06b7d2d7fa4ad4df45967d83f8dc9219cf1f95eb"
+  "statement_sha256": "f2d26874b035aad2936aac98b9961008e3c8da176642be4a2ef4fc8b81df28b9"
 }

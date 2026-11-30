@@ -15,11 +15,13 @@ it with Claude Code. The project does not ship or run it for you.
 ## Proving (`A-LEAN-<claim>-<n>`)
 
 Formalize `inputs.lean_statement` as faithfully as Lean allows and prove it. The statement is one step of a paper
-posted without peer review, not the paper's main theorem. First check in the paper (`inputs.locus`) that the
-statement is the step it says it is; record any mismatch in `statement_map`.
+posted without peer review, not the paper's main theorem. First check in the paper (`inputs.locus`, in the
+pinned copy `inputs.paper`, whose sha256 is `inputs.paper_sha256`) that the statement is the step it says it is;
+record any mismatch in `statement_map`.
 
 ```json
 "result": "Proved | Unfinished",
+"paper_sha256": "the sha256 of the PDF you read; must equal inputs.paper_sha256",
 "theorem": "the name of your main theorem in the file",
 "lean_file": "the whole Lean file, as text",
 "lean_file_sha256": "sha256 of lean_file",

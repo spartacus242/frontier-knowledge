@@ -5,14 +5,17 @@
   "priority": 70,
   "field": "Computer science - algorithmic game theory",
   "title": "Check: Is the 1/5-approximate Nash claim new?",
-  "statement": "In \"An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf; not peer reviewed), at Theorem 1.1 and Section 1, pages 1-4; References, page 41: Compare Theorem 1.1 with the best published polynomial-time approximation factors for Nash equilibria in bimatrix games, and with known hardness results. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf, sha256 32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337), at Theorem 1.1 and Section 1, pages 1-4; References, page 41: Compare Theorem 1.1 with the best published polynomial-time approximation factors for Nash equilibria in bimatrix games, and with known hardness results. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-NASH",
     "kind": "literature",
     "locus": "Theorem 1.1 and Section 1, pages 1-4; References, page 41",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium",
     "prior_work": "Deligkas, Fasoulakis and Markakis, 1/3 + delta; Li and Li, about 0.30954 + delta.",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "5f181c8256fdfae50ec3c0e946e907425abb4b8ccaf3aa01156941da2ffb8fcb"
+  "statement_sha256": "821398b788a984b5c594548496dcf5f779749a8843474760342aee85468ebd21"
 }

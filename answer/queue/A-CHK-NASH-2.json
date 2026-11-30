@@ -5,14 +5,17 @@
   "priority": 70,
   "field": "Computer science - algorithmic game theory",
   "title": "Check: 1/5-Nash: certify the bound H <= -1/3000 independently",
-  "statement": "In \"An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf; not peer reviewed), at Section 5, Lemmas 5.2-5.4, pages 28-34: With your own interval-arithmetic or exact rational code, certify (or refute) the paper's bound H(z, c1, c2) <= -1/3000 on [1/4, 4]^3 that Lemmas 5.2 to 5.4 rely on, and check that it is enough against the forced bound of -2^-14. The claim under check: A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf, sha256 32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337), at Section 5, Lemmas 5.2-5.4, pages 28-34: With your own interval-arithmetic or exact rational code, certify (or refute) the paper's bound H(z, c1, c2) <= -1/3000 on [1/4, 4]^3 that Lemmas 5.2 to 5.4 rely on, and check that it is enough against the forced bound of -2^-14. The claim under check: A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-NASH",
     "kind": "compute",
     "locus": "Section 5, Lemmas 5.2-5.4, pages 28-34",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium",
     "prior_work": "Deligkas, Fasoulakis and Markakis, 1/3 + delta; Li and Li, about 0.30954 + delta.",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "a48c4191f0825f5864301b690279a6508cdc6878cbb07ecb77cf7c6920d63ace"
+  "statement_sha256": "251dba62b8649d19fd3f5e9d424dbba7659e72b0aa7e4246e14f9db933d6e66b"
 }

@@ -350,12 +350,21 @@ def t_answer_impact(rec, unit, errs, root):
                     "the problem's source, release the unit")
 
 
+def check_paper_version(rec, unit, errs):
+    """The record names the copy of the paper it checked, and it must be the copy the unit is pinned to."""
+    want = unit["inputs"].get("paper_sha256")
+    if want and rec.get("paper_sha256") != want:
+        errs.append(f"paper_sha256: the sha256 of the PDF you worked from, which must be the unit's pinned copy {want} "
+                    f"(inputs.paper). A revised copy is a different paper; tell a maintainer instead")
+
+
 CHECK_FINDINGS = {"No problem found", "Gap", "Error", "Unfinished"}
 
 
 def t_answer_check(rec, unit, errs, root):
     """One bounded check of a claim posted outside the project (answer/units/answer-check.md)."""
     kind = unit["inputs"]["kind"]
+    check_paper_version(rec, unit, errs)
     f = need_enum(rec, "finding", CHECK_FINDINGS, errs)
     steps = need_list(rec, "checked", errs, 1)
     for i, s in enumerate(steps):
@@ -437,6 +446,7 @@ def t_answer_formalize(rec, unit, errs, root):
         if r != "Proved":
             errs.append("result: a proof record is Proved or Unfinished; Accepts and Rejects are for recompiling")
             return
+        check_paper_version(rec, unit, errs)
         text = need_str(rec, "lean_file", errs, 40)
         if text:
             if rec.get("lean_file_sha256") != hashlib.sha256(text.encode("utf-8")).hexdigest():

@@ -5,14 +5,17 @@
   "priority": 32,
   "field": "Computer science - communication complexity",
   "title": "Check: Log-rank: Lemma 3.4, the deflated SVD and Boolean cubic identity",
-  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf; not peer reviewed), at Section 3.2, Lemma 3.4, pages 15-17: Check every step of Lemma 3.4 (deflated SVD and the Boolean cubic identity). The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf, sha256 9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9), at Section 3.2, Lemma 3.4, pages 15-17: Check every step of Lemma 3.4 (deflated SVD and the Boolean cubic identity). The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-LOGRANK",
     "kind": "referee",
     "locus": "Section 3.2, Lemma 3.4, pages 15-17",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture",
     "prior_work": "Lovett (2016) O(sqrt(r) log r); Sudakov and Tomon (2023) O(sqrt(r)); the lower bound of Goos, Pitassi and Watson.",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "df347c59803b868a1f23b6a9ff4d2e639669dcc6299d7b770aac0759c8770e5a"
+  "statement_sha256": "1727ebb83138dabc4d24bb81432bf6d997257dc96df37d6e91989fc59ce4d8b7"
 }
