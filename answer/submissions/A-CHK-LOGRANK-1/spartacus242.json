@@ -1,0 +1,90 @@
+{
+  "unit": "A-CHK-LOGRANK-1",
+  "handle": "spartacus242",
+  "statement_sha256": "cd0471af00acf87bc856ea4fd992681c69b14977c60a7a7f9fda7cf027cda0d6",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 3323901,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T22:29:20.378Z",
+  "finished": "2026-11-30T22:31:24.403780+00:00",
+  "finding": "Gap",
+  "novelty": "Not found published",
+  "checked": [
+    "Verified SHA-256 of the assigned PDF before reading: 9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9. Theorem 1.1(2) covers total Boolean matrices of real rank r >= 2 with deterministic two-party cost, epsilon=0.000005 and C'=750 times 2^38.",
+    "Lovett's Theorem 1.1 gives O(sqrt(r) log r). Passing between zero-one and sign encodings changes real rank by at most one since the all-ones matrix has rank one. Sudakov and Tomon remove the logarithm, giving O(sqrt(r)) for the general case (2023 preprint, published online 2024). For any fixed C', dividing the claimed bound by sqrt(r) leaves C' r^(-0.000005), which tends to zero. The claim, if correct, therefore improves the general exponent but does not imply a polylogarithmic bound.",
+    "Goos, Pitassi and Watson explicitly deduce a nearly quadratic-in-log-rank lower bound from Theorem 1.2 on p.2436, using that a partition into monochromatic one-rectangles bounds real rank from above. Even (log r)^2 is o(r^0.499995), so the example is compatible. Searches by paper title, log-rank square-root improvement, earlier general upper bounds, and named objections found no earlier published general theorem of this strength or contradictory lower bound.",
+    "Followed the public reference audit to the primary Ben-Sasson, Lovett and Ron-Zewi conference paper and journal record. The bound quoted in Section 1 is conditional in that source. Checked that the bounded-torsion polynomial Freiman-Ruzsa theorem of Gowers, Green, Manners and Tao supplies the required characteristic-two input. The attribution as printed misses this dependency.",
+    "Public status checked 2026-11-30. AI Proved What? published a reference audit and small illustrative calculations on November 25. The originating repository's release announcement and that audit are distinct from independent verification of Theorem 1.1. I found no public proof-level refutation or independent end-to-end verification of the pinned theorem in the sources searched."
+  ],
+  "summary": "The claimed general upper bound would improve the best published exponent located and is compatible with known lower bounds. A repairable attribution gap occurs in the historical comparison on page 2. It has no demonstrated effect on the main proof, which this literature check does not certify.",
+  "location": "Section 1.1, page 2, paragraph beginning 'On the upper-bound side', sentence attributing O(r/log r) to [2], and reference [2] on page 36.",
+  "explanation": "The cited work derives O(r/log r) assuming polynomial Freiman-Ruzsa over F_2. Section 1.1 silently drops that hypothesis in attributing the result to the original authors alone. Supply the later proof of that hypothesis and correct [2] to An Additive Combinatorics Approach Relating Rank to Communication Complexity (FOCS 2012, Journal of the ACM 2014). This repairs the historical justification. Lovett and Sudakov-Tomon independently give stronger unconditional bounds.",
+  "public_objections": [
+    "AI Proved What?, November 25: the public audit flags the omitted PFR hypothesis and bibliographic discrepancies, including [2] and [5]. Its numerical examples illustrate scales and do not check the general proof."
+  ],
+  "sources": [
+    {
+      "id": "url:https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf",
+      "first_author": "Cogentic",
+      "year": 2026,
+      "title": "Breaking the Square-Root Barrier for the Log-Rank Conjecture"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/1306.1877",
+      "first_author": "Lovett",
+      "year": 2013,
+      "title": "Communication is bounded by root of rank"
+    },
+    {
+      "id": "url:https://doi.org/10.1007/s10107-024-02117-9",
+      "first_author": "Sudakov",
+      "year": 2024,
+      "title": "Matrix discrepancy and the log-rank conjecture"
+    },
+    {
+      "id": "url:https://par.nsf.gov/servlets/purl/10090759",
+      "first_author": "Goos",
+      "year": 2018,
+      "title": "Deterministic Communication vs. Partition Number"
+    },
+    {
+      "id": "url:https://ieee-focs.org/FOCS-2012-Papers/4874a177.pdf",
+      "first_author": "Ben-Sasson",
+      "year": 2012,
+      "title": "An additive combinatorics approach relating rank to communication complexity"
+    },
+    {
+      "id": "url:https://escholarship.org/uc/item/8m94p9zk",
+      "first_author": "Ben-Sasson",
+      "year": 2014,
+      "title": "An Additive Combinatorics Approach Relating Rank to Communication Complexity"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2404.02244",
+      "first_author": "Gowers",
+      "year": 2024,
+      "title": "Marton's Conjecture in abelian groups with bounded torsion"
+    },
+    {
+      "id": "url:https://users.math.cas.cz/~gavinsky/papers/log-rank-equivalent.pdf",
+      "first_author": "Gavinsky",
+      "year": 2014,
+      "title": "En Route to the log-rank Conjecture: New Reductions and Equivalent Formulations"
+    },
+    {
+      "id": "url:https://aiprovedwhat.com/episodes/go04-log-rank-square-root-barrier/",
+      "first_author": "AI Proved What?",
+      "year": 2026,
+      "title": "Past the square-root barrier for log-rank? Google's Cogentic claim"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/blob/master/cogentic_research_papers/README.md",
+      "first_author": "Google Research",
+      "year": 2026,
+      "title": "Cogentic Research Papers"
+    }
+  ],
+  "paper_sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9"
+}
