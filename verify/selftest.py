@@ -17,6 +17,17 @@ for a in ("ask", "answer"):
     for n in os.listdir(os.path.join(R, a, "queue")):
         if re.match(r"^(Q-(RES|ADV|VER|JDG)|A-(ATT|IMP-ATT))-1-", n):
             os.remove(os.path.join(R, a, "queue", n))
+# The piece walk below runs on two G(3,10) pieces that are retired in the live queue; the copy reopens them for the
+# walk and retires them again after it.
+WALKED = ("A-PIECE-G310-57-5-1", "A-PIECE-G310-57-5-2")
+def set_retired(on):
+    for uid in WALKED:
+        p = os.path.join(R, "answer", "queue", uid + ".json")
+        u = json.load(open(p)); src = json.load(open(os.path.join(SRC, "answer", "queue", uid + ".json")))
+        u.pop("retired", None)
+        if on and "retired" in src: u["retired"] = src["retired"]
+        json.dump(u, open(p, "w"), indent=2)
+set_retired(False)
 with open(os.path.join(R, "MAINTAINERS"), "w") as f:
     f.write("selftest-maintainer\n")
 FAILS = []
@@ -110,6 +121,7 @@ put("A-PIECE-G310-57-5-2","alice",{"code_sha256":"0"*64,"result":"Unfinished","n
 put("A-PIECE-G310-57-5-2","bob",{"code_sha256":"0"*64,"result":"None","nodes":5,"cpu_seconds":1})
 put("A-PIECE-G310-57-5-2","carol",{"code_sha256":"0"*64,"result":"None","nodes":5,"cpu_seconds":1})   # an Unfinished record does not fill a slot
 put("A-PIECE-G310-57-5-2","dave",{"code_sha256":"0"*64,"result":"None","nodes":5,"cpu_seconds":1},"REJECTED")
+set_retired(True)
 b = subprocess.run([sys.executable, "-I", f"{R}/verify/board.py"], capture_output=True, text=True)
 good = b.returncode == 0 and "Provisional" in b.stdout and "**Supported**: 2 of 2" in b.stdout
 print("ok   board builds and shows the frontier flag as supported" if good else "FAIL board")
@@ -139,10 +151,12 @@ q = subprocess.run([sys.executable, "-I", f"{R}/verify/questions_data.py"], capt
 rows = json.loads(q.stdout.split("window.QUESTIONS_DATA = ", 1)[1].rstrip().rstrip(";"))["questions"] if q.returncode == 0 else []
 uids = [n[:-5] for a in ("ask", "answer") for n in os.listdir(f"{R}/{a}/queue") if n.endswith(".json")]
 hit = {u: [r["id"] for r in rows if r["target"] and u.startswith(r["target"])] for u in uids}
-g310 = [r for r in rows if r["target"] == "A-PIECE-G310-57-"]
+g310 = [r for r in rows if any(w["type"] == "answer-piece" and w["units"] == 90 for w in r["work"])]
 good = bool(rows) and all(len(v) <= 1 for v in hit.values()) and len(g310) == 1 and g310[0]["work"][0]["units"] == 90 \
+    and g310[0]["work"][0]["retired"] + g310[0]["work"][0]["done"] == 90 and g310[0]["open"] == 0 and g310[0]["target"] == "" \
     and len({r["id"] for r in rows}) == len(rows)
-print("ok   open-questions list builds: the 90 G(3,10) pieces are one row, and no unit answers to two rows' prompts" if good else "FAIL questions list")
+print("ok   open-questions list builds: the 90 G(3,10) pieces are one row with nothing to hand out, and no unit answers to "
+      "two rows' prompts" if good else "FAIL questions list")
 if not good: FAILS.append(("questions", "", q.stderr[-400:]))
 # Latest info: an item that calls a problem solved before the field accepts it must stop the build.
 sys.path.insert(0, f"{R}/verify"); import problems as PN
@@ -272,6 +286,17 @@ good = (UN.BLR_TABLE in UN.settled_families() and "OEIS A304884" not in UN.settl
 print("ok   stopping rule: unlinked new values in a settled family go last; reproductions and library checks keep their place"
       if good else "FAIL stopping rule")
 if not good: FAILS.append(("stopping-rule", "", ""))
+# --- retired units: records kept, not done, not handed out, no new records ---
+import desk as DK
+ret = uq["A-PIECE-G310-57-5-3"]
+put("A-PIECE-G310-57-5-3", "zed", {"code_sha256": "a" * 64, "result": "None", "nodes": 10, "cpu_seconds": 1.0}, "REJECTED")
+live = {k: v for k, v in ret.items() if k != "retired"}
+good = (UN.retired(ret) and not UN.done(ret) and DK.label_for(ret, {"holders": {}}) == "retired"
+        and DK.label_for(live, {"holders": {}}) == "open" and "**Retired.**" in DK.body_for(ret, {"holders": {}})
+        and "/claim" not in DK.body_for(ret, {"holders": {}}) and "2026-11-30" in UN.why_retired(ret))
+print("ok   retired unit: not done, labelled retired, its issue says so, and check.py refuses a new record" if good
+      else "FAIL retired unit")
+if not good: FAILS.append(("retired", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

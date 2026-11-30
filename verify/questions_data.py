@@ -96,9 +96,11 @@ def work(us):
     by = {}
     for u in us:
         w = by.setdefault(u["type"], {"type": u["type"], "what": TYPE_WORK.get(u["type"], (u["type"], ""))[0],
-                                      "needs": TYPE_WORK.get(u["type"], ("", ""))[1], "units": 0, "done": 0})
+                                      "needs": TYPE_WORK.get(u["type"], ("", ""))[1], "units": 0, "done": 0,
+                                      "retired": 0})
         w["units"] += 1
         w["done"] += U.done(u)
+        w["retired"] += not U.done(u) and U.retired(u)
         cost = u.get("inputs", {}).get("expected_cost")
         if cost and u["type"] != "answer-piece":
             w["needs"] = "CPU only: " + cost
@@ -107,7 +109,7 @@ def work(us):
 
 def target(us, all_units):
     """What `swarm.py next --unit` should be given so that it hands out this question's units and no others."""
-    todo = [u for u in us if not U.done(u) and not u.get("maintainers_only")]
+    todo = [u for u in us if not U.done(u) and not U.retired(u) and not u.get("maintainers_only")]
     if not todo:
         return ""
     mine = {u["id"] for u in us}
@@ -155,7 +157,7 @@ def main():
         ids = {u["id"] for u in us}
         if row["target"] and family and all(k in ids for k in units if k.startswith(family)):
             row["target"] = family
-        row["open"] = sum(w["units"] - w["done"] for w in row["work"])
+        row["open"] = sum(w["units"] - w["done"] - w["retired"] for w in row["work"])
         if news.get(qid):
             row["news"] = news[qid]
         row.update({k: v for k, v in more.items() if v})
@@ -187,9 +189,9 @@ def main():
 
     for i, r in enumerate(res):
         us = mine.pop("RESULT-%d" % i, [])
-        if not us:
-            continue                         # a claim with no check open is on the results tracker, not here
         row = res_rows[r["claim"]]
+        if not us or (row["rung"] < 0 and all(U.done(u) or U.retired(u) for u in us)):
+            continue                         # a claim with no check open, or refuted with its work closed, is on the results tracker, not here
         lead = min(us, key=lambda u: (U.priority(u), u["id"]))
         add("RESULT-%d" % i, "check", row["field"], r["claim"].split(". ")[0].rstrip("."),
             lead["statement"] if len(us) == 1 else lead["inputs"].get("whole_problem", r["claim"]), us,

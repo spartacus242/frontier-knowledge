@@ -95,6 +95,8 @@ def next_unit(kind=None, want_area=None, want_unit=None):
         except FileNotFoundError:
             print(f"(skipping {uid}: not in your clone yet; sync your fork and pull)")
             continue
+        if U.retired(u):
+            continue                  # retired since the desk last ran; its issue closes on the next sync
         subs_dir = lambda d: os.path.join(ROOT, area(d), "submissions", d, handle + ".json")
         if any(os.path.exists(subs_dir(d)) for d in u.get("distinct_from_units", []) + [uid]):
             continue

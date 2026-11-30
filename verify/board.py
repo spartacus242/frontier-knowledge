@@ -129,7 +129,7 @@ def first(units, n=8):
     out = []
     for a in U.AREAS:
         todo = sorted((u for u in units.values() if U.area(u["id"]) == a and not U.done(u)
-                       and not u.get("maintainers_only")), key=lambda u: (U.priority(u), u["id"]))
+                       and not U.retired(u) and not u.get("maintainers_only")), key=lambda u: (U.priority(u), u["id"]))
         out += [f"**{a.capitalize()}** ({len(todo)} open)", ""]
         out += ["| Priority | Unit | What | Records so far |", "|---|---|---|---|"]
         out += [f"| {U.priority(u)} | `{u['id']}` | {cell(u['title'], 110)} | {U.filled(u['id'])} of {u.get('replicas', 1)} |"
@@ -198,7 +198,8 @@ def open_problems(units, problems, per):
         s = p["source"]
         return f"{s['first_author']} {s['year']}, {s['id']}" if isinstance(s, dict) else s
     def work(p):
-        ids = sorted(k for k, u in units.items() if u.get("inputs", {}).get("problem") == p["id"] and not U.done(u))
+        ids = sorted(k for k, u in units.items() if u.get("inputs", {}).get("problem") == p["id"]
+                     and not U.done(u) and not U.retired(u))
         return " ".join(f"`{k}`" for k in ids[:2])
     land = [p for p in problems.values() if p["scale"] == "landmark"]
     for p in land:

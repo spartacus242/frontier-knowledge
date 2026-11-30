@@ -3,7 +3,8 @@
 
 Every unit in ask/queue/ or answer/queue/ has one issue titled "[<unit id>] <title>". The issue body ends in a state block that only this
 program writes:  <!-- desk {"holders": {"handle": "lease-until ISO time"}} -->
-Labels: unit, type:<type>, and exactly one of open / held / done.
+Labels: unit, type:<type>, and exactly one of open / held / done / retired. A retired unit's issue is closed as
+not planned (see retired() in verify/units.py).
 
     python3 verify/desk.py sync                         create missing issues; set labels from the queues and submissions
     python3 verify/desk.py command <issue> <handle> <comment text>    handle /claim, /beat, /release <reason>
@@ -67,10 +68,14 @@ def state_of(issue):
 def body_for(u, st):
     lines = [f"**{u['type']}** · replicas wanted: {u.get('replicas', 1)} · priority {U.priority(u)} (lower is first)", "", "### Statement (frozen)", "",
              u["statement"], "", f"statement_sha256: `{u['statement_sha256']}`", "",
-             f"Unit file: `{U.area(u['id'])}/queue/{u['id']}.json`. How to do this unit: `{U.area(u['id'])}/units/{u['type']}.md`.", "",
-             "To take it, comment `/claim`. Renew with `/beat` at least every 30 minutes. If you stop, comment "
-             "`/release <reason>`, where reason is one of " + ", ".join(sorted(RELEASE_REASONS)) +
-             ". An honest release is useful work: say why.", ""]
+             f"Unit file: `{U.area(u['id'])}/queue/{u['id']}.json`. How to do this unit: `{U.area(u['id'])}/units/{u['type']}.md`.", ""]
+    if U.retired(u) and not U.done(u):
+        lines += [f"**Retired.** This unit is {U.why_retired(u)} It takes no new records; the records it has are kept. "
+                  "`python3 verify/swarm.py next` finds open work.", ""]
+    else:
+        lines += ["To take it, comment `/claim`. Renew with `/beat` at least every 30 minutes. If you stop, comment "
+                  "`/release <reason>`, where reason is one of " + ", ".join(sorted(RELEASE_REASONS)) +
+                  ". An honest release is useful work: say why.", ""]
     if st["holders"]:
         lines.append("Held by: " + ", ".join(f"@{h} (lease to {t})" for h, t in sorted(st["holders"].items())))
         lines.append("")
@@ -83,6 +88,8 @@ def label_for(u, st):
     want = u.get("replicas", 1)
     if U.done(u):
         return "done"
+    if U.retired(u):
+        return "retired"
     return "held" if n + len(st["holders"]) >= want else "open"
 
 
@@ -101,7 +108,7 @@ def apply(u, issue, st):
         args += ["--title", title]
     if (issue.get("body") or "").strip() != body.strip():
         args += ["--body", body]
-    for l in {"open", "held", "done"} - {lab}:
+    for l in {"open", "held", "done", "retired"} - {lab}:
         if l in old:
             args += ["--remove-label", l]
     if lab not in old:
@@ -110,10 +117,13 @@ def apply(u, issue, st):
         gh("issue", "edit", str(issue["number"]), *args)
     if lab == "done" and issue["state"] == "OPEN":
         gh("issue", "close", str(issue["number"]), "--reason", "completed")
+    elif lab == "retired" and issue["state"] == "OPEN":
+        gh("issue", "close", str(issue["number"]), "--reason", "not planned")
+        time.sleep(1)  # a retirement closes many issues in one sync; stay under GitHub's limit on writes
 
 
 def ensure_labels(units):
-    for name in {"unit", "open", "held", "done", "maintainers-only", "area:ask", "area:answer"} | {f"type:{u['type']}" for u in units.values()}:
+    for name in {"unit", "open", "held", "done", "retired", "maintainers-only", "area:ask", "area:answer"} | {f"type:{u['type']}" for u in units.values()}:
         gh("label", "create", name, "--force")
 
 
@@ -123,7 +133,7 @@ def sync():
     iss = issues()
     for uid, u in units.items():
         st = state_of(iss[uid]) if uid in iss else {"holders": {}}
-        st["holders"] = {h: t for h, t in st["holders"].items() if h not in U.subs(uid)}
+        st["holders"] = {h: t for h, t in st["holders"].items() if h not in U.subs(uid) and not U.retired(u)}
         apply(u, iss.get(uid), st)
 
 
@@ -148,6 +158,8 @@ def command(number, handle, text):
     cmd = words[0]
     t = now()
     if cmd == "/claim":
+        if U.retired(u) and not U.done(u):
+            return say(number, f"@{handle} this unit is {U.why_retired(u)} `python3 verify/swarm.py next` finds open work.")
         if u.get("maintainers_only") and handle not in maintainers():
             return say(number, f"@{handle} this unit is for maintainers only.")
         held = [k for k, i in iss.items() if k != uid and handle in state_of(i)["holders"]]

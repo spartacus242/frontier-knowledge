@@ -444,6 +444,10 @@ def check_file(path, root=ROOT, online=False):
     unit = load_unit(root, unit_id)
     if unit is None:
         return "REJECTED", [f"unit: there is no {area(unit_id)}/queue/{unit_id}.json"]
+    if unit.get("retired"):
+        r = unit["retired"] if isinstance(unit["retired"], dict) else {"why": str(unit["retired"])}
+        return "REJECTED", [f"unit: retired on {r.get('on', '?')}: {r.get('why', '')} It takes no new records; "
+                            "`python3 verify/swarm.py next` finds open work."]
     if rec.get("unit") != unit_id:
         errs.append("unit: must equal the unit id in the path")
     if rec.get("handle") != handle:

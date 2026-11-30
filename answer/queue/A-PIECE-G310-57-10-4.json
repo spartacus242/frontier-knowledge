@@ -19,5 +19,9 @@
   },
   "statement_sha256": "7286cf7cde72f1485605a61ab20312af9c5ba6d0e3b2ef34717fae3e6425dc21",
   "priority": 4,
-  "family": "arXiv:0706.4420 Table 1"
+  "family": "arXiv:0706.4420 Table 1",
+  "retired": {
+    "on": "2026-11-30",
+    "why": "Piece A-PIECE-G310-57-1-10 found a 57-element set with every gap in 1..10 and no three terms in arithmetic progression, checked by verify/check.py. So the claim G(3,10) = 57 is refuted, and no other piece can change that. Retired by the maintainer."
+  }
 }

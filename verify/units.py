@@ -155,6 +155,20 @@ def done(u):
     return u["type"] == "ask-verify" and sum(1 for r in subs(u["id"]).values() if r.get("finding") == "Unreachable") >= 2
 
 
+def retired(u):
+    """A unit a maintainer took out of the queue, with "retired": {"on": "YYYY-MM-DD", "why": "..."} in its file. Its
+    records are kept and it is not counted as done; the desk closes its issue, `swarm.py next` skips it and check.py
+    takes no new record for it. Retire work that can no longer change anything, such as the other pieces of a search
+    that one piece has already settled."""
+    return bool(u.get("retired"))
+
+
+def why_retired(u):
+    r = u.get("retired") or {}
+    return "retired on %s: %s" % (r.get("on", "?"), r.get("why", "no reason given")) if isinstance(r, dict) \
+        else "retired: %s" % r
+
+
 def links(u):
     """The open problems a unit bears on: its own links, or the problem it attacks directly."""
     if u.get("bears_on"):
