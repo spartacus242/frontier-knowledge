@@ -1,6 +1,6 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "news": {
   "OP-MATH-RH": [
    {
@@ -22,7 +22,7 @@
       "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
      }
     ],
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    },
    {
     "date": "2026-11-20",
@@ -49,7 +49,7 @@
       "url": "https://github.com/nasqret/riemann-rev"
      }
     ],
-    "checked": "2026-11-29"
+    "checked": "2026-11-30"
    }
   ],
   "OP-CS-OMEGA": [
@@ -135,6 +135,27 @@
    }
   ],
   "OP-PHYS-YM": [
+   {
+    "date": "2026-11-09",
+    "status": "Claim, under expert review",
+    "headline": "The committee examining OpenAI's Yang-Mills existence proof reports its checks; the mass gap is still not claimed",
+    "summary": "A statement dated 9 November 2026 from the committee that is examining OpenAI's work, signed by David Gross (chair), Michael Douglas, Arthur Jaffe, Igor Klebanov and Nikita Nekrasov, says the committee would publish on 10 November the full Lean code that OpenAI submitted on 28 October, together with an assessment. The statement describes that assessment as summarizing the committee's checks of the submission, \"specifically that it proves the existence of pure Yang-Mills theory according to the problem statements which are standard in physics and mathematics.\" We opened the statement but not the assessment or the code repositories, so we cannot say what the checks covered. The statement does not mention the mass gap, which is the second half of this problem, and it does not mention peer review or the Clay Mathematics Institute, whose page for the problem carried the label \"Unsolved\" when we last read it on 24 November. This is a check by a named group of experts, not a refereed publication, so this page keeps the problem listed as open.",
+    "sources": [
+     {
+      "publisher": "Kavli Institute for Theoretical Physics, UC Santa Barbara",
+      "title": "Proof by OpenAI of the existence of Quantum Yang-Mills Theory: 3rd Statement by the Shepherding Committee",
+      "date": "2026-11-09",
+      "url": "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf"
+     },
+     {
+      "publisher": "Clay Mathematics Institute",
+      "title": "Yang-Mills and the Mass Gap (problem page)",
+      "date": "2026-11-24",
+      "url": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+     }
+    ],
+    "checked": "2026-11-30"
+   },
    {
     "date": "2026-10-26",
     "status": "Claim, under expert review",
