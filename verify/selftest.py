@@ -304,6 +304,15 @@ good = ("@erin" in rp_claim and "#board" in rp_claim and "#results" in rp_claim 
 print("ok   end-of-run report: links, verdict, ladder words and credit rules, no early announcement words" if good
       else "FAIL end-of-run report\n" + rp_claim + "\n" + rp_ask)
 if not good: FAILS.append(("report", "", ""))
+# The thank-you count (JOIN.txt, step 9): the same files the leaderboard counts, handle in any case, nothing else.
+rp_n = SW.report_facts("Q-GEN-1", "erin", {"url": "u", "merged": False, "state": "open", "verdict": "ACCEPTED"}, 3)
+good = (SW.count_records(["ask/submissions/Q-1/Erin.json", "answer/submissions/A-1/erin.json", "answer/queue/erin.json",
+                          "ask/submissions/Q-1/erinx.json", "ask/submissions/Q-1/sub/erin.json"], "erin") == 2
+        and "3 accepted records under @erin" in rp_n and "not merged yet" in rp_n and "one-more-unit choice" in rp_n
+        and "not counted" in rp_ask)
+print("ok   end-of-run report: contribution count from the leaderboard's own files, skipped when it cannot be read"
+      if good else "FAIL end-of-run report count\n" + rp_n)
+if not good: FAILS.append(("report-count", "", ""))
 # --- stopping rule (PROMPT.md): a new value in a settled family goes last unless a strong link says why it matters ---
 import units as UN
 uq = UN.load_all()
