@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-2-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At the two-dimensional critical Ising point, does the covariance of two horizont",
+  "statement": "At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive limit as the lattice mesh tends to zero?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - critical phenomena and lattice spin systems",
+      "generation_method": "Cross-field transplant",
+      "question": "At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive limit as the lattice mesh tends to zero?",
+      "alternatives": [
+        "How much critical spin-crossing dependence survives after every cluster sign is independently redrawn while keeping the same FK clusters?",
+        "Does the conditional plus-crossing probability given the uncolored FK geometry retain nonvanishing sample-to-sample variation in the continuum limit?"
+      ],
+      "motivation": "The Edwards–Sokal coupling constructs a spin field by independently coloring FK clusters. Single-replica connectivity can be studied through crossing probabilities. Sharing one bond realization across two independent colorings isolates the part of the spin crossing fluctuation attributable to cluster geometry. The covariance is exactly the variance across bond configurations of the conditional crossing probability.",
+      "presuppositions": [
+        "Sample critical FK with q=2 and free boundary in the unit square. Use nearest-neighbor lattice bonds and two independent fair signs per FK cluster, one per replica.",
+        "In each replica require a nearest-neighbor plus-spin path crossing left to right inside the lattice approximation of the centered square [1/4,3/4]^2. Outer-square clusters may extend outside the crossing square.",
+        "Take the lattice spacing to zero with both squares fixed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the strength of shared critical cluster geometry in determining macroscopic spin connectivity.",
+        "deletion_test": "Yes. The coupled equilibrium model fixes the covariance from edge and spin probabilities.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to a positive constant or to zero, or show lack of convergence. Uniform positive lower bounds alone would establish that geometry-induced dependence survives at arbitrarily fine scales.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2411.01467",
+          "first_author": "Camia",
+          "year": 2024,
+          "title": "Conformal covariance of connection probabilities in the 2D critical FK-Ising model"
+        }
+      ]
+    },
+    "area": "Physics - critical phenomena and lattice spin systems"
+  },
+  "distinct_from_units": [
+    "Q-GEN-2"
+  ],
+  "statement_sha256": "ae1a2686906ac9300c565d406c4b135eea4e67eef132b9613d66d5e81f56bd43"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-2-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For fixed d≥3 and a uniformly sampled edge e in a uniformly random connected sim",
+  "statement": "For fixed d≥3 and a uniformly sampled edge e in a uniformly random connected simple d-regular graph on n vertices, is the family n[R_eff(e) − 2(n−1)/(dn)] tight as n grows?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random graphs and electrical networks",
+      "generation_method": "Pattern continuation",
+      "question": "For fixed d≥3 and a uniformly sampled edge e in a uniformly random connected simple d-regular graph on n vertices, is the family n[R_eff(e) − 2(n−1)/(dn)] tight as n grows?",
+      "alternatives": [
+        "Is the order-1/n correction in Foster's exact mean also the scale of fluctuations of a typical edge resistance?",
+        "At fixed degree, does the scaled deviation of a typical edge's uniform-spanning-tree inclusion probability from its exact graph average remain bounded in probability?"
+      ],
+      "motivation": "The tree limit gives a natural leading resistance, and Foster's identity fixes the finite-graph edge mean. The aggregate identity cannot tell whether typical edges concentrate on its finite-size scale. A tightness result would constrain how short cycles and long return paths contribute to the finite-size response of a sparse network.",
+      "presuppositions": [
+        "Use unit conductances and let R_eff(e) denote effective resistance between the endpoints of e in the full graph, including e.",
+        "Sample uniformly from labeled connected simple d-regular graphs and then uniformly from their edges. Take n through admissible values with dn even.",
+        "Tightness refers to the joint graph-and-edge sampling law. The centering is the exact mean for every connected graph in the ensemble."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the finite-size fluctuations of electrical resistance in sparse random networks.",
+        "deletion_test": "Yes. Kirchhoff's laws and the finite graph distribution fix the complete resistance law.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove uniform tail control for the scaled centered resistance or exhibit a positive lower bound on tail probability persisting along graph sizes with arbitrarily large scaled thresholds.",
+      "seed_sources": [
+        {
+          "id": "url:https://bimsa.net/doc/publication/1575.pdf",
+          "first_author": "Nachmias",
+          "year": 2022,
+          "title": "The local limit of uniform spanning trees"
+        }
+      ]
+    },
+    "area": "Mathematics - random graphs and electrical networks"
+  },
+  "distinct_from_units": [
+    "Q-GEN-2"
+  ],
+  "statement_sha256": "6b1535a04f695c22a6ceaa650e3cda5c983cacc3e7febe249978a195984dacd3"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-2-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a uniform domino tiling of a 2L by 2L square, is the minimum expected number ",
+  "statement": "In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random tilings and optimal transport",
+      "generation_method": "Unlinked literatures",
+      "question": "In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L?",
+      "alternatives": [
+        "What is the least expected number of dimers that must be different between two uniformly distributed tilings subject to opposite conditions at a central edge?",
+        "Does switching a single dimer constraint impose a logarithmic transport cost in Hamming distance, or do global matching constraints force larger rearrangements?"
+      ],
+      "motivation": "Dimer correlations determine how an edge constraint shifts individual edge occupancies. Summed absolute occupancy shifts lower-bound the expected number of edge differences in any coupling. An actual pair of matchings must differ by whole alternating cycles. The question tests whether the pairwise marginal response controls the cost of a globally valid rearrangement.",
+      "presuppositions": [
+        "Use the unweighted perfect matching model on the grid with vertices (i,j) in {1,...,2L}^2 and nearest-neighbor edges, with no boundary identifications.",
+        "Condition on opposite states of the fixed edge connecting (L,L) and (L+1,L). Both conditional laws are supported on nonempty finite sets.",
+        "The cost counts every edge in the symmetric difference. Minimize over all couplings of the stated marginal laws."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how far the equilibrium tiling ensemble changes when a single dimer is pinned versus forbidden.",
+        "deletion_test": "Yes. The finite matching laws and the edge-distance cost define a numerical invariant.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Give matching logarithmic lower and upper bounds with constants independent of L, or disprove one bound along an unbounded sequence. An upper bound must use a coupling with the exact prescribed marginals.",
+      "seed_sources": [
+        {
+          "id": "url:https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n3-p06.pdf",
+          "first_author": "Kenyon",
+          "year": 2006,
+          "title": "Dimers and amoebae"
+        }
+      ]
+    },
+    "area": "Mathematics - random tilings and optimal transport"
+  },
+  "distinct_from_units": [
+    "Q-GEN-2"
+  ],
+  "statement_sha256": "ad9f1517e5380359b86d43f6abd16970b077b9ccce8f547f3bd4153ded888df4"
+}

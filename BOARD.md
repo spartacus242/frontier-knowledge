@@ -29,12 +29,17 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limi… | Mathematics - additive combinatorics and reconfiguration | waiting for research |  | 0/0 |  |
 | For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one s… | Computer science - caching and stochastic performance | waiting for research |  | 0/0 |  |
 | In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middl… | Mathematics - random sorting networks | waiting for research |  | 0/0 |  |
+| Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d count… | Computer science - randomized graph algorithms | waiting for research |  | 0/0 |  |
+| At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive … | Physics - critical phenomena and lattice spin systems | waiting for research |  | 0/0 |  |
+| In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L? | Mathematics - random tilings and optimal transport | waiting for research |  | 0/0 |  |
+| For fixed d≥3 and a uniformly sampled edge e in a uniformly random connected simple d-regular graph on n vertices, is the family n[R_eff(e) − 2(n−1)/(dn)] tight as n grows? | Mathematics - random graphs and electrical networks | waiting for research |  | 0/0 |  |
+| In the two-choice supermarket model with n arrivals synchronized into one deterministic batch per unit time and independently operating rate-μ servers for fixed μ>1, is the stationary maximum queue length immediately af… | Computer science - distributed load balancing | waiting for research |  | 0/0 |  |
 
 ## Where help is needed first
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
 
-**Ask** (24 open)
+**Ask** (29 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -46,7 +51,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 16 more | |
+| | | and 21 more | |
 
 **Answer** (104 open)
 
@@ -126,15 +131,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 16 | 1 | 1 |
-| ask-research | 5 | 0 | 0 |
+| ask-generate | 17 | 2 | 2 |
+| ask-research | 10 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 5 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 6 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -143,7 +148,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 3 | 1 | 1 |
+| gpt-6.2-sol | 4 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit

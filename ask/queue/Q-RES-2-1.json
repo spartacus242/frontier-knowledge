@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-2-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Conditional on the root being selected by random greedy independent-set construc",
+  "statement": "Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d counts the surviving vertices whose membership changes when the root is deleted?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - randomized graph algorithms",
+      "generation_method": "Limits",
+      "question": "Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d counts the surviving vertices whose membership changes when the root is deleted?",
+      "alternatives": [
+        "When an occupied vertex is removed in a tree of growing degree, what fraction of the degree's logarithmic scale describes the typical repair size?",
+        "Does the conditional response to deletion have one polynomial scale in d, or do different repair sizes retain nonvanishing probability on different polynomial scales?"
+      ],
+      "motivation": "Dynamic random-greedy MIS has a strong unconditional expected-recourse bound. A prescribed deletion can leave the set unchanged, and that average does not describe the size distribution given that an occupied site is actually removed. This conditional law would quantify large repairs in a standard locally tree-like model.",
+      "presuppositions": [
+        "Give each vertex an independent continuous uniform priority and process lower priorities first, including a vertex if no earlier included neighbor exists.",
+        "Both runs share the priorities on surviving vertices. In the second run remove the root and its incident edges. Count surviving vertices in the symmetric difference of the outputs.",
+        "Use the infinite tree at fixed d before taking d large. Factorial bounds for monotone priority paths give almost-sure finiteness of the dependency and change clusters at fixed degree."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the size of the membership response of a random greedy independent set to a single deletion.",
+        "deletion_test": "Yes. The priority law and graph determine both independent sets and their difference.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Find a weak limit, allowing a point mass at zero, or give different subsequential distributions. Finite-depth recursions with certified truncation can test candidate laws.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1507.04330",
+          "first_author": "Censor-Hillel",
+          "year": 2015,
+          "title": "Optimal Dynamic Distributed MIS"
+        }
+      ]
+    },
+    "area": "Computer science - randomized graph algorithms"
+  },
+  "distinct_from_units": [
+    "Q-GEN-2"
+  ],
+  "statement_sha256": "145943e5047dd505c69fed253bb38f63798123ada519982fcdc30b355265f063"
+}
