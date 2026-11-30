@@ -82,9 +82,9 @@
   var tintLayer = mk('g', { 'aria-hidden': 'true' }, svg);
   var lineLayer = mk('g', { 'class': 'dividers', 'aria-hidden': 'true' }, svg);
   var rim = mk('path', { fill: 'none', stroke: '#ffd08a', 'stroke-width': '2', 'stroke-opacity': '0.85', 'aria-hidden': 'true' }, svg);
-  var labelLayer = mk('g', { 'class': 'field-labels', 'aria-hidden': 'true' }, svg);
   var threadLayer = mk('g', { 'class': 'threads', 'aria-hidden': 'true' }, svg);
   var factLayer = mk('g', { 'class': 'facts' }, svg);
+  var labelLayer = mk('g', { 'class': 'field-labels', 'aria-hidden': 'true' }, svg);
   var fxLayer = mk('g', { 'aria-hidden': 'true' }, svg);
   var qLayer = mk('g', { 'class': 'edge-qs' }, svg);
   var tints = [], dividers = [], labels = [];
@@ -153,18 +153,23 @@
 
   // Where every question on the edge should sit: spread across its field's slice, in rows if crowded.
   function layout(snap) {
+    var ts = targetScale();
     FIELDS.forEach(function (f) {
       var ids = edge.filter(function (id) { return byId[id].f === f.id; });
-      var per = 4, rows = Math.ceil(ids.length / per);
-      ids.forEach(function (id, k) {
-        var row = Math.floor(k / per), inRow = Math.min(per, ids.length - row * per), j = k - row * per;
-        var off = row % 2 ? 0.5 / inRow : 0;
-        var t = f.mid - SPAN / 2 + SPAN * (j + 0.5 + off) / inRow;
-        if (rows === 1 && inRow === 1) t = f.mid;
-        var s = st[id];
-        s.t = t; s.row = row;
-        if (snap || s.x == null) { var p = qpos(s); s.x = p[0]; s.y = p[1]; }
-      });
+      var k = 0, row = 0;
+      while (k < ids.length) {
+        // how many fit side by side in this field's slice at this row's distance
+        var rpx = radius(f.mid, true) * ts + 26 + row * 44;
+        var per = Math.max(1, Math.floor(SPAN * rpx / 46));
+        var inRow = Math.min(per, ids.length - k);
+        for (var j = 0; j < inRow; j++, k++) {
+          var s = st[ids[k]];
+          s.t = inRow === 1 ? f.mid + (row % 2 ? SPAN * 0.18 : 0) : f.mid - SPAN / 2 + SPAN * (j + 0.5) / inRow;
+          s.row = row;
+          if (snap || s.x == null) { var p = qpos(s); s.x = p[0]; s.y = p[1]; }
+        }
+        row++;
+      }
     });
   }
   function qpos(s) { return at(s.t, radius(s.t, true) * targetScale() + 26 + s.row * 44); }
@@ -246,7 +251,7 @@
   }
   function bringIntoView() {
     var r = card.getBoundingClientRect(), vh = window.innerHeight || 0;
-    if (r.top > vh - 120 || r.bottom < 0) card.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'nearest' });
+    if ((r.top > vh - 120 || r.bottom < 0) && card.scrollIntoView) card.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'nearest' });
   }
 
   function reveal(id) {
@@ -369,9 +374,12 @@
         (n.open ? '' : '<p class="qc-who">Answered ' + esc(n.when) + (n.aby ? ' by ' + esc(n.aby) : '') + '</p>') + '</div>';
       var lead = (n.leads || []).filter(function (c) { return st[c].s !== 'hidden'; });
       var sett = (n.settles || []).filter(function (c) { return st[c].s === 'known'; });
-      var from = (parents[id] || []).filter(function (p) { return st[p].s === 'known' || st[p].s === 'frontier'; });
+      var up = (parents[id] || []).filter(function (p) { return st[p].s === 'known' || st[p].s === 'frontier'; });
+      var by = up.filter(function (p) { return (byId[p].settles || []).indexOf(id) >= 0; });
+      var from = up.filter(function (p) { return by.indexOf(p) < 0; });
       if (lead.length) h += '<p class="qc-h">This answer led to</p><div class="qc-chips">' + lead.map(chip).join('') + '</div>';
       if (sett.length) h += '<p class="qc-h">It also settled</p><div class="qc-chips">' + sett.map(chip).join('') + '</div>';
+      if (by.length) h += '<p class="qc-h">Settled by</p><div class="qc-chips">' + by.map(chip).join('') + '</div>';
       if (from.length) h += '<p class="qc-h">It came from</p><div class="qc-chips">' + from.map(chip).join('') + '</div>';
       h += '<p class="qc-src"><a href="' + esc(n.src) + '" target="_blank" rel="noopener">Source: ' + esc(n.sn) + '</a></p>';
     }
