@@ -1,0 +1,159 @@
+{
+  "unit": "Q-GEN-2",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 2414404,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:39:36.388Z",
+  "finished": "2026-11-30T18:41:37.200917+00:00",
+  "candidates": [
+    {
+      "domain": "Computer science - randomized graph algorithms",
+      "generation_method": "Limits",
+      "question": "Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d counts the surviving vertices whose membership changes when the root is deleted?",
+      "alternatives": [
+        "When an occupied vertex is removed in a tree of growing degree, what fraction of the degree's logarithmic scale describes the typical repair size?",
+        "Does the conditional response to deletion have one polynomial scale in d, or do different repair sizes retain nonvanishing probability on different polynomial scales?"
+      ],
+      "motivation": "Dynamic random-greedy MIS has a strong unconditional expected-recourse bound. A prescribed deletion can leave the set unchanged, and that average does not describe the size distribution given that an occupied site is actually removed. This conditional law would quantify large repairs in a standard locally tree-like model.",
+      "presuppositions": [
+        "Give each vertex an independent continuous uniform priority and process lower priorities first, including a vertex if no earlier included neighbor exists.",
+        "Both runs share the priorities on surviving vertices. In the second run remove the root and its incident edges. Count surviving vertices in the symmetric difference of the outputs.",
+        "Use the infinite tree at fixed d before taking d large. Factorial bounds for monotone priority paths give almost-sure finiteness of the dependency and change clusters at fixed degree."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the size of the membership response of a random greedy independent set to a single deletion.",
+        "deletion_test": "Yes. The priority law and graph determine both independent sets and their difference.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Find a weak limit, allowing a point mass at zero, or give different subsequential distributions. Finite-depth recursions with certified truncation can test candidate laws.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1507.04330",
+          "first_author": "Censor-Hillel",
+          "year": 2015,
+          "title": "Optimal Dynamic Distributed MIS"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - critical phenomena and lattice spin systems",
+      "generation_method": "Cross-field transplant",
+      "question": "At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive limit as the lattice mesh tends to zero?",
+      "alternatives": [
+        "How much critical spin-crossing dependence survives after every cluster sign is independently redrawn while keeping the same FK clusters?",
+        "Does the conditional plus-crossing probability given the uncolored FK geometry retain nonvanishing sample-to-sample variation in the continuum limit?"
+      ],
+      "motivation": "The Edwards\u2013Sokal coupling constructs a spin field by independently coloring FK clusters. Single-replica connectivity can be studied through crossing probabilities. Sharing one bond realization across two independent colorings isolates the part of the spin crossing fluctuation attributable to cluster geometry. The covariance is exactly the variance across bond configurations of the conditional crossing probability.",
+      "presuppositions": [
+        "Sample critical FK with q=2 and free boundary in the unit square. Use nearest-neighbor lattice bonds and two independent fair signs per FK cluster, one per replica.",
+        "In each replica require a nearest-neighbor plus-spin path crossing left to right inside the lattice approximation of the centered square [1/4,3/4]^2. Outer-square clusters may extend outside the crossing square.",
+        "Take the lattice spacing to zero with both squares fixed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the strength of shared critical cluster geometry in determining macroscopic spin connectivity.",
+        "deletion_test": "Yes. The coupled equilibrium model fixes the covariance from edge and spin probabilities.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to a positive constant or to zero, or show lack of convergence. Uniform positive lower bounds alone would establish that geometry-induced dependence survives at arbitrarily fine scales.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2411.01467",
+          "first_author": "Camia",
+          "year": 2024,
+          "title": "Conformal covariance of connection probabilities in the 2D critical FK-Ising model"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - random tilings and optimal transport",
+      "generation_method": "Unlinked literatures",
+      "question": "In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L?",
+      "alternatives": [
+        "What is the least expected number of dimers that must be different between two uniformly distributed tilings subject to opposite conditions at a central edge?",
+        "Does switching a single dimer constraint impose a logarithmic transport cost in Hamming distance, or do global matching constraints force larger rearrangements?"
+      ],
+      "motivation": "Dimer correlations determine how an edge constraint shifts individual edge occupancies. Summed absolute occupancy shifts lower-bound the expected number of edge differences in any coupling. An actual pair of matchings must differ by whole alternating cycles. The question tests whether the pairwise marginal response controls the cost of a globally valid rearrangement.",
+      "presuppositions": [
+        "Use the unweighted perfect matching model on the grid with vertices (i,j) in {1,...,2L}^2 and nearest-neighbor edges, with no boundary identifications.",
+        "Condition on opposite states of the fixed edge connecting (L,L) and (L+1,L). Both conditional laws are supported on nonempty finite sets.",
+        "The cost counts every edge in the symmetric difference. Minimize over all couplings of the stated marginal laws."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how far the equilibrium tiling ensemble changes when a single dimer is pinned versus forbidden.",
+        "deletion_test": "Yes. The finite matching laws and the edge-distance cost define a numerical invariant.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Give matching logarithmic lower and upper bounds with constants independent of L, or disprove one bound along an unbounded sequence. An upper bound must use a coupling with the exact prescribed marginals.",
+      "seed_sources": [
+        {
+          "id": "url:https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n3-p06.pdf",
+          "first_author": "Kenyon",
+          "year": 2006,
+          "title": "Dimers and amoebae"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - random graphs and electrical networks",
+      "generation_method": "Pattern continuation",
+      "question": "For fixed d\u22653 and a uniformly sampled edge e in a uniformly random connected simple d-regular graph on n vertices, is the family n[R_eff(e) \u2212 2(n\u22121)/(dn)] tight as n grows?",
+      "alternatives": [
+        "Is the order-1/n correction in Foster's exact mean also the scale of fluctuations of a typical edge resistance?",
+        "At fixed degree, does the scaled deviation of a typical edge's uniform-spanning-tree inclusion probability from its exact graph average remain bounded in probability?"
+      ],
+      "motivation": "The tree limit gives a natural leading resistance, and Foster's identity fixes the finite-graph edge mean. The aggregate identity cannot tell whether typical edges concentrate on its finite-size scale. A tightness result would constrain how short cycles and long return paths contribute to the finite-size response of a sparse network.",
+      "presuppositions": [
+        "Use unit conductances and let R_eff(e) denote effective resistance between the endpoints of e in the full graph, including e.",
+        "Sample uniformly from labeled connected simple d-regular graphs and then uniformly from their edges. Take n through admissible values with dn even.",
+        "Tightness refers to the joint graph-and-edge sampling law. The centering is the exact mean for every connected graph in the ensemble."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the finite-size fluctuations of electrical resistance in sparse random networks.",
+        "deletion_test": "Yes. Kirchhoff's laws and the finite graph distribution fix the complete resistance law.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove uniform tail control for the scaled centered resistance or exhibit a positive lower bound on tail probability persisting along graph sizes with arbitrarily large scaled thresholds.",
+      "seed_sources": [
+        {
+          "id": "url:https://bimsa.net/doc/publication/1575.pdf",
+          "first_author": "Nachmias",
+          "year": 2022,
+          "title": "The local limit of uniform spanning trees"
+        }
+      ]
+    },
+    {
+      "domain": "Computer science - distributed load balancing",
+      "generation_method": "Presupposition inversion",
+      "question": "In the two-choice supermarket model with n arrivals synchronized into one deterministic batch per unit time and independently operating rate-\u03bc servers for fixed \u03bc>1, is the stationary maximum queue length immediately after a batch log\u2082(log n)+O_P(1)?",
+      "alternatives": [
+        "Does double-logarithmic extreme-queue scaling with bounded fluctuations persist when smooth independent arrivals are replaced by synchronized bursts of one job per server on average?",
+        "With live queue updates inside each batch, does a periodic bulk arrival change the stationary extreme queue beyond a bounded random correction?"
+      ],
+      "motivation": "The Poisson-input supermarket model has sharply concentrated maximum queues. Scheduled work often arrives in bursts, and a common burst interrupts service entirely during a macroscopic sequence of routing decisions. A sharp bound would distinguish whether the classical extreme-queue scale depends on between-arrival service or primarily on the two-choice feedback.",
+      "presuppositions": [
+        "Each of n single-server queues has unlimited buffer. Service is exponential with common rate \u03bc, independent across servers and jobs.",
+        "At every integer time, route n jobs one at a time without intervening service. Each job draws two independent uniform server indices with replacement and joins the shorter queue using updated lengths and fair tie-breaking.",
+        "Observe the chain immediately after batches in its invariant law. Existence and uniqueness of that law are prerequisites to establish if needed. Keep \u03bc fixed above one as n grows."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the largest backlog generated by a specified routing and service process with synchronized arrivals.",
+        "deletion_test": "Yes. The arrival schedule, routing rule and service law fix the embedded queue-length chain.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove tightness of the maximum minus log\u2082(log n) in the invariant law, or prove divergence or nontight corrections under a concrete fixed \u03bc>1.",
+      "seed_sources": [
+        {
+          "id": "arxiv:math/0605639",
+          "first_author": "Luczak",
+          "year": 2006,
+          "title": "On the maximum queue length in the supermarket model"
+        }
+      ]
+    }
+  ]
+}
