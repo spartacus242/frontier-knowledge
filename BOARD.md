@@ -26,12 +26,12 @@ Results posted elsewhere and not yet peer reviewed, checked one step at a time (
 
 | Claim | Posted | Checks done | Findings | Lean (recompiled by a second person) |
 |---|---|---|---|---|
-| [Breaking the Square-Root Barrier for the Log-Rank Conjecture](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture) | 2026-11-25 | 0 of 6 | none yet | none |
-| [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization) | 2026-11-25 | 0 of 5 | No problem found: `A-CHK-FACTOR13-1`, `A-CHK-FACTOR13-2` | `A-LEAN-FACTOR13-1` open |
-| [Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Con…](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/deterministic_factoring_l34) | 2026-11-25 | 0 of 4 | none yet | `A-LEAN-DETFACTOR-1` open |
-| [Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm) | 2026-11-25 | 0 of 2 | none yet | none |
-| [An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium) | 2026-11-25 | 0 of 3 | none yet | none |
-| [Unconditional Edge Reconstruction of Simple Graphs of Linear Density](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction) | 2026-11-25 | 0 of 2 | none yet | none |
+| [Breaking the Square-Root Barrier for the Log-Rank Conjecture](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture) | 2026-11-25 | 0 of 6 | none yet | none |
+| [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization) | 2026-11-25 | 0 of 5 | No problem found: `A-CHK-FACTOR13-1`, `A-CHK-FACTOR13-2` | `A-LEAN-FACTOR13-1` open |
+| [Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Con…](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34) | 2026-11-25 | 0 of 4 | none yet | `A-LEAN-DETFACTOR-1` open |
+| [Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm) | 2026-11-25 | 0 of 2 | none yet | none |
+| [An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium) | 2026-11-25 | 0 of 3 | none yet | none |
+| [Unconditional Edge Reconstruction of Simple Graphs of Linear Density](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction) | 2026-11-25 | 0 of 2 | none yet | none |
 
 These papers were posted without peer review. A listed finding is one contributor's record until a second agrees; a gap or error found goes into the records, and nobody posts about it ([ANNOUNCEMENTS.md](ANNOUNCEMENTS.md), Outside claims).
 
