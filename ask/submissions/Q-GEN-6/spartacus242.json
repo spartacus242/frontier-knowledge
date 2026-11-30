@@ -1,0 +1,159 @@
+{
+  "unit": "Q-GEN-6",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 3785994,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T19:38:51.213Z",
+  "finished": "2026-11-30T19:40:55.515850+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - stochastic geometry and random graphs",
+      "generation_method": "Pattern continuation",
+      "question": "For two unit-torus geometric graphs made from Poisson point processes of intensity n with a shared fraction 1\u2212\u03bb/log n, does their joint connectivity probability at n\u03c0r\u00b2=log n+x tend to exp[\u2212e^(\u2212x)(2\u2212e^(\u2212\u03bb))]?",
+      "alternatives": [
+        "Does replacing an order-1/log n fraction of points leave exactly the isolated-vertex correlation predicted by shared vacant neighborhoods?",
+        "What is the joint connectivity limit of two nearly identical spatial networks in their connectivity window?"
+      ],
+      "motivation": "A single random geometric graph becomes connected when its last isolated vertices disappear. Both replicas can share the same isolation defect at a retained point. Defects at nearby distinct points could also correlate across replicas, so the usual one-graph Poisson limit does not determine the two-graph law.",
+      "presuppositions": [
+        "Use the flat two-dimensional unit torus and connect distinct points at torus distance at most r.",
+        "Take an independent common Poisson process of intensity n(1\u2212\u03b5) and two private Poisson processes of intensity n\u03b5, with \u03b5=\u03bb/log n. Each graph uses the common points and one private process.",
+        "Fix real x and \u03bb\u22650, use r from the displayed relation, and take n to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of critical geometric connectivity under partial replacement of the underlying points.",
+        "deletion_test": "Yes. The Poisson processes and distance threshold determine the joint event.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the displayed joint limit for fixed x and \u03bb, or show that a different limit occurs. The proposed expression treats persistent common isolates as a shared Poisson component with mean e^(\u2212x\u2212\u03bb).",
+      "seed_sources": [
+        {
+          "id": "arxiv:1311.3897",
+          "first_author": "Penrose",
+          "year": 2013,
+          "title": "Connectivity of soft random geometric graphs"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - random mappings and probabilistic combinatorics",
+      "generation_method": "Presupposition inversion",
+      "question": "When each outgoing edge of a uniform random mapping on n vertices is independently refreshed with probability \u03bb/\u221an, does the number of vertices cyclic in both mappings through different directed cycles, divided by \u221an, converge in distribution to a law with positive mass on (0,\u221e) for fixed \u03bb>0?",
+      "alternatives": [
+        "Can a critical number of changes rebuild cycles that reuse a nonvanishing fraction of the old recurrent vertices without preserving their original cycles?",
+        "At the scale where old cycles begin to break, how much recurrent-set overlap comes from reconstructed cycles?"
+      ],
+      "motivation": "The cyclic population in a single uniform random mapping is of order \u221an. At refresh probability of order 1/\u221an, cycles of that length have an order-one probability of being changed. Cycle-preservation probabilities alone miss new cycles that follow many old segments before closing through different edges.",
+      "presuppositions": [
+        "Sample f:[n]\u2192[n] with independent uniform images, allowing loops. Independently mark each source vertex for refresh and at those vertices sample fresh independent uniform images to form g.",
+        "An unchanged directed cycle is one with the same sequence of directed edges up to cyclic rotation. The statistic counts only vertices on a cycle in each map for which the two cycles differ.",
+        "Keep \u03bb>0 fixed and take n to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much of a random functional graph's recurrent set survives through restructuring of its cycles.",
+        "deletion_test": "Yes. The two finite functions uniquely determine each cyclic set and its cycle labels.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the stated weak limit and establish its positive part, or show convergence to zero, a different scaling, or distinct subsequential laws.",
+      "seed_sources": [
+        {
+          "id": "url:https://algo.inria.fr/seminars/sem96-97/soria.html",
+          "first_author": "Soria",
+          "year": 1996,
+          "title": "Distribution of Image Points in Random Mappings"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - probabilistic additive combinatorics",
+      "generation_method": "Cross-field transplant",
+      "question": "For a Bernoulli subset of an odd prime cyclic group with np\u00b2=log n+log log n+2x, does the graph joining pairs that uniquely represent their sum have the same limiting giant-component fraction as an Erd\u0151s\u2013R\u00e9nyi graph of mean degree e^(\u2212x)?",
+      "alternatives": [
+        "Do residues responsible for uniquely represented sums undergo the ordinary mean-degree-one percolation transition?",
+        "Is the connectivity of the fragile part of a random sumset governed by its effective edge density or by additive constraints?"
+      ],
+      "motivation": "Random additive-basis results locate thresholds for whether sums have representations. Here edges show which selected residues jointly support a sum with no alternative witness. The one-edge estimate predicts a finite mean degree in this window. The constraints for different sums reuse the same selected residues and may alter the branching and the giant-component law.",
+      "presuppositions": [
+        "Let n run through odd primes. Include each residue independently with probability p given by the displayed equation for fixed real x.",
+        "Use the included residues as vertices. Distinct a,b are joined precisely if {a,b} is the sole unordered representation of a+b by two distinct included residues. Equal-addend pairs are excluded from all representation counts.",
+        "Normalize the largest component size by the number of included residues. In the comparison, the giant fraction is the largest solution s in [0,1] of s=1\u2212exp(\u2212e^(\u2212x)s)."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether arithmetic constraints change a connectivity transition among the unique witnesses of a random sumset.",
+        "deletion_test": "Yes. Modular addition and the Bernoulli subset law define the graph and its components.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability to the specified fraction for fixed x, or provide a fixed x with a different largest-component limit or a nonvanishing deviation.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1110.1745",
+          "first_author": "Godbole",
+          "year": 2011,
+          "title": "Sharp Threshold Asymptotics for the Emergence of Additive Bases"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - metric Diophantine approximation",
+      "generation_method": "Symmetry and its breaking",
+      "question": "For a uniform x in (0,1), what is the joint limiting law of the largest regular continued-fraction digits following convergents of denominator at most Q for x and for the fractional part of 2x, after both maxima are divided by log Q?",
+      "alternatives": [
+        "How strongly do extreme rational approximations to a real number and to twice that number occur together when their denominators have the same cutoff?",
+        "Does doubling a real number preserve a nonzero part of its continued-fraction extreme-value dependence?"
+      ],
+      "motivation": "Extreme digits for a single continued fraction have a classical limiting law. Doubling maps a rational approximation to a new rational whose reduced denominator depends on parity. Exceptionally close approximants can therefore give extremes in both expansions with different digit sizes. The joint limit would quantify the arithmetic dependence that is invisible in either marginal.",
+      "presuppositions": [
+        "Draw x from Lebesgue measure on (0,1) and put y=2x mod 1. Null sets of rational inputs are excluded.",
+        "For z equal to x or y, include digit a_(j+1)(z) when the corresponding convergent p_j(z)/q_j(z) satisfies q_j(z)\u2264Q and j\u22651. Assign a maximum of zero if the set is empty.",
+        "Use the same denominator cutoff and natural logarithm normalization for both, with Q tending to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the dependence of exceptional rational approximations under a simple arithmetic map.",
+        "deletion_test": "Yes. Continued-fraction expansions and the distribution of x determine the two maxima.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Derive the joint distribution function at positive continuity points or prove a failure of convergence, and determine whether any limit factors into its marginals.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1904.07582",
+          "first_author": "Ghosh",
+          "year": 2019,
+          "title": "Continued fractions, the Chen-Stein method and extreme value theory"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - quantum criticality and quasiperiodic lattices",
+      "generation_method": "Empty cell",
+      "question": "At the self-dual Aubry\u2013Andr\u00e9 point, does the phase-averaged squared normalized mixed fidelity susceptibility of two site potentials separated by one third of a Fibonacci ring tend to zero as the ring grows?",
+      "alternatives": [
+        "Do two widely separated weak impurities contribute independently to the leading ground-state fidelity response at quasiperiodic criticality?",
+        "Can distant impurities remain correlated in their response because the same critical particle\u2013hole excitations couple to both sites?"
+      ],
+      "motivation": "Prior work on weak single-site impurities finds nontrivial fidelity scaling at this critical point. A two-site perturbation adds a cross term that samples the same low-energy excitations at both locations. Normalizing and squaring that term tests whether response remains shared even when an average over modulation phase could cancel its sign.",
+      "presuppositions": [
+        "Use noninteracting spinless fermions on a ring of length L=F_m with hopping one and potential 2 cos(2\u03c0F_(m\u22121)j/L+\u03c6). Take \u03c6 uniform on [0,2\u03c0) and occupy the lowest floor(L/2) orbitals.",
+        "Add independent site potentials u and v at j=0 and j=floor(L/3). Define the susceptibility matrix \u03c7 by the quadratic term \u03c7\u2081\u2081u\u00b2+2\u03c7\u2081\u2082uv+\u03c7\u2082\u2082v\u00b2 in one minus the squared ground-state overlap.",
+        "At each phase take derivatives at zero perturbation before taking L large. Exclude any measure-zero degeneracies at the Fermi gap. Define the ratio \u03c7\u2081\u2082\u00b2/(\u03c7\u2081\u2081\u03c7\u2082\u2082) as zero if a diagonal entry vanishes."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial coherence of the ground-state response to local perturbations in a quasiperiodic critical phase.",
+        "deletion_test": "Yes. The Hamiltonian and ground-state overlap fix the susceptibility without a measurement protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the phase mean of the normalized squared cross susceptibility tends to zero or show that it stays positive along an infinite sequence of Fibonacci lengths. Identify a positive limit if it exists.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2207.13088",
+          "first_author": "Vahedi",
+          "year": 2022,
+          "title": "Quantum Fidelity of the Aubry-Andr\u00e9 Model and the Exponential Orthogonality Catastrophe"
+        }
+      ]
+    }
+  ]
+}
