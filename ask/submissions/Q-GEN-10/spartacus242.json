@@ -1,0 +1,109 @@
+{
+  "unit": "Q-GEN-10",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 245506,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T21:28:43.941Z",
+  "finished": "2026-11-30T21:29:47.664909+00:00",
+  "candidates": [
+    {
+      "domain": "Biology - plant ecophysiology",
+      "question": "After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first?",
+      "alternatives": [
+        "Does drought history alter stomatal response speed in leaves formed entirely after recovery?",
+        "Do pre-existing and newly formed leaves differ in the priming effect relative to their respective age-matched controls?"
+      ],
+      "motivation": "A leaf-local carryover and a persistent whole-plant signal predict different protection for foliage produced between droughts. Separating the two would clarify which part of a growing canopy inherits drought experience.",
+      "presuppositions": [
+        "Compare previously dried and continuously watered plants of the same accession. Tag leaf cohorts and verify that the new cohort initiated after recovery. Match leaf developmental stage within each treatment contrast.",
+        "Require recovery of predawn water potential and baseline conductance. During rechallenge compare the time to half baseline stomatal conductance under matched leaf water-potential trajectories, light and evaporative demand."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence of drought experience across leaf development.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the treatment effect separately in both cohorts and their interaction. Local confinement requires faster closure in old leaves and equivalence within a prespecified biologically meaningful margin in new leaves. A reproducible acceleration in new leaves rules out confinement."
+    },
+    {
+      "domain": "Biology - animal navigation",
+      "question": "In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted?",
+      "alternatives": [
+        "Can reversing two familiar views switch a homing ant's choice at an otherwise identical fork?",
+        "Can a sequence distinguish two routes when both use the same landmarks and the current scene gives no route-specific cue?"
+      ],
+      "motivation": "An animal might select its next action from its current view or maintain a memory of the route segment it has just traversed. Reusing both views on both routes tests whether their order supplies context.",
+      "presuppositions": [
+        "Train individually marked Melophorus bagoti on balanced routes with sequences ABX and BAX predicting opposite rewarded exits at an identical junction. X is the same final approach in both sequences.",
+        "Test unrewarded zero-vector ants with equal delays, travel distances and approach bearings. Rotate and clean the apparatus and counterbalance view identities and exit assignments across ants."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about sequence-dependent retrieval of a navigational decision.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the within-ant difference in trained-exit choice when ABX replaces BAX, with counterbalanced assignments. Replicated reversal of preference supports order-dependent retrieval. A precise equivalence result after verified route learning bounds its contribution."
+    },
+    {
+      "domain": "Medicine - stroke rehabilitation and sleep",
+      "question": "During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within the same patient?",
+      "alternatives": [
+        "Do nights with a shift in spindle activity toward the injured hemisphere precede better retention?",
+        "At fixed bilateral spindle activity, does its lateral distribution predict which practice gains survive until morning?"
+      ],
+      "motivation": "If consolidation tracks the balance between hemispheres, total sleep duration or whole-scalp spindle counts could miss an important source of variation in recovery. The question concerns retention of a specific acquired skill.",
+      "presuppositions": [
+        "Follow adults with a first unilateral subcortical ischemic stroke and measurable hand movement across repeated training nights. Use counterbalanced equivalent sequences and fixed evening and morning test times.",
+        "Define retention as morning minus end-of-training performance at matched accuracy. Measure N2 spindle density over homologous sensorimotor sites with consistent referencing. Model within-person variation in the side difference at fixed bilateral mean, evening performance, N2 duration and time since stroke."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about lateralized sleep physiology and overnight retention during stroke recovery.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the signed within-patient association and its uncertainty in an independent cohort, with an untrained sequence as a specificity control. An interval excluding a prespecified meaningful positive effect would bound this proposed marker. The endpoint is predictive."
+    },
+    {
+      "domain": "Medicine - knee osteoarthritis",
+      "question": "In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded and loaded?",
+      "alternatives": [
+        "Does transient loss of meniscal coverage identify where cartilage will thin in the same knee?",
+        "Within one medial tibial plateau, is thinning faster in dynamically uncovered cartilage than in nearby persistently covered cartilage?"
+      ],
+      "motivation": "An unloaded image can show similar meniscal coverage over regions that experience different protection during standing. A spatially localized association would help distinguish a focal pathway of degeneration from a whole-knee marker of severity.",
+      "presuppositions": [
+        "Enroll knees with early medial disease, preserved baseline cartilage and no prior meniscal surgery. Register standardized loaded and unloaded baseline images to the same tibial bone surface.",
+        "Compare regions within a knee matched on baseline thickness, distance to the plateau rim and anteroposterior position. Quantify subsequent thickness change from unloaded scans at the same time of day, with readers blinded to coverage. Restrict inference to regions with suitable matches."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial distribution of subsequent cartilage loss in osteoarthritic knees.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Estimate the paired difference in annualized thinning with knee-level uncertainty and repeat-scan error bounds. Replication of excess thinning supports the association. Precision excluding a clinically meaningful difference would constrain its importance."
+    },
+    {
+      "domain": "Physics - experimental granular mechanics",
+      "question": "Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric?",
+      "alternatives": [
+        "Can a packing retain its trained contact orientation after losing its amplitude-selective readout?",
+        "As transverse excursion increases, which disappears first: the original-amplitude response or the contact anisotropy aligned with training?"
+      ],
+      "motivation": "These two observables probe different aspects of a trained packing. Distinct erasure thresholds would constrain theories that attribute amplitude memory entirely to the mean contact orientation.",
+      "presuppositions": [
+        "Use replicate frictional sphere packings at fixed confining pressure, grain properties and quasistatic rate. Train with repeated symmetric xy shear of amplitude A to a stationary cyclic response. Apply one symmetric xz cycle of amplitude B and return to zero strain.",
+        "Use separate replicas for destructive readouts. Measure amplitude memory by the change of slope near A in residual particle displacement versus xy probe amplitude relative to untrained controls. Measure fabric by projection of the contact-normal tensor onto its trained deviatoric direction before probing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relative stability of two memories in a sheared granular solid.",
+        "deletion_test": "Yes. The physical or biological response exists independently of the instruments used to observe it.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Map both mean signals versus B/A, normalized by their trained B=0 excess above untrained controls. Compare the first half-height crossings with uncertainties and repeat at two system sizes. Coincident, reversed or absent crossings would contradict or limit the proposed ordering."
+    }
+  ]
+}
