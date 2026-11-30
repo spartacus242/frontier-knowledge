@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-9-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For two Gaussian walks with increment correlation one half, what is the decay ex",
+  "statement": "For two Gaussian walks with increment correlation one half, what is the decay exponent for their lower convex minorants to share a vertex in the middle third of their common time interval?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random convex geometry",
+      "question": "For two Gaussian walks with increment correlation one half, what is the decay exponent for their lower convex minorants to share a vertex in the middle third of their common time interval?",
+      "alternatives": [
+        "How often is the same bulk time exposed from below on both walk graphs?",
+        "At what power of the walk length does the probability of a shared bulk support time decay?"
+      ],
+      "presuppositions": [
+        "At each integer time take an independent bivariate Gaussian increment of zero mean, unit marginal variances and correlation 1/2. Start both walks at zero and stop at time n.",
+        "Take the lower convex hull of each time-height point set. The event requires a common integer vertex time between n/3 and 2n/3, inclusive."
+      ],
+      "motivation": "Common supporting times measure which features of a noisy cumulative signal survive a correlated perturbation. The two supporting slopes may differ, so simple comparisons of simultaneous minima do not determine this probability.",
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of exposed bulk vertices under correlated noise",
+        "deletion_test": "Yes. The stability of exposed bulk vertices under correlated noise is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Identify the limit of minus log event probability divided by log n, or prove that this ratio fails to converge."
+    },
+    "area": "Mathematics - random convex geometry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-9"
+  ],
+  "statement_sha256": "448d74e34eab1196bb9450fabeaa8de97fe4c3ada294e83f48a5de757e4b0530"
+}

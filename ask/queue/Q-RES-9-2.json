@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-9-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a uniform rooted plane full binary tree with n leaves, what is the asymptotic",
+  "statement": "In a uniform rooted plane full binary tree with n leaves, what is the asymptotic order of the probability that removing one uniformly chosen leaf lowers the Horton-Strahler number of the root?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - probabilistic combinatorics",
+      "question": "In a uniform rooted plane full binary tree with n leaves, what is the asymptotic order of the probability that removing one uniformly chosen leaf lowers the Horton-Strahler number of the root?",
+      "alternatives": [
+        "How sensitive is the register number of a Catalan tree to one random pruning?",
+        "At what rate does a uniformly marked leaf control the tree's root order?"
+      ],
+      "presuppositions": [
+        "Every ordered full binary tree shape with n leaves has equal probability. Delete the marked leaf and suppress its parent, promoting its sibling subtree, including at the root.",
+        "A leaf has order one. A parent takes the larger child order if they differ, and one plus their common order otherwise."
+      ],
+      "motivation": "The root order measures the register requirement of a binary expression tree under optimal evaluation. Its marginal distribution does not determine how often a local simplification changes that requirement.",
+      "depth": {
+        "object_test": "The answer would be a fact about the sensitivity of a tree's register requirement to pruning",
+        "deletion_test": "Yes. The sensitivity of a tree's register requirement to pruning is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Give matching upper and lower bounds up to fixed constant factors, allowing oscillations with tree size."
+    },
+    "area": "Mathematics - probabilistic combinatorics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-9"
+  ],
+  "statement_sha256": "980a959a1171a4aa174bf856a8bd9a4402ab872d17b262080ee26de432a306a0"
+}

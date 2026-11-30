@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-9-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the minimum-total-length bipartite matching of two independent samples of n u",
+  "statement": "In the minimum-total-length bipartite matching of two independent samples of n uniform points in the unit square, what is the asymptotic order of the expected number of matched segments crossing the vertical midline?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - Euclidean optimization",
+      "question": "In the minimum-total-length bipartite matching of two independent samples of n uniform points in the unit square, what is the asymptotic order of the expected number of matched segments crossing the vertical midline?",
+      "alternatives": [
+        "How much traffic crosses a fixed bisector in optimal planar bipartite transport?",
+        "Is midline traffic of the same order as the square-root count imbalance, or does two-way traffic increase its order?"
+      ],
+      "presuppositions": [
+        "Each color has exactly n iid uniform points. Match every red point to a distinct blue point using Euclidean length as cost. Break ties lexicographically by sample labels.",
+        "Count a segment if its endpoints lie in opposite open half-squares. Count crossings in either direction."
+      ],
+      "motivation": "The imbalance between the two halves forces transport of square-root order, but opposite-direction crossings cancel from that lower bound. Determining gross traffic would connect multiscale transport costs to the burden on a particular interface.",
+      "depth": {
+        "object_test": "The answer would be a fact about the gross flow across a spatial interface in an optimal random matching",
+        "deletion_test": "Yes. The gross flow across a spatial interface in an optimal random matching is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove matching asymptotic upper and lower bounds up to multiplicative constants, including any growing logarithmic factor."
+    },
+    "area": "Mathematics - Euclidean optimization"
+  },
+  "distinct_from_units": [
+    "Q-GEN-9"
+  ],
+  "statement_sha256": "1f5616def80cc637f3c251b4707e460e65858976f3f484212cbf0977c51e546f"
+}

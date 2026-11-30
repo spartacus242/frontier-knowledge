@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-9-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For n symbols with iid exponential weights, does the fraction of sibling leaf pa",
+  "statement": "For n symbols with iid exponential weights, does the fraction of sibling leaf pairs in a Huffman tree that remain siblings after one weight is redrawn converge to one in probability?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - prefix coding",
+      "question": "For n symbols with iid exponential weights, does the fraction of sibling leaf pairs in a Huffman tree that remain siblings after one weight is redrawn converge to one in probability?",
+      "alternatives": [
+        "Does a single random frequency revision preserve almost all bottom-level pairings?",
+        "Can one resampling break a positive fraction of the original sibling pairs with probability bounded away from zero?"
+      ],
+      "presuppositions": [
+        "Choose the revised label uniformly. Redraw its weight independently from the same unit-rate exponential law. Use unnormalized weights in both runs.",
+        "Repeatedly merge the two lowest weights. Count unordered pairs of original labels sharing a parent, dividing the number surviving by the original number of such pairs. Ties have probability zero."
+      ],
+      "motivation": "Optimal code lengths can stay nearly unchanged while the decoding tree changes. Sibling survival measures structural stability at the level of individual symbols, where a revised merge order can propagate through many pairings.",
+      "depth": {
+        "object_test": "The answer would be a fact about the sensitivity of Huffman sibling relationships to frequency fluctuations",
+        "deletion_test": "Yes. The sensitivity of Huffman sibling relationships to frequency fluctuations is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to one, or find fixed positive epsilon and delta and infinitely many n with probability at least delta of losing a fraction epsilon."
+    },
+    "area": "Computer science - prefix coding"
+  },
+  "distinct_from_units": [
+    "Q-GEN-9"
+  ],
+  "statement_sha256": "a5d3a8aa05112b2ad9ee96bfe84f36e9736974d46297725631f19f77d081fbb3"
+}

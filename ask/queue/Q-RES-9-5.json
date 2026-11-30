@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-9-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For n iid uniform points in the unit cube, does the largest number of previously",
+  "statement": "For n iid uniform points in the unit cube, does the largest number of previously dominated points exposed by deleting a single maximal point, divided by log log n, converge in probability to a positive finite constant?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random partial orders",
+      "question": "For n iid uniform points in the unit cube, does the largest number of previously dominated points exposed by deleting a single maximal point, divided by log log n, converge in probability to a positive finite constant?",
+      "alternatives": [
+        "How large is the greatest one-point exposure on a random three-dimensional Pareto frontier?",
+        "Is the worst single deletion governed by a deterministic double-logarithmic scale?"
+      ],
+      "presuppositions": [
+        "Use coordinatewise dominance, larger in each coordinate, with equality events of probability zero. For each original maximal point delete it alone and count newly maximal points among the survivors.",
+        "Maximize the count over original maximal points. Use natural logarithms and n tending to infinity."
+      ],
+      "motivation": "A frontier can contain many maxima that conceal no uniquely dominated points and a few that conceal large groups. The worst deletion quantifies how much information the frontier can hide behind one apparent optimum.",
+      "depth": {
+        "object_test": "The answer would be a fact about the extremal exposure created by deleting a Pareto optimum",
+        "deletion_test": "Yes. The extremal exposure created by deleting a Pareto optimum is determined by the specified finite random model and its limiting sequence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine the limit and its value or disprove convergence to a positive finite constant by bounds or limiting fluctuations."
+    },
+    "area": "Mathematics - random partial orders"
+  },
+  "distinct_from_units": [
+    "Q-GEN-9"
+  ],
+  "statement_sha256": "15fa119fb28612d78c292e511b6b9c951b77696483c85fc10408bf832c4cb856"
+}
