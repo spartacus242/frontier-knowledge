@@ -89,10 +89,11 @@ def results(units):
                     none = sum(1 for x in recs if x.get("result") == "None")
                     pieces.append({"id": k, "records": min(none, units[k].get("replicas", 1)),
                                    "want": units[k].get("replicas", 1),
-                                   "found": any(x.get("result") == "Found" for x in recs)})
+                                   "found": any(x.get("result") == "Found" for x in recs),
+                                   "retired": U.retired(units[k]) and not U.done(units[k])})
             row.update(kind="pieces", family=r["piece_family"], pieces=pieces, want=len(pieces),
                        have=sum(1 for p in pieces if p["records"] >= p["want"]),
-                       refuted=any(p["found"] for p in pieces))
+                       refuted=any(p["found"] for p in pieces), retired=sum(p["retired"] for p in pieces))
         row["inside_confirmed"] = row["inside"].lower().startswith("confirmed")
         row.update(rung=rung(r, row), importance=r.get("importance") if r.get("importance") in (1, 2, 3, 4) else 4,
                    novelty_confirmed=bool(r.get("novelty_confirmed")),
@@ -197,11 +198,12 @@ def main():
     people, days, by_type, open_by_field, models = {}, {}, {}, {}, {}
     total_records = 0
     for uid, u in units.items():
-        t = by_type.setdefault(u["type"], {"type": u["type"], "area": U.area(uid), "units": 0, "done": 0})
+        t = by_type.setdefault(u["type"], {"type": u["type"], "area": U.area(uid), "units": 0, "done": 0, "retired": 0})
         t["units"] += 1
         fin = U.done(u)
         t["done"] += fin
-        if not fin and not u.get("maintainers_only"):
+        t["retired"] += not fin and U.retired(u)     # kept on record, not done, and not open
+        if not fin and not U.retired(u) and not u.get("maintainers_only"):
             f = unit_field(u, ledger_field)
             o = open_by_field.setdefault(f, {"field": f, "ask": 0, "answer": 0, "frontier": 0})
             o[U.area(uid)] += 1
@@ -247,6 +249,7 @@ def main():
     data = {
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "units": {"total": len(units), "done": sum(t["done"] for t in by_type.values()),
+                  "retired": sum(t["retired"] for t in by_type.values()),
                   "by_type": sorted(by_type.values(), key=lambda t: (t["area"], t["type"]))},
         "records": {"total": total_records, "by_day": [{"date": d, "n": n} for d, n in sorted(days.items())]},
         "contributors": board,

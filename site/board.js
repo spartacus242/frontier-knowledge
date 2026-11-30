@@ -144,6 +144,15 @@
     var grid = $('help-grid');
     if (!grid) return;
     var JOIN = 'https://raw.githubusercontent.com/spartacus242/frontier-knowledge/HEAD/JOIN.txt';
+    // A card for one type of unit is hidden while the records show none of that type open (all done or retired).
+    if (D && D.units && D.units.by_type) {
+      var openOf = {};
+      D.units.by_type.forEach(function (t) { openOf[t.type] = t.units - t.done - (t.retired || 0); });
+      Array.prototype.forEach.call(grid.querySelectorAll('.card.task'), function (card) {
+        var m = /--type (\S+)/.exec(card.getAttribute('data-next') || '');
+        if (m && openOf[m[1]] === 0) card.hidden = true;
+      });
+    }
     function promptFor(card) {
       var alt = card.getAttribute('data-alt'), note = card.getAttribute('data-note');
       return 'Read ' + JOIN + ' and follow it, with one change: I want this run spent on one kind of work.\n\n' +
@@ -234,7 +243,7 @@
     var v = T[b.getAttribute('data-led')];
     if (typeof v === 'number') b.textContent = fmt(v);
   });
-  var open = D.units.total - D.units.done;
+  var open = D.units.total - D.units.done - (D.units.retired || 0);
   if ($('units-open')) $('units-open').textContent = fmt(open);
   countUp();
 
@@ -338,11 +347,15 @@
       if (r.kind !== 'pieces' || !r.pieces || !r.pieces.length || $('pieces').childNodes.length) return;
       $('pieces-panel').hidden = false;
       $('pieces-title').textContent = 'One proof, ' + r.pieces.length + ' pieces: ' + short(r.claim);
-      $('pieces-note').textContent = 'A lead, not a result. Each square is about an hour of CPU, run twice by different people. ' +
-        r.have + ' of ' + r.want + ' settled. Hover or tab through to see each one.';
+      $('pieces-note').textContent = r.refuted
+        ? 'Refuted: one piece found a set of the claimed size, so the claim is withdrawn' +
+          (r.retired ? ' and the other ' + r.retired + ' pieces were retired without a run, their records kept' : '') + '. Hover or tab through to see each one.'
+        : 'A lead, not a result. Each square is about an hour of CPU, run twice by different people. ' +
+          r.have + ' of ' + r.want + ' settled. Hover or tab through to see each one.';
       r.pieces.forEach(function (p) {
         var k = p.found ? 'x' : String(Math.min(p.records, 2));
-        var say = p.found ? 'a witness was found' : p.records >= p.want ? 'settled' : plural(p.records, 'record', 'records') + ' of ' + p.want;
+        var say = p.found ? 'a witness was found' : p.records >= p.want ? 'settled' :
+          (p.retired ? 'retired, ' : '') + plural(p.records, 'record', 'records') + ' of ' + p.want;
         $('pieces').appendChild(el('span', { 'data-k': k, 'data-tip': p.id + ': ' + say, tabindex: '0', 'aria-label': p.id + ': ' + say }));
       });
     });

@@ -246,10 +246,10 @@
   function workLine(x) {
     if (!x.work.length) return null;
     var parts = x.work.map(function (w) {
-      var left = w.units - w.done;
-      return w.what + (w.units > 1 ? ' (' + left + ' of ' + plural(w.units, 'unit', 'units') + ' left)' : left ? '' : ' (finished)');
+      var left = w.units - w.done - (w.retired || 0);
+      return w.what + (w.units > 1 ? ' (' + left + ' of ' + plural(w.units, 'unit', 'units') + ' left)' : left ? '' : w.retired ? ' (retired)' : ' (finished)');
     });
-    var needs = x.work.filter(function (w) { return w.units > w.done && w.needs; }).map(function (w) { return w.needs; });
+    var needs = x.work.filter(function (w) { return w.units > w.done + (w.retired || 0) && w.needs; }).map(function (w) { return w.needs; });
     return el('p', { 'class': 'work' }, [el('strong', { text: x.open ? 'Work open: ' : 'Work: ' }), parts.join('; ') + '.',
       needs.length ? ' Needs ' + needs[0] + '.' : '']);
   }
