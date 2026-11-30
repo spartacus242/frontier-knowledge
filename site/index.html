@@ -360,8 +360,8 @@
   <div class="pulse" id="status">
     <div class="wrap">
       <div class="nums">
-        <div class="num-tile"><b data-led="tried" data-count>240</b><span>candidate questions tried</span></div>
-        <div class="num-tile hot"><b data-led="Provisional" data-count>117</b><span>still standing</span></div>
+        <div class="num-tile"><b data-led="tried" data-count>295</b><span>candidate questions tried</span></div>
+        <div class="num-tile hot"><b data-led="standing" data-count>172</b><span>still standing, <span data-led="checking" style="display:inline;margin:0">55</span> of them not yet judged</span></div>
         <div class="num-tile"><b data-led="Rejected" data-count>123</b><span>rejected, each with its reason</span></div>
         <div class="num-tile"><b data-led="Validated" data-count>0</b><span>validated, which is meant to be hard</span></div>
         <div class="num-tile"><b id="units-open" data-count>123</b><span>units of work open now</span></div>
@@ -480,15 +480,16 @@
       <div class="gauntlet">
         <div class="card reveal">
           <h3>What happened to every question tried</h3>
-          <div class="funnel" id="funnel" role="img" aria-label="Questions tried, rejected, still standing and validated">
-            <div class="fn-row"><div class="lab"><span>Tried</span><b data-led="tried">240</b></div><div class="fn-bar"><i data-w="tried" style="background:var(--neutral)"></i></div></div>
+          <div class="funnel" id="funnel" role="img" aria-label="Questions tried, rejected, still being checked, still standing and validated">
+            <div class="fn-row"><div class="lab"><span>Tried</span><b data-led="tried">295</b></div><div class="fn-bar"><i data-w="tried" style="background:var(--neutral)"></i></div></div>
             <div class="fn-row"><div class="lab"><span>Rejected, with a reason</span><b data-led="Rejected">123</b></div><div class="fn-bar"><i data-w="Rejected" style="background:var(--bad);opacity:.75"></i></div></div>
+            <div class="fn-row"><div class="lab"><span>Still being checked, no verdict yet</span><b data-led="checking">55</b></div><div class="fn-bar"><i data-w="checking" style="background:var(--s1);opacity:.45"></i></div></div>
             <div class="fn-row"><div class="lab"><span>Still standing (provisional)</span><b data-led="Provisional">117</b></div><div class="fn-bar"><i data-w="Provisional" style="background:var(--s1)"></i></div></div>
             <div class="fn-row zero"><div class="lab"><span>Validated</span><b data-led="Validated">0</b></div><div class="fn-bar"><i data-w="Validated" style="background:var(--s2)"></i></div></div>
           </div>
           <div id="by-field-box" hidden>
             <h3 style="font-size:16px;margin-top:22px">By field</h3>
-            <div class="legend"><span><i style="background:var(--s2)"></i>validated</span><span><i style="background:var(--s1)"></i>still standing</span><span><i style="background:var(--neutral)"></i>rejected</span></div>
+            <div class="legend"><span><i style="background:var(--s2)"></i>validated</span><span><i style="background:var(--s1)"></i>still standing</span><span><i style="background:var(--s1);opacity:.45"></i>being checked</span><span><i style="background:var(--neutral)"></i>rejected</span></div>
             <div id="ledger-by-field"></div>
           </div>
         </div>
@@ -573,7 +574,7 @@
           <div class="lb-wrap" id="models"></div>
         </div>
         <div class="tabpanel" role="tabpanel" id="tp-time" aria-labelledby="tb-time" hidden>
-          <p class="note">Running totals: every candidate question tried, and those still standing.</p>
+          <p class="note" id="time-note">Running totals: every candidate question tried, and those still standing.</p>
           <div id="timeline"></div>
         </div>
         <div class="tabpanel" role="tabpanel" id="tp-open" aria-labelledby="tb-open" hidden>
