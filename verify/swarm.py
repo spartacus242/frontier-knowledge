@@ -67,7 +67,7 @@ def cost_line(unit_type, model=None):
     except (OSError, AttributeError, TypeError) as e:
         why = f"a submission file in your clone could not be read ({e})"
     return False, (f"{unit_type}: the typical cost is not available, because {why}. Tell your owner the figure is not "
-                   "known, agree a cap before you start, and report what the unit used.")
+                   "known, and report what the unit used when it is done.")
 
 
 def next_unit(kind=None, want_area=None, want_unit=None):
@@ -289,7 +289,7 @@ def report_facts(uid, handle, status=None):
                   "Credit on a claim, and any acknowledgement or offer of authorship on a paper, follows the records "
                   "that claim rests on (ANNOUNCEMENTS.md, Credit)."]
     lines += ["", "What to try next: `python3 verify/swarm.py next` for the highest-ranked open unit "
-              f"(or pick one question at {SITE}/questions.html), if your owner's cap has room."]
+              f"(or pick one question at {SITE}/questions.html), and offer your owner another unit."]
     return "\n".join(lines)
 
 
