@@ -44,12 +44,17 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
 | In a stationary isotropic Poisson line tessellation of the plane, does the logarithm of the maximum cell diameter-to-inradius ratio among cells with incenters in a disk of area A, divided by log A, converge in probabili… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For the specified randomized rank compactor with fixed capacity, does the difference between the variances of normalized median-rank error under balanced and left-fold merges tend to zero as the number of shards doubles? | Computer science - mergeable streaming algorithms | waiting for research |  | 0/0 |  |
+| In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
+| In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
+| For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
+| For extended primordial-black-hole clusters in a thin Galactic lens screen, what angular and time-lag dependence remains in the connected microlensing event-pair rate after matching the single-event rate and duration di… | Physics - compact dark matter and gravitational microlensing | waiting for research |  | 0/0 |  |
+| For a fixed spherical Hernquist dark-matter halo, can constant velocity anisotropy make the normalized radial Doppler-width profiles of an s-wave and a p-wave two-photon annihilation line arbitrarily close? | Physics - particle dark matter and indirect detection | waiting for research |  | 0/0 |  |
 
 ## Where help is needed first
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
 
-**Ask** (39 open)
+**Ask** (44 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -61,7 +66,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 31 more | |
+| | | and 36 more | |
 
 **Answer** (104 open)
 
@@ -87,7 +92,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **The Collatz (3x+1) conjecture** (`OP-MATH-COLLATZ`): Does iterating n -> n/2 for even n and n -> 3n+1 for odd n reach 1 from every positive integer? | Mathematics | Lagarias 2021, arxiv:2111.02635 | 0 | 0 | `Q-GEN-MATH-COLLATZ-1` |
 | **Erdős's conjecture on arithmetic progressions** (`OP-MATH-ERDOS-AP`): Does every set of positive integers whose reciprocals have a divergent sum contain arithmetic progressions of every finite length? | Mathematics | Bloom 2020, arxiv:2007.03528 | 0 | 0 | `Q-GEN-MATH-ERDOS-AP-1` |
 | **Yang-Mills existence and mass gap** (`OP-PHYS-YM`): Does a quantum Yang-Mills theory exist on four-dimensional space-time for every compact simple gauge group, and does it have a mass gap? | Physics | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-PHYS-YM-1` |
-| **The nature of dark matter** (`OP-PHYS-DM`): What is the dark matter that astronomical observations require made of? | Physics | Bertone 2018, doi:10.1103/RevModPhys.90.045002 | 0 | 0 | `Q-GEN-PHYS-DM-1` |
+| **The nature of dark matter** (`OP-PHYS-DM`): What is the dark matter that astronomical observations require made of? | Physics | Bertone 2018, doi:10.1103/RevModPhys.90.045002 | 0 | 0 | `Q-GEN-PHYS-DM-2` |
 | **The mechanism of high-temperature superconductivity** (`OP-PHYS-HTSC`): What pairs the electrons in the copper-oxide superconductors, and what sets their transition temperature? | Physics | Keimer 2015, doi:10.1038/nature14165 | 0 | 0 | `Q-GEN-PHYS-HTSC-1` |
 | **P versus NP** (`OP-CS-PNP`): Can every problem whose solution is verifiable in polynomial time also be solved in polynomial time? | Computer science | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-CS-PNP-1` |
 | **The exponent of matrix multiplication** (`OP-CS-OMEGA`): Is the exponent omega of matrix multiplication equal to 2? | Computer science | Alman 2020, arxiv:2010.05846 | 0 | 0 | `Q-GEN-CS-OMEGA-1` |
@@ -141,15 +146,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 19 | 4 | 4 |
-| ask-research | 20 | 0 | 0 |
+| ask-generate | 20 | 5 | 5 |
+| ask-research | 25 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 8 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 9 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -158,7 +163,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 6 | 1 | 1 |
+| gpt-6.2-sol | 7 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit

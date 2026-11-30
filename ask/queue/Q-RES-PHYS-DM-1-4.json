@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-PHYS-DM-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For extended primordial-black-hole clusters in a thin Galactic lens screen, what",
+  "statement": "For extended primordial-black-hole clusters in a thin Galactic lens screen, what angular and time-lag dependence remains in the connected microlensing event-pair rate after matching the single-event rate and duration distribution to an unclustered population?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - compact dark matter and gravitational microlensing",
+      "generation_method": "Empty cell",
+      "question": "For extended primordial-black-hole clusters in a thin Galactic lens screen, what angular and time-lag dependence remains in the connected microlensing event-pair rate after matching the single-event rate and duration distribution to an unclustered population?",
+      "alternatives": [
+        "Can two compact-lens populations with identical single-star microlensing statistics be distinguished by which neighboring stars are lensed at related times?",
+        "Does a cluster leave an angular and temporal correlation in microlensing above the repeat-event signal of an individual moving lens?"
+      ],
+      "motivation": "Primordial-black-hole clustering can alter microlensing counts and durations, but those single-event statistics do not retain which stellar sightlines are affected together. A moving extended cluster can give multiple lenses a shared position and bulk velocity. That gives a possible joint signature even when the one-event distribution is held fixed.",
+      "presuppositions": [
+        "Use equal-mass primordial black holes in a constant-distance thin screen, point stars at a common larger distance and low aggregate microlensing optical depth. Cluster centers form a homogeneous Poisson process in the screen.",
+        "Let each center have N≥2 members sampled from an isotropic phase-space equilibrium Plummer model with fixed scale radius r_c and a common center transverse velocity drawn from an isotropic Gaussian law. Work where projected intra-cluster optical depth is also small enough for single-lens event counting.",
+        "An event is an individual Einstein-radius crossing with a defined time of closest approach. Take the distinct-star connected pair rate as a function of angular separation and lag.",
+        "The control has independently positioned lenses with the same surface density and the same marginal transverse-velocity distribution. Include or subtract the repeated-lensing contribution from a single object consistently in both ensembles."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about correlated gravitational-lensing events arising from the spatial and kinematic organization of compact dark objects.",
+        "deletion_test": "Yes. The source positions and motions of the compact masses fix their lensing event-pair statistics.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Calculate the leading excess connected pair rate and its scales relative to r_c divided by the lens distance and the cluster crossing time. Show where its dependence on angular separation and lag survives, or provide a bound showing that it vanishes in the stated limit.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2203.04209",
+          "first_author": "Gorton",
+          "year": 2022,
+          "title": "Effect of clustering on primordial black hole microlensing constraints"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A surviving excess would characterize a joint gravitational signature of a clustered compact-object contribution to dark matter that is absent from an unclustered control matched in one-event properties. A null bound would restrict the usefulness of event pairs for testing that contribution."
+        }
+      ]
+    },
+    "area": "Physics - compact dark matter and gravitational microlensing"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-DM-1"
+  ],
+  "statement_sha256": "e8ca5608cfa8c1565e5e62181c9200da943365fca454a1bf2001ce0a7e6b7328"
+}

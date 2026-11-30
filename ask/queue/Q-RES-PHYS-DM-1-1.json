@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-PHYS-DM-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an optically thin head-on merger of two equal dark-matter halos, does a fourt",
+  "statement": "In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the fourth angular moment of escaping debris after first passage?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - self-interacting dark matter and halo dynamics",
+      "generation_method": "Presupposition inversion",
+      "question": "In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the fourth angular moment of escaping debris after first passage?",
+      "alternatives": [
+        "Can the directions of escaped dark matter retain information about scattering angles that a matched viscosity cross section leaves unspecified?",
+        "Does a matched transport cross section also match the fourth angular moment of outgoing matter in the first-passage debris field?"
+      ],
+      "motivation": "Halo-merger calculations find that angular scattering laws can produce different offsets and morphologies at matched transport strength. The escape cut selects a particular region of postcollision phase space. The fourth angular moment provides a way to test whether that selection retains information in a higher angular moment of the microscopic kernel.",
+      "presuppositions": [
+        "Start two identical isotropic collisionless Plummer equilibria of mass M and scale radius a from rest at center separation 8a, with no baryons or angular momentum. Define the time origin by first coincident passage of their centers in the collisionless control.",
+        "Use elastic equal-mass scattering with the symmetric center-of-mass kernel dσ/dΩ = σ₀[1+ε P₄(cos θ)]/(4π) for small |ε|. Orthogonality keeps both the total cross section and the sin²θ-weighted viscosity cross section fixed.",
+        "At time 2 sqrt(a³/GM) after first passage, count mass at radius greater than 4a from the system center with outward radial velocity and positive instantaneous energy in the total potential normalized at infinity. Weight each mass element by P₄ of its radial-direction cosine to the collision axis and divide by 2M.",
+        "Take an optically thin limit in τ₀=(σ₀/m)M/(πa²), and evaluate the change to first order in ε at zero."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the angular composition of escaping matter after a dark-halo collision.",
+        "deletion_test": "Yes. The scattering law and gravitational evolution fix the debris moment without a telescope or analysis protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine whether the derivative of the debris moment with respect to ε, divided by τ₀, has a nonzero limit as τ₀ tends to zero. Compute its sign and magnitude or show cancellation in the specified merger.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2109.10035",
+          "first_author": "Fischer",
+          "year": 2021,
+          "title": "Unequal-mass mergers of dark matter haloes with rare and frequent self-interactions"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A nonzero fourth-moment response would establish that merger debris can retain information about the angular dependence of dark-matter scattering even when two cross sections used to summarize collisions agree. A zero result would constrain this proposed route to distinguishing interaction kernels."
+        }
+      ]
+    },
+    "area": "Physics - self-interacting dark matter and halo dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-DM-1"
+  ],
+  "statement_sha256": "40cc0c69608b1d9e85cca7f9679f80bc0383c6a0f6a71ccd50cf4acde9ecc0db"
+}

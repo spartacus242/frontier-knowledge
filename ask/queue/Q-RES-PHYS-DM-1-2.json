@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-PHYS-DM-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a local galactic shearing sheet, does the separation at which radial-velocity",
+  "statement": "In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one shear time in the short wave-correlation-time limit?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - ultralight dark matter and stellar dynamics",
+      "generation_method": "Unlinked literatures",
+      "question": "In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one shear time in the short wave-correlation-time limit?",
+      "alternatives": [
+        "Do two streams at different guiding centers retain a common velocity imprint on the scale of the ultralight field's wavelength once their orbital advection differs?",
+        "Is the coherence scale of the stellar response controlled by the wave field or erased by differential streaming?"
+      ],
+      "motivation": "Wave interference in a virialized ultralight halo drives fluctuations in individual stellar streams. Two streams traversing the same evolving gravitational field may also share a signal. A dependence on their separation tests spatial coherence of the force rather than just the amount of single-stream heating.",
+      "presuppositions": [
+        "Use a nonrelativistic complex Gaussian random-wave field with independent plane-wave amplitudes and an isotropic Maxwellian mode-velocity distribution of one-dimensional dispersion σ. Let ℓ=ℏ/(mσ) and τ=ℓ/σ. Obtain the fluctuating force from Poisson's equation after removing the mean density.",
+        "Use two infinitely thin coeval test-particle lines at distinct fixed guiding-center coordinates separated by d, with unperturbed motion along the lines set by a local flat-rotation-curve shear of magnitude Ω. Work to first order in the fluctuating force and neglect stellar self-gravity.",
+        "Integrate radial acceleration along each unperturbed trajectory for time T=1/Ω. At longitudinal wavenumber k=1/ℓ use the magnitude-squared coherence |P₁₂|²/(P₁₁P₂₂) of the two velocity-kick fields in initial comoving stream coordinates.",
+        "Define the half-coherence separation as the infimum of positive d at which this statistic is at most one half, with infinity assigned if there is no crossing. Take Ωτ→0 at fixed ΩT in a local model with the outer scale large compared with ℓ."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how wave-induced gravitational fluctuations drive correlated motions in nearby stellar structures.",
+        "deletion_test": "Yes. The wave density, gravity and tracer trajectories determine the coherence.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Derive the limiting separation-dependent coherence and show whether the first half-coherence crossing divided by ℓ has a finite positive limit. If it does, determine the constant under these assumptions.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2011.13141",
+          "first_author": "Dalal",
+          "year": 2020,
+          "title": "Don't cross the streams: caustics from Fuzzy Dark Matter"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A predicted separation scale tied to the de Broglie wavelength would supply a differential gravitational signature of ultralight wave dark matter and a potential mass diagnostic. A washed-out scale would delimit when joint stellar motions can provide that evidence."
+        }
+      ]
+    },
+    "area": "Physics - ultralight dark matter and stellar dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-DM-1"
+  ],
+  "statement_sha256": "0ade702efaf755f0a809bf21a58d3c47d83299e9466dd054d2dba6980288de6e"
+}

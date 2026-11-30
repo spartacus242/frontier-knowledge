@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-PHYS-DM-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a fixed spherical Hernquist dark-matter halo, can constant velocity anisotro",
+  "statement": "For a fixed spherical Hernquist dark-matter halo, can constant velocity anisotropy make the normalized radial Doppler-width profiles of an s-wave and a p-wave two-photon annihilation line arbitrarily close?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - particle dark matter and indirect detection",
+      "generation_method": "Limits",
+      "question": "For a fixed spherical Hernquist dark-matter halo, can constant velocity anisotropy make the normalized radial Doppler-width profiles of an s-wave and a p-wave two-photon annihilation line arbitrarily close?",
+      "alternatives": [
+        "Within the same equilibrium density profile, can changing orbital anisotropy hide the difference between velocity-independent and velocity-weighted annihilation in the radial shape of a photon line?",
+        "Does linewidth as a function of projected radius distinguish the two annihilation laws after allowing anisotropy and an overall width normalization to vary?"
+      ],
+      "motivation": "Velocity-dependent effective J-factors weight the relative speeds of annihilating pairs. The leading photon Doppler shift instead depends on the pair's center-of-mass velocity component. The radial linewidth samples both through the pair distribution and could in principle constrain the interaction law even with uncertain absolute flux.",
+      "presuppositions": [
+        "Use a self-consistent spherical Hernquist density and potential with scale radius a and no baryons. Use nonrotating constant-anisotropy distribution functions f(E,L)=L^(−2β)gβ(E) reproducing that density, with β in [−0.5,0.4] and admissible nonnegative f.",
+        "Weight independent velocity pairs at each location by 1 or by |v₁−v₂|² for s-wave or p-wave annihilation. Use the first-order nonrelativistic line shift from the pair center-of-mass velocity and integrate the emissivity along each sightline.",
+        "Let W(R) be the intrinsic standard deviation of fractional photon energy in the projected line at radius R. Normalize each profile by W(a), so the test is independent of overall line intensity and velocity scale.",
+        "Allow a different β for each annihilation law and compare the profiles on R/a in [0.2,3]."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether two microscopic annihilation laws produce distinguishable intrinsic spectra in a gravitating dark halo.",
+        "deletion_test": "Yes. Particle velocities and the annihilation kernel fix the emitted line shape independently of an instrument.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Calculate or bound the infimum over the two admissible anisotropies of the supremum difference between normalized width profiles on the specified radial interval. Show it is positive or construct parameter choices that make it arbitrarily small.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1909.13197",
+          "first_author": "Boddy",
+          "year": 2019,
+          "title": "Effective J-factors for Milky Way dwarf spheroidal galaxies with velocity-dependent annihilation"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "If the profile families are separated, an intrinsic line detection could constrain the velocity dependence of the underlying dark-matter annihilation even when orbital anisotropy is uncertain within the chosen family. An overlap would demonstrate a concrete microphysical degeneracy."
+        }
+      ]
+    },
+    "area": "Physics - particle dark matter and indirect detection"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-DM-1"
+  ],
+  "statement_sha256": "bda63fdc19a898ef2d41b19806e1f93d8ec918b63a719ba19ef3b0a56a6d5b00"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-PHYS-DM-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a spherical collisionless overdensity with initially matched density, veloci",
+  "statement": "For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change in the shape of the primordial velocity distribution?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - collisionless warm dark matter and halo formation",
+      "generation_method": "Pattern continuation",
+      "question": "For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change in the shape of the primordial velocity distribution?",
+      "alternatives": [
+        "Can a freshly collapsed warm-dark-matter halo retain a structural signature of higher velocity moments when its initial phase-space ceiling and rms speed are identical?",
+        "Is the inner structure after this controlled collisionless collapse insensitive to the velocity-distribution shape once the usual initial phase-space proxies are fixed?"
+      ],
+      "motivation": "Warm relic simulations connect residual velocity and the fine-grained phase-space ceiling to halo cores. A ceiling bounds packing and need not determine how much mass occupies the highest phase-space densities. A controlled Vlasov comparison would test whether phase-space constraints based on a few initial scalars miss information about the primordial momentum distribution.",
+      "presuppositions": [
+        "Use isolated, Newtonian, spherically symmetric Vlasov–Poisson collapse from a uniform spatial sphere of mass M and radius R. There is no baryonic potential or initial bulk flow.",
+        "Inside the sphere, take fε(v) proportional to e^(−u)[1+ε u(u²−7u+35/4)], with u=|v|²/(2s²) and ε≥0 sufficiently small. The perturbation integrates to zero with both the three-dimensional velocity measure and its |v|² weighting. It vanishes at u=0 and preserves the peak for sufficiently small ε.",
+        "Choose s so that twice the initial kinetic energy divided by the absolute gravitational potential energy is 0.1. Let t_dyn=sqrt(R³/GM). Use the radius enclosing 1% of the initial mass, averaged from 15 to 20 t_dyn, as a defined measure of inner structure.",
+        "Convergence refers to the collisionless continuum solution. The comparison isolates the post-collapse effect and makes no assumption that the two distributions generate identical cosmological transfer functions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the survival or loss of primordial velocity-distribution information during collisionless collapse.",
+        "deletion_test": "Yes. The two prescribed initial phase-space densities and gravitational evolution define the physical profiles.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine the one-sided derivative at ε=0 of the time-averaged inner radius in units of R, including whether it is zero. Control spatial and velocity resolution or obtain an analytic response bound.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1202.1282",
+          "first_author": "Maccio'",
+          "year": 2012,
+          "title": "Cores in warm dark matter haloes: a Catch 22 problem"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-DM",
+          "relation": "evidence",
+          "how": "A nonzero response would show that halo structure can retain information about the primordial momentum distribution beyond common bulk and phase-space bounds. This would motivate tests of whether different warm relic production mechanisms can leave separable halo signatures."
+        }
+      ]
+    },
+    "area": "Physics - collisionless warm dark matter and halo formation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-DM-1"
+  ],
+  "statement_sha256": "7abcb0cf2fa83a1d01e30fcb64b5c335329ebae6249e1926c021da14b146d801"
+}
