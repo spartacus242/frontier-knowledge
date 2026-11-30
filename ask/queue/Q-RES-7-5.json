@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-7-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the frog model on the full binary tree of height h with independent Poisson(",
+  "statement": "For the frog model on the full binary tree of height h with independent Poisson(100) sleepers per vertex, does the cover time divided by its median converge in probability to one as h tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - interacting particle systems on trees",
+      "generation_method": "Empty cell",
+      "question": "For the frog model on the full binary tree of height h with independent Poisson(100) sleepers per vertex, does the cover time divided by its median converge in probability to one as h tends to infinity?",
+      "alternatives": [
+        "Does the relative width of the cover-time distribution vanish in a fixed high-density binary-tree frog model?",
+        "For every fixed epsilon>0, does the probability of finishing outside a relative epsilon window around the median go to zero?"
+      ],
+      "motivation": "Cover-time results identify fast regimes at sufficiently high particle density. Relative concentration would tell whether a single characteristic time describes typical runs in an explicit model, despite common ancestry among particles and dependencies between the last leaves visited.",
+      "presuppositions": [
+        "All walkers follow independent discrete-time simple random walks, moving simultaneously each tick on the finite tree with no outside neighbors.",
+        "One walker starts active at the root. Poisson sleepers at the root activate at time zero and other sleepers activate at first visit and move starting the following tick.",
+        "The cover time is the first tick by which all vertices have been visited. Use the smallest integer median."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the magnitude of sample-to-sample fluctuations in the coverage of a finite tree by an activation process.",
+        "deletion_test": "Yes. The tree, random walks and activation law define the distribution independently of an experiment.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability or give fixed positive epsilon and delta and infinitely many heights with probability at least delta of falling outside the stated window.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1802.03428",
+          "first_author": "Hoffman",
+          "year": 2018,
+          "title": "Cover time for the frog model on trees"
+        }
+      ]
+    },
+    "area": "Mathematics - interacting particle systems on trees"
+  },
+  "distinct_from_units": [
+    "Q-GEN-7"
+  ],
+  "statement_sha256": "17e6c2052c9b233c53998d0f8b05c6a5e33ed378d7453de39d0691b4b71ffdba"
+}

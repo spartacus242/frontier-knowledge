@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-7-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does the time for boundary measurements to remove half the expected reference en",
+  "statement": "Does the time for boundary measurements to remove half the expected reference entropy from a one-dimensional Clifford circuit island, divided by island length, converge to a finite positive constant?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - quantum information dynamics",
+      "generation_method": "Limits",
+      "question": "Does the time for boundary measurements to remove half the expected reference entropy from a one-dimensional Clifford circuit island, divided by island length, converge to a finite positive constant?",
+      "alternatives": [
+        "Is there a well-defined linear half-purification time for a circuit monitored only through its two boundary ancillas?",
+        "Do boundary-only measurements evacuate a fixed extensive fraction of reference entropy at a limiting rate in a random Clifford chain?"
+      ],
+      "motivation": "Dynamical purification distinguishes regimes of information retention in monitored circuits. With two fixed readout sites, the circuit must transport information to the boundary, and each outcome has at most one bit of entropy. The half-purification time tests whether the circuit sustains a positive rate despite these transport and readout constraints.",
+      "presuppositions": [
+        "Use a chain of n even interior qubits with one ancilla at each end. A period consists of the two alternating nearest-neighbor matching layers. Each occupied bond gets an independent uniformly random two-qubit Clifford.",
+        "Initially each interior qubit forms a Bell pair with a separate inert reference and both ancillas are in |0>. After each layer measure both ancillas in the Z basis and reset to |0> with the outcomes recorded.",
+        "Use base-two entropy of the reference conditioned on all gates and outcomes, then average over those variables. The time is the first whole period at which that mean is at most n/2."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about information loss through boundary measurements in a specified random quantum channel.",
+        "deletion_test": "Yes. The gates, readout rules and initial state determine the conditional entropy law.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to a finite positive constant and characterize it, or prove superlinear growth or a failure of convergence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1905.05195",
+          "first_author": "Gullans",
+          "year": 2019,
+          "title": "Dynamical purification phase transitions induced by quantum measurements"
+        }
+      ]
+    },
+    "area": "Physics - quantum information dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-7"
+  ],
+  "statement_sha256": "5c03918592f926b5561dbaf344875986dbc39129d3ba53fc7da96388b9cbd1cc"
+}

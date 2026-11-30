@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-7-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does the spin mismatch caused by cycling a square-lattice random-field Ising mag",
+  "statement": "Does the spin mismatch caused by cycling a square-lattice random-field Ising magnet from H=1 down to H=-1 and back scale linearly in the density of antiferromagnetic bonds as that density tends to zero?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - disordered magnetism",
+      "generation_method": "Symmetry and its breaking",
+      "question": "Does the spin mismatch caused by cycling a square-lattice random-field Ising magnet from H=1 down to H=-1 and back scale linearly in the density of antiferromagnetic bonds as that density tends to zero?",
+      "alternatives": [
+        "Can isolated antiferromagnetic bonds produce an extensive first-order return-point memory defect?",
+        "At small bond defect probability p, is the density of nonreturning spins comparable to p?"
+      ],
+      "motivation": "The ferromagnetic model exhibits return-point memory. Introducing frustration breaks the order property behind that result. The small-density scaling would distinguish a local instability from a failure that requires multiple defects or strongly amplified avalanches.",
+      "presuppositions": [
+        "Use an L-by-L periodic square lattice with iid standard Gaussian site fields, iid bonds J=-1 with probability p and J=+1 otherwise, and energy -sum J s_i s_j - sum (h_i+H)s_i.",
+        "Start from negative saturation and raise H quasistatically to 1. Then lower to -1 and raise to 1. At each instability hold H fixed and flip the spin yielding the largest strict energy decrease until stable. Take one-sided limits through switching thresholds and use a fixed site ordering for ties.",
+        "Compare first and second stable configurations at H=1. Set d_L(p) to the expected mismatching fraction. Take the large-L limit before the dilute limit, using upper and lower limits if needed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the scaling of microscopic memory failure in a specific driven disordered magnet.",
+        "deletion_test": "Yes. The Hamiltonian, quenched disorder and dynamics fix the mismatch observable.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove constants 0<c<C with cp <= liminf_L d_L(p) <= limsup_L d_L(p) <= Cp for sufficiently small p, or establish a violation of one of those orders along p tending to zero.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.70.3347",
+          "first_author": "Sethna",
+          "year": 1993,
+          "title": "Hysteresis and hierarchies: Dynamics of disorder-driven first-order phase transformations"
+        }
+      ]
+    },
+    "area": "Physics - disordered magnetism"
+  },
+  "distinct_from_units": [
+    "Q-GEN-7"
+  ],
+  "statement_sha256": "fd3d427913d61a191a0bba1206345d3e02ccc12bd7ce04dcfe0cc27fd57088b4"
+}

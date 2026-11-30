@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-7-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can changing only the persistence of wet and dry years reverse the invasion grow",
+  "statement": "Can changing only the persistence of wet and dry years reverse the invasion growth rate of a rare seed-banking annual plant in the two-species model below, even when both species germinate at constant rates?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant population ecology",
+      "generation_method": "Presupposition inversion",
+      "question": "Can changing only the persistence of wet and dry years reverse the invasion growth rate of a rare seed-banking annual plant in the two-species model below, even when both species germinate at constant rates?",
+      "alternatives": [
+        "Can the same rainfall histogram favor opposite invasion outcomes when the years are clustered differently?",
+        "Can resident population memory alone make the invasion exponent cross zero as rainfall persistence increases?"
+      ],
+      "motivation": "Experiments on desert annuals motivate different fecundity responses to moisture. A sign reversal in this model would establish that a resident's response to runs of favorable years is sufficient to alter invasion predictions, even without an environmental germination cue.",
+      "presuppositions": [
+        "A two-state stationary symmetric Markov chain E gives wet and dry years with probability q of repeating the current state, where 1/2 <= q < 1.",
+        "For species i, seed density has update N_i'=N_i[s_i(1-g_i)+g_i f_i(E)/(1+g_1 N_1+g_2 N_2)]. The constants s_i and g_i are in (0,1), both fecundities are positive, and f_1 is higher in wet years while f_2 is higher in dry years.",
+        "Species 1 is the resident. Require its zero-density multiplier to exceed one in each state. Evaluate the expected log of species 2's multiplier in the positive stationary resident regime."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the sign of an invasion exponent in a specified stochastic competition model.",
+        "deletion_test": "Yes. The recurrence and rainfall law determine the invasion exponent without an observational protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Exhibit one fixed set of vital rates and two q values giving strictly opposite invasion signs with rigorous error bounds, or prove that no such pair exists.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1016/j.tpb.2013.10.007",
+          "first_author": "Holt",
+          "year": 2014,
+          "title": "Variation in moisture duration as a driver of coexistence by the storage effect in desert annual plants"
+        }
+      ]
+    },
+    "area": "Biology - plant population ecology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-7"
+  ],
+  "statement_sha256": "87a4573bfcf0dba7d8b7bd4b83e1703c19e6d048c8ca6587885c2c9cd6126737"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "Q-RES-7-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a planar Poisson gas of independent Brownian particles, does the conditional ",
+  "statement": "In a planar Poisson gas of independent Brownian particles, does the conditional probability that a tagged Delaunay edge first disappears by time t, divided by sqrt(t), converge to a finite strictly positive constant as t tends to zero?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - stochastic geometry",
+      "generation_method": "Pattern continuation",
+      "question": "In a planar Poisson gas of independent Brownian particles, does the conditional probability that a tagged Delaunay edge first disappears by time t, divided by sqrt(t), converge to a finite strictly positive constant as t tends to zero?",
+      "alternatives": [
+        "Does the lifetime law of an initially present tagged edge have a square-root lower tail?",
+        "Does the first short-time Delaunay edge failure rate have a finite nonzero coefficient on the Brownian displacement scale?"
+      ],
+      "motivation": "Mobile Poisson graphs furnish a setting in which spatial randomness persists while local neighbors evolve. A Delaunay edge has an existence condition over all disks through its endpoints. Its short-time stability tests whether nearly cocircular local configurations dominate changes even when possible witnessing disks extend far away.",
+      "presuppositions": [
+        "Start with a unit-intensity planar Poisson process and add tagged points at (0,0) and (1,0). Every point follows independent standard planar Brownian motion.",
+        "At any time distinct tagged points form an edge if some open disk through both has empty interior. Condition on that event at time zero, and take the infimum of subsequent times without an edge, assigning infinity if there are none."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the short-time first exit law of adjacency in a moving random tessellation.",
+        "deletion_test": "Yes. The marked Poisson law and Euclidean empty-disk predicate determine the first disappearance time.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a positive finite limit, with a characterization sufficient to calculate it, or show a different order or failure of convergence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1008.0075",
+          "first_author": "Peres",
+          "year": 2010,
+          "title": "Mobile Geometric Graphs: Detection, Coverage and Percolation"
+        }
+      ]
+    },
+    "area": "Mathematics - stochastic geometry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-7"
+  ],
+  "statement_sha256": "acb53c236b586c1ba29df37eda06c635d8a4a40132be3c38997431147c1ac5c5"
+}
