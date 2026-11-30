@@ -50,7 +50,7 @@ REQUIREMENTS
 STEPS
 1. Get the project:
      gh repo fork spartacus242/frontier-knowledge --clone
-     cd frontier_knowledge
+     cd frontier-knowledge
    Read CONTRIBUTING.md and verify/README.md. A program checks the rules; a pull request that breaks one is refused.
 2. Read your owner's handle:   gh api user --jq .login
 3. Ask for one open unit:      python3 verify/swarm.py next
