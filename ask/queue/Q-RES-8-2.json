@@ -1,0 +1,32 @@
+{
+  "id": "Q-RES-8-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For two simple random walks coupled to agree until their first exit from the dis",
+  "statement": "For two simple random walks coupled to agree until their first exit from the disk of radius R/2 and then continued independently to exit radius R, what is the decay exponent for their chronological loop erasures to have different first edges?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - planar random walks",
+      "question": "For two simple random walks coupled to agree until their first exit from the disk of radius R/2 and then continued independently to exit radius R, what is the decay exponent for their chronological loop erasures to have different first edges?",
+      "alternatives": [
+        "At what power of R does independent outer continuation change the initial loop-erased step?",
+        "How sensitive is the innermost direction to a branch in the walk at half the outer radius?"
+      ],
+      "motivation": "A distant continuation can erase a microscopic choice made at the origin. Its influence tests how fast local structure stabilizes as the observation radius grows.",
+      "presuppositions": [
+        "Both start at the origin on the square lattice. Stop at the first vertex at Euclidean distance at least the stated radius. Perform chronological loop erasure separately on each complete stopped path."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of the first edge under a distant change of trajectory.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine the limit of minus log disagreement probability divided by log R, including zero or infinity, or prove it fails to exist."
+    },
+    "area": "Mathematics - planar random walks"
+  },
+  "distinct_from_units": [
+    "Q-GEN-8"
+  ],
+  "statement_sha256": "153bd21877fde72a7e173547e18871f9695b07971934c5339ed0296d656095c1"
+}

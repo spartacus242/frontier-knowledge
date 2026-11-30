@@ -1,0 +1,32 @@
+{
+  "id": "Q-RES-8-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a uniform integer partition of n, does the number of distinct part sizes tha",
+  "statement": "For a uniform integer partition of n, does the number of distinct part sizes that occur both in the partition and in its conjugate concentrate around a deterministic constant times sqrt(n), and what is that constant?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random partitions",
+      "question": "For a uniform integer partition of n, does the number of distinct part sizes that occur both in the partition and in its conjugate concentrate around a deterministic constant times sqrt(n), and what is that constant?",
+      "alternatives": [
+        "What fraction on the square-root scale of possible row lengths also appear as column heights?",
+        "Does the rescaled overlap of the row and column size supports obey a law of large numbers?"
+      ],
+      "motivation": "Conjugation preserves the uniform law but pairs the rows and columns of the same random diagram. Shared sizes measure microscopic dependence which a macroscopic limit shape alone does not specify.",
+      "presuppositions": [
+        "Choose uniformly among all unordered partitions of n. Conjugation transposes the Ferrers diagram. Count each positive size only once regardless of multiplicity in either diagram."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the overlap of row and column size supports.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability of the overlap divided by sqrt(n) and identify its value, or exhibit a failure of deterministic convergence."
+    },
+    "area": "Mathematics - random partitions"
+  },
+  "distinct_from_units": [
+    "Q-GEN-8"
+  ],
+  "statement_sha256": "c34706c672df9e3a4a1fb4f08f5db53373ec3bdc16afc53a32a80c7567496635"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Q-RES-8-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a uniformly chosen key is deleted and the allocation is replayed from scrat",
+  "statement": "When a uniformly chosen key is deleted and the allocation is replayed from scratch in two-choice balanced allocation, does the expected number of later keys that change bins have a finite limit as the load grows after the large-system limit?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - hashing and allocation",
+      "question": "When a uniformly chosen key is deleted and the allocation is replayed from scratch in two-choice balanced allocation, does the expected number of later keys that change bins have a finite limit as the load grows after the large-system limit?",
+      "alternatives": [
+        "Does the average replay displacement saturate at high load?",
+        "Can exact replay after one random deletion produce unbounded expected reassignment in the iterated limit?"
+      ],
+      "motivation": "Two allocations can differ by just one ball in their load vectors while many individual placements have changed. The latter quantity measures how much reassignment a deletion can force under exact replay.",
+      "presuppositions": [
+        "Allocate floor(an) keys in arrival order to n empty bins. Each key samples two ordered iid uniform bins and uses the less occupied bin, choosing the first on ties. Draw one key uniformly for deletion and preserve all other choices and their order during replay."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the propagation of allocation changes after a deletion.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Determine whether lim_(a to infinity) lim_(n to infinity) E[number of surviving keys assigned differently] exists and is finite, proving divergence or nonconvergence if appropriate."
+    },
+    "area": "Computer science - hashing and allocation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-8"
+  ],
+  "statement_sha256": "3890289f4ee4fc3457c95fd919070e202cfebb83abbd80d107f728a078b567e1"
+}

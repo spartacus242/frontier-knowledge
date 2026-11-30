@@ -1,0 +1,32 @@
+{
+  "id": "Q-RES-8-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At the median two-neighbor bootstrap-percolation threshold on a square torus, do",
+  "statement": "At the median two-neighbor bootstrap-percolation threshold on a square torus, does conditioning on complete occupation leave a probability bounded away from zero that deleting a single initially occupied site can prevent complete occupation?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - bootstrap percolation",
+      "question": "At the median two-neighbor bootstrap-percolation threshold on a square torus, does conditioning on complete occupation leave a probability bounded away from zero that deleting a single initially occupied site can prevent complete occupation?",
+      "alternatives": [
+        "Does a typical successful critical seed set have a positive chance of containing a deletion-pivotal site?",
+        "Is the conditional probability of at least one indispensable seed uniformly positive for large side lengths?"
+      ],
+      "motivation": "The answer distinguishes configurations whose growth depends on an indispensable seed from configurations with redundant routes to spanning. Mean pivotal counts alone can be dominated by rare configurations.",
+      "presuppositions": [
+        "On an L by L square torus sample independent initial occupation with parameter p_L chosen to give spanning probability one half. Occupied sites persist. Repeatedly occupy sites with at least two occupied nearest neighbors. The deleted site may be occupied again under these same rules."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the redundancy of critical spanning seed sets.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the liminf of the conditional probability is positive, or construct a sequence of side lengths on which it tends to zero."
+    },
+    "area": "Mathematics - bootstrap percolation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-8"
+  ],
+  "statement_sha256": "834774f9cea2d001c0bebb4b2120f0b04fa956ba5b2e13efc72892b1c0320b78"
+}

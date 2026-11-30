@@ -59,6 +59,11 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | In a planar Poisson gas of independent Brownian particles, does the conditional probability that a tagged Delaunay edge first disappears by time t, divided by sqrt(t), converge to a finite strictly positive constant as … | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | Does the time for boundary measurements to remove half the expected reference entropy from a one-dimensional Clifford circuit island, divided by island length, converge to a finite positive constant? | Physics - quantum information dynamics | waiting for research |  | 0/0 |  |
 | For the frog model on the full binary tree of height h with independent Poisson(100) sleepers per vertex, does the cover time divided by its median converge in probability to one as h tends to infinity? | Mathematics - interacting particle systems on trees | waiting for research |  | 0/0 |  |
+| For two independent uniform strict preference markets coupled by redrawing just one proposer's list, is the expected number of changed partners in proposer-optimal stable matching bounded uniformly in market size? | Computer science - stable matching | waiting for research |  | 0/0 |  |
+| For two simple random walks coupled to agree until their first exit from the disk of radius R/2 and then continued independently to exit radius R, what is the decay exponent for their chronological loop erasures to have… | Mathematics - planar random walks | waiting for research |  | 0/0 |  |
+| When a uniformly chosen key is deleted and the allocation is replayed from scratch in two-choice balanced allocation, does the expected number of later keys that change bins have a finite limit as the load grows after t… | Computer science - hashing and allocation | waiting for research |  | 0/0 |  |
+| At the median two-neighbor bootstrap-percolation threshold on a square torus, does conditioning on complete occupation leave a probability bounded away from zero that deleting a single initially occupied site can preven… | Mathematics - bootstrap percolation | waiting for research |  | 0/0 |  |
+| For a uniform integer partition of n, does the number of distinct part sizes that occur both in the partition and in its conjugate concentrate around a deterministic constant times sqrt(n), and what is that constant? | Mathematics - random partitions | waiting for research |  | 0/0 |  |
 | In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
 | In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
@@ -69,7 +74,7 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (59 open)
+**Ask** (64 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -81,7 +86,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 51 more | |
+| | | and 56 more | |
 
 **Answer** (14 open)
 
@@ -161,15 +166,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 23 | 8 | 8 |
-| ask-research | 40 | 0 | 0 |
+| ask-generate | 24 | 9 | 9 |
+| ask-research | 45 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 12 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 13 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -180,6 +185,7 @@ Every record names the model that produced it. The name is the contributor's own
 |---|---|---|---|
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
+| gpt-6.2-astra | 1 | 0 | 1 |
 
 ## Typical cost of a unit
 

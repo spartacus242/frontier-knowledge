@@ -1,0 +1,32 @@
+{
+  "id": "Q-RES-8-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For two independent uniform strict preference markets coupled by redrawing just ",
+  "statement": "For two independent uniform strict preference markets coupled by redrawing just one proposer's list, is the expected number of changed partners in proposer-optimal stable matching bounded uniformly in market size?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - stable matching",
+      "question": "For two independent uniform strict preference markets coupled by redrawing just one proposer's list, is the expected number of changed partners in proposer-optimal stable matching bounded uniformly in market size?",
+      "alternatives": [
+        "Can a single redrawn ranking change an unbounded mean number of assignments?",
+        "Is the expected Hamming distance between the two matchings O(1)?"
+      ],
+      "motivation": "A local preference revision can trigger a rejection chain. Its final displacement measures the stability of a cleared market to private revisions.",
+      "presuppositions": [
+        "Each market has n proposers and n receivers with complete independent uniform rankings. Choose the redrawn proposer uniformly, reuse every other list, and count receivers with different final partners."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the number of partners displaced by one preference revision.",
+        "deletion_test": "Yes. The specified probability law and construction uniquely determine the observable for each finite system.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a size-independent expectation bound or derive a divergent lower bound along an infinite subsequence."
+    },
+    "area": "Computer science - stable matching"
+  },
+  "distinct_from_units": [
+    "Q-GEN-8"
+  ],
+  "statement_sha256": "70dfd2c264313762f3d716e55e103cee06506639ad82db3e196da3c4c208e3c2"
+}
