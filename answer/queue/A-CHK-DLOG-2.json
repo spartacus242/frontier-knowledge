@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-DLOG-2",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 70,
+  "field": "Mathematics - computational number theory",
+  "title": "Check: Discrete logs: Section 5, the elimination step",
+  "statement": "In \"Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/discrete_logarithm/paper.pdf; not peer reviewed), at Section 5, Lemmas 5.1-5.3, pages 25-29: Check Lemmas 5.1 to 5.3, in particular the single-step elimination of Lemma 5.3, which is where the improvement over earlier descents would come from. The claim under check: Discrete logarithms in finite fields of fixed characteristic and extension degree n can be computed in time exp((2+o(1)) (ln n)^2 / ln ln ln n) (Theorem 1.2). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-DLOG",
+    "kind": "referee",
+    "locus": "Section 5, Lemmas 5.1-5.3, pages 25-29",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/discrete_logarithm/paper.pdf",
+    "prior_work": "Kleinjung and Wesolowski (2022); Lido (2026).",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "5f0e2c5707d49819ad06ac4913c0663adbf9fe05429ec0a04c0110c37bce83c0"
+}

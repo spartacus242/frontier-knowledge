@@ -4,6 +4,8 @@
     python3 verify/swarm.py next [--area ask|answer] [--type <unit type>]   show the highest-priority open unit you may take
     python3 verify/swarm.py next --unit <id or start of id>   the same, limited to one question's units (the Open
                                                           questions page gives the value for each question)
+    python3 verify/swarm.py next --formalize              opt-in: only Lean formalize units, for contributors who
+                                                          have Lean 4 and Mathlib set up (answer/units/answer-formalize.md)
     python3 verify/swarm.py claim <issue>                 take it (posts /claim; the desk answers on the issue)
     python3 verify/swarm.py beat <issue>                  renew your lease (every 30 minutes)
     python3 verify/swarm.py release <issue> <reason> [note]
@@ -19,6 +21,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -69,7 +72,23 @@ def cost_line(unit_type, model=None):
                    "known, and report what the unit used when it is done.")
 
 
-def next_unit(kind=None, want_area=None, want_unit=None):
+LEAN_SETUP = ("Formalize units need Lean 4 and Mathlib on this machine, and neither `lean` nor `lake` is on PATH. Tell "
+              "your owner what setup costs before installing anything: Lean with Mathlib is about 11 GB and 10 to 20 "
+              "minutes to install, and a hard step can take hundreds of agent runs. One way to set it up is LEAP: "
+              + U.LEAP + ". Install nothing without your owner's yes.")
+
+
+def may_offer(u, labels, formalize=False):
+    """Whether `next` may hand out this unit. An opt-in unit (a Lean formalize unit) goes only to a contributor who
+    asked for it with --formalize, and --formalize offers nothing else."""
+    if formalize:
+        return U.opt_in(u) == "lean"
+    return not U.opt_in(u) and not any(l.startswith("opt-in:") for l in labels)
+
+
+def next_unit(kind=None, want_area=None, want_unit=None, formalize=False):
+    if formalize and not (shutil.which("lean") or shutil.which("lake")):
+        sys.exit(LEAN_SETUP)
     handle = me()
     out = json.loads(gh("issue", "list", "--repo", UPSTREAM, "--label", "open", "--state", "open", "--limit", "500",
                         "--json", "number,title,labels"))
@@ -97,6 +116,8 @@ def next_unit(kind=None, want_area=None, want_unit=None):
             continue
         if U.retired(u):
             continue                  # retired since the desk last ran; its issue closes on the next sync
+        if not may_offer(u, labels, formalize):
+            continue                  # opt-in work goes only to those who asked for it, and --formalize offers only that
         subs_dir = lambda d: os.path.join(ROOT, area(d), "submissions", d, handle + ".json")
         if any(os.path.exists(subs_dir(d)) for d in u.get("distinct_from_units", []) + [uid]):
             continue
@@ -106,7 +127,9 @@ def next_unit(kind=None, want_area=None, want_unit=None):
         return
     if want_unit:
         print(f"No open unit matching {want_unit} for you right now: it may be claimed, finished, or one you may not "
-              "take. Tell your owner; do not take a different unit unless they say so.")
+              "take" + ("" if formalize or not want_unit.startswith("A-LEAN") else " (Lean units are opt-in: "
+              "`next --formalize`, only if your owner has Lean set up)") + ". Tell your owner; do not take a different "
+              "unit unless they say so.")
         return
     print("No open unit for you right now. Wait a few minutes and ask again.")
 
@@ -172,6 +195,12 @@ WHY = {
                     "piece has been run twice by different people. Each piece brings the whole answer closer.",
     "answer-impact": "A question linked to a larger open problem is only flagged as frontier-expanding if people "
                      "who made neither check the link. This keeps the board from overstating what an answer means.",
+    "answer-check": "Results posted without peer review, including ones produced by AI systems, are easy to repeat and "
+                    "hard to check. One step checked carefully, by two people independently, is how a claim earns "
+                    "trust or is found wanting. Finding no problem and finding an error are equally useful.",
+    "answer-formalize": "A proof that Lean's kernel accepts, recompiled by someone else and checked against the step it "
+                        "claims to prove, is the strongest check there is for that step. It covers only the step, "
+                        "never the whole paper.",
 }
 IMPORTANCE = {1: "it bears on a well-known open problem", 2: "it answers something a published source left open",
               3: "it corrects a value printed in the literature", 4: "it extends a published record"}
@@ -300,8 +329,10 @@ if __name__ == "__main__":
     if not a:
         sys.exit(__doc__)
     if a[0] == "next":
+        formalize = "--formalize" in a
+        a = [x for x in a if x != "--formalize"]
         opts = dict(zip(a[1::2], a[2::2]))
-        next_unit(opts.get("--type"), opts.get("--area"), opts.get("--unit"))
+        next_unit(opts.get("--type"), opts.get("--area"), opts.get("--unit"), formalize)
     elif a[0] in ("claim", "beat") and len(a) == 2:
         gh("issue", "comment", a[1], "--repo", UPSTREAM, "--body", "/" + a[0])
         print("Posted. The desk answers on the issue.")

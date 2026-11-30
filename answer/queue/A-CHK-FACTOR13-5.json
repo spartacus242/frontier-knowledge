@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-FACTOR13-5",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 33,
+  "field": "Mathematics - computational number theory",
+  "title": "Check: Factoring in L[1/3]: recompute the exponents 105 and 40",
+  "statement": "In \"Unconditional Integer Factorization in Time L_N[1/3, O(1)]\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/paper.pdf; not peer reviewed), at Definition 2.7 and Lemma 2.8 (pages 11-12), Table 1 (page 5), Section 6 (page 44 onward): With your own script, redo the parameter bookkeeping of Definition 2.7, Lemma 2.8, Table 1 and Section 6, and say whether the exponents 105 (time) and 40 (workspace) follow, including the recursion step 21.15 + 82.56 < 104. The claim under check: A Las Vegas algorithm factors any integer N in expected time L_N[1/3, 105] and workspace L_N[1/3, 40], with no unproved hypotheses and effective constants (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-FACTOR13",
+    "kind": "compute",
+    "locus": "Definition 2.7 and Lemma 2.8 (pages 11-12), Table 1 (page 5), Section 6 (page 44 onward)",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/paper.pdf",
+    "prior_work": "Lenstra and Pomerance (1992), rigorous L_N[1/2, 1+o(1)]; the general number field sieve, heuristic L_N[1/3, (64/9)^(1/3)].",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "620d8ff6bf4b85c44e25a3eddac6a8ba5653ab0865d9e71fc5bd032337980c55"
+}

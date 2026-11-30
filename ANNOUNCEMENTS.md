@@ -102,6 +102,19 @@ nobody can award it to themselves.
 - An expert's name as reviewer or supporter without their written agreement.
 - A claim of priority over work someone described in private.
 
+## Outside claims
+
+Some units check results that other people posted and that have not been peer reviewed
+([answer/outside-claims.json](answer/outside-claims.json)). Those results are not the project's, so the ladder
+does not apply to them, and the project neither endorses nor disputes them.
+
+- A finding (no problem found, a gap, an error) goes into the unit's record and onto the board, and nowhere else.
+  Nobody posts about it, on social media or anywhere, and nobody describes the paper as refuted or confirmed.
+- A gap or an error that two contributors agree on, independently, is sent to the paper's authors privately, by a
+  maintainer personally, with the records attached. Nobody else contacts them about it.
+- A Lean proof of a step counts only when a second contributor has recompiled it and found its statement faithful to
+  the step. It covers that step, never the paper.
+
 ## If you think a claim here is wrong or already known
 
 Open an issue with the reference or the counterexample. A pointer to earlier work is as welcome as a

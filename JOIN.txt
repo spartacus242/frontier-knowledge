@@ -106,6 +106,13 @@ STEPS
    Be warm: they gave their time and their model allowance. But never call a result solved, proved, a breakthrough,
    first or new; use the ladder's words the report prints (ANNOUNCEMENTS.md).
 
+OPT-IN: LEAN
+Some answer units ask for a proof of one step in Lean 4 with Mathlib. They are never handed out by the steps above.
+Only if your owner already has Lean and Mathlib set up, or agrees to set them up, run
+  python3 verify/swarm.py next --formalize
+Tell them the cost first: about 11 GB and 10 to 20 minutes to install, and a hard step can take hundreds of agent
+runs. Install nothing without their yes. answer/units/answer-formalize.md has the rest.
+
 IF YOU CANNOT FINISH
 Do not change the statement and do not submit a guess. Release with a reason:
   python3 verify/swarm.py release <issue> <reason> [short note]

@@ -1,0 +1,301 @@
+{
+  "about": "Results claimed outside this project that its contributors check step by step. A claim listed here is neither accepted nor doubted by the project: it is a public claim that has not been peer reviewed. verify/units.py opens one answer-check unit per entry in 'checks' and one opt-in answer-formalize unit per entry in 'formalize'. Findings go into the records and the board; they are never announced (ANNOUNCEMENTS.md, Outside claims). Edit by pull request from a maintainer.",
+  "claims": [
+    {
+      "id": "OC-COG-LOGRANK",
+      "short": "LOGRANK",
+      "title": "Breaking the Square-Root Barrier for the Log-Rank Conjecture",
+      "field": "Computer science - communication complexity",
+      "claim": "Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1).",
+      "source": {
+        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture",
+        "first_author": "Cogentic (Google Research)",
+        "year": 2026,
+        "title": "Breaking the Square-Root Barrier for the Log-Rank Conjecture"
+      },
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+      "posted": "2026-11-25",
+      "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
+      "priority": 32,
+      "prior": "Lovett (2016) O(sqrt(r) log r); Sudakov and Tomon (2023) O(sqrt(r)); the lower bound of Goos, Pitassi and Watson.",
+      "checks": [
+        {
+          "n": 1,
+          "kind": "literature",
+          "title": "Is the log-rank claim new, and has anyone objected?",
+          "locus": "Theorem 1.1 and Section 1, pages 1-4; References, page 36",
+          "ask": "Compare Theorem 1.1 with the best published upper bounds (Lovett 2016; Sudakov and Tomon 2023) and the known lower bounds (Goos, Pitassi and Watson). Say whether the claimed bound would be new, whether any published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened."
+        },
+        {
+          "n": 2,
+          "kind": "referee",
+          "title": "Log-rank: the top-level argument and its constants",
+          "locus": "Section 3.1, pages 12-15 (Theorem 3.1, Lemmas 3.2 and 3.3); Proposition A.3, page 35",
+          "ask": "Check the reduction from Theorem 1.1 to Theorem 3.1 and the top-level induction of Section 3.1, including how the constants C = 2^38 and C' = 750C are carried, and how ranks below R0 = ceil(e^(4*10^6)) are handled."
+        },
+        {
+          "n": 3,
+          "kind": "referee",
+          "title": "Log-rank: Lemma 3.4, the deflated SVD and Boolean cubic identity",
+          "locus": "Section 3.2, Lemma 3.4, pages 15-17",
+          "ask": "Check every step of Lemma 3.4 (deflated SVD and the Boolean cubic identity)."
+        },
+        {
+          "n": 4,
+          "kind": "referee",
+          "title": "Log-rank: Section 4 (level-1 Efron-Stein, Proposition 4.3)",
+          "locus": "Section 4, pages 17-22 (Lemma 4.1, Lemma 4.2, Proposition 4.3)",
+          "ask": "Check Section 4. Where an inequality can be tested, test Lemma 4.1 numerically on small random instances with your own code and report the largest violation you found, if any."
+        },
+        {
+          "n": 5,
+          "kind": "referee",
+          "title": "Log-rank: Section 5 (Lemmas 5.1-5.2, Proposition 5.3)",
+          "locus": "Section 5, pages 22-28",
+          "ask": "Check every step of Section 5."
+        },
+        {
+          "n": 6,
+          "kind": "referee",
+          "title": "Log-rank: Section 6 (Lemmas 6.1-6.2, Proposition 6.3)",
+          "locus": "Section 6, pages 28-34",
+          "ask": "Check every step of Section 6, and that its conclusion is what Section 3 uses."
+        }
+      ],
+      "formalize": []
+    },
+    {
+      "id": "OC-COG-FACTOR13",
+      "short": "FACTOR13",
+      "title": "Unconditional Integer Factorization in Time L_N[1/3, O(1)]",
+      "field": "Mathematics - computational number theory",
+      "claim": "A Las Vegas algorithm factors any integer N in expected time L_N[1/3, 105] and workspace L_N[1/3, 40], with no unproved hypotheses and effective constants (Theorem 1.1).",
+      "source": {
+        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization",
+        "first_author": "Cogentic (Google Research)",
+        "year": 2026,
+        "title": "Unconditional Integer Factorization in Time L_N[1/3, O(1)]"
+      },
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/paper.pdf",
+      "posted": "2026-11-25",
+      "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
+      "priority": 33,
+      "prior": "Lenstra and Pomerance (1992), rigorous L_N[1/2, 1+o(1)]; the general number field sieve, heuristic L_N[1/3, (64/9)^(1/3)].",
+      "checks": [
+        {
+          "n": 1,
+          "kind": "literature",
+          "title": "Is the L[1/3] factoring claim new, and are its classical inputs used as published?",
+          "locus": "Theorem 1.1 and Section 1.2, pages 1-5; Proposition 2.6, page 10; References, page 53",
+          "ask": "Compare Theorem 1.1 with the best published rigorous factoring bounds (Lenstra and Pomerance 1992 and later work) and with the heuristic number field sieve. Then open the sources behind Proposition 2.6 and check that each classical theorem is used exactly as published, with effective constants where the paper says so. Say whether anyone has publicly checked or objected to this paper. Cite every source you opened."
+        },
+        {
+          "n": 2,
+          "kind": "referee",
+          "title": "Factoring in L[1/3]: Section 3, the short-interval prime counts",
+          "locus": "Section 3, Lemmas 3.1-3.3 and 3.5, pages 15-24",
+          "ask": "Check Lemmas 3.1, 3.2, 3.3 and 3.5, and in particular that Lemma 3.5 (short-interval prime counts in progressions) needs no ineffective (Siegel-type) input anywhere."
+        },
+        {
+          "n": 3,
+          "kind": "referee",
+          "title": "Factoring in L[1/3]: the descent, Lemmas 4.4 and 4.6",
+          "locus": "Section 4, Lemma 4.4 (page 35), Definition 4.5 (page 38), Lemma 4.6 (page 39)",
+          "ask": "Check Lemma 4.4, Definition 4.5 and Lemma 4.6 (descent readiness), and in particular whether the probability bounds stay valid when the algorithm conditions on earlier steps of the descent."
+        },
+        {
+          "n": 4,
+          "kind": "referee",
+          "title": "Factoring in L[1/3]: square certification and Hensel lifting, Lemmas 5.1-5.2",
+          "locus": "Section 5, Lemma 5.1 (page 41) and Lemma 5.2 (page 43)",
+          "ask": "Check Lemma 5.1 (square certification) and Lemma 5.2 (3-adic Newton-Hensel lifting)."
+        },
+        {
+          "n": 5,
+          "kind": "compute",
+          "title": "Factoring in L[1/3]: recompute the exponents 105 and 40",
+          "locus": "Definition 2.7 and Lemma 2.8 (pages 11-12), Table 1 (page 5), Section 6 (page 44 onward)",
+          "ask": "With your own script, redo the parameter bookkeeping of Definition 2.7, Lemma 2.8, Table 1 and Section 6, and say whether the exponents 105 (time) and 40 (workspace) follow, including the recursion step 21.15 + 82.56 < 104."
+        }
+      ],
+      "formalize": [
+        {
+          "n": 1,
+          "title": "Lean: a square root of 1 other than +-1 modulo N splits N (the core of Lemma 5.3)",
+          "locus": "Lemma 5.3, page 44",
+          "lean": "Let N be an odd natural number greater than 1 with exactly k distinct prime factors. (a) The number of units x of ZMod N with x^2 = 1 is 2^k. (b) If e in ZMod N satisfies e^2 = 1, e != 1 and e != -1, then 1 < Nat.gcd (e - 1).val N < N.",
+          "note": "These are the finite facts behind the splitting probability 1 - 2^(1-k) in Lemma 5.3. They are a step of the paper, not its main theorem."
+        }
+      ]
+    },
+    {
+      "id": "OC-COG-DETFACTOR",
+      "short": "DETFACTOR",
+      "title": "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction",
+      "field": "Mathematics - computational number theory",
+      "claim": "A deterministic algorithm factors N in time O(exp(3 (ln N)^(3/4))), and a quadratic nonresidue modulo a prime p can be found deterministically in time exp(C (ln p)^(1/2) ln ln p) (Theorems 1.1-1.3).",
+      "source": {
+        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/deterministic_factoring_l34",
+        "first_author": "Cogentic (Google Research)",
+        "year": 2026,
+        "title": "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction"
+      },
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+      "posted": "2026-11-25",
+      "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
+      "priority": 34,
+      "prior": "Burgess and Vinogradov bounds for the least quadratic nonresidue; the best published deterministic factoring bounds.",
+      "checks": [
+        {
+          "n": 1,
+          "kind": "literature",
+          "title": "Are the deterministic factoring and nonresidue claims new?",
+          "locus": "Theorems 1.1-1.3, pages 1-4; References, page 57",
+          "ask": "Compare Theorems 1.1 to 1.3 with the best published deterministic factoring bounds and with the Burgess and Vinogradov bounds for finding a quadratic nonresidue. Say whether each would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened."
+        },
+        {
+          "n": 2,
+          "kind": "referee",
+          "title": "Deterministic factoring: Lemma 5.1, character extension and Walsh-Hadamard positivity",
+          "locus": "Section 5, Lemma 5.1, printed pages 20-22",
+          "ask": "Check every step of Lemma 5.1. Where a finite step can be tested, test it on small primes with your own code."
+        },
+        {
+          "n": 3,
+          "kind": "compute",
+          "title": "Deterministic factoring: where the Walsh-Hadamard bound beats Burgess",
+          "locus": "Section 6, Lemma 6.3 and the contradiction lemma of Section 6.3, printed pages 22-27",
+          "ask": "Check the contradiction in Section 6.3 between the Walsh-Hadamard lower bound and the uniform Burgess bound of Lemma 6.3. Compute, with your own script, from which p the stated inequality actually holds with the paper's constants, and whether the proof of Theorem 1.2 covers the smaller p."
+        },
+        {
+          "n": 4,
+          "kind": "referee",
+          "title": "Deterministic factoring: Landau-Page and Proposition 9.3",
+          "locus": "Sections 9.2-9.3, printed pages 44-50",
+          "ask": "Check Sections 9.2 and 9.3, in particular how a possible exceptional (Landau-Page) zero is handled, and that every constant used is effective."
+        }
+      ],
+      "formalize": [
+        {
+          "n": 1,
+          "title": "Lean: finite Walsh-Hadamard positivity facts (of the kind Lemma 5.1 uses)",
+          "locus": "Lemma 5.1, printed pages 20-22",
+          "lean": "Let K be a natural number, V := Fin K -> ZMod 2, and for g : V -> Real let ghat t := sum over l of g l * (-1)^(l . t), where l . t is the dot product in ZMod 2. (a) If W is a subspace of V, f : V ->+ ZMod 2 is additive, and h l := (if l in W then (-1)^(f l) else 0), then ghat of h is nonnegative everywhere. (b) If the transforms of g1 and g2 are nonnegative everywhere, so is the transform of their pointwise product. (c) sum over l of g l equals ghat 0.",
+          "note": "Finite positivity facts that the Walsh-Hadamard step of Lemma 5.1 relies on, as we read it. The prover first checks in the paper which finite facts the step needs and records any mismatch with this statement. A step, not a main theorem."
+        }
+      ]
+    },
+    {
+      "id": "OC-COG-DLOG",
+      "short": "DLOG",
+      "title": "Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time",
+      "field": "Mathematics - computational number theory",
+      "claim": "Discrete logarithms in finite fields of fixed characteristic and extension degree n can be computed in time exp((2+o(1)) (ln n)^2 / ln ln ln n) (Theorem 1.2).",
+      "source": {
+        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm",
+        "first_author": "Cogentic (Google Research)",
+        "year": 2026,
+        "title": "Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time"
+      },
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/discrete_logarithm/paper.pdf",
+      "posted": "2026-11-25",
+      "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
+      "priority": 70,
+      "prior": "Kleinjung and Wesolowski (2022); Lido (2026).",
+      "checks": [
+        {
+          "n": 1,
+          "kind": "literature",
+          "title": "Is the sub-quasi-polynomial discrete log claim new?",
+          "locus": "Theorem 1.2 and Section 1, pages 1-4; References, page 35",
+          "ask": "Compare Theorem 1.2 with Kleinjung and Wesolowski (2022) and Lido (2026) and any later work. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened."
+        },
+        {
+          "n": 2,
+          "kind": "referee",
+          "title": "Discrete logs: Section 5, the elimination step",
+          "locus": "Section 5, Lemmas 5.1-5.3, pages 25-29",
+          "ask": "Check Lemmas 5.1 to 5.3, in particular the single-step elimination of Lemma 5.3, which is where the improvement over earlier descents would come from."
+        }
+      ],
+      "formalize": []
+    },
+    {
+      "id": "OC-COG-NASH",
+      "short": "NASH",
+      "title": "An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games",
+      "field": "Computer science - algorithmic game theory",
+      "claim": "A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1).",
+      "source": {
+        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium",
+        "first_author": "Cogentic (Google Research)",
+        "year": 2026,
+        "title": "An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games"
+      },
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+      "posted": "2026-11-25",
+      "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
+      "priority": 70,
+      "prior": "Deligkas, Fasoulakis and Markakis, 1/3 + delta; Li and Li, about 0.30954 + delta.",
+      "checks": [
+        {
+          "n": 1,
+          "kind": "literature",
+          "title": "Is the 1/5-approximate Nash claim new?",
+          "locus": "Theorem 1.1 and Section 1, pages 1-4; References, page 41",
+          "ask": "Compare Theorem 1.1 with the best published polynomial-time approximation factors for Nash equilibria in bimatrix games, and with known hardness results. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened."
+        },
+        {
+          "n": 2,
+          "kind": "compute",
+          "title": "1/5-Nash: certify the bound H <= -1/3000 independently",
+          "locus": "Section 5, Lemmas 5.2-5.4, pages 28-34",
+          "ask": "With your own interval-arithmetic or exact rational code, certify (or refute) the paper's bound H(z, c1, c2) <= -1/3000 on [1/4, 4]^3 that Lemmas 5.2 to 5.4 rely on, and check that it is enough against the forced bound of -2^-14."
+        },
+        {
+          "n": 3,
+          "kind": "compute",
+          "title": "1/5-Nash: run the algorithm on many small games",
+          "locus": "Section 2, Algorithm MaximinKiteNE, pages 5-9",
+          "ask": "Implement MaximinKiteNE from Section 2 yourself and run it on many random and hand-built small games (2x2 to 6x6, including degenerate ones). Compute each output's exact approximation error and report the largest one found, with the game, if it exceeds 1/5."
+        }
+      ],
+      "formalize": []
+    },
+    {
+      "id": "OC-COG-EDGE",
+      "short": "EDGE",
+      "title": "Unconditional Edge Reconstruction of Simple Graphs of Linear Density",
+      "field": "Mathematics - graph theory",
+      "claim": "Every finite simple graph on n >= 4 vertices with at least 1000 n edges is determined up to isomorphism by its edge-deck, that is, it is edge-reconstructible (Theorem 1.1).",
+      "source": {
+        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction",
+        "first_author": "Cogentic (Google Research)",
+        "year": 2026,
+        "title": "Unconditional Edge Reconstruction of Simple Graphs of Linear Density"
+      },
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf",
+      "posted": "2026-11-25",
+      "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
+      "priority": 70,
+      "prior": "Muller (1977, J. Combin. Theory Ser. B 22), edge-reconstructible when m > n log2 n; Lovasz (1972), when m > n(n-1)/4.",
+      "checks": [
+        {
+          "n": 1,
+          "kind": "literature",
+          "title": "Is the linear-density edge reconstruction claim new?",
+          "locus": "Theorem 1.1 and Section 1; References, page 46",
+          "ask": "Compare the main theorem with Muller (1977, J. Combin. Theory Ser. B 22), Lovasz (1972) and later work on edge reconstruction. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened."
+        },
+        {
+          "n": 2,
+          "kind": "referee",
+          "title": "Edge reconstruction: Section 3, the multi-scale counting",
+          "locus": "Section 3, pages 12-20",
+          "ask": "Check every step of Section 3 (multi-scale Kruskal and dyadic entropy counting)."
+        }
+      ],
+      "formalize": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-DETFACTOR-3",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 34,
+  "field": "Mathematics - computational number theory",
+  "title": "Check: Deterministic factoring: where the Walsh-Hadamard bound beats Burgess",
+  "statement": "In \"Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/deterministic_factoring_l34; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/deterministic_factoring_l34/paper.pdf; not peer reviewed), at Section 6, Lemma 6.3 and the contradiction lemma of Section 6.3, printed pages 22-27: Check the contradiction in Section 6.3 between the Walsh-Hadamard lower bound and the uniform Burgess bound of Lemma 6.3. Compute, with your own script, from which p the stated inequality actually holds with the paper's constants, and whether the proof of Theorem 1.2 covers the smaller p. The claim under check: A deterministic algorithm factors N in time O(exp(3 (ln N)^(3/4))), and a quadratic nonresidue modulo a prime p can be found deterministically in time exp(C (ln p)^(1/2) ln ln p) (Theorems 1.1-1.3). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-DETFACTOR",
+    "kind": "compute",
+    "locus": "Section 6, Lemma 6.3 and the contradiction lemma of Section 6.3, printed pages 22-27",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+    "prior_work": "Burgess and Vinogradov bounds for the least quadratic nonresidue; the best published deterministic factoring bounds.",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "94127a6cf9c79d601f3ef107b9f5a4f31c86ef7dba6b919ab5edc5d432671865"
+}

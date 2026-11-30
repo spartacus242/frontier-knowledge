@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-LOGRANK-5",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 32,
+  "field": "Computer science - communication complexity",
+  "title": "Check: Log-rank: Section 5 (Lemmas 5.1-5.2, Proposition 5.3)",
+  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf; not peer reviewed), at Section 5, pages 22-28: Check every step of Section 5. The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-LOGRANK",
+    "kind": "referee",
+    "locus": "Section 5, pages 22-28",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "prior_work": "Lovett (2016) O(sqrt(r) log r); Sudakov and Tomon (2023) O(sqrt(r)); the lower bound of Goos, Pitassi and Watson.",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "56cd3a2adfb6f81914dda4239ca0a90d3b5b3bf18711e8c574749180ca7783aa"
+}

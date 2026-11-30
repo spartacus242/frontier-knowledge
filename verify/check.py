@@ -350,6 +350,134 @@ def t_answer_impact(rec, unit, errs, root):
                     "the problem's source, release the unit")
 
 
+CHECK_FINDINGS = {"No problem found", "Gap", "Error", "Unfinished"}
+
+
+def t_answer_check(rec, unit, errs, root):
+    """One bounded check of a claim posted outside the project (answer/units/answer-check.md)."""
+    kind = unit["inputs"]["kind"]
+    f = need_enum(rec, "finding", CHECK_FINDINGS, errs)
+    steps = need_list(rec, "checked", errs, 1)
+    for i, s in enumerate(steps):
+        if not isinstance(s, str) or len(s.strip()) < 20:
+            errs.append(f"checked[{i}]: say in a sentence which step or source you checked and how (20 characters or more)")
+    need_str(rec, "summary", errs, 60)
+    if f in ("Gap", "Error"):
+        need_str(rec, "location", errs, 5)
+        need_str(rec, "explanation", errs, 80)
+    if f == "Unfinished":
+        need_str(rec, "resume_note", errs, 20)
+    if kind == "compute" and f != "Unfinished":
+        need_str(rec, "code_sha256", errs, 64)
+        if isinstance(rec.get("code_sha256"), str) and not re.fullmatch(r"[0-9a-f]{64}", rec["code_sha256"]):
+            errs.append("code_sha256: the sha256 of the program you ran, 64 lowercase hex characters")
+        if not isinstance(rec.get("cpu_hours"), (int, float)) or isinstance(rec.get("cpu_hours"), bool):
+            errs.append("cpu_hours: a number is required for a computation")
+    if kind == "literature" and f != "Unfinished":
+        srcs = need_list(rec, "sources", errs, 1)
+        for i, c in enumerate(srcs):
+            check_citation(c, errs, f"sources[{i}]")
+        need_enum(rec, "novelty", {"Not found published", "Already published", "Unclear"}, errs)
+        if not isinstance(rec.get("public_objections"), list):
+            errs.append("public_objections: a list of public checks or objections you found (empty if none)")
+
+
+ALLOWED_AXIOMS = ("propext", "Classical.choice", "Quot.sound")
+# Ways a Lean file can skip the kernel or assume what it proves. Looked for after comments and strings are removed.
+LEAN_BANNED = re.compile(r"\b(sorry|admit|axiom|unsafe|implemented_by|extern|native_decide|"
+                         r"debug\.skipKernelTC|ofReduceBool|ofReduceNat|opaque)\b")
+
+
+def lean_code(text):
+    """A Lean file with its comments and string literals removed, so the banned-word scan reads only code."""
+    out, i, depth = [], 0, 0
+    while i < len(text):
+        if text.startswith("/-", i):
+            depth, i = depth + 1, i + 2
+        elif depth and text.startswith("-/", i):
+            depth, i = depth - 1, i + 2
+        elif depth:
+            i += 1
+        elif text.startswith("--", i):
+            j = text.find("\n", i)
+            i = len(text) if j < 0 else j
+        elif text.startswith("'\"'", i) or text.startswith("'\\\"'", i):     # the character literal '"' or '\"'
+            out.append("' '")
+            i += 3 if text[i + 1] == '"' else 4
+        elif text[i] == '"':
+            j = i + 1
+            while j < len(text) and text[j] != '"':
+                j += 2 if text[j] == "\\" else 1
+            out.append('""')
+            i = j + 1
+        else:
+            out.append(text[i])
+            i += 1
+    return "".join(out)
+
+
+def check_axioms(rec, errs):
+    ax = rec.get("axioms")
+    if not isinstance(ax, list) or not all(isinstance(a, str) for a in ax):
+        errs.append("axioms: the list that `#print axioms <theorem>` prints, as strings")
+    elif set(ax) - set(ALLOWED_AXIOMS):
+        errs.append(f"axioms: {sorted(set(ax) - set(ALLOWED_AXIOMS))} not allowed; only {list(ALLOWED_AXIOMS)}")
+
+
+def t_answer_formalize(rec, unit, errs, root):
+    """A Lean proof of one step (answer/units/answer-formalize.md), or a second contributor's recompilation of it."""
+    r = need_enum(rec, "result", {"Proved", "Accepts", "Rejects", "Unfinished"}, errs)
+    need_str(rec, "lean_toolchain", errs, 5)
+    need_str(rec, "mathlib", errs, 4)
+    if r == "Unfinished":
+        need_str(rec, "resume_note", errs, 20)
+        return
+    replay_of = unit["inputs"].get("replay_of")
+    if not replay_of:
+        if r != "Proved":
+            errs.append("result: a proof record is Proved or Unfinished; Accepts and Rejects are for recompiling")
+            return
+        text = need_str(rec, "lean_file", errs, 40)
+        if text:
+            if rec.get("lean_file_sha256") != hashlib.sha256(text.encode("utf-8")).hexdigest():
+                errs.append("lean_file_sha256: must be the sha256 of lean_file exactly as recorded")
+            code = lean_code(text)
+            bad = sorted(set(m.group(1) for m in LEAN_BANNED.finditer(code)))
+            if bad:
+                errs.append(f"lean_file: uses {bad}; a proof here may not skip the kernel or add axioms")
+            name = need_str(rec, "theorem", errs, 1)
+            if name and not re.search(r"\b(theorem|lemma)\s+" + re.escape(name.split(".")[-1]) + r"\b", code):
+                errs.append(f"theorem: {name} is not declared as a theorem or lemma in lean_file")
+        if rec.get("compiled") is not True:
+            errs.append("compiled: must be true; a file that does not compile is Unfinished")
+        check_axioms(rec, errs)
+        need_str(rec, "statement_map", errs, 80)
+        return
+    if r == "Proved":
+        errs.append("result: a recompiling record is Accepts, Rejects or Unfinished")
+        return
+    prover = unit["inputs"].get("prover", "")
+    path = os.path.join(root, "answer", "submissions", replay_of, prover + ".json")
+    try:
+        proof = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        errs.append(f"replays: the proof record {replay_of}/{prover}.json could not be read")
+        return
+    if rec.get("lean_file_sha256") != proof.get("lean_file_sha256"):
+        errs.append("lean_file_sha256: must be the sha256 of the prover's lean_file; recompile that file, unchanged")
+    if not isinstance(rec.get("compiled"), bool):
+        errs.append("compiled: true or false is required")
+    check_axioms(rec, errs)
+    faithful = need_enum(rec, "statement_faithful", {"Yes", "No"}, errs)
+    need_str(rec, "faithfulness_note", errs, 80)
+    ok = rec.get("compiled") is True and faithful == "Yes" and isinstance(rec.get("axioms"), list) \
+        and not set(rec["axioms"]) - set(ALLOWED_AXIOMS)
+    if r == "Accepts" and not ok:
+        errs.append("result: Accepts needs compiled true, only the allowed axioms and statement_faithful Yes")
+    if r == "Rejects" and ok:
+        errs.append("result: the file compiled with allowed axioms and a faithful statement, so it is Accepts")
+
+
 def t_ask_judge(rec, unit, errs, root):
     if rec.get("handle") not in maintainers(root):
         errs.append("handle: judge units are taken by maintainers only (see MAINTAINERS)")
@@ -362,7 +490,7 @@ TYPES = {
     "ask-generate": t_ask_generate, "ask-research": t_ask_research, "ask-adversary": t_ask_adversary,
     "ask-verify": t_ask_verify, "ask-judge": t_ask_judge,
     "answer-attempt": t_answer_attempt, "answer-reproduce": t_answer_reproduce, "answer-piece": t_answer_piece,
-    "answer-impact": t_answer_impact,
+    "answer-impact": t_answer_impact, "answer-check": t_answer_check, "answer-formalize": t_answer_formalize,
 }
 
 
@@ -481,7 +609,7 @@ def check_file(path, root=ROOT, online=False):
                 o = json.load(f)
         except Exception:
             o = {}
-        others += (o.get("result") != "Unfinished" and o.get("finding") != "Unreachable"
+        others += (o.get("result") != "Unfinished" and o.get("finding") not in ("Unreachable", "Unfinished")
                    and o.get("label") != "NO PROGRESS")
     if others >= unit.get("replicas", 1):
         errs.append(f"unit: already has the {unit.get('replicas', 1)} conclusive records it wants")

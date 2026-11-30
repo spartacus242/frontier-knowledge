@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-LOGRANK-2",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 32,
+  "field": "Computer science - communication complexity",
+  "title": "Check: Log-rank: the top-level argument and its constants",
+  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf; not peer reviewed), at Section 3.1, pages 12-15 (Theorem 3.1, Lemmas 3.2 and 3.3); Proposition A.3, page 35: Check the reduction from Theorem 1.1 to Theorem 3.1 and the top-level induction of Section 3.1, including how the constants C = 2^38 and C' = 750C are carried, and how ranks below R0 = ceil(e^(4*10^6)) are handled. The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-LOGRANK",
+    "kind": "referee",
+    "locus": "Section 3.1, pages 12-15 (Theorem 3.1, Lemmas 3.2 and 3.3); Proposition A.3, page 35",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "prior_work": "Lovett (2016) O(sqrt(r) log r); Sudakov and Tomon (2023) O(sqrt(r)); the lower bound of Goos, Pitassi and Watson.",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "f2648c235acf53fad957bf4814267a535131234a71f6c6b3509fa122bab0750a"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-EDGE-2",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 70,
+  "field": "Mathematics - graph theory",
+  "title": "Check: Edge reconstruction: Section 3, the multi-scale counting",
+  "statement": "In \"Unconditional Edge Reconstruction of Simple Graphs of Linear Density\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf; not peer reviewed), at Section 3, pages 12-20: Check every step of Section 3 (multi-scale Kruskal and dyadic entropy counting). The claim under check: Every finite simple graph on n >= 4 vertices with at least 1000 n edges is determined up to isomorphism by its edge-deck, that is, it is edge-reconstructible (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-EDGE",
+    "kind": "referee",
+    "locus": "Section 3, pages 12-20",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf",
+    "prior_work": "Muller (1977, J. Combin. Theory Ser. B 22), edge-reconstructible when m > n log2 n; Lovasz (1972), when m > n(n-1)/4.",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "fa777798300830a30289818c787dd098ddb21a6212442ced11bed355e7875132"
+}
