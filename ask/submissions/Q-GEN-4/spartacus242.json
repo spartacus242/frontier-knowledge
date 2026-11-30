@@ -1,0 +1,160 @@
+{
+  "unit": "Q-GEN-4",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 2615330,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:50:17.096Z",
+  "finished": "2026-11-30T18:52:34.057075+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - analytic number theory",
+      "generation_method": "Presupposition inversion",
+      "question": "For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity?",
+      "alternatives": [
+        "Does the mixed second moment of two distant microscale windows of sums of two squares tend to the product of their means?",
+        "Can shared prime-power restrictions leave a measurable count correlation between two sparse arithmetic windows separated by a polynomial distance?"
+      ],
+      "motivation": "Short-interval pair-correlation work predicts Poissonian second moments under conjectures for nearby shifts. A window pair with a growing separation samples a different band of offsets, even though the expected count in either window remains near one. Its mixed moment would test whether local arithmetic intensity persists across a much larger displacement.",
+      "presuppositions": [
+        "Count each positive integer representable as a sum of two integer squares once. Multiplicity of representations is ignored.",
+        "Use the two sets of h consecutive integers beginning at U and U+floor(sqrt X), with h=floor(sqrt(log X)/K), where K is the Landau\u2013Ramanujan constant.",
+        "All expectations are over U for the same deterministic X. The target asks for an unconditional arithmetic limit."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the long-range dependence of the sparse set of integers representable by two squares.",
+        "deletion_test": "Yes. Membership in the arithmetic set determines both counts for every sampled integer.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the mixed centered second moment tends to zero, or show a nonzero limiting covariance or a subsequence bounded away from zero in absolute value.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1208.2419",
+          "first_author": "Smilansky",
+          "year": 2012,
+          "title": "Sum of Two Squares - Pair Correlation and Distribution in Short Intervals"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - random metrics and disordered systems",
+      "generation_method": "Cross-field transplant",
+      "question": "In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the original geodesic outside the strip unchanged on the path from (0,0) to (n,0), in probability?",
+      "alternatives": [
+        "Can changing the disorder in a thin transverse strip reroute a macroscopic portion of the minimizing path even where the weights were untouched?",
+        "Does a spatially confined perturbation of a random metric cause a macroscopic change in the ground-state path outside the perturbed region?"
+      ],
+      "motivation": "Disorder-chaos results connect geodesic overlap to resampling spread through the environment. The localized perturbation represents a defect layer in the metric. The original and resampled paths may cross the strip at different locations. Whether that difference changes macroscopic portions of the paths outside the strip tests how far a local change to a random metric can propagate.",
+      "presuppositions": [
+        "On Z\u00b2 use undirected nearest-neighbor edges and endpoints (0,0) and (n,0). The continuous bounded weights give almost-sure uniqueness of each minimizing path.",
+        "Resample every edge whose midpoint x-coordinate differs from n/2 by at most sqrt n, independently of everything else. Reuse all remaining weights.",
+        "Measure the fraction of original outside-strip edges shared by the resampled path, ignoring path direction. Send integer n to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about nonlocal rerouting of optimizing paths in a random metric after a local change to edge weights.",
+        "deletion_test": "Yes. The coupled environments specify the two shortest paths and their outside-strip overlap.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence of the overlap fraction to one, or show that for some \u03b5>0 the probability of overlap at most 1\u2212\u03b5 stays bounded below along an unbounded sequence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2302.11367",
+          "first_author": "Ahlberg",
+          "year": 2023,
+          "title": "Chaos, concentration and multiple valleys in first-passage percolation"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - random matrix theory",
+      "generation_method": "Limits",
+      "question": "For W=GG\u1d40 with G an n-by-n real standard Gaussian matrix, does n\u00b3 times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law?",
+      "alternatives": [
+        "How close to the original smallest Wishart eigenvalue can the smallest eigenvalue of the most weakly perturbing one-coordinate minor remain?",
+        "Is n^(-3) the scale of the smallest hard-edge eigenvalue change among all coordinate deletions of a square real Wishart matrix?"
+      ],
+      "motivation": "Single-matrix hard-edge laws give the scale of the smallest Wishart eigenvalue. Interlacing bounds every deletion, but the smallest shift is governed by a joint extreme over eigenvector coordinates and neighboring eigenvalues. The n\u00b3 scale is suggested by the smallest squared coordinate of a real random unit vector and its appearance in the minor secular equation. A limit would reveal how the weakest coordinate perturbation depends on both the hard-edge gaps and eigenvectors.",
+      "presuppositions": [
+        "The entries of G are independent real N(0,1) variables and W is not divided by n.",
+        "For each index delete its row and column from W. Compute the smallest eigenvalue of the resulting (n\u22121)-by-(n\u22121) positive definite principal minor and subtract the original minimum.",
+        "Take the minimum over all n such shifts in the same realized matrix. The shifts are nonnegative by interlacing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the extreme sensitivity of the bottom of a random spectrum to a one-coordinate constraint.",
+        "deletion_test": "Yes. The matrix law and eigenvalues of its principal restrictions define the random variable.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove weak convergence at scale n\u00b3 and identify a nondegenerate limit, or show that this scale is degenerate, nontight, or has distinct subsequential limits.",
+      "seed_sources": [
+        {
+          "id": "url:https://math.mit.edu/~edelman/publications/eigenvalues_and_condition_numbers.pdf",
+          "first_author": "Edelman",
+          "year": 1989,
+          "title": "Eigenvalues and Condition Numbers of Random Matrices"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - stochastic geometry",
+      "generation_method": "Pattern continuation",
+      "question": "In a stationary isotropic Poisson line tessellation of the plane, does the logarithm of the maximum cell diameter-to-inradius ratio among cells with incenters in a disk of area A, divided by log A, converge in probability to a deterministic exponent as A grows?",
+      "alternatives": [
+        "At what polynomial rate does the most elongated cell in a growing Poisson line window become more elongated?",
+        "Does the maximum scale-free aspect ratio in a planar Poisson line tessellation have a well-defined extreme-value exponent?"
+      ],
+      "motivation": "Extreme inradius laws give a scale for rare small cells and describe their limiting shape in terms of side count. A scale-free elongation extreme depends on which cells have both small thickness and substantial extent. It could select cells generated by nearly parallel lines instead of those attaining the smallest inradius.",
+      "presuppositions": [
+        "Use a fixed positive-intensity stationary isotropic Poisson line process. Cell diameters and inradii are Euclidean and are measured in the whole tessellation, including portions outside the observation disk.",
+        "Anchor a cell at the center of a largest inscribed disk. In an event of nonuniqueness choose the lexicographically least such center.",
+        "Maximize only over cells whose anchors are in the disk. Give the maximum the value one if there are none."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the scaling of the most elongated cells in an isotropic random partition of the plane.",
+        "deletion_test": "Yes. The random lines and Euclidean distances determine all aspect ratios and their maxima.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Identify the exponent with matching high-probability lower and upper bounds on the power scale, or show that convergence to a deterministic exponent fails.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1502.00135",
+          "first_author": "Chenavier",
+          "year": 2015,
+          "title": "Extremes for the inradius in the Poisson line tessellation"
+        }
+      ]
+    },
+    {
+      "domain": "Computer science - mergeable streaming algorithms",
+      "generation_method": "Symmetry and its breaking",
+      "question": "For the specified randomized rank compactor with fixed capacity, does the difference between the variances of normalized median-rank error under balanced and left-fold merges tend to zero as the number of shards doubles?",
+      "alternatives": [
+        "Does merging the same exchangeable data shards in a deep chain versus a balanced tree leave a persistent difference in rank-error variance?",
+        "Does mergeability of the compactor's accuracy bound extend to asymptotic invariance of its median-rank error variance?"
+      ],
+      "motivation": "Rank compaction with random parity gives unbiased error increments, and mergeability controls error under distributed aggregation. Conditional increment variances still depend on how many items on each side of the queried rank enter each compaction. This question asks whether merge topology affects the error distribution even when the data allocation is exchangeable.",
+      "presuppositions": [
+        "Fix an even integer b\u22652. Randomly permute the integers 1 through N=(b+1)2^h, then split into 2^h consecutive shards of b+1 items. Each initial level-zero buffer is in shard order and all other buffers are empty.",
+        "A merge concatenates the left and right buffers at each level in order. While any buffer holds at least 2b items, take the oldest 2b at the lowest such level, sort by value, retain either all odd or all even positions by a fresh independent fair coin, and append the retained items in value order at the next level. An item at level j has weight 2^j.",
+        "Compare the complete balanced tree in shard order with the left fold in the same order. At the root, estimate the rank of N/2 by the total weight of retained values at most N/2. Normalize its error by N.",
+        "Take h to infinity with b fixed. Both variance calculations average over the permutation and all parity coins."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the shape of a distributed reduction affects the accuracy distribution of a randomized streaming algorithm.",
+        "deletion_test": "Yes. The same inputs and explicit merge rules define both error laws as mathematical objects.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the variance difference tends to zero for every fixed even b, or exhibit a fixed b for which its absolute value stays bounded below along an unbounded sequence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1603.05346",
+          "first_author": "Karnin",
+          "year": 2016,
+          "title": "Optimal Quantile Approximation in Streams"
+        }
+      ]
+    }
+  ]
+}
