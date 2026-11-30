@@ -37,7 +37,7 @@ TYPE_WORK = {
     "ask-adversary": ("attack the question", "agent time and web search, about an hour"),
     "ask-verify": ("open and check a source", "web search, or a person with the source"),
     "ask-judge": ("judge the record", "agent time"),
-    "answer-attempt": ("attempt an answer", "agent time, open-ended: set a budget"),
+    "answer-attempt": ("attempt an answer", "agent time, open-ended"),
     "answer-reproduce": ("reproduce the result independently", "CPU only"),
     "answer-piece": ("run one piece of the search", "CPU only, about an hour a piece"),
     "answer-impact": ("check a claimed link to a larger problem", "agent time and web search"),

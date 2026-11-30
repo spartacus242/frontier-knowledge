@@ -10,15 +10,15 @@ import json, os, sys, shutil, subprocess, tempfile
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(tempfile.mkdtemp(), "repo")
 shutil.copytree(SRC, R, ignore=shutil.ignore_patterns(".git", "submissions", "research", "ledger", "docs"))
+# The walk below starts from Q-GEN-1 with no records. Real records for Q-GEN-1 have since opened its follow-up units
+# in the live queue, and those would hold the walk's candidate slots, so the copy drops them (submissions are dropped too).
+import re
+for a in ("ask", "answer"):
+    for n in os.listdir(os.path.join(R, a, "queue")):
+        if re.match(r"^(Q-(RES|ADV|VER|JDG)|A-(ATT|IMP-ATT))-1-", n):
+            os.remove(os.path.join(R, a, "queue", n))
 with open(os.path.join(R, "MAINTAINERS"), "w") as f:
     f.write("selftest-maintainer\n")
-# Start from the seeded queue, not the live one: the swarm's own progress (Q-RES-1-1 opened by the real Q-GEN-1, say)
-# would otherwise collide with the units this test opens.
-for q in ("ask/queue", "answer/queue"):
-    for n in os.listdir(f"{R}/{q}"):
-        if n.endswith(".json"): os.remove(f"{R}/{q}/{n}")
-for cmd in ("seed", "seed-problems"):
-    subprocess.run([sys.executable, "-I", f"{R}/verify/units.py", cmd], capture_output=True, text=True, check=True)
 FAILS = []
 def ar(uid): return "answer" if uid.startswith("A-") else "ask"
 def sha(uid): return json.load(open(f"{R}/{ar(uid)}/queue/{uid}.json"))["statement_sha256"]
@@ -243,6 +243,19 @@ print("ok   feed: ladder words only, no early announcement words, unique ids; ou
       if good else f"FAIL feed/outreach words={words_ok} feed={feed_ok} names={[p['name'] for p in ppl]} note={note_ok} "
                    f"posers={po_ok} sent={sent_ok}")
 if not good: FAILS.append(("feed-outreach", "", fx.stderr[-300:]))
+# The end-of-run report (JOIN.txt, step 9): facts from the repository only, the ladder's words for a claim, the
+# credit rules as ANNOUNCEMENTS.md states them, and none of the words kept for after outside review in its own text.
+import swarm as SW
+rp_claim = SW.report_facts("A-REP-G39-49", "erin", {"url": "https://example.invalid/pr/1", "merged": True, "state": "closed", "verdict": "ACCEPTED"})
+rp_ask = SW.report_facts("Q-GEN-1", "erin", None)
+own = lambda t: "\n".join(l for l in t.splitlines() if not l.startswith(("What it was about:", "The claim this unit bears on:", "Why this unit was opened:")))
+good = ("@erin" in rp_claim and "#board" in rp_claim and "#results" in rp_claim and "ACCEPTED and merged" in rp_claim
+        and "Use these words and no stronger ones" in rp_claim and "must agree in writing" in rp_claim
+        and "acknowledgements" in rp_claim and "not looked up" in rp_ask and "No claim rests on this unit today" in rp_ask
+        and not FD.NEVER_BEFORE_REVIEW.search(own(rp_claim) + own(rp_ask)))
+print("ok   end-of-run report: links, verdict, ladder words and credit rules, no early announcement words" if good
+      else "FAIL end-of-run report\n" + rp_claim + "\n" + rp_ask)
+if not good: FAILS.append(("report", "", ""))
 # --- stopping rule (PROMPT.md): a new value in a settled family goes last unless a strong link says why it matters ---
 import units as UN
 uq = UN.load_all()

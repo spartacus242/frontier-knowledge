@@ -141,8 +141,8 @@ def quote(unit_type, model=None):
         raise ValueError(f"'{unit_type}' is not a unit type. The types are: {', '.join(sorted(set(SEED) | set(rep)))}.")
     r = typical(unit_type, model, _reported=rep)
     if r["tokens"] is None:
-        return (f"{unit_type}: nobody has measured the tokens for this kind of unit yet. Tell your owner that, agree a "
-                "cap before you start, and report what it used.")
+        return (f"{unit_type}: nobody has measured the tokens for this kind of unit yet. Tell your owner that, and "
+                "report what it used when it is done.")
     note = SEED.get(unit_type, (None, ""))[1] if r["basis"] == SEED_SOURCE else ""
     return (f"{unit_type}: about {r['tokens']:,} tokens ({r['basis']}{'; ' + note if note else ''}). "
             "Your own count may differ.")
