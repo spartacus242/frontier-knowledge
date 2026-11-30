@@ -1,0 +1,44 @@
+{
+  "id": "Q-RES-5-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At fixed nonlinear recurrence parameter βE(N+1)=50 in a fixed-end β-FPUT chain, ",
+  "statement": "At fixed nonlinear recurrence parameter βE(N+1)=50 in a fixed-end β-FPUT chain, does a single mass perturbation κ/(N+1) near one third of the chain change the limiting first recurrence contrast by a nonzero amount for some fixed κ?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - nonlinear lattice dynamics",
+      "generation_method": "Theory collision",
+      "question": "At fixed nonlinear recurrence parameter βE(N+1)=50 in a fixed-end β-FPUT chain, does a single mass perturbation κ/(N+1) near one third of the chain change the limiting first recurrence contrast by a nonzero amount for some fixed κ?",
+      "alternatives": [
+        "Can a vanishing local mass defect alter the macroscopic return of energy to the first mode in a long anharmonic chain?",
+        "Does the phase detuning from an off-center impurity accumulate over the slow recurrence time strongly enough to affect the energy return?"
+      ],
+      "motivation": "The homogeneous chain exhibits recurrence on a slow time scale at fixed recurrence parameter. The mass perturbation changes different mode frequencies by different amounts because their amplitudes at the defect differ. A small linear detuning can accumulate over a long nonlinear return, but the nonlinear dynamics may instead preserve mode coherence.",
+      "presuppositions": [
+        "Use N moving masses and fixed endpoints with nearest-neighbor potential s²/2+βs⁴/4, taking β=1 in dimensionless units. Masses are one except at index floor((N+1)/3), where the mass is 1+κ/(N+1).",
+        "Prepare the lowest-frequency linear normal mode of each actual mass configuration with zero momenta and total energy 50/(N+1). Define modal energy using its mass-normalized linear modes.",
+        "Let t₀ be the first homogeneous recovery time at which a rolling average of the first-mode energy fraction returns above 0.8 after going below 0.5, using a trailing window of (N+1)² time units shortened to the elapsed time near zero. Compare the minimum before t₀/2 and maximum between t₀/2 and 3t₀/2 of the same averaged fraction for each chain.",
+        "Treat the difference of that maximum and minimum as the recurrence contrast. The homogeneous reference must admit the stated departure and return for sufficiently large N."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of coherent energy recurrence under weak localized disorder in a nonlinear lattice.",
+        "deletion_test": "Yes. The Hamiltonians and initial states determine the mode-energy traces and their recurrence contrast.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish a nonzero limiting difference in contrast for some fixed κ or prove that the difference vanishes for every fixed κ under an asymptotic control of the homogeneous reference.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1063/1.5122972",
+          "first_author": "Pace",
+          "year": 2019,
+          "title": "The β Fermi-Pasta-Ulam-Tsingou recurrence problem"
+        }
+      ]
+    },
+    "area": "Physics - nonlinear lattice dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-5"
+  ],
+  "statement_sha256": "63643cb656f1419d631bbef7198d189c03bce12a520d5c3b756ac7ae7095f758"
+}

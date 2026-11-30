@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-5-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For unit-rod random sequential adsorption on a circle of circumference L, are th",
+  "statement": "For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with nondegenerate marginals as L grows?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - random sequential adsorption",
+      "generation_method": "Empty cell",
+      "question": "For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with nondegenerate marginals as L grows?",
+      "alternatives": [
+        "Is a nearly full residual gap in a jammed parking configuration an imprint of a particular deposition epoch?",
+        "Does the creation time of the final largest gap remain statistically coupled to how close it is to accommodating one extra rod?"
+      ],
+      "motivation": "The size of the largest final gap has an extreme-value law in the finite-segment parking model. The deposition process also attaches a physical time to each final gap. The joint law distinguishes extreme gaps produced during early packing from extreme gaps associated with slow late-stage filling.",
+      "presuppositions": [
+        "Use a circle of real circumference L>2 and rate-one Poisson trial intensity per unit arc length per unit time. A trial deposits a unit rod starting at its sampled position if its interior does not overlap an accepted rod.",
+        "Run to the final jammed state. Let G_L be the largest uncovered gap, choosing the first in positive angular order after a fixed origin if necessary.",
+        "Let T_L be the later acceptance time of the two rods flanking that final gap. Its scaled deficit is L(1−G_L)."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the temporal origin of extremal gaps in an irreversible packing process.",
+        "deletion_test": "Yes. The arrival process and excluded-volume rule generate both the final spacings and the times at which they form.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish a joint weak limit with finite nondegenerate marginals and test factorization, or show non-tightness of the unscaled creation time or failure of factorization in a limit.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2608.22671",
+          "first_author": "Kumar",
+          "year": 2026,
+          "title": "Exact Finite-Length Theory of Uniform Car Parking: Spatial Laws, Absorption, and Aggregation"
+        }
+      ]
+    },
+    "area": "Physics - random sequential adsorption"
+  },
+  "distinct_from_units": [
+    "Q-GEN-5"
+  ],
+  "statement_sha256": "bfd3e2f55af4ccdd59b06d8266fc5c5f3094551aa5b783f0f6df35cfe7c0f7d0"
+}

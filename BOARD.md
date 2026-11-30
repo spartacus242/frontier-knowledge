@@ -44,6 +44,11 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
 | In a stationary isotropic Poisson line tessellation of the plane, does the logarithm of the maximum cell diameter-to-inradius ratio among cells with incenters in a disk of area A, divided by log A, converge in probabili… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For the specified randomized rank compactor with fixed capacity, does the difference between the variances of normalized median-rank error under balanced and left-fold merges tend to zero as the number of shards doubles? | Computer science - mergeable streaming algorithms | waiting for research |  | 0/0 |  |
+| For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic consta… | Mathematics - probabilistic combinatorics | waiting for research |  | 0/0 |  |
+| For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with … | Physics - random sequential adsorption | waiting for research |  | 0/0 |  |
+| In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed… | Mathematics - interacting particle systems | waiting for research |  | 0/0 |  |
+| At fixed nonlinear recurrence parameter βE(N+1)=50 in a fixed-end β-FPUT chain, does a single mass perturbation κ/(N+1) near one third of the chain change the limiting first recurrence contrast by a nonzero amount for s… | Physics - nonlinear lattice dynamics | waiting for research |  | 0/0 |  |
+| Does the maximum number of intercalates containing a single cell of a uniformly random order-n Latin square, multiplied by log log n/log n, converge in probability to two? | Mathematics - random combinatorial designs | waiting for research |  | 0/0 |  |
 | In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
 | In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
@@ -54,7 +59,7 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
 
-**Ask** (44 open)
+**Ask** (49 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -66,7 +71,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 36 more | |
+| | | and 41 more | |
 
 **Answer** (104 open)
 
@@ -146,15 +151,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 20 | 5 | 5 |
-| ask-research | 25 | 0 | 0 |
+| ask-generate | 21 | 6 | 6 |
+| ask-research | 30 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 9 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 10 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -163,7 +168,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 7 | 1 | 1 |
+| gpt-6.2-sol | 8 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit

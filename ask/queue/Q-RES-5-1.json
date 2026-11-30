@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-5-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a uniformly random permutation of length n, does the fraction of a longest i",
+  "statement": "For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic constant?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - probabilistic combinatorics",
+      "generation_method": "Presupposition inversion",
+      "question": "For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic constant?",
+      "alternatives": [
+        "How much of a longest increasing subsequence is forced by the permutation, even when there are many optimal subsequences?",
+        "Does the number of indices whose individual deletion lowers the longest increasing subsequence length have a deterministic leading fraction of that length?"
+      ],
+      "motivation": "The law of the optimal length is well studied, but it does not describe how many individual entries all optimizers must use. Uniform deletion gives an exact relation between the expected number of mandatory positions and the one-step increment of the mean length. A concentration result would add information about the structure and robustness of the optimizers beyond their lengths.",
+      "presuppositions": [
+        "Sample uniformly from all n! permutations and use strictly increasing subsequences.",
+        "Count each index once if it occurs in every subsequence of maximum length. An equivalent count tests which single-index deletions reduce the optimum.",
+        "Normalize by the realized optimum length. Do not choose a preferred longest subsequence."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the size of the set of compulsory positions among extremal increasing subsequences of a random permutation.",
+        "deletion_test": "Yes. The permutation and the order relation determine the set of all optimal index sequences.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Identify a constant in [0,1] and prove convergence in probability, or prove that no deterministic constant can be the limit.",
+      "seed_sources": [
+        {
+          "id": "arxiv:math/9810105",
+          "first_author": "Baik",
+          "year": 1998,
+          "title": "On the Distribution of the Length of the Longest Increasing Subsequence of Random Permutations"
+        }
+      ]
+    },
+    "area": "Mathematics - probabilistic combinatorics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-5"
+  ],
+  "statement_sha256": "9a7199e8e1ff5ed935f5090d96612fe7ab2e2c59df92332e7a343a8e2f84741d"
+}

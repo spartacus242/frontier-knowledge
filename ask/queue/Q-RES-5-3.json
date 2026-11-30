@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-5-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the two-dimensional neutral voter model with two uniquely labeled seeds initi",
+  "statement": "In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed survival probability tend to one?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - interacting particle systems",
+      "generation_method": "Pattern continuation",
+      "question": "In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed survival probability tend to one?",
+      "alternatives": [
+        "Do two neutral lineages at diffusive separation survive independently to leading order in the critical planar voter model?",
+        "Is the diffusive scale already large enough to remove the relative suppression of joint survival caused by competing ancestral labels?"
+      ],
+      "motivation": "The single-seed survival asymptotic is known. Two labels in one graphical realization can each survive, but their surviving sites cannot share ancestors. At diffusive separation, typical lineage motion can reach the other seed's neighborhood. The survival ratio tests whether that interaction remains visible after conditioning on both rare survival events.",
+      "presuppositions": [
+        "Use Z² and independent rate-one update clocks. On an update copy one of the four nearest neighbors uniformly.",
+        "Start with label A at the origin, B at (floor(u√t),0), and a common third label everywhere else. Use a new such initial condition for each observation time t.",
+        "A label survives if at least one site carries it at observation time. Define the denominator using the one-seed model at the same time and clock rate."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about joint persistence of two competing neutral lineages in a critical interacting system.",
+        "deletion_test": "Yes. The copying dynamics and specified initial labels determine whether each lineage survives.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the ratio tends to one for every fixed u>0, or demonstrate a different limit or nonvanishing deviation for a fixed u.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1016/j.anihpb.2003.01.001",
+          "first_author": "Cox",
+          "year": 2004,
+          "title": "An application of the voter model–super-Brownian motion invariance principle"
+        }
+      ]
+    },
+    "area": "Mathematics - interacting particle systems"
+  },
+  "distinct_from_units": [
+    "Q-GEN-5"
+  ],
+  "statement_sha256": "4f1bc05d196d0f52a9a97cd9673770bfc017851baa38ac068a182279bf597f5f"
+}

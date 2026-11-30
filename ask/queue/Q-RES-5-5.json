@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-5-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does the maximum number of intercalates containing a single cell of a uniformly ",
+  "statement": "Does the maximum number of intercalates containing a single cell of a uniformly random order-n Latin square, multiplied by log log n/log n, converge in probability to two?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random combinatorial designs",
+      "generation_method": "Limits",
+      "question": "Does the maximum number of intercalates containing a single cell of a uniformly random order-n Latin square, multiplied by log log n/log n, converge in probability to two?",
+      "alternatives": [
+        "How concentrated can elementary two-row, two-column trades become around one entry of a typical Latin square?",
+        "Does the most locally trade-rich cell behave on the extreme-value scale suggested by n² approximately Poisson cell degrees?"
+      ],
+      "motivation": "The total number of intercalates in a typical Latin square is known to first order. A total can be produced by diffuse local trades or by exceptional concentrations. The maximum cell degree tests the extreme dependence created by the row, column and symbol constraints and measures the largest local supply of elementary trades.",
+      "presuppositions": [
+        "Use the uniform distribution on labeled Latin squares of order n. Do not identify squares under equivalences.",
+        "An intercalate is an order-two Latin subsquare on two distinct rows and two distinct columns. Count each incident subsquare once for each of its four cells.",
+        "Maximize the incident count over all n² cells. Logs are natural and n tends to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the concentration of elementary trade structures in uniformly random Latin squares.",
+        "deletion_test": "Yes. The Latin square entries and the trade definition determine every cell degree.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove matching high-probability upper and lower bounds at constant two on the stated scale, or show a different limit or a nonvanishing deviation from two.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2106.11932",
+          "first_author": "Kwan",
+          "year": 2021,
+          "title": "Large deviations in random Latin squares"
+        }
+      ]
+    },
+    "area": "Mathematics - random combinatorial designs"
+  },
+  "distinct_from_units": [
+    "Q-GEN-5"
+  ],
+  "statement_sha256": "77d9008f9b0b422df0948c4032d5599ed8fcf99df494009dea55e5f423c56a04"
+}
