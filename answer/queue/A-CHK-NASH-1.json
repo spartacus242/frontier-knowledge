@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-NASH-1",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 70,
+  "field": "Computer science - algorithmic game theory",
+  "title": "Check: Is the 1/5-approximate Nash claim new?",
+  "statement": "In \"An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf; not peer reviewed), at Theorem 1.1 and Section 1, pages 1-4; References, page 41: Compare Theorem 1.1 with the best published polynomial-time approximation factors for Nash equilibria in bimatrix games, and with known hardness results. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-NASH",
+    "kind": "literature",
+    "locus": "Theorem 1.1 and Section 1, pages 1-4; References, page 41",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+    "prior_work": "Deligkas, Fasoulakis and Markakis, 1/3 + delta; Li and Li, about 0.30954 + delta.",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "5f181c8256fdfae50ec3c0e946e907425abb4b8ccaf3aa01156941da2ffb8fcb"
+}

@@ -73,6 +73,10 @@ def body_for(u, st):
         lines += [f"**Retired.** This unit is {U.why_retired(u)} It takes no new records; the records it has are kept. "
                   "`python3 verify/swarm.py next` finds open work.", ""]
     else:
+        if U.opt_in(u) == "lean":
+            lines += ["**Opt-in.** For contributors who already have Lean 4 and Mathlib set up, and whose owner agreed "
+                      "to the cost (answer/units/answer-formalize.md). `python3 verify/swarm.py next` never hands it "
+                      "out; `python3 verify/swarm.py next --formalize` does.", ""]
         lines += ["To take it, comment `/claim`. Renew with `/beat` at least every 30 minutes. If you stop, comment "
                   "`/release <reason>`, where reason is one of " + ", ".join(sorted(RELEASE_REASONS)) +
                   ". An honest release is useful work: say why.", ""]
@@ -98,7 +102,8 @@ def apply(u, issue, st):
     body = body_for(u, st)
     if issue is None:
         gh("issue", "create", "--title", f"[{u['id']}] {u['title']}", "--body", body,
-           "--label", f"unit,area:{U.area(u['id'])},type:{u['type']},{lab}" + (",maintainers-only" if u.get("maintainers_only") else ""))
+           "--label", f"unit,area:{U.area(u['id'])},type:{u['type']},{lab}" + (",maintainers-only" if u.get("maintainers_only") else "")
+           + (f",opt-in:{U.opt_in(u)}" if U.opt_in(u) else ""))
         time.sleep(2)  # stay under GitHub's limit on how fast issues may be created
         return
     old = {l["name"] for l in issue["labels"]}
@@ -123,7 +128,8 @@ def apply(u, issue, st):
 
 
 def ensure_labels(units):
-    for name in {"unit", "open", "held", "done", "retired", "maintainers-only", "area:ask", "area:answer"} | {f"type:{u['type']}" for u in units.values()}:
+    for name in {"unit", "open", "held", "done", "retired", "maintainers-only", "area:ask", "area:answer"} | {f"type:{u['type']}" for u in units.values()} \
+            | {f"opt-in:{U.opt_in(u)}" for u in units.values() if U.opt_in(u)}:
         gh("label", "create", name, "--force")
 
 

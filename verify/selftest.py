@@ -297,6 +297,55 @@ good = (UN.retired(ret) and not UN.done(ret) and DK.label_for(ret, {"holders": {
 print("ok   retired unit: not done, labelled retired, its issue says so, and check.py refuses a new record" if good
       else "FAIL retired unit")
 if not good: FAILS.append(("retired", "", ""))
+# --- outside claims: check units, and the opt-in Lean units with their recompile ---
+import hashlib
+ck = {"checked": ["Lemma 3.2: each inequality re-derived by hand from the stated hypotheses"],
+      "summary": "Checked Section 3.1 step by step against the cited results; every step in the locus holds as written."}
+put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="Gap"), "REJECTED")                       # a gap needs its place and why
+put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="Verified"), "REJECTED")                  # not a finding this unit has
+put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="Unfinished", resume_note="stopped after Lemma 3.2; 3.3 not read"))
+unf = not UN.conclusive(json.load(open(f"{R}/answer/submissions/A-CHK-LOGRANK-2/alice.json")))
+os.remove(f"{R}/answer/submissions/A-CHK-LOGRANK-2/alice.json")
+put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="No problem found"))
+put("A-CHK-LOGRANK-2", "bob", dict(ck, finding="Gap", location="Lemma 3.3, page 13, second display",
+    explanation="The bound used in the second display needs the matrix to have no all-zero rows, which Lemma 3.3 does not assume and the induction does not supply."))
+put("A-CHK-LOGRANK-1", "carol", dict(ck, finding="No problem found"), "REJECTED")          # a literature check cites what it opened
+put("A-CHK-LOGRANK-1", "carol", dict(ck, finding="No problem found", novelty="Not found published", public_objections=[],
+    sources=[{"id": "arxiv:1306.1877", "first_author": "Lovett", "year": 2014, "title": "Communication is bounded by root of rank"}]))
+put("A-CHK-NASH-2", "carol", dict(ck, finding="No problem found"), "REJECTED")             # a computation names its program
+put("A-CHK-NASH-2", "carol", dict(ck, finding="No problem found", code_sha256="b" * 64, cpu_hours=0.2))
+lean = "import Mathlib\n\n-- the core of Lemma 5.3\ntheorem split_core (N : Nat) : N = N := by\n  rfl\n"
+pf = {"result": "Proved", "theorem": "split_core", "lean_file": lean, "lean_file_sha256": hashlib.sha256(lean.encode()).hexdigest(),
+      "lean_toolchain": "leanprover/lean4:v4.34.0", "mathlib": "v4.34.0", "compiled": True,
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "statement_map": "Part (a) is split_core's first conjunct and part (b) its second; the statement is matched word for word."}
+bad = lean.replace("rfl\n", "sorry\n")
+put("A-LEAN-FACTOR13-1", "dave", dict(pf, lean_file=bad, lean_file_sha256=hashlib.sha256(bad.encode()).hexdigest()), "REJECTED")
+put("A-LEAN-FACTOR13-1", "dave", dict(pf, axioms=["propext", "sorryAx"]), "REJECTED")
+put("A-LEAN-FACTOR13-1", "dave", dict(pf, lean_file_sha256="0" * 64), "REJECTED")
+put("A-LEAN-FACTOR13-1", "dave", dict(pf, theorem="other_name"), "REJECTED")
+put("A-LEAN-FACTOR13-1", "dave", pf); adv()
+rp = {"result": "Accepts", "lean_file_sha256": pf["lean_file_sha256"], "lean_toolchain": pf["lean_toolchain"],
+      "mathlib": pf["mathlib"], "compiled": True, "axioms": ["propext"], "statement_faithful": "Yes",
+      "faithfulness_note": "The Lean theorem quantifies over the same N and states both parts exactly as the unit does."}
+opened = os.path.exists(f"{R}/answer/queue/A-LEAN-FACTOR13-1-R.json")
+if opened:
+    put("A-LEAN-FACTOR13-1-R", "dave", rp, "REJECTED")                                   # the prover may not recompile their own proof
+    put("A-LEAN-FACTOR13-1-R", "erin", dict(rp, lean_file_sha256="1" * 64), "REJECTED")  # a different file
+    put("A-LEAN-FACTOR13-1-R", "erin", dict(rp, statement_faithful="No"), "REJECTED")    # unfaithful is Rejects, not Accepts
+    put("A-LEAN-FACTOR13-1-R", "erin", rp)
+uq = UN.load_all()
+import board as BD
+gate = (not SW.may_offer(uq["A-LEAN-FACTOR13-1"], set()) and SW.may_offer(uq["A-LEAN-FACTOR13-1"], set(), True)
+        and SW.may_offer(uq["A-CHK-LOGRANK-3"], set()) and not SW.may_offer(uq["A-CHK-LOGRANK-3"], set(), True)
+        and not SW.may_offer(uq["A-CHK-LOGRANK-3"], {"opt-in:lean"}))
+good = (unf and opened and UN.done(uq["A-CHK-LOGRANK-2"]) and UN.lean_checked(uq["A-LEAN-FACTOR13-1"]) and gate
+        and UN.priority(uq["A-CHK-LOGRANK-3"]) < UN.DEFAULT_PRIORITY["ask-generate"]
+        and "recompiled and faithful" in "\n".join(BD.outside(uq)) and "Gap: `A-CHK-LOGRANK-2`" in "\n".join(BD.outside(uq)))
+print("ok   outside claims: checks need their place, sources or program; a Lean proof counts only after someone else "
+      "recompiles it; Lean units go only to --formalize" if good else
+      f"FAIL outside claims unf={unf} opened={opened} gate={gate} checked={UN.lean_checked(uq['A-LEAN-FACTOR13-1'])}")
+if not good: FAILS.append(("outside-claims", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

@@ -10,7 +10,8 @@ split into ninety pieces is one row. Four kinds of question, each read from the 
   landmark    well-known open problems                     problems/open.json
   literature  posed in print and still open                ledger/routed-open-problems.md
   new         candidate questions that have survived so far  ledger/INDEX.md (Provisional and Validated rows)
-  check       a claimed result waiting for outside checks  answer/results.json and its units
+  check       a claimed result waiting for outside checks  answer/results.json and its units, and the claims posted
+                                                           elsewhere in answer/outside-claims.json
 
 plus one row for the standing unit that asks for new questions in the five fields. A problem's row also carries its
 "Latest info" items from problems/news.json (see problems/README.md).
@@ -41,6 +42,9 @@ TYPE_WORK = {
     "answer-reproduce": ("reproduce the result independently", "CPU only"),
     "answer-piece": ("run one piece of the search", "CPU only, about an hour a piece"),
     "answer-impact": ("check a claimed link to a larger problem", "agent time and web search"),
+    "answer-check": ("check one step of the paper", "agent time, and web search or CPU for some checks, about an hour"),
+    "answer-formalize": ("prove one step in Lean (opt-in)", "Lean 4 and Mathlib already set up (about 11 GB); agent "
+                         "time, possibly many runs"),
 }
 TIER = {"A": "Has a part computable from public sources", "B": "Crisp, but needs data or tools that are hard to get",
         "C": "Needs laboratory work or restricted data"}
@@ -109,7 +113,7 @@ def work(us):
 
 def target(us, all_units):
     """What `swarm.py next --unit` should be given so that it hands out this question's units and no others."""
-    todo = [u for u in us if not U.done(u) and not U.retired(u) and not u.get("maintainers_only")]
+    todo = [u for u in us if not U.done(u) and not U.retired(u) and not u.get("maintainers_only") and not U.opt_in(u)]
     if not todo:
         return ""
     mine = {u["id"] for u in us}
@@ -127,6 +131,7 @@ def main():
     led = ledger_questions()
     res = json.load(open(os.path.join(U.ROOT, "answer", "results.json")))
     res_rows = {r["claim"]: r for r in S.results(units)}
+    outside = U.outside_claims()
 
     # ---- every unit belongs to exactly one question ----
     owner = {}
@@ -138,6 +143,8 @@ def main():
             owner[uid] = inp["ledger_entry"]
         elif u["type"] == "ask-generate":
             owner[uid] = "ASK-ANY"
+        elif inp.get("claim") in outside:
+            owner[uid] = inp["claim"]
     for i, r in enumerate(res):
         for uid in units:
             if uid == r.get("unit") or (r.get("piece_family") and uid.startswith(r["piece_family"])):
@@ -196,6 +203,14 @@ def main():
         add("RESULT-%d" % i, "check", row["field"], r["claim"].split(". ")[0].rstrip("."),
             lead["statement"] if len(us) == 1 else lead["inputs"].get("whole_problem", r["claim"]), us,
             badge=S.RUNGS[row["rung"]] if row["rung"] >= 0 else "Withdrawn", note=r.get("inside", ""))
+
+    for c in outside.values():
+        us = mine.pop(c["id"], [])
+        if not us or all(U.done(u) or U.retired(u) for u in us):
+            continue                         # every check of it is finished: the board keeps the findings
+        add(c["id"], "check", S.field_of(c["field"]), c["title"], c["claim"], us, badge="Unreviewed outside claim",
+            note=c["status"], source="%s (%s), %s" % (c["source"]["first_author"], c["source"]["year"], c["title"]),
+            source_url=source_url(c["source"]["id"]))
 
     us = mine.pop("ASK-ANY", [])
     if us:

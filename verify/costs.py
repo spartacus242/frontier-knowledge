@@ -43,6 +43,9 @@ SEED = {
     "answer-reproduce": (None, "mostly CPU time; the tokens are whatever the agent spends writing and running the program"),
     "answer-piece": (None, "mostly CPU time, about an hour; few tokens"),
     "answer-impact": (None, "reading the answer records and one source"),
+    "answer-check": (None, "one section of a paper, a literature search or one computation"),
+    "answer-formalize": (None, "opt-in; needs Lean 4 and Mathlib (about 11 GB) already set up, and a hard step can take "
+                               "hundreds of agent runs"),
 }
 SEED_SOURCE = "seed figure from the founding pipeline, one model"
 

@@ -129,7 +129,8 @@ def first(units, n=8):
     out = []
     for a in U.AREAS:
         todo = sorted((u for u in units.values() if U.area(u["id"]) == a and not U.done(u)
-                       and not U.retired(u) and not u.get("maintainers_only")), key=lambda u: (U.priority(u), u["id"]))
+                       and not U.retired(u) and not u.get("maintainers_only") and not U.opt_in(u)),
+                      key=lambda u: (U.priority(u), u["id"]))
         out += [f"**{a.capitalize()}** ({len(todo)} open)", ""]
         out += ["| Priority | Unit | What | Records so far |", "|---|---|---|---|"]
         out += [f"| {U.priority(u)} | `{u['id']}` | {cell(u['title'], 110)} | {U.filled(u['id'])} of {u.get('replicas', 1)} |"
@@ -138,6 +139,34 @@ def first(units, n=8):
             out.append(f"| | | and {len(todo) - n} more | |")
         out.append("")
     return out
+
+
+def outside(units):
+    """Claims posted outside the project (answer/outside-claims.json) and how far the checks of each have got. A
+    finding is reported as found, never as a verdict on the paper: the paper is the authors' claim, and a step checked
+    is a step checked, not the paper."""
+    claims = U.outside_claims()
+    if not claims:
+        return ["None listed."]
+    out = ["| Claim | Posted | Checks done | Findings | Lean (recompiled by a second person) |", "|---|---|---|---|---|"]
+    for c in claims.values():
+        mine = [u for u in units.values() if u.get("inputs", {}).get("claim") == c["id"]]
+        checks = [u for u in mine if u["type"] == "answer-check"]
+        found = {}
+        for u in checks:
+            for rec in U.subs(u["id"]).values():
+                if U.conclusive(rec):
+                    found.setdefault(rec.get("finding"), []).append(u["id"])
+        say = "; ".join(f"{k}: " + ", ".join(f"`{x}`" for x in sorted(set(v))) for k, v in sorted(found.items())) or "none yet"
+        lean = [u for u in mine if u["type"] == "answer-formalize" and not u["inputs"].get("replay_of")]
+        lean_s = ", ".join(f"`{u['id']}` " + ("recompiled and faithful" if U.lean_checked(u) else
+                                                "proof recorded, awaiting recompile" if U.done(u) else "open")
+                           for u in lean) or "none"
+        out.append(f"| [{cell(c['title'], 90)}]({c['source']['id'][4:]}) | {c['posted']} | "
+                   f"{sum(U.done(u) for u in checks)} of {len(checks)} | {say} | {lean_s} |")
+    return out + ["", "These papers were posted without peer review. A listed finding is one contributor's record until "
+                      "a second agrees; a gap or error found goes into the records, and nobody posts about it "
+                      "([ANNOUNCEMENTS.md](ANNOUNCEMENTS.md), Outside claims)."]
 
 
 STANDING = ["**Supported**: 2 of 2 independent checks say it advances the problem",
@@ -279,6 +308,9 @@ def main():
           (["| Open problem | Smaller question answered | Link | Claim | Standing of the link | Unit |", "|---|---|---|---|---|---|"] + flags \
            if flags else ["Nothing yet. A flag appears when a question linked to an open problem gets its first answer."]) + \
           ["", "## New answers", ""] + answers(units) + \
+          ["", "## Outside claims under check", "",
+           "Results posted elsewhere and not yet peer reviewed, checked one step at a time "
+           "([answer/outside-claims.json](answer/outside-claims.json)). Lean units are opt-in.", ""] + outside(units) + \
           ["", "## New questions in the pipeline", ""] + questions(units) + \
           ["", "## Where help is needed first", "",
            "Lower priority number means do it first. Asking: questions closest to a verdict before new ones. "

@@ -20,6 +20,21 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22. | Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book (see unit V-LR-BOOK-2014) | no outside unit open yet |  |
 | M(3,8) >= 58 and w*(3;6) >= 83. The table leaves both as '?'. | Lower bounds with machine-checked witnesses (answer/witness/M_s8_57blocks.txt, answer/witness/wstar_r6_n82.txt); exact values unknown | no outside unit open yet |  |
 
+## Outside claims under check
+
+Results posted elsewhere and not yet peer reviewed, checked one step at a time ([answer/outside-claims.json](answer/outside-claims.json)). Lean units are opt-in.
+
+| Claim | Posted | Checks done | Findings | Lean (recompiled by a second person) |
+|---|---|---|---|---|
+| [Breaking the Square-Root Barrier for the Log-Rank Conjecture](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture) | 2026-11-25 | 0 of 6 | none yet | none |
+| [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization) | 2026-11-25 | 0 of 5 | none yet | `A-LEAN-FACTOR13-1` open |
+| [Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Con…](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/deterministic_factoring_l34) | 2026-11-25 | 0 of 4 | none yet | `A-LEAN-DETFACTOR-1` open |
+| [Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm) | 2026-11-25 | 0 of 2 | none yet | none |
+| [An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium) | 2026-11-25 | 0 of 3 | none yet | none |
+| [Unconditional Edge Reconstruction of Simple Graphs of Linear Density](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction) | 2026-11-25 | 0 of 2 | none yet | none |
+
+These papers were posted without peer review. A listed finding is one contributor's record until a second agrees; a gap or error found goes into the records, and nobody posts about it ([ANNOUNCEMENTS.md](ANNOUNCEMENTS.md), Outside claims).
+
 ## New questions in the pipeline
 
 | Question | Area | Stage | Survival | Sources supporting | Contributors |
@@ -93,19 +108,19 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
 | | | and 61 more | |
 
-**Answer** (14 open)
+**Answer** (36 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
 | 1 | `A-REP-G39-49` | Reproduce: G(3,9) = 49 (the 2007 table prints 48) | 0 of 2 |
 | 2 | `A-REP-M37-51` | Reproduce: M(3,7) = 51 (a 2007 table prints 48) | 0 of 3 |
 | 3 | `A-REP-W35-76` | Reproduce: w*(3;5) <= 76 (the 2007 table prints >= 75) | 0 of 3 |
-| 300 | `A-OPEN-UQ-20261015-02` | Open problem: Does the palindromic gap pdg(2;3,t) = w(2;3,t) − q(t) attain 0 infinitely often? Computabl | 0 of 2 |
-| 300 | `A-OPEN-UQ-20261015-08` | Open problem: Does leaderboard-based LLM capability structure (inter-benchmark correlations, general-fac | 0 of 2 |
-| 300 | `A-OPEN-UQ-20261016-22` | Open problem: Two residuals only, after the published work is subtracted. (a) Is the order in which indi | 0 of 2 |
-| 300 | `A-OPEN-UQ-20261016-29` | Open problem: Over a plasmid repository's sequenced catalogue, how many distinct citing publications are | 0 of 2 |
-| 300 | `A-OPEN-UQ-20261017-05` | Open problem: Does exposure to the expected value — an analyst's knowledge of a preexisting recommended | 0 of 2 |
-| | | and 6 more | |
+| 32 | `A-CHK-LOGRANK-1` | Check: Is the log-rank claim new, and has anyone objected? | 0 of 2 |
+| 32 | `A-CHK-LOGRANK-2` | Check: Log-rank: the top-level argument and its constants | 0 of 2 |
+| 32 | `A-CHK-LOGRANK-3` | Check: Log-rank: Lemma 3.4, the deflated SVD and Boolean cubic identity | 0 of 2 |
+| 32 | `A-CHK-LOGRANK-4` | Check: Log-rank: Section 4 (level-1 Efron-Stein, Proposition 4.3) | 0 of 2 |
+| 32 | `A-CHK-LOGRANK-5` | Check: Log-rank: Section 5 (Lemmas 5.1-5.2, Proposition 5.3) | 0 of 2 |
+| | | and 28 more | |
 
 ## Open problems to swarm on
 
@@ -168,6 +183,8 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Unit type | Units | Done | Conclusive records |
 |---|---|---|---|
 | answer-attempt | 11 | 0 | 0 |
+| answer-check | 22 | 0 | 0 |
+| answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
@@ -204,6 +221,8 @@ Every record states the tokens its unit used, counted by the contributor's own t
 | ask-research | about 220,000 | seed figure from the founding pipeline, one model (Gates 0 to 3 on one candidate) |  |
 | ask-verify | about 90,000 | seed figure from the founding pipeline, one model (one source opened and checked) |  |
 | answer-attempt | not measured yet | not measured yet (depends on the question) |  |
+| answer-check | not measured yet | not measured yet (one section of a paper, a literature search or one computation) |  |
+| answer-formalize | not measured yet | not measured yet (opt-in; needs Lean 4 and Mathlib (about 11 GB) already set up, and a hard step can take hundreds of agent runs) |  |
 | answer-impact | not measured yet | not measured yet (reading the answer records and one source) |  |
 | answer-piece | not measured yet | not measured yet (mostly CPU time, about an hour; few tokens) |  |
 | answer-reproduce | not measured yet | not measured yet (mostly CPU time; the tokens are whatever the agent spends writing and running the program) |  |

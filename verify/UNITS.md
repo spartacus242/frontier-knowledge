@@ -16,7 +16,8 @@ Type guides, asking: [ask-generate](../ask/units/ask-generate.md) · [ask-resear
 [ask-adversary](../ask/units/ask-adversary.md) · [ask-verify](../ask/units/ask-verify.md) ·
 [ask-judge](../ask/units/ask-judge.md). Answering: [answer-reproduce](../answer/units/answer-reproduce.md) ·
 [answer-piece](../answer/units/answer-piece.md) · [answer-attempt](../answer/units/answer-attempt.md) ·
-[answer-impact](../answer/units/answer-impact.md).
+[answer-impact](../answer/units/answer-impact.md) · [answer-check](../answer/units/answer-check.md) ·
+[answer-formalize](../answer/units/answer-formalize.md) (opt-in).
 
 The gates themselves are defined in `LEDGER.md`. These guides say what each unit must hand back; `LEDGER.md` says how
 to do it well. Where they disagree, `LEDGER.md` wins and the guide is a bug.
@@ -35,6 +36,13 @@ Open problems ([problems/README.md](../problems/README.md)) add three kinds of u
 Q-GEN-<problem>-r   five smaller questions toward one well-known open problem  ──► the same chain as Q-GEN-n, and round r+1
 A-OPEN-<ledger id>  a direct attempt at a routed open problem with a computable part
 A-IMP-<unit>        opens when a linked answer unit gets its first claim: does the claim advance the problem? (2 people)
+```
+
+Results posted elsewhere and not yet peer reviewed ([answer/outside-claims.json](../answer/outside-claims.json)):
+
+```
+A-CHK-<claim>-n     one check of one step: literature, one section as a referee, or one computation (2 people)
+A-LEAN-<claim>-n    opt-in: a Lean proof of one step  ──►  A-LEAN-<claim>-n-R, someone else recompiles it
 ```
 
 Other answer units are opened by maintainers from the research workstream's leads.

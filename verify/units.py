@@ -4,6 +4,8 @@
     python3 verify/units.py seed       write the starting units into ask/queue/ and answer/queue/ (run once, by a maintainer)
     python3 verify/units.py seed-problems   open the units for problems/open.json and ledger/routed-open-problems.md
                                        that have none yet; safe to run again (advance runs it every time)
+    python3 verify/units.py seed-checks     open the units for answer/outside-claims.json that have none yet (advance
+                                       runs it every time)
     python3 verify/units.py advance    open the next units that finished units unlock; prints the new ids
     python3 verify/units.py status     counts per type and state, as Markdown (part of BOARD.md)
 
@@ -24,6 +26,10 @@ Open problems (problems/, verify/problems.py):
     Q-GEN-<PROBLEM>-r  five smaller un-asked questions that bear on one well-known open problem; then as Q-GEN-n
     A-OPEN-<UQ id>     a direct attempt at a routed open problem that has a computable part
     A-IMP-<unit>       two people who did not make the claim say whether an answer advances the problem it is linked to
+Outside claims (answer/outside-claims.json): results posted elsewhere and not yet peer reviewed, checked step by step.
+    A-CHK-<claim>-n    one bounded check of one claim: its literature, one section as a referee, or one computation
+    A-LEAN-<claim>-n   opt-in, for contributors with Lean set up: formalize one step in Lean 4 and Mathlib   -> A-LEAN-<claim>-n-R
+    A-LEAN-<claim>-n-R opt-in: someone else recompiles that proof, checks its axioms and whether it says what the step says
 Every unit has a priority (lower = first); contributors are handed the highest-priority open unit. A unit that adds a
 new value to a settled family (PROMPT.md, "Stopping rule") goes after all other work unless it is linked to an open problem.
 """
@@ -62,7 +68,8 @@ GEN_STATEMENT = ("Propose five candidate un-asked questions in " + GEN_FIELDS + 
                  "if answered), none a duplicate of ledger/INDEX.md.")
 # Lower number = do it first. Ask units: finish questions that are closest to a verdict before starting new ones.
 DEFAULT_PRIORITY = {"ask-judge": 5, "ask-verify": 10, "ask-adversary": 20, "ask-research": 30, "ask-generate": 40,
-                    "answer-reproduce": 50, "answer-piece": 60, "answer-attempt": 200, "answer-impact": 8}
+                    "answer-reproduce": 50, "answer-piece": 60, "answer-attempt": 200, "answer-impact": 8,
+                    "answer-check": 35, "answer-formalize": 70}
 LINK_BOOST = 20   # an answer-attempt on a question the researcher linked to an open problem moves up by this much
 OPEN_PRIORITY = 300   # direct attempts at routed open problems come after the questions that survived the Ask area
 SCORE = {"Resolved": 1.0, "Partial": 0.5, "Unverified": 0.25, "Unresolved": 0.0}
@@ -138,7 +145,7 @@ def subs(unit_id):
 
 def conclusive(rec):
     """A record that could not reach a conclusion is kept and credited, but does not fill one of the unit's slots."""
-    return rec.get("result") != "Unfinished" and rec.get("finding") != "Unreachable" \
+    return rec.get("result") != "Unfinished" and rec.get("finding") not in ("Unreachable", "Unfinished") \
         and rec.get("label") != "NO PROGRESS"
 
 
@@ -338,10 +345,94 @@ def seed_problems():
     return ids
 
 
+# ---------- outside claims ----------
+
+OUTSIDE = os.path.join(ROOT, "answer", "outside-claims.json")
+LEAP = "https://github.com/google-research/google-research/tree/master/leap_cli"
+ALLOWED_AXIOMS = ("propext", "Classical.choice", "Quot.sound")   # Lean's standard axioms; nothing else is accepted
+FORMALIZE_PRIORITY = 70
+
+
+def outside_claims():
+    """The claims in answer/outside-claims.json, by id."""
+    if not os.path.exists(OUTSIDE):
+        return {}
+    return {c["id"]: c for c in json.load(open(OUTSIDE))["claims"]}
+
+
+def opt_in(u):
+    """What a contributor must have opted into to be offered this unit ("lean"), or "" for ordinary units.
+    `swarm.py next` never offers an opt-in unit unless asked to (`--formalize`)."""
+    return u.get("opt_in", "")
+
+
+def where(c):
+    return (f'"{c["title"]}" (posted {c["posted"]} at {c["source"]["id"][4:]}; PDF {c["pdf"]}; not peer reviewed)')
+
+
+def check_unit(c, k):
+    return {"id": f"A-CHK-{c['short']}-{k['n']}", "type": "answer-check", "replicas": 2, "priority": c["priority"],
+            "field": c["field"], "title": f"Check: {k['title']}"[:110],
+            "statement": f"In {where(c)}, at {k['locus']}: {k['ask']} The claim under check: {c['claim']} Report one "
+                         "finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact "
+                         "place in the paper.",
+            "inputs": {"claim": c["id"], "kind": k["kind"], "locus": k["locus"], "paper": c["pdf"],
+                       "prior_work": c["prior"],
+                       "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not "
+                              "facts: check them, do not repeat them. Stay inside this unit's locus; a problem you "
+                              "notice elsewhere goes in the record's other_notes. A finding goes in the record and "
+                              "nowhere else (ANNOUNCEMENTS.md, Outside claims)."}}
+
+
+def formalize_unit(c, f):
+    return {"id": f"A-LEAN-{c['short']}-{f['n']}", "type": "answer-formalize", "replicas": 1,
+            "priority": FORMALIZE_PRIORITY, "opt_in": "lean", "field": c["field"], "title": f["title"][:110],
+            "statement": "Formalize the statement below in Lean 4 with Mathlib and prove it, with no sorry and no axioms "
+                         "beyond " + ", ".join(ALLOWED_AXIOMS) + f". Statement: {f['lean']} It comes from {where(c)}, "
+                         f"{f['locus']}. {f['note']}",
+            "inputs": {"claim": c["id"], "locus": f["locus"], "paper": c["pdf"], "lean_statement": f["lean"],
+                       "tool": LEAP,
+                       "how": "Read answer/units/answer-formalize.md. Opt-in: offered only by "
+                              "`python3 verify/swarm.py next --formalize`, to contributors with Lean and Mathlib set "
+                              "up. Any tool may be used; LEAP is one. The result counts only after another contributor "
+                              "recompiles it (unit " + f"A-LEAN-{c['short']}-{f['n']}-R" + ")."}}
+
+
+def replay_unit(u, prover):
+    return {"id": u["id"] + "-R", "type": "answer-formalize", "replicas": 1, "priority": FORMALIZE_PRIORITY - 5,
+            "opt_in": "lean", "field": u.get("field", ""), "title": f"Recompile: {u['title']}"[:110],
+            "statement": f"Recompile the Lean proof recorded for unit {u['id']} by {prover} on your own machine, with "
+                         "the Lean and Mathlib versions it names; list its axioms with #print axioms; and say whether "
+                         f"its Lean theorem states faithfully what unit {u['id']} asks: {u['inputs']['lean_statement']}",
+            "inputs": {"claim": u["inputs"]["claim"], "replay_of": u["id"], "prover": prover,
+                       "lean_statement": u["inputs"]["lean_statement"], "tool": LEAP,
+                       "how": "Read answer/units/answer-formalize.md, 'Recompiling'. Take the Lean file from the "
+                              f"prover's record, answer/submissions/{u['id']}/{prover}.json, unchanged."},
+            "distinct_from_units": [u["id"]]}
+
+
+def seed_checks():
+    """The units for answer/outside-claims.json that do not exist yet; safe to run again (advance runs it)."""
+    units = load_all()
+    ids = []
+    for c in outside_claims().values():
+        for u in [check_unit(c, k) for k in c["checks"]] + [formalize_unit(c, f) for f in c.get("formalize", [])]:
+            if u["id"] not in units:
+                ids.append(write(u))
+    return ids
+
+
+def lean_checked(u):
+    """A formalize unit whose proof someone else recompiled and found faithful: the only way a Lean result counts."""
+    rid = u["id"] + "-R"
+    rec = next(iter(subs(rid).values()), None) if os.path.exists(queue_path(rid)) else None
+    return bool(rec) and rec.get("result") == "Accepts"
+
+
 # ---------- advance ----------
 
 def advance():
-    new = seed_problems()
+    new = seed_problems() + seed_checks()
     units = load_all()
 
     def add(u):
@@ -436,6 +527,11 @@ def advance():
                             "read": f"{area(u['id'])}/submissions/{u['id']}/ and each problem's source "
                                     "(python3 verify/problems.py lists them)"},
                  "distinct_from_units": [u["id"]] + linkers})
+    # A Lean proof counts only once someone else recompiles it and checks that it says what the step says.
+    for u in list(units.values()):
+        if u["type"] == "answer-formalize" and not u["inputs"].get("replay_of") and done(u):
+            prover = next(h for h, r in subs(u["id"]).items() if conclusive(r))
+            add(replay_unit(u, prover))
     return new
 
 
@@ -459,6 +555,8 @@ if __name__ == "__main__":
         print("\n".join(seed()))
     elif cmd == "seed-problems":
         print("\n".join(seed_problems()))
+    elif cmd == "seed-checks":
+        print("\n".join(seed_checks()))
     elif cmd == "advance":
         print("\n".join(advance()))
     elif cmd == "status":

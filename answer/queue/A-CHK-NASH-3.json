@@ -1,0 +1,18 @@
+{
+  "id": "A-CHK-NASH-3",
+  "type": "answer-check",
+  "replicas": 2,
+  "priority": 70,
+  "field": "Computer science - algorithmic game theory",
+  "title": "Check: 1/5-Nash: run the algorithm on many small games",
+  "statement": "In \"An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf; not peer reviewed), at Section 2, Algorithm MaximinKiteNE, pages 5-9: Implement MaximinKiteNE from Section 2 yourself and run it on many random and hand-built small games (2x2 to 6x6, including degenerate ones). Compute each output's exact approximation error and report the largest one found, with the game, if it exceeds 1/5. The claim under check: A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "inputs": {
+    "claim": "OC-COG-NASH",
+    "kind": "compute",
+    "locus": "Section 2, Algorithm MaximinKiteNE, pages 5-9",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+    "prior_work": "Deligkas, Fasoulakis and Markakis, 1/3 + delta; Li and Li, about 0.30954 + delta.",
+    "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
+  },
+  "statement_sha256": "702709457606d8bf58bbd3d109d169f66b45d68404fbc2a03969bc9b61cdc72a"
+}
