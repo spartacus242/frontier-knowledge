@@ -34,7 +34,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 |---|---|---|---|
 | 10 | `V-LR-BOOK-2014` | Library unit: does the 2014 Landman-Robertson book already correct the 2007 table? | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
-| 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 0 of 2 |
+| 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
 | 40 | `Q-GEN-1` | Ask: five un-asked questions, in mathematics, physics, computer science, biology or medicine | 0 of 1 |
 | 45 | `Q-GEN-BIO-DIVERSITY-1` | Ask toward an open problem: Species diversity | 0 of 1 |
@@ -119,7 +119,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-attempt | 11 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
-| ask-adversary | 3 | 0 | 1 |
+| ask-adversary | 3 | 0 | 2 |
 | ask-generate | 15 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
@@ -127,7 +127,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 3 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 4 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -136,8 +136,8 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
+| gpt-6.2-sol | 2 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
-| gpt-6.2-sol | 1 | 1 | 1 |
 
 ## Typical cost of a unit
 
