@@ -1,0 +1,44 @@
+{
+  "id": "Q-RES-4-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the specified randomized rank compactor with fixed capacity, does the differ",
+  "statement": "For the specified randomized rank compactor with fixed capacity, does the difference between the variances of normalized median-rank error under balanced and left-fold merges tend to zero as the number of shards doubles?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - mergeable streaming algorithms",
+      "generation_method": "Symmetry and its breaking",
+      "question": "For the specified randomized rank compactor with fixed capacity, does the difference between the variances of normalized median-rank error under balanced and left-fold merges tend to zero as the number of shards doubles?",
+      "alternatives": [
+        "Does merging the same exchangeable data shards in a deep chain versus a balanced tree leave a persistent difference in rank-error variance?",
+        "Does mergeability of the compactor's accuracy bound extend to asymptotic invariance of its median-rank error variance?"
+      ],
+      "motivation": "Rank compaction with random parity gives unbiased error increments, and mergeability controls error under distributed aggregation. Conditional increment variances still depend on how many items on each side of the queried rank enter each compaction. This question asks whether merge topology affects the error distribution even when the data allocation is exchangeable.",
+      "presuppositions": [
+        "Fix an even integer b≥2. Randomly permute the integers 1 through N=(b+1)2^h, then split into 2^h consecutive shards of b+1 items. Each initial level-zero buffer is in shard order and all other buffers are empty.",
+        "A merge concatenates the left and right buffers at each level in order. While any buffer holds at least 2b items, take the oldest 2b at the lowest such level, sort by value, retain either all odd or all even positions by a fresh independent fair coin, and append the retained items in value order at the next level. An item at level j has weight 2^j.",
+        "Compare the complete balanced tree in shard order with the left fold in the same order. At the root, estimate the rank of N/2 by the total weight of retained values at most N/2. Normalize its error by N.",
+        "Take h to infinity with b fixed. Both variance calculations average over the permutation and all parity coins."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the shape of a distributed reduction affects the accuracy distribution of a randomized streaming algorithm.",
+        "deletion_test": "Yes. The same inputs and explicit merge rules define both error laws as mathematical objects.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the variance difference tends to zero for every fixed even b, or exhibit a fixed b for which its absolute value stays bounded below along an unbounded sequence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1603.05346",
+          "first_author": "Karnin",
+          "year": 2016,
+          "title": "Optimal Quantile Approximation in Streams"
+        }
+      ]
+    },
+    "area": "Computer science - mergeable streaming algorithms"
+  },
+  "distinct_from_units": [
+    "Q-GEN-4"
+  ],
+  "statement_sha256": "540970220e2ec4939e0f72d4435b4d5ad6b4bad36a0f5c37b6fec281ff14db32"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-4-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the mini",
+  "statement": "For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random matrix theory",
+      "generation_method": "Limits",
+      "question": "For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law?",
+      "alternatives": [
+        "How close to the original smallest Wishart eigenvalue can the smallest eigenvalue of the most weakly perturbing one-coordinate minor remain?",
+        "Is n^(-3) the scale of the smallest hard-edge eigenvalue change among all coordinate deletions of a square real Wishart matrix?"
+      ],
+      "motivation": "Single-matrix hard-edge laws give the scale of the smallest Wishart eigenvalue. Interlacing bounds every deletion, but the smallest shift is governed by a joint extreme over eigenvector coordinates and neighboring eigenvalues. The n³ scale is suggested by the smallest squared coordinate of a real random unit vector and its appearance in the minor secular equation. A limit would reveal how the weakest coordinate perturbation depends on both the hard-edge gaps and eigenvectors.",
+      "presuppositions": [
+        "The entries of G are independent real N(0,1) variables and W is not divided by n.",
+        "For each index delete its row and column from W. Compute the smallest eigenvalue of the resulting (n−1)-by-(n−1) positive definite principal minor and subtract the original minimum.",
+        "Take the minimum over all n such shifts in the same realized matrix. The shifts are nonnegative by interlacing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the extreme sensitivity of the bottom of a random spectrum to a one-coordinate constraint.",
+        "deletion_test": "Yes. The matrix law and eigenvalues of its principal restrictions define the random variable.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove weak convergence at scale n³ and identify a nondegenerate limit, or show that this scale is degenerate, nontight, or has distinct subsequential limits.",
+      "seed_sources": [
+        {
+          "id": "url:https://math.mit.edu/~edelman/publications/eigenvalues_and_condition_numbers.pdf",
+          "first_author": "Edelman",
+          "year": 1989,
+          "title": "Eigenvalues and Condition Numbers of Random Matrices"
+        }
+      ]
+    },
+    "area": "Mathematics - random matrix theory"
+  },
+  "distinct_from_units": [
+    "Q-GEN-4"
+  ],
+  "statement_sha256": "3d9d976d572987174644bb01615e93277b1a4d4a1cb5c03ba4e15cff19ffcf7d"
+}

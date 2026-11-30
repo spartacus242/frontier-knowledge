@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-4-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For an integer U sampled uniformly from [X,2X], does the covariance between coun",
+  "statement": "For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - analytic number theory",
+      "generation_method": "Presupposition inversion",
+      "question": "For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity?",
+      "alternatives": [
+        "Does the mixed second moment of two distant microscale windows of sums of two squares tend to the product of their means?",
+        "Can shared prime-power restrictions leave a measurable count correlation between two sparse arithmetic windows separated by a polynomial distance?"
+      ],
+      "motivation": "Short-interval pair-correlation work predicts Poissonian second moments under conjectures for nearby shifts. A window pair with a growing separation samples a different band of offsets, even though the expected count in either window remains near one. Its mixed moment would test whether local arithmetic intensity persists across a much larger displacement.",
+      "presuppositions": [
+        "Count each positive integer representable as a sum of two integer squares once. Multiplicity of representations is ignored.",
+        "Use the two sets of h consecutive integers beginning at U and U+floor(sqrt X), with h=floor(sqrt(log X)/K), where K is the Landau–Ramanujan constant.",
+        "All expectations are over U for the same deterministic X. The target asks for an unconditional arithmetic limit."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the long-range dependence of the sparse set of integers representable by two squares.",
+        "deletion_test": "Yes. Membership in the arithmetic set determines both counts for every sampled integer.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the mixed centered second moment tends to zero, or show a nonzero limiting covariance or a subsequence bounded away from zero in absolute value.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1208.2419",
+          "first_author": "Smilansky",
+          "year": 2012,
+          "title": "Sum of Two Squares - Pair Correlation and Distribution in Short Intervals"
+        }
+      ]
+    },
+    "area": "Mathematics - analytic number theory"
+  },
+  "distinct_from_units": [
+    "Q-GEN-4"
+  ],
+  "statement_sha256": "ebc64d974637758a9d2d625887f39ccbcf9bd79d748a521bc7ea29a11afe86b0"
+}

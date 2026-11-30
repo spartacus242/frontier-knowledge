@@ -39,12 +39,17 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
 | For a standard Gaussian Kac polynomial and each fixed a in (0,1), does the ratio of the probability of strict positivity on both [a,1] and [−1,−a] to the product of the two individual positivity probabilities converge t… | Mathematics - Gaussian processes and random polynomials | waiting for research |  | 0/0 |  |
 | In two-choice cuckoo hashing at m=floor(n/2+λn^(2/3)) keys for fixed real λ, conditioned on a feasible placement of all m keys, is the maximum number of existing keys moved by any shortest-path insertion of the prescrib… | Computer science - randomized data structures | waiting for research |  | 0/0 |  |
+| For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
+| In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
+| For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
+| In a stationary isotropic Poisson line tessellation of the plane, does the logarithm of the maximum cell diameter-to-inradius ratio among cells with incenters in a disk of area A, divided by log A, converge in probabili… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
+| For the specified randomized rank compactor with fixed capacity, does the difference between the variances of normalized median-rank error under balanced and left-fold merges tend to zero as the number of shards doubles? | Computer science - mergeable streaming algorithms | waiting for research |  | 0/0 |  |
 
 ## Where help is needed first
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks.
 
-**Ask** (34 open)
+**Ask** (39 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -56,7 +61,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 26 more | |
+| | | and 31 more | |
 
 **Answer** (104 open)
 
@@ -136,15 +141,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 18 | 3 | 3 |
-| ask-research | 15 | 0 | 0 |
+| ask-generate | 19 | 4 | 4 |
+| ask-research | 20 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 7 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 8 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -153,7 +158,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 5 | 1 | 1 |
+| gpt-6.2-sol | 6 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit

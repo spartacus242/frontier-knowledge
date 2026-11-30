@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-4-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In square-lattice first-passage percolation with independent Uniform[1,2] edge w",
+  "statement": "In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the original geodesic outside the strip unchanged on the path from (0,0) to (n,0), in probability?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random metrics and disordered systems",
+      "generation_method": "Cross-field transplant",
+      "question": "In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the original geodesic outside the strip unchanged on the path from (0,0) to (n,0), in probability?",
+      "alternatives": [
+        "Can changing the disorder in a thin transverse strip reroute a macroscopic portion of the minimizing path even where the weights were untouched?",
+        "Does a spatially confined perturbation of a random metric cause a macroscopic change in the ground-state path outside the perturbed region?"
+      ],
+      "motivation": "Disorder-chaos results connect geodesic overlap to resampling spread through the environment. The localized perturbation represents a defect layer in the metric. The original and resampled paths may cross the strip at different locations. Whether that difference changes macroscopic portions of the paths outside the strip tests how far a local change to a random metric can propagate.",
+      "presuppositions": [
+        "On Z² use undirected nearest-neighbor edges and endpoints (0,0) and (n,0). The continuous bounded weights give almost-sure uniqueness of each minimizing path.",
+        "Resample every edge whose midpoint x-coordinate differs from n/2 by at most sqrt n, independently of everything else. Reuse all remaining weights.",
+        "Measure the fraction of original outside-strip edges shared by the resampled path, ignoring path direction. Send integer n to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about nonlocal rerouting of optimizing paths in a random metric after a local change to edge weights.",
+        "deletion_test": "Yes. The coupled environments specify the two shortest paths and their outside-strip overlap.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence of the overlap fraction to one, or show that for some ε>0 the probability of overlap at most 1−ε stays bounded below along an unbounded sequence.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2302.11367",
+          "first_author": "Ahlberg",
+          "year": 2023,
+          "title": "Chaos, concentration and multiple valleys in first-passage percolation"
+        }
+      ]
+    },
+    "area": "Mathematics - random metrics and disordered systems"
+  },
+  "distinct_from_units": [
+    "Q-GEN-4"
+  ],
+  "statement_sha256": "9a029fd42f16a3dba658ea89e69ab559b8b0fe983f67d52097b78b6ef564fb6f"
+}
