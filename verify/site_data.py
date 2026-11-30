@@ -93,7 +93,7 @@ def results(units):
                                    "retired": U.retired(units[k]) and not U.done(units[k])})
             row.update(kind="pieces", family=r["piece_family"], pieces=pieces, want=len(pieces),
                        have=sum(1 for p in pieces if p["records"] >= p["want"]),
-                       refuted=any(p["found"] for p in pieces), retired=sum(p["retired"] for p in pieces))
+                       refuted=any(p["found"] for p in pieces), retired=sum(p["retired"] and not p["found"] for p in pieces))
         row["inside_confirmed"] = row["inside"].lower().startswith("confirmed")
         row.update(rung=rung(r, row), importance=r.get("importance") if r.get("importance") in (1, 2, 3, 4) else 4,
                    novelty_confirmed=bool(r.get("novelty_confirmed")),
