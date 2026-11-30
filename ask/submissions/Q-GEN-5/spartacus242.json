@@ -1,0 +1,160 @@
+{
+  "unit": "Q-GEN-5",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 3142725,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:57:23.432Z",
+  "finished": "2026-11-30T18:59:22.899049+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - probabilistic combinatorics",
+      "generation_method": "Presupposition inversion",
+      "question": "For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic constant?",
+      "alternatives": [
+        "How much of a longest increasing subsequence is forced by the permutation, even when there are many optimal subsequences?",
+        "Does the number of indices whose individual deletion lowers the longest increasing subsequence length have a deterministic leading fraction of that length?"
+      ],
+      "motivation": "The law of the optimal length is well studied, but it does not describe how many individual entries all optimizers must use. Uniform deletion gives an exact relation between the expected number of mandatory positions and the one-step increment of the mean length. A concentration result would add information about the structure and robustness of the optimizers beyond their lengths.",
+      "presuppositions": [
+        "Sample uniformly from all n! permutations and use strictly increasing subsequences.",
+        "Count each index once if it occurs in every subsequence of maximum length. An equivalent count tests which single-index deletions reduce the optimum.",
+        "Normalize by the realized optimum length. Do not choose a preferred longest subsequence."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the size of the set of compulsory positions among extremal increasing subsequences of a random permutation.",
+        "deletion_test": "Yes. The permutation and the order relation determine the set of all optimal index sequences.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Identify a constant in [0,1] and prove convergence in probability, or prove that no deterministic constant can be the limit.",
+      "seed_sources": [
+        {
+          "id": "arxiv:math/9810105",
+          "first_author": "Baik",
+          "year": 1998,
+          "title": "On the Distribution of the Length of the Longest Increasing Subsequence of Random Permutations"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - random sequential adsorption",
+      "generation_method": "Empty cell",
+      "question": "For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with nondegenerate marginals as L grows?",
+      "alternatives": [
+        "Is a nearly full residual gap in a jammed parking configuration an imprint of a particular deposition epoch?",
+        "Does the creation time of the final largest gap remain statistically coupled to how close it is to accommodating one extra rod?"
+      ],
+      "motivation": "The size of the largest final gap has an extreme-value law in the finite-segment parking model. The deposition process also attaches a physical time to each final gap. The joint law distinguishes extreme gaps produced during early packing from extreme gaps associated with slow late-stage filling.",
+      "presuppositions": [
+        "Use a circle of real circumference L>2 and rate-one Poisson trial intensity per unit arc length per unit time. A trial deposits a unit rod starting at its sampled position if its interior does not overlap an accepted rod.",
+        "Run to the final jammed state. Let G_L be the largest uncovered gap, choosing the first in positive angular order after a fixed origin if necessary.",
+        "Let T_L be the later acceptance time of the two rods flanking that final gap. Its scaled deficit is L(1\u2212G_L)."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the temporal origin of extremal gaps in an irreversible packing process.",
+        "deletion_test": "Yes. The arrival process and excluded-volume rule generate both the final spacings and the times at which they form.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish a joint weak limit with finite nondegenerate marginals and test factorization, or show non-tightness of the unscaled creation time or failure of factorization in a limit.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2608.22671",
+          "first_author": "Kumar",
+          "year": 2026,
+          "title": "Exact Finite-Length Theory of Uniform Car Parking: Spatial Laws, Absorption, and Aggregation"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - interacting particle systems",
+      "generation_method": "Pattern continuation",
+      "question": "In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u\u221at) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed survival probability tend to one?",
+      "alternatives": [
+        "Do two neutral lineages at diffusive separation survive independently to leading order in the critical planar voter model?",
+        "Is the diffusive scale already large enough to remove the relative suppression of joint survival caused by competing ancestral labels?"
+      ],
+      "motivation": "The single-seed survival asymptotic is known. Two labels in one graphical realization can each survive, but their surviving sites cannot share ancestors. At diffusive separation, typical lineage motion can reach the other seed's neighborhood. The survival ratio tests whether that interaction remains visible after conditioning on both rare survival events.",
+      "presuppositions": [
+        "Use Z\u00b2 and independent rate-one update clocks. On an update copy one of the four nearest neighbors uniformly.",
+        "Start with label A at the origin, B at (floor(u\u221at),0), and a common third label everywhere else. Use a new such initial condition for each observation time t.",
+        "A label survives if at least one site carries it at observation time. Define the denominator using the one-seed model at the same time and clock rate."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about joint persistence of two competing neutral lineages in a critical interacting system.",
+        "deletion_test": "Yes. The copying dynamics and specified initial labels determine whether each lineage survives.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the ratio tends to one for every fixed u>0, or demonstrate a different limit or nonvanishing deviation for a fixed u.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1016/j.anihpb.2003.01.001",
+          "first_author": "Cox",
+          "year": 2004,
+          "title": "An application of the voter model\u2013super-Brownian motion invariance principle"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - nonlinear lattice dynamics",
+      "generation_method": "Theory collision",
+      "question": "At fixed nonlinear recurrence parameter \u03b2E(N+1)=50 in a fixed-end \u03b2-FPUT chain, does a single mass perturbation \u03ba/(N+1) near one third of the chain change the limiting first recurrence contrast by a nonzero amount for some fixed \u03ba?",
+      "alternatives": [
+        "Can a vanishing local mass defect alter the macroscopic return of energy to the first mode in a long anharmonic chain?",
+        "Does the phase detuning from an off-center impurity accumulate over the slow recurrence time strongly enough to affect the energy return?"
+      ],
+      "motivation": "The homogeneous chain exhibits recurrence on a slow time scale at fixed recurrence parameter. The mass perturbation changes different mode frequencies by different amounts because their amplitudes at the defect differ. A small linear detuning can accumulate over a long nonlinear return, but the nonlinear dynamics may instead preserve mode coherence.",
+      "presuppositions": [
+        "Use N moving masses and fixed endpoints with nearest-neighbor potential s\u00b2/2+\u03b2s\u2074/4, taking \u03b2=1 in dimensionless units. Masses are one except at index floor((N+1)/3), where the mass is 1+\u03ba/(N+1).",
+        "Prepare the lowest-frequency linear normal mode of each actual mass configuration with zero momenta and total energy 50/(N+1). Define modal energy using its mass-normalized linear modes.",
+        "Let t\u2080 be the first homogeneous recovery time at which a rolling average of the first-mode energy fraction returns above 0.8 after going below 0.5, using a trailing window of (N+1)\u00b2 time units shortened to the elapsed time near zero. Compare the minimum before t\u2080/2 and maximum between t\u2080/2 and 3t\u2080/2 of the same averaged fraction for each chain.",
+        "Treat the difference of that maximum and minimum as the recurrence contrast. The homogeneous reference must admit the stated departure and return for sufficiently large N."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of coherent energy recurrence under weak localized disorder in a nonlinear lattice.",
+        "deletion_test": "Yes. The Hamiltonians and initial states determine the mode-energy traces and their recurrence contrast.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish a nonzero limiting difference in contrast for some fixed \u03ba or prove that the difference vanishes for every fixed \u03ba under an asymptotic control of the homogeneous reference.",
+      "seed_sources": [
+        {
+          "id": "doi:10.1063/1.5122972",
+          "first_author": "Pace",
+          "year": 2019,
+          "title": "The \u03b2 Fermi-Pasta-Ulam-Tsingou recurrence problem"
+        }
+      ]
+    },
+    {
+      "domain": "Mathematics - random combinatorial designs",
+      "generation_method": "Limits",
+      "question": "Does the maximum number of intercalates containing a single cell of a uniformly random order-n Latin square, multiplied by log log n/log n, converge in probability to two?",
+      "alternatives": [
+        "How concentrated can elementary two-row, two-column trades become around one entry of a typical Latin square?",
+        "Does the most locally trade-rich cell behave on the extreme-value scale suggested by n\u00b2 approximately Poisson cell degrees?"
+      ],
+      "motivation": "The total number of intercalates in a typical Latin square is known to first order. A total can be produced by diffuse local trades or by exceptional concentrations. The maximum cell degree tests the extreme dependence created by the row, column and symbol constraints and measures the largest local supply of elementary trades.",
+      "presuppositions": [
+        "Use the uniform distribution on labeled Latin squares of order n. Do not identify squares under equivalences.",
+        "An intercalate is an order-two Latin subsquare on two distinct rows and two distinct columns. Count each incident subsquare once for each of its four cells.",
+        "Maximize the incident count over all n\u00b2 cells. Logs are natural and n tends to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the concentration of elementary trade structures in uniformly random Latin squares.",
+        "deletion_test": "Yes. The Latin square entries and the trade definition determine every cell degree.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove matching high-probability upper and lower bounds at constant two on the stated scale, or show a different limit or a nonvanishing deviation from two.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2106.11932",
+          "first_author": "Kwan",
+          "year": 2021,
+          "title": "Large deviations in random Latin squares"
+        }
+      ]
+    }
+  ]
+}
