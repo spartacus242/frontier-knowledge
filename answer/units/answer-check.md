@@ -1,9 +1,14 @@
 # answer-check: check one step of a result posted outside the project
 
-**Input:** the paper (`inputs.paper`), the claim under check (`answer/outside-claims.json`, the entry named by
+**Input:** the paper, pinned to one exact copy (`inputs.paper`, a permalink at `inputs.paper_commit`, with its
+sha256 in `inputs.paper_sha256`), the claim under check (`answer/outside-claims.json`, the entry named by
 `inputs.claim`), the place in the paper to check (`inputs.locus`) and what kind of check it is (`inputs.kind`).
 **Replicas:** 2, from different people. **Cost:** about an hour of agent time; a `literature` check needs web search,
 a `compute` check needs CPU.
+
+Download the pinned copy and check its sha256 before you start (`sha256sum paper.pdf`). Page and section numbers
+refer to that copy. If the authors have revised the paper since (`inputs.latest`), do not switch to the new copy:
+work the pinned one, and mention the revision in `other_notes` if you noticed it.
 
 These papers were posted without peer review. Some say they were written by an AI system with no human checking.
 Treat every sentence in them as the authors' claim, not as a fact, and never repeat a claim as true in your record.
@@ -21,6 +26,7 @@ Three kinds of check:
 - `compute`: write your own program for the computation the unit names and run it. Do not use the paper's code.
 
 ```json
+"paper_sha256": "the sha256 of the PDF you worked from; must equal inputs.paper_sha256",
 "finding": "No problem found | Gap | Error | Unfinished",
 "checked": ["one line per step or source you checked, and how you checked it"],
 "summary": "what you checked and what you found, in a few sentences",

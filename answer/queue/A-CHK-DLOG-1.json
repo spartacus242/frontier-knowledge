@@ -5,14 +5,17 @@
   "priority": 70,
   "field": "Mathematics - computational number theory",
   "title": "Check: Is the sub-quasi-polynomial discrete log claim new?",
-  "statement": "In \"Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/discrete_logarithm/paper.pdf; not peer reviewed), at Theorem 1.2 and Section 1, pages 1-4; References, page 35: Compare Theorem 1.2 with Kleinjung and Wesolowski (2022) and Lido (2026) and any later work. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: Discrete logarithms in finite fields of fixed characteristic and extension degree n can be computed in time exp((2+o(1)) (ln n)^2 / ln ln ln n) (Theorem 1.2). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm/paper.pdf, sha256 fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7), at Theorem 1.2 and Section 1, pages 1-4; References, page 35: Compare Theorem 1.2 with Kleinjung and Wesolowski (2022) and Lido (2026) and any later work. Say whether it would be new, whether a published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: Discrete logarithms in finite fields of fixed characteristic and extension degree n can be computed in time exp((2+o(1)) (ln n)^2 / ln ln ln n) (Theorem 1.2). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-DLOG",
     "kind": "literature",
     "locus": "Theorem 1.2 and Section 1, pages 1-4; References, page 35",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/discrete_logarithm/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm",
     "prior_work": "Kleinjung and Wesolowski (2022); Lido (2026).",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "dde562f614a4ff9c094e3542e60c85a1f0a234a1aa0b6d07a0e26f7b04af705a"
+  "statement_sha256": "abe3414b64f274ce4c3f9f2511f7add7ffd054bb953f3155952d0e81dab1ef5b"
 }

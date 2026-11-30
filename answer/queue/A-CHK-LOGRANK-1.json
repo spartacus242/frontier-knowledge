@@ -5,14 +5,17 @@
   "priority": 32,
   "field": "Computer science - communication complexity",
   "title": "Check: Is the log-rank claim new, and has anyone objected?",
-  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25 at https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture; PDF https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf; not peer reviewed), at Theorem 1.1 and Section 1, pages 1-4; References, page 36: Compare Theorem 1.1 with the best published upper bounds (Lovett 2016; Sudakov and Tomon 2023) and the known lower bounds (Goos, Pitassi and Watson). Say whether the claimed bound would be new, whether any published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper.",
+  "statement": "In \"Breaking the Square-Root Barrier for the Log-Rank Conjecture\" (posted 2026-11-25, not peer reviewed), in the exact version at google-research commit d726dacd9a94 (PDF https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf, sha256 9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9), at Theorem 1.1 and Section 1, pages 1-4; References, page 36: Compare Theorem 1.1 with the best published upper bounds (Lovett 2016; Sudakov and Tomon 2023) and the known lower bounds (Goos, Pitassi and Watson). Say whether the claimed bound would be new, whether any published result contradicts it, and whether anyone has publicly checked or objected to this paper. Cite every source you opened. The claim under check: Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1). Report one finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact place in the paper. Work from that exact file and check its sha256 first: if the authors have revised the paper since, the newer copy is not this unit's paper.",
   "inputs": {
     "claim": "OC-COG-LOGRANK",
     "kind": "literature",
     "locus": "Theorem 1.1 and Section 1, pages 1-4; References, page 36",
-    "paper": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "paper": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf",
+    "paper_commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+    "paper_sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9",
+    "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture",
     "prior_work": "Lovett (2016) O(sqrt(r) log r); Sudakov and Tomon (2023) O(sqrt(r)); the lower bound of Goos, Pitassi and Watson.",
     "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not facts: check them, do not repeat them. Stay inside this unit's locus; a problem you notice elsewhere goes in the record's other_notes. A finding goes in the record and nowhere else (ANNOUNCEMENTS.md, Outside claims)."
   },
-  "statement_sha256": "efc655ff5d0d124f2118f532ad4b36dfbe72fe2ccfd0c99275f61075b37fa124"
+  "statement_sha256": "cd0471af00acf87bc856ea4fd992681c69b14977c60a7a7f9fda7cf027cda0d6"
 }

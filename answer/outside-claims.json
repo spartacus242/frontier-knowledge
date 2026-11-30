@@ -1,5 +1,5 @@
 {
-  "about": "Results claimed outside this project that its contributors check step by step. A claim listed here is neither accepted nor doubted by the project: it is a public claim that has not been peer reviewed. verify/units.py opens one answer-check unit per entry in 'checks' and one opt-in answer-formalize unit per entry in 'formalize'. Findings go into the records and the board; they are never announced (ANNOUNCEMENTS.md, Outside claims). Edit by pull request from a maintainer.",
+  "about": "Results claimed outside this project that its contributors check step by step. A claim listed here is neither accepted nor doubted by the project: it is a public claim that has not been peer reviewed. verify/units.py opens one answer-check unit per entry in 'checks' and one opt-in answer-formalize unit per entry in 'formalize'. Findings go into the records and the board; they are never announced (ANNOUNCEMENTS.md, Outside claims). Edit by pull request from a maintainer. Each claim is pinned to the exact copy its checks were written against: 'version' gives the google-research commit and the PDF's sha256, and 'pdf' and 'source' are permalinks at that commit. 'latest' is where the authors' current copy lives; a revision there does not change these units. If the authors revise a paper, a maintainer adds new units against the new version.",
   "claims": [
     {
       "id": "OC-COG-LOGRANK",
@@ -8,12 +8,18 @@
       "field": "Computer science - communication complexity",
       "claim": "Every Boolean matrix of rank r has deterministic communication complexity at most C' r^(1/2 - epsilon), with epsilon = 5*10^-6 and C' = 750 * 2^38 (Theorem 1.1).",
       "source": {
-        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture",
+        "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture",
         "first_author": "Cogentic (Google Research)",
         "year": 2026,
         "title": "Breaking the Square-Root Barrier for the Log-Rank Conjecture"
       },
-      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/logrank_conjecture/paper.pdf",
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture/paper.pdf",
+      "version": {
+        "commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+        "pdf_sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9",
+        "pinned_on": "2026-11-30"
+      },
+      "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/logrank_conjecture",
       "posted": "2026-11-25",
       "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
       "priority": 32,
@@ -71,12 +77,18 @@
       "field": "Mathematics - computational number theory",
       "claim": "A Las Vegas algorithm factors any integer N in expected time L_N[1/3, 105] and workspace L_N[1/3, 40], with no unproved hypotheses and effective constants (Theorem 1.1).",
       "source": {
-        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization",
+        "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization",
         "first_author": "Cogentic (Google Research)",
         "year": 2026,
         "title": "Unconditional Integer Factorization in Time L_N[1/3, O(1)]"
       },
-      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/paper.pdf",
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization/paper.pdf",
+      "version": {
+        "commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+        "pdf_sha256": "9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d",
+        "pinned_on": "2026-11-30"
+      },
+      "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization",
       "posted": "2026-11-25",
       "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
       "priority": 33,
@@ -135,12 +147,18 @@
       "field": "Mathematics - computational number theory",
       "claim": "A deterministic algorithm factors N in time O(exp(3 (ln N)^(3/4))), and a quadratic nonresidue modulo a prime p can be found deterministically in time exp(C (ln p)^(1/2) ln ln p) (Theorems 1.1-1.3).",
       "source": {
-        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/deterministic_factoring_l34",
+        "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34",
         "first_author": "Cogentic (Google Research)",
         "year": 2026,
         "title": "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction"
       },
-      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+      "version": {
+        "commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+        "pdf_sha256": "0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993",
+        "pinned_on": "2026-11-30"
+      },
+      "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/deterministic_factoring_l34",
       "posted": "2026-11-25",
       "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
       "priority": 34,
@@ -192,12 +210,18 @@
       "field": "Mathematics - computational number theory",
       "claim": "Discrete logarithms in finite fields of fixed characteristic and extension degree n can be computed in time exp((2+o(1)) (ln n)^2 / ln ln ln n) (Theorem 1.2).",
       "source": {
-        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm",
+        "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm",
         "first_author": "Cogentic (Google Research)",
         "year": 2026,
         "title": "Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time"
       },
-      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/discrete_logarithm/paper.pdf",
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm/paper.pdf",
+      "version": {
+        "commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+        "pdf_sha256": "fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7",
+        "pinned_on": "2026-11-30"
+      },
+      "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm",
       "posted": "2026-11-25",
       "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
       "priority": 70,
@@ -227,12 +251,18 @@
       "field": "Computer science - algorithmic game theory",
       "claim": "A polynomial-time algorithm (MaximinKiteNE) finds a 1/5-approximate Nash equilibrium of any bimatrix game with payoffs in [0,1] (Theorem 1.1).",
       "source": {
-        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium",
+        "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium",
         "first_author": "Cogentic (Google Research)",
         "year": 2026,
         "title": "An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games"
       },
-      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+      "version": {
+        "commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+        "pdf_sha256": "32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337",
+        "pinned_on": "2026-11-30"
+      },
+      "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium",
       "posted": "2026-11-25",
       "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
       "priority": 70,
@@ -269,12 +299,18 @@
       "field": "Mathematics - graph theory",
       "claim": "Every finite simple graph on n >= 4 vertices with at least 1000 n edges is determined up to isomorphism by its edge-deck, that is, it is edge-reconstructible (Theorem 1.1).",
       "source": {
-        "id": "url:https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction",
+        "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction",
         "first_author": "Cogentic (Google Research)",
         "year": 2026,
         "title": "Unconditional Edge Reconstruction of Simple Graphs of Linear Density"
       },
-      "pdf": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf",
+      "pdf": "https://raw.githubusercontent.com/google-research/google-research/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction/paper.pdf",
+      "version": {
+        "commit": "d726dacd9a94e2aef5554e51f5e5de0ae5d97149",
+        "pdf_sha256": "170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196",
+        "pinned_on": "2026-11-30"
+      },
+      "latest": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/edge_reconstruction",
       "posted": "2026-11-25",
       "status": "Posted by Google Research, not peer reviewed. The paper says it was produced by Cogentic, an AI system, with no human interaction beyond the initial prompt.",
       "priority": 70,

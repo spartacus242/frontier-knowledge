@@ -301,6 +301,10 @@ if not good: FAILS.append(("retired", "", ""))
 import hashlib
 ck = {"checked": ["Lemma 3.2: each inequality re-derived by hand from the stated hypotheses"],
       "summary": "Checked Section 3.1 step by step against the cited results; every step in the locus holds as written."}
+pin = lambda uid: json.load(open(f"{R}/answer/queue/{uid}.json"))["inputs"]["paper_sha256"]
+put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="No problem found"), "REJECTED")          # names no copy of the paper
+put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="No problem found", paper_sha256="c" * 64), "REJECTED")   # a different copy
+ck["paper_sha256"] = pin("A-CHK-LOGRANK-2")
 put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="Gap"), "REJECTED")                       # a gap needs its place and why
 put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="Verified"), "REJECTED")                  # not a finding this unit has
 put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="Unfinished", resume_note="stopped after Lemma 3.2; 3.3 not read"))
@@ -309,13 +313,15 @@ os.remove(f"{R}/answer/submissions/A-CHK-LOGRANK-2/alice.json")
 put("A-CHK-LOGRANK-2", "alice", dict(ck, finding="No problem found"))
 put("A-CHK-LOGRANK-2", "bob", dict(ck, finding="Gap", location="Lemma 3.3, page 13, second display",
     explanation="The bound used in the second display needs the matrix to have no all-zero rows, which Lemma 3.3 does not assume and the induction does not supply."))
+ck["paper_sha256"] = pin("A-CHK-LOGRANK-1")
 put("A-CHK-LOGRANK-1", "carol", dict(ck, finding="No problem found"), "REJECTED")          # a literature check cites what it opened
 put("A-CHK-LOGRANK-1", "carol", dict(ck, finding="No problem found", novelty="Not found published", public_objections=[],
     sources=[{"id": "arxiv:1306.1877", "first_author": "Lovett", "year": 2014, "title": "Communication is bounded by root of rank"}]))
+ck["paper_sha256"] = pin("A-CHK-NASH-2")
 put("A-CHK-NASH-2", "carol", dict(ck, finding="No problem found"), "REJECTED")             # a computation names its program
 put("A-CHK-NASH-2", "carol", dict(ck, finding="No problem found", code_sha256="b" * 64, cpu_hours=0.2))
 lean = "import Mathlib\n\n-- the core of Lemma 5.3\ntheorem split_core (N : Nat) : N = N := by\n  rfl\n"
-pf = {"result": "Proved", "theorem": "split_core", "lean_file": lean, "lean_file_sha256": hashlib.sha256(lean.encode()).hexdigest(),
+pf = {"result": "Proved", "paper_sha256": pin("A-LEAN-FACTOR13-1"), "theorem": "split_core", "lean_file": lean, "lean_file_sha256": hashlib.sha256(lean.encode()).hexdigest(),
       "lean_toolchain": "leanprover/lean4:v4.34.0", "mathlib": "v4.34.0", "compiled": True,
       "axioms": ["propext", "Classical.choice", "Quot.sound"],
       "statement_map": "Part (a) is split_core's first conjunct and part (b) its second; the statement is matched word for word."}
@@ -324,6 +330,7 @@ put("A-LEAN-FACTOR13-1", "dave", dict(pf, lean_file=bad, lean_file_sha256=hashli
 put("A-LEAN-FACTOR13-1", "dave", dict(pf, axioms=["propext", "sorryAx"]), "REJECTED")
 put("A-LEAN-FACTOR13-1", "dave", dict(pf, lean_file_sha256="0" * 64), "REJECTED")
 put("A-LEAN-FACTOR13-1", "dave", dict(pf, theorem="other_name"), "REJECTED")
+put("A-LEAN-FACTOR13-1", "dave", {k: v for k, v in pf.items() if k != "paper_sha256"}, "REJECTED")
 put("A-LEAN-FACTOR13-1", "dave", pf); adv()
 rp = {"result": "Accepts", "lean_file_sha256": pf["lean_file_sha256"], "lean_toolchain": pf["lean_toolchain"],
       "mathlib": pf["mathlib"], "compiled": True, "axioms": ["propext"], "statement_faithful": "Yes",

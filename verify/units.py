@@ -367,7 +367,20 @@ def opt_in(u):
 
 
 def where(c):
-    return (f'"{c["title"]}" (posted {c["posted"]} at {c["source"]["id"][4:]}; PDF {c["pdf"]}; not peer reviewed)')
+    v = c["version"]
+    return (f'"{c["title"]}" (posted {c["posted"]}, not peer reviewed), in the exact version at google-research commit '
+            f'{v["commit"][:12]} (PDF {c["pdf"]}, sha256 {v["pdf_sha256"]})')
+
+
+PINNED = ("Work from that exact file and check its sha256 first: if the authors have revised the paper since, the "
+          "newer copy is not this unit's paper.")
+
+
+def version_inputs(c):
+    """Which copy of the paper a unit is about. Every record repeats paper_sha256, so a finding always names the text
+    it was made against."""
+    return {"paper": c["pdf"], "paper_commit": c["version"]["commit"], "paper_sha256": c["version"]["pdf_sha256"],
+            "latest": c.get("latest", "")}
 
 
 def check_unit(c, k):
@@ -375,8 +388,8 @@ def check_unit(c, k):
             "field": c["field"], "title": f"Check: {k['title']}"[:110],
             "statement": f"In {where(c)}, at {k['locus']}: {k['ask']} The claim under check: {c['claim']} Report one "
                          "finding (No problem found, Gap, Error or Unfinished) and, for a gap or an error, its exact "
-                         "place in the paper.",
-            "inputs": {"claim": c["id"], "kind": k["kind"], "locus": k["locus"], "paper": c["pdf"],
+                         "place in the paper. " + PINNED,
+            "inputs": {"claim": c["id"], "kind": k["kind"], "locus": k["locus"], **version_inputs(c),
                        "prior_work": c["prior"],
                        "how": "Read answer/units/answer-check.md. The paper's claims are the authors' claims, not "
                               "facts: check them, do not repeat them. Stay inside this unit's locus; a problem you "
@@ -389,8 +402,8 @@ def formalize_unit(c, f):
             "priority": FORMALIZE_PRIORITY, "opt_in": "lean", "field": c["field"], "title": f["title"][:110],
             "statement": "Formalize the statement below in Lean 4 with Mathlib and prove it, with no sorry and no axioms "
                          "beyond " + ", ".join(ALLOWED_AXIOMS) + f". Statement: {f['lean']} It comes from {where(c)}, "
-                         f"{f['locus']}. {f['note']}",
-            "inputs": {"claim": c["id"], "locus": f["locus"], "paper": c["pdf"], "lean_statement": f["lean"],
+                         f"{f['locus']}. {f['note']} " + PINNED,
+            "inputs": {"claim": c["id"], "locus": f["locus"], **version_inputs(c), "lean_statement": f["lean"],
                        "tool": LEAP,
                        "how": "Read answer/units/answer-formalize.md. Opt-in: offered only by "
                               "`python3 verify/swarm.py next --formalize`, to contributors with Lean and Mathlib set "
@@ -412,7 +425,9 @@ def replay_unit(u, prover):
 
 
 def seed_checks():
-    """The units for answer/outside-claims.json that do not exist yet; safe to run again (advance runs it)."""
+    """The units for answer/outside-claims.json that do not exist yet; safe to run again (advance runs it). A unit that
+    exists is never rewritten here, so a change to the registry never moves the text under someone's work: units for a
+    revised paper get new ids."""
     units = load_all()
     ids = []
     for c in outside_claims().values():
