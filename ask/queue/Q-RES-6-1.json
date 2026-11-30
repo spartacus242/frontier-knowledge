@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-6-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For two unit-torus geometric graphs made from Poisson point processes of intensi",
+  "statement": "For two unit-torus geometric graphs made from Poisson point processes of intensity n with a shared fraction 1−λ/log n, does their joint connectivity probability at nπr²=log n+x tend to exp[−e^(−x)(2−e^(−λ))]?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - stochastic geometry and random graphs",
+      "generation_method": "Pattern continuation",
+      "question": "For two unit-torus geometric graphs made from Poisson point processes of intensity n with a shared fraction 1−λ/log n, does their joint connectivity probability at nπr²=log n+x tend to exp[−e^(−x)(2−e^(−λ))]?",
+      "alternatives": [
+        "Does replacing an order-1/log n fraction of points leave exactly the isolated-vertex correlation predicted by shared vacant neighborhoods?",
+        "What is the joint connectivity limit of two nearly identical spatial networks in their connectivity window?"
+      ],
+      "motivation": "A single random geometric graph becomes connected when its last isolated vertices disappear. Both replicas can share the same isolation defect at a retained point. Defects at nearby distinct points could also correlate across replicas, so the usual one-graph Poisson limit does not determine the two-graph law.",
+      "presuppositions": [
+        "Use the flat two-dimensional unit torus and connect distinct points at torus distance at most r.",
+        "Take an independent common Poisson process of intensity n(1−ε) and two private Poisson processes of intensity nε, with ε=λ/log n. Each graph uses the common points and one private process.",
+        "Fix real x and λ≥0, use r from the displayed relation, and take n to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of critical geometric connectivity under partial replacement of the underlying points.",
+        "deletion_test": "Yes. The Poisson processes and distance threshold determine the joint event.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the displayed joint limit for fixed x and λ, or show that a different limit occurs. The proposed expression treats persistent common isolates as a shared Poisson component with mean e^(−x−λ).",
+      "seed_sources": [
+        {
+          "id": "arxiv:1311.3897",
+          "first_author": "Penrose",
+          "year": 2013,
+          "title": "Connectivity of soft random geometric graphs"
+        }
+      ]
+    },
+    "area": "Mathematics - stochastic geometry and random graphs"
+  },
+  "distinct_from_units": [
+    "Q-GEN-6"
+  ],
+  "statement_sha256": "8b69cb44b876b2a5b2085ef521f6ddfe7e0be9c8b93af6ab5e4535aedcd34b2b"
+}

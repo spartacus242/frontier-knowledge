@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-6-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When each outgoing edge of a uniform random mapping on n vertices is independent",
+  "statement": "When each outgoing edge of a uniform random mapping on n vertices is independently refreshed with probability λ/√n, does the number of vertices cyclic in both mappings through different directed cycles, divided by √n, converge in distribution to a law with positive mass on (0,∞) for fixed λ>0?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random mappings and probabilistic combinatorics",
+      "generation_method": "Presupposition inversion",
+      "question": "When each outgoing edge of a uniform random mapping on n vertices is independently refreshed with probability λ/√n, does the number of vertices cyclic in both mappings through different directed cycles, divided by √n, converge in distribution to a law with positive mass on (0,∞) for fixed λ>0?",
+      "alternatives": [
+        "Can a critical number of changes rebuild cycles that reuse a nonvanishing fraction of the old recurrent vertices without preserving their original cycles?",
+        "At the scale where old cycles begin to break, how much recurrent-set overlap comes from reconstructed cycles?"
+      ],
+      "motivation": "The cyclic population in a single uniform random mapping is of order √n. At refresh probability of order 1/√n, cycles of that length have an order-one probability of being changed. Cycle-preservation probabilities alone miss new cycles that follow many old segments before closing through different edges.",
+      "presuppositions": [
+        "Sample f:[n]→[n] with independent uniform images, allowing loops. Independently mark each source vertex for refresh and at those vertices sample fresh independent uniform images to form g.",
+        "An unchanged directed cycle is one with the same sequence of directed edges up to cyclic rotation. The statistic counts only vertices on a cycle in each map for which the two cycles differ.",
+        "Keep λ>0 fixed and take n to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much of a random functional graph's recurrent set survives through restructuring of its cycles.",
+        "deletion_test": "Yes. The two finite functions uniquely determine each cyclic set and its cycle labels.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the stated weak limit and establish its positive part, or show convergence to zero, a different scaling, or distinct subsequential laws.",
+      "seed_sources": [
+        {
+          "id": "url:https://algo.inria.fr/seminars/sem96-97/soria.html",
+          "first_author": "Soria",
+          "year": 1996,
+          "title": "Distribution of Image Points in Random Mappings"
+        }
+      ]
+    },
+    "area": "Mathematics - random mappings and probabilistic combinatorics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-6"
+  ],
+  "statement_sha256": "2ccaa1548dad4b7c9cfad48ba3a4cc6d4a7e2a5533b2242d96fc6862a5a17de8"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-6-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a uniform x in (0,1), what is the joint limiting law of the largest regular ",
+  "statement": "For a uniform x in (0,1), what is the joint limiting law of the largest regular continued-fraction digits following convergents of denominator at most Q for x and for the fractional part of 2x, after both maxima are divided by log Q?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - metric Diophantine approximation",
+      "generation_method": "Symmetry and its breaking",
+      "question": "For a uniform x in (0,1), what is the joint limiting law of the largest regular continued-fraction digits following convergents of denominator at most Q for x and for the fractional part of 2x, after both maxima are divided by log Q?",
+      "alternatives": [
+        "How strongly do extreme rational approximations to a real number and to twice that number occur together when their denominators have the same cutoff?",
+        "Does doubling a real number preserve a nonzero part of its continued-fraction extreme-value dependence?"
+      ],
+      "motivation": "Extreme digits for a single continued fraction have a classical limiting law. Doubling maps a rational approximation to a new rational whose reduced denominator depends on parity. Exceptionally close approximants can therefore give extremes in both expansions with different digit sizes. The joint limit would quantify the arithmetic dependence that is invisible in either marginal.",
+      "presuppositions": [
+        "Draw x from Lebesgue measure on (0,1) and put y=2x mod 1. Null sets of rational inputs are excluded.",
+        "For z equal to x or y, include digit a_(j+1)(z) when the corresponding convergent p_j(z)/q_j(z) satisfies q_j(z)≤Q and j≥1. Assign a maximum of zero if the set is empty.",
+        "Use the same denominator cutoff and natural logarithm normalization for both, with Q tending to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the dependence of exceptional rational approximations under a simple arithmetic map.",
+        "deletion_test": "Yes. Continued-fraction expansions and the distribution of x determine the two maxima.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Derive the joint distribution function at positive continuity points or prove a failure of convergence, and determine whether any limit factors into its marginals.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1904.07582",
+          "first_author": "Ghosh",
+          "year": 2019,
+          "title": "Continued fractions, the Chen-Stein method and extreme value theory"
+        }
+      ]
+    },
+    "area": "Mathematics - metric Diophantine approximation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-6"
+  ],
+  "statement_sha256": "b498f20ccc07b63c3d4c973269d315ea17bf895b1289539339d34972818611a0"
+}

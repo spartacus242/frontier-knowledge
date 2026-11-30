@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-6-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a Bernoulli subset of an odd prime cyclic group with np²=log n+log log n+2x,",
+  "statement": "For a Bernoulli subset of an odd prime cyclic group with np²=log n+log log n+2x, does the graph joining pairs that uniquely represent their sum have the same limiting giant-component fraction as an Erdős–Rényi graph of mean degree e^(−x)?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - probabilistic additive combinatorics",
+      "generation_method": "Cross-field transplant",
+      "question": "For a Bernoulli subset of an odd prime cyclic group with np²=log n+log log n+2x, does the graph joining pairs that uniquely represent their sum have the same limiting giant-component fraction as an Erdős–Rényi graph of mean degree e^(−x)?",
+      "alternatives": [
+        "Do residues responsible for uniquely represented sums undergo the ordinary mean-degree-one percolation transition?",
+        "Is the connectivity of the fragile part of a random sumset governed by its effective edge density or by additive constraints?"
+      ],
+      "motivation": "Random additive-basis results locate thresholds for whether sums have representations. Here edges show which selected residues jointly support a sum with no alternative witness. The one-edge estimate predicts a finite mean degree in this window. The constraints for different sums reuse the same selected residues and may alter the branching and the giant-component law.",
+      "presuppositions": [
+        "Let n run through odd primes. Include each residue independently with probability p given by the displayed equation for fixed real x.",
+        "Use the included residues as vertices. Distinct a,b are joined precisely if {a,b} is the sole unordered representation of a+b by two distinct included residues. Equal-addend pairs are excluded from all representation counts.",
+        "Normalize the largest component size by the number of included residues. In the comparison, the giant fraction is the largest solution s in [0,1] of s=1−exp(−e^(−x)s)."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether arithmetic constraints change a connectivity transition among the unique witnesses of a random sumset.",
+        "deletion_test": "Yes. Modular addition and the Bernoulli subset law define the graph and its components.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability to the specified fraction for fixed x, or provide a fixed x with a different largest-component limit or a nonvanishing deviation.",
+      "seed_sources": [
+        {
+          "id": "arxiv:1110.1745",
+          "first_author": "Godbole",
+          "year": 2011,
+          "title": "Sharp Threshold Asymptotics for the Emergence of Additive Bases"
+        }
+      ]
+    },
+    "area": "Mathematics - probabilistic additive combinatorics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-6"
+  ],
+  "statement_sha256": "63bf0ec0225fbb627c40c76b8d834df76d3a8fff6a60f06f5958b40c100c3253"
+}

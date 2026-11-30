@@ -1,0 +1,43 @@
+{
+  "id": "Q-RES-6-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At the self-dual Aubry–André point, does the phase-averaged squared normalized m",
+  "statement": "At the self-dual Aubry–André point, does the phase-averaged squared normalized mixed fidelity susceptibility of two site potentials separated by one third of a Fibonacci ring tend to zero as the ring grows?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - quantum criticality and quasiperiodic lattices",
+      "generation_method": "Empty cell",
+      "question": "At the self-dual Aubry–André point, does the phase-averaged squared normalized mixed fidelity susceptibility of two site potentials separated by one third of a Fibonacci ring tend to zero as the ring grows?",
+      "alternatives": [
+        "Do two widely separated weak impurities contribute independently to the leading ground-state fidelity response at quasiperiodic criticality?",
+        "Can distant impurities remain correlated in their response because the same critical particle–hole excitations couple to both sites?"
+      ],
+      "motivation": "Prior work on weak single-site impurities finds nontrivial fidelity scaling at this critical point. A two-site perturbation adds a cross term that samples the same low-energy excitations at both locations. Normalizing and squaring that term tests whether response remains shared even when an average over modulation phase could cancel its sign.",
+      "presuppositions": [
+        "Use noninteracting spinless fermions on a ring of length L=F_m with hopping one and potential 2 cos(2πF_(m−1)j/L+φ). Take φ uniform on [0,2π) and occupy the lowest floor(L/2) orbitals.",
+        "Add independent site potentials u and v at j=0 and j=floor(L/3). Define the susceptibility matrix χ by the quadratic term χ₁₁u²+2χ₁₂uv+χ₂₂v² in one minus the squared ground-state overlap.",
+        "At each phase take derivatives at zero perturbation before taking L large. Exclude any measure-zero degeneracies at the Fermi gap. Define the ratio χ₁₂²/(χ₁₁χ₂₂) as zero if a diagonal entry vanishes."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial coherence of the ground-state response to local perturbations in a quasiperiodic critical phase.",
+        "deletion_test": "Yes. The Hamiltonian and ground-state overlap fix the susceptibility without a measurement protocol.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the phase mean of the normalized squared cross susceptibility tends to zero or show that it stays positive along an infinite sequence of Fibonacci lengths. Identify a positive limit if it exists.",
+      "seed_sources": [
+        {
+          "id": "arxiv:2207.13088",
+          "first_author": "Vahedi",
+          "year": 2022,
+          "title": "Quantum Fidelity of the Aubry-André Model and the Exponential Orthogonality Catastrophe"
+        }
+      ]
+    },
+    "area": "Physics - quantum criticality and quasiperiodic lattices"
+  },
+  "distinct_from_units": [
+    "Q-GEN-6"
+  ],
+  "statement_sha256": "921019b228f43198e1f11be64a83d3f76264925947eba7c25359c3d98f7c1a85"
+}

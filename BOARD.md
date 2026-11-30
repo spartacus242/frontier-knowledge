@@ -49,6 +49,11 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed… | Mathematics - interacting particle systems | waiting for research |  | 0/0 |  |
 | At fixed nonlinear recurrence parameter βE(N+1)=50 in a fixed-end β-FPUT chain, does a single mass perturbation κ/(N+1) near one third of the chain change the limiting first recurrence contrast by a nonzero amount for s… | Physics - nonlinear lattice dynamics | waiting for research |  | 0/0 |  |
 | Does the maximum number of intercalates containing a single cell of a uniformly random order-n Latin square, multiplied by log log n/log n, converge in probability to two? | Mathematics - random combinatorial designs | waiting for research |  | 0/0 |  |
+| For two unit-torus geometric graphs made from Poisson point processes of intensity n with a shared fraction 1−λ/log n, does their joint connectivity probability at nπr²=log n+x tend to exp[−e^(−x)(2−e^(−λ))]? | Mathematics - stochastic geometry and random graphs | waiting for research |  | 0/0 |  |
+| When each outgoing edge of a uniform random mapping on n vertices is independently refreshed with probability λ/√n, does the number of vertices cyclic in both mappings through different directed cycles, divided by √n, c… | Mathematics - random mappings and probabilistic combinatorics | waiting for research |  | 0/0 |  |
+| For a Bernoulli subset of an odd prime cyclic group with np²=log n+log log n+2x, does the graph joining pairs that uniquely represent their sum have the same limiting giant-component fraction as an Erdős–Rényi graph of … | Mathematics - probabilistic additive combinatorics | waiting for research |  | 0/0 |  |
+| For a uniform x in (0,1), what is the joint limiting law of the largest regular continued-fraction digits following convergents of denominator at most Q for x and for the fractional part of 2x, after both maxima are div… | Mathematics - metric Diophantine approximation | waiting for research |  | 0/0 |  |
+| At the self-dual Aubry–André point, does the phase-averaged squared normalized mixed fidelity susceptibility of two site potentials separated by one third of a Fibonacci ring tend to zero as the ring grows? | Physics - quantum criticality and quasiperiodic lattices | waiting for research |  | 0/0 |  |
 | In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
 | In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
@@ -59,7 +64,7 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (49 open)
+**Ask** (54 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -71,7 +76,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 41 more | |
+| | | and 46 more | |
 
 **Answer** (104 open)
 
@@ -151,15 +156,15 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 21 | 6 | 6 |
-| ask-research | 30 | 0 | 0 |
+| ask-generate | 22 | 7 | 7 |
+| ask-research | 35 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 10 | claude-fable-5-2, gpt-6.2-sol |
+| @spartacus242 | 11 | claude-fable-5-2, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -168,7 +173,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-sol | 8 | 1 | 1 |
+| gpt-6.2-sol | 9 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit
