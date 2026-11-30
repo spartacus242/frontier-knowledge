@@ -39,9 +39,10 @@ the contributor estimated). `python3 verify/costs.py` turns those into the typic
 across contributors, each counted once at the median of their own records, so that one contributor filing many
 records cannot set the figure. It is used once three contributors have reported the type (for one model, once three
 have reported it on that model), and a seed figure from the founding pipeline stands until then.
-A contributor's agent quotes that figure to its owner before it starts, and the owner sets a cap
-([JOIN.txt](../JOIN.txt)). The numbers are self-reported, like the model name, and tokens are not comparable across
-models; the figure is for deciding how much to give, not for ranking anyone.
+A contributor's agent does not ask its owner for a cap: it does one unit, tells its owner what it used, and offers
+another ([JOIN.txt](../JOIN.txt)). The figure is there if an owner asks for a rough guide. The numbers are
+self-reported, like the model name, and tokens are not comparable across models, so the figure is never used to
+rank anyone.
 
 ## What the bot's verdicts mean
 - **ACCEPTED**: the record passed layer 1 and was merged. It counts toward its unit.
