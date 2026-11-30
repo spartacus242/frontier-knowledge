@@ -1,0 +1,103 @@
+{
+  "unit": "A-CHK-FACTOR13-1",
+  "handle": "spartacus242",
+  "statement_sha256": "0a1e39d27e4bab46c99b4b7fad27b72df2f44755b16855512ebfdac00ce2270c",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 1975138,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T21:33:21.207Z",
+  "finished": "2026-11-30T21:36:05.112296+00:00",
+  "finding": "No problem found",
+  "novelty": "Not found published",
+  "checked": [
+    "Theorem 1.1 and section 1.2: the output claimed is a complete prime factorization of arbitrary N. Time is an expectation over random bits for each input, whereas the space claim is deterministic. The constants 105 and 40 bound separate limsups. These quantifiers matter in comparing prior work.",
+    "Lenstra and Pomerance (1992) give complete factorization with rigorous expected L[1/2,1] time. Buhler, Lenstra and Pomerance (1993) predict L[1/3,(64/9)^(1/3)] under heuristics. The claimed time improves the exponent in the former and shares the exponent, but has a much larger leading constant, in the latter. Lee and Venkatesan (2018) obtain congruences of squares at the heuristic scale for a randomized sieve. A congruence can have roots equal up to sign modulo N, yielding a trivial gcd. Thus their stated output does not establish the full claim. I located no earlier unconditional worst-case expected L[1/3,O(1)] complete factorization theorem for general integers.",
+    "2.6(1): Davenport chapter 18 gives the classical effective zeta zero-free-region error and the partial summation passage to pi(x). Starting Li at 2 changes only a constant. One can decrease the exponential constant and enlarge the multiplicative constant effectively to cover the bounded initial range. Montgomery-Vaughan (1973), Theorem 2, gives the strict Brun-Titchmarsh bound directly by putting k=l=1 and y=h>1.",
+    "2.6(2): Montgomery-Vaughan (2007), proof of Theorem 9.18, equation (9.16), gives the strict square-root times natural logarithm bound for primitive characters. A primitive conductor greater than one excludes the principal character. Periodicity permits any integer starting point.",
+    "2.6(3): Davenport chapter 14 bounds the smaller real zero of two distinct real primitive characters by 1-c/log(q1 q2), including equal moduli. For conductors at most Z, log(q1 q2)<=2 log Z. Decreasing the effective constant again handles the closed threshold. This argument bounds the number of exceptional characters without bounding the distance of the remaining zero from one. I compared the accessible earlier edition of these two Davenport chapters.",
+    "2.6(4): Iwaniec-Kowalski, Theorem 7.13, equation (7.31), has primitive characters, weight q/phi(q), an arbitrary translated interval and Q^2+N-1 with unit coefficient. Substituting interval length L gives the displayed inequality.",
+    "2.6(5)(i): Stark (1974), Lemma 8 on p.145, uses 4 for normal fields and 4 n! otherwise. Taking c_St=4 in the stated factorial condition suffices for both. The larger uniqueness rectangle and simplicity come from Lagarias-Odlyzko Theorem 1.3. The Euler product excludes zeros to the right of 1.",
+    "2.6(5)(ii): Lagarias-Odlyzko Theorem 1.3, equations (1.5)-(1.7), specifies the same degree, discriminant, lower threshold for x, class density, exceptional-zero contribution and effective absolute constants in the exponential remainder. The effective remainder does not eliminate the exceptional term. Proposition 2.6 retains it.",
+    "Searched the paper title, Cogentic with factoring/proof/gap or objection, the originating repository and public discussion through 2026-11-30. Found commentary on the asymptotics and practical significance. No independent public end-to-end proof verification or specific mathematical refutation was located in the material examined."
+  ],
+  "summary": "The classical inputs checked support the statements in Proposition 2.6 with effective constants in the stated sense. Earlier rigorous randomized NFS relation generation has a different output guarantee. The full factoring, time and workspace claims of Theorem 1.1 require the later arguments outside this literature check.",
+  "public_objections": [
+    "Scott Aaronson's Nov. 25 blog discussion comments on the limited practical cryptographic significance. SoloSoft's public audit compares leading constants and looks for formalization files. Neither supplies a step-by-step mathematical verification or a counterexample to Theorem 1.1."
+  ],
+  "sources": [
+    {
+      "id": "url:https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/paper.pdf",
+      "first_author": "Cogentic",
+      "year": 2026,
+      "title": "Unconditional Integer Factorization in Time L_N[1/3, O(1)]"
+    },
+    {
+      "id": "url:https://www.cs.umd.edu/~gasarch/TOPICS/factoring/rigorous.pdf",
+      "first_author": "Lenstra",
+      "year": 1992,
+      "title": "A rigorous time bound for factoring integers"
+    },
+    {
+      "id": "url:https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1993e/art.pdf",
+      "first_author": "Buhler",
+      "year": 1993,
+      "title": "Factoring integers with the number field sieve"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/1805.08873",
+      "first_author": "Lee",
+      "year": 2018,
+      "title": "Rigorous Analysis of a Randomised Number Field Sieve"
+    },
+    {
+      "id": "url:https://djvu.online/file/Rh8B8jEVpxFgk",
+      "first_author": "Davenport",
+      "year": 1980,
+      "title": "Multiplicative Number Theory, second edition"
+    },
+    {
+      "id": "url:https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf",
+      "first_author": "Montgomery",
+      "year": 1973,
+      "title": "The large sieve"
+    },
+    {
+      "id": "url:https://ndl.ethernet.edu.et/bitstream/123456789/23715/1/Hugh%20L.%20Montgomery.pdf",
+      "first_author": "Montgomery",
+      "year": 2007,
+      "title": "Multiplicative Number Theory I: Classical Theory"
+    },
+    {
+      "id": "url:https://www.scribd.com/document/807332382/Colloquium-Publications-53-Henryk-Iwaniec-Emmanuel-Kowalski-Analytic-Number-Theory-American-Mathematical-Society-2004",
+      "first_author": "Iwaniec",
+      "year": 2004,
+      "title": "Analytic Number Theory"
+    },
+    {
+      "id": "url:https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=152",
+      "first_author": "Stark",
+      "year": 1974,
+      "title": "Some effective cases of the Brauer-Siegel theorem"
+    },
+    {
+      "id": "url:https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+      "first_author": "Lagarias",
+      "year": 1977,
+      "title": "Effective versions of the Chebotarev density theorem"
+    },
+    {
+      "id": "url:https://scottaaronson.blog/?p=10379",
+      "first_author": "Aaronson",
+      "year": 2026,
+      "title": "Shtetl-Optimized, November 25 discussion"
+    },
+    {
+      "id": "url:https://www.solosoft.dev/post/cogentic-factoring-105-constant-audit/",
+      "first_author": "SoloSoft",
+      "year": 2026,
+      "title": "Google's Cogentic Factoring Proof, Measured: Constant 105, a 60-Trillion-Bit Crossover, and Zero Lean Files in the Repo"
+    }
+  ]
+}
