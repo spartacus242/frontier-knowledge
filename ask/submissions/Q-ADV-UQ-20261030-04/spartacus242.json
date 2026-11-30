@@ -1,0 +1,277 @@
+{
+  "unit": "Q-ADV-UQ-20261030-04",
+  "handle": "spartacus242",
+  "statement_sha256": "c7892d2b90b8bc3bc8e517834a5165e1bafc7c4e204c2f97d189568fe707a98f",
+  "model": "gpt-6.2-sol",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 3037735,
+  "tokens_basis": "counted",
+  "started": "2026-11-30T18:16:44.932Z",
+  "finished": "2026-11-30T18:19:35.074324+00:00",
+  "restatement": "Within one cell, after allowing for what can be called on each nearly complete mitochondrial genome, do somatic variant calls land on the same copies more often than independent placements predict? Can that excess distinguish preferential template reuse from other mechanisms?",
+  "depth": {
+    "completion": "The answer would be a fact about how somatic variants are distributed across physical mitochondrial genomes in a cell.",
+    "survives_deletion": true,
+    "result": "Pass"
+  },
+  "disguise_queries": [
+    {
+      "query": "single-cell mitochondrial haplotype passenger mutations per molecule count distribution iMiGseq single molecule multiple SNVs 2025 2026",
+      "returned": "Returned iMiGseq and cell-lineage work. The iMiGseq paper reports variant linkage and call-yield summaries. The surfaced studies did not fit the proposed within-cell null in the specified somatic cell types."
+    },
+    {
+      "query": "intracellular mitochondrial genome rare variant co-occurrence mutational burden per read single cell simplex duplex consensus long-read",
+      "returned": "Returned iMiGseq and cell-genotyping leads. Per-variant precision and heteroplasmy were reported instead of the joint error rate for two calls on one molecule."
+    },
+    {
+      "query": "single-cell full length mitochondrial genetic lineage somatic barcode phased substitutions molecule clonal expansion sc mtDNA 2025",
+      "returned": "Returned Genome Biology's mitochondrial lineage-tracing study and MiTo. Their lineage unit is cells; the proposed count is over physical mtDNA molecules within one cell."
+    },
+    {
+      "query": "\"2023.04.14.536897\" mtDNA \"molecule\" Poisson error author",
+      "returned": "Resolved the DOI via Crossref and the repository API. The citation uses Crossref\u2019s truncated first-author family name for the checker; bioRxiv lists Cote-L\u2019Heureux. The bioRxiv JATS Methods count variants per HG002 read and plot a density. The discussion explicitly lacks a somatic-tissue single-cell analysis."
+    },
+    {
+      "query": "full length mitochondrial DNA single molecule somatic mutations per molecule distribution human muscle fibroblasts duplex long read",
+      "returned": "Returned an older skeletal-muscle study using overlapping amplicons, deep region sequencing and newer tissue-mosaicism leads. None of the returned leads provided the requested joint count distribution with a cell-specific null."
+    },
+    {
+      "query": "conditionally fixed total mutations Poisson multinomial occupancy collision unequal exposures dispersion rare passengers clonal genealogy",
+      "returned": "Returned no direct empirical mtDNA result in the combined sweep. Under independent Poisson counts, the fixed-total multinomial follows directly by cancelling their common scale in the joint mass function."
+    },
+    {
+      "query": "Elson 2001 random intracellular drift clonal expansion mitochondrial DNA normal equal replication mtDNA mutations muscle doi",
+      "returned": "Found the relaxed-replication drift study. It addresses expansion of mutant events without selective templates. Its endpoint does not test the observed cross-sectional molecule-count distribution."
+    },
+    {
+      "query": "mitochondrial genome PacBio HiFi mutations per molecule kernel density stem workers Popadin 536897 full text",
+      "returned": "Targeted the bulk preprint. Publisher source XML confirmed the same analysis and lack of somatic single-cell data."
+    },
+    {
+      "query": "single-molecule mitochondrial genome haplotype somatic mutation burden full length nanopore MitoSV-seq iMiGseq postmitotic fibroblast read counts",
+      "returned": "Returned iMiGseq coverage data and genome phasing tools. The full-length table contains both SNV counts and counts of SNV-bearing molecules, but these do not specify the second moment of the target somatic calls."
+    },
+    {
+      "query": "mitochondrial somatic mutation lineage branch passenger linkage collision exchangeable neutral turnover whole molecule distribution mutations per copy",
+      "returned": "Returned somatic mosaicism with neutral turnover models and Korotkevich et al. on selected driver\u2013passenger linkage. Neither supplied the proposed cell-by-cell molecule-count comparison."
+    },
+    {
+      "query": "\"Selfish mutations promote age-associated erosion\" \"long\" \"single\" Serrano PMC",
+      "returned": "Opened the author-attributed publisher PDF. It measures cell-level allelic abundances and confirms linkage on selected reads, without an enumeration of near-full-length somatic mutation counts per molecule."
+    },
+    {
+      "query": "\"full length\" \"single molecule\" \"mitochondrial\" Poisson heteroplasmy within cell mutations per molecule overdispersion",
+      "returned": "Returned a full-length sequencing and phasing study and a single-molecule imaging study. The opened sequencing work reports variant and linkage summaries, without the proposed within-cell dispersion fit."
+    }
+  ],
+  "attacks": {
+    "triviality": {
+      "status": "Partial",
+      "argument": "Objection. Known mtDNA linkage already establishes that some genomes carry multiple mutations. Best response. The sign and magnitude of the aggregate departure from an exposure-adjusted null remain empirical. Positive covariances in some pairs need not dominate the sum for all variant pairs, and the observed selected examples do not specify the within-cell distribution in muscle and fibroblasts.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1038/s41467-025-60477-y",
+            "first_author": "Korotkevich",
+            "year": 2025,
+            "title": "Selfish mutations promote age-associated erosion of mtDNA integrity in mammals"
+          },
+          "quote": "individual sequencing reads recording both the NCR mutation and the nearby passenger",
+          "locus": "Results, Passenger mutations, Figure 4g. Human examples are in Figure 5."
+        },
+        {
+          "citation": {
+            "id": "doi:10.1093/nar/gkad208",
+            "first_author": "Bi",
+            "year": 2023,
+            "title": "Single-cell individual full-length mtDNA sequencing by iMiGseq uncovers unexpected heteroplasmy shifts in mtDNA editing"
+          },
+          "quote": "UMI groups with reads covering >95% of the full-length mtDNA with depth \u22653\u00d7.",
+          "locus": "Table 1 footnote and Results, identifying rare SNVs"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "disguise": {
+      "status": "Partial",
+      "argument": "Objection. This resembles linked passengers in a clone genealogy, and in counting-process vocabulary it is an occupancy collision statistic. The Stem/Workers preprint did count putative mutations per PacBio molecule and plots a density. Korotkevich et al. show linked somatic calls on individual reads from a hepatocyte, while Bi et al. provide full-length linked calls. Best response. The bulk preprint does not isolate the proposed somatic cells or match each to its own burden. The hepatocyte study tests selected variants and linkage rather than the complete near-full-length count distribution. The full-length iMiGseq paper reports distinct aggregates and haplotypes, and its tabulated UMI and SNV totals alone do not identify the second moment for the eligible molecules. Broad novelty has narrowed to a specific comparison. This search did not locate that comparison.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1101/2023.04.14.536897",
+            "first_author": "Cote-L\u2019Heureu",
+            "year": 2023,
+            "title": "The \u2018Stem\u2019 and the \u2018Workers\u2019 of the mtDNA population of the cell. Evidence from mutational analysis"
+          },
+          "quote": "counting the number of mutations per molecule",
+          "locus": "Methods, HG002 PacBio reads and kernel-density analysis. Discussion says somatic tissues lack single-cell analysis."
+        },
+        {
+          "citation": {
+            "id": "doi:10.1038/s41467-025-60477-y",
+            "first_author": "Korotkevich",
+            "year": 2025,
+            "title": "Selfish mutations promote age-associated erosion of mtDNA integrity in mammals"
+          },
+          "quote": "individual sequencing reads recording both the NCR mutation and the nearby passenger",
+          "locus": "Results, Passenger mutations, Figure 4g. Human examples are in Figure 5."
+        },
+        {
+          "citation": {
+            "id": "doi:10.1093/nar/gkad208",
+            "first_author": "Bi",
+            "year": 2023,
+            "title": "Single-cell individual full-length mtDNA sequencing by iMiGseq uncovers unexpected heteroplasmy shifts in mtDNA editing"
+          },
+          "quote": "UMI groups with reads covering >95% of the full-length mtDNA with depth \u22653\u00d7.",
+          "locus": "Table 1 footnote and Results, identifying rare SNVs"
+        }
+      ],
+      "own_reasoning": false
+    },
+    "combinatorial_novelty": {
+      "status": "Partial",
+      "argument": "Objection. Putting a common count model on long-read mutation calls is routine. Best response. The independent-hit ideal and the turnover genealogy generate different dependencies. Accounting for per-position callability and separating newly called terminal changes from inherited somatic variants are substantive. The proposed descriptive statistic can complement heteroplasmy marginals by recovering aggregate pairwise co-carriage, but the negative-binomial fit alone makes no new mechanistic identification.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1038/s41467-025-60477-y",
+            "first_author": "Korotkevich",
+            "year": 2025,
+            "title": "Selfish mutations promote age-associated erosion of mtDNA integrity in mammals"
+          },
+          "quote": "individual sequencing reads recording both the NCR mutation and the nearby passenger",
+          "locus": "Results, Passenger mutations, Figure 4g. Human examples are in Figure 5."
+        },
+        {
+          "citation": {
+            "id": "doi:10.1093/nar/gkad208",
+            "first_author": "Bi",
+            "year": 2023,
+            "title": "Single-cell individual full-length mtDNA sequencing by iMiGseq uncovers unexpected heteroplasmy shifts in mtDNA editing"
+          },
+          "quote": "UMI groups with reads covering >95% of the full-length mtDNA with depth \u22653\u00d7.",
+          "locus": "Table 1 footnote and Results, identifying rare SNVs"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "presupposition_failure": {
+      "status": "Partial",
+      "argument": "Objection and grades. TRUE in selected samples, near-complete individual UMI groups and linkage can be measured. UNVERIFIED at the proposed yields and rare two-call error rate in both target somatic cell types. UNVERIFIED for the proposed samples, absence of cell mixing and genotype-dependent loss or fragmentation. CONTESTED that low frequency and exclusion of known inherited variants reliably assign the origin of every rare call. UNVERIFIED that target cells have enough eligible multi-hit molecules for the desired effect size. FALSE if Poisson is asserted as the unique implication of equal template replication. Under neutral exchangeable copying, two mutations can arise on one surviving branch; a clone of ten such copies among one hundred yields mean 0.2 and population variance 0.36, with variance-to-mean 1.8, without any template preference. Best response. The test survives as a comparison to independent placement. A hierarchy requires a separately specified neutral ancestry model and additional discriminating evidence.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1093/nar/gkad208",
+            "first_author": "Bi",
+            "year": 2023,
+            "title": "Single-cell individual full-length mtDNA sequencing by iMiGseq uncovers unexpected heteroplasmy shifts in mtDNA editing"
+          },
+          "quote": "UMI groups with reads covering >95% of the full-length mtDNA with depth \u22653\u00d7.",
+          "locus": "Table 1 footnote and Results, identifying rare SNVs"
+        },
+        {
+          "citation": {
+            "id": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC122802/",
+            "first_author": "Nekhaeva",
+            "year": 2002,
+            "title": "Clonally expanded mtDNA point mutations are abundant in individual cells of human tissues"
+          },
+          "quote": "we demonstrate that intracellular clonal expansion of somatic point mutations is a common event in normal human tissues",
+          "locus": "Abstract and Results, cardiomyocyte and buccal-cell variant profiles"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "vagueness": {
+      "status": "Unresolved",
+      "argument": "Objection. The decision is framed as Poisson or excess spread, omitting underdispersion, weak power and fit failure. The same-cell rate is estimated from the observations. If independent Poisson means are proportional to callable opportunities, conditioning on the observed sum yields a multinomial with probabilities proportional to those opportunities. If site heterogeneity matters, raw called lengths alone are inadequate; one can additionally use a site-margin comparison among callable molecules. Best response. Predeclare whether inherited somatic variants count as occurrences on descendants or only once as inferred origins, the handling of zero-call cells and incomplete molecules, the expected co-carriage and a detectable effect size. Existing wording leaves these materially different answers ambiguous.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1093/nar/gkad208",
+            "first_author": "Bi",
+            "year": 2023,
+            "title": "Single-cell individual full-length mtDNA sequencing by iMiGseq uncovers unexpected heteroplasmy shifts in mtDNA editing"
+          },
+          "quote": "UMI groups with reads covering >95% of the full-length mtDNA with depth \u22653\u00d7.",
+          "locus": "Table 1 footnote and Results, identifying rare SNVs"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "significance_inflation": {
+      "status": "Unresolved",
+      "argument": "Objection. Excess counts on few molecules can reflect neutral ancestry, selective amplification of a linked driver, or correlated call errors. Conversely, a replication hierarchy can be undetectable when few mutations arise or when the preferential lineages have similar retained burdens. A Poisson-like result therefore does not vindicate equal template reuse. Best response. Within-cell co-carriage is informative alongside lineage structure and genotype-specific heteroplasmy, but inference about reuse or phenotypic thresholds requires evidence beyond count dispersion.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1038/s41467-025-60477-y",
+            "first_author": "Korotkevich",
+            "year": 2025,
+            "title": "Selfish mutations promote age-associated erosion of mtDNA integrity in mammals"
+          },
+          "quote": "individual sequencing reads recording both the NCR mutation and the nearby passenger",
+          "locus": "Results, Passenger mutations, Figure 4g. Human examples are in Figure 5."
+        },
+        {
+          "citation": {
+            "id": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC122802/",
+            "first_author": "Nekhaeva",
+            "year": 2002,
+            "title": "Clonally expanded mtDNA point mutations are abundant in individual cells of human tissues"
+          },
+          "quote": "we demonstrate that intracellular clonal expansion of somatic point mutations is a common event in normal human tissues",
+          "locus": "Abstract and Results, cardiomyocyte and buccal-cell variant profiles"
+        }
+      ],
+      "own_reasoning": true
+    },
+    "reason_for_silence": {
+      "status": "Partial",
+      "argument": "Objection. The question is adjacent to analyses the available long-read instruments already support, so silence cannot be presumed. Best response. The bulk preprint explicitly flags unavailable somatic single-cell measurements, and iMiGseq Table 1 shows strong sample-to-sample variation in extensive coverage. The combination of single-cell identity, long-range phase and empirical rare multi-call error controls plausibly explains the gap, without proving absence from unpublished analyses or supplements.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1101/2023.04.14.536897",
+            "first_author": "Cote-L\u2019Heureu",
+            "year": 2023,
+            "title": "The \u2018Stem\u2019 and the \u2018Workers\u2019 of the mtDNA population of the cell. Evidence from mutational analysis"
+          },
+          "quote": "counting the number of mutations per molecule",
+          "locus": "Methods, HG002 PacBio reads and kernel-density analysis. Discussion says somatic tissues lack single-cell analysis."
+        },
+        {
+          "citation": {
+            "id": "doi:10.1093/nar/gkad208",
+            "first_author": "Bi",
+            "year": 2023,
+            "title": "Single-cell individual full-length mtDNA sequencing by iMiGseq uncovers unexpected heteroplasmy shifts in mtDNA editing"
+          },
+          "quote": "UMI groups with reads covering >95% of the full-length mtDNA with depth \u22653\u00d7.",
+          "locus": "Table 1 footnote and Results, identifying rare SNVs"
+        }
+      ],
+      "own_reasoning": false
+    },
+    "dissolution": {
+      "status": "Partial",
+      "argument": "Objection. A cross-sectional count distribution cannot in general resolve which molecular lineages were preferentially copied. Best response. With fixed eligible variants, adequate coverage and valid error calibration, excess co-carriage relative to a declared null remains a measurable property. Distinct neutral, selective and measurement explanations can yield the same property. Retaining the descriptive endpoint while limiting the causal interpretation preserves a nontrivial question.",
+      "evidence": [
+        {
+          "citation": {
+            "id": "doi:10.1038/s41467-025-60477-y",
+            "first_author": "Korotkevich",
+            "year": 2025,
+            "title": "Selfish mutations promote age-associated erosion of mtDNA integrity in mammals"
+          },
+          "quote": "individual sequencing reads recording both the NCR mutation and the nearby passenger",
+          "locus": "Results, Passenger mutations, Figure 4g. Human examples are in Figure 5."
+        }
+      ],
+      "own_reasoning": true
+    }
+  },
+  "recommended": "Provisional"
+}
