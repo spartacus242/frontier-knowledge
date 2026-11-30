@@ -24,11 +24,10 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import costs  # noqa: E402
+import units as U  # noqa: E402
 
 UPSTREAM = os.environ.get("UPSTREAM", "spartacus242/frontier-knowledge")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_PRIORITY = {"ask-judge": 5, "ask-verify": 10, "ask-adversary": 20, "ask-research": 30, "ask-generate": 40,
-                    "answer-reproduce": 50, "answer-piece": 60, "answer-attempt": 200, "answer-impact": 8}  # same table as verify/units.py
 
 
 def gh(*args):
@@ -74,11 +73,12 @@ def next_unit(kind=None, want_area=None, want_unit=None):
     handle = me()
     out = json.loads(gh("issue", "list", "--repo", UPSTREAM, "--label", "open", "--state", "open", "--limit", "500",
                         "--json", "number,title,labels"))
-    # Highest-ranked work first: each unit's priority (lower is first), then the oldest issue.
+    # Highest-ranked work first: each unit's priority (lower is first, and verify/units.py puts a new value in a
+    # settled family last), then the oldest issue.
     def key(i):
         try:
             u = unit(i["title"][1:i["title"].index("]")])
-            return (u.get("priority", DEFAULT_PRIORITY.get(u["type"], 500)), i["number"])
+            return (U.priority(u), i["number"])
         except (FileNotFoundError, ValueError):
             return (10 ** 6, i["number"])
     out.sort(key=key)

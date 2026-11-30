@@ -256,6 +256,22 @@ good = ("@erin" in rp_claim and "#board" in rp_claim and "#results" in rp_claim 
 print("ok   end-of-run report: links, verdict, ladder words and credit rules, no early announcement words" if good
       else "FAIL end-of-run report\n" + rp_claim + "\n" + rp_ask)
 if not good: FAILS.append(("report", "", ""))
+# --- stopping rule (PROMPT.md): a new value in a settled family goes last unless a strong link says why it matters ---
+import units as UN
+uq = UN.load_all()
+piece = uq["A-PIECE-G310-57-5-3"]
+lk = lambda rel, how="Its value would bound the density at which the conjecture's statement can first fail.": \
+    [{"problem": "OP-MATH-ERDOS-AP", "relation": rel, "how": how}]
+good = (UN.BLR_TABLE in UN.settled_families() and "OEIS A304884" not in UN.settled_families()
+        and UN.priority(piece) == UN.FOLLOW_ON_PRIORITY
+        and UN.priority(dict(piece, bears_on=lk("evidence"))) == UN.FOLLOW_ON_PRIORITY      # one more value is always evidence
+        and UN.priority(dict(piece, bears_on=lk("would bound", " "))) == UN.FOLLOW_ON_PRIORITY  # a link must say how
+        and UN.priority(dict(piece, bears_on=lk("would bound"))) == 4
+        and UN.priority(dict(piece, family="OEIS A304884")) == 4                           # one claim: not settled
+        and UN.priority(uq["A-REP-G39-49"]) == 1 and UN.priority(uq["V-LR-BOOK-2014"]) == UN.DEFAULT_PRIORITY["ask-verify"])
+print("ok   stopping rule: unlinked new values in a settled family go last; reproductions and library checks keep their place"
+      if good else "FAIL stopping rule")
+if not good: FAILS.append(("stopping-rule", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

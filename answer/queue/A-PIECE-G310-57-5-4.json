@@ -18,5 +18,6 @@
     "expected_cost": "about 1 CPU-hour per piece on average with a good search; pieces vary widely"
   },
   "statement_sha256": "36bc5ad18a193d492a5416cb2780112cf41327c7526785d7afc58c5c6cef77ca",
-  "priority": 4
+  "priority": 4,
+  "family": "arXiv:0706.4420 Table 1"
 }

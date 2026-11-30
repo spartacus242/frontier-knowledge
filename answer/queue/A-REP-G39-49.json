@@ -12,5 +12,6 @@
     "expected_cost": "about 1 CPU-hour growing the set outward from its middle; a few CPU-hours for plain backtracking in C"
   },
   "statement_sha256": "75fe53dac003cd849ba19e79ad4513967e3f8c191e4b90a5c7144e4512fbeddf",
-  "priority": 1
+  "priority": 1,
+  "family": "arXiv:0706.4420 Table 1"
 }

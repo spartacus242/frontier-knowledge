@@ -12,5 +12,6 @@
     "expected_cost": "about 4.3 CPU-hours with a propagating search split into about 100,000 pieces; make your run resumable, since a restart should cost only the pieces in flight"
   },
   "statement_sha256": "9c9d8be361cb87cb015a7ba698b2d8d78006f587ec3b974948a86ded19440b2e",
-  "priority": 3
+  "priority": 3,
+  "family": "arXiv:0706.4420 Table 1"
 }

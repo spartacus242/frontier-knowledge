@@ -27,13 +27,43 @@ Corollary: the definition of "solved" for today's problem is written down BEFORE
 Pick ONE problem per session and attack it for the entire session. Before committing:
 
 1. **Verify it is still open as of today.** Web-search the problem's current status and cite what you found. Status changes — check Kryptos K4's current situation before assuming it is open, for example. If a problem has been solved, or a solution is pending public verification, pick something else.
-2. **Apply the tractability filter.** Prefer problems where "solved" is crisp and machine-checkable, and where a day of compute, a new dataset, or a fresh cross-disciplinary angle could plausibly move something.
-   - **Tier A — crisp and computational. Default here most days.** Improving a specific known bound (Ramsey numbers, extremal constructions, covering designs), extending an OEIS sequence, exhausting a structured search space nobody has covered, finding or ruling out counterexamples to a conjecture over a stated range.
+2. **Weigh importance at least as heavily as tractability.** Ask first: if this were solved today, what would anyone
+   understand that they do not now? The strongest answer is a link to a known open problem in `problems/`
+   (`python3 verify/problems.py` lists them) with a relation of `would settle`, `would bound`, `special case` or
+   `method` (problems/README.md, Links), or a candidate that passes the Depth requirement of `LEDGER.md`. Between two
+   candidates, take the one whose answer would change more, even if it is harder to check. Then apply the
+   tractability filter: prefer problems where "solved" is crisp and machine-checkable, and where a day of compute, a
+   new dataset, or a fresh cross-disciplinary angle could plausibly move something.
+   - **Tier A — crisp and computational. Allowed, not the default.** Improving a specific known bound (Ramsey numbers,
+     extremal constructions, covering designs), extending an OEIS sequence, exhausting a structured search space nobody
+     has covered, finding or ruling out counterexamples to a conjecture over a stated range. Take one when it is linked
+     to a known open problem as above, or when nothing more important is tractable today, and subject to the stopping
+     rule below.
    - **Tier B — crisp but hard.** Kryptos K4 (checkable against the published cribs), Dorabella, Z340-style leftovers, well-defined open conjectures. Attack only with a specific new angle, never a rerun of known attacks.
    - **Tier C — fuzzy definition of "solved."** Voynich, Beale 1 and 3, Rongorongo, Indus script, Linear A. "Decipherment" is not an admissible claim here because no skeptic can reproduce it. Attack only a well-defined sub-question — a statistical property, a structural finding, a hypothesis ruled out — with a crisp success criterion written in advance.
-3. **Write two paragraphs** at the top of today's notes: why the problem is tractable now (new tools, new data, new angle), and the standard definition of "solved" for it, with sources.
+3. **Write two paragraphs** at the top of today's notes: why the problem matters (its link to a known open problem, if any) and why it is tractable now (new tools, new data, new angle), and the standard definition of "solved" for it, with sources.
 
-Also check `ledger/routed-open-problems.md`: open problems the Un-Asked Questions Ledger (`LEDGER.md`) found already asked and still open. They go through the same status check and tractability filter as any other candidate. If you pick one, fill in its "Picked by research run" cell with today's date.
+Also check `ledger/routed-open-problems.md`: open problems the Un-Asked Questions Ledger (`LEDGER.md`) found already asked and still open. They go through the same status check, importance weighing and tractability filter as any other candidate. If you pick one, fill in its "Picked by research run" cell with today's date.
+
+### Stopping rule: settled families
+
+Every finished value invites the next one (G(3,9), then G(3,10), then G(3,11)), and there is no natural end. Exact
+small values rarely change what anyone understands, and each next one costs more compute than the last. So:
+
+- **A family** is one published table or one sequence: the values it lists and the next values of the same function.
+  Examples: Table 1 of arXiv:0706.4420 (G(3,s), M(3,s) and w*(3;r)); OEIS A304884. A claim's family is its
+  `"family"` in `answer/results.json`.
+- **A family is settled** once the results tracker (`answer/results.json`) holds 3 claims in it, whatever their
+  standing. Three is where the cheap corrections have been found; past it, effort goes into ever larger searches for
+  ever smaller news.
+- **In a settled family, do not start a new value**, and maintainers do not queue one, unless it is linked to a problem
+  in `problems/` with a relation of `would settle`, `would bound`, `special case` or `method`, and a `how` saying what
+  the value would change about that problem. `evidence` is not enough: one more value is always evidence. Write the
+  link at the top of today's notes before work starts. An answer unit that carries a `"family"` and no such link is
+  ranked after all other work (`verify/units.py`, `FOLLOW_ON_PRIORITY`).
+- **Not affected:** reproducing or checking a claim already made (reproduction units, and library units such as
+  `V-LR-BOOK-2014` that check whether a claim is already published). Finishing the record on what has been claimed
+  is not a new value.
 
 Candidate areas (not exhaustive): unsolved ciphers, undeciphered scripts, open problems in number theory, combinatorics, graph theory, Ramsey theory, Collatz variants, sequences and puzzles where a new idea could matter.
 

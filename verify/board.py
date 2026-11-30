@@ -282,7 +282,8 @@ def main():
           ["", "## Where help is needed first", "",
            "Lower priority number means do it first. Asking: questions closest to a verdict before new ones. "
            "Answering: confirmations of existing results, then questions that survived, Validated before Provisional "
-           "and, within each, the ones that withstood the most attacks.", ""] + first(units) + \
+           "and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, "
+           "Stopping rule) comes last unless it is linked to an open problem.", ""] + first(units) + \
           ["## Open problems to swarm on", "",
            "Known open problems, by field. Two ways in: propose smaller un-asked questions that bear on one "
            "(`Q-GEN-<problem>` units), or attack one directly where it has a computable part (`A-OPEN` units).", ""] + \

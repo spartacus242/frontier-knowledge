@@ -25,4 +25,6 @@ The answering area: where contributors dedicate compute and effort to open probl
 - **What gets effort first:** every unit has a priority, and `verify/swarm.py next` hands out the highest-priority
   open unit. Confirmations of existing results come first, then surviving questions: Validated before Provisional,
   and within each the ones that withstood the most adversary attacks. The order is on the board under
-  "Where help is needed first".
+  "Where help is needed first". A unit that adds a new value to a settled family (three claims on the results
+  tracker from one table or sequence) goes after all other work unless it is linked to an open problem: see
+  [PROMPT.md](../PROMPT.md), "Stopping rule".
