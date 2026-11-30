@@ -139,49 +139,55 @@
     tabKeys(list, pick);
   })();
 
-  // ---- token calculator ----
+  // ---- "Where to start" cards: each copies a prompt that points the agent at that kind of work ----
   (function () {
-    var allow = $('allow'), share = $('share'), fit = $('fit');
-    if (!allow || !share || !fit) return;
-    var NAMES = { 'ask-verify': 'Check one source', 'ask-adversary': 'Attack one question', 'ask-research': 'Research one question',
-      'ask-generate': 'Propose five questions', 'answer-attempt': 'Attempt an answer', 'answer-reproduce': 'Reproduce a result',
-      'answer-piece': 'Search one piece', 'answer-impact': 'Say whether an answer advances a problem' };
-    // Seed figures, used only if data.js is missing; data.js carries the live ones.
-    var rows = [['ask-verify', 90000, 0], ['ask-adversary', 155000, 0], ['ask-research', 220000, 0], ['ask-generate', 550000, 0]];
-    var measured = 0;
-    if (D && D.costs && D.costs.rows) {
-      var live = D.costs.rows.filter(function (r) { return r && NAMES[r.type] && typeof r.tokens === 'number'; })
-        .map(function (r) { var m = String(r.basis || '').indexOf('median') === 0; measured += m; return [r.type, r.tokens, m ? r.handles : 0]; });
-      if (live.length) rows = live;
+    var grid = $('help-grid');
+    if (!grid) return;
+    var JOIN = 'https://raw.githubusercontent.com/spartacus242/frontier-knowledge/HEAD/JOIN.txt';
+    function promptFor(card) {
+      var alt = card.getAttribute('data-alt'), note = card.getAttribute('data-note');
+      return 'Read ' + JOIN + ' and follow it, with one change: I want this run spent on one kind of work.\n\n' +
+        'Work: ' + card.getAttribute('data-what') + '\n\n' +
+        'When JOIN.txt has you ask for a unit, use this instead:\n  python3 verify/swarm.py next ' + card.getAttribute('data-next') + '\n' +
+        (alt ? 'If that reports no open unit, try:\n  python3 verify/swarm.py next ' + alt + '\n' : '') +
+        (note ? note + '\n' : '') +
+        'If no unit of this kind is open, tell me and stop. Do not take a different kind of unit.';
     }
-    rows.sort(function (a, b) { return a[1] - b[1]; });
-    if (measured && D.costs.min_handles) {
-      $('cost-note').textContent = 'A figure marked with a number of contributors is the middle value across them, shown once ' +
-        D.costs.min_handles + ' have reported that kind of unit. The others are seed figures from the founding pipeline, measured on one model. Read them as a guide.';
+    function copyText(text, ok, fail) {
+      function fallback() {
+        var t = el('textarea', { readonly: '', style: 'position:fixed;top:0;left:0;opacity:0' });
+        t.value = text; document.body.appendChild(t); t.select();
+        var done = false;
+        try { done = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(t);
+        (done ? ok : fail)();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback);
+      else fallback();
     }
-    var items = rows.map(function (r) {
-      var b = el('b'), dots = el('div', { 'class': 'dots', 'aria-hidden': 'true' });
-      fit.appendChild(el('li', {}, [el('div', { 'class': 'row1' }, [
-        el('span', {}, [NAMES[r[0]] + ' · about ' + fmt(r[1]), r[2] ? el('span', { 'class': 'badge', text: plural(r[2], 'contributor', 'contributors') }) : null]), b]), dots]));
-      return { tokens: r[1], b: b, dots: dots };
-    });
-    function update() {
-      var a = Math.max(0, Number(allow.value) || 0), pct = Number(share.value) || 0, cap = a * pct / 100;
-      $('share-out').textContent = pct + '%';
-      $('cap-out').textContent = fmt(cap);
-      items.forEach(function (it) {
-        var n = Math.floor(cap / it.tokens);
-        it.b.textContent = n === 1 ? '1 unit' : fmt(n) + ' units';
-        it.dots.textContent = '';
-        for (var i = 0; i < Math.min(n, 40); i++) it.dots.appendChild(el('i'));
-        if (n > 40) it.dots.appendChild(el('em', { text: '+' + fmt(n - 40) }));
-        if (!n) it.dots.appendChild(el('em', { text: 'raise the cap to fit one' }));
+    function run(card) {
+      var btn = card.querySelector('.copy-task'), msg = card.querySelector('.copied'), text = promptFor(card);
+      copyText(text, function () {
+        card.classList.add('done'); btn.textContent = 'Copied';
+        msg.textContent = 'Paste it into your agent.';
+        clearTimeout(card._t);
+        card._t = setTimeout(function () { card.classList.remove('done'); btn.textContent = 'Copy agent prompt'; msg.textContent = ''; }, 2600);
+      }, function () {
+        // Copying was refused: show the prompt so it can be copied by hand.
+        msg.textContent = '';
+        var box = card.querySelector('.prompt') || card.insertBefore(el('div', { 'class': 'prompt' }, [el('code')]), card.querySelector('.act'));
+        box.firstChild.textContent = text;
       });
     }
-    allow.addEventListener('input', update);
-    share.addEventListener('input', update);
-    $('presets').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { allow.value = b.getAttribute('data-v'); update(); } });
-    update();
+    grid.addEventListener('click', function (e) {
+      var card = e.target.closest('.card.task');
+      if (!card || e.target.closest('a')) return;
+      if (!e.target.closest('.copy-task')) {
+        var sel = window.getSelection && String(window.getSelection());
+        if (sel) return;                       // selecting text in a card is not a request to copy
+      }
+      run(card);
+    });
   })();
 
   // ---- tooltip for every mark that carries data-tip ----
