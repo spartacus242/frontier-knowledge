@@ -30,6 +30,9 @@ Outside claims (answer/outside-claims.json): results posted elsewhere and not ye
     A-CHK-<claim>-n    one bounded check of one claim: its literature, one section as a referee, or one computation
     A-LEAN-<claim>-n   opt-in, for contributors with Lean set up: formalize one step in Lean 4 and Mathlib   -> A-LEAN-<claim>-n-R
     A-LEAN-<claim>-n-R opt-in: someone else recompiles that proof, checks its axioms and whether it says what the step says
+Legibility (verify/UNITS.md, "Legibility"): every done unit whose records carry their own explanation opens one review.
+    Q-LEG-<unit> / A-LEG-<unit>   someone who did not do the unit reads its records' explanations, flags what an expert
+                       could not follow, and appends their own explanation; earlier explanations are never edited
 Every unit has a priority (lower = first); contributors are handed the highest-priority open unit. A unit that adds a
 new value to a settled family (PROMPT.md, "Stopping rule") goes after all other work unless it is linked to an open problem.
 """
@@ -69,7 +72,7 @@ GEN_STATEMENT = ("Propose five candidate un-asked questions in " + GEN_FIELDS + 
 # Lower number = do it first. Ask units: finish questions that are closest to a verdict before starting new ones.
 DEFAULT_PRIORITY = {"ask-judge": 5, "ask-verify": 10, "ask-adversary": 20, "ask-research": 30, "ask-generate": 40,
                     "answer-reproduce": 50, "answer-piece": 60, "answer-attempt": 200, "answer-impact": 8,
-                    "answer-check": 35, "answer-formalize": 70}
+                    "answer-check": 35, "answer-formalize": 70, "ask-legibility": 45, "answer-legibility": 45}
 LINK_BOOST = 20   # an answer-attempt on a question the researcher linked to an open problem moves up by this much
 OPEN_PRIORITY = 300   # direct attempts at routed open problems come after the questions that survived the Ask area
 SCORE = {"Resolved": 1.0, "Partial": 0.5, "Unverified": 0.25, "Unresolved": 0.0}
@@ -444,6 +447,75 @@ def lean_checked(u):
     return bool(rec) and rec.get("result") == "Accepts"
 
 
+# ---------- legibility ----------
+
+# Every unit's records explain their own work (the "legibility" field, checked by verify/check.py). Once a unit is done,
+# a fresh agent who did not do it reads those explanations, flags what an expert could not follow and appends its own,
+# in a record of its own: nothing earlier is edited, so the trail shows where understanding broke down. A search piece
+# is not reviewed (its witness or exhaustive search is re-run by others and its explanation is the same for every
+# piece), and neither is a review.
+LEGIBILITY_TYPES = ("ask-legibility", "answer-legibility")
+NOT_REVIEWED = LEGIBILITY_TYPES + ("answer-piece",)
+
+
+def review_id(uid):
+    """Q-RES-1-1 -> Q-LEG-RES-1-1, A-CHK-X-2 -> A-LEG-CHK-X-2, V-LR-BOOK-2014 -> Q-LEG-V-LR-BOOK-2014."""
+    if uid.startswith("A-"):
+        return "A-LEG-" + uid[2:]
+    return "Q-LEG-" + (uid[2:] if uid.startswith("Q-") else uid)
+
+
+def explained(uid):
+    """The records of a unit that carry an explanation, by handle."""
+    return {h: r for h, r in subs(uid).items() if isinstance(r.get("legibility"), dict)}
+
+
+def reviewable(u):
+    """A done unit whose every conclusive record explains itself. Units finished before explanations were required
+    (2026-12-01) have none to review and open no review."""
+    if u["type"] in NOT_REVIEWED or retired(u) or not done(u):
+        return False
+    recs = subs(u["id"])
+    return bool(explained(u["id"])) and all(isinstance(r.get("legibility"), dict) for r in recs.values() if conclusive(r))
+
+
+def upstream(uid, units, seen=None):
+    """The units a unit builds on, earliest first: the chain an expert reads from the question to this unit."""
+    seen = set() if seen is None else seen
+    u = units.get(uid)
+    if u is None:
+        return []
+    i = u.get("inputs", {})
+    deps = list(u.get("distinct_from_units", [])) + list(i.get("records", [])) + list(i.get("question_records", []))
+    deps += [i[k] for k in ("research_unit", "answer_unit", "replay_of", "reviewed_unit") if isinstance(i.get(k), str)]
+    out = []
+    for d in deps:
+        if d not in seen and d != uid:
+            seen.add(d)
+            out += upstream(d, units, seen) + [d]
+    return out
+
+
+def legibility_unit(u, units):
+    uid = u["id"]
+    handles = sorted(explained(uid))
+    return {"id": review_id(uid), "type": "answer-legibility" if area(uid) == "answer" else "ask-legibility",
+            "replicas": 1, **({"field": u["field"]} if u.get("field") else {}),
+            "title": f"Legibility: {u['title']}"[:110],
+            "statement": f"Read the records of unit {uid} by {', '.join(handles)}, and the explanation each gives of its "
+                         "own work (its legibility field). For each, say whether an expert in the field could follow "
+                         "it, quote every part such an expert could not follow and say why, and say whether the "
+                         "explanation is faithful to what the record did. Then write your own explanation of the "
+                         f"unit's work for the same expert. The unit's statement: {u['statement']}",
+            "inputs": {"reviewed_unit": uid, "handles": handles,
+                       "records": [f"{area(uid)}/submissions/{uid}/{h}.json" for h in handles],
+                       "chain": [d for d in upstream(uid, units) if os.path.isdir(subs_dir(d))],
+                       "how": f"Read {area(uid)}/units/{'answer' if area(uid) == 'answer' else 'ask'}-legibility.md. "
+                              "Read the records first, then the chain if you need the context. Do not redo the work "
+                              "and do not edit any earlier record: flag, then explain."},
+            "distinct_from_units": [uid]}
+
+
 # ---------- advance ----------
 
 def advance():
@@ -547,6 +619,10 @@ def advance():
         if u["type"] == "answer-formalize" and not u["inputs"].get("replay_of") and done(u):
             prover = next(h for h, r in subs(u["id"]).items() if conclusive(r))
             add(replay_unit(u, prover))
+    # Legibility: one review of every done unit whose records explain themselves, by someone who did not do it.
+    for u in list(units.values()):
+        if review_id(u["id"]) not in units and reviewable(u):
+            add(legibility_unit(u, units))
     return new
 
 

@@ -15,10 +15,11 @@ about it besides the open literature. Every record carries these common fields:
 
 Type guides, asking: [ask-generate](../ask/units/ask-generate.md) · [ask-research](../ask/units/ask-research.md) ·
 [ask-adversary](../ask/units/ask-adversary.md) · [ask-verify](../ask/units/ask-verify.md) ·
-[ask-judge](../ask/units/ask-judge.md). Answering: [answer-reproduce](../answer/units/answer-reproduce.md) ·
+[ask-judge](../ask/units/ask-judge.md) · [ask-legibility](../ask/units/ask-legibility.md). Answering: [answer-reproduce](../answer/units/answer-reproduce.md) ·
 [answer-piece](../answer/units/answer-piece.md) · [answer-attempt](../answer/units/answer-attempt.md) ·
 [answer-impact](../answer/units/answer-impact.md) · [answer-check](../answer/units/answer-check.md) ·
-[answer-formalize](../answer/units/answer-formalize.md) (opt-in).
+[answer-formalize](../answer/units/answer-formalize.md) (opt-in) ·
+[answer-legibility](../answer/units/answer-legibility.md).
 
 ## Legibility
 
@@ -41,6 +42,10 @@ own explanation of the work, written for an expert in the field. That explanatio
 - 300 to 8000 characters: a few paragraphs at most. The checker refuses a record without it, with the template's
   placeholder, or outside that length. Whether an expert could really follow it is checked by the people and agents
   who read the record next; if an expert could not, the record has not done its job.
+- **The next reader is a legibility review.** Once a unit is done, a contributor who did not do it reads every
+  record's explanation, quotes what an expert could not follow and appends their own explanation, in a new record
+  ([ask-legibility](../ask/units/ask-legibility.md)). Nobody edits an earlier explanation, so the trail shows where
+  understanding broke down. Community and AI reviews come first; an expert's time is kept for the final sign-off.
 
 The gates themselves are defined in `LEDGER.md`. These guides say what each unit must hand back; `LEDGER.md` says how
 to do it well. Where they disagree, `LEDGER.md` wins and the guide is a bug.
@@ -69,3 +74,12 @@ A-LEAN-<claim>-n    opt-in: a Lean proof of one step  ──►  A-LEAN-<claim>-
 ```
 
 Other answer units are opened by maintainers from the research workstream's leads.
+
+Legibility reviews follow every other unit except search pieces:
+
+```
+any unit, once done  ──►  Q-LEG-<unit> (ask) or A-LEG-<unit> (answer): someone who did not do it reads each
+                          record's explanation, quotes what an expert could not follow, and appends their own
+```
+A unit opens a review only if every one of its conclusive records explains itself, so units finished before
+2026-12-01, when the field became required, open none. `python3 verify/swarm.py chain <unit id>` prints the trail.
