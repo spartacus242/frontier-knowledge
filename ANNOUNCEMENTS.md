@@ -93,14 +93,16 @@ nobody can award it to themselves.
 
 ## Questions endorsed by an expert
 
-A question that survives the ledger's gates (Provisional or Validated in `ledger/INDEX.md`) has passed the
-project's own checks and nobody else's. Its last stage is an expert's: a specialist in its field agrees in writing
-that the question is well posed, open as far as they know, and worth answering. One expert is enough for now.
+A question can carry one optional mark from outside the project: a specialist in its field has agreed in writing
+that the question is well posed, open as far as they know, and worth answering. It is a small badge on the
+question, not a stage. No question has to have one, it changes no question's status, and most questions will never
+carry one. One expert is enough for the badge.
 
 - **How it is recorded.** A maintainer adds a record to `ledger/endorsements.json` by pull request, with the
-  expert's written agreement quoted word for word. The site then shows the question as endorsed on the Open
-  questions page, in the counts on the landing page and in the feed. Nothing else sets this status: no gate, judge,
-  workflow or agent. It leaves the entry's own status in `ledger/unasked-ledger.md` as it was.
+  expert's written agreement quoted word for word, for a question that is Provisional or Validated in
+  `ledger/INDEX.md`. The Open questions page then shows a small "Expert" badge beside the question's status, with
+  the expert's words under Details, and the feed carries one extra entry for it. Nothing else sets the badge: no
+  gate, judge, workflow or agent, and the entry in `ledger/unasked-ledger.md` is left as it was.
 - **Consent, asked and recorded.** The maintainer asks the expert two things in writing: may their words be
   published, and may they be named. Without a yes to the first there is no record. Without a yes to the second the
   record carries no name, role or anything else that would identify them, not even in the repository, and the site
@@ -108,9 +110,9 @@ that the question is well posed, open as far as they know, and worth answering. 
   the name, or the whole record, the same day.
 - **Nobody is asked automatically.** As for results, a maintainer contacts an expert personally. No job or agent asks
   anyone for an endorsement, and contributors do not ask in the project's name.
-- **Endorsement is when a question may be announced.** Until a question is endorsed it is reported as status (the
-  Open questions page and the feed), never announced. How an endorsed question is announced is not settled yet, so
-  for now an endorsement is shown as status like everything else.
+- **A signal that a question is ready to highlight.** An endorsed question is one the project may choose to
+  highlight or announce; a question without the badge can be highlighted too. How a question is announced is not
+  settled yet, so for now the badge is shown as status like everything else.
 - **It is about the question.** An endorsement says the question is worth answering. It says nothing about any
   answer, and it moves no claim on the ladder.
 

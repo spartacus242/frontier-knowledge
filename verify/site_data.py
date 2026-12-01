@@ -17,8 +17,8 @@ change here:
 - a result's "also_units" (unit ids whose records also earn credit on the claim), and CONTRIBUTORS.json at the
   repository root (display names contributors chose for themselves). `--credits` prints the credit sentence per claim
 - answer/open-problems.json, if it exists: a list of {"field", "title", ...} shown per field
-- ledger/endorsements.json: experts' written agreement with a ledger question, set by a maintainer (endorsements());
-  an endorsed question counts as "Endorsed" in the ledger totals. `--endorsements` checks the file and prints each
+- ledger/endorsements.json: experts' written agreement with a ledger question, set by a maintainer (endorsements()).
+  An optional mark: it changes no question's status, and the ledger totals count it separately as "endorsed". `--endorsements` checks the file and prints each
   endorsement as the site will show it
 """
 import datetime
@@ -385,24 +385,23 @@ def main():
     # entry a judge appends since) and the crowd pipeline's candidates that have no entry yet (ask/). A candidate is
     # still standing until a verdict rejects it; "checking" counts those with no verdict yet.
     now = datetime.datetime.now(datetime.timezone.utc)
-    # An entry an expert has endorsed (ledger/endorsements.json) counts as "Endorsed" instead of its gate status.
-    endorsed = endorsements()
-    tried_rows = [dict(r, status="Endorsed") if r["id"] in endorsed else r for r in led] \
-        + pipeline_rows(units, ledger_matcher(led), now.date().isoformat())
-    keys = ("Endorsed", "Validated", "Provisional", "checking", "Rejected")
-    standing = ("Endorsed", "Validated", "Provisional", "checking")
-    by_field = {f: dict({"field": f, "other": 0}, **{k: 0 for k in keys}) for f in FIELDS}
+    tried_rows = led + pipeline_rows(units, ledger_matcher(led), now.date().isoformat())
+    by_field = {f: {"field": f, "Validated": 0, "Provisional": 0, "checking": 0, "Rejected": 0, "other": 0}
+                for f in FIELDS}
     timeline = {}
-    totals = dict({"tried": len(tried_rows)}, **{k: 0 for k in keys})
+    totals = {"tried": len(tried_rows), "Validated": 0, "Provisional": 0, "checking": 0, "Rejected": 0}
     for r in tried_rows:
-        key = r["status"] if r["status"] in keys else "other"
+        key = r["status"] if r["status"] in ("Validated", "Provisional", "checking", "Rejected") else "other"
         by_field[r["field"]][key] += 1
         if key != "other":
             totals[key] += 1
         d = timeline.setdefault(r["date"], {"date": r["date"], "tried": 0, "surviving": 0})
         d["tried"] += 1
-        d["surviving"] += key in standing
-    totals["standing"] = sum(totals[k] for k in standing)
+        d["surviving"] += key in ("Validated", "Provisional", "checking")
+    totals["standing"] = totals["Validated"] + totals["Provisional"] + totals["checking"]
+    # An expert's endorsement is an optional mark on a question, not a stage: it changes no status above and is
+    # counted on its own (ledger/endorsements.json).
+    totals["endorsed"] = len(endorsements())
     # One point per day up to the data date, so the chart runs to today and stays flat on days nothing changed.
     if timeline:
         day = datetime.date.fromisoformat(min(timeline))

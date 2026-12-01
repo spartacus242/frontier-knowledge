@@ -10,8 +10,8 @@ follow the project without anyone emailing them:
   - every ledger question with status Provisional or Validated (the "New question" rows of questions.html), one
     entry per question and status, dated by the entry's own date. A question promoted from Provisional to
     Validated gets a second entry, because its id carries the status. A question an expert has endorsed
-    (ledger/endorsements.json) gets one more, dated by the first endorsement and quoting the expert's agreement,
-    with their name only where they agreed to be named;
+    (ledger/endorsements.json, an optional mark, not a stage) gets one more, dated by the first endorsement and
+    quoting the expert's agreement, with their name only where they agreed to be named;
   - every claim in answer/results.json at its current rung of the ladder in ANNOUNCEMENTS.md, one entry per claim
     and rung. A claim that moves up (or is withdrawn) gets a new entry; the old one drops out of the feed.
 
@@ -51,8 +51,9 @@ STATUS_WORDS = {
                    "not yet Validated. A Provisional question is a question, not a result.",
     "Validated": "Validated: it passed every gate in LEDGER.md, including two independent adversaries and a complete "
                  "search record. A Validated question is a well-posed question, not a result.",
-    "Endorsed": "Endorsed: a specialist in the field has agreed in writing that the question is well posed, open as far "
-                "as they know, and worth answering. An endorsed question is a question, not a result.",
+    "Endorsed": "Endorsed by an expert: an optional mark, not a stage. A specialist in the field has agreed in writing "
+                "that the question is well posed, open as far as they know, and worth answering. It is still a "
+                "question, not a result.",
 }
 # ANNOUNCEMENTS.md, "What is never announced before outside review", as words a claim's entry may not use below rung 3.
 NEVER_BEFORE_REVIEW = re.compile(r"\b(new|newly|first|previously unknown|solved|solves|proved|proves|proof of|"
@@ -119,7 +120,8 @@ def question_entries():
                                                   "An expert, not named here", r["date"], r["agreement"]) for r in recs]
             out.append({
                 "id": "tag:frontierknowledge.org,2026:question/%s/endorsed" % eid,
-                "title": "Question (%s): %s" % (S.endorsed_by(recs), headline),
+                "title": "Question (%s, %s): %s" % (e["status"], S.endorsed_by(recs)[0].lower() + S.endorsed_by(recs)[1:],
+                                                    headline),
                 "link": SITE + "questions.html#q=" + eid,
                 "updated": recs[0]["date"],
                 "category": field,

@@ -10,7 +10,7 @@ split into ninety pieces is one row. Four kinds of question, each read from the 
   landmark    well-known open problems                     problems/open.json
   literature  posed in print and still open                ledger/routed-open-problems.md
   new         candidate questions that have survived so far  ledger/INDEX.md (Provisional and Validated rows), with
-                                                           any expert endorsement from ledger/endorsements.json
+                                                           an optional expert badge from ledger/endorsements.json
   check       a claimed result waiting for outside checks  answer/results.json and its units, and the claims posted
                                                            elsewhere in answer/outside-claims.json
 
@@ -195,7 +195,7 @@ def main():
         full = e["full"] or e["short"]
         recs = endorsed.get(eid, [])
         add(eid, "new", S.field_of(e["domain"]), e.get("headline") or first_sentence(full), full, us,
-            badge=S.endorsed_by(recs) if recs else e["status"], domain=e["domain"], status=e["status"] if recs else "",
+            badge=e["status"], domain=e["domain"], endorsed=S.endorsed_by(recs) if recs else "",
             endorsement=[{"by": ", ".join(x for x in (r.get("name"), r.get("role")) if x) or "An expert, not named "
                           "here", "date": r["date"], "agreement": r["agreement"]} for r in recs])
 

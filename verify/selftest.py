@@ -160,8 +160,9 @@ good = (t1.get("tried") == 10 and t1.get("Provisional") == 1 and t1.get("checkin
 print("ok   question counts: crowd candidates count as tried and standing until a verdict, a judged one counts once "
       "when its ledger entry lands, and the chart runs to the data date" if good else f"FAIL question counts {t1} {t2}")
 if not good: FAILS.append(("question-counts", "", ""))
-# Expert endorsement (ANNOUNCEMENTS.md, "Questions endorsed by an expert"): set by a maintainer in
-# ledger/endorsements.json; a name appears only with consent to be named, and a record that breaks a rule is refused.
+# Expert endorsement (ANNOUNCEMENTS.md, "Questions endorsed by an expert"): an optional badge set by a maintainer in
+# ledger/endorsements.json. It changes no status or count; a name appears only with consent to be named, and a record
+# that breaks a rule is refused.
 os.makedirs(f"{R}/ledger/tools", exist_ok=True)
 shutil.copy(f"{SRC}/ledger/tools/make-index.py", f"{R}/ledger/tools/make-index.py")
 with open(f"{R}/ledger/unasked-ledger.md", "w") as f:
@@ -196,14 +197,14 @@ endorse(question="UQ-20261101-01")         # a question rejected after its endor
 t4, _ = site_numbers()
 shutil.rmtree(f"{R}/ledger")
 good = (all(x.startswith("REFUSED") for x in refused) and "UQ-20261101-02: Endorsed by an expert" in anon
-        and t3.get("Endorsed") == 1 and t3.get("Provisional") == 0 and t3.get("standing") == 9
-        and row and row[0]["badge"] == "Endorsed by an expert" and row[0]["status"] == "Provisional"
+        and t3.get("endorsed") == 1 and t3.get("Provisional") == 1 and t3.get("standing") == 9
+        and row and row[0]["badge"] == "Provisional" and row[0]["endorsed"] == "Endorsed by an expert"
         and row[0]["endorsement"][0]["agreement"] == WORDS and "Hidden" not in qd + fd
         and "question/UQ-20261101-02/endorsed" in fd and "Endorsed by Dr Test Expert" in shown
         and "Endorsed by Dr Test Expert" in qd2 and "Professor of combinatorics" in qd2
-        and t4.get("Endorsed") == 0 and t4.get("Provisional") == 1)
-print("ok   expert endorsement: counted and shown with the expert's words, named only with consent, and a record "
-      "that breaks a rule is refused" if good else f"FAIL endorsement {refused} {anon} {t3} {t4} {shown}")
+        and t4.get("endorsed") == 0 and t4.get("Provisional") == 1)
+print("ok   expert endorsement: a badge with the expert's words that changes no status, named only with consent, and "
+      "a record that breaks a rule is refused" if good else f"FAIL endorsement {refused} {anon} {t3} {t4} {shown}")
 if not good: FAILS.append(("endorsement", "", ""))
 # Typical cost: a median over contributors, each counted once. carol alone filed the three ask-verify records above,
 # so the seed figure still stands; made-up rows then check the median, the per-model figure and the wording.
