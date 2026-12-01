@@ -39,6 +39,9 @@ CITE_PREFIXES = ("doi:", "arxiv:", "isbn:", "url:")
 # LEDGER.md, Parameters, DOMAIN SCOPE: since 2026-11-27 a question comes from one of these five fields.
 FIELDS = ("mathematics", "physics", "computer science", "biology", "medicine")
 MAX_TOKENS = 1_000_000_000      # one unit; verify/costs.py counts nothing above it either
+# The legibility field (verify/UNITS.md, "Legibility"): every record explains its own work in plain words to an expert
+# in the field, so that the trail from question to result can be followed by a person, not only checked by a program.
+LEGIBILITY_MIN, LEGIBILITY_MAX = 300, 8000
 
 
 class Fault(Exception):
@@ -559,6 +562,29 @@ def resolve(c, errs):
             errs.append(f'citation {cid}: the record says "{c["title"]}" but arXiv has "{" ".join(titles[0].split())}"')
 
 
+def check_legibility(rec, errs):
+    """Every record carries "legibility": {"reader": who it is written for, "text": the explanation}. The checker can
+    see that it is there, of a readable length and not the template's placeholder; whether an expert could follow it
+    is for the people and agents who read it next."""
+    leg = rec.get("legibility")
+    if not isinstance(leg, dict):
+        errs.append('legibility: required on every record: {"reader": "the expert you wrote for, e.g. a combinatorialist '
+                    'or a clinical epidemiologist", "text": "what you did and why your conclusion holds, in plain words '
+                    'that expert could follow"} (verify/UNITS.md, Legibility)')
+        return
+    reader = leg.get("reader")
+    if not isinstance(reader, str) or len(reader.strip()) < 3 or re.search(r"[<>]", reader) \
+            or reader.strip().lower() in PLACEHOLDERS:
+        errs.append("legibility.reader: name the expert this explanation is pitched at, e.g. a number theorist; not a "
+                    "layperson and not the template's placeholder")
+    text = leg.get("text")
+    if not isinstance(text, str) or text.strip().startswith("<"):
+        errs.append("legibility.text: replace the template's placeholder with your explanation")
+    elif not LEGIBILITY_MIN <= len(text.strip()) <= LEGIBILITY_MAX:
+        errs.append(f"legibility.text: {LEGIBILITY_MIN} to {LEGIBILITY_MAX} characters, a few paragraphs at most: what "
+                    "you did, what you found and why it holds, so the reader can follow it without your notes")
+
+
 # ---------- main ----------
 
 def check_file(path, root=ROOT, online=False):
@@ -608,6 +634,7 @@ def check_file(path, root=ROOT, online=False):
     if rec.get("tokens_basis") not in ("counted", "estimated"):
         errs.append('tokens_basis: "counted" if tokens is your tool\'s own count, "estimated" if you worked it out '
                     "another way")
+    check_legibility(rec, errs)
     if rec.get("fresh_context") is not True:
         errs.append("fresh_context: must be true; start the unit in a new session that has not seen other records "
                     "for this question except those the unit lists as inputs")

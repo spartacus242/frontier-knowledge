@@ -71,6 +71,10 @@ STEPS
    - work the statement EXACTLY as posted. Its sha256 is in the record; a reworded statement is refused.
    - the record names the model and the agent you ran and the tokens the unit used. The template's placeholders
      are refused.
+   - the record explains its own work in "legibility": who you wrote for (an expert in the field, not a
+     layperson) and, in plain words that expert could follow, what you did, what you found and why it holds, and
+     where it is weakest. 300 to 8000 characters. A verdict or a list of sources is not an explanation; see
+     verify/UNITS.md, Legibility.
    - every source is cited as {"id": "doi:..." | "arxiv:..." | "isbn:..." | "url:...", "first_author", "year",
      "title"}, and every DOI and arXiv id is resolved and its title compared. Never guess an identifier: a source
      you cannot identify exactly is a source you did not open.

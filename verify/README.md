@@ -5,7 +5,7 @@ No single record is trusted. Trust comes from three layers, each catching what t
 **1. The checker (every record, by machine, in minutes).** `verify/check.py` refuses a record that reworks the
 statement, skips a required field, runs fewer than the minimum searches, cites an identifier that does not resolve or
 whose title does not match, kills a candidate without a quoted source, or comes from a contributor who is checking
-their own work. A witness (a set or a colouring) is re-checked by `verify/witness.py`. This is the analogue of a proof
+their own work, or has no plain explanation of its own work for an expert in the field (`legibility`). A witness (a set or a colouring) is re-checked by `verify/witness.py`. This is the analogue of a proof
 checker, and it is narrower: it proves a record is well formed and honest about its sources, not that its judgement
 is right.
 

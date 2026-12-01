@@ -33,8 +33,9 @@ with open(os.path.join(R, "MAINTAINERS"), "w") as f:
 FAILS = []
 def ar(uid): return "answer" if uid.startswith("A-") else "ask"
 def sha(uid): return json.load(open(f"{R}/{ar(uid)}/queue/{uid}.json"))["statement_sha256"]
+LEG={"reader":"a combinatorialist","text":"What was done and why the conclusion holds, written for an expert in the field. "*6}
 def put(uid, h, rec, expect="ACCEPTED"):
-    base={"unit":uid,"handle":h,"statement_sha256":sha(uid),"model":"test-model","agent":"test-agent","fresh_context":True,"tokens":180000,"tokens_basis":"counted"}
+    base={"unit":uid,"handle":h,"statement_sha256":sha(uid),"model":"test-model","agent":"test-agent","fresh_context":True,"tokens":180000,"tokens_basis":"counted","legibility":LEG}
     base.update(rec); os.makedirs(f"{R}/{ar(uid)}/submissions/{uid}",exist_ok=True)
     p=f"{R}/{ar(uid)}/submissions/{uid}/{h}.json"; json.dump(base,open(p,"w"))
     r=subprocess.run([sys.executable,"-I",f"{R}/verify/check.py",p],capture_output=True,text=True)
@@ -55,6 +56,14 @@ put("Q-GEN-1","alice",{"candidates":cands,"tokens":0},"REJECTED")
 put("Q-GEN-1","alice",{"candidates":cands,"tokens_basis":"guess"},"REJECTED")
 put("Q-GEN-1","alice",{"candidates":cands,"tokens":10**9+1},"REJECTED")                              # more than one unit can state
 put("Q-GEN-1","alice",{"candidates":cands,"tokens":10**400},"REJECTED")
+# --- legibility: every record explains its own work to an expert in the field (verify/UNITS.md, Legibility) ---
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":None},"REJECTED")                             # missing
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":"just a string"},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,text="Too short to follow.")},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,text="x"*8001)},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,text="<what you did and why "+"x"*300+">")},"REJECTED")   # the template's placeholder
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,reader="<the expert you wrote for>")},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":{"text":LEG["text"]}},"REJECTED")             # no reader named
 # --- five fields: a candidate's domain must start with one of them ---
 put("Q-GEN-1","alice",{"candidates":cands[:4]+[dict(cands[4],domain="Economics - auction theory")]},"REJECTED")
 put("Q-GEN-1","alice",{"candidates":cands[:4]+[dict(cands[4],domain="Computer science - learning theory")],"tokens":0,"model":"human"}); os.remove(f"{R}/ask/submissions/Q-GEN-1/alice.json")
@@ -221,7 +230,7 @@ CV.gh = fake_gh
 def as_comment(body, i, when="2026-01-01T00:00:00Z", who=CV.BOT): return {"id": i, "user": {"login": who}, "body": body, "updated_at": when}
 gpath = f"ask/submissions/Q-GEN-2/zed.json"
 gen = {"unit": "Q-GEN-2", "handle": "zed", "statement_sha256": sha("Q-GEN-2"), "model": "test-model", "agent": "test-agent",
-       "fresh_context": True, "tokens": 1000, "tokens_basis": "counted", "candidates": cands}
+       "fresh_context": True, "tokens": 1000, "tokens_basis": "counted", "legibility": LEG, "candidates": cands}
 files = [{"filename": gpath, "status": "added"}]
 FILE = [json.dumps(dict(gen, tokens=0)).encode()]
 v1 = CV.judge("o/r", 7, "a" * 40, "o/r", "zed", files=files)
