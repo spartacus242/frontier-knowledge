@@ -157,6 +157,8 @@
         <dd>A question someone posed in print that we found still unanswered. Some have a part an agent can attack from public sources. Others need data or a laboratory.</dd>
         <dt>New question</dt>
         <dd>A question we could not find asked anywhere, which has survived the attacks made on it so far. Provisional means exactly that: survived so far. It is not a discovery.</dd>
+        <dt>Endorsed by an expert</dt>
+        <dd>A new question that a specialist in its field has agreed in writing is well posed, open as far as they know, and worth answering. Their words are shown with it. They are named only if they agreed to be. It is still a question, not a result.</dd>
         <dt>Latest info</dt>
         <dd>News about a problem from outside this project, such as a claimed proof. Each item says how far the claim has been checked and links its sources. A problem stays on this list until the people who work on it accept that it is settled.</dd>
         <dt>Claimed result to check</dt>
@@ -255,10 +257,10 @@
   }
 
   var rows = D.questions.slice().sort(function (a, b) {
-    return (!!b.news - !!a.news) || (!!b.target - !!a.target) || (ORDER[a.kind] - ORDER[b.kind]);
+    return (!!b.endorsement - !!a.endorsement) || (!!b.news - !!a.news) || (!!b.target - !!a.target) || (ORDER[a.kind] - ORDER[b.kind]);
   });
   rows.forEach(function (x) {
-    x.hay = ((x.news || []).map(function (n) { return n.headline + ' ' + n.summary; }).join(' ') + ' ' + x.title + ' ' + x.text + ' ' + x.id + ' ' + (x.domain || '') + ' ' + (x.source || '')).toLowerCase();
+    x.hay = ((x.news || []).map(function (n) { return n.headline + ' ' + n.summary; }).join(' ') + ' ' + x.title + ' ' + x.text + ' ' + x.id + ' ' + (x.domain || '') + ' ' + (x.source || '') + ' ' + (x.badge || '')).toLowerCase();
   });
 
   function day(d) {
@@ -282,7 +284,8 @@
   }
 
   function card(x) {
-    var badgeClass = x.kind === 'check' ? (/^Confirmed|^Reproduced|^Reviewed|^Accepted/.test(x.badge || '') ? ' ok' : ' warn') : '';
+    var badgeClass = x.kind === 'check' ? (/^Confirmed|^Reproduced|^Reviewed|^Accepted/.test(x.badge || '') ? ' ok' : ' warn')
+      : x.endorsement ? ' ok' : '';
     var more = el('div', { 'class': 'more', hidden: '' });
     var body = el('div');
     var showMore = el('button', { 'class': 'btn', type: 'button', 'aria-expanded': 'false', text: 'Details' });
@@ -290,6 +293,10 @@
       if (!more.firstChild) {
         if (x.text) more.appendChild(el('p', {}, [el('b', { text: 'In full. ' }), x.text]));
         if (x.note) more.appendChild(el('p', {}, [el('b', { text: 'Where it stands. ' }), x.note]));
+        (x.endorsement || []).forEach(function (e) {
+          more.appendChild(el('p', {}, [el('b', { text: 'Endorsed. ' }), e.by + ', in writing, ' + day(e.date) + ': \u201c' + e.agreement + '\u201d']));
+        });
+        if (x.status) more.appendChild(el('p', {}, [el('b', { text: 'Ledger status. ' }), x.status + ', from the project\u2019s own checks.']));
         if (x.tier) more.appendChild(el('p', {}, [el('b', { text: 'What it takes. ' }), x.tier]));
         if (x.domain) more.appendChild(el('p', {}, [el('b', { text: 'Area. ' }), x.domain]));
         if (x.source) more.appendChild(el('p', {}, [el('b', { text: 'Source. ' })].concat(

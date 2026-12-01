@@ -264,6 +264,10 @@
     var v = T[b.getAttribute('data-led')];
     if (typeof v === 'number') b.textContent = fmt(v);
   });
+  Array.prototype.forEach.call(document.querySelectorAll('.fn-row [data-led]'), function (b) {
+    var v = T[b.getAttribute('data-led')];
+    if (typeof v === 'number') b.closest('.fn-row').classList.toggle('zero', !v);
+  });
   var open = D.units.total - D.units.done - (D.units.retired || 0);
   if ($('units-open')) $('units-open').textContent = fmt(open);
   countUp();
@@ -272,7 +276,7 @@
   (function () {
     var f = $('funnel');
     if (!f) return;
-    f.setAttribute('aria-label', T.tried + ' questions tried: ' + T.Rejected + ' rejected, ' + (T.checking || 0) + ' still being checked, ' + T.Provisional + ' provisional, ' + T.Validated + ' validated');
+    f.setAttribute('aria-label', T.tried + ' questions tried: ' + T.Rejected + ' rejected, ' + (T.checking || 0) + ' still being checked, ' + T.Provisional + ' provisional, ' + T.Validated + ' validated, ' + (T.Endorsed || 0) + ' endorsed by an expert');
     onView(f, function () {
       Array.prototype.forEach.call(f.querySelectorAll('[data-w]'), function (i) {
         var v = T[i.getAttribute('data-w')] || 0;
@@ -281,10 +285,10 @@
     });
     if (D.ledger.by_field && D.ledger.by_field.length) {
       hbars($('ledger-by-field'), D.ledger.by_field,
-        [{ key: 'Validated', name: 'validated', color: 'var(--s2)' }, { key: 'Provisional', name: 'still standing', color: 'var(--s1)' },
+        [{ key: 'Endorsed', name: 'endorsed by an expert', color: 'var(--ok)' }, { key: 'Validated', name: 'validated', color: 'var(--s2)' }, { key: 'Provisional', name: 'still standing', color: 'var(--s1)' },
          { key: 'checking', name: 'being checked', color: 'color-mix(in srgb, var(--s1) 45%, transparent)' },
          { key: 'Rejected', name: 'rejected', color: 'var(--neutral)' }],
-        function (r) { return r.Validated + r.Provisional + (r.checking || 0) + r.Rejected; });
+        function (r) { return (r.Endorsed || 0) + r.Validated + r.Provisional + (r.checking || 0) + r.Rejected; });
       $('by-field-box').hidden = false;
     }
   })();

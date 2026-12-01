@@ -91,6 +91,46 @@ nobody can award it to themselves.
 - **Credit stays.** If a claim is withdrawn, the people who checked it remain listed, and the person who refuted
   it is listed first.
 
+## Questions endorsed by an expert
+
+A question that survives the ledger's gates (Provisional or Validated in `ledger/INDEX.md`) has passed the
+project's own checks and nobody else's. Its last stage is an expert's: a specialist in its field agrees in writing
+that the question is well posed, open as far as they know, and worth answering. One expert is enough for now.
+
+- **How it is recorded.** A maintainer adds a record to `ledger/endorsements.json` by pull request, with the
+  expert's written agreement quoted word for word. The site then shows the question as endorsed on the Open
+  questions page, in the counts on the landing page and in the feed. Nothing else sets this status: no gate, judge,
+  workflow or agent. It leaves the entry's own status in `ledger/unasked-ledger.md` as it was.
+- **Consent, asked and recorded.** The maintainer asks the expert two things in writing: may their words be
+  published, and may they be named. Without a yes to the first there is no record. Without a yes to the second the
+  record carries no name, role or anything else that would identify them, not even in the repository, and the site
+  says "Endorsed by an expert". An expert can take back either consent at any time, and the maintainer then removes
+  the name, or the whole record, the same day.
+- **Nobody is asked automatically.** As for results, a maintainer contacts an expert personally. No job or agent asks
+  anyone for an endorsement, and contributors do not ask in the project's name.
+- **Endorsement is when a question may be announced.** Until a question is endorsed it is reported as status (the
+  Open questions page and the feed), never announced. How an endorsed question is announced is not settled yet, so
+  for now an endorsement is shown as status like everything else.
+- **It is about the question.** An endorsement says the question is worth answering. It says nothing about any
+  answer, and it moves no claim on the ladder.
+
+A record, with consent to publish the words and not the name:
+
+```json
+{
+  "question": "UQ-20261015-04",
+  "date": "2026-12-01",
+  "agreement": "The expert's written agreement, word for word.",
+  "consent": {"agreement": true, "name": false, "recorded": "2026-12-01"},
+  "recorded_by": "spartacus242"
+}
+```
+
+`date` is the day the agreement arrived and `consent.recorded` the day the expert gave consent. With consent to be
+named, set `"name": true` and add `"expert": {"name": "Their name as they want it shown", "role": "optional"}`.
+`recorded_by` must be a handle in `MAINTAINERS`. `python3 verify/site_data.py --endorsements` checks the file and
+prints each endorsement as the site will show it; the site build refuses a file that breaks one of these rules.
+
 ## What is never announced before outside review
 
 - "Solved", "proved" or "breakthrough" for a well-known named problem.
