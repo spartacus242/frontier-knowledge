@@ -1,0 +1,220 @@
+{
+  "unit": "Q-GEN-26",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 6955033,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in comparative sensory biology, seed dispersal, ocular surface physiology, cartilage mechanics and hydrodynamic pilot waves",
+    "text": "For the seal, the informative trials put recency and water velocity in opposition. A seal choosing the newer, weaker trail across unfamiliar source speeds would be using information beyond the specified flow-strength statistic. Each wake must first be detectable by itself. For the dandelion, measure whether the fruit actually crosses the supporting blades as its plume narrows, and where it remains once fully dry. Holding the plume angle fixed helps separate closure from wet adhesion or added weight.\n\nRepeated breakup in one region of the tear film could reflect an existing epithelial feature. Creating a first breakup at a previously stable site makes it possible to ask whether a fresh film inherits an effect at that site. Residual lipid and local temperature must be checked after renewal. At a cartilage defect the key observation is which rim acquires new collagen damage when sliding resumes after a pause. Reversing the stroke provides a prediction about the anatomical side of damage even if startup friction increases equally in both directions.\n\nFor the droplet, removing the first walker also removes its directional momentum. A bias in a second drop's orbit would show that something in the bath retains the earlier direction. Surface-wave measurements and an independent measurement of mean fluid flow are required to identify what carries it. Each proposal specifies a bounded result that could count against its mechanism. Literature novelty and the experimental results remain open for independent assessment."
+  },
+  "started": "2026-12-02T19:15:19Z",
+  "finished": "2026-12-02T19:22:07Z",
+  "candidates": [
+    {
+      "domain": "Biology - marine mammal sensory ecology",
+      "headline": "Can a seal identify the newer wake when the older one is stronger?",
+      "question": "Can harbour seals identify which of two artificial swimming trails was generated more recently when the older trail has the larger local water-velocity fluctuations at the whiskers?",
+      "alternatives": [
+        "Which trail does a harbour seal select as newer when the usual relation between age and flow strength is reversed?",
+        "Can a seal use the structure of two independently detectable wakes to discriminate their relative age across unfamiliar source speeds?"
+      ],
+      "motivation": "A wake ordinarily weakens as it ages. A seal following the stronger of two wakes could therefore appear to select the more recent passage even without sensitivity to how the wake changes shape as it decays.",
+      "presuppositions": [
+        "Both wakes remain independently detectable at the delays used. Their age is measured from the source passage to sampling by the animal.",
+        "The range of source motions allows the distributions of a defined local velocity statistic to overlap for different delays, without fixed associations between an individual source and a correct choice."
+      ],
+      "answer_test": "Generate wakes in separate matched bays out of view, control other cues from the drive and verify their time course at the location of the whiskers by particle image velocimetry. Present the choices at a common time. Randomize side, apparatus, source speed and passage delay, monitor sampling order and motion, and measure detectability in single-wake trials. Define strength in advance as RMS velocity fluctuation over the sampled space and interval. Test ordinary, strength-matched and strength-reversed trials, including held-out source speeds, among multiple animals. Consistent newer choices across reversal would exclude a rule based solely on that strength statistic. Chance performance at matching and a switch to the stronger wake under reversal would favor that rule. Other age-correlated flow features, including vortex spacing, remain possible cues.",
+      "significance": "Discriminating recency across different wake strengths would help explain how a trailing predator could select between recent and older passages when prey vary in speed. It would not establish an internal clock.",
+      "nearest_prior": "Wieskotten and colleagues tested travel direction from delayed fin wakes and discrimination among wakes made by objects of different sizes or shapes. Those tasks show what remains detectable. Relative time since passage at reversed local strength is the proposed discrimination.",
+      "depth": {
+        "object_test": "The answer would be a fact about the information about relative recency available to a seal from decaying wakes.",
+        "deletion_test": "The wakes evolve and the animal selects a trail regardless of whether an observer timestamps the source.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.041699",
+          "title": "Hydrodynamic determination of the moving direction of an artificial fin by a harbour seal (Phoca vitulina)",
+          "first_author": "Wieskotten",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1242/jeb.053926",
+          "title": "Hydrodynamic discrimination of wakes caused by objects of different size or shape in a harbour seal (Phoca vitulina)",
+          "first_author": "Wieskotten",
+          "year": 2011
+        }
+      ],
+      "derivation": "Presupposition inversion. Discrimination of object wakes and directions in the Wieskotten studies suggests more than one hydrodynamic cue. Reverse the familiar association of signal strength with time since passage to isolate recency information.",
+      "recommended_solving_method": "An agent could reanalyze time-resolved wake fields to select age and strength contrasts. Trained animals and independent sensory controls are needed to establish discrimination."
+    },
+    {
+      "domain": "Biology - seed dispersal biomechanics",
+      "headline": "Can a wet night push a trapped dandelion fruit deeper into grass?",
+      "question": "After a dandelion fruit is caught between grass blades, can moisture-induced closure and reopening of its pappus leave the dry fruit below a gap that its initially open plume could not pass?",
+      "alternatives": [
+        "Can reversible plume closure produce a lasting one-way change in the position of a dandelion fruit that has already landed?",
+        "For which gap widths, if any, does a trapped fruit descend during humidification and stay beneath the gap after its plume reopens?"
+      ],
+      "motivation": "The plume changes width with humidity before dispersal and in flight. Once the fruit is resting on vegetation, the same movement changes which supports can carry its weight. Closure could allow passage through a gap and reopening below it could prevent a return.",
+      "presuppositions": [
+        "There are supporting gaps between the measured effective widths of each fruit's open and closed plume, with free space below.",
+        "The grass or a matched support can be held sufficiently still to separate fruit motion from movement of its surroundings."
+      ],
+      "answer_test": "Film individual dry fruits caught on fixed pairs of blades with openings narrower than both plume configurations, intermediate between them, or wider than both. Record pappus angle, actual projected width, support contact and fruit position through humidification and return to the starting humidity. Include dry controls and fruits whose closure is restrained, with a matching sham. Compare humid air without visible condensation to dew and measure blade deflection and wet adhesion. A crossing as the plume narrows, followed by reopening below the blades, supports one-way passage if concentrated in the intermediate gaps and reduced when closure is suppressed. Settling in both wet groups with no relation to gap width would favor added mass or changed adhesion. Measure re-entrainment in a subsequent matched gust separately.",
+      "significance": "This could identify a way humidity alters where a wind-dispersed fruit finally settles after its first interception. A laboratory displacement alone cannot give a field establishment rate.",
+      "nearest_prior": "Seale and colleagues studied environmentally responsive dispersal and the swelling-driven closure mechanism. Ray and colleagues measured seed trapping and retention across alpine plants. Here the predicted result is a persistent displacement during a moisture cycle after the pappus already supports a trapped fruit.",
+      "depth": {
+        "object_test": "The answer would be a fact about the effect of reversible pappus motion on the final position of an intercepted fruit.",
+        "deletion_test": "The fruit can pass a physical opening and remain beneath it whether or not its path is filmed.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.7554/eLife.81962",
+          "title": "Environmental morphing enables informed dispersal of the dandelion diaspore",
+          "first_author": "Seale",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1038/s41467-022-30245-3",
+          "title": "Dandelion pappus morphing is actuated by radially patterned material swelling",
+          "first_author": "Seale",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1002/ajb2.70151",
+          "title": "Wind\u2010driven seed dispersal differentially promotes seed trapping and retention across alpine plants",
+          "first_author": "Ray",
+          "year": 2026
+        }
+      ],
+      "derivation": "Symmetry and its breaking. Seale and colleagues showed that the plume can open after it closes. A supporting gap introduces a geometric asymmetry that could convert this reversible motion into a one-way change of resting height.",
+      "recommended_solving_method": "A geometric model can predict the gap widths to test. Controlled-humidity imaging of real fruits is needed to measure sliding, adhesion and permanent passage."
+    },
+    {
+      "domain": "Medicine - ocular surface physiology",
+      "headline": "Can one tear-film breakup leave a new weak spot for the next blink?",
+      "question": "At a previously stable patch of human corneal epithelium, does focal drying through a single tear-film breakup shorten the time to local breakup in the next freshly applied film after thickness, temperature and lipid coverage have been restored?",
+      "alternatives": [
+        "Can a transient, localized drying event make a newly applied tear film thin first at the same epithelial site?",
+        "Does a location chosen before its first induced breakup remain unusually susceptible across tear replacement and then recover over later blinks?"
+      ],
+      "motivation": "Repeated breakup at one location can reflect pre-existing susceptibility or material carried in the film. If a first localized event leaves the underlying surface temporarily less wettable, recurrence can also be a consequence of that event.",
+      "presuppositions": [
+        "A human ocular-surface preparation with controlled blinking can support a renewed, measurable film without permanent damage from the conditioning exposure.",
+        "The same epithelial locations can be registered across blinks independently of the motion of overlying lipid."
+      ],
+      "answer_test": "Map baseline time to local breakup over several blinks on a blinking human ocular-surface model. Among initially stable patches randomize focal drying just through an optical breakup threshold, drying just short of it, or a matched-flow humid sham. Replace bulk tears and check local starting thickness, lipid coverage and temperature. Record time to recurrent local thinning by interferometry and a second optical readout registered to tissue landmarks. Track residual mobile lipid independently and check epithelial integrity. A shorter latency confined to the assigned site through fresh-film replacement, then recovery over blinks, supports short-lived local conditioning. A moving feature that follows residual film or an effect explained by persistent cooling weakens that interpretation. A response increasing smoothly with prior exposure would not establish a special role for the moment of optical breakup.",
+      "significance": "A transient change induced by one drying episode would give a mechanism for clustered tear-film failure and a target timescale for understanding recurrence in dry eye. Transfer from a model to patient eyes remains to be tested.",
+      "nearest_prior": "Liu and colleagues measured spatial recurrence across breakup trials. Kim and colleagues measured localized evaporative cooling and discussed carryover between blinks. Seo and colleagues developed a human blinking ocular-surface model. The proposed contrast deliberately creates an event at an initially stable site and asks whether the effect remains through bulk tear replacement.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether localized drying leaves a reversible tissue-associated susceptibility to subsequent tear-film failure.",
+        "deletion_test": "Corneal surface wettability and tear-film thinning evolve through successive blinks even without an imaging threshold.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1097/01.opx.0000237546.88464.6d",
+          "title": "Temporal Progression and Spatial Repeatability of Tear Breakup",
+          "first_author": "Liu",
+          "year": 2006
+        },
+        {
+          "id": "doi:10.1167/iovs.65.10.15",
+          "title": "Localized Evaporative Cooling Explains Observed Ocular Surface-Temperature Patterns",
+          "first_author": "Kim",
+          "year": 2024
+        },
+        {
+          "id": "doi:10.1038/s41591-019-0531-2",
+          "title": "Multiscale reverse engineering of the human ocular surface",
+          "first_author": "Seo",
+          "year": 2019
+        }
+      ],
+      "derivation": "Presupposition inversion. Published recurrence maps start from naturally occurring breakup sites. Inducing breakup at an initially stable site and replacing the film tests whether the event creates susceptibility there.",
+      "recommended_solving_method": "Paired tests in a blinking ocular-surface model can separate local history from baseline susceptibility. A computational tear-film model can quantify residual differences in starting thickness."
+    },
+    {
+      "domain": "Medicine - cartilage mechanics and focal joint injury",
+      "headline": "Does pausing over a cartilage defect determine which rim is damaged on restart?",
+      "question": "After opposing cartilage rests under load over a focal articular defect, does a longer pause increase new collagen damage specifically at the rim toward which the protruding cartilage is first driven when sliding resumes?",
+      "alternatives": [
+        "Does reversing the first sliding stroke reverse the side of a defect on which a long loaded pause concentrates collagen damage?",
+        "Can the extra tissue deformation that develops during a loaded pause make new subsurface injury follow the exit side of the first stroke?"
+      ],
+      "motivation": "Opposing cartilage can protrude into a defect and press against its edge during sliding. A pause may change how far that tissue projects into the gap. The known rise in startup friction after resting offers a second explanation for damage that need not select one rim.",
+      "presuppositions": [
+        "Defects and loads can be chosen so that cartilage contacts the rim without striking exposed bone, and opposing surfaces can be aligned reproducibly.",
+        "Irreversible collagen injury generated by the stroke is resolvable separately from reversible strain and pre-existing cut-edge injury."
+      ],
+      "answer_test": "In donor-matched cartilage pairs vary loaded dwell time and randomize the direction of the first stroke across separate matched specimens. Keep geometry, contact load, sliding speed, excursion and lubricant fixed. Measure protrusion before motion, local strain during first passage and new collagen damage in the defect-bearing tissue at equal distances from both rims after unloading. Register baseline structural images and confirm damage with an independent collagen-damage readout on matched samples. Include compression-only and intact-surface controls and exclude bone contact. Test the dwell-dependent difference between exit- and entry-rim damage and ask whether its anatomical side mirrors on reversal. Increased startup force alone, damage present before motion, or equal increases at both rims would leave the directional mechanism unsupported.",
+      "significance": "The result would connect the local shape change during a pause to a specific site where a pre-existing cartilage defect could enlarge. It concerns the first restart under defined loads, not disease progression in a whole joint.",
+      "nearest_prior": "Wong and Sah imaged cartilage deformation and plowing during patellofemoral articulation with a focal defect. Schmidt and Sah measured the influence of pre-sliding duration on friction. The proposed outcome is a mirrored difference in new collagen damage between two rims after one stroke.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial relationship between prior loading and the earliest cartilage injury during renewed sliding.",
+        "deletion_test": "Tissue can protrude under compression and sustain localized collagen damage on sliding even if no force trace or scan is made.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/jor.21187",
+          "title": "Effect of a focal articular defect on cartilage deformation during patello\u2010femoral articulation",
+          "first_author": "Wong",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1016/j.joca.2006.06.005",
+          "title": "Effect of synovial fluid on boundary lubrication of articular cartilage",
+          "first_author": "Schmidt",
+          "year": 2007
+        }
+      ],
+      "derivation": "Unlinked measurements. Dwell time alters startup friction, and imaging shows tissue plowing against a defect rim. Reversing the stroke converts a proposed connection between dwell and local injury into a directional prediction.",
+      "recommended_solving_method": "Mechanical modeling can predict the affected rim and strain field. Registered imaging of donor-matched tissue is needed to distinguish new collagen injury from reversible deformation."
+    },
+    {
+      "domain": "Physics - experimental hydrodynamic pilot waves",
+      "headline": "Can a walking droplet leave its choice of orbit to a second drop?",
+      "question": "In a stationary circular well on a vertically vibrated bath, does the circulation direction of a removed walking droplet bias the first settled orbit of a different drop launched with zero tangential velocity at a uniformly randomized azimuth?",
+      "alternatives": [
+        "Is the sense of a new walker's orbit correlated or anticorrelated with its predecessor's after the well has been empty for a controlled fraction of the wave decay time?",
+        "Can the residual bath state select clockwise or counterclockwise motion after the moving drop and its horizontal momentum have been removed?"
+      ],
+      "motivation": "A walking drop leaves an evolving wave field along its path. The same drop can keep circulating when its confining force is removed, but its momentum then points along its old orbit. Replacing it with a fresh drop removes that initial momentum. Uniform sampling around a ring also makes the azimuthal average of the slope of a single-valued wave height vanish, while subsequent wave-drop interactions can still bias the choice of orbit.",
+      "presuppositions": [
+        "The isolated nonrotating well supports both senses of circulation under the same driving conditions and yields reproducible orbit-selection statistics for a fresh drop.",
+        "The preparation drop can be removed without a direction-dependent imposed impulse, and replacement can occur within the independently measured lifetime of the residual field."
+      ],
+      "answer_test": "Prepare clockwise and anticlockwise orbits of matched radii and impact phase, remove the first drop at a randomized azimuth and measure the surface field while the well is empty. Release a size-matched second drop at fixed radius, with uniformly sampled relative azimuth, matched bounce phase, and measured near-zero horizontal velocity. Track the probability of each first settled orbit as a function of delay, recording failures to orbit as a separate outcome. Reverse the preparation direction, use a rested-bath and sham-withdrawal control, and track subsurface mean streaming independently. A direction-dependent change that decays with the measured residual wave and is predicted by its measured slopes sampled over successive impacts would support transfer through the field. Test conditions with different wave decay but matched streaming where feasible. A persistent bias tracking mean flow would support fluid circulation instead. Unseparated wave and streaming lifetimes limit attribution.",
+      "significance": "This would establish whether the angular history of a dissipative wave-particle system can select the direction of a different particle after an empty interval, and place a timescale on any transfer.",
+      "nearest_prior": "S\u00e1enz and colleagues observed clockwise and anticlockwise walking-drop orbits in wells and coupling between simultaneously occupied wells. Labousse and colleagues prepared an orbit and observed the same drop after removal of the trapping force. The proposed statistic compares successive, physically distinct drops in a single well with balanced launch conditions.",
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence of a handed orbital history in a driven liquid after its original moving source is removed.",
+        "deletion_test": "Surface waves, subsurface flow and a newly bouncing droplet still interact in the interval after another droplet leaves the liquid.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-021-03682-1",
+          "title": "Emergent order in hydrodynamic spin lattices",
+          "first_author": "S\u00e1enz",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.94.042224",
+          "title": "Self-attraction into spinning eigenstates of a mobile wave source by its emission back-reaction",
+          "first_author": "Labousse",
+          "year": 2016
+        }
+      ],
+      "derivation": "Presupposition inversion. The previously demonstrated persistence of an orbit retains the original drop. A fresh drop with a balanced launch leaves the bath as the physical carrier of any directional history.",
+      "recommended_solving_method": "Measured wave fields can drive a numerical impact model to predict the orbit bias. Independent tracking of drop trajectories and subsurface fluid motion is needed to distinguish the carriers."
+    }
+  ]
+}
