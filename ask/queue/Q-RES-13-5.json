@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-13-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At the onset of melting in a spherical colloidal crystal, does the residual stre",
+  "statement": "At the onset of melting in a spherical colloidal crystal, does the residual stress of its grain-boundary scars bias which oppositely signed dislocation pairs unbind at a fixed angular distance from a scar, and how does that bias change with sphere size?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental soft matter and melting of spherical crystals",
+      "question": "At the onset of melting in a spherical colloidal crystal, does the residual stress of its grain-boundary scars bias which oppositely signed dislocation pairs unbind at a fixed angular distance from a scar, and how does that bias change with sphere size?",
+      "alternatives": [
+        "Far from the scars on a curved crystal, do bound dislocations escape recombination preferentially when the stress from the measured scar pattern favors separation along their slip direction?",
+        "As sphere radius grows relative to lattice spacing, does scar-directed unbinding remain measurable at a fixed fraction of the radius or contract to a neighborhood only a few lattice spacings wide?"
+      ],
+      "motivation": "Experiments found that free dislocations first appeared throughout a melting sphere and could later migrate to scars. Pooling all orientations could hide a bias favoring unbinding of some pairs and suppressing others. That bias could reveal the reach of residual elastic stress after other defects screen it.",
+      "presuppositions": [
+        "Near melting, bound pairs of dislocations with opposite Burgers vectors can be resolved before they escape. A pair of dislocations is distinct from the five- and seven-coordinated sites making up one dislocation.",
+        "The curvature and contemporaneous scar pattern predict the signed elastic work on a pair before it moves. Independent strain measurements or calibration can assess that prediction without using the pair's later trajectory.",
+        "Spheres at several radii in lattice units provide comparable coupling, defect densities, local orientation and detectable separation ranges. Sampling can resolve bulk pairs that recombine rapidly as well as those that escape."
+      ],
+      "answer_test": "From frames preceding each event, reconstruct scar and curvature stress in the local tangent plane, omitting the tested pair. At a fixed geodesic distance from the nearest scar in units of sphere radius, compare the probability of exceeding a prespecified pair separation before recombination for pairs whose predicted force favors opening versus closing. Match initial separation, slip mobility, orientation, local strain unrelated to scars and reduced distance from the melting transition. Score events before either dislocation reaches a scar. Check alternative separation thresholds, cross-sphere scar-map permutations and the size trend at both fixed angular and fixed lattice distance. An odds ratio tightly near one would bound bulk orientation selection even if later capture remains common.",
+      "significance": "The answer would establish whether curvature-induced defects select microscopic routes to melting well beyond their immediate neighborhood. The phase boundary and a map of the first appearances of free defects could look similar under either outcome.",
+      "nearest_prior": "Singh et al. observed dislocation-pair unbinding, mapped first appearances of free dislocations and documented subsequent migration toward scars. García-Aguilar et al. analyzed elastic screening on spheres. Amir et al. calculated stress-assisted unbinding on cylinders. The target here is the orientation-conditioned escape probability in the actual scar field of a melting sphere and its range as system size varies.",
+      "recommended_solving_method": "Track dislocation pairs in fast local imaging registered to whole-sphere scar maps and compare measured pair escape against independently reconstructed stress.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial range over which curvature-induced scars influence the microscopic melting pathways of a particle crystal.",
+        "deletion_test": "Pairs of defects in the particle lattice split or recombine in the material even in the absence of a microscope, model or published phase diagram.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2206470119",
+          "first_author": "Singh",
+          "year": 2022,
+          "title": "Observation of two-step melting on a sphere"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.101.063005",
+          "first_author": "García-Aguilar",
+          "year": 2020,
+          "title": "Dislocation screening in crystals with spherical topology"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.87.042314",
+          "first_author": "Amir",
+          "year": 2013,
+          "title": "Theory of interacting dislocations on cylinders"
+        }
+      ]
+    },
+    "area": "Physics - experimental soft matter and melting of spherical crystals"
+  },
+  "distinct_from_units": [
+    "Q-GEN-13"
+  ],
+  "statement_sha256": "0ca5cd29a272953af3891ea555718817cadd27e6ba78afcc38fe10802e3cd1c6"
+}

@@ -50,6 +50,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft? | Medicine - retinal biomechanics in pseudoxanthoma elasticum | waiting for research |  | 0/0 |  |
 | In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition? | Medicine - digital vascular regulation in primary Raynaud phenomenon | waiting for research |  | 0/0 |  |
 | When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy f… | Physics - experimental fluid dynamics and turbulent transport | waiting for research |  | 0/0 |  |
+| After an orb-weaving spider repeatedly catches prey along one axis, does its next web transmit vibrations from that axis to the hub more strongly even when the spider has released the threads? | Biology - animal behavior and the mechanics of sensory webs | waiting for research |  | 0/0 |  |
+| Does a temporary tilt make hybrid poplar more likely to form contractile tension wood on a formerly lateral face when the stem is later bent in a perpendicular plane under directionally averaged gravity? | Biology - plant biomechanics and secondary growth | waiting for research |  | 0/0 |  |
+| After a plaque-attached calcium oxalate stone comes away from a human renal papilla, do new attached stones occur more frequently per unit of residual plaque at the rim of the resulting pit than on remote plaque on the … | Medicine - calcium oxalate nephrolithiasis | waiting for research |  | 0/0 |  |
+| After focal hypoattenuated leaflet thickening completely resolves on imaging of a transcatheter aortic valve, is new calcification more likely just inside its former lateral boundary than just outside it at the same dis… | Medicine - degeneration of transcatheter aortic bioprostheses | waiting for research |  | 0/0 |  |
+| At the onset of melting in a spherical colloidal crystal, does the residual stress of its grain-boundary scars bias which oppositely signed dislocation pairs unbind at a fixed angular distance from a scar, and how does … | Physics - experimental soft matter and melting of spherical crystals | waiting for research |  | 0/0 |  |
 | Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d count… | Computer science - randomized graph algorithms | waiting for research |  | 0/0 |  |
 | At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive … | Physics - critical phenomena and lattice spin systems | waiting for research |  | 0/0 |  |
 | In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L? | Mathematics - random tilings and optimal transport | waiting for research |  | 0/0 |  |
@@ -158,7 +163,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (116 open)
+**Ask** (122 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -170,7 +175,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 108 more | |
+| | | and 114 more | |
 
 **Answer** (36 open)
 
@@ -230,16 +235,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 33 | 18 | 18 |
-| ask-legibility | 7 | 0 | 0 |
-| ask-research | 90 | 0 | 0 |
+| ask-generate | 34 | 19 | 19 |
+| ask-legibility | 8 | 0 | 0 |
+| ask-research | 95 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 37 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 38 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -248,7 +253,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 10 | 15 | 1 |
+| gpt-6.2-astra | 11 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

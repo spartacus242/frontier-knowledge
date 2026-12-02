@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-13-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After focal hypoattenuated leaflet thickening completely resolves on imaging of ",
+  "statement": "After focal hypoattenuated leaflet thickening completely resolves on imaging of a transcatheter aortic valve, is new calcification more likely just inside its former lateral boundary than just outside it at the same distance from the leaflet base?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - degeneration of transcatheter aortic bioprostheses",
+      "question": "After focal hypoattenuated leaflet thickening completely resolves on imaging of a transcatheter aortic valve, is new calcification more likely just inside its former lateral boundary than just outside it at the same distance from the leaflet base?",
+      "alternatives": [
+        "Does an apparently recovered valve leaflet retain a spatially bounded susceptibility to mineralization corresponding to an earlier patch of suspected thrombus?",
+        "Among initially calcium-free sectors with normal motion on the same valve leaflet, does the former border of a resolved thickening predict the later location of calcium deposits?"
+      ],
+      "motivation": "Subclinical leaflet thickening can resolve, and explanted bioprosthetic valves can show thrombosis and mineralization together. A lasting local effect predicts that future calcium should respect the position of a past lesion even after its thickness and motion have returned to normal.",
+      "presuppositions": [
+        "An early localized patch has a lateral boundary that can be registered in leaflet material coordinates across gated scans. Paired regions can be larger than registration uncertainty while remaining similar in distance from the hinge and commissures.",
+        "A subsequent scan documents normal thickness and motion with no detectable calcium in either region. Contrast, blooming from the valve frame, phase and motion do not systematically mimic incident calcium.",
+        "Sufficient multiyear observations are available, including intervals of recurrent thickening and competing valve replacement or loss to follow-up. Subresolution calcium or residual thrombus may persist despite apparent recovery."
+      ],
+      "answer_test": "Within the same leaflet pair equal-area regions on opposite sides of the old lateral border and at comparable basal distance. After documented clearance, compare the appearance of confirmed new calcium between paired regions, including sham boundaries in never-thickened regions. Measure registration error and local bending geometry. Analyze calcification before and after recurrent thickening separately. Persistent excess confined to the former patch would support a local footprint. A precise null or reversed pattern argues against it at the resolution tested. Occult mineral, disturbed flow and leaflet bending could explain an association without the prior lesion causing calcification.",
+      "significance": "A previous transient lesion could help locate later structural deterioration even in a valve that appears to have recovered. This would distinguish a spatially localized history from a general propensity of the whole valve to develop both findings.",
+      "nearest_prior": "The PARTNER 3 CT substudy followed appearance and resolution of leaflet thickening. Cartlidge et al. related bioprosthetic mineralization to deterioration and documented clot and calcium together in explanted tissue. Neither observation identifies mineral newly appearing across a mapped border after radiographic recovery.",
+      "recommended_solving_method": "Use archival multiyear gated valve imaging, with follow-up calcium adjudication blinded to the historical edge and explicit registration uncertainty.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial development of mineral deposits on a valve leaflet in a living patient after localized thickening subsides.",
+        "deletion_test": "Leaflet tissue can sustain local damage and accumulate mineral in the same place later regardless of whether the patient has serial scans.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.jacc.2020.04.043",
+          "first_author": "Makkar",
+          "year": 2020,
+          "title": "Subclinical Leaflet Thrombosis in Transcatheter and Surgical Bioprosthetic Valves"
+        },
+        {
+          "id": "doi:10.1016/j.jacc.2018.12.056",
+          "first_author": "Cartlidge",
+          "year": 2019,
+          "title": "Detection and Prediction of Bioprosthetic Aortic Valve Degeneration"
+        }
+      ]
+    },
+    "area": "Medicine - degeneration of transcatheter aortic bioprostheses"
+  },
+  "distinct_from_units": [
+    "Q-GEN-13"
+  ],
+  "statement_sha256": "027fd5a6652a426d7a0be6461c451cae9a0eafbaf9642d5a19b7687d541b1669"
+}

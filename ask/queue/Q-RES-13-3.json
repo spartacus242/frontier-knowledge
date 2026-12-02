@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-13-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a plaque-attached calcium oxalate stone comes away from a human renal papi",
+  "statement": "After a plaque-attached calcium oxalate stone comes away from a human renal papilla, do new attached stones occur more frequently per unit of residual plaque at the rim of the resulting pit than on remote plaque on the same papilla?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - calcium oxalate nephrolithiasis",
+      "question": "After a plaque-attached calcium oxalate stone comes away from a human renal papilla, do new attached stones occur more frequently per unit of residual plaque at the rim of the resulting pit than on remote plaque on the same papilla?",
+      "alternatives": [
+        "Is the surviving edge of a documented stone-avulsion pit a preferred site for the next calcium oxalate stone to attach?",
+        "In comparable, initially stone-free patches of Randall plaque on one papilla, does adjacency to a previous attachment pit predict where a new stone base will be found?"
+      ],
+      "motivation": "Stones can pull away a piece of a renal papilla together with their mineral anchor, leaving a pit. Removing the original anchor might deplete a local growth site or expose residual mineral around its edge. These possibilities predict different locations of subsequent attachments even with the same urine chemistry.",
+      "presuppositions": [
+        "Patients with clinically indicated serial endoscopy can have the same papilla and its landmarks registered with an error smaller than the prespecified rim width. The relevant population is recurrent idiopathic calcium oxalate stone formers with adequate serial observations.",
+        "Prior plaque attachment and pit formation are documented, and all visible residual plaque used in the comparison is free of stones and fragments at baseline. Ductal plugs and nearby free stones can be distinguished from attached stones.",
+        "Visible plaque area, location relative to the tip, local flow geometry and subsequent intervention can be recorded. Urine-exposed plaque and plaque seen through an intact surface can differ even at the same apparent area."
+      ],
+      "answer_test": "After documented intact removal, map remaining plaque adjacent to the pit and comparable remote plaque on the same papilla before outcome ascertainment. At later clinically indicated examinations, localize the base of each new attached calcium oxalate stone before manipulation. Compare newly documented attachments per eligible baseline plaque area over the same follow-up. Track registration error, residual fragments, differential detachment before imaging, and pits that heal or cannot be remapped. A rim excess persisting across plausible registration errors supports localized susceptibility. Equivalent or lower attachment density bounds the prediction. Reappearance of plaque in the crater is a separate endpoint.",
+      "significance": "The comparison asks whether loss of one stone leaves an adjacent site preferentially occupied by the next. A spatial association would constrain explanations for local recurrence while leaving tissue exposure, flow and prior surface injury as possible causes.",
+      "nearest_prior": "Miller et al. established that attached stones commonly grow on plaque in idiopathic calcium oxalate stone formers. Borofsky et al. documented stone removal creating pits, examined pit persistence and raised the possibility of plaque reformation. The proposed endpoint is a later stone base on already visible residual rim plaque.",
+      "recommended_solving_method": "Register papillary maps from serial clinically indicated procedures, with blinded adjudication of new attachment bases and within-papilla comparisons.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial propensity of injured human papillary tissue and its remaining mineral deposits to host a subsequent stone.",
+        "deletion_test": "Stone attachment and local tissue disruption occur in a kidney irrespective of imaging, labels or follow-up records.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1089/end.2018.0589",
+          "first_author": "Borofsky",
+          "year": 2019,
+          "title": "Association Between Randall's Plaque Stone Anchors and Renal Papillary Pits"
+        },
+        {
+          "id": "doi:10.1111/j.1464-410X.2008.08193.x",
+          "first_author": "Miller",
+          "year": 2009,
+          "title": "A formal test of the hypothesis that idiopathic calcium oxalate stones grow on Randall’s plaque"
+        }
+      ]
+    },
+    "area": "Medicine - calcium oxalate nephrolithiasis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-13"
+  ],
+  "statement_sha256": "370e874e0aa57b60f5ca32864b990e18247d2729809efe9af79f64fbb1b371e8"
+}

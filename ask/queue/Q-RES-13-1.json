@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-13-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After an orb-weaving spider repeatedly catches prey along one axis, does its nex",
+  "statement": "After an orb-weaving spider repeatedly catches prey along one axis, does its next web transmit vibrations from that axis to the hub more strongly even when the spider has released the threads?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - animal behavior and the mechanics of sensory webs",
+      "question": "After an orb-weaving spider repeatedly catches prey along one axis, does its next web transmit vibrations from that axis to the hub more strongly even when the spider has released the threads?",
+      "alternatives": [
+        "Does the learned location of prey predict the direction of strongest vibration transmission in a newly built, unoccupied Cyclosa octotuberculata web?",
+        "If training shifts from the vertical to the horizontal sectors across groups of spiders, does the directional gain of their fresh webs shift with it after active leg tension ceases?"
+      ],
+      "motivation": "Spiders can change the area of the web that intercepts prey, and Cyclosa can learn to pull harder on particular radii. An external sensory structure might also retain experience in the way it carries a vibration from a particular capture site to the hub.",
+      "presuppositions": [
+        "A spider can rebuild using fresh silk while retaining external orientation cues. Earlier silk, prey remains and damaged capture threads do not contribute to the new test web.",
+        "Hub vibration can be compared for equal local input at the same distance, over a prespecified band of prey-like signals. Removing the animal and applying a common passive hub load preserve sufficient web integrity.",
+        "Feeding amount, hunger, gravity relative to the frame, light, humidity, attachment points and time since building can be matched. Independent spiders, rather than multiple threads of the same web, define replication."
+      ],
+      "answer_test": "Randomly assign spiders to prey on opposing vertical sectors, opposing horizontal sectors or all sectors. At the next fresh web verify acquisition with an occupied-web measure of directional pulling, then let the spider release it without damaging the silk. Measure the ratio of hub vibration to input vibration in both axes at matched distances after mechanical relaxation, with a common passive hub load. Compare the training-axis by test-axis interaction, allowing for the normal vertical asymmetry. Record capture area and mesh geometry to separate signal gain from the chance that prey hits the web. A persistent gain shift would support passive tuning. A narrow equivalence interval with an occupied-web response would bound its size. Its carrier could be geometry, silk material, or residual tension.",
+      "significance": "A directional gain change would show that the lasting sensory consequences of foraging experience extend into a rebuilt external organ. It could let a sitting predator benefit from previous captures even between active adjustments.",
+      "nearest_prior": "Nakata measured how far radial threads relaxed when a trained spider was removed. Heiling and Herberstein measured changes in the size of sectors following capture experience. Watanabe linked web type and tension to prey capture in another orb weaver. Measuring directional signal transmission in a relaxed rebuilt web separates these observations from persistence of directional sensitivity.",
+      "recommended_solving_method": "Compare vibration transfer functions of fresh webs from randomized feeding histories and measure active thread pulling as a positive control.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a predator's spatial experience changes the lasting signal-transmission properties of the sensory structure it builds.",
+        "deletion_test": "Silk still carries a disturbance from prey to the hub after the spider releases it regardless of whether anyone records those vibrations.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1098/rsbl.2013.0052",
+          "first_author": "Nakata",
+          "year": 2013,
+          "title": "Spatial learning affects thread tension control in orb-web spiders"
+        },
+        {
+          "id": "doi:10.1007/s100710050037",
+          "first_author": "Heiling",
+          "year": 1999,
+          "title": "The role of experience in web-building spiders (Araneidae)"
+        },
+        {
+          "id": "doi:10.1098/rspb.2000.1038",
+          "first_author": "Watanabe",
+          "year": 2000,
+          "title": "Web tuning of an orb-web spider, Octonoba sybotides, regulates prey-catching behaviour"
+        }
+      ]
+    },
+    "area": "Biology - animal behavior and the mechanics of sensory webs"
+  },
+  "distinct_from_units": [
+    "Q-GEN-13"
+  ],
+  "statement_sha256": "4f4af35b1f2a0fa7676cc5b61d0a8ff0f44cc1faf2f24cb9143a058b144cd824"
+}

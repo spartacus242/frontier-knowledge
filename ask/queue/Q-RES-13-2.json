@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-13-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does a temporary tilt make hybrid poplar more likely to form contractile tension",
+  "statement": "Does a temporary tilt make hybrid poplar more likely to form contractile tension wood on a formerly lateral face when the stem is later bent in a perpendicular plane under directionally averaged gravity?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant biomechanics and secondary growth",
+      "question": "Does a temporary tilt make hybrid poplar more likely to form contractile tension wood on a formerly lateral face when the stem is later bent in a perpendicular plane under directionally averaged gravity?",
+      "alternatives": [
+        "After a straight poplar experiences a one-sided gravity cue, can a later perpendicular bend direct contractile wood to its convex side more strongly than the same bend in a tilt-naive stem?",
+        "Does previous inclination change the cambium's ability to recruit a new sector for postural correction when the next bend is outside the inclination plane?"
+      ],
+      "motivation": "Poplars can produce tension wood during active straightening after a directional gravity cue ends, but prior experiments have also found little evidence for contractile wood when directional gravity is averaged away from the start. An initial tilt might confer a temporary capacity to respond to curvature in another plane.",
+      "presuppositions": [
+        "A supported stem can receive a gravity cue while remaining straight enough to separate inclination from initial curvature. Clonal stems of the same developmental stage can be compared.",
+        "Subsequent matched bends can be imposed on either side of an axis perpendicular to the old inclination plane. Clinorotation averages gravity direction over the relevant sensing time and light supplies no competing direction.",
+        "Newly specified wood can be distinguished from cells already committed during the tilt. Contractile tension wood can be identified from its anatomy and a direct measure of maturation strain, separately from an ordinary response to bending."
+      ],
+      "answer_test": "Cross prior tilt or sham with equal left or right bends in the new plane or with no bend. Keep brace contact and rotation history comparable, mark the original upper side and track sectors of newly formed xylem. Verify that the initial tilt is biologically effective with suitable same-plane controls. Test whether the mechanically confirmed contractile sector switches with bend direction and whether this response is larger after tilt. Similar active responses in both histories support curvature sensing without prior inclination. A sector remaining on the old axis suggests simple carryover. Match measured local strain as well as imposed geometry so changes in stiffness alone cannot explain the interaction.",
+      "significance": "The result would distinguish two roles of gravisensing in tree posture. Previous inclination could provide a lasting direction for new wood or temporarily change the capacity of other sectors to respond to later deformation.",
+      "nearest_prior": "Caulus et al. followed active straightening and tension wood in the original bending plane. Zhang et al. separated gravistimulation and mechanical strain in poplar. Roignant et al. characterized flexure wood, including features that can resemble tension wood. The proposed observation is the interaction of prior inclination and a newly imposed, perpendicular bend.",
+      "recommended_solving_method": "Use crossed tilt and bend histories, then map contractile maturation strain and dated wood anatomy around the stem.",
+      "depth": {
+        "object_test": "The answer would be a fact about how prior gravisensing changes the spatial control of mechanically active wood growth in a living tree.",
+        "deletion_test": "A tree stem can retain a past orientation signal and form wood that exerts force in another plane independently of any apparatus used to study it.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/nph.71238",
+          "first_author": "Caulus",
+          "year": 2026,
+          "title": "Proprioception drives tension wood formation for autotropic straightening and postural control in trees"
+        },
+        {
+          "id": "doi:10.1111/jipb.70325",
+          "first_author": "Zhang",
+          "year": 2026,
+          "title": "Gravity‐induced PIN3b polarization redirects auxin fluxes and transcriptional reprogramming to drive tension wood formation in Populus"
+        },
+        {
+          "id": "doi:10.1093/aob/mcx211",
+          "first_author": "Roignant",
+          "year": 2018,
+          "title": "Feeling stretched or compressed? The multiple mechanosensitive responses of wood formation to bending"
+        }
+      ]
+    },
+    "area": "Biology - plant biomechanics and secondary growth"
+  },
+  "distinct_from_units": [
+    "Q-GEN-13"
+  ],
+  "statement_sha256": "25e502c1964cb9ad9f727f351aef539d48f6b199d3f70f02d6d1c336544e17f3"
+}
