@@ -23,6 +23,8 @@ change here:
 - ledger/legibility.json: the plain explanation of each admitted ledger question, for an expert in its field
   (legibility()). The open questions page shows it beside the question as posed. `--legibility` checks the file and
   lists admitted questions that do not have one yet
+- problems/legibility.json: the same for the open problems, well-known and open in the literature
+  (problem_legibility()). `--problem-legibility` checks it and lists open problems without one
 """
 import datetime
 import importlib.util
@@ -133,6 +135,28 @@ def endorsements(strict=False):
 LEGIBILITY_MIN, LEGIBILITY_MAX = 300, 8000
 
 
+def plain_entry(where, e):
+    """One plain explanation, checked: {"reader", "text", "written_by", "date"} in, {"reader", "text", "by", "date"}
+    out. Raises ValueError on an entry that breaks a rule."""
+    if not isinstance(e, dict):
+        raise ValueError(where + ": not an object")
+    reader, text = e.get("reader"), e.get("text")
+    if not isinstance(reader, str) or not 3 <= len(reader.strip()) <= 120 or re.search(r"[<>]", reader) \
+            or reader.strip().lower() in ("a layperson", "layperson", "an expert", "expert", "tbd", "todo"):
+        raise ValueError(where + ": reader must name the expert the explanation is pitched at, e.g. a number "
+                         "theorist, in 3 to 120 characters")
+    if not isinstance(text, str) or text.strip().startswith("<") \
+            or not LEGIBILITY_MIN <= len(text.strip()) <= LEGIBILITY_MAX:
+        raise ValueError(where + ": text must be the explanation itself, %d to %d characters"
+                         % (LEGIBILITY_MIN, LEGIBILITY_MAX))
+    if not str(e.get("written_by", "")).strip():
+        raise ValueError(where + ": written_by must say who wrote it (a person's handle, or which agent)")
+    if not (isinstance(e.get("date"), str) and re.match(r"^\d{4}-\d{2}-\d{2}$", e["date"])):
+        raise ValueError(where + ": date must be YYYY-MM-DD, the day it was written")
+    return {"reader": " ".join(reader.split()), "text": text.strip(), "by": " ".join(str(e["written_by"]).split()),
+            "date": e["date"]}
+
+
 def legibility(strict=False):
     """ledger/legibility.json: the plain explanation of each admitted ledger question, pitched at an expert in its
     field (verify/UNITS.md, "Legibility"). The ledger itself is append-only, so the explanation lives beside it,
@@ -152,29 +176,43 @@ def legibility(strict=False):
         where = "ledger/legibility.json, %s" % q
         if q not in status:
             raise ValueError(where + ": not a ledger question")
-        if not isinstance(e, dict):
-            raise ValueError(where + ": not an object")
-        reader, text = e.get("reader"), e.get("text")
-        if not isinstance(reader, str) or not 3 <= len(reader.strip()) <= 120 or re.search(r"[<>]", reader) \
-                or reader.strip().lower() in ("a layperson", "layperson", "an expert", "expert", "tbd", "todo"):
-            raise ValueError(where + ": reader must name the expert the explanation is pitched at, e.g. a number "
-                             "theorist, in 3 to 120 characters")
-        if not isinstance(text, str) or text.strip().startswith("<") \
-                or not LEGIBILITY_MIN <= len(text.strip()) <= LEGIBILITY_MAX:
-            raise ValueError(where + ": text must be the explanation itself, %d to %d characters"
-                             % (LEGIBILITY_MIN, LEGIBILITY_MAX))
-        if not str(e.get("written_by", "")).strip():
-            raise ValueError(where + ": written_by must say who wrote it (a person's handle, or which agent)")
-        if not (isinstance(e.get("date"), str) and re.match(r"^\d{4}-\d{2}-\d{2}$", e["date"])):
-            raise ValueError(where + ": date must be YYYY-MM-DD, the day it was written")
+        rec = plain_entry(where, e)
         if status[q] not in ENDORSABLE:
             if strict:
                 raise ValueError("%s: %s is now %s in the ledger" % (where, q, status[q]))
             print("site_data.py: %s: %s is now %s in the ledger, so its explanation is not shown" % (where, q, status[q]),
                   file=sys.stderr)
             continue
-        out[q] = {"reader": " ".join(reader.split()), "text": text.strip(), "by": " ".join(str(e["written_by"]).split()),
-                  "date": e["date"]}
+        out[q] = rec
+    return out
+
+
+def problem_legibility(strict=False):
+    """problems/legibility.json: the plain explanation of each open problem on the open questions page, the
+    well-known ones in problems/open.json and the ones open in the literature in ledger/routed-open-problems.md
+    (both read by verify/problems.py). Same shape and rules as ledger/legibility.json, keyed by problem id
+    ("OP-MATH-RH", "OP-UQ-20261015-02"). A problem no longer open is left out with a warning; strict=True (the
+    --problem-legibility check) refuses it instead."""
+    import problems as P
+    path = os.path.join(U.ROOT, "problems", "legibility.json")
+    if not os.path.exists(path):
+        return {}
+    data = json.load(open(path, encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("problems/legibility.json must be an object keyed by problem id")
+    probs = P.load(U.ROOT)
+    out = {}
+    for q, e in data.items():
+        where = "problems/legibility.json, %s" % q
+        if q not in probs:
+            raise ValueError(where + ": not a problem id (run python3 verify/problems.py)")
+        rec = plain_entry(where, e)
+        if probs[q].get("status", "open") != "open":
+            if strict:
+                raise ValueError("%s: %s is no longer open" % (where, q))
+            print("site_data.py: %s: %s is no longer open, so its explanation is not shown" % (where, q), file=sys.stderr)
+            continue
+        out[q] = rec
     return out
 
 
@@ -403,6 +441,18 @@ def main():
         for q in missing:
             print("no plain explanation yet: %s" % q)
         print("%d of %d admitted questions have a plain explanation" % (len(admitted) - len(missing), len(admitted)))
+        sys.exit(1 if missing else 0)
+    if "--problem-legibility" in sys.argv:     # check problems/legibility.json and list open problems without one
+        import problems as P
+        try:
+            plain = problem_legibility(strict=True)
+        except ValueError as err:
+            sys.exit("REFUSED: %s" % err)
+        opened = [k for k, p in P.load(U.ROOT).items() if p.get("status", "open") == "open"]
+        missing = [q for q in opened if q not in plain]
+        for q in missing:
+            print("no plain explanation yet: %s" % q)
+        print("%d of %d open problems have a plain explanation" % (len(opened) - len(missing), len(opened)))
         sys.exit(1 if missing else 0)
     led = ledger_rows()
     ledger_field = {r["id"]: r["field"] for r in led}

@@ -10,6 +10,9 @@ import json, os, sys, shutil, subprocess, tempfile
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(tempfile.mkdtemp(), "repo")
 shutil.copytree(SRC, R, ignore=shutil.ignore_patterns(".git", "submissions", "research", "ledger", "docs"))
+# The live problems/legibility.json names problems routed from the ledger, which the copy drops, so it goes too; the
+# plain-explanation check below writes its own.
+if os.path.exists(f"{R}/problems/legibility.json"): os.remove(f"{R}/problems/legibility.json")
 # The walk below starts from Q-GEN-1 with no records. Real records for Q-GEN-1 have since opened its follow-up units
 # in the live queue, and those would hold the walk's candidate slots, so the copy drops them (submissions are dropped too).
 import re
@@ -251,6 +254,26 @@ print("ok   plain explanation: an admitted question's explanation reaches the op
       "as posed, one that breaks a rule is refused, and a missing one is listed" if good
       else f"FAIL plain explanation {refused} {ok_out} {row} {r.stdout}")
 if not good: FAILS.append(("plain-explanation", "", ""))
+# The same for an open problem: problems/legibility.json, keyed by problem id, shown on its row the same way.
+PLF = f"{R}/problems/legibility.json"
+def pplain(q="OP-MATH-RH", **ch):
+    rec = {"reader": "an analytic number theorist", "text": PLAIN, "written_by": "selftest", "date": "2026-12-02"}
+    rec.update(ch)
+    json.dump({q: {k: v for k, v in rec.items() if v is not None}}, open(PLF, "w"))
+    r = subprocess.run([sys.executable, "-I", f"{R}/verify/site_data.py", "--problem-legibility"], capture_output=True, text=True)
+    return r.stdout + r.stderr, r.returncode
+prefused = [pplain(text="Too short."), pplain(reader="an expert"), pplain(date="2026-12"), pplain(q="OP-NOT-A-PROBLEM")]
+pok_out, pok_code = pplain()
+qd = subprocess.run([sys.executable, "-I", f"{R}/verify/questions_data.py"], capture_output=True, text=True).stdout
+prow = [r for r in json.loads(qd.split("window.QUESTIONS_DATA = ", 1)[1].rstrip().rstrip(";"))["questions"]
+        if r["id"] == "OP-MATH-RH"]
+os.remove(PLF)
+good = (all(x[0].startswith("REFUSED") for x in prefused) and pok_code == 1 and "1 of " in pok_out
+        and "no plain explanation yet: OP-MATH-RH" not in pok_out and "no plain explanation yet: OP-CS-PNP" in pok_out
+        and prow and prow[0]["plain"]["reader"] == "an analytic number theorist" and prow[0]["kind"] == "landmark")
+print("ok   plain explanation of an open problem: shown on its row, one that breaks a rule is refused, and problems "
+      "without one are listed" if good else f"FAIL problem plain explanation {prefused} {pok_out} {prow}")
+if not good: FAILS.append(("problem-plain-explanation", "", ""))
 # Typical cost: a median over contributors, each counted once. carol alone filed the three ask-verify records above,
 # so the seed figure still stands; made-up rows then check the median, the per-model figure and the wording.
 sys.path.insert(0, f"{R}/verify"); import costs as C

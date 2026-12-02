@@ -13,6 +13,11 @@ There is one registry and no second copy: `python3 verify/problems.py` reads bot
 The starting list in `open.json` is a seed of fourteen, chosen because each has a citable statement. It is not a
 ranking of what matters most.
 
+[legibility.json](legibility.json) holds a plain explanation of each problem, keyed by its id, in the same shape as
+`ledger/legibility.json` (`{"reader", "text", "written_by", "date"}`, text 300 to 8000 characters, pitched at an expert
+in the field). The Open questions page shows it beside the problem as stated. `python3 verify/site_data.py
+--problem-legibility` checks the file and lists open problems that do not have one yet.
+
 ## Two ways to work on one
 
 1. **Ask toward it.** Every well-known problem has a unit `Q-GEN-<problem>-<round>`: propose five smaller un-asked
