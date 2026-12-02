@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-15-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a land hermit crab's shell returns to its original balance, does the first ",
+  "statement": "When a land hermit crab's shell returns to its original balance, does the first step carry a compensatory bias set by which side of the shell was previously weighted?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - animal locomotion and balance",
+      "question": "When a land hermit crab's shell returns to its original balance, does the first step carry a compensatory bias set by which side of the shell was previously weighted?",
+      "alternatives": [
+        "In Coenobita rugosus, do opposite lateral load histories leave opposite first-step adjustments in the same balanced shell?",
+        "After walking with an off-center load, does a crab briefly place its feet as though the shell still pulled to its former side?"
+      ],
+      "motivation": "Land hermit crabs can regain balance while carrying a newly extended shell. Their bodies and shells are already asymmetric. A within-animal reversal of the load would reveal whether a learned or retained component of balance outlasts the load itself.",
+      "presuppositions": [
+        "A ballast can move laterally or return to center without changing the shell exterior or total mass. Side offsets can be matched in mechanical effect around each animal's neutral position.",
+        "Walking under the offset produces a measurable compensation. Starting pose, shell yaw, substrate and leading leg can be recorded at the neutral test.",
+        "Comparable bouts of unloaded walking, loaded standing and sham ballast movement can control for handling, immediate lean and some effects of fatigue."
+      ],
+      "answer_test": "Counterbalance left and right loading in the same animals with recovery between bouts. Restore neutral balance during supported rest and measure the first lateral foot placement relative to the body and to that animal's neutral baseline. Follow later steps through washout. Look for reversal with prior torque and the sign expected from the animal's measured compensation while loaded. Estimate uncertainty across animals. A stable zero difference after verified compensation bounds its persistence to the first unloaded step. Even a reversible aftereffect alone cannot localize neural storage or exclude an asymmetric muscle state.",
+      "significance": "This would establish whether a crab's coordination can carry information about the former balance of its replaceable shell into a step made under different mechanics.",
+      "nearest_prior": "Sonoda and colleagues changed shell extent and observed locomotion while the extension remained. Herreid and Full described asymmetry in the walking pattern of another land hermit crab. The proposed comparison restores identical balance before observing the first step.",
+      "recommended_solving_method": "Track body pose, shell orientation and first foot contact during a within-animal, counterbalanced load-and-release comparison.",
+      "depth": {
+        "object_test": "The answer would be a fact about the balance adjustment a living crab retains after a load on its shell is recentered.",
+        "deletion_test": "An animal still has a first step and a load history regardless of whether anyone records its gait.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1098/rsbl.2012.0085",
+          "first_author": "Sonoda",
+          "year": 2012,
+          "title": "Hermit crabs perceive the extent of their virtual bodies"
+        },
+        {
+          "id": "doi:10.1242/jeb.120.1.283",
+          "first_author": "Herreid",
+          "year": 1986,
+          "title": "Locomotion of Hermit Crabs (Coenobita Compressus) on Beach and Treadmill"
+        }
+      ]
+    },
+    "area": "Biology - animal locomotion and balance"
+  },
+  "distinct_from_units": [
+    "Q-GEN-15"
+  ],
+  "statement_sha256": "871ba30070c26043630955cae72ab6e6127ac1a9e268fc18606778733c8bc364"
+}

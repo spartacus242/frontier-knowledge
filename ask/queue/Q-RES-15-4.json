@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-15-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During unobstructed shallow breaths in unassisted REM sleep in people with unila",
+  "statement": "During unobstructed shallow breaths in unassisted REM sleep in people with unilateral diaphragm paralysis, does the lung on the paralyzed side end inspiration with less air than it held at the start, and how much does this subtract from inhaled volume?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - sleep physiology and unilateral diaphragm paralysis",
+      "question": "During unobstructed shallow breaths in unassisted REM sleep in people with unilateral diaphragm paralysis, does the lung on the paralyzed side end inspiration with less air than it held at the start, and how much does this subtract from inhaled volume?",
+      "alternatives": [
+        "How much of the volume shortfall in a REM hypopnea in unilateral diaphragm paralysis is attributable to a negative end-inspiratory volume change on the affected side?",
+        "When the intact lung fills during an unassisted REM hypopnea, does loss of volume in the opposite lung persist through the end of the same inspiration?"
+      ],
+      "motivation": "People with weakness or paralysis of one hemidiaphragm can have shallow breathing and hypoxemia in REM sleep. Dynamic imaging in one ventilated patient with spontaneous effort showed a biphasic pattern consistent with intrabreath redistribution. For net inspired volume, the important distinction is whether any loss persists at the end of inspiration.",
+      "presuppositions": [
+        "A cohort with isolated unilateral paralysis can provide scorable spontaneous REM events and comparable regular breaths in the same posture. Coexisting upper-airway obstruction and arousals can be identified.",
+        "Side-resolved volume estimates have adequate spatial coverage and timing, and can account for motion of the diaphragm and mediastinum. Their sum can be checked against the integrated airway flow.",
+        "An affected-minus-baseline change and the signed change on the affected side during an event answer different questions. Both can be estimated with breath-to-breath uncertainty."
+      ],
+      "answer_test": "Synchronize side-resolved, motion-corrected measurements of lung gas volume with airway flow, respiratory effort and sleep staging. Within each person and posture, compare hypopneas with nearby regular breaths. For both sides calculate end minus start of inspiration and their sum. A negative affected-side change subtracts its absolute volume from intact-side gain on that breath. Partition the shortfall versus matched regular breaths into the two changes from baseline, reporting uncertainty and agreement with airway flow. Early contralateral volume loss followed by full recovery makes no direct negative end-volume contribution. Regional volume changes alone do not demonstrate the path of gas movement.",
+      "significance": "The result would identify which lung supplies or loses volume during REM hypopneas and quantify a mechanical contribution that oximetry, effort and total airflow alone cannot separate.",
+      "nearest_prior": "Baltzan and colleagues described positional REM hypoxemia. Steier and colleagues measured disordered breathing and respiratory drive. Miyoshi and colleagues observed regional changes during assisted ventilation. The proposed endpoint quantifies the signed end-inspiratory contribution during unassisted REM events.",
+      "recommended_solving_method": "Combine polysomnography with calibrated bilateral volume imaging and analyze matched breath pairs within each sleeping position.",
+      "depth": {
+        "object_test": "The answer would be a fact about how unilateral diaphragm paralysis changes the distribution and total volume of air in the lungs during sleep.",
+        "deletion_test": "The two lungs still change volume during a breath independently of the availability of imaging or sleep-stage records.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.5664/jcsm.1662",
+          "first_author": "Baltzan",
+          "year": 2012,
+          "title": "Unilateral Hemidiaphragm Weakness Is Associated with Positional Hypoxemia in REM Sleep"
+        },
+        {
+          "id": "doi:10.1183/09031936.00018808",
+          "first_author": "Steier",
+          "year": 2008,
+          "title": "Sleep-disordered breathing in unilateral diaphragm paralysis or severe weakness"
+        },
+        {
+          "id": "doi:10.1093/ajrccm/aamaf148",
+          "first_author": "Miyoshi",
+          "year": 2026,
+          "title": "Pendelluft-like phenomenon due to paralyzed diaphragm revealed by dynamic digital radiography"
+        }
+      ]
+    },
+    "area": "Medicine - sleep physiology and unilateral diaphragm paralysis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-15"
+  ],
+  "statement_sha256": "8aea777256d495d91061528e8bedabfdfbbc064aa04d42fab73f235ed57419fa"
+}

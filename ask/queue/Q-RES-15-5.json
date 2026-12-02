@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-15-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After repeated contacts on one half of a polydimethylsiloxane sheet, does the te",
+  "statement": "After repeated contacts on one half of a polydimethylsiloxane sheet, does the tendency to acquire negative charge on the next contact spread into the untouched half while the discharged sheet rests?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - contact electrification of soft materials",
+      "question": "After repeated contacts on one half of a polydimethylsiloxane sheet, does the tendency to acquire negative charge on the next contact spread into the untouched half while the discharged sheet rests?",
+      "alternatives": [
+        "Can an untouched region of silicone develop the first-contact charging bias of an adjacent, previously pressed patch during contact-free rest?",
+        "Does the transition in fresh-contact charge across the edge of a conditioned region broaden into virgin material as a function of waiting time?"
+      ],
+      "motivation": "Repeated normal contacts can leave nominally identical silicone samples with a persistent ordering in their tendency to charge. Contact also smooths fine surface features. Conditioning a bounded region creates a spatial test of whether the state controlling later charging stays inside the original footprint.",
+      "presuppositions": [
+        "Conditioned and virgin PDMS give resolvable first-contact charge contrast after discharge, and the original contact footprint and the readout's spatial resolution can be bounded independently.",
+        "Fresh discharged probes from a common batch have reproducible geometry and contact pressure. Each location can be read on an independent specimen so earlier readouts cannot alter it.",
+        "Humidity, contamination, mechanical relaxation and residual electric fields are measurable or bounded with sham and remote-site controls. A small measured net charge alone cannot establish local neutrality."
+      ],
+      "answer_test": "Image the conditioned edge and map first-contact charge with a fresh probe across it, using independent sheets for each read at each distance and waiting time. Compare with unconditioned sheets and the initial edge profile. Estimate the transition location, width and uncertainty while the far conditioned region retains measurable contrast. For evidence of spread, require a reproducible bias on the virgin side beyond the original footprint, measurement blur and residual-field controls that extends farther with time. A stationary edge gives an upper bound over the tested times. Loss of all contrast prevents a width estimate. A widening profile alone would leave the physical carrier undetermined.",
+      "significance": "A measured propagation distance would constrain models for contact history in silicone. Purely immobile smoothing confined to the stamped footprint cannot by itself account for a charging response that extends progressively beyond that footprint.",
+      "nearest_prior": "Sobarzo and colleagues connected repeated contact to later charging and roughness. Pertl and colleagues studied how deposited charge appears during relaxation. Kim and colleagues studied transport of siloxanes during surface patterning. The proposed observable is new charge transferred on the next contact outside the conditioned area.",
+      "recommended_solving_method": "Map single-contact charge as a function of position and waiting time across an independently imaged boundary.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial evolution of the material state that sets charge transfer between contacting polymers.",
+        "deletion_test": "A previously pressed region would retain, lose or transmit its influence on later contact charging in the absence of any literature on electrification.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-024-08530-6",
+          "first_author": "Sobarzo",
+          "year": 2025,
+          "title": "Spontaneous ordering of identical materials into a triboelectric series"
+        },
+        {
+          "id": "doi:10.1103/lcsm-xxty",
+          "first_author": "Pertl",
+          "year": 2025,
+          "title": "No Time for Surface Charge: How Bulk Conductivity Hides Charge Patterns from Kelvin Probe Force Microscopy in Contact-Electrified Surfaces"
+        },
+        {
+          "id": "doi:10.1021/la1018746",
+          "first_author": "Kim",
+          "year": 2010,
+          "title": "Hydrophobically Recovered and Contact Printed Siloxane Oligomers for General-Purpose Surface Patterning"
+        }
+      ]
+    },
+    "area": "Physics - contact electrification of soft materials"
+  },
+  "distinct_from_units": [
+    "Q-GEN-15"
+  ],
+  "statement_sha256": "8dcb10491d3efa67ef12f19d51f33a4e51e07a68bf0e3ee6591bf1613540a592"
+}

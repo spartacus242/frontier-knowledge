@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-15-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In people with Parkinson's disease who freeze at doorways, does practicing with ",
+  "statement": "In people with Parkinson's disease who freeze at doorways, does practicing with temporarily widened shoulders increase freezing at the same doorway on the first crossings after natural shoulder width is restored?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - Parkinson's disease and gait freezing",
+      "question": "In people with Parkinson's disease who freeze at doorways, does practicing with temporarily widened shoulders increase freezing at the same doorway on the first crossings after natural shoulder width is restored?",
+      "alternatives": [
+        "Does a recent reduction in usable clearance shift the doorway width at which a person with Parkinson's disease freezes once clearance has returned to baseline?",
+        "At identical present body and doorway widths, can the width carried during the preceding crossings change the probability of a motor block?"
+      ],
+      "motivation": "Narrow doorways can provoke freezing, and participants can adjust how they approach apertures when carrying an object wider than their body. Recent clearance experience might therefore continue to set the boundary for freezing in a patient whose actual clearance has already recovered.",
+      "presuppositions": [
+        "A person's doorway-width response can be estimated with sufficient repeatability, including a range away from floor and ceiling effects. Crossings can be assessed with clinical supervision and fall protection.",
+        "A removable shoulder extension and an equal-mass sham can give different effective widths with comparable effort and without forcing an unnatural gait. A change in approach rotation can confirm adaptation while worn.",
+        "Trial order, medication state, rest interval and experimenter cues can be balanced. Video scorers can assess freezing without seeing the prior load condition."
+      ],
+      "answer_test": "Counterbalance practice at natural and increased effective width using matched sham and extension loads. Test the first unencumbered approaches at individually selected near-boundary doorways and at a much wider opening, repeating independent blocks after washout. Compare within-person change in freezing probability and the shape of its dependence on doorway width. An excess confined to the formerly tight widths supports an experience-dependent clearance effect. A generalized increase also seen on an open approach is compatible with fatigue or stress. A persisting width-specific effect leaves learned apprehension and motor recalibration as possible contributors.",
+      "significance": "The result would establish whether two patients' approaches, or the same patient's approaches at different times, can differ in motor-block risk simply because the preceding clearance demands differed.",
+      "nearest_prior": "Cowie and colleagues changed doorway width. Cohen and colleagues compared imagined with executed passage at natural body width. Higuchi and colleagues tested altered body width during passage in a separate population. Here the physical constraint has been removed when freezing is scored.",
+      "recommended_solving_method": "Use a counterbalanced, within-person doorway task with blinded scoring of the immediate post-removal probes.",
+      "depth": {
+        "object_test": "The answer would be a fact about what determines the threshold for a real motor block in Parkinson's disease.",
+        "deletion_test": "A patient's recent experience of clearance and the presence or absence of a freeze on the next crossing remain physical events.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/mds.23990",
+          "first_author": "Cowie",
+          "year": 2011,
+          "title": "Doorway-provoked freezing of gait in Parkinson's disease"
+        },
+        {
+          "id": "doi:10.1016/j.neuropsychologia.2011.10.014",
+          "first_author": "Cohen",
+          "year": 2011,
+          "title": "Freezing of gait is associated with a mismatch between motor imagery and motor execution in narrow doorways, not with failure to judge doorway passability"
+        },
+        {
+          "id": "doi:10.1007/s00221-006-0525-4",
+          "first_author": "Higuchi",
+          "year": 2006,
+          "title": "Locomotion through apertures when wider space for locomotion is necessary: adaptation to artificially altered bodily states"
+        }
+      ]
+    },
+    "area": "Medicine - Parkinson's disease and gait freezing"
+  },
+  "distinct_from_units": [
+    "Q-GEN-15"
+  ],
+  "statement_sha256": "5980f560bde4921ba4d4d96cc09bb9cf83c6b682ba69bb897f978854fb68bbe5"
+}

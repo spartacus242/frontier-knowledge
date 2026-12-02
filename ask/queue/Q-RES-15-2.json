@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-15-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a bumblebee landing on one flower of a Petunia integrifolia plant change the",
+  "statement": "Can a bumblebee landing on one flower of a Petunia integrifolia plant change the electric field at an untouched flower enough to influence where the next bumblebee lands?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - pollinator sensory ecology",
+      "question": "Can a bumblebee landing on one flower of a Petunia integrifolia plant change the electric field at an untouched flower enough to influence where the next bumblebee lands?",
+      "alternatives": [
+        "Can the electrical effect of one visit alter the attractiveness of another flower on the same plant while its nectar remains intact?",
+        "Does reproducing the natural field transient at an unvisited corolla reproduce a change in the next bee's landing choice?"
+      ],
+      "motivation": "Bumblebees learn floral electric fields, and electric stimuli produce signals elsewhere in plants. Bee charge can also elicit floral odor. Transmitting an externally detectable signal to an untouched flower could alter a bee's choice even though the earlier visitor took no nectar there.",
+      "presuppositions": [
+        "Test flowers can be matched for reward, developmental stage, orientation and background field. The visiting and choosing bees can be observed independently in a controlled system.",
+        "The airborne field near a target corolla and its natural variability can be estimated over the interval between visits. Propagation inside a plant need not yield a detectable field outside it.",
+        "A donor visit can be hidden from the choosing bee and airflow, vibration and scent controlled. Field replay and cancellation can approximate the measured spatial pattern over the bee's approach without introducing a sensory cue of their own."
+      ],
+      "answer_test": "First map the external field near untouched flowers after real landings and sham events. At matched delays compare landing choices between equally rewarding targets with the visit-induced field intact or locally cancelled, and test replay at its measured amplitude without a donor visit. Randomize sides and use independent bees and plants. Concordant choice effects under the real transient and replay, lost with cancellation, support a causal contribution. Bounds on the field or on choice at its natural strength would constrain the effect even if bees respond to an amplified control.",
+      "significance": "The result would show whether a floral cue can convey visit history across flowers and thereby change the distribution of visits among equally rewarding blossoms.",
+      "nearest_prior": "Clarke and colleagues studied field learning by bees. Woodburn and colleagues measured plant electrical responses. Montgomery and colleagues studied charge-induced volatile emissions. A landing choice by a second bee at a different flower of the original plant links plant-scale electrical changes to foraging.",
+      "recommended_solving_method": "Combine external field mapping with blinded choice observations at sham, replay and cancellation targets.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial reach of an electrical cue generated during pollination and its effect on a second pollinator.",
+        "deletion_test": "A plant, its electric field and an approaching bee would interact even if every study and apparatus disappeared.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1230883",
+          "first_author": "Clarke",
+          "year": 2013,
+          "title": "Detection and Learning of Floral Electric Fields by Bumblebees"
+        },
+        {
+          "id": "doi:10.1088/1742-6596/2702/1/012012",
+          "first_author": "Woodburn",
+          "year": 2024,
+          "title": "Electrostatic detection and electric signalling in plants: do flowers act as antennas?"
+        },
+        {
+          "id": "doi:10.1007/s00114-021-01740-2",
+          "first_author": "Montgomery",
+          "year": 2021,
+          "title": "Bumblebee electric charge stimulates floral volatile emissions in Petunia integrifolia but not in Antirrhinum majus"
+        }
+      ]
+    },
+    "area": "Biology - pollinator sensory ecology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-15"
+  ],
+  "statement_sha256": "65c8ab451f03e342729b7fa24e4f7910c00eae79e1303e93f71707a7cf7e3bcb"
+}
