@@ -100,6 +100,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Can the same Taylor coefficient of an indicator theta datum stay within bounded valuation loss of the local optimum at two fixed inert primes throughout the proof's growing family? | Mathematics - p-adic theta functions | waiting for research |  | 0/0 |  |
 | For the proof's cyclotomic tower, does forbidding all its short Frobenius triples reduce the maximum number of heavy places by an unbounded factor beyond forbidding just the equally spaced triples? | Mathematics - additive and multiplicative combinatorics | waiting for research |  | 0/0 |  |
 | Can the proof's sparse heavy places be chosen so that every light-to-heavy prime count from an a-place has asymptotically its place average in the dyadic window ending at x? | Mathematics - analytic number theory in cyclotomic towers | waiting for research |  | 0/0 |  |
+| On the constructed SU(2) Wilson trajectory at fixed physical volume, is the logarithm of the one-flux partition ratio of bounded total variation over successive ultraviolet refinements? | Physics - lattice gauge theory | waiting for research |  | 0/0 |  |
+| Does a single periodic Wilson box recover the second moment of the continuum phase readings of a local stress-trace word when the time separation grows as the square root of the box side in reference units? | Physics - vacuum phases of gauge fields | waiting for research |  | 0/0 |  |
+| Does the fixed microscopic representative of the stress trace in the SU(2) construction leave a fourth-order hypercubic contact in its connected two-point function? | Physics - short-distance structure of gauge fields | waiting for research |  | 0/0 |  |
+| In the selected SU(2) Wightman phase, does the invariant-mass spectrum of the constructed centered stress trace obey a local high-energy averaging law in windows of relative width (S/mu^2)^(-1/4)? | Physics - spectral theory of quantum fields | waiting for research |  | 0/0 |  |
+| Can one separated correlation with the construction's stress trace calibrate the plaquette and clover action densities so that their difference in other separated correlations is of order a^2 up to logarithms? | Physics - lattice operator renormalization | waiting for research |  | 0/0 |  |
 | In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
 | In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
@@ -143,7 +148,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (99 open)
+**Ask** (104 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -151,11 +156,11 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
-| 30 | `Q-NOW-YM-EXIST-1` | Ask what a new result makes askable: A proof, formalized in Lean, that pure quantum Yang-Mills theory exist | 0 of 1 |
 | 30 | `Q-RES-1-1` | Research: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 1 |
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
-| | | and 91 more | |
+| 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
+| | | and 96 more | |
 
 **Answer** (36 open)
 
@@ -215,16 +220,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 31 | 15 | 15 |
-| ask-legibility | 4 | 0 | 0 |
-| ask-research | 75 | 0 | 0 |
+| ask-generate | 31 | 16 | 16 |
+| ask-legibility | 5 | 0 | 0 |
+| ask-research | 80 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 26 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 27 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -233,7 +238,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 7 | 7 | 1 |
+| gpt-6.2-astra | 8 | 7 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

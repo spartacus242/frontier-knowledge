@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-YM-EXIST-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does the fixed microscopic representative of the stress trace in the SU(2) const",
+  "statement": "Does the fixed microscopic representative of the stress trace in the SU(2) construction leave a fourth-order hypercubic contact in its connected two-point function?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - short-distance structure of gauge fields",
+      "question": "Does the fixed microscopic representative of the stress trace in the SU(2) construction leave a fourth-order hypercubic contact in its connected two-point function?",
+      "alternatives": [
+        "Does the bare connected pairing against a radial cutoff times the harmonic polynomial H_4 vanish after the prescribed limits?",
+        "Can a quartic contact that respects lattice rotations yet distinguishes the lattice axes survive ultraviolet removal in this trace representative?"
+      ],
+      "motivation": "Rotation invariance makes the angular average of the separated infinite-volume kernel against H_4 zero. A hypercubic contact can survive that same test, making it possible to distinguish a lattice remnant at coincidence from a change in the separated correlation.",
+      "presuppositions": [
+        "Choose an October SU(2) witness F, its mixed table S, and the once-for-all raw degree-four representative S.representative of its constructed stress-trace class (a constant centering disappears in the connected pairing). At each cutoff use the associated renormalized single insertion. Form the raw product against the finite Wilson measure with its disconnected part subtracted; add no two-insertion contact counterterm.",
+        "Put H_4(z)=sum_mu z_mu^4-(1/2)|z|^4 in four Euclidean coordinates. Take a real smooth compact f of integral one and a smooth radial compact chi equal to one near zero. Use the physical lattice Riemann pairing against f(x)H_4(x-y)chi((x-y)/epsilon), including all lattice pairs. First remove the mesh at fixed sufficiently large box and fixed epsilon, then take the witness's volume subsequence, then epsilon down to zero.",
+        "This probes the mixed Wilson state. The normalized continuum single stress tensor is defined inside F; no equality of the full raw product with a chosen continuum distributional extension is assumed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about rotational symmetry of short-distance stress fluctuations at the level of contact terms.",
+        "deletion_test": "The specified Wilson representatives, weights on lattice pairs and limiting law determine the outcome.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Establish existence and zero value for this limit for every such cutoff and test, or exhibit a nonzero or nonconvergent admissible case. In the usual contact basis lambda H_4(partial) delta contributes 48 lambda. The test annihilates quartic rotation-invariant and lower-order contacts.",
+      "askable_because": "The construction supplies both the exact microscopic section to use and a rotationally invariant separated continuum trace. Its separated convergence tests avoid the diagonal, leaving this specific contact coefficient undecided. If the identification of the continuum trace is withdrawn the chosen lattice pairing can still be studied but loses that stress-tensor interpretation."
+    },
+    "area": "Physics - short-distance structure of gauge fields"
+  },
+  "distinct_from_units": [
+    "Q-NOW-YM-EXIST-1"
+  ],
+  "statement_sha256": "e7ee602a31864967d32deabb205ccef14a85da94ec4db0b6804289847b5753d7"
+}
