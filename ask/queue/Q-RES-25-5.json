@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-25-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a magnetic skyrmion hopping thermally between two pinning sites without a dr",
+  "statement": "For a magnetic skyrmion hopping thermally between two pinning sites without a drive, does a rigid-texture model calibrated independently of the hopping paths predict the signed area between outward and return trajectories that reverses with topological charge?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - thermal motion of magnetic textures",
+      "headline": "Does a skyrmion take different routes between the same two traps on its outward and return trips?",
+      "question": "For a magnetic skyrmion hopping thermally between two pinning sites without a drive, does a rigid-texture model calibrated independently of the hopping paths predict the signed area between outward and return trajectories that reverses with topological charge?",
+      "alternatives": [
+        "When the magnetization and bias field are reversed together, do outward and return hops enclose a mean area of opposite sign and of the magnitude predicted from motion within the wells?",
+        "Can a skyrmion's gyrotropic response in its traps quantitatively account for the handedness of its paths across the intervening saddle, including when the saddle varies over a skyrmion diameter?"
+      ],
+      "motivation": "Thermal skyrmions can show gyromotion, and hopping between pinning sites can be modeled from position and residence-time data. Two trajectories can visit the same wells at the same rates yet take different paths over the saddle. An internal deformation that matters mainly during transit can be nearly invisible in the well populations.",
+      "derivation": "In a two-dimensional rigid-texture description a topological term deflects velocity across a potential gradient and changes sign with topological charge. At a fixed charge the path ascending to a saddle need not retrace the relaxation path back down. A scalar reversible diffusion in the same static potential predicts equality of forward and time-reversed return path ensembles, even for an irregular potential. Neither equal well occupancy nor equal counts of forward and return hops settles the path comparison.",
+      "presuppositions": [
+        "The same pair of wells supports observable thermal hops by isolated textures of both charges after reversal of the field and magnetization. The energy maps, radii, temperatures and low-drive mobility can be measured separately for each preparation.",
+        "Transitions can be resolved at multiple positions between basins, with sufficient time resolution to distinguish center motion from changes of shape or imaging contrast."
+      ],
+      "answer_test": "Define basins before collecting test trajectories. Keep segments from the last exit from one core to the first arrival in the other, so dwelling and failed excursions do not dominate the statistic. Close each segment via the same fixed well centers and their connecting line, using endpoint connectors that reverse on path reversal. Average the oriented areas for A-to-B and B-to-A in their actual directions with equal weights, then take half the difference between opposite-charge preparations. Recompute after changing frame rate and basin size. Estimate the potential and mobility on independent data, propagate a stochastic Thiele model with thermal noise through the measured saddle, and apply the identical analysis and camera exposure to simulated paths. Verify no measurement current, thermal gradient, systematic optical drift or polarity-dependent change in pinning can account for the effect. Compare broad saddles with saddles comparable in width to the texture. A charge-odd residual larger than prediction uncertainty would set a limit on the rigid model; a well-resolved match supports it over those widths. A zero area bounds the effect only if the predicted separation and transition times were resolvable.",
+      "significance": "This would determine whether measurements dominated by motion inside a trap can predict the geometry of a rare magnetic transition. A handed path at fixed charge need not imply heat dissipation by an external drive.",
+      "nearest_prior": "Zhao and colleagues reported topology-dependent Brownian gyromotion. A later experiment reconstructed a two-dimensional pinning landscape and modeled thermal diffusion and dwell times; intersite transitions often occupied a single camera frame. The proposed comparison concerns the spatially resolved forward-and-return path statistic and its magnitude under reversal.",
+      "depth": {
+        "object_test": "The answer would be a fact about gyrotropic motion and deformation during thermal transitions in a magnetic film.",
+        "deletion_test": "A magnetic texture follows a spatial path as it crosses a barrier regardless of whether its motion is recorded or treated as a rigid particle.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.125.027206",
+          "first_author": "Zhao",
+          "year": 2020,
+          "title": "Topology-Dependent Brownian Gyromotion of a Single Skyrmion"
+        },
+        {
+          "id": "doi:10.1038/s42005-026-02766-6",
+          "first_author": "Fröhlich",
+          "year": 2026,
+          "title": "Real-Time Modeling of Skyrmion Dynamics in Arbitrary 2D Spatially Dependent Pinning Potential Landscapes"
+        }
+      ]
+    },
+    "area": "Physics - thermal motion of magnetic textures"
+  },
+  "distinct_from_units": [
+    "Q-GEN-25"
+  ],
+  "statement_sha256": "dcd4fec5e6e5b157821a70afacafd26b08133fb3afdb835f658e2a2129d21589"
+}

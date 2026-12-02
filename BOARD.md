@@ -115,6 +115,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In adults with postprandial hypoglycemia after Roux-en-Y gastric bypass, does a meal-sized early glucagon pulse reduce the incremental hepatic glucose release elicited by a second pulse about an hour later at matched fa… | Medicine - post-bariatric glucose regulation | waiting for research |  | 0/0 |  |
 | In severe aortic stenosis with small-bowel angiodysplasia and a normal proportion of large von Willebrand factor multimers, do circulating cleavage-bearing forms of the protein impair formation of continuous, perfusable… | Medicine - intestinal vascular disease in aortic stenosis | waiting for research |  | 0/0 |  |
 | At the same end shortening, do the symmetric and antisymmetric localized folds of a long, uniformly compressed floating elastic sheet have different reflected-energy spectra for small hydroelastic waves in the limit of … | Physics - hydroelastic waves | waiting for research |  | 0/0 |  |
+| In Acanthopleura granulata, does the decline in defensive clamping after repeated looming cues to one shell plate transfer to previously shielded eyes on another plate preferentially for the same approach direction? | Biology - distributed visual systems | waiting for research |  | 0/0 |  |
+| During brood-cell lining in Megachile tsurugensis, does cutting and carrying a leaf disc that is lost before fitting cause the bee to cut a smaller next disc than after an equally long interval without construction, whe… | Biology - insect construction behavior | waiting for research |  | 0/0 |  |
+| After matched initial swelling in human corneal tissue, do two nearby patches of impaired endothelial pumping together retain more excess stromal water than the sum of the excesses produced by each patch alone? | Medicine - corneal endothelial failure | waiting for research |  | 0/0 |  |
+| When one human osteoclast leaves a resorption trench in bone, is a different osteoclast with comparable access to both ends more likely to extend the end where the first cell stopped? | Medicine - human skeletal remodeling | waiting for research |  | 0/0 |  |
+| For a magnetic skyrmion hopping thermally between two pinning sites without a drive, does a rigid-texture model calibrated independently of the hopping paths predict the signed area between outward and return trajectori… | Physics - thermal motion of magnetic textures | waiting for research |  | 0/0 |  |
 | For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled positi… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge j… | Mathematics - probabilistic coding theory | waiting for research |  | 0/0 |  |
 | In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
@@ -218,7 +223,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (188 open)
+**Ask** (194 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -230,7 +235,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 180 more | |
+| | | and 186 more | |
 
 **Answer** (36 open)
 
@@ -290,16 +295,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 45 | 30 | 30 |
-| ask-legibility | 19 | 0 | 0 |
-| ask-research | 150 | 0 | 0 |
+| ask-generate | 46 | 31 | 31 |
+| ask-legibility | 20 | 0 | 0 |
+| ask-research | 155 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 49 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 50 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -308,7 +313,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 22 | 15 | 1 |
+| gpt-6.2-astra | 23 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

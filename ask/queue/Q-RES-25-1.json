@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-25-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Acanthopleura granulata, does the decline in defensive clamping after repeate",
+  "statement": "In Acanthopleura granulata, does the decline in defensive clamping after repeated looming cues to one shell plate transfer to previously shielded eyes on another plate preferentially for the same approach direction?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - distributed visual systems",
+      "headline": "Can a chiton recognize a familiar approach direction through shell eyes that never saw it?",
+      "question": "In Acanthopleura granulata, does the decline in defensive clamping after repeated looming cues to one shell plate transfer to previously shielded eyes on another plate preferentially for the same approach direction?",
+      "alternatives": [
+        "Does a second set of shell eyes show selective attenuation for a looming cue at the bearing previously seen only by the first set?",
+        "When the viewing plate changes, is a chiton's reduced response tied to the trained location in its visual field or equally expressed across bearings?"
+      ],
+      "motivation": "A chiton's eight shell plates carry many small eyes. Their fields overlap and their projections suggest a shared representation of visual space. A behavioral effect seen through fresh detectors at one trained bearing would test whether visual experience transfers across that array.",
+      "presuppositions": [
+        "Two disjoint patches on different plates can each detect looming stimuli at two bearings in their common visual field, with comparable untrained response probabilities.",
+        "Training produces measurable attenuation that survives a change of the viewing aperture; masks do not obscure the comparison during testing or allow the untrained eyes to see the induction cue."
+      ],
+      "answer_test": "Fix body orientation and calibrate responses through each aperture separately. Present repeated isoluminant looming cues to patch A at one bearing. On a single first probe through previously shielded patch B, compare the trained and untrained bearings across animals. Counterbalance aperture, bearing and order with sham switches and untrained controls. Verify attenuation at A in a separate probe group and retained ability to clamp. Selective transfer to B at the trained bearing supports a direction-specific history shared across detectors. Equal attenuation at both bearings fits generalized suppression; a precise absence of transfer despite attenuation at A limits sharing across these plates. This design tests transfer for a fixed posture and cannot distinguish world-centered from body-centered coordinates.",
+      "significance": "The result would identify a functional level at which experience is shared in an animal with many physically separate eyes. It would leave the anatomical site of storage open.",
+      "nearest_prior": "Speiser and colleagues showed visual discrimination in a shell-eyed chiton. Chappell and Speiser demonstrated looming responses and proposed overlapping representations from shell-eye projections. Cross-plate transfer of experience at a particular bearing is a separate behavioral prediction.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial specificity of visual experience in a distributed sensory system.",
+        "deletion_test": "The animal's clamping response depends on which eyes saw past and present approaches even without maps or written descriptions of its visual system.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.244710",
+          "first_author": "Chappell",
+          "year": 2023,
+          "title": "Polarization sensitivity and decentralized visual processing in an animal with a distributed visual system"
+        },
+        {
+          "id": "doi:10.1016/j.cub.2011.03.033",
+          "first_author": "Speiser",
+          "year": 2011,
+          "title": "A Chiton Uses Aragonite Lenses to Form Images"
+        }
+      ]
+    },
+    "area": "Biology - distributed visual systems"
+  },
+  "distinct_from_units": [
+    "Q-GEN-25"
+  ],
+  "statement_sha256": "d4ee090ad6da04880c3ac618ec7fdcaedd22836bb37aa2c348446e72e9a314de"
+}

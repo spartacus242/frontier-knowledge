@@ -1,0 +1,44 @@
+{
+  "id": "Q-RES-25-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During brood-cell lining in Megachile tsurugensis, does cutting and carrying a l",
+  "statement": "During brood-cell lining in Megachile tsurugensis, does cutting and carrying a leaf disc that is lost before fitting cause the bee to cut a smaller next disc than after an equally long interval without construction, when the cavity it next inspects is identical?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - insect construction behavior",
+      "headline": "Does losing a leaf piece advance a bee's building sequence?",
+      "question": "During brood-cell lining in Megachile tsurugensis, does cutting and carrying a leaf disc that is lost before fitting cause the bee to cut a smaller next disc than after an equally long interval without construction, when the cavity it next inspects is identical?",
+      "alternatives": [
+        "Does an unfinished construction trip change the size of the next leaf piece even when no new layer has entered the nest?",
+        "When cell geometry is held fixed, can work performed before placement advance the progression from larger to smaller lining pieces?"
+      ],
+      "motivation": "These bees cut progressively smaller lining discs. Adding or removing already fitted layers does not simply reset cutting to the size appropriate to the new opening. What stage of the bee's own work advances the sequence is unresolved.",
+      "presuppositions": [
+        "Bees at comparable lining stages resume construction after a lost piece, and their next choice can be measured without substituting a lid or a piece for a different cell.",
+        "Experimental cells can be presented with verified equivalent shape, depth and lining at the next inspection, and elapsed time, disturbance and cutting material can be controlled."
+      ],
+      "answer_test": "Compare a disc intercepted after return but before fitting, a disc fitted and then removed before the next common inspection, and a matched interval without building. Include sham handling, matched flight or load effort where feasible, and unaltered successful trips to estimate the normal decrement. Record the first next piece, refusal to resume, elapsed time and whether the bee changes tasks. A decrement after the intercepted trip comparable to the completed-trip decrement supports updating before installation. A decrease only after successful fitting makes installation-associated feedback necessary under these conditions. If fatigue or loss-related disturbance reproduces the decrease, it cannot be attributed specifically to progress through the construction sequence.",
+      "significance": "The question distinguishes progress tracked during work from progress registered only when the structure changes. The comparison does not assign the update separately to cutting or carrying.",
+      "nearest_prior": "Kim altered the number of discs already in the brood cell and observed how the bee sized the following disc. Those manipulations preserve the bee's prior experience of installing the discs. Interrupting the trip beforehand dissociates that experience from the cutting and transport that precede it.",
+      "depth": {
+        "object_test": "The answer would be a fact about when an insect updates its behavior during a sequence of construction acts.",
+        "deletion_test": "A bee that drops a leaf on its way into a nest still chooses the size of its next piece in relation to its experience and the cavity.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/s00114-007-0277-4",
+          "first_author": "Kim",
+          "year": 2007,
+          "title": "Disc size regulation in the brood cell building behavior of leaf-cutter bee, Megachile tsurugensis"
+        }
+      ]
+    },
+    "area": "Biology - insect construction behavior"
+  },
+  "distinct_from_units": [
+    "Q-GEN-25"
+  ],
+  "statement_sha256": "4b331b5297b67d68ce2ae3e17bc25c499015ed921d9147af86f25e09066da1df"
+}

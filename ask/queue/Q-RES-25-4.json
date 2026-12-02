@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-25-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When one human osteoclast leaves a resorption trench in bone, is a different ost",
+  "statement": "When one human osteoclast leaves a resorption trench in bone, is a different osteoclast with comparable access to both ends more likely to extend the end where the first cell stopped?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - human skeletal remodeling",
+      "headline": "Can one bone-resorbing cell pass the direction of an excavation on to the next?",
+      "question": "When one human osteoclast leaves a resorption trench in bone, is a different osteoclast with comparable access to both ends more likely to extend the end where the first cell stopped?",
+      "alternatives": [
+        "Does the direction of localized bone removal persist across replacement of the cell doing the excavation?",
+        "At the two ends of a tracked human bone trench, do newly arrived osteoclasts extend its old leading end more often per encounter than its old starting end?"
+      ],
+      "motivation": "A single osteoclast can move while resorbing, leaving a trench. Secondary osteoclasts have been observed along existing human remodeling cavities, and osteoclasts can deposit proteins on the exposed matrix. A trench could therefore direct a successor even though the cell that established its orientation has left.",
+      "presuppositions": [
+        "Founder and successor are distinguishable individual cells, the two endpoints retain their identities, and new subtraction of bone can be separated from occupancy, deepening and widening.",
+        "Both ends are encountered often enough to measure extension conditional on access; tissue alignment, existing cracks, local geometry and the orientation of fluid flow can be documented."
+      ],
+      "answer_test": "Track the original cell while it cuts a trench on human bone. After its verified departure, introduce independently identified mature osteoclasts. Record arrivals at each end and three-dimensional matrix loss relative to the pre-arrival surface. Score the first new outward extension, retaining encounters with neither extension and with side or depth changes. Compare ends within the same trench per eligible encounter. Balance donor, slice and flow orientation, map pre-existing matrix damage, and include replicated trenches with opposite travel directions along comparable matrix. A preference following the founder's old leading end supports directional persistence across turnover. A precise null with frequent verified opportunities at both ends bounds it. End geometry, matrix age or deposited proteins could mediate a positive result, and bone slices cannot establish its frequency in patients.",
+      "significance": "The result would establish whether direction in focal bone erosion can persist without persistence of the same osteoclast, a relevant distinction when interpreting advancing resorption surfaces.",
+      "nearest_prior": "Time-lapse studies tracked one moving, bone-resorbing cell. Reconstructions identified later osteoclasts that widen remodeling cavities. Matrix studies identified deposited osteopontin. These results do not compare new excavation at the two known ends by a distinct successor.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether directional information in a local bone-resorption site persists across cells.",
+        "deletion_test": "A replacement osteoclast interacting with the surface of an old trench removes bone in a physical location regardless of how that trench is imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jcs.202036",
+          "first_author": "Søe",
+          "year": 2017,
+          "title": "Time-lapse reveals that osteoclasts can move across the bone surface while resorbing"
+        },
+        {
+          "id": "doi:10.1002/jbmr.3091",
+          "first_author": "Lassen",
+          "year": 2017,
+          "title": "Coupling of Bone Resorption and Formation in Real Time: New Knowledge Gained From Human Haversian BMUs"
+        },
+        {
+          "id": "doi:10.1007/s00418-019-01770-y",
+          "first_author": "Luukkonen",
+          "year": 2019,
+          "title": "Osteoclasts secrete osteopontin into resorption lacunae during bone resorption"
+        }
+      ]
+    },
+    "area": "Medicine - human skeletal remodeling"
+  },
+  "distinct_from_units": [
+    "Q-GEN-25"
+  ],
+  "statement_sha256": "a0a1be25d6c4e10e971e3b537e4d06fd90b8e81a02395abdb5b9449cd4d01cfb"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-25-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After matched initial swelling in human corneal tissue, do two nearby patches of",
+  "statement": "After matched initial swelling in human corneal tissue, do two nearby patches of impaired endothelial pumping together retain more excess stromal water than the sum of the excesses produced by each patch alone?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - corneal endothelial failure",
+      "headline": "Do two nearby failures of corneal fluid pumping leave more swelling than their individual effects predict?",
+      "question": "After matched initial swelling in human corneal tissue, do two nearby patches of impaired endothelial pumping together retain more excess stromal water than the sum of the excesses produced by each patch alone?",
+      "alternatives": [
+        "Does the hydration cost of losing function in a second endothelial patch depend on its distance from the first?",
+        "Can the spatial clustering of two equal pump deficits prolong corneal edema beyond what independent local effects predict?"
+      ],
+      "motivation": "The human cornea clears water more slowly in advanced Fuchs endothelial corneal dystrophy. Water can also move sideways through corneal tissue. Two damaged patches could draw on the same surrounding cells' capacity to clear fluid, or their local effects could simply add even when their swollen regions overlap.",
+      "presuppositions": [
+        "Two nonoverlapping local pump deficits of known strength and extent can be produced in viable human donor corneas while tracking barrier permeability, drug or stimulus spread and cell movement.",
+        "Tissue water can be quantified over the same fixed field at a common recovery time with correction for baseline thickness, geometry and nonlinear thickness-to-water conversion."
+      ],
+      "answer_test": "In matched, equally swollen preparations compare sham, deficit A, deficit B and both. For each spacing calculate water remaining with both minus water with A minus water with B plus sham, using the same integration field. Repeat at a wider spacing at matched eccentricity, deficits and total affected area. Use direct hydration calibration, pump and leakage readouts, and an interval before repair or cell migration changes the patches. A positive interaction that diminishes with distance would show that clustering impairs clearance. Measure interpatch fluid transport and pressure-dependent swelling before attributing the effect to a shared pump reserve. A tight interaction bound around zero supports additivity for the tested spacings and recovery time. Examine naturally affected Fuchs tissue separately to assess clinical relevance.",
+      "significance": "If local deficits interact, two corneas with the same amount of impaired endothelium may clear swelling differently because of how the damage is arranged.",
+      "nearest_prior": "Human Fuchs studies measured recovery from swelling. Rabbit experiments found pump-dependent horizontal tracer movement, and clinical studies have measured localized edema near a graft gap. The factorial, spacing-dependent interaction in residual water is a distinct physical outcome.",
+      "depth": {
+        "object_test": "The answer would be a fact about how neighboring regions of damaged corneal endothelium share the task of fluid removal.",
+        "deletion_test": "Spatial overlap of fluid transport between regions either changes the retained amount of tissue water or leaves their deficits additive, independent of how swelling is recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1167/iovs.16-20205",
+          "first_author": "Wacker",
+          "year": 2016,
+          "title": "Corneal Hydration Control in Fuchs' Endothelial Corneal Dystrophy"
+        },
+        {
+          "id": "doi:10.1167/iovs.14-14762",
+          "first_author": "Inoue",
+          "year": 2014,
+          "title": "Horizontal Intracorneal Swirling Water Migration Indicative of Corneal Endothelial Function"
+        },
+        {
+          "id": "doi:10.1097/ICO.0000000000003745",
+          "first_author": "Romano",
+          "year": 2024,
+          "title": "Off-Centered Descemet Membrane Endothelial Keratoplasty Grafts: Impact and Resolution"
+        }
+      ]
+    },
+    "area": "Medicine - corneal endothelial failure"
+  },
+  "distinct_from_units": [
+    "Q-GEN-25"
+  ],
+  "statement_sha256": "117a7bd84e96b1df25f4086f75168fb85556b90769b43d0a8dc62611fc41d4bd"
+}
