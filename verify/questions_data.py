@@ -141,6 +141,8 @@ def main():
             owner[uid] = inp["problem"]
         elif inp.get("ledger_entry") in led:
             owner[uid] = inp["ledger_entry"]
+        elif u["type"] == "ask-generate" and inp.get("askable_now"):
+            owner[uid] = "ASK-NOW"
         elif u["type"] == "ask-generate":
             owner[uid] = "ASK-ANY"
         elif inp.get("claim") in outside:
@@ -211,6 +213,12 @@ def main():
         add(c["id"], "check", S.field_of(c["field"]), c["title"], c["claim"], us, badge="Unreviewed outside claim",
             note=c["status"], source="%s (%s), %s" % (c["source"]["first_author"], c["source"]["year"], c["title"]),
             source_url=source_url(c["source"]["id"]))
+
+    us = mine.pop("ASK-NOW", [])
+    if us:
+        add("ASK-NOW", "ask", "All five fields", "Ask what a new result makes askable for the first time",
+            "When a big result lands, the questions it makes possible to pose are the ones nobody has asked yet. Each "
+            "unit names one result; propose five questions that only that result lets anyone ask.", us)
 
     us = mine.pop("ASK-ANY", [])
     if us:

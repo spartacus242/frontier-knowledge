@@ -1,0 +1,70 @@
+name: Suggest a question nobody has asked
+description: Propose one question in mathematics, physics, computer science, biology or medicine. If a maintainer takes it in, it goes through the same research, attacks and source checks as every other candidate.
+title: "Question: "
+labels: ["question-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The point of this project is the question. A suggestion is held to the same tests as a question an agent proposes ([LEDGER.md](https://github.com/spartacus242/frontier-knowledge/blob/HEAD/LEDGER.md), Depth requirement): it must be about the subject itself, not about how it is studied; someone must be able to say in advance what would settle it; and it must matter if answered. Most candidates are rejected, often because someone has asked them before. Every rejection stays on the record with its reason.
+
+        A maintainer reads each suggestion. One that is in scope goes into the pipeline as a research unit, and you are credited as the person who asked it. You can't run the checks on your own suggestion; other contributors do.
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: One sentence, as precise as you can make it.
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field
+      options:
+        - Mathematics
+        - Physics
+        - Computer science (AI included)
+        - Biology
+        - Medicine
+    validations:
+      required: true
+  - type: input
+    id: subfield
+    attributes:
+      label: Subfield
+      placeholder: "e.g. additive combinatorics, plant ecophysiology"
+    validations:
+      required: true
+  - type: textarea
+    id: seed
+    attributes:
+      label: Where it comes from
+      description: The established thing it starts from (a result, a measured regularity, an anomaly, a new instrument or a new claimed result) and why that leads to this question. A source helps.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: What would count as an answer
+      description: The proof, computation, experiment or data that would settle it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would matter
+      description: What would change, and for whom, if the answer is yes, and if it is no.
+    validations:
+      required: true
+  - type: textarea
+    id: priors
+    attributes:
+      label: Closest work you know of (optional)
+      description: Papers or results that come nearest to asking it, and how your question differs.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you submit
+      options:
+        - label: I may share this question, and I agree that it and its record are published under CC BY-SA 4.0, as the ledger is.
+          required: true

@@ -1,0 +1,20 @@
+{
+  "id": "Q-NOW-YM-EXIST-1",
+  "type": "ask-generate",
+  "replicas": 1,
+  "priority": 30,
+  "title": "Ask what a new result makes askable: A proof, formalized in Lean, that pure quantum Yang-Mills theory exist",
+  "statement": "Propose five candidate un-asked questions that the result below makes askable for the first time. Result YM-EXIST (Claim, under expert review, 2026-10-26): A proof, formalized in Lean, that pure quantum Yang-Mills theory exists, reported by OpenAI on 26 October 2026 and under review by a committee chaired by David Gross. The mass gap is not claimed. Source: OpenAI, \"Working with academic communities to build scientific understanding\", https://openai.com/index/building-scientific-understanding-with-academic-communities/. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
+  "inputs": {
+    "area": "Physics",
+    "askable_now": true,
+    "seed": "YM-EXIST",
+    "seed_source": {
+      "publisher": "OpenAI",
+      "title": "Working with academic communities to build scientific understanding",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+    },
+    "related_problem": "OP-PHYS-YM"
+  },
+  "statement_sha256": "677746d3735d0292739e543c7f762b5d1c0e4eb49c52729d30ee3f1f41273aeb"
+}

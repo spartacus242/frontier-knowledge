@@ -1,0 +1,20 @@
+{
+  "id": "Q-NOW-OMEGA-94-1",
+  "type": "ask-generate",
+  "replicas": 1,
+  "priority": 30,
+  "title": "Ask what a new result makes askable: An upper bound of 9/4 on the exponent of matrix multiplication, valid ",
+  "statement": "Propose five candidate un-asked questions that the result below makes askable for the first time. Result OMEGA-94 (Claim, under expert review, 2026-11-09): An upper bound of 9/4 on the exponent of matrix multiplication, valid over every field, attributed to OpenAI and given an independent exposition in arXiv:2611.09716 on 9 November 2026. The previous bound was about 2.3712. Source: arXiv, \"Tensor value and the 9/4 bound for matrix multiplication (arXiv:2611.09716)\", https://arxiv.org/abs/2611.09716. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
+  "inputs": {
+    "area": "Computer science",
+    "askable_now": true,
+    "seed": "OMEGA-94",
+    "seed_source": {
+      "publisher": "arXiv",
+      "title": "Tensor value and the 9/4 bound for matrix multiplication (arXiv:2611.09716)",
+      "url": "https://arxiv.org/abs/2611.09716"
+    },
+    "related_problem": "OP-CS-OMEGA"
+  },
+  "statement_sha256": "fc729803bd08bcd2c1a4504295d5d9a2b909a68b700eb71faa414d39874c1238"
+}

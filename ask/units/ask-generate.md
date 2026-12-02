@@ -37,4 +37,14 @@ later by people who did not write it. See [problems/README.md](../../problems/RE
               "how": "what an answer would change about the problem, in at least 60 characters"}]
 ```
 
+**Askable now.** A unit whose id is `Q-NOW-<seed>-<round>` names one new result in `inputs.seed`
+([../askable-now.json](../askable-now.json)). Draft by LEDGER.md, "Where candidates come from", Askable now. Each
+candidate must be a question that could not have been posed before that result, and must ask about something its
+authors did not state; never whether the result is true. Each carries one more field, which the checker requires on
+these units:
+
+```json
+"askable_because": "which part of the result makes this askable, why it could not be posed before, and what becomes of the question if the result is withdrawn (at least 80 characters)"
+```
+
 Exactly five. You may not take the research units your candidates open; other contributors will.
