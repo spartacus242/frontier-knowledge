@@ -160,6 +160,8 @@ def t_ask_generate(rec, unit, errs, root):
             errs.append(w + "depth: a candidate that fails the depth gate must be replaced, not submitted")
         if alts and len(alts) < 2:
             errs.append(w + "alternatives: two phrasings are required")
+        if unit.get("inputs", {}).get("askable_now"):
+            need_str(c, "askable_because", errs, 80, w)
         target = unit.get("inputs", {}).get("problem")
         if target or "bears_on" in c:
             P.check_links(c.get("bears_on", []), errs, w + "bears_on", root, must_include=target)

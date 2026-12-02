@@ -1,0 +1,4 @@
+{
+  "about": "Questions people suggested with the issue form (.github/ISSUE_TEMPLATE/suggest-question.yml) that a maintainer has taken in. verify/units.py opens one research unit, Q-RES-SUG-<issue>-1, per entry: Gates 0 to 3 on the question exactly as it is written here, then adversaries, source checks and a verdict like any other candidate (LEDGER.md: no gate is softened because a person supplied the question). The person who suggested it can't take any unit on it, and is credited as the one who asked it. A maintainer adds an entry by pull request, copying the issue's question unchanged except to fix spelling; an entry is never rewritten once its unit is open. Fields: issue (number), handle (the GitHub handle that opened it), question, domain (one of the five fields, then the subfield), motivation (where it comes from), test (what would count as an answer), why (why it would matter), and optionally priors.",
+  "suggestions": []
+}

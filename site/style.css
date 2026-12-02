@@ -156,3 +156,11 @@ footer.site p { margin: 0 0 6px; max-width: 60em; }
   .prompt .btn { width: 100%; }
 }
 @media (max-width: 380px) { .wrap { padding: 0 14px; } }
+
+/* the newest surviving questions, under the gauntlet */
+.newest { margin-top: 28px; }
+.newest-list { margin: 14px 0 16px; padding-left: 22px; display: grid; gap: 12px; }
+.newest-list li { line-height: 1.45; }
+.newest-list li a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.newest-list li a:hover { border-bottom-color: currentColor; }
+.newest-list li .fine { display: block; margin-top: 3px; font-size: 13px; }

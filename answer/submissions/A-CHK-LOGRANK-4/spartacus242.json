@@ -1,0 +1,26 @@
+{
+  "unit": "A-CHK-LOGRANK-4",
+  "handle": "spartacus242",
+  "statement_sha256": "58a5f77216ac28930596e541e266dbe7e6ea9fdf1e2722956d921930fe978a74",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 7675259,
+  "tokens_basis": "counted",
+  "started": "2026-12-02T00:59:48.310Z",
+  "finished": "2026-12-02T01:04:45.384871+00:00",
+  "paper_sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9",
+  "finding": "No problem found",
+  "checked": [
+    "Verified the pinned PDF's SHA-256 before reading Section 4. Used the definitions in (2.2), the statements of Lemmas 2.2, 2.3, 3.4 and A.1(2), and the parameter bounds in (3.1).",
+    "Lemma 4.1, pp. 17\u201318. The resampling operator multiplies each product-space component indexed by S by u^|S|. The singleton sum is therefore P'(0). Jensen and orthogonality give sum_d |c_d| <= L. Truncation through K on [0,1/e] preserves P'(0) and costs at most L exp(-(K+1)). The endpoint derivative bound on this interval gives the stated factor 2(e+1)K^2.",
+    "Lemma 4.1 numerical check. Independently enumerated 4,000 random product spaces of one to five binary or ternary coordinates, with nonuniform laws and random probability-valued maps, and one deterministic L=M=1 boundary example (seed 426187). For each sign matrix checked L = nuclear_norm(diag(sqrt(mu_X)) A diag(sqrt(mu_Y))) >= M=1, then computed the singleton sum from conditional laws. Half the random matrices were chosen entrywise to maximize that sum for the sampled maps. The largest positive violation was 0. The maximum signed excess |LHS|-RHS was -6.58833335987 on random cases and -6.43656365692 including the boundary example.",
+    "Lemma 4.2, pp. 18\u201319. Expanded the squared norm using Delta and applied weighted Young's inequality. Equation (2.2) gives tr(S_X) <= 6 B D_KL/sigma_*, and posterior averaging gives the mutual-information bound. In the bit construction P alpha_1 + (1-P)alpha_0 = q, including P=0,1. The overflow assumption gives q gamma >= (7/8-1/32)p. Bayes' rule gives both normalized densities and their bounds. Revealing the independent thinning coin bounds the information increment by theta h_e(p) while preserving the posterior at bit 1.",
+    "Proposition 4.3, pp. 20\u201321. Checked both trigger cases. The two shell selections in (1X) give p W H^2 > r^alpha/(41 log^2 r). For (2X), conditioning on the one-sided tail permits Lemma 3.4(2), giving H^2 < 300 (log r) r^(1/2+2 beta+epsilon). These bounds imply M<sqrt(r), p>r^-1.6 and W^2 > M r^(2 alpha)/(1681 log^4 r). Orthogonality to Sigma^-1 W^Y gives the projected squared norm epsilon_2 >= sigma_*^2 W^2. Double centering and the SVD give the correlation sqrt(epsilon_2) with -f_1.",
+    "Proposition 4.3, p. 21. Lemma 2.3(3) bounds the positive part of f_1. Removing the two small factors costs at most 0.48 sqrt(epsilon_2), so the dyadic rectangle has p_Y h H_Y > 0.21 sqrt(epsilon_2)/(log r)^2. Combining its square with the L1 estimate gives the denominator 421000 in the bound on h. The complementary-density and KL estimates control the two mixed terms and the background term, retaining 0.95 gamma_X gamma_Y h. Checked the denominator 5.1e7 using gamma >= 3/(32M) on each side.",
+    "Proposition 4.3, pp. 21\u201322. For any fixed bucket pair, the subsequences on both sides have the same product law. Conditioning X and Y on their respective subsequences supplies the two maps for Lemma 4.1. The centered bit contributes qbar/(1-qbar) times its bit-1 correlation. Summing over fewer than (log r)^2 pairs gives the stated 1.53e9 budget. Each step consumes at least 8 r^(-1-2 beta) of this budget. Applying the chain rule in each thinned chain gives the trace bounds. The seven powers in Q_0 contain p and p-1 for every active power p. Eigenvalue counting and (3.1) give the codimension, and integration up to r^(1/2+beta) gives the fourth moment.",
+    "Proposition 4.3(3), p. 22. Centering permits the cubic Bessel estimate. On each dyadic shell the rank-one case of Lemma 2.2(3) gives 2 sigma_1 p + 4 B_0 p log(1/p) for its truncated quadratic moment. Summing the resulting geometric series gives ||H_z||_op < 1.1 r^(1/8+347 epsilon). In the last use of (3.3), the quadratic trace term is bounded by 2.2 r^(1/8+350 epsilon)d_E + 4 sqrt(2) r^(155.6 epsilon) sqrt(d_E). The scalar u_1^2-1 term is below 57 r^(155.6 epsilon)d_E by Lemma 3.4(2). For the mixed term apply Cauchy\u2013Schwarz, |u_1| < 0.35 r^(1.6 epsilon), and the rank-one conditional second-moment bound to Sigma^(1/2) E^Y tilde z; this costs less than 2 r^(155.9 epsilon)d_E. These terms fit the displayed 2.5 coefficient at r>=R_0. The lower bound on the conditioned event and d_E < 2t/psi give the contradiction on each side."
+  ],
+  "summary": "I checked the level-one estimate, the posterior coupling, and both stages of the bulk regularization proof in the pinned Section 4. I found no gap or error there. An independent test of Lemma 4.1 found zero positive violation in 4,000 random instances and one trace-norm boundary case. This finding applies to Section 4 only.",
+  "code_sha256": "1bfc31144edf78bd00a375e2beac0cbdc67f0c90fc94720296810e5dd998e50b"
+}

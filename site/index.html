@@ -522,6 +522,12 @@
           <p class="note-line">Surviving isn't discovering: it measures how hard a question was to kill. An AI doesn't have to be able to answer it, and questions admitted before 27 November keep their place under the rules of their day. <a href="https://github.com/spartacus242/frontier-knowledge/blob/HEAD/LEDGER.md">Full rules in LEDGER.md</a>.</p>
         </div>
       </div>
+      <div class="card newest reveal" id="newest" aria-labelledby="newest-title">
+        <h3 id="newest-title">The newest questions nobody had asked</h3>
+        <p>AI is getting good at answering questions people have already posed. The scarce part is asking good new ones. These are the latest to survive the gauntlet above.</p>
+        <ol class="newest-list" id="newest-list"><li class="fine">The list loads from the records. <a href="questions.html#kind=new">See every surviving question.</a></li></ol>
+        <p class="fine"><a href="questions.html#kind=new">All surviving questions</a> · <a href="https://github.com/spartacus242/frontier-knowledge/issues/new?template=suggest-question.yml">Suggest a question of your own</a></p>
+      </div>
     </div>
   </section>
 
@@ -682,5 +688,25 @@
 <script src="edge.js?v=5"></script>
 <script src="data.js"></script>
 <script src="board.js?v=6"></script>
+<script src="questions-data.js"></script>
+<script>
+(function () {
+  var D = window.QUESTIONS_DATA, list = document.getElementById('newest-list');
+  if (!D || !list) return;
+  var key = function (x) { return (x.id.match(/\d+/g) || []).map(function (n) { return ('0000000000' + n).slice(-10); }).join('-'); };
+  var rows = D.questions.filter(function (x) { return x.kind === 'new' && x.badge && /^UQ-/.test(x.id); })
+    .sort(function (a, b) { return key(b) < key(a) ? -1 : key(b) > key(a) ? 1 : 0; }).slice(0, 5);
+  if (!rows.length) return;
+  list.textContent = '';
+  rows.forEach(function (x) {
+    var li = document.createElement('li'), a = document.createElement('a'), m = document.createElement('span');
+    a.href = 'questions.html#q=' + encodeURIComponent(x.id.toLowerCase());
+    a.textContent = x.text || x.title;
+    m.className = 'fine';
+    m.textContent = x.field + ' · ' + x.badge + ' · ' + x.id;
+    li.appendChild(a); li.appendChild(m); list.appendChild(li);
+  });
+})();
+</script>
 </body>
 </html>

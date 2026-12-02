@@ -1,6 +1,6 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "news": {
   "OP-MATH-RH": [
    {
@@ -22,7 +22,7 @@
       "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
      }
     ],
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
    },
    {
     "date": "2026-11-20",
@@ -49,7 +49,7 @@
       "url": "https://github.com/nasqret/riemann-rev"
      }
     ],
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
    }
   ],
   "OP-CS-OMEGA": [
@@ -57,7 +57,7 @@
     "date": "2026-11-24",
     "status": "Claim, not checked",
     "headline": "An OpenAI preprint claims the exponent is exactly 9/4, which would mean it is not 2",
-    "summary": "A preprint dated 24 November 2026 in OpenAI's public mathematics repository is titled \"The matrix multiplication exponent is nine fourths\". According to two news reports, it claims a lower bound matching the earlier upper bound of 9/4, so that the exponent would equal 2.25 exactly and the answer to this problem would be no. We could not open the preprint ourselves and rely on those reports for its contents. One of them says the accompanying Lean formalization covers a narrower setting than the headline theorem (circuits without division), that the rest stands on a written proof which has not been peer reviewed, and that outside mathematicians had had the manuscript for two days; neither report quotes an expert from outside OpenAI. Treat this as an unchecked claim.",
+    "summary": "A preprint dated 24 November 2026 in OpenAI's public mathematics repository is titled \"The matrix multiplication exponent is nine fourths\". According to two news reports, it claims a lower bound matching the earlier upper bound of 9/4, so that the exponent would equal 2.25 exactly and the answer to this problem would be no. We could not open the preprint ourselves and rely on those reports for its contents. One of them says the accompanying Lean formalization covers a narrower setting than the headline theorem (circuits without division), that the rest stands on a written proof which has not been peer reviewed, and that outside mathematicians had had the manuscript for two days; neither report quotes an expert from outside OpenAI. Scott Aaronson, a complexity theorist at the University of Texas at Austin, wrote on 25 November that his \"working assumption by this point is that any proof that comes directly from OpenAI or Anthropic is correct barring information to the contrary\", on the ground that the companies can back their claims with Lean certificates; he does not say he has checked this proof, and a Tech Times report of 26 November found no published expert review of the lower bound. Treat this as an unchecked claim.",
     "sources": [
      {
       "publisher": "GitHub, openai/math",
@@ -76,9 +76,21 @@
       "title": "OpenAI establishes exact 2.25 exponent for matrix multiplication",
       "date": "2026-11-24",
       "url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent"
+     },
+     {
+      "publisher": "Shtetl-Optimized (blog), Scott Aaronson",
+      "title": "Post of 25 November 2026 on the claimed 9/4 exponent",
+      "date": "2026-11-25",
+      "url": "https://scottaaronson.blog/?p=10379"
+     },
+     {
+      "publisher": "Tech Times",
+      "title": "OpenAI Claims Matrix Multiplication Exponent Is Exactly 9/4; Lower Bound Lacks Expert Review",
+      "date": "2026-11-26",
+      "url": "https://www.techtimes.com/articles/331575/20261126/openai-claims-matrix-multiplication-exponent-exactly-9-4-lower-bound-lacks-expert-review.htm"
      }
     ],
-    "checked": "2026-11-29"
+    "checked": "2026-12-01"
    },
    {
     "date": "2026-11-09",
