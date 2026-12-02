@@ -1,0 +1,245 @@
+{
+  "unit": "Q-GEN-BIO-ORIGIN-1",
+  "handle": "spartacus242",
+  "statement_sha256": "d9cef7b80fcfe8aa0597fd67e2c4d08cc798ee49cd2390b40856412c9ae7300e",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 18164634,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Origins-of-life researchers working on aqueous geochemistry, mineral interfaces and planetary transport",
+    "text": "Each question follows a material or a chemical difference from where it originates to where it could matter. On calcite, separate collection from two sectors could show that buried aspartate retains the handedness bias initially seen at a surface. Local excess and total recovered mass both matter because opposite sectors can cancel. In pond ice, winter drainage and the first thaw may feed a shore at different times. Following phosphate into brine, minerals and meltwater distinguishes a real shift in delivery from concentration in a few drops of trapped brine.\n\nFor meteoritic glycine, evaporation from one grain and capture on another are only the first steps. Delivery also depends on atmospheric dilution and whether intact glycine remains on the recipient during descent. For a vent pore, a difference in pH can persist in a closed pocket even as the part that receives fresh material loses its gradient. The useful measurement follows the two sides of each wall through a flow reversal and verifies that water there is actually renewed. For the volcanic lake, track sulfur deposited during the eruption itself. Its loss to photolysis after the haze clears can be compared with its losses before that point and by other routes. A large percentage of a tiny inventory would still be a tiny supply.\n\nThe five proposals put bounds on particular origin scenarios. Unknown early atmospheric compositions, the geometry of natural pores and the hydrology of ancient ponds limit how directly an analogue transfers to the early Earth. Independent researchers would need to test novelty and the links to the larger problem."
+  },
+  "started": "2026-12-02T17:14:48Z",
+  "finished": "2026-12-02T18:14:34Z",
+  "candidates": [
+    {
+      "domain": "Biology - origins of biochemical handedness",
+      "headline": "Can weathering release a buried preference for one amino-acid handedness?",
+      "question": "When a calcite crystal grows in water containing equal amounts of D- and L-aspartate, can later weathering of mirror-related growth sectors deliver opposite enantiomeric excesses to separate water films after the original adsorbing faces have been buried?",
+      "alternatives": [
+        "Does the handedness selected at a calcite face survive overgrowth and reappear in the water dissolving that sector?",
+        "Can two locally separated weathering flows receive opposite aspartate biases from the buried growth layers of one originally racemate-fed crystal?"
+      ],
+      "motivation": "Face-selective adsorption gives a bias at an exposed surface. An early-Earth water film could inherit it at a later time only if growth preserves enough of the selected material and the two sectors discharge into waters that have yet to mix.",
+      "presuppositions": [
+        "Mirror-related faces with opposite initial adsorption biases can be identified on the same calcite specimen.",
+        "Sector-specific water films can remain separate for a measurable interval, and burial, washing and dissolution can be distinguished."
+      ],
+      "answer_test": "Expose paired faces to isotopically marked racemic aspartate and verify the initial adsorption bias on companion specimens. Grow a clean calcite layer, wash away free solute and collect independent dissolution fractions from each sector as erosion reaches the buried layer. Measure both amounts and signed enantiomeric excess of the labeled material in the water and residual solid. Include cleavage faces, blank rinses, and specimens without overgrowth. Opposite signs that track the labeled depth and cancel in a mass-weighted pooled sample support storage and later local release. An equal mixture recovered from each sector despite initial selectivity bounds preservation. Unequal recovery requires a measured D/L balance before interpreting its sign.",
+      "significance": "This would test whether a mineral surface can pass a chiral starting condition to a later aqueous environment after the surrounding water has changed.",
+      "nearest_prior": "Hazen and colleagues recovered different enantiomer ratios from exposed calcite faces. Kim and colleagues established that amino acids including aspartate can be incorporated into growing calcite. The test follows a particular biased layer through burial and sector-specific release into fresh water.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a mineral can store and later export spatially separated differences in molecular handedness.",
+        "deletion_test": "Aspartate adsorbs, becomes enclosed or is lost during growth, and enters water during weathering irrespective of the existence of a chiral assay.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.101085998",
+          "title": "Selective adsorption of L- and D-amino acids on calcite: Implications for biochemical homochirality",
+          "first_author": "Hazen",
+          "year": 2001
+        },
+        {
+          "id": "doi:10.1038/nmat4631",
+          "title": "Tuning hardness in calcite by incorporation of amino acids",
+          "first_author": "Kim",
+          "year": 2016
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "An enduring local bias would supply a concrete starting condition for scenarios of prebiotic chiral selection in carbonate environments. Opposite local signs would leave the origin of a universal sign open."
+        }
+      ]
+    },
+    {
+      "domain": "Biology - astrobiology and phosphate availability",
+      "headline": "Which water carries a freezing pond's phosphate away?",
+      "question": "As a carbonate-rich pond freezes, drains brine and thaws, can transient formation and dissolution of ikaite shift dissolved orthophosphate export from winter brine into the first meltwater at unchanged starting phosphate inventory?",
+      "alternatives": [
+        "Under which carbonate and calcium conditions can mineral formation in pond ice delay phosphate release until the beginning of thaw?",
+        "Does first meltwater export an appreciable phosphate mass enriched relative to a conservative salt after brine has already drained from a freezing carbonate pond?"
+      ],
+      "motivation": "Ice exclusion alone concentrates salts together in brine. A cold calcium carbonate mineral may briefly take up phosphate, leave it behind during drainage, and release it into another water body when thaw begins. Nucleation and subsequent slow crystal growth need not give the same partitioning.",
+      "presuppositions": [
+        "A carbonate pond can freeze far enough to precipitate ikaite while permitting liquid brine to drain. Ikaite is hydrated calcium carbonate.",
+        "A conservative tracer remains dissolved and the receiver of winter drainage is distinct from the receiver or time of first thaw."
+      ],
+      "answer_test": "Compare freezing and thawing abiotic pond waters across carbonate-to-calcium ratios, recording mineral identity during cooling and warming. Collect the winter drainage, successive meltwater fractions and remaining solids. For each fraction measure phosphate mass and its ratio to a conservative solute verified to stay in solution. Compare open and sealed drainage, matched freeze extent and cooling history, and mineral-free controls. Define first thaw in advance by a fraction of total melt volume and report the whole cumulative release curve. Evidence requires phosphate missing from winter drainage to appear in the tracked solid inventory and then in early melt. Retained liquid pockets can cause a pulse by themselves and must be traced separately. A high concentration carrying negligible initial mass would supply little material.",
+      "significance": "The timing and location of phosphate delivery matter if prebiotic chemistry is assigned to a thaw-fed shore. A soluble inventory at summer evaporation maximum alone cannot specify that supply.",
+      "nearest_prior": "Toner and Catling studied carbonate control of dissolved phosphate. Hu and colleagues observed phosphate removal during ikaite precipitation in sea-ice experiments. Strohm and colleagues detected no clear phosphate uptake in their seeded-growth regime. The open question concerns where the phosphate mass goes during a complete freeze, drainage and thaw in carbonate pond water.",
+      "depth": {
+        "object_test": "The answer would be a fact about the timing and receiving water of a phosphate flux from a seasonally frozen carbonate pond.",
+        "deletion_test": "Dissolved salts and mineral grains can leave a basin at different times even in the absence of sampling or a chemical model.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/2014JC010079",
+          "title": "Laboratory study on coprecipitation of phosphate with ikaite in sea ice",
+          "first_author": "Hu",
+          "year": 2014
+        },
+        {
+          "id": "doi:10.1007/s10498-023-09418-z",
+          "title": "A Study on Ikaite Growth in the Presence of Phosphate",
+          "first_author": "Strohm",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1073/pnas.1916109117",
+          "title": "A carbonate-rich lake solution to the phosphate problem of the origin of life",
+          "first_author": "Toner",
+          "year": 2019
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "Quantifying the fraction carried by the first melt would establish or bound a seasonal source of accessible phosphate for prebiotic lake margins, under specified water compositions."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - atmospheric transport of prebiotic organic material",
+      "headline": "Can glycine reach the surface on a different grain from the one that brought it?",
+      "question": "Across plausible early-Earth entry columns, what fraction of intact glycine reaching the surface from an incoming dust grain can travel on a second mineral aerosol after escaping the original grain?",
+      "alternatives": [
+        "Does capture of vaporized glycine by a different particle contribute appreciably to surface delivery compared with survival on its incoming grain?",
+        "When a hot meteoritic grain releases glycine, do transfer to cooler aerosols and subsequent descent deliver an intact fraction distinguishable from direct deposition?"
+      ],
+      "motivation": "A glycine molecule leaving a hot grain can survive on a nearby cold collector. In an atmosphere it must first encounter another particle in diluting gas and remain associated long enough to be delivered. The probability of capture and the probability of surviving descent are separate constraints.",
+      "presuppositions": [
+        "A bounded range of entry conditions and atmospheric aerosol abundances can be specified independently of the proposed transport route.",
+        "Intact glycine on recipient particles can be distinguished from vapor deposited on apparatus and from fragments of the incoming grain."
+      ],
+      "answer_test": "Release isotope-marked glycine from analog grains with a second, refractory marker identifying donor fragments. Track intact labeled glycine in diluted gas, on compositionally distinguishable recipient particles, on the residual donor and on walls. Separate fragments before the recipient stage and compare no-recipient and dark controls. Determine capture and desorption or photochemical loss rates over plausible temperature and illumination histories. Propagate them through independently constrained dilution and descent histories to calculate surface-delivered mass on each carrier as well as a fraction of the incident inventory, with uncertainty. A laboratory transfer supports atmospheric delivery only if a meaningful mass survives transit; where uncertain aerosol abundance controls the answer, report the boundary as a function of that abundance.",
+      "significance": "This separates two possible routes for extraterrestrial amino acids to reach an early aqueous environment and could change how much supply is inferred from the surviving dust grains alone.",
+      "nearest_prior": "Glavin and Bada recovered intact glycine on a cold collector during heating of Murchison material and discussed atmospheric scavenging. DeLuca and colleagues measured differential loss of organic coatings from micrometeoroid analogues. The proposed quantity is a two-carrier surface-delivery fraction constrained by dilution, recapture and subsequent loss.",
+      "depth": {
+        "object_test": "The answer would be a fact about which particles transport intact extraterrestrial glycine across the atmosphere to the surface.",
+        "deletion_test": "Molecules escape, encounter particles and survive or break down during descent regardless of whether a laboratory collector exists.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1089/15311070152757456",
+          "title": "Survival of Amino Acids in Micrometeorites During Atmospheric Entry",
+          "first_author": "Glavin",
+          "year": 2001
+        },
+        {
+          "id": "doi:10.1029/2021JE007168",
+          "title": "Differential Ablation of Organic Coatings From Micrometeoroids Simulated in the Laboratory",
+          "first_author": "DeLuca",
+          "year": 2022
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "An upper bound or a substantial surviving flux would constrain an external source of prebiotic amino acids, conditional on an early atmosphere and dust supply. It would not identify where life began."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - chemical gradients in hydrothermal pores",
+      "headline": "Can an open vent pore keep its pH difference when the flow reverses?",
+      "question": "During a pressure-driven flow reversal in a weakly discharging alkaline vent, what fraction of mineral wall area retains a pH difference of its original sign between adjacent pores while both pores still exchange water with their source reservoirs within the cycle?",
+      "alternatives": [
+        "Do pore walls with access to renewed solutes retain a local pH contrast through seawater backflow, or is persistence confined to isolated pockets?",
+        "How does the volume displaced in a reversal change the overlap between accessible mineral surfaces and sustained contrasts in proton activity?"
+      ],
+      "motivation": "An apparently durable pH difference in a sheltered pocket is of limited value to chemistry requiring fresh material. Conversely, a shortcut around a wall might supply both sides but erase their contrast. The two conditions for a useful location must hold at the same part of the porous structure and at the same time.",
+      "presuppositions": [
+        "The considered range of pressure cycles includes weak discharge regimes in which local reversal is physically possible.",
+        "Mapped paired pores can be sampled at a spatial and temporal resolution that separates their water from the two bulk reservoirs."
+      ],
+      "answer_test": "Map communicating pores and bypass channels in intact abiotic chimney material. Under steady and reversing pressure histories with matched net throughflow, record pH on both sides of mapped walls and water exchange using independent conservative tracers in the two source reservoirs. Verify the tracers do not bind or interfere with the pH measurement. Compute the area and duration retaining the initial sign above several stated detection thresholds while both sides renew water within one period. Vary displaced volume relative to mapped pore volume. Compare results with steady-flow controls, an inert geometry-matched control and isolated pockets. A persistent joint area unlike that of isolated pockets or reservoir mixing would support accessible gradients. Its existence alone gives no energy-delivery rate or coupling to a reaction.",
+      "significance": "The joint measurement would constrain how much mineral surface in a reversing vent can simultaneously encounter renewed solutes and a sustained chemical contrast.",
+      "nearest_prior": "Crone and Wilcock modeled tidal forcing including conditions for reversal. Weingart and colleagues characterized gradients in two-dimensional precipitate systems under injection. Lee and colleagues studied natural vent material, filling macropores with silicone for membrane measurements. Unsealed paths around each wall during backflow are central here.",
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence and accessibility of pH differences across mineral walls during changing vent flow.",
+        "deletion_test": "Pore connectivity controls which waters meet and how fast they mix whether or not the walls are mapped.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/sciadv.adi1884",
+          "title": "Alkaline vents recreated in two dimensions to study pH gradients, precipitation morphology, and molecule accumulation",
+          "first_author": "Weingart",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1038/s41467-024-52332-3",
+          "title": "Osmotic energy conversion in serpentinite-hosted deep-sea hydrothermal vents",
+          "first_author": "Lee",
+          "year": 2024
+        },
+        {
+          "id": "doi:10.1029/2004GC000905",
+          "title": "Modeling the effects of tidal loading on mid\u2010ocean ridge hydrothermal systems",
+          "first_author": "Crone",
+          "year": 2005
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "A bound on the wall area meeting both conditions would constrain vent-origin scenarios in which reactions need continuing access to fresh solutes at naturally maintained gradients."
+        }
+      ]
+    },
+    {
+      "domain": "Biology - prebiotic environmental photochemistry",
+      "headline": "Can a clearing volcanic haze expose a lake's stored sulfite to sunlight?",
+      "question": "In a shallow anoxic lake receiving a volcanic sulfur pulse, what fraction of the sulfur deposited as dissolved S(IV) during the pulse can undergo direct aqueous photolysis after surface ultraviolet light has recovered to half its pre-eruption value?",
+      "alternatives": [
+        "Can a lake carry a substantial fraction of its pulse-derived sulfite into the returning sunlight, and under which ratios of haze clearance, water residence and dark chemical loss times?",
+        "How much deposited sulfite absorbs effective sunlight after the haze clears compared with the amount already lost during the dim interval?"
+      ],
+      "motivation": "Volcanic sulfur can contribute both dissolved sulfite or bisulfite and a haze that dims ultraviolet light. The dim episode can lengthen the lifetime of those solutes. Returning sunlight can act on that inventory only if seepage, outgassing and chemical sinks have left some of it in the illuminated water.",
+      "presuppositions": [
+        "A pulse is large enough to dim the surface flux below the stated recovery threshold for some interval. Dimmer and clearer histories lie within the bracketed atmosphere models.",
+        "Pulse-derived S(IV), the sum of dissolved sulfite and bisulfite for this budget, can be separated from background inputs and its competing loss terms estimated."
+      ],
+      "answer_test": "For specified lake depths, chemistry and mixing regimes, couple time-resolved plausible deposition and spectral attenuation histories to an aqueous mass balance. Define the returning-light time on the clearing limb by the surface photon flux weighted with a fixed reference sulfite photolysis action spectrum, with half of the clear-sky value as a reporting convention. Allow concentration, speciation, self-shielding and competing absorbers to determine the actual depth-integrated photolysis. Count moles of pulse-derived S(IV) first lost through direct photolysis after recovery and divide by moles deposited as S(IV) during the pulse. Test the loss terms in abiotic lake-water analogues using a marked pulse, paired dark controls and matched inputs with different light-recovery timing. Vary the reporting threshold, mixing, seepage and dark loss rates, and close the inventory. A zero residual at recovery rules out a delayed photon exposure in that regime. Report absolute moles per area alongside any large fraction.",
+      "significance": "The fraction bounds the volcanic sulfur inventory that can meet returning sunlight in one place. Actual product formation and historical eruption conditions would require independent evidence.",
+      "nearest_prior": "Ranjan and colleagues quantified dissolved sulfur from volcanism and its interaction with ultraviolet screening. Their later work included aqueous photolysis, estimated steady-state inventories and discussed transient volcanic and hazy episodes. The proposed quantity tracks the fate of a finite deposited cohort specifically after the clearing limb, including competition from nonphotochemical losses.",
+      "depth": {
+        "object_test": "The answer would be a fact about the fraction of volcanic sulfite that survives a dim interval and is then processed by returning sunlight in a lake.",
+        "deletion_test": "A volcanic haze clears and a lake inventory evolves on physical timescales regardless of how the interval is defined for reporting.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1029/2023AV000926",
+          "title": "Geochemical and Photochemical Constraints on S[IV] Concentrations in Natural Waters on Prebiotic Earth",
+          "first_author": "Ranjan",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1089/ast.2017.1770",
+          "title": "Sulfidic Anion Concentrations on Early Earth for Surficial Origins-of-Life Chemistry",
+          "first_author": "Ranjan",
+          "year": 2018
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "A high delayed fraction would support temporal overlap of a proposed prebiotic reagent with sunlight during recovery. A small upper bound would exclude this route for the tested volcanic lake conditions."
+        }
+      ]
+    }
+  ]
+}
