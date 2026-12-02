@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-22-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During postembryonic growth of the zebrafish posterior lateral line, does activa",
+  "statement": "During postembryonic growth of the zebrafish posterior lateral line, does activation of one neuromast change the probability that an unstimulated neuromast sharing its sensory neuron produces a mature daughter organ?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - sensory organ development",
+      "headline": "Can activity in one fish sensory organ change where another buds?",
+      "question": "During postembryonic growth of the zebrafish posterior lateral line, does activation of one neuromast change the probability that an unstimulated neuromast sharing its sensory neuron produces a mature daughter organ?",
+      "alternatives": [
+        "Can a flow cue delivered at one site alter developmental budding at another site innervated by the same afferent neuron?",
+        "Does a shared sensory neuron couple the activity of one posterior lateral-line organ to organ formation at a second, unstimulated site?"
+      ],
+      "motivation": "Innervation supports lateral-line organ development, and individual sensory neurons can contact multiple organs. This anatomy raises the possibility that a sensory history at one site influences where the receptor array grows at another.",
+      "presuppositions": [
+        "Individual afferents innervating two neuromasts can be identified in the fish and at the postembryonic stage under study.",
+        "One organ can be stimulated locally with a measurable afferent response and without a mechanical stimulus at the second organ. Neural activity can be reversibly suppressed while its connections remain in place."
+      ],
+      "answer_test": "Map the afferents of organ pairs in the same fish and follow development at recipient sites of comparable age, position and budding history. Randomize focal stimulation and sham. Compare its effect on the time to first mature daughter for recipients sharing the activated afferent and matched recipients with separate afferents. Repeat with reversible suppression of the shared afferent, including suppression alone. Monitor direct deflection, swimming, generalized efferent responses, parent survival and physical innervation. A selective remote effect lost on suppression supports coupling through afferent activity. A change confined to the stimulated organ bounds any remote effect if the recipients remain demonstrably capable of budding.",
+      "significance": "The result would tell whether a vertebrate sensory array can distribute the effects of local experience across a neuron's territory as the array grows.",
+      "nearest_prior": "Wada and colleagues established a role for innervation in lateral-line development. Liao and Haehnel mapped afferents contacting multiple posterior organs in larvae, and Christiansen and colleagues studied innervation during anterior lateral-line expansion. Shared connections must be confirmed directly at the posterior budding stage. The ledger's earlier zebrafish proposal concerns hair-cell orientation after injury inside a single organ.",
+      "depth": {
+        "object_test": "The answer would be a fact about signaling between sensory experience at one organ and organ production at another.",
+        "deletion_test": "A growing fish either changes its pattern of sensory-organ budding after activity elsewhere or it does not, independent of how those sites are classified.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1214004110",
+          "first_author": "Wada",
+          "year": 2013,
+          "title": "Innervation is required for sense organ development in the lateral line system of adult zebrafish"
+        },
+        {
+          "id": "doi:10.1152/jn.01108.2011",
+          "first_author": "Liao",
+          "year": 2012,
+          "title": "Physiology of afferent neurons in larval zebrafish provides a functional framework for lateral line somatotopy"
+        },
+        {
+          "id": "doi:10.1002/cne.70132",
+          "first_author": "Christiansen",
+          "year": 2026,
+          "title": "Innervation Drives Postembryonic Expansion of the Zebrafish Anterior Lateral Line System"
+        }
+      ]
+    },
+    "area": "Biology - sensory organ development"
+  },
+  "distinct_from_units": [
+    "Q-GEN-22"
+  ],
+  "statement_sha256": "035c04948eab9259161977a24b56b0c1e31b84f69a17920d8f68876a992b0e8f"
+}

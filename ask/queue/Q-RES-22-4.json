@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-22-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a single posterior implant between two natural teeth, does switching the cro",
+  "statement": "For a single posterior implant between two natural teeth, does switching the crown's only load-bearing proximal contact from the mesial neighbor to the distal one reverse the direction of error in locating an identical tap on the implant?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - restorative dentistry and oral sensation",
+      "headline": "Can a neighboring tooth change where a tap on an implant feels as if it landed?",
+      "question": "For a single posterior implant between two natural teeth, does switching the crown's only load-bearing proximal contact from the mesial neighbor to the distal one reverse the direction of error in locating an identical tap on the implant?",
+      "alternatives": [
+        "Can changing which adjacent tooth takes some of an implant's load shift perceived tap location from one side of the crown to the other?",
+        "With the point of loading fixed on the same implant crown, do localization errors follow the natural tooth receiving the transmitted force?"
+      ],
+      "motivation": "An implant lacks its own periodontal ligament. A natural tooth can respond mechanically when a neighbor is loaded, and touch can be detected around an implant restoration. Detecting contact does not establish how the nervous system assigns a location to it.",
+      "presuppositions": [
+        "The engaged contact can be reversed without a material change in crown motion, point of impact, applied pulse or other sensory cues, and load transfer to the intended neighboring tooth can be verified.",
+        "Participants can discriminate taps on the two natural teeth above chance, and tapping the implant does not force a choice when nothing is felt."
+      ],
+      "answer_test": "In a blinded within-person crossover, compare matched reversible crown contacts that engage the mesial tooth only, distal tooth only, or neither. Apply a calibrated passive load at the same point with the jaw open. Verify which neighboring tooth moves and how much, match implant motion, and mask sound and manipulation cues. Randomly interleave direct taps on each tooth, implant taps and sham trials. Estimate the front-to-back bias from the full distribution of responses, including uncertain and undetected trials. A reversal with the contact side supports a causal effect on localization. A narrow bound despite verified transfer and successful control discrimination would show how robust localization is to this change. The test does not identify a unique receptor.",
+      "significance": "The result would help explain why a load applied to a restoration may be felt at a neighboring tooth and what information patients' reports of local bite pressure carry.",
+      "nearest_prior": "Johnsen and Trulsson measured responses of human periodontal afferents consistent with mechanical coupling between natural teeth. Lopez and colleagues tracked interproximal contact strength and tactile detection around implant crowns. Varying the side of contact while measuring perceived location tests a different consequence of mechanical coupling.",
+      "depth": {
+        "object_test": "The answer would be a fact about how forces transmitted between an implant restoration and natural teeth affect the location of a tactile percept.",
+        "deletion_test": "A person who feels a bite load at a particular location has a percept influenced by the mechanical contacts and sensory pathways in their jaw, with or without a written test.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/jopr.70208",
+          "first_author": "Lopez",
+          "year": 2026,
+          "title": "Early changes in interproximal contact and tactile sensitivity around implant‐supported restorations: An 18‐month prospective study"
+        },
+        {
+          "id": "doi:10.1152/jn.00537.2002",
+          "first_author": "Johnsen",
+          "year": 2003,
+          "title": "Receptive Field Properties of Human Periodontal Afferents Responding to Loading of Premolar and Molar Teeth"
+        }
+      ]
+    },
+    "area": "Medicine - restorative dentistry and oral sensation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-22"
+  ],
+  "statement_sha256": "6663508067ef80cf29ef368cd7155d77efc9af78daf487ea8a073c47b27abd11"
+}

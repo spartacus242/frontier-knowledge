@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-22-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a smooth bump with a positive-curvature cap and a negative-curvature skirt g",
+  "statement": "Can a smooth bump with a positive-curvature cap and a negative-curvature skirt give an unpinned five-sided bubble in a dry monolayer foam a critical seed size separating collapse from attraction to a finite area?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - soft matter and foam coarsening",
+      "headline": "Can a single bump give a five-sided bubble both a minimum seed size and a stable larger size?",
+      "question": "Can a smooth bump with a positive-curvature cap and a negative-curvature skirt give an unpinned five-sided bubble in a dry monolayer foam a critical seed size separating collapse from attraction to a finite area?",
+      "alternatives": [
+        "Can larger pentagonal seeds converge on one size while smaller ones disappear on the same smooth bump when films and neighboring bubbles are free to move?",
+        "Does the outer zero of gas exchange predicted for a centered five-sided cell on a localized bump survive lateral displacement, deformation and rearrangement of the surrounding foam?"
+      ],
+      "motivation": "The ideal curved-film growth law changes the sign of gas uptake in a five-sided cell when its integrated Gaussian curvature crosses pi/3. Over nested footprints centered on a bump the integral can rise above that value on the cap and fall back below it on the skirt. A real bubble has movable sides, junctions and neighbors, so an attracting area in a concentric calculation need not stabilize a physical cell.",
+      "derivation": "For a surface of revolution given by height h(r), the integrated curvature of a centered disk of radius r is 2*pi*(1 - 1/sqrt(1+h'(r)^2)) for a regular center. A bump that flattens at infinity and has a single peak slope greater than sqrt(11)/5 therefore admits two crossings for circular reference footprints. The inside crossing gives outward feedback on size deviations and the outside crossing gives restoring feedback. For a five-sided cell the relevant integral is over its measured polygon, and motion of that polygon can destroy either prediction.",
+      "presuppositions": [
+        "A dry quasi-two-dimensional cell can be held between smooth plates at effectively constant normal spacing and can exchange gas with its neighbors.",
+        "The bump allows the required curvature integrals on physically realizable five-sided footprints. Gas relaxation should be resolvable before unrelated changes of the surrounding foam erase the prepared state."
+      ],
+      "answer_test": "Prepare similar central pentagons of different sizes in matched five-neighbor arrangements. Release all junctions and track gas content (using pressure and volume), surface area, integrated curvature, centroid and side count. Compare collapse below the inner crossing with convergence from above and below the outer crossing. Perturb both gas content and a neighboring bubble asymmetrically. Require return over several measured relaxation times with the tracked bubble retaining five sides, and count escape or topology changes as failures of joint stability. Use a shallow bump and map the plate separation, wetness and contact-line pinning independently. A stationary area with a pinned junction or transient passage through zero gas exchange is insufficient.",
+      "significance": "The result would determine whether smooth substrate curvature alone can select the size of an individual cell in a freely rearranging foam despite gas exchange that normally makes a pentagon shrink.",
+      "nearest_prior": "Avron and Levine derived the curvature-dependent gas-transfer law. Roth and colleagues tested coarsening on a dome. Peczak and colleagues modeled curvature-dependent stability in grain growth, and Mughal and colleagues studied lateral bubble motion on a toroidal surface. The remaining issue is stability to both gas exchange and lateral or topological perturbations for the same pentagon on one bump.",
+      "depth": {
+        "object_test": "The answer would be a fact about joint geometrical and diffusive stability in a foam whose films can move.",
+        "deletion_test": "Gas redistribution, bubble displacement and changes in the number of sides would continue on a curved substrate even if the governing equation had never been written.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.69.208",
+          "first_author": "Avron",
+          "year": 1992,
+          "title": "Geometry and foams: 2D dynamics and 3D statics"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.86.021402",
+          "first_author": "Roth",
+          "year": 2012,
+          "title": "Coarsening of a two-dimensional foam on a dome"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.48.4470",
+          "first_author": "Peczak",
+          "year": 1993,
+          "title": "Monte Carlo studies of grain growth on curved surfaces"
+        },
+        {
+          "id": "doi:10.1098/rsfs.2016.0106",
+          "first_author": "Mughal",
+          "year": 2017,
+          "title": "Curvature driven motion of a bubble in a toroidal Hele-Shaw cell"
+        }
+      ]
+    },
+    "area": "Physics - soft matter and foam coarsening"
+  },
+  "distinct_from_units": [
+    "Q-GEN-22"
+  ],
+  "statement_sha256": "47fc36939a1a82a8c2d64b1b783e4cda9609e4edc398a3bd3cb411fc5ac353ba"
+}

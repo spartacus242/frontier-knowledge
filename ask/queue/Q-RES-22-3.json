@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-22-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In spontaneous double-ovulation cycles, is the fraction of cervix-origin uterine",
+  "statement": "In spontaneous double-ovulation cycles, is the fraction of cervix-origin uterine waves reaching both tubal corners higher when one follicle ruptures on each ovary than when both rupture on the same ovary?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - human reproductive physiology",
+      "headline": "Can one uterine wave reach both tubal corners when both ovaries release an egg?",
+      "question": "In spontaneous double-ovulation cycles, is the fraction of cervix-origin uterine waves reaching both tubal corners higher when one follicle ruptures on each ovary than when both rupture on the same ovary?",
+      "alternatives": [
+        "Does the laterality of two ovulating follicles predict whether a single periovulatory contraction reaches both uterine cornua?",
+        "When both ovaries are about to ovulate, does bilateral coverage arise more often within individual cervix-origin waves than it does during same-ovary double ovulation?"
+      ],
+      "motivation": "Periovulatory waves often run toward the side of a dominant follicle. Equal total activity on both sides during bilateral ovulation could arise through a single wave reaching both corners, through successive one-sided waves, or through different patterns in different individuals.",
+      "presuppositions": [
+        "Serial observations can confirm two follicular ruptures, their sides and the interval of the wave recordings relative to ovulation.",
+        "Continuous wavefronts can be resolved at both cornua without merging independent events or labeling activity that started at a cornu as a wave originating at the cervix."
+      ],
+      "answer_test": "Compare spontaneous cycles with two confirmed ruptures, grouped by their distribution across ovaries. Match periovulatory timing, maturity of both follicles, measured hormone levels and uterine anatomy, preferentially comparing cycles from the same person. Combine electrical activation maps with time-resolved coronal wall motion. Classify each cervix-origin wave as reaching both corners, one, or neither using prespecified continuity and timing criteria. Compare the bilateral-wave fraction at the cycle level while accounting for repeated waves and people. Report alternating unilateral waves separately. A precise null caps the size of the laterality association. Uncertain wave continuity makes the two biological explanations indistinguishable.",
+      "significance": "The result would clarify whether uterine motility can recruit both routes within the same periovulatory event. Measurements of wave paths alone cannot establish the path of sperm or the cause of the directional signal.",
+      "nearest_prior": "Wang and colleagues mapped peristalsis relative to the side of a dominant follicle. Nakashima and colleagues observed uterine waves with different origins, including cornual activity. Martin and colleagues documented large follicles on the same or opposite ovaries. None of these observations establishes a difference in same-wave bilateral coverage between the two confirmed double-ovulation configurations.",
+      "depth": {
+        "object_test": "The answer would be a fact about spatial coordination of uterine muscle activity around naturally occurring ovulation.",
+        "deletion_test": "Follicles mature on particular sides and each uterine contraction follows a physical path whether anyone records the cycle or not.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s44294-023-00003-x",
+          "first_author": "Wang",
+          "year": 2024,
+          "title": "Noninvasive imaging of 4D electrical activation patterns of uterine peristalsis during normal menstrual cycles"
+        },
+        {
+          "id": "doi:10.1017/S0001566000003470",
+          "first_author": "Martin",
+          "year": 1991,
+          "title": "Excessive Follicular Recruitment and Growth in Mothers of Spontaneous Dizygotic Twins"
+        },
+        {
+          "id": "doi:10.1002/rmb2.12295",
+          "first_author": "Nakashima",
+          "year": 2019,
+          "title": "Study of uterine kinetics in nonpregnant women using cine‐mode magnetic resonance imaging"
+        }
+      ]
+    },
+    "area": "Medicine - human reproductive physiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-22"
+  ],
+  "statement_sha256": "e5499604438631ff14daf38f0950e13f296d0e24cc8f7100c2eb3a3a008ecf9d"
+}
