@@ -1,0 +1,227 @@
+{
+  "unit": "Q-GEN-15",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 8574822,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Behavioral ecologists, movement-disorder and respiratory physiologists, and experimental physicists reviewing candidate questions",
+    "text": "The crab comparison gives the same individual the same balanced shell after two opposite loads. The direction of the first foot placement can distinguish a residual adjustment from the crab's usual asymmetry. The floral question asks whether a visit changes a second flower's field enough to affect another bee. Measuring that field and replaying it at its natural strength matters because an internal plant voltage has no direct behavioral interpretation.\n\nFor Parkinson's disease, the physical clearance at the test doorway is identical after both practice conditions. A width-specific difference in subsequent freezing would reveal an effect of recent experience, while leaving room for both motor adaptation and apprehension. For diaphragm paralysis, a paradoxical movement early in inspiration can reverse before the breath ends. Measuring each lung at both boundaries of the same breath allows a signed volume balance and a comparison with nearby ordinary breaths.\n\nFor silicone, the quantity of interest is how much charge a fresh pair of surfaces exchanges on first contact at a given location. Measuring this across the edge of a previously contacted patch tests how far its influence reaches after discharge. The initial literature and ledger screens identified related experiments. The five proposals still require independent review of novelty and feasibility."
+  },
+  "started": "2026-12-02T11:12:43Z",
+  "finished": "2026-12-02T11:22:21Z",
+  "candidates": [
+    {
+      "domain": "Biology - animal locomotion and balance",
+      "question": "When a land hermit crab's shell returns to its original balance, does the first step carry a compensatory bias set by which side of the shell was previously weighted?",
+      "alternatives": [
+        "In Coenobita rugosus, do opposite lateral load histories leave opposite first-step adjustments in the same balanced shell?",
+        "After walking with an off-center load, does a crab briefly place its feet as though the shell still pulled to its former side?"
+      ],
+      "motivation": "Land hermit crabs can regain balance while carrying a newly extended shell. Their bodies and shells are already asymmetric. A within-animal reversal of the load would reveal whether a learned or retained component of balance outlasts the load itself.",
+      "presuppositions": [
+        "A ballast can move laterally or return to center without changing the shell exterior or total mass. Side offsets can be matched in mechanical effect around each animal's neutral position.",
+        "Walking under the offset produces a measurable compensation. Starting pose, shell yaw, substrate and leading leg can be recorded at the neutral test.",
+        "Comparable bouts of unloaded walking, loaded standing and sham ballast movement can control for handling, immediate lean and some effects of fatigue."
+      ],
+      "answer_test": "Counterbalance left and right loading in the same animals with recovery between bouts. Restore neutral balance during supported rest and measure the first lateral foot placement relative to the body and to that animal's neutral baseline. Follow later steps through washout. Look for reversal with prior torque and the sign expected from the animal's measured compensation while loaded. Estimate uncertainty across animals. A stable zero difference after verified compensation bounds its persistence to the first unloaded step. Even a reversible aftereffect alone cannot localize neural storage or exclude an asymmetric muscle state.",
+      "significance": "This would establish whether a crab's coordination can carry information about the former balance of its replaceable shell into a step made under different mechanics.",
+      "nearest_prior": "Sonoda and colleagues changed shell extent and observed locomotion while the extension remained. Herreid and Full described asymmetry in the walking pattern of another land hermit crab. The proposed comparison restores identical balance before observing the first step.",
+      "recommended_solving_method": "Track body pose, shell orientation and first foot contact during a within-animal, counterbalanced load-and-release comparison.",
+      "depth": {
+        "object_test": "The answer would be a fact about the balance adjustment a living crab retains after a load on its shell is recentered.",
+        "deletion_test": "An animal still has a first step and a load history regardless of whether anyone records its gait.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1098/rsbl.2012.0085",
+          "first_author": "Sonoda",
+          "year": 2012,
+          "title": "Hermit crabs perceive the extent of their virtual bodies"
+        },
+        {
+          "id": "doi:10.1242/jeb.120.1.283",
+          "first_author": "Herreid",
+          "year": 1986,
+          "title": "Locomotion of Hermit Crabs (Coenobita Compressus) on Beach and Treadmill"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - pollinator sensory ecology",
+      "question": "Can a bumblebee landing on one flower of a Petunia integrifolia plant change the electric field at an untouched flower enough to influence where the next bumblebee lands?",
+      "alternatives": [
+        "Can the electrical effect of one visit alter the attractiveness of another flower on the same plant while its nectar remains intact?",
+        "Does reproducing the natural field transient at an unvisited corolla reproduce a change in the next bee's landing choice?"
+      ],
+      "motivation": "Bumblebees learn floral electric fields, and electric stimuli produce signals elsewhere in plants. Bee charge can also elicit floral odor. Transmitting an externally detectable signal to an untouched flower could alter a bee's choice even though the earlier visitor took no nectar there.",
+      "presuppositions": [
+        "Test flowers can be matched for reward, developmental stage, orientation and background field. The visiting and choosing bees can be observed independently in a controlled system.",
+        "The airborne field near a target corolla and its natural variability can be estimated over the interval between visits. Propagation inside a plant need not yield a detectable field outside it.",
+        "A donor visit can be hidden from the choosing bee and airflow, vibration and scent controlled. Field replay and cancellation can approximate the measured spatial pattern over the bee's approach without introducing a sensory cue of their own."
+      ],
+      "answer_test": "First map the external field near untouched flowers after real landings and sham events. At matched delays compare landing choices between equally rewarding targets with the visit-induced field intact or locally cancelled, and test replay at its measured amplitude without a donor visit. Randomize sides and use independent bees and plants. Concordant choice effects under the real transient and replay, lost with cancellation, support a causal contribution. Bounds on the field or on choice at its natural strength would constrain the effect even if bees respond to an amplified control.",
+      "significance": "The result would show whether a floral cue can convey visit history across flowers and thereby change the distribution of visits among equally rewarding blossoms.",
+      "nearest_prior": "Clarke and colleagues studied field learning by bees. Woodburn and colleagues measured plant electrical responses. Montgomery and colleagues studied charge-induced volatile emissions. A landing choice by a second bee at a different flower of the original plant links plant-scale electrical changes to foraging.",
+      "recommended_solving_method": "Combine external field mapping with blinded choice observations at sham, replay and cancellation targets.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial reach of an electrical cue generated during pollination and its effect on a second pollinator.",
+        "deletion_test": "A plant, its electric field and an approaching bee would interact even if every study and apparatus disappeared.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1230883",
+          "first_author": "Clarke",
+          "year": 2013,
+          "title": "Detection and Learning of Floral Electric Fields by Bumblebees"
+        },
+        {
+          "id": "doi:10.1088/1742-6596/2702/1/012012",
+          "first_author": "Woodburn",
+          "year": 2024,
+          "title": "Electrostatic detection and electric signalling in plants: do flowers act as antennas?"
+        },
+        {
+          "id": "doi:10.1007/s00114-021-01740-2",
+          "first_author": "Montgomery",
+          "year": 2021,
+          "title": "Bumblebee electric charge stimulates floral volatile emissions in Petunia integrifolia but not in Antirrhinum majus"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - Parkinson's disease and gait freezing",
+      "question": "In people with Parkinson's disease who freeze at doorways, does practicing with temporarily widened shoulders increase freezing at the same doorway on the first crossings after natural shoulder width is restored?",
+      "alternatives": [
+        "Does a recent reduction in usable clearance shift the doorway width at which a person with Parkinson's disease freezes once clearance has returned to baseline?",
+        "At identical present body and doorway widths, can the width carried during the preceding crossings change the probability of a motor block?"
+      ],
+      "motivation": "Narrow doorways can provoke freezing, and participants can adjust how they approach apertures when carrying an object wider than their body. Recent clearance experience might therefore continue to set the boundary for freezing in a patient whose actual clearance has already recovered.",
+      "presuppositions": [
+        "A person's doorway-width response can be estimated with sufficient repeatability, including a range away from floor and ceiling effects. Crossings can be assessed with clinical supervision and fall protection.",
+        "A removable shoulder extension and an equal-mass sham can give different effective widths with comparable effort and without forcing an unnatural gait. A change in approach rotation can confirm adaptation while worn.",
+        "Trial order, medication state, rest interval and experimenter cues can be balanced. Video scorers can assess freezing without seeing the prior load condition."
+      ],
+      "answer_test": "Counterbalance practice at natural and increased effective width using matched sham and extension loads. Test the first unencumbered approaches at individually selected near-boundary doorways and at a much wider opening, repeating independent blocks after washout. Compare within-person change in freezing probability and the shape of its dependence on doorway width. An excess confined to the formerly tight widths supports an experience-dependent clearance effect. A generalized increase also seen on an open approach is compatible with fatigue or stress. A persisting width-specific effect leaves learned apprehension and motor recalibration as possible contributors.",
+      "significance": "The result would establish whether two patients' approaches, or the same patient's approaches at different times, can differ in motor-block risk simply because the preceding clearance demands differed.",
+      "nearest_prior": "Cowie and colleagues changed doorway width. Cohen and colleagues compared imagined with executed passage at natural body width. Higuchi and colleagues tested altered body width during passage in a separate population. Here the physical constraint has been removed when freezing is scored.",
+      "recommended_solving_method": "Use a counterbalanced, within-person doorway task with blinded scoring of the immediate post-removal probes.",
+      "depth": {
+        "object_test": "The answer would be a fact about what determines the threshold for a real motor block in Parkinson's disease.",
+        "deletion_test": "A patient's recent experience of clearance and the presence or absence of a freeze on the next crossing remain physical events.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/mds.23990",
+          "first_author": "Cowie",
+          "year": 2011,
+          "title": "Doorway-provoked freezing of gait in Parkinson's disease"
+        },
+        {
+          "id": "doi:10.1016/j.neuropsychologia.2011.10.014",
+          "first_author": "Cohen",
+          "year": 2011,
+          "title": "Freezing of gait is associated with a mismatch between motor imagery and motor execution in narrow doorways, not with failure to judge doorway passability"
+        },
+        {
+          "id": "doi:10.1007/s00221-006-0525-4",
+          "first_author": "Higuchi",
+          "year": 2006,
+          "title": "Locomotion through apertures when wider space for locomotion is necessary: adaptation to artificially altered bodily states"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - sleep physiology and unilateral diaphragm paralysis",
+      "question": "During unobstructed shallow breaths in unassisted REM sleep in people with unilateral diaphragm paralysis, does the lung on the paralyzed side end inspiration with less air than it held at the start, and how much does this subtract from inhaled volume?",
+      "alternatives": [
+        "How much of the volume shortfall in a REM hypopnea in unilateral diaphragm paralysis is attributable to a negative end-inspiratory volume change on the affected side?",
+        "When the intact lung fills during an unassisted REM hypopnea, does loss of volume in the opposite lung persist through the end of the same inspiration?"
+      ],
+      "motivation": "People with weakness or paralysis of one hemidiaphragm can have shallow breathing and hypoxemia in REM sleep. Dynamic imaging in one ventilated patient with spontaneous effort showed a biphasic pattern consistent with intrabreath redistribution. For net inspired volume, the important distinction is whether any loss persists at the end of inspiration.",
+      "presuppositions": [
+        "A cohort with isolated unilateral paralysis can provide scorable spontaneous REM events and comparable regular breaths in the same posture. Coexisting upper-airway obstruction and arousals can be identified.",
+        "Side-resolved volume estimates have adequate spatial coverage and timing, and can account for motion of the diaphragm and mediastinum. Their sum can be checked against the integrated airway flow.",
+        "An affected-minus-baseline change and the signed change on the affected side during an event answer different questions. Both can be estimated with breath-to-breath uncertainty."
+      ],
+      "answer_test": "Synchronize side-resolved, motion-corrected measurements of lung gas volume with airway flow, respiratory effort and sleep staging. Within each person and posture, compare hypopneas with nearby regular breaths. For both sides calculate end minus start of inspiration and their sum. A negative affected-side change subtracts its absolute volume from intact-side gain on that breath. Partition the shortfall versus matched regular breaths into the two changes from baseline, reporting uncertainty and agreement with airway flow. Early contralateral volume loss followed by full recovery makes no direct negative end-volume contribution. Regional volume changes alone do not demonstrate the path of gas movement.",
+      "significance": "The result would identify which lung supplies or loses volume during REM hypopneas and quantify a mechanical contribution that oximetry, effort and total airflow alone cannot separate.",
+      "nearest_prior": "Baltzan and colleagues described positional REM hypoxemia. Steier and colleagues measured disordered breathing and respiratory drive. Miyoshi and colleagues observed regional changes during assisted ventilation. The proposed endpoint quantifies the signed end-inspiratory contribution during unassisted REM events.",
+      "recommended_solving_method": "Combine polysomnography with calibrated bilateral volume imaging and analyze matched breath pairs within each sleeping position.",
+      "depth": {
+        "object_test": "The answer would be a fact about how unilateral diaphragm paralysis changes the distribution and total volume of air in the lungs during sleep.",
+        "deletion_test": "The two lungs still change volume during a breath independently of the availability of imaging or sleep-stage records.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.5664/jcsm.1662",
+          "first_author": "Baltzan",
+          "year": 2012,
+          "title": "Unilateral Hemidiaphragm Weakness Is Associated with Positional Hypoxemia in REM Sleep"
+        },
+        {
+          "id": "doi:10.1183/09031936.00018808",
+          "first_author": "Steier",
+          "year": 2008,
+          "title": "Sleep-disordered breathing in unilateral diaphragm paralysis or severe weakness"
+        },
+        {
+          "id": "doi:10.1093/ajrccm/aamaf148",
+          "first_author": "Miyoshi",
+          "year": 2026,
+          "title": "Pendelluft-like phenomenon due to paralyzed diaphragm revealed by dynamic digital radiography"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - contact electrification of soft materials",
+      "question": "After repeated contacts on one half of a polydimethylsiloxane sheet, does the tendency to acquire negative charge on the next contact spread into the untouched half while the discharged sheet rests?",
+      "alternatives": [
+        "Can an untouched region of silicone develop the first-contact charging bias of an adjacent, previously pressed patch during contact-free rest?",
+        "Does the transition in fresh-contact charge across the edge of a conditioned region broaden into virgin material as a function of waiting time?"
+      ],
+      "motivation": "Repeated normal contacts can leave nominally identical silicone samples with a persistent ordering in their tendency to charge. Contact also smooths fine surface features. Conditioning a bounded region creates a spatial test of whether the state controlling later charging stays inside the original footprint.",
+      "presuppositions": [
+        "Conditioned and virgin PDMS give resolvable first-contact charge contrast after discharge, and the original contact footprint and the readout's spatial resolution can be bounded independently.",
+        "Fresh discharged probes from a common batch have reproducible geometry and contact pressure. Each location can be read on an independent specimen so earlier readouts cannot alter it.",
+        "Humidity, contamination, mechanical relaxation and residual electric fields are measurable or bounded with sham and remote-site controls. A small measured net charge alone cannot establish local neutrality."
+      ],
+      "answer_test": "Image the conditioned edge and map first-contact charge with a fresh probe across it, using independent sheets for each read at each distance and waiting time. Compare with unconditioned sheets and the initial edge profile. Estimate the transition location, width and uncertainty while the far conditioned region retains measurable contrast. For evidence of spread, require a reproducible bias on the virgin side beyond the original footprint, measurement blur and residual-field controls that extends farther with time. A stationary edge gives an upper bound over the tested times. Loss of all contrast prevents a width estimate. A widening profile alone would leave the physical carrier undetermined.",
+      "significance": "A measured propagation distance would constrain models for contact history in silicone. Purely immobile smoothing confined to the stamped footprint cannot by itself account for a charging response that extends progressively beyond that footprint.",
+      "nearest_prior": "Sobarzo and colleagues connected repeated contact to later charging and roughness. Pertl and colleagues studied how deposited charge appears during relaxation. Kim and colleagues studied transport of siloxanes during surface patterning. The proposed observable is new charge transferred on the next contact outside the conditioned area.",
+      "recommended_solving_method": "Map single-contact charge as a function of position and waiting time across an independently imaged boundary.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial evolution of the material state that sets charge transfer between contacting polymers.",
+        "deletion_test": "A previously pressed region would retain, lose or transmit its influence on later contact charging in the absence of any literature on electrification.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-024-08530-6",
+          "first_author": "Sobarzo",
+          "year": 2025,
+          "title": "Spontaneous ordering of identical materials into a triboelectric series"
+        },
+        {
+          "id": "doi:10.1103/lcsm-xxty",
+          "first_author": "Pertl",
+          "year": 2025,
+          "title": "No Time for Surface Charge: How Bulk Conductivity Hides Charge Patterns from Kelvin Probe Force Microscopy in Contact-Electrified Surfaces"
+        },
+        {
+          "id": "doi:10.1021/la1018746",
+          "first_author": "Kim",
+          "year": 2010,
+          "title": "Hydrophobically Recovered and Contact Printed Siloxane Oligomers for General-Purpose Surface Patterning"
+        }
+      ]
+    }
+  ]
+}
