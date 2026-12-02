@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-RH-LEAN-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the proof's cyclotomic tower, does forbidding all its short Frobenius triple",
+  "statement": "For the proof's cyclotomic tower, does forbidding all its short Frobenius triples reduce the maximum number of heavy places by an unbounded factor beyond forbidding just the equally spaced triples?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - additive and multiplicative combinatorics",
+      "question": "For the proof's cyclotomic tower, does forbidding all its short Frobenius triples reduce the maximum number of heavy places by an unbounded factor beyond forbidding just the equally spaced triples?",
+      "alternatives": [
+        "Are the two extremal packing numbers within a fixed multiplicative constant at the proof's prime and tower cutoffs?",
+        "Can arbitrarily more heavy places be retained when only the exponent pattern (0,i,2i) is forbidden?"
+      ],
+      "motivation": "The construction assigns the higher archimedean weight to a subset of one congruence class. Its sparsity condition excludes three hits anywhere along a short prime-power orbit. The familiar midpoint obstruction only sees equal steps in the exponent.",
+      "presuppositions": [
+        "For fixed admissible P and scales from any admissible D use s=D.towerExp, L=(r+1-m)5r, modulus q_1=P.q_1(s), and l_0(s) exactly as in AdmissibleData. Let C_s be all units modulo q_1 reducing to -1 modulo q_0. The two maxima range over subsets of this full coset, independently of the particular D.bPlaces chosen.",
+        "For each prime ell<=L project to units modulo the largest divisor of q_1 prime to ell. On that projection forbid triples sigma,tau,rho from the subset with tau/sigma=+/-ell^i and rho/sigma=+/-ell^j, independently signed, with 0<i<j<l_0(s). Use exactly the source convention, with no extra distinctness condition on projected elements. A_all is the maximum under all these tests; A_mid uses just j=2i."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the extremal size of sets avoiding two different families of multiplicative patterns in the same tower.",
+        "deletion_test": "The finite groups, projections and forbidden triples determine both packing numbers exactly.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove A_mid/A_all<=C(P) along all sufficiently large admissible scales, or construct fixed P and admissible scales for which the ratio diverges. A_mid>=A_all, and the seed's sparse set makes the denominator positive.",
+      "askable_because": "The interaction of signed Frobenius powers, the prime-to-ell projections and the growing cutoff comes from the construction of the b-places. An ordinary progression-free subset of an interval has none of these simultaneous projection requirements. The finite packing question survives withdrawal, while its role in assigning automorphic weights depends on the tower construction."
+    },
+    "area": "Mathematics - additive and multiplicative combinatorics"
+  },
+  "distinct_from_units": [
+    "Q-NOW-RH-LEAN-1"
+  ],
+  "statement_sha256": "ffd8b449847ac16f528a9cebbba8cc4b8084af0f1a69d03f9d339ae2813e3047"
+}

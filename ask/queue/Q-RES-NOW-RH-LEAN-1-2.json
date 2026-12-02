@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-RH-LEAN-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do the ramified Poincaré images in the proof cover the stated fraction of the go",
+  "statement": "Do the ramified Poincaré images in the proof cover the stated fraction of the good target with a constant times the dimensionally necessary number of translates?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - representation theory of automorphic forms",
+      "question": "Do the ramified Poincaré images in the proof cover the stated fraction of the good target with a constant times the dimensionally necessary number of translates?",
+      "alternatives": [
+        "Can the logarithm in the arithmetic translate count be removed while retaining the same target dimension and coverage fraction?",
+        "Can overlaps among these translated arithmetic subspaces force an unbounded covering cost after normalization by source and target dimension?"
+      ],
+      "motivation": "A second moment bounds average overlap. It leaves open how many essentially new directions successive translates can contribute. In general even a group orbit with scalar average projection can require many translates to cover almost every coordinate.",
+      "presuppositions": [
+        "For fixed initial parameters P and an admissible D, let S be its ramified source, T its good target, G its chosen finite general linear group, and P_g=D.normalizedPoincare(g) from S to T. Use b=D.b and the exact maps from the construction.",
+        "Let n(D) be the least size of A contained in G for which the sum of the images of P_g over g in A has dimension at least (1-4/b^2)dim T. Normalize by n(D) dim S / dim T, as in Theorem B. The dimension count gives a lower bound 1-4/b^2 and Theorem B gives the upper bound 5 log(1+2b^2)."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the level group moves arithmetic period subspaces inside the space of good forms.",
+        "deletion_test": "The subspaces, their group action and the dimensions of their sums determine the minimum.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Bound n(D) dim S / dim T by C(P) as x tends to infinity along all admissible data, or find fixed P and a sequence where this quotient diverges. Merely sharpening a generic second-moment inequality without establishing it for the required images does not settle the minimum.",
+      "askable_because": "Theorem B furnishes the particular ramified source, projection and moving coverage target; its existence estimate singles out a logarithmic gap. The proposed invariant measures the overlap of those arithmetic images. A withdrawal leaves the finite-dimensional question defined and requires separate justification of its known upper estimate if Theorem B is affected."
+    },
+    "area": "Mathematics - representation theory of automorphic forms"
+  },
+  "distinct_from_units": [
+    "Q-NOW-RH-LEAN-1"
+  ],
+  "statement_sha256": "b03ec05300257f8146b62bd38be0ce8c9d8d060ef25774c3570ed7355d8da12f"
+}

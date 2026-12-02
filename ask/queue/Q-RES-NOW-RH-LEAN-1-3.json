@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-RH-LEAN-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can the same Taylor coefficient of an indicator theta datum stay within bounded ",
+  "statement": "Can the same Taylor coefficient of an indicator theta datum stay within bounded valuation loss of the local optimum at two fixed inert primes throughout the proof's growing family?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - p-adic theta functions",
+      "question": "Can the same Taylor coefficient of an indicator theta datum stay within bounded valuation loss of the local optimum at two fixed inert primes throughout the proof's growing family?",
+      "alternatives": [
+        "Are the two local minima of the twelve-copy coefficient array compatible up to a bounded additive valuation error?",
+        "Can every indicator and multi-index nearly optimal at one fixed inert prime be far from optimal at the other?"
+      ],
+      "motivation": "The sharpness theorem takes a common normalization but then picks the indicator and Taylor multi-index after choosing a prime. Compatibility of the optimizing coefficients would give information about the global coefficients that is invisible to separate local bounds.",
+      "presuppositions": [
+        "Fix initial parameters P and distinct odd primes p,r inert in K=Q(sqrt(-d)), prime to q_0 d. For every admissible D take the exact weight multidegree l(tau)=D.weight(tau), the twelve-copy Taylor expansion and a modulus with ideal (pi_M) as in BoundAttained. For each residue indicator y and multi-index gamma with sum over its twelve coordinates at tau equal to l(tau), let a_(y,gamma) be that coefficient. Use the full finite array, discarding zeros.",
+        "Choose p-adic and r-adic places as in the theorem; use normalized valuations v_p(p)=v_r(r)=1. Set m_s=min_i v_s(a_i) for s=p,r, and E=min_i max(v_p(a_i)-m_p,v_r(a_i)-m_r). Common vacuum and factorial normalization factors cancel in these differences. The single-place theorem ensures a nonempty nonzero array."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether two independent local valuations single out compatible extremal coefficients of a CM theta family.",
+        "deletion_test": "All quantities are fixed by the theta functions, their residue indicators and the two valuations.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a bound E<=C(P,p,r) uniform for large admissible D, moduli and choices of places, or give fixed P,p,r and a sequence where E tends to infinity. Each proposed near-optimal witness must use exactly the same y and gamma at both primes.",
+      "askable_because": "The seed's twelve-copy construction identifies a specific coefficient array and proves near attainment prime by prime in a moving multiweight range. It supplies no simultaneous witness. The intrinsic minima survive withdrawal wherever the array is nonzero; a failure of the single-place sharpness theorem would remove the stated baseline."
+    },
+    "area": "Mathematics - p-adic theta functions"
+  },
+  "distinct_from_units": [
+    "Q-NOW-RH-LEAN-1"
+  ],
+  "statement_sha256": "f07a71ef1f8ab12ab90a0b3764e01670d4b72d584ad1a7f00d210a3945b0c0d2"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-RH-LEAN-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can the proof's sparse heavy places be chosen so that every light-to-heavy prime",
+  "statement": "Can the proof's sparse heavy places be chosen so that every light-to-heavy prime count from an a-place has asymptotically its place average in the dyadic window ending at x?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - analytic number theory in cyclotomic towers",
+      "question": "Can the proof's sparse heavy places be chosen so that every light-to-heavy prime count from an a-place has asymptotically its place average in the dyadic window ending at x?",
+      "alternatives": [
+        "Can a legal choice of heavy places have vanishing maximum relative deviation for these inert-prime loads?",
+        "Does some sequence of tower scales force a starting a-place with a persistent relative excess or deficit for every legal placement?"
+      ],
+      "motivation": "The prime sum depends on the weight at the translated place -n tau. Summing over all starting places hides how unevenly those contributions are distributed. Requiring both the proof's sparsity and uniform prime loads tests whether the heavy weights themselves force local concentration.",
+      "presuppositions": [
+        "Use the standard large-integer-x scales of the proof's existence construction with epsilon=1/200 and fixed admissible P. Equivalently use its prescribed choices of x_1,b,m,r and s before selecting the heavy-place set. Put A={tau mod q_1 : tau is a unit and tau=1 mod q_0} and C=-A. Allow B contained in C satisfying the original IsSparse(s,(r+1-m)5r,B) with |B|>=|A|/log b, exactly the two constraints on the heavy-place set used here.",
+        "For tau in A set J_B(tau)=sum log(p) over rational primes x/2<p<=x with p=1 mod q_0, chi_K(p)=-1 and -p tau in B. Use only primes, to isolate the prime part of the proof's von Mangoldt sum. In this range q_1 has the same prime divisors as q_0 and multiplication by -p maps A bijectively onto C.",
+        "The mean mu_B over tau equals |B|/|A| times the total log(p) in the same dyadic progression with the inertness condition. It is positive for large x by the prime number theorem for a fixed progression and quadratic character."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about joint equidistribution of inert primes against a prescribed family of sparse weights on CM places.",
+        "deletion_test": "Prime divisors, finite group translations and the prohibited triples determine the loads without any measurement convention.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "For every fixed admissible P, show that the minimum over legal B of max_tau |J_B(tau)/mu_B-1| tends to zero, or give fixed P, delta>0 and unbounded admissible scales on which every legal B has a deviation at least delta. Averaging over tau alone gives the displayed mean exactly.",
+      "askable_because": "The finite-prime gain in PrimeSums uses the weight at -n tau and couples it to the specific sparse CM places from AdmissibleData. That exact placement constraint and the test against every starting a-place make this distinct from equidistribution for fixed residue classes. If the RH claim is withdrawn, the discrepancy remains meaningful for any nonempty family of allowed placements."
+    },
+    "area": "Mathematics - analytic number theory in cyclotomic towers"
+  },
+  "distinct_from_units": [
+    "Q-NOW-RH-LEAN-1"
+  ],
+  "statement_sha256": "25b89d0c7ab2688a7b8680a10fdcec61e35be58c03f73b588f8dff9e8dae0f4d"
+}

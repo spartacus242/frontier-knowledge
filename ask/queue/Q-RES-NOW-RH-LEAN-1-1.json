@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-RH-LEAN-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the Alpöge construction, can a bounded number of distinct anticyclotomic char",
+  "statement": "In the Alpöge construction, can a bounded number of distinct anticyclotomic characters supply all the local choices of a regular twist family as the theta chain grows?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - automorphic forms",
+      "question": "In the Alpöge construction, can a bounded number of distinct anticyclotomic characters supply all the local choices of a regular twist family as the theta chain grows?",
+      "alternatives": [
+        "With the initial modulus and quadratic field fixed, is the minimum image size of a regular assignment bounded independently of the admissible datum?",
+        "Can an increasing sequence of the proof's data force arbitrarily many genuinely different global characters in every regular family?"
+      ],
+      "motivation": "The determinant estimate chooses a global character separately for each residual prime and identification of coefficient fields. Using a short common list would show that the congruences seen by different residual characteristics can be controlled by the same characters.",
+      "presuppositions": [
+        "Fix initial parameters P=(q_0,d) as in the proof. For each admissible D of growing length x, range over assignments theta(l,iota) of m-fold tame anticyclotomic twists satisfying the full IsRegularFamily predicate. Count distinct characters including their ramification, without counting a repeat at different identifications twice.",
+        "Retain all the original conditions, including conductor prime to l at that index, the inverse critical L-value ratio height bound x_1 for the prescribed powers and signs, and the original total projection-denominator budget. Define c(D)=infinity if there is no finite-image regular family."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the compatibility across primes of congruences between theta lifts and of critical Hecke values.",
+        "deletion_test": "The characters, projections, valuations and budgets define a minimization problem without reference to its formalization.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "For each fixed P prove c(D)<=C(P) for every sufficiently large admissible D, or exhibit one P and a sequence x tending to infinity with c(D) unbounded. The fact that a ramified character cannot serve its own conductor prime only excludes that single choice there.",
+      "askable_because": "The local-to-global question uses the specific regularity predicate linking m powers, projection denominators and height across all identifications. The existence theorem gives a regular assignment with a separate choice at each index. If the final RH claim is withdrawn, the compatibility problem remains. If regularity itself fails the infinity convention records that failure."
+    },
+    "area": "Mathematics - automorphic forms"
+  },
+  "distinct_from_units": [
+    "Q-NOW-RH-LEAN-1"
+  ],
+  "statement_sha256": "37f89d541e335ff124be8ffa2e5b576b37f47181ceb74729e0bc6e1f9159d3dc"
+}
