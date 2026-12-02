@@ -1,0 +1,347 @@
+{
+  "unit": "A-CHK-DETFACTOR-1",
+  "handle": "spartacus242",
+  "statement_sha256": "665d9c437c13a4e8ef721f017fb77c5f8b3fefdc7b27cad38da49cd328ef2bb5",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 17371237,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A computational number theorist comparing deterministic bit-complexity and priority claims",
+    "text": "Let n be the bit length of N. A bound of 2^o(n) already beats every fixed positive power of N; it can still be much larger than exp(3(ln N)^(3/4)). This distinction reconciles the October preprints with the November claim. They establish that subexponential deterministic factoring had been publicly claimed before November 25. I found no independent predecessor for the stronger quantitative estimate. The same distinction matters for the auxiliary exponent in Theorem 1.3: the algorithm must produce a short common multiple, or a divisor, starting from N alone. A theorem that assumes the multiple as input does not discharge this requirement.\n\nFor prime nonresidues the direction of implication is different. A strong upper bound on the least nonsquare yields a deterministic construction by scanning and testing Legendre symbols. An algorithm returning an arbitrary nonsquare need not return a small one. Thus both the 2025 journal claim about primitive roots and the September 2026 preprint about the least nonresidue bear directly on Theorem 1.2(b)'s priority. The supplied-exponent splitter in 1.2(a) can also require a witness for a character of composite conductor, so the prime-only corollary does not by itself settle that part. These comparisons identify a historical error. They leave the validity of the new algorithms and the strongest earlier claims for proof review."
+  },
+  "started": "2026-12-02T07:12:41Z",
+  "finished": "2026-12-02T07:33:18Z",
+  "paper_sha256": "0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993",
+  "finding": "Error",
+  "novelty": "Unclear",
+  "location": "Section 1, pp. 2\u20133, historical comparison immediately before obstacles (i) and (ii), and the last comparison with the Burgess bound in (ii) on p. 3. Theorem statements are on p. 4.",
+  "summary": "The account of priority omits earlier public claims of deterministic N^{o(1)} factoring and stronger results on prime nonresidues, including a 2025 journal paper. I found no independent earlier publication matching the quantitative general-factor bound in Theorem 1.1 or both guarantees in 1.3. I found no published lower bound or counterexample contradicting the mathematical statements. This review checks their literature context, not their proofs.",
+  "explanation": "The paper describes the exponent-one-fifth family and the Burgess\u2013Vinogradov construction as the best previous bounds, and presents deterministic subexponential general factoring as unprecedented even with GRH. Rudich and Rousseau (Oct 29) and Shunia (Oct 31) had already publicly claimed deterministic N^{o(1)} factoring. Their displayed rates do not imply this paper\u2019s exponent 3/4. For prime nonresidues, Carella\u2019s 2025 journal Theorem 1.1 states a polylogarithmic bound for the least primitive root, which would also bound the least nonsquare. OpenAI\u2019s Sep 30 preprint, Corollary 1.2 and its following algorithmic consequence, explicitly claim polylogarithmic deterministic construction. These are checkable omissions in the historical comparison. Establishing the correctness of each earlier proof would require separate referee work.",
+  "checked": [
+    "Downloaded the pinned PDF and matched SHA-256 before review. Read the theorem statements on p. 4, the historical claims on pp. 1\u20133 and the relevant bibliography entries. Compared inputs, outputs, bit-length, randomness, runtime quantifiers and publication dates. The PDF blob at the live source directory matched the pinned blob.",
+    "Theorem 1.1 takes just N and promises a proper divisor for every composite N\u22654 in worst-case O(exp(3(ln N)^(3/4))) bit operations. Harvey and Hittmeir give complete deterministic factorization in O(N^(1/5)(log N)^(16/5)/(log log N)^(3/5)). St\u0103nic\u0103\u2019s Nov 4 preprint improves the subpower factor, with limiting exponent still 1/5. The rank-3-lattice result has a balanced-semiprime restriction. The Lenstra\u2013Pomerance rigorous subexponential bound uses randomized expected time.",
+    "For n bits, Rudich\u2013Rousseau state a bound C_k 2^(n/k) for each fixed k using one algorithm. The dependence on k matters: fixed-k asymptotics alone do not give 2^O(n^(3/4)). Shunia announces the explicit bound 2^O(n/sqrt(log n)), slower asymptotically than the pinned bound. Read both dated postings as prior claims. I found no earlier independent publication with the 3/4 quantitative guarantee.",
+    "Theorem 1.2(a) is a promised-input problem: one even M is supplied with p\u22121 dividing M for every p|N, and N is composite and not a perfect power. The cost is exp(O(sqrt(ln N) ln ln(N+16))) (ln M)(ln N)^2. Bach\u2013Miller\u2013Shallit use random bases; Miller/Ankeny/Bach use a conditional small-character-witness bound; \u0179ra\u0142ek allows repeated totient-oracle calls. Exact \u03c6(N), small known multiples and restricted moduli give different inputs. I located no older direct unconditional published theorem matching arbitrary M and this bit bound. Announced zero-free results for all Dirichlet characters also bear on the classical witness argument, so priority of the consequence remains uncertain.",
+    "Theorem 1.2(b) constructs some nonsquare mod each odd prime p in exp(O(sqrt(ln p) ln ln(p+16))) bit operations. Burgess character sums with Vinogradov\u2019s multiplicativity argument bound the least nonsquare by O_\u03b5(p^(1/(4\u221ae)+\u03b5)), allowing deterministic search. Vinogradov\u2019s p^o(1) conjecture concerns the least witness. Fast construction of an arbitrary witness alone gives no corresponding upper bound on the value of the least witness. Ankeny\u2019s logarithm-squared bound assumes the Riemann hypothesis for the relevant L-functions. The unconditional infinitely-often lower bounds of Graham and Ringrose are compatible with the proposed time.",
+    "Carella (J. Math. Cryptol., 2025), Theorem 1.1, claims g(p)\u226a_\u03b5(log p)^(1+\u03b5) for all sufficiently large primes. A primitive root has Legendre symbol \u22121; scanning with a Legendre-symbol test therefore suffices without knowing the factorization of p\u22121. My reading of Carella Lemma 8.3, equations (25)\u2013(26), did not recover the cancellation for a frequency-dependent error from the stated uniform bound. I treat the published theorem as a prior claim, with proof status unresolved here. Carella\u2019s arXiv:2106.00544v9 also makes the least-nonresidue claim directly.",
+    "OpenAI\u2019s September 30 source, Corollary 1.2, explicitly states a bound C(log p)^A for the least nonresidue, with A=32 permitted, and describes the deterministic algorithm. Tulsyan\u2019s Nov 5 revision independently identifies this earlier claim and conditions its own slower algorithm on the new #SAT bounds. I did not certify the September proof or Alp\u00f6ge\u2019s subsequent GRH announcement. Fit of these statements to the prime problem is stronger than a comparison to Burgess alone.",
+    "Theorem 1.3 starts with just an odd composite non-perfect-power N. It allows a proper divisor OR one even common multiple of all p\u22121 satisfying ln M\u2264exp((ln N)^0.65), within O(exp(3(ln N)^(3/4))) bit operations. Prior full factoring gives the first output at a weaker stated rate. Supplied-exponent and oracle reductions assume auxiliary information. I located no independent antecedent meeting the time, input and output-size requirements together.",
+    "Read the public follow-up and its proof-status register, the release history, independent numerical checks and reporting with David Harvey\u2019s comment. Compared the three specific proposed corrections with the pinned printed pages. Scope and outcomes are given in public_objections. No reviewed source supplies a mathematical counterexample to Theorems 1.1\u20131.3.",
+    "Verified the authors and titles of the five arXiv records on their public abstract pages. Those pages are cited directly because the export API returned HTTP 403 during checking."
+  ],
+  "public_objections": [
+    "Jos\u00e9 Brox, Factoring after Google, source lock c474b1f5: the follow-up claims a 2/3+\u03b5 exponent using imported Cogentic estimates. Its proof-status register excludes key analytic estimates, certificate costs and the complete factoring algorithm from its Lean checks. It therefore supplies neither independent priority nor end-to-end validation.",
+    "Brox\u2019s text/errata discusses a primorial-power condition, a Weil root count over the algebraic closure, and a Perron prefactor. Comparison to the same pinned PDF: Lemma 3.1(3), p. 13 already prints m_\u2113|P_K^K; Proposition 6.2, p. 23 prints the algebraic closure (the bar is visible on the page); Lemma 9.2(1), p. 45 places the logarithmic factor divided by \u03bd outside the parentheses for both terms. These objections did not establish defects in this version.",
+    "AI Proved What? checked a counting lemma and exponent arithmetic. Ikesan evaluated the reported asymptotics numerically. In Brian Buntz\u2019s interview, David Harvey identified the earlier deterministic factoring work. Their checks cover selected calculations or historical priority. The authors\u2019 README promises a Lean 4.33 formalization; the public upstream directory contained the README and PDF. I found no public end-to-end verification or retraction for this pinned deterministic paper as of 2026-12-02. Google Research issue #3489 addresses another paper."
+  ],
+  "other_notes": "Reference [42] has incorrect journal citation: Morain, Renault and Smith, Deterministic factoring with oracles, appears in Applicable Algebra in Engineering, Communication and Computing 34 (2023), 663\u2013690, published online in 2021. DOI 10.1007/s00200-021-00521-8.",
+  "sources": [
+    {
+      "id": "doi:10.1090/mcom/3708",
+      "first_author": "Harvey",
+      "year": 2022,
+      "title": "A log-log speedup for exponent one-fifth deterministic integer factorisation"
+    },
+    {
+      "id": "doi:10.1090/mcom/3658",
+      "first_author": "Harvey",
+      "year": 2021,
+      "title": "An exponent one-fifth algorithm for deterministic integer factorisation"
+    },
+    {
+      "id": "doi:10.1090/mcom/3623",
+      "first_author": "Hittmeir",
+      "year": 2021,
+      "title": "A time-space tradeoff for Lehman's deterministic integer factorization method"
+    },
+    {
+      "id": "doi:10.1090/mcom/4188",
+      "first_author": "Gao",
+      "year": 2026,
+      "title": "On factoring and power divisor problems via rank-3 lattices and the second vector"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2611.06580",
+      "first_author": "St\u0103nic\u0103",
+      "year": 2026,
+      "title": "Improved deterministic integer factorization by quadratic-image sieving",
+      "arxiv_id": "2611.06580"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2601.11131",
+      "first_author": "Harvey",
+      "year": 2026,
+      "title": "Deterministic methods for finding elements of large multiplicative order",
+      "arxiv_id": "2601.11131"
+    },
+    {
+      "id": "doi:10.1090/S0894-0347-1992-1137100-0",
+      "first_author": "Lenstra",
+      "year": 1992,
+      "title": "A rigorous time bound for factoring integers"
+    },
+    {
+      "id": "url:https://hexagonmath.org/2610.00600v1",
+      "first_author": "Rudich",
+      "year": 2026,
+      "title": "Deterministic Factoring in Time N^{o(1)}"
+    },
+    {
+      "id": "url:https://hexagonmath.org/2610.00711v1",
+      "first_author": "Shunia",
+      "year": 2026,
+      "title": "An Improved Subexponential Bound for Deterministic Integer Factorization"
+    },
+    {
+      "id": "doi:10.1090/S0002-9947-1927-1501385-5",
+      "first_author": "Vinogradov",
+      "year": 1927,
+      "title": "On the bound of the least non-residue of nth powers"
+    },
+    {
+      "id": "doi:10.1112/S0025579300001157",
+      "first_author": "Burgess",
+      "year": 1957,
+      "title": "The distribution of quadratic residues and non-residues"
+    },
+    {
+      "id": "doi:10.1142/S1793042117500397",
+      "first_author": "Banks",
+      "year": 2017,
+      "title": "Quadratic nonresidues below the Burgess bound"
+    },
+    {
+      "id": "doi:10.2307/1969420",
+      "first_author": "Ankeny",
+      "year": 1952,
+      "title": "The least quadratic non residue"
+    },
+    {
+      "id": "doi:10.1090/S0025-5718-1990-1023756-8",
+      "first_author": "Bach",
+      "year": 1990,
+      "title": "Explicit bounds for primality testing and related problems"
+    },
+    {
+      "id": "doi:10.1007/978-1-4612-3464-7_18",
+      "first_author": "Graham",
+      "year": 1990,
+      "title": "Lower Bounds for Least Quadratic Non-Residues"
+    },
+    {
+      "id": "doi:10.1090/S0025-5718-2011-02419-1",
+      "first_author": "Sze",
+      "year": 2011,
+      "title": "On taking square roots without quadratic nonresidues over finite fields"
+    },
+    {
+      "id": "doi:10.1016/j.jpaa.2026.108360",
+      "first_author": "Chinburg",
+      "year": 2026,
+      "title": "Producing a quadratic non-residue in F_{p^n}"
+    },
+    {
+      "id": "doi:10.1145/3087604.3087620",
+      "first_author": "Bhargava",
+      "year": 2017,
+      "title": "Irreducibility and Deterministic r-th Root Finding over Finite Fields"
+    },
+    {
+      "id": "doi:10.1016/S0022-0000(76)80043-8",
+      "first_author": "Miller",
+      "year": 1976,
+      "title": "Riemann's Hypothesis and Tests for Primality"
+    },
+    {
+      "id": "doi:10.1090/mcom/4154",
+      "first_author": "Carneiro",
+      "year": 2025,
+      "title": "Fourier optimization, the least quadratic non-residue, and the least prime in an arithmetic progression"
+    },
+    {
+      "id": "doi:10.1515/jmc-2024-0017",
+      "first_author": "Carella",
+      "year": 2025,
+      "title": "The least primitive roots mod p"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2106.00544",
+      "first_author": "Carella",
+      "year": 2021,
+      "title": "Upper Bound of the Least Quadratic Nonresidues",
+      "arxiv_id": "2106.00544"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2606.15438",
+      "first_author": "Carella",
+      "year": 2026,
+      "title": "Least Consecutive Pair of Quadratic Nonresidues",
+      "arxiv_id": "2606.15438"
+    },
+    {
+      "id": "url:https://hexagonmath.org/2611.00115v2",
+      "first_author": "Tulsyan",
+      "year": 2026,
+      "title": "Class numbers, square roots and quadratic non-residues in time 2^{O(n/\u221alog n)}, assuming the new #SAT algorithms"
+    },
+    {
+      "id": "url:https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex",
+      "first_author": "OpenAI",
+      "year": 2026,
+      "title": "The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8"
+    },
+    {
+      "id": "url:https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex",
+      "first_author": "OpenAI",
+      "year": 2026,
+      "title": "The Quasi-Riemann Hypothesis"
+    },
+    {
+      "id": "url:https://alpo.ge/remark.pdf",
+      "first_author": "Alp\u00f6ge",
+      "year": 2026,
+      "title": "Announcement on the Riemann hypothesis and Dirichlet GRH"
+    },
+    {
+      "id": "url:https://github.com/CocoSgt/riemann-hypothesis-lean/blob/main/src/Main.lean",
+      "first_author": "Alp\u00f6ge",
+      "year": 2026,
+      "title": "Riemann Hypothesis in Lean, mirrored source"
+    },
+    {
+      "id": "doi:10.1007/978-1-4612-3464-7_19",
+      "first_author": "Granville",
+      "year": 1990,
+      "title": "Some Conjectures in Analytic Number Theory and their Connection with Fermat's Last Theorem"
+    },
+    {
+      "id": "doi:10.1137/0215083",
+      "first_author": "Bach",
+      "year": 1986,
+      "title": "Sums of Divisors, Perfect Numbers and Factoring"
+    },
+    {
+      "id": "doi:10.1515/jmc-2019-0023",
+      "first_author": "Pomyka\u0142a",
+      "year": 2020,
+      "title": "Integer factoring and compositeness witnesses"
+    },
+    {
+      "id": "doi:10.1007/s00200-021-00521-8",
+      "first_author": "Morain",
+      "year": 2023,
+      "title": "Deterministic factoring with oracles"
+    },
+    {
+      "id": "doi:10.1016/j.jco.2023.101741",
+      "first_author": "D\u0105browski",
+      "year": 2023,
+      "title": "On oracle factoring of integers"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/0707.4102",
+      "first_author": "\u0179ra\u0142ek",
+      "year": 2007,
+      "title": "A deterministic version of Pollard's p-1 algorithm",
+      "arxiv_id": "0707.4102"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/blob/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+      "first_author": "Cogentic",
+      "year": 2026,
+      "title": "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/blob/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34/README.md",
+      "first_author": "Google Research",
+      "year": 2026,
+      "title": "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction (repository README)"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/commit/4a7bc8ab0bc770e71a259b7966c500496b99010a",
+      "first_author": "Jiang",
+      "year": 2026,
+      "title": "Add six Cogentic research papers"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/commit/49cfe083b61d9b72a1676c65afcb4f5ce6a90c86",
+      "first_author": "Jiang",
+      "year": 2026,
+      "title": "Minor updates to cogentic_research_papers/"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/commit/ff7ba34ff3028a22bd7ff3b7a89b6fdcc306b690",
+      "first_author": "Jiang",
+      "year": 2026,
+      "title": "Minor README updates in cogentic_research_papers/"
+    },
+    {
+      "id": "url:https://aiprovedwhat.com/episodes/go02-deterministic-subexponential-factoring/",
+      "first_author": "AI Proved What?",
+      "year": 2026,
+      "title": "Factoring with no coin flips, below exponential time?"
+    },
+    {
+      "id": "url:https://www.rdworldonline.com/google-cogentic-ai-integer-factoring-bounds-lean-proofs/",
+      "first_author": "Buntz",
+      "year": 2026,
+      "title": "Google\u2019s Gemini 4 agent claims six math proofs in a day, including one on factoring 30 years in the making"
+    },
+    {
+      "id": "url:https://lilting.ch/en/articles/cogentic-gemini-research-papers-integer-factorization",
+      "first_author": "Ikesan",
+      "year": 2026,
+      "title": "Checking Gemini 4 Cogentic\u2019s L[1/3] Factoring and 9 Other Math Papers on M4 Mac mini"
+    },
+    {
+      "id": "url:https://github.com/google-research/google-research/issues/3489",
+      "first_author": "kyoguan",
+      "year": 2026,
+      "title": "RETRACTED: c\u2080-gap claim was based on a misreading of Lemma 2.3(1)"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/tree/c474b1f517fb27b55313952d2c9ea1d7e5e123ae",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Factoring after Google: manuscripts and reproducible verification"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/manuscripts/deterministic_factoring/main.tex",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Deterministic Integer Factoring with Exponent 2/3+\u03b5: A replacement schedule, analytic transfer, and exact exponent extraction"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/manuscripts/deterministic_factoring/body.tex",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Deterministic Integer Factoring with Exponent 2/3+\u03b5: A replacement schedule, analytic transfer, and exact exponent extraction (body)"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/proof_status.md",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Claim and proof-status register"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/errata.md",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Corrections and rejected shortcuts"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/manuscripts/shared/quadratic_package.tex",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Shared quadratic package"
+    },
+    {
+      "id": "url:https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/references/sources.lock.json",
+      "first_author": "Brox",
+      "year": 2026,
+      "title": "Sources lock"
+    }
+  ]
+}
