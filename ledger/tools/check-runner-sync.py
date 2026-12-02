@@ -64,7 +64,7 @@ body = depth.split("\n", 1)[1].strip("\n")
 # The runner embeds the section on one line: paragraphs joined by " || ", line breaks as spaces,
 # and apostrophes and backticks escaped for the JS template literal.
 want = body.replace("\n\n", " || ").replace("\n", " ")
-start, end = "the maintainer, 2026-10-28, in project chat: delve", "which stay excluded under (b)."
+start, end = "The maintainer, 2026-10-28, in project chat: delve", "which stay excluded under (b)."
 copies, i = [], 0
 while (i := runner.find(start, i)) >= 0:
     j = runner.find(end, i) + len(end)
