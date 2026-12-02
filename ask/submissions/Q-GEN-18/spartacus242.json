@@ -1,0 +1,238 @@
+{
+  "unit": "Q-GEN-18",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 9676403,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Coral and developmental biologists, respiratory and lymphatic physiologists, and experimental tribologists screening new research questions",
+    "text": "The coral question asks whether a bleaching boundary can keep moving once the original insult ends. Increased light in adjacent tissue alone would also fit a fixed halo. The key observation would be sequential tissue loss beyond that initial reach, with progression affected by cancelling the newly created optical exposure. In the jellyfish, opposite or offset injuries change the layout of the remaining arms at the same total loss. A new patterned arm must be followed from its wound because movement of surviving arms can also restore a regular outline.\n\nIn obstructive sleep apnea, the informative comparison is a given person's first matched supine breaths after sleeping on opposite sides. A reversal in which wall moves inward more would reveal a history effect even if its material cause remained unresolved. In lymphedema, an open route between collectors leaves the driving pressure unspecified. A receiving vessel's pressure dip would need to reach the other end and move fluid there during a pause in source ejection. Timing alone cannot exclude a shared external pressure pulse.\n\nFor silica, exchanging partners after they separate preserves the time each surface spent under load. The short-hold reference and randomized pair assignments help distinguish a conditioning effect from ordinary differences between tips and patches. A pairing effect would leave several chemical and mechanical mechanisms to test. The preliminary duplicate screen covered the 240 ledger entries and 90 previously submitted Q-GEN formulations. All five questions remain candidates for independent review."
+  },
+  "started": "2026-12-02T12:42:45Z",
+  "finished": "2026-12-02T12:54:52Z",
+  "candidates": [
+    {
+      "domain": "Biology - coral physiology and optical ecology",
+      "headline": "Can a bleached patch of coral spread by redirecting light into healthy tissue?",
+      "question": "In Pocillopora damicornis, can a locally bleached patch start an advancing front of algal symbiont loss after the initiating stress ends, with each newly bleached strip raising the light exposure of the next?",
+      "alternatives": [
+        "Does a coral bleaching front continue past the area illuminated by the original pale patch because successive strips relay the optical effect?",
+        "Under light and temperature that leave intact coral pigmented, can loss of symbionts in one part cause serial loss in neighboring tissue through changes in the local light field?"
+      ],
+      "motivation": "Light can travel laterally through living coral, and bleaching can increase the exposure of the symbionts that remain. Those two observations allow a spatial feedback loop. They also allow a short-lived halo around an initial injury that never spreads on its own.",
+      "derivation": "Wangpraseurt and colleagues measured lateral light transfer in corals and increased internal irradiance during experimental bleaching. Applying those findings across a moving boundary asks whether the optical change can renew itself at each step.",
+      "presuppositions": [
+        "After a local stress has ended, a background light and temperature regime exists in which control fragments retain symbionts for the observation period.",
+        "The spatial reach and magnitude of the original perturbation, including latent photodamage, can be bounded independently. Symbiont cell loss can be separated from pigment loss, tissue contraction, and host tissue death.",
+        "A spatial adjustment of illumination can cancel excess light in the next intact strip while preserving its ordinary background exposure. Temperature, water flow and host condition can be monitored at that strip."
+      ],
+      "answer_test": "Compare matched fragments from multiple colonies with and without an initial focal bleached patch. Follow host tissue integrity, symbiont density and the scalar light field through successive neighboring strips. Require light to rise before cell loss in each new strip and ask whether the advance exceeds both the measured initial exposure footprint and the halo attributable to the original patch alone. After one advance, optically cancel the excess contributed by the freshly pale strip and then restore it, with matched optical shams. Arrest of the front on cancellation and renewed advance on restoration would support serial optical feedback. A persistent front despite verified cancellation leaves host signaling or delayed injury as alternatives. A null bounds the phenomenon under the tested exposure and colony geometry.",
+      "significance": "The result would distinguish a bounded patch of heat or light injury from damage that can continue expanding after the initiating episode. This changes how spatial patterns of bleaching within one colony are interpreted.",
+      "nearest_prior": "Wangpraseurt and colleagues measured lateral light transport and separately measured the internal light environment during bleaching. Morais and colleagues mapped within-colony bleaching hotspots in Porites. Static patterns and elevated irradiance in already bleached tissue do not determine whether an optical front can advance.",
+      "recommended_solving_method": "Combine local light mapping with longitudinal imaging of symbiont retention, then interrupt the predicted light transfer at the moving boundary.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether changes in coral optics transmit symbiont loss across otherwise viable tissue.",
+        "deletion_test": "Light is redistributed and symbionts survive or are lost in a colony independently of any imaging method.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.091116",
+          "first_author": "Wangpraseurt",
+          "year": 2014,
+          "title": "Lateral light transfer ensures efficient resource distribution in symbiont-bearing corals"
+        },
+        {
+          "id": "doi:10.3389/fmicb.2017.00059",
+          "first_author": "Wangpraseurt",
+          "year": 2017,
+          "title": "In vivo Microscale Measurements of Light and Photosynthesis during Coral Bleaching: Evidence for the Optical Feedback Loop?"
+        },
+        {
+          "id": "doi:10.1016/j.marenvres.2023.106276",
+          "first_author": "Morais",
+          "year": 2024,
+          "title": "Hot spots of bleaching in massive Porites coral colonies"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - animal regeneration and body patterning",
+      "headline": "Does the position of a second missing arm change whether a young jellyfish replaces the first?",
+      "question": "In eight-armed Aurelia coerulea ephyrae, does a marked arm wound regenerate a patterned arm less frequently when the second missing arm was directly opposite it than when the two losses were three arm positions apart?",
+      "alternatives": [
+        "At the same marked injury in a moon jellyfish, does replacement depend on whether two arm losses preserve half-turn symmetry?",
+        "When two nonadjacent arms are lost, does their angular separation alter the chance of forming a new arm with its own canal and sensory organ?"
+      ],
+      "motivation": "A young moon jellyfish can restore a more regular body outline by moving its remaining arms. Under permissive conditions it can also grow a new arm. Two equally sized injuries distributed differently around the bell separate the total amount lost from the layout of the remaining body.",
+      "derivation": "Abrams and colleagues described both reorganization and true appendage replacement. Changing the angular arrangement at fixed loss tests whether the fate of a local wound depends on the layout of a second wound.",
+      "presuppositions": [
+        "Comparable eight-armed juveniles are studied at a stage and under conditions that permit discernible whole-arm regeneration. The two matched injuries leave the marked wound flanked by intact arms.",
+        "Matched losses preserve comparable amounts of tissue, adjacent canal anatomy and local wound geometry. Pre-injury arm identity, orientation, age, body size and feeding are recorded or balanced.",
+        "New tissue arising at the marked wound can be tracked continuously and distinguished from a surviving arm moving into that sector."
+      ],
+      "answer_test": "Randomize which arm is marked and which second arm is lost. Compare arrangements separated by four versus three positions around the eight-arm bell. Follow the marked wound and all remaining arms through regrowth and rearrangement. Require a de novo arm with a radial canal and distal sensory organ for the primary outcome. Compare per-animal probabilities with uncertainty and a predeclared meaningful difference, using a known regeneration-permissive reference. Track pulse asymmetry and changes in arm spacing separately. A difference in either direction would show that injury layout affects replacement. Distance-dependent signals, swimming mechanics or altered feeding could mediate it. A precise null with a successful reference bounds layout sensitivity under these conditions.",
+      "significance": "A layout effect would imply that the same local loss can trigger a different repair outcome depending on which other structure is missing. It would help distinguish control of new arm formation from control of body shape by rearrangement.",
+      "nearest_prior": "Abrams and colleagues followed mechanically driven redistribution of surviving arms and later reported conditions permitting organized arm regrowth after amputation. The proposed comparison holds wound count and local injury constant while changing the position of the second loss.",
+      "recommended_solving_method": "Use longitudinal imaging in matched juveniles to score true arm formation and movement of existing arms as separate outcomes.",
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "A difference would identify the location of a second injury as a determinant of whether a new arm and its distal sensory organ form in one animal. This addresses control of regeneration within a species and leaves cross-species differences open."
+        }
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the spatial distribution of injury influences regeneration of a missing appendage and sensory organ.",
+        "deletion_test": "The animal either replaces the patterned arm or changes its shape using the arms that remain, with or without an observer.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1502497112",
+          "first_author": "Abrams",
+          "year": 2015,
+          "title": "Self-repairing symmetry in jellyfish through mechanically driven reorganization"
+        },
+        {
+          "id": "doi:10.7554/eLife.65092",
+          "first_author": "Abrams",
+          "year": 2021,
+          "title": "A conserved strategy for inducing appendage regeneration in moon jellyfish, Drosophila, and mice"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - upper airway mechanics in obstructive sleep apnea",
+      "headline": "Can the side a person slept on determine which throat wall narrows after they turn onto their back?",
+      "question": "In adults with obstructive sleep apnea and lateral pharyngeal collapse, does the previously dependent wall move farther inward on the first comparable flow-limited supine breaths after side-sleeping, with the asymmetry reversing after sleep on the opposite side?",
+      "alternatives": [
+        "Can prior left- versus right-side sleep reverse the direction of lateral pharyngeal wall collapse at the same supine head position and inspiratory pressure?",
+        "After the body returns to its back, is the left-right difference in pharyngeal motion predicted by which side was down, and how quickly does that difference decay?"
+      ],
+      "motivation": "Posture can alter the structure that limits airflow during sleep, and moving fluid toward the head can increase upper airway mucosal water in people with obstructive sleep apnea. Returning left- and right-side sleepers to the same supine posture tests whether vulnerability follows the recent history of load on a wall.",
+      "derivation": "Studies of anatomical obstruction have compared different current positions. Reversing the previous side while matching present gravity makes any residual lateralized response observable.",
+      "presuppositions": [
+        "Both side-sleeping conditions and a return to a common supine position can be observed in the same individuals during comparable natural sleep. Arousal, delay to resumed sleep and duration of lateral exposure are observable.",
+        "Left and right anatomical landmarks can be registered across the turn despite endoscope rotation or tissue displacement. Wall movement can be evaluated at common inspiratory effort, jaw position and lung volume.",
+        "Head rotation, facial support, nasal obstruction and breathing route can affect sidedness. Bilateral narrowing and transitions without flow limitation can be retained in the accounting."
+      ],
+      "answer_test": "Use a randomized crossover of equal left- and right-side dwell times. On return to supine, track signed left-minus-right medial displacement relative to that breath's expiratory position on early and later breaths. Compare breaths at matched stage, inspiratory pressure, head and jaw position. Include a sustained supine reference, record all turns and estimate how often comparable breaths occur after each condition so event selection is visible. A within-person reversal with prior side that fades over time supports a history-dependent asymmetry. Fixed anatomy predicts the same preferred side across conditions. Monitor side-specific nasal patency, external pressure and arousal. Demonstrating wall edema as the cause would also require regional fluid measurements timed to the change.",
+      "significance": "The result would show whether the first vulnerable breaths after a turn are governed partly by how the airway was loaded beforehand. This would affect physical models of obstruction immediately after repositioning.",
+      "nearest_prior": "Kasai and colleagues linked rostral fluid displacement to airway size and mucosal water. Marques and colleagues and Lee and colleagues identified structures involved in obstruction in different sleeping positions. The proposed contrast compares the same supine endpoint after opposite lateral histories.",
+      "recommended_solving_method": "Combine sleep staging and registered wall imaging with respiratory pressure and flow through counterbalanced positional transitions.",
+      "depth": {
+        "object_test": "The answer would be a fact about how prior body position affects the mechanics of an obstructing airway during sleep.",
+        "deletion_test": "The walls experience load and move during a breath regardless of how that motion is monitored.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.5664/jcsm.4102",
+          "first_author": "Kasai",
+          "year": 2014,
+          "title": "Influence of Rostral Fluid Shift on Upper Airway Size and Mucosal Water Content"
+        },
+        {
+          "id": "doi:10.1093/sleep/zsx005",
+          "first_author": "Marques",
+          "year": 2017,
+          "title": "Effect of Sleeping Position on Upper Airway Patency in Obstructive Sleep Apnea Is Determined by the Pharyngeal Structure Causing Collapse"
+        },
+        {
+          "id": "doi:10.1002/lary.24825",
+          "first_author": "Lee",
+          "year": 2014,
+          "title": "Changes in site of obstruction in obstructive sleep apnea patients according to sleep position: A DISE study"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - lymphatic drainage after breast cancer treatment",
+      "headline": "Can a surviving lymphatic vessel draw fluid out of a neighboring obstructed territory as it refills?",
+      "question": "In an arm with lymphedema after axillary node dissection, can the refilling pressure drop of a patent collecting lymphatic draw lymph across a dermal detour from a neighboring collector with a blocked outlet while that source collector is between ejections?",
+      "alternatives": [
+        "Does refilling of a working lymphatic collector pull fluid through the intervening skin vessels draining an adjacent obstructed territory?",
+        "In a mapped bridge between two collectors, can pressure fall first at the receiving vessel and drive flow at the obstructed end without a simultaneous source ejection?"
+      ],
+      "motivation": "Clinical imaging has shown dermal routes connecting obstructed collectors to patent ones. Experiments in isolated rat collecting lymphatics show a pressure dip during post-contraction filling. A compliant or leaky dermal route could transmit that dip, attenuate it, or drain predominantly when the source collector ejects.",
+      "derivation": "Putting the measured filling pressure transient at the outlet of a known dermal detour leads to a question about who supplies the pressure difference that moves fluid across the bridge.",
+      "presuppositions": [
+        "The source collector's usual downstream outlet is obstructed, but its communication with a mapped receiving collector is patent. Transport confined to lymphatic channels can be distinguished from dye spreading through tissue.",
+        "Source ejection, receiver refilling, respiration, arterial pulse and externally applied pressure can be distinguished in time. There are periods when the receiver refills without a simultaneous source ejection.",
+        "A causal pressure-replay test requires viable human tissue that retains the mapped channel, valves and tissue tethering, or equivalent direct pressure evidence. Clinical imaging of diffuse tracer alone cannot supply it."
+      ],
+      "answer_test": "Map a directed bridge in a supported arm and record tracer transport at both ends during spontaneous pumping without massage. Compare isolated receiver refills with source ejections and control for respiration and nearby unrelated vessels. To test suction directly, use a viable mapped preparation where feasible. At fixed mean pressure difference, flatten and then replay the measured receiver inlet pressure dip while the source is quiescent. Require a pressure change starting at the receiver and directed transport from the source end that falls on flattening and returns on replay. Estimate transmitted pressure and transported volume per cycle. Flow correlated with the receiver in vivo is suggestive, since both ends can respond to a common driver. A negative result requires confirmed bridge patency and sensitivity to a pressure change of relevant size.",
+      "significance": "The result would establish whether a detour around a blocked lymphatic outlet can depend on a neighboring pump's filling phase. Two anatomically similar detours could then drain differently according to the function of their receiving vessels.",
+      "nearest_prior": "Suami and colleagues mapped dermal rerouting in human arms, including channels observed during assisted drainage. Jamalian and colleagues measured post-contraction suction in a different preparation. The distinguishing endpoint is receiver-driven transfer across an obstructed human drainage territory.",
+      "recommended_solving_method": "Use phase-resolved vessel and flow imaging to locate candidate bridges, then test pressure transmission with controlled, matched-mean waveforms.",
+      "depth": {
+        "object_test": "The answer would be a fact about which pressure source moves lymph through a drainage detour in an affected human arm.",
+        "deletion_test": "Lymphatic segments contract, refill and exchange fluid whether or not they are labeled or imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1186/s12885-019-6192-1",
+          "first_author": "Suami",
+          "year": 2019,
+          "title": "A new indocyanine green fluorescence lymphography protocol for identification of the lymphatic drainage pathway for patients with breast cancer-related lymphoedema"
+        },
+        {
+          "id": "doi:10.1038/s41598-017-11599-x",
+          "first_author": "Jamalian",
+          "year": 2017,
+          "title": "Demonstration and Analysis of the Suction Effect for Pumping Lymph from Tissue Beds at Subatmospheric Pressure"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - friction and aging of nanoscale contacts",
+      "headline": "Can two silica surfaces retain a preference for their original contact partner after they separate?",
+      "question": "After dry silica nanocontacts age under load and separate completely, does reunion with the original patch give the tip a different first-slip force than contact with a patch aged equally long against another tip?",
+      "alternatives": [
+        "Does a previously aged silica tip regain more resistance to sliding on its original patch than on an equally aged substitute at the same load?",
+        "Does exchanging the partners of two fully separated silica junctions change first-slip strength in a way that grows with the original hold time?"
+      ],
+      "motivation": "Silica nanocontacts strengthen during a stationary hold. Breaking a junction might erase this history, leave each surface changed in a transferable way, or leave the two previously opposed regions especially compatible. Measurements made during persistent contact cannot distinguish these possibilities.",
+      "derivation": "The increase in friction during a stationary hold supplies the seed. A partner exchange after a verified separation turns contact age into a test of the predictive value of pair identity.",
+      "presuppositions": [
+        "Silica tips and patches can be assigned to randomized original pairs and the original footprint can be relocated with measured precision. Individual load histories, geometry and surface preparation are comparable.",
+        "The tips fully disengage and remain apart for a measured duration. Current contact time, sliding direction, normal load, environment, and lateral travel while separated can be matched at the first-slip measurement.",
+        "The instrument resolves ordinary uninterrupted contact aging and can register wear, contact stiffness or area changes. Each first-slip trial is an endpoint because testing can change the surface."
+      ],
+      "answer_test": "Age randomized pairs A-a and B-b for either a long or a minimal conditioning hold. Lift completely. Re-form the initial pairs or form A-b and B-a at matched open and recontact delays. In independent replicated blocks compare the original-minus-exchanged mean first-slip force after long versus brief conditioning, reporting both signs and uncertainty. Include shifted recontacts with original partners, return-path shams and an uninterrupted aging control. Quantify registration error and changes in contact area, topography and stiffness. A pairing contrast that depends on hold duration shows that prior partner identity predicts strength beyond individual exposure times. Complementary deformation, material transfer or chemical site matching can all produce it. A precise null bounds the effect at the tested delays and alignment precision, including the possibility of faster relaxation.",
+      "significance": "The result would tell models of friction during repeated contact whether calibration on a previously aged surface can transfer to an equally conditioned new partner or requires the original pairing.",
+      "nearest_prior": "Vorholzer and colleagues measured silica aging during stationary contact. Tian and colleagues studied erasure of frictional memory during sliding. Milne and colleagues studied adhesion after sliding and separation in silicon contacts. The crossed-pair first-slip test preserves prior exposure on both surfaces while changing who contacted whom.",
+      "recommended_solving_method": "Use registered nanotribology measurements on counterbalanced sets of crossed and reunited pairs, with separate replicates for each destructive first-slip readout.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the identity of a former silica contact partner affects the force needed to initiate later sliding.",
+        "deletion_test": "The two surfaces acquire, retain or lose a partner-specific strength difference as a physical consequence of contact and separation.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevX.9.041045",
+          "first_author": "Vorholzer",
+          "year": 2019,
+          "title": "Temperature Activates Contact Aging in Silica Nanocontacts"
+        },
+        {
+          "id": "doi:10.1021/acsnano.8b09714",
+          "first_author": "Tian",
+          "year": 2019,
+          "title": "Memory Distance for Interfacial Chemical Bond-Induced Friction at the Nanoscale"
+        },
+        {
+          "id": "doi:10.1021/acs.langmuir.9b02029",
+          "first_author": "Milne",
+          "year": 2019,
+          "title": "Sliding History-Dependent Adhesion of Nanoscale Silicon Contacts Revealed by in Situ Transmission Electron Microscopy"
+        }
+      ]
+    }
+  ]
+}
