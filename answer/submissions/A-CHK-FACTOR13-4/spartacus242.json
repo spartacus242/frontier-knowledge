@@ -1,0 +1,59 @@
+{
+  "unit": "A-CHK-FACTOR13-4",
+  "handle": "spartacus242",
+  "statement_sha256": "3422c3148632e02b5d8bdca447f86c3c0549f4f2b336751d12220a0d5a86f357",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 5468607,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An algebraic or computational number theorist familiar with polynomial orders and prime-ideal counting",
+    "text": "There are two separate issues. A product can pass many quadratic-character tests and still represent a nontrivial square class. Also, a square root can exist locally at 3 without belonging to the number field. I checked the proof at both points.\n\nFor Lemma 5.1, a primitive linear factor has at most one contributing maximal ideal above a prime away from the leading coefficient. The residue field there has degree one, so the rational prime exponent of the norm gives the local length, even if the order is nonmaximal there. Dropping parity checks at primes dividing the leading coefficient adds at most d conditions per rational prime. Outside these primes and the discriminant, the odd valuations disappear. This bounds the discriminants of all the quadratic extensions attached to the remaining square classes.\n\nFor a nontrivial class, a negative character value detects an inert prime ideal in its quadratic extension. The proof counts degree-one prime ideals, which correspond to the prime-and-root pairs actually sampled. Both ends of the sampling interval meet the effective Chebotarev threshold. An exceptionally close real zero would have to come from a quadratic field over the rationals. The base degree is odd, so that field uniquely determines the quadratic extension of the base and hence the square class. Landau-Page permits at most one such field per side. A union bound on the other classes leaves at most one undetected dimension on each side. Thus a three-dimensional space of dependencies has a nonzero combination whose two products are squares.\n\nFor Lemma 5.2, multiplying by the square of the derivative addresses the difference between the order and the full ring of integers. A field root of the corrected product has integral coefficients in the power basis. Reduction modulo 3 gives a nonzero element of a field of odd degree over F_3. Once a residue root exists, the Newton step doubles precision, and the two possible local roots have opposite signs. The coefficient bound makes the balanced lift of a true field root unique up to that sign. The algorithm then squares it in the original order. In a cubic example a product of norm 43 passed the residue test at 3 and failed this exact test, as it should. I also checked that the intermediate products satisfy the bit bound even on inputs ultimately rejected."
+  },
+  "started": "2026-12-02T06:12:40Z",
+  "finished": "2026-12-02T06:21:02Z",
+  "paper_sha256": "9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d",
+  "finding": "No problem found",
+  "summary": "I checked the local length, square-class and exceptional-zero arguments in Lemma 5.1, including the uniform character sampler and its resource bounds. I checked the derivative correction, coefficient bound, 3-adic iteration, exact verification and bit costs in Lemma 5.2. The stated hypotheses suffice for these steps. The two-dimensional residual kernel gives an existence guarantee across three independent relation vectors; exact arithmetic decides each candidate square.",
+  "checked": [
+    "Verified the pinned PDF's SHA-256 first. Reviewed Section 5 from Lemma 5.1 on printed p. 41 through the end of Lemma 5.2 on p. 44. Traced the monogenic-order notation, the mod-3 pinning, the sample scale and the precise inputs from Propositions 2.5 and 2.6.",
+    "5.1(1). The norm of c_d a-b theta is c_d^(d-1) f(a,b), including b=0. If a maximal ideal above p not dividing c_d contains this element, primitivity forces p not dividing b. Its residue root must be c_d a/b and its residue field is F_p. Factoring the index of the principal ideal by module lengths gives length v_p(f(a,b)); no assumption of local maximality at discriminant primes is needed. Independently checked the norm on 224 primitive pairs for f=4X^3-XY^2+Y^3 and the unique contributing residue root in 5,376 prime/pair tests, including 38 hits at the discriminant prime 13.",
+    "5.1(2). The parity map at the newly omitted primes has rank <= d omega(c_d). The dimension estimate from Proposition 2.5 and the Sylvester determinant bound yield O(d^3 log M) < (log N)^2. Writing (x)=a b^2 in the maximal order puts the squarefree a above c_d times the polynomial discriminant. Replacing b by an integral ideal in its class of norm <=sqrt(|Delta_K|) gives a representative h of the same square class with (h)=a c^2. The relative discriminant divides 4(h), yielding the claimed absolute bound, also for units.",
+    "5.1(3), local characters. The test prime is larger than Q0 and c_d, is odd, and avoids the order discriminant. It has valuation one and degree-one residue field. Removing the rational prime to the power ord_L(x) leaves a multiplicative unit; squares reduce to squares. For x in V', ord_L(x) is even, so inertness agrees with the unit Legendre symbol. Every permitted relation factor is a unit at these primes, which validates the character evaluation for products and inverses.",
+    "5.1(3), exceptional zeros. Checked Stark's Lemma 8 for fields that need not be normal and Lagarias-Odlyzko Theorem 1.3 for the Galois extension over K (including the identity extension for counting ideals). The factorial times log-discriminant has L_N[1/3,1/3+o(1)] scale for degree 2d, below log x_ch of scale L_N[1/3,8/15+o(1)]. Both x_ch and x_ch/2 exceed the Chebotarev threshold. K has no quadratic subfield and its exceptional-zero contribution is o(Li(x_ch)). For nonexceptional quadratic extensions the two endpoints' exceptional terms together cost at most (exp(-20)+o(1))Li(x_ch). Removing higher-degree ideals and excluded primes costs O(d sqrt(x_ch)).",
+    "5.1(3), distinct exceptional classes and success probability. For a sufficiently near zero Stark supplies F quadratic over Q inside K(sqrt(x)). Since d is odd, KF=K(sqrt(x)), and two classes giving the same extension agree in K*/K*^2. The discriminant tower bounds |Delta_F|. The corridor 20/log x_ch is narrower than the Landau-Page corridor for all these conductors, allowing at most one exceptional class per side. More than one third of the prime/root pairs detect each other nonzero class. Independence of draws is sufficient for the union bound 2*2^D*(2/3)^L_ch<1/100; independence between the different class tests is unnecessary.",
+    "5.1(3), sampler. Proposing an integer and a uniform index from 1 to d gives every admissible prime/root pair exactly one preimage after ordering the roots. For two distinct roots a,b, summing the quadratic character of (u+a)(u+b) over F_l gives -1, so at least (l-1)/2 choices of u separate the nonzero characters. Verified the advertised split lower bound in 10,130 ordered distinct root pairs for primes 5 through 47. Expected O(d log x_ch) proposals, the AKS primality bound and polynomial arithmetic fit the stated L_N[1/3,7] time and L_N[1/3,4] space. The geometric tails for both outer proposals and inner splits absorb the number of samples. The AKS authors' 2019 correction preserves the auxiliary-modulus bound used here.",
+    "5.2, integrality and size. If y^2=F'(theta)^2 P, then y/F'(theta) is integral over O_K. The trace identity in Proposition 2.5 places y in A. At each embedding, |y/F'|=|P|^(1/2). Lagrange interpolation bounds each coefficient by d(1+(2M)^d)^(d-1)(2N(2M)^d)^(Mfac/2), inside the stated B_bit bound.",
+    "5.2, lifting. The irreducible cubic or higher odd-degree residue polynomial is separable. A primitive linear factor is nonzero in its residue field, as is the derivative. For odd d, 3^d=3 mod 4, so exponent (3^d+1)/4 initializes a square root after the residue character test. The inverse correction squares its preceding error, providing exactly the precision needed to double the root precision. The completed ring has maximal ideal (3) and 2 beta is a unit, so one of the two signed factors of the difference of squares is a unit. The other vanishes to full precision. Balanced coefficients and a modulus >2^(B_bit+2) identify any true root up to one global sign. Exact squaring rejects local false positives.",
+    "5.2, small-ring checks. In A=Z[t]/(t^3-4t+8), the element 1-2t is the square of t^2/2-1 in the number field. Multiplication of this root by F'(t) gives t^2-12t+4 in A; exact multiplication verified the corrected square and lifting recovered it up to sign. The factor 3-2t has rational norm 43 and square residue mod 3; the final exact test rejected its corrected product. Enumeration of A/9A found 351 different unit squares, each with exactly two opposite roots. These examples test the algebraic mechanisms separately from the asymptotic parameter choices.",
+    "5.2, complexity. For H=(2M)^d, one linear-factor multiplication followed by monic reduction increases the maximum coefficient norm by at most 2NH. This bounds all prefix sizes by O(B_bit) bits on square and nonsquare inputs. The multiplier lengths sum to O(B_bit) across the Mfac updates for each coefficient calculation. Schoolbook quotient-ring arithmetic at geometrically doubled precision, plus the single exact verification, fits O(d^3 B_bit^2) time and O(d^2 B_bit) space."
+  ],
+  "sources": [
+    {
+      "id": "url:https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=152",
+      "first_author": "Stark",
+      "year": 1974,
+      "title": "Some Effective Cases of the Brauer-Siegel Theorem"
+    },
+    {
+      "id": "url:https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+      "first_author": "Lagarias",
+      "year": 1977,
+      "title": "Effective Versions of the Chebotarev Density Theorem"
+    },
+    {
+      "id": "url:https://www.ford126.web.illinois.edu/wwwpapers/primegaps2.pdf",
+      "first_author": "Ford",
+      "year": 2018,
+      "title": "Long gaps between primes"
+    },
+    {
+      "id": "doi:10.4007/annals.2019.189.1.6",
+      "first_author": "Agrawal",
+      "year": 2019,
+      "title": "Errata: PRIMES is in P"
+    }
+  ],
+  "other_notes": "The upstream default-branch PDF had the same Git blob as the designated PDF at the time of checking. This referee finding covers Lemmas 5.1 and 5.2 under their stated earlier inputs."
+}
