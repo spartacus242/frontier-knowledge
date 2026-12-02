@@ -9,6 +9,7 @@ split into ninety pieces is one row. Four kinds of question, each read from the 
 
   landmark    well-known open problems                     problems/open.json
   literature  posed in print and still open                ledger/routed-open-problems.md
+              (both with the plain explanation from problems/legibility.json)
   new         candidate questions that have survived so far  ledger/INDEX.md (Provisional and Validated rows), with
                                                            an optional expert badge from ledger/endorsements.json and
                                                            the plain explanation from ledger/legibility.json
@@ -135,6 +136,7 @@ def main():
     led = ledger_questions()
     endorsed = S.endorsements()      # raises on a record that breaks a rule, which stops the build
     plain = S.legibility()           # the same: an explanation that breaks a rule stops the build
+    plain_p = S.problem_legibility()  # likewise for the open problems
     res = json.load(open(os.path.join(U.ROOT, "answer", "results.json")))
     res_rows = {r["claim"]: r for r in S.results(units)}
     outside = U.outside_claims()
@@ -186,11 +188,12 @@ def main():
             src = p["source"]
             add(p["id"], "landmark", S.field_of(p["field"]), p["title"], p["statement"], us, note=p.get("note", ""),
                 family="Q-GEN-%s-" % p["id"][3:],     # every round of its "ask toward it" unit, so the prompt outlives round 1
-                source="%s (%s), %s" % (src["first_author"], src["year"], src["title"]), source_url=source_url(src["id"]))
+                source="%s (%s), %s" % (src["first_author"], src["year"], src["title"]), source_url=source_url(src["id"]),
+                plain=plain_p.get(p["id"]))
         else:
             letter = p["tier"][:1]
             add(p["id"], "literature", S.field_of(p["field"]), first_sentence(p["statement"]), p["statement"], us,
-                source=p["source"], badge=TIER.get(letter, ""), tier=p["tier"],
+                source=p["source"], badge=TIER.get(letter, ""), tier=p["tier"], plain=plain_p.get(p["id"]),
                 note=("The founding research run has taken this one: " + p["picked"]) if p["picked"].strip("() ").lower()
                 not in ("", "not picked here") else "")
 
