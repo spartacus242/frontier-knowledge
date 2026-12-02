@@ -1,0 +1,229 @@
+{
+  "unit": "Q-GEN-22",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 5645523,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Plant and sensory developmental biologists, reproductive physiologists, restorative dentists and experimental soft-matter physicists",
+    "text": "In a root tilted successively in opposite directions, a lag in auxin reversal can have several causes. The informative comparison selectively removes functional LAZY from the formerly lower membrane and checks that delivery to the new side still works. In the zebrafish, anatomical innervation can support a budding organ without carrying any signal about experience at another organ. Map shared sensory neurons in each growing fish and test whether stimulation affects a distant recipient along a confirmed connection. Reversible silencing preserves the anatomical contact while testing the contribution of activity.\n\nFor ovulation, two waves reaching different sides can give the same session totals as one wave reaching both sides. Tracking individual wavefronts through both uterine corners distinguishes the possibilities. Holding the number of ovulating follicles fixed at two makes their distribution across the ovaries the comparison. For the dental implant, the informative variable is the direction of localization error when the same tap is routed mechanically to a different neighboring tooth. Correctly identifying direct taps on the natural teeth and measuring the mechanical transfer make an absence of bias interpretable.\n\nFor the foam, a centered footprint on a bump can gain and then lose integrated curvature as it grows. Elementary geometry predicts two changes of sign in gas uptake for a suitable family of footprints. The unanswered part is whether the outer state attracts an actual pentagon that is also free to move or change its neighbors. Count topological losses and test recovery after a sideways perturbation. Each candidate identifies a comparison that could give a bounded negative result. These are proposals for subsequent literature and adversarial checks."
+  },
+  "started": "2026-12-02T14:42:46Z",
+  "finished": "2026-12-02T14:52:38Z",
+  "candidates": [
+    {
+      "domain": "Biology - plant gravity sensing",
+      "headline": "Where does a root retain the direction of its last tilt?",
+      "question": "In Arabidopsis primary roots, does residual LAZY protein at the formerly lower membrane of gravity-sensing cells delay reversal of the lateral auxin gradient after an opposite tilt?",
+      "alternatives": [
+        "Does selectively removing the old membrane pool of LAZY between opposite tilts shorten the time before the auxin gradient points the other way?",
+        "After gravity changes direction, does the time a root takes to redistribute auxin depend on how much functional LAZY remains on the previously lower face of the root-cap cells?"
+      ],
+      "motivation": "Gravity-sensing statoliths deliver LAZY proteins to the lower cell membrane. The lateral auxin difference that guides bending can lag a change in orientation. A lag could arise from persistence of the earlier directional signal at the membrane, or from the time required to redistribute transporters and auxin downstream.",
+      "presuppositions": [
+        "Two calibrated opposite tilts elicit a reversible lateral auxin difference in these roots, and there is a measurable interval during which functional LAZY persists on the formerly lower face.",
+        "A localized intervention can remove or sequester functional old-face LAZY while preserving statolith motion, the supply of LAZY to the new face and the response to a single new tilt."
+      ],
+      "answer_test": "Compare paired opposite tilts with and without selective loss of the old membrane pool. Track statolith motion, functional LAZY on both faces, PIN transporter polarity and the time at which the auxin difference crosses zero. Use sham targeting, an equal intervention on an uninvolved face and a single-tilt control. Earlier reversal after old-face erasure, at matched statolith trajectories and new-face delivery, would show that residual LAZY contributes to the lag. A narrow upper bound on the timing change after verified functional depletion would limit its contribution. Fluorescence loss alone cannot establish depletion.",
+      "significance": "The answer would locate a component of directional memory between gravity sensing and growth, and explain how roots decide which of two conflicting recent inclinations to follow.",
+      "nearest_prior": "Nishimura and colleagues established statolith-to-membrane LAZY delivery. Rivi\u00e8re and Meroz quantified timing-dependent integration of stimuli in wheat shoots. Levernier and colleagues modeled temporal integration in gravitropism. A selective perturbation of the old signal in a root distinguishes a molecular store from downstream delay.",
+      "depth": {
+        "object_test": "The answer would be a fact about where the sign of a prior inclination persists in living root cells.",
+        "deletion_test": "The time course of a root's response to successive changes of orientation depends on its molecular state even in the absence of assays or models.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.adh9978",
+          "first_author": "Nishimura",
+          "year": 2023,
+          "title": "Cell polarity linked to gravity sensing is generated by LZY translocation from statoliths to the plasma membrane"
+        },
+        {
+          "id": "doi:10.1073/pnas.2306655120",
+          "first_author": "Rivi\u00e8re",
+          "year": 2023,
+          "title": "Plants sum and subtract stimuli over different timescales"
+        },
+        {
+          "id": "doi:10.3389/fpls.2021.651928",
+          "first_author": "Levernier",
+          "year": 2021,
+          "title": "An Integrative Model of Plant Gravitropism Linking Statoliths Position and Auxin Transport"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - sensory organ development",
+      "headline": "Can activity in one fish sensory organ change where another buds?",
+      "question": "During postembryonic growth of the zebrafish posterior lateral line, does activation of one neuromast change the probability that an unstimulated neuromast sharing its sensory neuron produces a mature daughter organ?",
+      "alternatives": [
+        "Can a flow cue delivered at one site alter developmental budding at another site innervated by the same afferent neuron?",
+        "Does a shared sensory neuron couple the activity of one posterior lateral-line organ to organ formation at a second, unstimulated site?"
+      ],
+      "motivation": "Innervation supports lateral-line organ development, and individual sensory neurons can contact multiple organs. This anatomy raises the possibility that a sensory history at one site influences where the receptor array grows at another.",
+      "presuppositions": [
+        "Individual afferents innervating two neuromasts can be identified in the fish and at the postembryonic stage under study.",
+        "One organ can be stimulated locally with a measurable afferent response and without a mechanical stimulus at the second organ. Neural activity can be reversibly suppressed while its connections remain in place."
+      ],
+      "answer_test": "Map the afferents of organ pairs in the same fish and follow development at recipient sites of comparable age, position and budding history. Randomize focal stimulation and sham. Compare its effect on the time to first mature daughter for recipients sharing the activated afferent and matched recipients with separate afferents. Repeat with reversible suppression of the shared afferent, including suppression alone. Monitor direct deflection, swimming, generalized efferent responses, parent survival and physical innervation. A selective remote effect lost on suppression supports coupling through afferent activity. A change confined to the stimulated organ bounds any remote effect if the recipients remain demonstrably capable of budding.",
+      "significance": "The result would tell whether a vertebrate sensory array can distribute the effects of local experience across a neuron's territory as the array grows.",
+      "nearest_prior": "Wada and colleagues established a role for innervation in lateral-line development. Liao and Haehnel mapped afferents contacting multiple posterior organs in larvae, and Christiansen and colleagues studied innervation during anterior lateral-line expansion. Shared connections must be confirmed directly at the posterior budding stage. The ledger's earlier zebrafish proposal concerns hair-cell orientation after injury inside a single organ.",
+      "depth": {
+        "object_test": "The answer would be a fact about signaling between sensory experience at one organ and organ production at another.",
+        "deletion_test": "A growing fish either changes its pattern of sensory-organ budding after activity elsewhere or it does not, independent of how those sites are classified.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1214004110",
+          "first_author": "Wada",
+          "year": 2013,
+          "title": "Innervation is required for sense organ development in the lateral line system of adult zebrafish"
+        },
+        {
+          "id": "doi:10.1152/jn.01108.2011",
+          "first_author": "Liao",
+          "year": 2012,
+          "title": "Physiology of afferent neurons in larval zebrafish provides a functional framework for lateral line somatotopy"
+        },
+        {
+          "id": "doi:10.1002/cne.70132",
+          "first_author": "Christiansen",
+          "year": 2026,
+          "title": "Innervation Drives Postembryonic Expansion of the Zebrafish Anterior Lateral Line System"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - human reproductive physiology",
+      "headline": "Can one uterine wave reach both tubal corners when both ovaries release an egg?",
+      "question": "In spontaneous double-ovulation cycles, is the fraction of cervix-origin uterine waves reaching both tubal corners higher when one follicle ruptures on each ovary than when both rupture on the same ovary?",
+      "alternatives": [
+        "Does the laterality of two ovulating follicles predict whether a single periovulatory contraction reaches both uterine cornua?",
+        "When both ovaries are about to ovulate, does bilateral coverage arise more often within individual cervix-origin waves than it does during same-ovary double ovulation?"
+      ],
+      "motivation": "Periovulatory waves often run toward the side of a dominant follicle. Equal total activity on both sides during bilateral ovulation could arise through a single wave reaching both corners, through successive one-sided waves, or through different patterns in different individuals.",
+      "presuppositions": [
+        "Serial observations can confirm two follicular ruptures, their sides and the interval of the wave recordings relative to ovulation.",
+        "Continuous wavefronts can be resolved at both cornua without merging independent events or labeling activity that started at a cornu as a wave originating at the cervix."
+      ],
+      "answer_test": "Compare spontaneous cycles with two confirmed ruptures, grouped by their distribution across ovaries. Match periovulatory timing, maturity of both follicles, measured hormone levels and uterine anatomy, preferentially comparing cycles from the same person. Combine electrical activation maps with time-resolved coronal wall motion. Classify each cervix-origin wave as reaching both corners, one, or neither using prespecified continuity and timing criteria. Compare the bilateral-wave fraction at the cycle level while accounting for repeated waves and people. Report alternating unilateral waves separately. A precise null caps the size of the laterality association. Uncertain wave continuity makes the two biological explanations indistinguishable.",
+      "significance": "The result would clarify whether uterine motility can recruit both routes within the same periovulatory event. Measurements of wave paths alone cannot establish the path of sperm or the cause of the directional signal.",
+      "nearest_prior": "Wang and colleagues mapped peristalsis relative to the side of a dominant follicle. Nakashima and colleagues observed uterine waves with different origins, including cornual activity. Martin and colleagues documented large follicles on the same or opposite ovaries. None of these observations establishes a difference in same-wave bilateral coverage between the two confirmed double-ovulation configurations.",
+      "depth": {
+        "object_test": "The answer would be a fact about spatial coordination of uterine muscle activity around naturally occurring ovulation.",
+        "deletion_test": "Follicles mature on particular sides and each uterine contraction follows a physical path whether anyone records the cycle or not.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s44294-023-00003-x",
+          "first_author": "Wang",
+          "year": 2024,
+          "title": "Noninvasive imaging of 4D electrical activation patterns of uterine peristalsis during normal menstrual cycles"
+        },
+        {
+          "id": "doi:10.1017/S0001566000003470",
+          "first_author": "Martin",
+          "year": 1991,
+          "title": "Excessive Follicular Recruitment and Growth in Mothers of Spontaneous Dizygotic Twins"
+        },
+        {
+          "id": "doi:10.1002/rmb2.12295",
+          "first_author": "Nakashima",
+          "year": 2019,
+          "title": "Study of uterine kinetics in nonpregnant women using cine\u2010mode magnetic resonance imaging"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - restorative dentistry and oral sensation",
+      "headline": "Can a neighboring tooth change where a tap on an implant feels as if it landed?",
+      "question": "For a single posterior implant between two natural teeth, does switching the crown's only load-bearing proximal contact from the mesial neighbor to the distal one reverse the direction of error in locating an identical tap on the implant?",
+      "alternatives": [
+        "Can changing which adjacent tooth takes some of an implant's load shift perceived tap location from one side of the crown to the other?",
+        "With the point of loading fixed on the same implant crown, do localization errors follow the natural tooth receiving the transmitted force?"
+      ],
+      "motivation": "An implant lacks its own periodontal ligament. A natural tooth can respond mechanically when a neighbor is loaded, and touch can be detected around an implant restoration. Detecting contact does not establish how the nervous system assigns a location to it.",
+      "presuppositions": [
+        "The engaged contact can be reversed without a material change in crown motion, point of impact, applied pulse or other sensory cues, and load transfer to the intended neighboring tooth can be verified.",
+        "Participants can discriminate taps on the two natural teeth above chance, and tapping the implant does not force a choice when nothing is felt."
+      ],
+      "answer_test": "In a blinded within-person crossover, compare matched reversible crown contacts that engage the mesial tooth only, distal tooth only, or neither. Apply a calibrated passive load at the same point with the jaw open. Verify which neighboring tooth moves and how much, match implant motion, and mask sound and manipulation cues. Randomly interleave direct taps on each tooth, implant taps and sham trials. Estimate the front-to-back bias from the full distribution of responses, including uncertain and undetected trials. A reversal with the contact side supports a causal effect on localization. A narrow bound despite verified transfer and successful control discrimination would show how robust localization is to this change. The test does not identify a unique receptor.",
+      "significance": "The result would help explain why a load applied to a restoration may be felt at a neighboring tooth and what information patients' reports of local bite pressure carry.",
+      "nearest_prior": "Johnsen and Trulsson measured responses of human periodontal afferents consistent with mechanical coupling between natural teeth. Lopez and colleagues tracked interproximal contact strength and tactile detection around implant crowns. Varying the side of contact while measuring perceived location tests a different consequence of mechanical coupling.",
+      "depth": {
+        "object_test": "The answer would be a fact about how forces transmitted between an implant restoration and natural teeth affect the location of a tactile percept.",
+        "deletion_test": "A person who feels a bite load at a particular location has a percept influenced by the mechanical contacts and sensory pathways in their jaw, with or without a written test.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/jopr.70208",
+          "first_author": "Lopez",
+          "year": 2026,
+          "title": "Early changes in interproximal contact and tactile sensitivity around implant\u2010supported restorations: An 18\u2010month prospective study"
+        },
+        {
+          "id": "doi:10.1152/jn.00537.2002",
+          "first_author": "Johnsen",
+          "year": 2003,
+          "title": "Receptive Field Properties of Human Periodontal Afferents Responding to Loading of Premolar and Molar Teeth"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - soft matter and foam coarsening",
+      "headline": "Can a single bump give a five-sided bubble both a minimum seed size and a stable larger size?",
+      "question": "Can a smooth bump with a positive-curvature cap and a negative-curvature skirt give an unpinned five-sided bubble in a dry monolayer foam a critical seed size separating collapse from attraction to a finite area?",
+      "alternatives": [
+        "Can larger pentagonal seeds converge on one size while smaller ones disappear on the same smooth bump when films and neighboring bubbles are free to move?",
+        "Does the outer zero of gas exchange predicted for a centered five-sided cell on a localized bump survive lateral displacement, deformation and rearrangement of the surrounding foam?"
+      ],
+      "motivation": "The ideal curved-film growth law changes the sign of gas uptake in a five-sided cell when its integrated Gaussian curvature crosses pi/3. Over nested footprints centered on a bump the integral can rise above that value on the cap and fall back below it on the skirt. A real bubble has movable sides, junctions and neighbors, so an attracting area in a concentric calculation need not stabilize a physical cell.",
+      "derivation": "For a surface of revolution given by height h(r), the integrated curvature of a centered disk of radius r is 2*pi*(1 - 1/sqrt(1+h'(r)^2)) for a regular center. A bump that flattens at infinity and has a single peak slope greater than sqrt(11)/5 therefore admits two crossings for circular reference footprints. The inside crossing gives outward feedback on size deviations and the outside crossing gives restoring feedback. For a five-sided cell the relevant integral is over its measured polygon, and motion of that polygon can destroy either prediction.",
+      "presuppositions": [
+        "A dry quasi-two-dimensional cell can be held between smooth plates at effectively constant normal spacing and can exchange gas with its neighbors.",
+        "The bump allows the required curvature integrals on physically realizable five-sided footprints. Gas relaxation should be resolvable before unrelated changes of the surrounding foam erase the prepared state."
+      ],
+      "answer_test": "Prepare similar central pentagons of different sizes in matched five-neighbor arrangements. Release all junctions and track gas content (using pressure and volume), surface area, integrated curvature, centroid and side count. Compare collapse below the inner crossing with convergence from above and below the outer crossing. Perturb both gas content and a neighboring bubble asymmetrically. Require return over several measured relaxation times with the tracked bubble retaining five sides, and count escape or topology changes as failures of joint stability. Use a shallow bump and map the plate separation, wetness and contact-line pinning independently. A stationary area with a pinned junction or transient passage through zero gas exchange is insufficient.",
+      "significance": "The result would determine whether smooth substrate curvature alone can select the size of an individual cell in a freely rearranging foam despite gas exchange that normally makes a pentagon shrink.",
+      "nearest_prior": "Avron and Levine derived the curvature-dependent gas-transfer law. Roth and colleagues tested coarsening on a dome. Peczak and colleagues modeled curvature-dependent stability in grain growth, and Mughal and colleagues studied lateral bubble motion on a toroidal surface. The remaining issue is stability to both gas exchange and lateral or topological perturbations for the same pentagon on one bump.",
+      "depth": {
+        "object_test": "The answer would be a fact about joint geometrical and diffusive stability in a foam whose films can move.",
+        "deletion_test": "Gas redistribution, bubble displacement and changes in the number of sides would continue on a curved substrate even if the governing equation had never been written.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.69.208",
+          "first_author": "Avron",
+          "year": 1992,
+          "title": "Geometry and foams: 2D dynamics and 3D statics"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.86.021402",
+          "first_author": "Roth",
+          "year": 2012,
+          "title": "Coarsening of a two-dimensional foam on a dome"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.48.4470",
+          "first_author": "Peczak",
+          "year": 1993,
+          "title": "Monte Carlo studies of grain growth on curved surfaces"
+        },
+        {
+          "id": "doi:10.1098/rsfs.2016.0106",
+          "first_author": "Mughal",
+          "year": 2017,
+          "title": "Curvature driven motion of a bubble in a toroidal Hele-Shaw cell"
+        }
+      ]
+    }
+  ]
+}
