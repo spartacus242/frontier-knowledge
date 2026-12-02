@@ -1,0 +1,68 @@
+{
+  "id": "Q-RES-11-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at ",
+  "statement": "In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius increases?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental statistical mechanics of crumpled sheets",
+      "question": "In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius increases?",
+      "alternatives": [
+        "Is the unsigned crease-length density in a disordered crumpled sheet hyperuniform at scales much larger than an individual facet?",
+        "For matched sheet ensembles, does Var[C(R)]/(πR²) tend to zero when the mean facet span is much smaller than R and R remains much smaller than the sheet width, with C(R) the total crease length in the disk?"
+      ],
+      "motivation": "Repeated compaction leaves disordered networks of permanent creases. Total crease length predicts aspects of damage accumulation, and fragmentation studies describe the preferential subdivision of larger facets. Neither result fixes whether long-wavelength density fluctuations are suppressed in a homogeneous sheet interior.",
+      "derivation": "Apply the statistical-mechanical criterion of hyperuniformity to line length in an irreversible fragmentation process. A reduced density contrast on one grid, or a uniform mean, can coexist with extensive large-window variance.",
+      "presuppositions": [
+        "In a chosen repeated-compaction regime, registered maps in the material coordinates of reopened sheets track persistent creases before tearing or fatigue qualitatively changes the material. Each curve is counted once, irrespective of mountain or valley sign.",
+        "A statistically homogeneous interior can be identified without subtracting the long-wavelength fluctuations being tested. Replicate sheets at matched nonzero mean crease density allow facet span ≪ R ≪ sheet width.",
+        "Independent sheet sizes and window locations separate genuine bulk fluctuations from edge effects, sensor resolution, and the constraint from a fixed whole-sheet total."
+      ],
+      "answer_test": "For independently crumpled sheets of increasing width at a common material state, integrate crease length intersecting interior disks in the unfolded coordinates. Test whether Var[C(R)]/(πR²) decays toward zero with increasing R while R/width tends to zero, or approaches a positive plateau or grows. Check small nonzero wave numbers independently. A single-grid variance or the zero-wave-number constraint is insufficient. To test a possible mechanism separately, track whether newly created creases erase an absolute long-wavelength deficit in local line length, with independent baseline maps.",
+      "significance": "A positive result would show that irreversible local fragmentation can organize damage over distances far exceeding the size of a facet. A plateau would distinguish ordinary statistical homogeneity from this stronger form of order.",
+      "nearest_prior": "Gottesman et al. related total crease length to damage kinetics. Andrejevic et al. studied fragmentation and size-biased splitting. Li's thesis explicitly discussed sparse regions filling and measured the concentration and standard deviation of crease length in grid cells at two selected resolutions. Hoffmann et al. found local ridge–valley predictability. None of these specific observables fixes the scaling of unsigned line-length variance across an increasing range of bulk window sizes.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about the spatial statistics of permanent mechanical damage created by repeated compaction.",
+        "deletion_test": "A large physical sheet retains its crease-length distribution after crumpling whether or not its creases are mapped or a model is fit."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s42005-018-0072-x",
+          "first_author": "Gottesman",
+          "year": 2018,
+          "title": "A state variable for crumpled thin sheets"
+        },
+        {
+          "id": "doi:10.1038/s41467-021-21625-2",
+          "first_author": "Andrejevic",
+          "year": 2021,
+          "title": "A model for the fragmentation kinetics of crumpled thin sheets"
+        },
+        {
+          "id": "doi:10.1126/sciadv.aau6792",
+          "first_author": "Hoffmann",
+          "year": 2019,
+          "title": "Machine learning in a data-limited regime: Augmenting experiments with synthetic data uncovers order in crumpled sheets"
+        },
+        {
+          "id": "url:https://dash.harvard.edu/entities/publication/c3197f36-452c-4f30-a441-4bf3b8876f5b",
+          "first_author": "Li",
+          "year": 2017,
+          "title": "Shape Memory in Crumpled Thin Sheets"
+        }
+      ],
+      "search_terms": [
+        "crease-length hyperuniformity",
+        "low-wavenumber line-length density",
+        "crumpling spatial mileage variance"
+      ]
+    },
+    "area": "Physics - experimental statistical mechanics of crumpled sheets"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11"
+  ],
+  "statement_sha256": "268233387c92a93f594a3bdd25d32d6817fa7386c36b5be60848c5866df8cbc7"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "Q-RES-11-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During slow freezing of silver birch stems, can an already gas-filled, pressure-",
+  "statement": "During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on thaw?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - woody plant hydraulics",
+      "question": "During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on thaw?",
+      "alternatives": [
+        "Does dissolved gas rejected by an ice front move into an old embolus in enough quantity to protect an adjoining birch vessel when the stem thaws?",
+        "At matched anatomy and water tension, does a water-filled birch vessel freeze with smaller bubbles and reopen more often when its connected neighbor already contains air?"
+      ],
+      "motivation": "Birch freezing studies connect ice formation, gas redistribution and subsequent loss of water transport. Earlier emboli have been proposed as sources of air for damage to spread. Gas can also leave freezing sap for nearby air spaces. The direction of transfer between a still-functional vessel and one old embolus could determine whether hydraulic damage spreads or stops.",
+      "derivation": "Invert the proposed direction of local gas transfer at an advancing ice front. An old, equilibrated gas space could accept newly supersaturated dissolved gas even after the transient pressure deficit of fresh cavitation has ended.",
+      "presuppositions": [
+        "The two vessels share a pit-connected interface. The target starts water-filled, and the neighboring gas space has equilibrated before freezing.",
+        "Targets with water-filled neighbors provide a nonzero background rate of new embolism. Vessel size, position, local connectivity, freeze-front speed, bulk gas escape and thaw water tension are comparable.",
+        "Gas transfer can be distinguished from compression, expansion and water movement into an existing gas space."
+      ],
+      "answer_test": "Compare otherwise matched targets bordering an equilibrated gas-filled or water-filled neighbor. The sink hypothesis requires evidence of net target-to-neighbor gas movement during freezing, smaller bubbles remaining in the target, and a lower probability of target blockage after thaw. Tracking gas separately from lumen volume distinguishes gas uptake from water displacement. Reverse flux with increased blockage supports a source mechanism; a volume change alone is inconclusive.",
+      "significance": "The result would establish whether prior damage can protect nearby working vessels during winter freezing, changing how loss of tree water transport propagates.",
+      "nearest_prior": "Charra-Vaskou et al. discuss old emboli as air sources and observe water movement into gas-filled vessels. Lintunen et al. examine frozen bubbles and whole-stem gas escape. Avila et al. discuss buffering during the transient equilibration following fresh cavitation in drought. The proposed event starts with an old, equilibrated embolus and traces the fate of its water-filled neighbor across freezing and thaw.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about the direction of gas transfer across vessel connections and the survival of water transport after freezing.",
+        "deletion_test": "Dissolved gas partitions as sap freezes, and the neighboring conduit either recovers water transport or becomes gas-blocked, independent of how this is observed."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/jxb/erad275",
+          "first_author": "Charra-Vaskou",
+          "year": 2023,
+          "title": "Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems"
+        },
+        {
+          "id": "doi:10.1111/ppl.13749",
+          "first_author": "Lintunen",
+          "year": 2022,
+          "title": "Inspection of gas bubbles in frozen Betula pendula xylem with micro‐CT: Conduit size, water status and bark permeability affect bubble characteristics"
+        },
+        {
+          "id": "doi:10.1093/aob/mcu190",
+          "first_author": "Lintunen",
+          "year": 2014,
+          "title": "Bursts of CO2 released during freezing offer a new perspective on avoidance of winter embolism in trees"
+        },
+        {
+          "id": "doi:10.1111/pce.14253",
+          "first_author": "Avila",
+          "year": 2022,
+          "title": "Xylem embolism spread is largely prevented by interconduit pit membranes until the majority of conduits are gas-filled"
+        }
+      ],
+      "search_terms": [
+        "freeze-thaw embolism",
+        "intervessel gas diffusion",
+        "embolized conduit gas sink"
+      ]
+    },
+    "area": "Biology - woody plant hydraulics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11"
+  ],
+  "statement_sha256": "05520e9be952db7c850d17931089eb7aedd7a60bf0a73a522f25dad13c22f1b2"
+}

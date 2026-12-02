@@ -1,0 +1,62 @@
+{
+  "id": "Q-RES-11-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When phloem companion cells and mesophyll cells in the same mature Arabidopsis l",
+  "statement": "When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant chronobiology and carbon metabolism",
+      "question": "When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve?",
+      "alternatives": [
+        "If the companion-cell clock leads and then lags the mesophyll clock in reciprocal groups of otherwise matched leaves, which clock does starch depletion follow?",
+        "Does the timing of nocturnal starch use in photosynthetic cells follow the timing signal in the leaf veins, the mesophyll's own phase, or a deadline tied to the last actual dawn?"
+      ],
+      "motivation": "A leaf usually consumes almost all of its transient starch by anticipated dawn. Vascular and mesophyll clocks can influence each other asymmetrically. Severe disruption of clock-gene rhythms can still leave starch use paced to dawn. These observations leave open where the timing information governing the mesophyll reserve resides.",
+      "derivation": "Endo et al. showed that the vascular clock can influence the mesophyll clock. Put the two timing signals in conflict and ask which predicts when a different output, starch use, reaches its endpoint.",
+      "presuppositions": [
+        "A phase offset can be verified independently in both tissues and persists through the relevant part of the night. Recoupling before depletion makes the comparison inconclusive.",
+        "Matched leaves begin darkness with comparable mesophyll starch, soluble carbon status, sink demand and light history. Discordant phases do not simply switch off starch mobilization or phloem export.",
+        "Anticipated dawn in each tissue and elapsed time since the last physical dawn can be estimated independently of the starch measurement."
+      ],
+      "answer_test": "Keep the last actual dawn and onset of darkness fixed. Compare reciprocal phloem-leading and mesophyll-leading conditions and an aligned control in an extended night. Define depletion in advance as use of 95% of dusk mesophyll starch. Determine whether its timing moves with phloem phase, mesophyll phase, both, or neither. Measure the phases throughout so a phloem-induced resetting of mesophyll before depletion can be distinguished from phloem control during a sustained offset.",
+      "significance": "Locating the timer would explain how a leaf matches its stored carbon to nocturnal growth and would distinguish tissue coordination from an independent starch timer.",
+      "nearest_prior": "Graf et al. measured adjustment to anticipated dawn at the whole-plant level. Endo et al. established asymmetric coupling of tissue clocks. Moraes et al. found pacing to dawn in a severely clock-disrupted mutant. The proposed contrast requires simultaneous disagreement of the two measured tissue phases.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about which timing signal governs nighttime release of stored carbon from living photosynthetic cells.",
+        "deletion_test": "These cells still consume starch in darkness and can differ in phase if every clock reporter, protocol and publication vanishes."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.0914299107",
+          "first_author": "Graf",
+          "year": 2010,
+          "title": "Circadian control of carbohydrate availability for growth in Arabidopsis plants at night"
+        },
+        {
+          "id": "doi:10.1038/nature13919",
+          "first_author": "Endo",
+          "year": 2014,
+          "title": "Tissue-specific clocks in Arabidopsis show asymmetric coupling"
+        },
+        {
+          "id": "doi:10.1093/plphys/kiac226",
+          "first_author": "Moraes",
+          "year": 2022,
+          "title": "The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despite severely disrupted circadian clock function"
+        }
+      ],
+      "search_terms": [
+        "tissue-specific clock phase",
+        "phloem mesophyll anticipated dawn",
+        "nocturnal starch depletion"
+      ]
+    },
+    "area": "Biology - plant chronobiology and carbon metabolism"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11"
+  ],
+  "statement_sha256": "5d8041a3e9e017a66856b38570b643a7b7d2b5ff94b5d2c849ce5cd65ff13ed5"
+}

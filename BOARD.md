@@ -40,6 +40,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within… | Medicine - stroke rehabilitation and sleep | waiting for research |  | 0/0 |  |
 | In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded… | Medicine - knee osteoarthritis | waiting for research |  | 0/0 |  |
 | Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | waiting for research |  | 0/0 |  |
+| When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve? | Biology - plant chronobiology and carbon metabolism | waiting for research |  | 0/0 |  |
+| During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | waiting for research |  | 0/0 |  |
+| In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predic… | Medicine - retinal degeneration in age-related macular degeneration | waiting for research |  | 0/0 |  |
+| In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the… | Medicine - Dupuytren disease and palmar fibrosis | waiting for research |  | 0/0 |  |
+| In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius inc… | Physics - experimental statistical mechanics of crumpled sheets | waiting for research |  | 0/0 |  |
 | Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d count… | Computer science - randomized graph algorithms | waiting for research |  | 0/0 |  |
 | At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive … | Physics - critical phenomena and lattice spin systems | waiting for research |  | 0/0 |  |
 | In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L? | Mathematics - random tilings and optimal transport | waiting for research |  | 0/0 |  |
@@ -148,7 +153,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (104 open)
+**Ask** (110 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -160,7 +165,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 96 more | |
+| | | and 102 more | |
 
 **Answer** (36 open)
 
@@ -220,16 +225,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 31 | 16 | 16 |
-| ask-legibility | 5 | 0 | 0 |
-| ask-research | 80 | 0 | 0 |
+| ask-generate | 32 | 17 | 17 |
+| ask-legibility | 6 | 0 | 0 |
+| ask-research | 85 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 35 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 36 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -238,7 +243,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 8 | 15 | 1 |
+| gpt-6.2-astra | 9 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

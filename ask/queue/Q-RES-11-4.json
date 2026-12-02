@@ -1,0 +1,62 @@
+{
+  "id": "Q-RES-11-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an untreated hand with Dupuytren disease confined to one finger ray, do new n",
+  "statement": "In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the neighboring finger stays still?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - Dupuytren disease and palmar fibrosis",
+      "question": "In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the neighboring finger stays still?",
+      "alternatives": [
+        "Does strain transmitted from a diseased finger anticipate the locations of new fibrotic nodules in adjacent palmar fascia?",
+        "Among initially normal sites in the same neighboring finger ray, does deformation caused specifically by movement of the affected finger predict where a nodule first appears?"
+      ],
+      "motivation": "Some fingers are affected together more often than others. Anatomical work shows that fascial sheets from neighboring fingers converge, and cell experiments show that mechanics can influence the contractile behavior of Dupuytren fibroblasts. These observations leave open whether affected tissue redistributes load to the sites where additional disease starts.",
+      "derivation": "Connect the anatomy of neighboring fascial sheets with load-sensitive fibrosis, then test a directional prediction about the first site of new disease across finger rays.",
+      "presuppositions": [
+        "Movement of the involved finger produces spatially resolvable strain in at least part of the adjacent ray when that neighboring finger stays at a fixed posture.",
+        "The same initially nodule-free sites can be registered over time. Occult pre-existing disease is a possible cause of both altered strain and later nodule detection.",
+        "Comparisons can account for distance from the original cord, strain from the neighboring finger's own motion, habitual loading, baseline thickness and tissue appearance; follow-up can distinguish treatment effects."
+      ],
+      "answer_test": "Compare prospectively mapped sites within the same adjacent ray, matched on those baseline properties. Relate persistent new nodules to the component of strain induced by extension of the affected finger. Include movement of an unaffected finger as a within-site control and repeat the analysis excluding very early nodules. An excess confined to sites loaded from the diseased ray supports mechanical coupling; even a positive association would require further evidence to establish causation.",
+      "significance": "This asks whether multi-finger fibrosis has a local route of propagation through the hand's load-bearing tissue, in addition to shared susceptibility.",
+      "nearest_prior": "Lanting et al. studied finger co-involvement, Malsagova et al. described interdigit fascial anatomy, and Verhoekx et al. examined mechanically responsive cells. The proposed endpoint is a new nodule at a previously mapped site in an untreated neighboring ray.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about where human palmar fibrosis starts relative to mechanical loads transmitted across an affected hand.",
+        "deletion_test": "Hands transmit mechanical strain and can develop fibrotic nodules without clinical records, diagnostic labels or an imaging apparatus."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1097/PRS.0000000000000429",
+          "first_author": "Lanting",
+          "year": 2014,
+          "title": "Patterns of Dupuytren Disease in Fingers"
+        },
+        {
+          "id": "doi:10.1177/1753193419863418",
+          "first_author": "Malsagova",
+          "year": 2019,
+          "title": "New insights into the anatomy at the palmodigital junction in Dupuytren’s disease: the palmodigital spiralling sheet"
+        },
+        {
+          "id": "doi:10.1002/jor.22220",
+          "first_author": "Verhoekx",
+          "year": 2012,
+          "title": "The mechanical environment in dupuytren's contracture determines cell contractility and associated MMP‐mediated matrix remodeling"
+        }
+      ],
+      "search_terms": [
+        "Dupuytren cross-ray strain",
+        "prospective nodule localization",
+        "interdigital fascial coupling"
+      ]
+    },
+    "area": "Medicine - Dupuytren disease and palmar fibrosis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11"
+  ],
+  "statement_sha256": "65423f3288237c3dadbdd430d0f447ea5bafde36155f67e2aff55ac04c29303e"
+}

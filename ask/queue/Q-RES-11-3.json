@@ -1,0 +1,62 @@
+{
+  "id": "Q-RES-11-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In multifocal geographic atrophy, does each of two opposing nonfoveal lesion mar",
+  "statement": "In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predict?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - retinal degeneration in age-related macular degeneration",
+      "question": "In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predict?",
+      "alternatives": [
+        "Does proximity to a second atrophic front accelerate local tissue loss at the first front before the two lesions meet?",
+        "Do narrow retinal bridges disappear at the speed predicted by adding two independently advancing fronts, or does the local speed of each front rise as separation falls?"
+      ],
+      "motivation": "The speed of geographic atrophy varies around the margin of a lesion. A bridge of retina between two lesions is exposed to both margins. Its rapid disappearance could reflect simple geometry or interaction between the two zones of tissue injury.",
+      "derivation": "Start with maps of local margin speed and distinguish two mechanisms that give the same short closure time. Only interaction predicts extra speed at a particular margin as an opposing margin approaches.",
+      "presuppositions": [
+        "Both margins can be tracked before contact in a common retinal coordinate system. Bridge width and each margin's displacement are resolved beyond registration error.",
+        "Comparable sectors exist at similar eccentricity, curvature, orientation, prior speed and baseline outer retinal and vascular condition. New lesions inside a bridge can be distinguished from movement of an existing front.",
+        "Sites are enrolled before their outcome is known, regardless of eventual fusion; coexisting neovascular disease or changes in treatment do not drive the comparison."
+      ],
+      "answer_test": "Across serial visits, forecast the next normal displacement of each facing margin using its earlier trajectory and matched within-eye control margins. Compare forecast residuals against the separation measured before that interval. A systematic increase on both sides with narrowing distance supports interacting fronts. A narrowing gap with unchanged per-margin speed is explained by the sum of ordinary speeds. Shared underlying damage is a rival explanation to examine before assigning a tissue mechanism.",
+      "significance": "An interaction would change how one predicts the survival of islands of seeing retina in multifocal disease and which areas neighboring a lesion are most at risk.",
+      "nearest_prior": "Moult et al. and Shen et al. mapped local lesion growth and its dependence on location. Shen and colleagues' later pixel model includes distance to the nearest lesion margin and fovea. The candidate asks whether a second facing margin adds speed to the first margin before merger.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about whether approaching zones of retinal degeneration alter each other's rate of advance in human eyes.",
+        "deletion_test": "The tissue fronts continue to advance and may interact even in the absence of retinal images or disease-progression models."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1167/tvst.10.7.26",
+          "first_author": "Moult",
+          "year": 2021,
+          "title": "Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics"
+        },
+        {
+          "id": "doi:10.1167/iovs.62.13.28",
+          "first_author": "Shen",
+          "year": 2021,
+          "title": "Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Location"
+        },
+        {
+          "id": "doi:10.1016/j.xops.2026.101330",
+          "first_author": "Shen",
+          "year": 2026,
+          "title": "A Novel Pixel-Based Spatial Modeling Framework for Mapping At-Risk Retina in Geographic Atrophy Progression"
+        }
+      ],
+      "search_terms": [
+        "geographic atrophy coalescence",
+        "opposing margin interaction",
+        "local junctional zone growth"
+      ]
+    },
+    "area": "Medicine - retinal degeneration in age-related macular degeneration"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11"
+  ],
+  "statement_sha256": "01e7792083fd5b8df072526b17c07f70f2e4e838aaf7f8558bebd9666f45dd4f"
+}
