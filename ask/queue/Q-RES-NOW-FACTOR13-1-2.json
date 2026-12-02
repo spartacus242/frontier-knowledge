@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-FACTOR13-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At a first-generation algebraic descent node, do the largest prime factors of th",
+  "statement": "At a first-generation algebraic descent node, do the largest prime factors of the two unrestricted dyadic cofactors follow independent Dickman laws for typical fixed forms?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - probabilistic number theory",
+      "question": "At a first-generation algebraic descent node, do the largest prime factors of the two unrestricted dyadic cofactors follow independent Dickman laws for typical fixed forms?",
+      "alternatives": [
+        "When a direction is sampled by its two-sided relation weight, does marking both unrestricted factors by a smoothness threshold multiply the two Dickman densities?",
+        "Can a fixed admissible root history leave a lasting bias in the joint smoothness of the two unrestricted factors?"
+      ],
+      "motivation": "The forced dyadic primes and the single unrestricted integer play different roles in determining the next prime divisors. A lower bound on the total weight of directions does not give the sizes of the prime factors hidden in those two integers.",
+      "presuppositions": [
+        "Take any admissible sequence in Lemma 4.4(1), with one rational root history, a first algebraic child in bucket I_2, and the parent data and nonempty core slices required there. Fix the parent evaluations, the child prime and residue, the base pair and the mod-3 pin. Draw the two forms from the lemma's conditional product law.",
+        "For the fixed forms, draw a clean direction with probability proportional to X_a. Independently on each side choose a uniform ordered representation in Definition 3.4 of the corresponding integer (divide by q on the child side). Write m_s for its unrestricted factor and y_s for its tuned dyadic scale. Give the probability below value zero when the total weight vanishes.",
+        "For fixed v,w>1 use P^+(m) for the largest prime factor and rho for the Dickman function."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the prime factors of the unrestricted integers in related pairs of represented values.",
+        "deletion_test": "The weighted directions and the ordered representations are finite sets whose multiplicities determine this distribution.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability over the forms of the conditional probability of P^+(m_1)<=y_1^(1/v) and P^+(m_2)<=y_2^(1/w) to rho(v)rho(w) for every fixed v,w>1, or exhibit a violating sequence.",
+      "askable_because": "The marked integers acquire their meaning from Definition 3.4 inside the specific conditional pair of descent forms of Lemma 4.4. The lemma studies total weight and certain forbidden primes. Withdrawal leaves a marked distribution wherever relations exist, but an abundant supply at these nodes would need separate justification."
+    },
+    "area": "Mathematics - probabilistic number theory"
+  },
+  "distinct_from_units": [
+    "Q-NOW-FACTOR13-1"
+  ],
+  "statement_sha256": "0c8691f2030909d9db4c4e477d0d7db8f8c49153183210327856eaaca3f56143"
+}

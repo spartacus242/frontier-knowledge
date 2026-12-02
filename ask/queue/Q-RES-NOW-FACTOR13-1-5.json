@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-FACTOR13-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does the probability of nontrivial ordinary ideal class group 2-torsion tend to ",
+  "statement": "Does the probability of nontrivial ordinary ideal class group 2-torsion tend to zero in the growing-degree family of fields drawn from the FACTOR13 pinned Laplace law?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - algebraic number theory",
+      "question": "Does the probability of nontrivial ordinary ideal class group 2-torsion tend to zero in the growing-degree family of fields drawn from the FACTOR13 pinned Laplace law?",
+      "alternatives": [
+        "Does a field drawn with this coefficient law have odd ordinary class number with probability tending to one?",
+        "Can a sequence of rough composite inputs leave a positive probability that the maximal order has an ideal class of order two?"
+      ],
+      "motivation": "Even ideal valuations leave a possible class-group obstruction to obtaining a field square. The paper bounds a larger space of obstructions in the worst case. A typical-field law for the class-group part would distinguish it from the contribution of units.",
+      "presuppositions": [
+        "Let N tend to infinity through composite integers with no prime factor <=B(N), with the paper's growing odd d. Draw a base pair uniformly from Gbox and, independently, a uniform monic irreducible h_0 of degree d over F_3. This averaging over pins is part of the proposed experiment.",
+        "Draw one form f from the exact conditional law of Definition 4.1 for these data, before any further acceptance screens. Use the ordinary ideal class group of the maximal order of K=Q[X]/(f(X,1)). Weight fields by this sampling law, including multiplicities."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the frequency of even class numbers in an explicit family of number fields.",
+        "deletion_test": "Ideal classes and the weights of the integral polynomials defining the fields determine the probability.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to zero along all such input sequences, or find epsilon>0 and an infinite sequence along which the probability is at least epsilon.",
+      "askable_because": "The growing-degree coefficient law with both the fixed prime pin and a root at a moving modulus specifies the measure here. Earlier fixed-degree binary-form density theorems do not specify this simultaneous limit. Withdrawal of the complexity claim leaves the family defined while its interpretation as the fields seen in an unconditional descent would need reexamination."
+    },
+    "area": "Mathematics - algebraic number theory"
+  },
+  "distinct_from_units": [
+    "Q-NOW-FACTOR13-1"
+  ],
+  "statement_sha256": "6950e8ddf51fcd14f7a7af396c3851e36a9060e29c5f1f1300dbe3f5f52e64d4"
+}

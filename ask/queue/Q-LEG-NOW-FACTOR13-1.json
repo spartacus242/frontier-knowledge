@@ -1,0 +1,22 @@
+{
+  "id": "Q-LEG-NOW-FACTOR13-1",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Ask what a new result makes askable: An unconditional Las Vegas algorithm that factors any integer",
+  "statement": "Read the records of unit Q-NOW-FACTOR13-1 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Propose five candidate un-asked questions that the result below makes askable for the first time. Result FACTOR13 (Claim, not checked, 2026-11-25): An unconditional Las Vegas algorithm that factors any integer N in expected time L_N[1/3, 105], posted by Cogentic (Google Research) on 25 November 2026 without peer review. Its steps are being checked here as the A-CHK-FACTOR13 units. Source: GitHub, google-research, \"Unconditional Integer Factorization in Time L_N[1/3, O(1)]\", https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
+  "inputs": {
+    "reviewed_unit": "Q-NOW-FACTOR13-1",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-NOW-FACTOR13-1/spartacus242.json"
+    ],
+    "chain": [],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-NOW-FACTOR13-1"
+  ],
+  "statement_sha256": "636b6ee16dc19ddddd2a0a416b66e640393d407eaa3c784282bbb63e24bd5874"
+}

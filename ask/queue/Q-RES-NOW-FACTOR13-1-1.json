@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-FACTOR13-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do adjacent values of the FACTOR13 hybrid smooth weight have asymptotic product ",
+  "statement": "Do adjacent values of the FACTOR13 hybrid smooth weight have asymptotic product mean on a progression that forces a growing power of two into one unrestricted factor and a growing power of three into the other?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - analytic number theory",
+      "question": "Do adjacent values of the FACTOR13 hybrid smooth weight have asymptotic product mean on a progression that forces a growing power of two into one unrestricted factor and a growing power of three into the other?",
+      "alternatives": [
+        "After division by the two one-point densities, does the mixed second moment tend uniformly to one on these progressions?",
+        "Can adjacent weighted integers retain a nonvanishing correlation when their unrestricted cofactors absorb different prescribed divisors?"
+      ],
+      "motivation": "A one-point density can absorb a fixed divisor while concealing dependence between neighbors. Here all but one of the factors counted on either side are primes in the same dyadic interval. The remaining factor must absorb the entire prescribed power.",
+      "presuppositions": [
+        "Let W denote the normalized weight in Definition 3.4, with parameters (y,u) admissible in Lemma 3.5 as N tends to infinity.",
+        "Set A=2^floor(log_2(y)/4), B'=3^floor(log_3(y)/4), m=AB'. Require z=0 mod A and z=-1 mod B'. Take positive integers z,R for which both centers z and z+1 obey the centrality and interval hypotheses of Lemma 3.5(4)(a) at step m.",
+        "Write nu(x) for the density in Lemma 3.5(3). Average W(z+mt)W(z+mt+1) over integers -R <= t <= R, using the same t on both sides."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the simultaneous ordered factorizations of two consecutive integers.",
+        "deletion_test": "The integer pairs, their prescribed divisors and the number of their dyadic factorizations determine the average.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the average divided by nu(z)nu(z+1) tends uniformly to one, or give an admissible sequence along which the ratio stays away from one.",
+      "askable_because": "Definition 3.4 singles out one unrestricted dyadic factor, and Lemma 3.5 gives a common one-point benchmark even when the residue and modulus share a growing divisor. The specific two-point prediction needs both features. Withdrawal would leave the integer sum defined, but identification of its denominator with the marginal means would require an independent proof."
+    },
+    "area": "Mathematics - analytic number theory"
+  },
+  "distinct_from_units": [
+    "Q-NOW-FACTOR13-1"
+  ],
+  "statement_sha256": "bb49ade8908509aa4644775989654604dcfd378218392e82ef26691fc0513094"
+}

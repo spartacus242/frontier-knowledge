@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-FACTOR13-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do the slopes of the weighted relations at a rational root of the FACTOR13 desce",
+  "statement": "Do the slopes of the weighted relations at a rational root of the FACTOR13 descent have Poisson pair correlation at their mean spacing after unfolding by expected weight?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - arithmetic statistics",
+      "question": "Do the slopes of the weighted relations at a rational root of the FACTOR13 descent have Poisson pair correlation at their mean spacing after unfolding by expected weight?",
+      "alternatives": [
+        "In coordinates of cumulative expected weight, does the ordered-pair count within distance t per unit mass converge to 2t?",
+        "Can arithmetic dependence survive at mean spacing among directions that pass the rational filter and receive weight from the same pinned polynomial?"
+      ],
+      "motivation": "Spacing can distinguish clustering from a nearly uniform supply spread among slopes. Bounds on total weight and on angular bins leave the local arrangement of weighted neighbors undetermined.",
+      "presuppositions": [
+        "Fix any admissible sequence of rationally good primes q_0, base pairs and pins under Lemmas 4.3 and 4.4(2). Use the primitive directions in R_{q_0}(g_0,g_1). Draw one form from P_Lap, giving all directions their root weights X_a from Lemma 4.4(2).",
+        "Order directions by slope. Put m_a=E[X_a], M=sum_a m_a and z_a=sum_{slope(b)<=slope(a)}m_b. Count ordered distinct directions with their product weights X_a X_b. These are fractional weights; the statistic uses them directly."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the fine angular distribution of smooth values of a pinned integral form on primitive directions.",
+        "deletion_test": "Primitive directions, their slopes, the coefficient measure and the factorization weights determine the pair statistic.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that M^(-1) times the sum of X_a X_b over distinct pairs with |z_a-z_b|<=t tends in probability to 2t for every fixed t>0, or exhibit admissible parameters for which the limit fails.",
+      "askable_because": "The rationally filtered directions, their root weights and their common polynomial law are specified together in Section 4. Earlier Farey-slope statistics use different point sets and measures. If the claim is withdrawn, the statistic still exists for each nonempty set, but growth of its expected mass in the stated family needs its own proof."
+    },
+    "area": "Mathematics - arithmetic statistics"
+  },
+  "distinct_from_units": [
+    "Q-NOW-FACTOR13-1"
+  ],
+  "statement_sha256": "76a305ec870b8665bf01213195e49fd5788093c6bdf0ef699ba3d5c68569610f"
+}

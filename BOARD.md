@@ -85,6 +85,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
 | Can one compute an arbitrary entry of a single Appendix D child packet tensor in deterministic bit time polynomial in L, p, e, ℓ and the input description length, for every admissible target mode tuple and supplied loca… | Computer science - structured coefficient extraction | waiting for research |  | 0/0 |  |
 | For every sufficiently large maximum-degree-three Appendix D root with M wires and Boolean tensor entries, do its retained tapered jets at a uniform precision of ⌈C M log₂ L⌉ bits determine the parity of its contraction… | Computer science - finite-precision exact counting | waiting for research |  | 0/0 |  |
+| Do adjacent values of the FACTOR13 hybrid smooth weight have asymptotic product mean on a progression that forces a growing power of two into one unrestricted factor and a growing power of three into the other? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
+| At a first-generation algebraic descent node, do the largest prime factors of the two unrestricted dyadic cofactors follow independent Dickman laws for typical fixed forms? | Mathematics - probabilistic number theory | waiting for research |  | 0/0 |  |
+| Do the slopes of the weighted relations at a rational root of the FACTOR13 descent have Poisson pair correlation at their mean spacing after unfolding by expected weight? | Mathematics - arithmetic statistics | waiting for research |  | 0/0 |  |
+| For the pinned Laplace fields in Definition 4.1, is the expected number of real embeddings within a bounded additive error of log(d/log A_N)/pi uniformly in the base pair and pin? | Mathematics - random polynomials and number fields | waiting for research |  | 0/0 |  |
+| Does the probability of nontrivial ordinary ideal class group 2-torsion tend to zero in the growing-degree family of fields drawn from the FACTOR13 pinned Laplace law? | Mathematics - algebraic number theory | waiting for research |  | 0/0 |  |
 | In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
 | In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
@@ -128,7 +133,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (84 open)
+**Ask** (89 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -136,11 +141,11 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
-| 30 | `Q-NOW-FACTOR13-1` | Ask what a new result makes askable: An unconditional Las Vegas algorithm that factors any integer N in exp | 0 of 1 |
 | 30 | `Q-NOW-OMEGA-94-1` | Ask what a new result makes askable: An upper bound of 9/4 on the exponent of matrix multiplication, valid | 0 of 1 |
 | 30 | `Q-NOW-RH-LEAN-1` | Ask what a new result makes askable: A formal proof of the Riemann hypothesis in Lean, announced by Levent | 0 of 1 |
 | 30 | `Q-NOW-YM-EXIST-1` | Ask what a new result makes askable: A proof, formalized in Lean, that pure quantum Yang-Mills theory exist | 0 of 1 |
-| | | and 76 more | |
+| 30 | `Q-RES-1-1` | Research: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 1 |
+| | | and 81 more | |
 
 **Answer** (36 open)
 
@@ -200,16 +205,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 31 | 12 | 12 |
-| ask-legibility | 1 | 0 | 0 |
-| ask-research | 60 | 0 | 0 |
+| ask-generate | 31 | 13 | 13 |
+| ask-legibility | 2 | 0 | 0 |
+| ask-research | 65 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 23 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 24 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -218,7 +223,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 4 | 7 | 1 |
+| gpt-6.2-astra | 5 | 7 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

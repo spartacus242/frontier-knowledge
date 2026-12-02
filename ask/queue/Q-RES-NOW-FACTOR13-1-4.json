@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-FACTOR13-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the pinned Laplace fields in Definition 4.1, is the expected number of real ",
+  "statement": "For the pinned Laplace fields in Definition 4.1, is the expected number of real embeddings within a bounded additive error of log(d/log A_N)/pi uniformly in the base pair and pin?",
+  "inputs": {
+    "candidate": {
+      "domain": "Mathematics - random polynomials and number fields",
+      "question": "For the pinned Laplace fields in Definition 4.1, is the expected number of real embeddings within a bounded additive error of log(d/log A_N)/pi uniformly in the base pair and pin?",
+      "alternatives": [
+        "Is the expected count equal, up to an absolute bounded error, to the logarithmic real-root count cut off at distance (log A_N)/d from the endpoints?",
+        "Is there an admissible sequence of moving congruences or irreducible pins along which the proposed mean real-signature formula has unbounded error?"
+      ],
+      "motivation": "In a centered independent-coefficient polynomial, the neighborhoods of +1 and -1 contribute logarithmically many real zeros. This family singles out a large leading coefficient and imposes one congruence on the whole coefficient vector. The proposed correction measures where the leading term begins to dominate, and determines a contribution to the field's mean unit rank.",
+      "presuppositions": [
+        "Use the paper's growing odd degree d and parameter choices as N tends to infinity through integers free of prime factors <=B. Fix an admissible (g_0,g_1) and a monic irreducible degree-d pin h_0 over F_3. Draw one form from the exact P_Lap law of Definition 4.1.",
+        "Set A_N=(M+3W+1)/(3W/Lambda_0), the ratio of the leading coefficient's center to the unconditioned coefficient fluctuation scale. Use natural logarithms. Count all real embeddings of K=Q[X]/(f(X,1))."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the real signatures of growing-degree number fields with a distinguished leading coefficient and a prescribed root modulo N.",
+        "deletion_test": "The real zeros and the measure on coefficient vectors determine the expectation with no reference to a factoring procedure.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a constant bound independent of N, the base pair and the pin on the absolute difference of the two quantities, or exhibit an admissible sequence with unbounded error.",
+      "askable_because": "Definition 4.1 ties a moving leading coefficient, a truncated Laplace scale and a modular root to the same growing degree. Those data specify the secondary logarithmic term and its uniformity question. Withdrawal leaves a well-defined random-polynomial problem, but removes its established role if the claimed construction fails."
+    },
+    "area": "Mathematics - random polynomials and number fields"
+  },
+  "distinct_from_units": [
+    "Q-NOW-FACTOR13-1"
+  ],
+  "statement_sha256": "b978941b0844730d0678472be1fc215709145ef0dc3e92b8891a3b2da62bc3fa"
+}
