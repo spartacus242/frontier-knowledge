@@ -39,6 +39,9 @@ CITE_PREFIXES = ("doi:", "arxiv:", "isbn:", "url:")
 # LEDGER.md, Parameters, DOMAIN SCOPE: since 2026-11-27 a question comes from one of these five fields.
 FIELDS = ("mathematics", "physics", "computer science", "biology", "medicine")
 MAX_TOKENS = 1_000_000_000      # one unit; verify/costs.py counts nothing above it either
+# The legibility field (verify/UNITS.md, "Legibility"): every record explains its own work in plain words to an expert
+# in the field, so that the trail from question to result can be followed by a person, not only checked by a program.
+LEGIBILITY_MIN, LEGIBILITY_MAX = 300, 8000
 
 
 class Fault(Exception):
@@ -490,6 +493,56 @@ def t_answer_formalize(rec, unit, errs, root):
         errs.append("result: the file compiled with allowed axioms and a faithful statement, so it is Accepts")
 
 
+def _flat(s):
+    return " ".join(str(s).split())
+
+
+def t_legibility(rec, unit, errs, root):
+    """A legibility review (ask/units/ask-legibility.md): one review of every explained record of the reviewed unit,
+    quoting what is unclear, plus the reviewer's own explanation in the common legibility field."""
+    rid = unit["inputs"]["reviewed_unit"]
+    want = list(unit["inputs"].get("handles", []))
+    if rec.get("handle") in want:
+        errs.append("independence: this unit reviews your own explanation, so another contributor must take it")
+    texts = {}
+    for h in want:
+        try:
+            with open(os.path.join(root, area(rid), "submissions", rid, h + ".json"), encoding="utf-8") as f:
+                texts[h] = _flat((json.load(f).get("legibility") or {}).get("text", ""))
+        except (OSError, ValueError):
+            texts[h] = ""
+    reviews = need_list(rec, "reviews", errs, 1)
+    got = [str(r.get("handle")) for r in reviews if isinstance(r, dict)]
+    if sorted(got) != sorted(want):
+        errs.append(f"reviews: exactly one review for each of {', '.join(want)}, named by handle")
+    for i, r in enumerate(reviews):
+        w = f"reviews[{i}]."
+        if not isinstance(r, dict):
+            errs.append(w + " must be an object")
+            continue
+        clear = need_enum(r, "clear", {"Yes", "Partly", "No"}, errs, w)
+        unclear = r.get("unclear", [])
+        if not isinstance(unclear, list):
+            errs.append(w + "unclear: a list of {quote, why}")
+            unclear = []
+        if clear in ("Partly", "No") and not unclear:
+            errs.append(w + "unclear: Partly or No needs at least one quoted part an expert could not follow")
+        for j, u in enumerate(unclear):
+            ww = f"{w}unclear[{j}]."
+            if not isinstance(u, dict):
+                errs.append(ww + " must be an object")
+                continue
+            q = need_str(u, "quote", errs, 10, ww)
+            need_str(u, "why", errs, 20, ww)
+            if q and _flat(q) not in texts.get(str(r.get("handle")), ""):
+                errs.append(ww + "quote: must be copied exactly from that record's legibility.text")
+        need_enum(r, "faithful", {"Yes", "No", "Unsure"}, errs, w)
+        need_str(r, "note", errs, 20, w)
+    own = _flat((rec.get("legibility") or {}).get("text", "")) if isinstance(rec.get("legibility"), dict) else ""
+    if own and own in texts.values():
+        errs.append("legibility.text: write your own explanation; copying a reviewed one adds nothing to the chain")
+
+
 def t_ask_judge(rec, unit, errs, root):
     if rec.get("handle") not in maintainers(root):
         errs.append("handle: judge units are taken by maintainers only (see MAINTAINERS)")
@@ -503,6 +556,7 @@ TYPES = {
     "ask-verify": t_ask_verify, "ask-judge": t_ask_judge,
     "answer-attempt": t_answer_attempt, "answer-reproduce": t_answer_reproduce, "answer-piece": t_answer_piece,
     "answer-impact": t_answer_impact, "answer-check": t_answer_check, "answer-formalize": t_answer_formalize,
+    "ask-legibility": t_legibility, "answer-legibility": t_legibility,
 }
 
 
@@ -561,6 +615,29 @@ def resolve(c, errs):
             errs.append(f'citation {cid}: the record says "{c["title"]}" but arXiv has "{" ".join(titles[0].split())}"')
 
 
+def check_legibility(rec, errs):
+    """Every record carries "legibility": {"reader": who it is written for, "text": the explanation}. The checker can
+    see that it is there, of a readable length and not the template's placeholder; whether an expert could follow it
+    is for the people and agents who read it next."""
+    leg = rec.get("legibility")
+    if not isinstance(leg, dict):
+        errs.append('legibility: required on every record: {"reader": "the expert you wrote for, e.g. a combinatorialist '
+                    'or a clinical epidemiologist", "text": "what you did and why your conclusion holds, in plain words '
+                    'that expert could follow"} (verify/UNITS.md, Legibility)')
+        return
+    reader = leg.get("reader")
+    if not isinstance(reader, str) or len(reader.strip()) < 3 or re.search(r"[<>]", reader) \
+            or reader.strip().lower() in PLACEHOLDERS:
+        errs.append("legibility.reader: name the expert this explanation is pitched at, e.g. a number theorist; not a "
+                    "layperson and not the template's placeholder")
+    text = leg.get("text")
+    if not isinstance(text, str) or text.strip().startswith("<"):
+        errs.append("legibility.text: replace the template's placeholder with your explanation")
+    elif not LEGIBILITY_MIN <= len(text.strip()) <= LEGIBILITY_MAX:
+        errs.append(f"legibility.text: {LEGIBILITY_MIN} to {LEGIBILITY_MAX} characters, a few paragraphs at most: what "
+                    "you did, what you found and why it holds, so the reader can follow it without your notes")
+
+
 # ---------- main ----------
 
 def check_file(path, root=ROOT, online=False):
@@ -610,6 +687,7 @@ def check_file(path, root=ROOT, online=False):
     if rec.get("tokens_basis") not in ("counted", "estimated"):
         errs.append('tokens_basis: "counted" if tokens is your tool\'s own count, "estimated" if you worked it out '
                     "another way")
+    check_legibility(rec, errs)
     if rec.get("fresh_context") is not True:
         errs.append("fresh_context: must be true; start the unit in a new session that has not seen other records "
                     "for this question except those the unit lists as inputs")

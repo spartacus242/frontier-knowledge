@@ -33,8 +33,9 @@ with open(os.path.join(R, "MAINTAINERS"), "w") as f:
 FAILS = []
 def ar(uid): return "answer" if uid.startswith("A-") else "ask"
 def sha(uid): return json.load(open(f"{R}/{ar(uid)}/queue/{uid}.json"))["statement_sha256"]
+LEG={"reader":"a combinatorialist","text":"What was done and why the conclusion holds, written for an expert in the field. "*6}
 def put(uid, h, rec, expect="ACCEPTED"):
-    base={"unit":uid,"handle":h,"statement_sha256":sha(uid),"model":"test-model","agent":"test-agent","fresh_context":True,"tokens":180000,"tokens_basis":"counted"}
+    base={"unit":uid,"handle":h,"statement_sha256":sha(uid),"model":"test-model","agent":"test-agent","fresh_context":True,"tokens":180000,"tokens_basis":"counted","legibility":LEG}
     base.update(rec); os.makedirs(f"{R}/{ar(uid)}/submissions/{uid}",exist_ok=True)
     p=f"{R}/{ar(uid)}/submissions/{uid}/{h}.json"; json.dump(base,open(p,"w"))
     r=subprocess.run([sys.executable,"-I",f"{R}/verify/check.py",p],capture_output=True,text=True)
@@ -55,6 +56,14 @@ put("Q-GEN-1","alice",{"candidates":cands,"tokens":0},"REJECTED")
 put("Q-GEN-1","alice",{"candidates":cands,"tokens_basis":"guess"},"REJECTED")
 put("Q-GEN-1","alice",{"candidates":cands,"tokens":10**9+1},"REJECTED")                              # more than one unit can state
 put("Q-GEN-1","alice",{"candidates":cands,"tokens":10**400},"REJECTED")
+# --- legibility: every record explains its own work to an expert in the field (verify/UNITS.md, Legibility) ---
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":None},"REJECTED")                             # missing
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":"just a string"},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,text="Too short to follow.")},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,text="x"*8001)},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,text="<what you did and why "+"x"*300+">")},"REJECTED")   # the template's placeholder
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":dict(LEG,reader="<the expert you wrote for>")},"REJECTED")
+put("Q-GEN-1","alice",{"candidates":cands,"legibility":{"text":LEG["text"]}},"REJECTED")             # no reader named
 # --- five fields: a candidate's domain must start with one of them ---
 put("Q-GEN-1","alice",{"candidates":cands[:4]+[dict(cands[4],domain="Economics - auction theory")]},"REJECTED")
 put("Q-GEN-1","alice",{"candidates":cands[:4]+[dict(cands[4],domain="Computer science - learning theory")],"tokens":0,"model":"human"}); os.remove(f"{R}/ask/submissions/Q-GEN-1/alice.json")
@@ -267,7 +276,7 @@ CV.gh = fake_gh
 def as_comment(body, i, when="2026-01-01T00:00:00Z", who=CV.BOT): return {"id": i, "user": {"login": who}, "body": body, "updated_at": when}
 gpath = f"ask/submissions/Q-GEN-2/zed.json"
 gen = {"unit": "Q-GEN-2", "handle": "zed", "statement_sha256": sha("Q-GEN-2"), "model": "test-model", "agent": "test-agent",
-       "fresh_context": True, "tokens": 1000, "tokens_basis": "counted", "candidates": cands}
+       "fresh_context": True, "tokens": 1000, "tokens_basis": "counted", "legibility": LEG, "candidates": cands}
 files = [{"filename": gpath, "status": "added"}]
 FILE = [json.dumps(dict(gen, tokens=0)).encode()]
 v1 = CV.judge("o/r", 7, "a" * 40, "o/r", "zed", files=files)
@@ -442,6 +451,34 @@ print("ok   outside claims: checks need their place, sources or program; a Lean 
       "recompiles it; Lean units go only to --formalize" if good else
       f"FAIL outside claims unf={unf} opened={opened} gate={gate} checked={UN.lean_checked(uq['A-LEAN-FACTOR13-1'])}")
 if not good: FAILS.append(("outside-claims", "", ""))
+# --- legibility review: someone who did not do a unit reads its explanations, quotes what is unclear, adds their own ---
+rv = lambda **ch: {"reviews": [dict({"handle": "bob", "clear": "Partly",
+                   "unclear": [{"quote": "written for an expert in the field", "why": "It never says which step carries the weight."}],
+                   "faithful": "Yes", "note": "The record ran the searches it lists and the explanation matches them."}, **ch)],
+                   "legibility": {"reader": "a combinatorialist", "text": "My own account of the research record, for the same expert. " * 6}}
+put("Q-LEG-RES-1-1", "bob", rv(), "REJECTED")                                              # reviewing your own explanation
+put("Q-LEG-RES-1-1", "frank", dict(rv(), reviews=[]), "REJECTED")                           # no review
+put("Q-LEG-RES-1-1", "frank", rv(handle="carol"), "REJECTED")                              # reviews the wrong record
+put("Q-LEG-RES-1-1", "frank", rv(unclear=[{"quote": "words that are not in the explanation", "why": "x" * 30}]), "REJECTED")
+put("Q-LEG-RES-1-1", "frank", rv(unclear=[]), "REJECTED")                                  # Partly needs a quoted part
+put("Q-LEG-RES-1-1", "frank", rv(clear="Mostly"), "REJECTED")
+put("Q-LEG-RES-1-1", "frank", dict(rv(), legibility=LEG), "REJECTED")                      # copies the explanation it reviews
+put("Q-LEG-RES-1-1", "frank", rv())
+uq = UN.load_all()
+tr = SW.chain_text("Q-ADV-1-1", uq)
+old = json.load(open(f"{R}/ask/submissions/Q-VER-1-1-1/carol.json")); old.pop("legibility")
+json.dump(old, open(f"{R}/ask/submissions/Q-VER-1-1-1/carol.json", "w"))
+good = (UN.review_id("Q-RES-1-1") == "Q-LEG-RES-1-1" and UN.review_id("A-CHK-X-2") == "A-LEG-CHK-X-2"
+        and UN.review_id("V-LR-BOOK-2014") == "Q-LEG-V-LR-BOOK-2014"
+        and uq["Q-LEG-RES-1-1"]["distinct_from_units"] == ["Q-RES-1-1"] and uq["Q-LEG-RES-1-1"]["inputs"]["handles"] == ["bob"]
+        and uq["Q-LEG-RES-1-1"]["inputs"]["chain"] == ["Q-GEN-1"] and uq["A-LEG-CHK-LOGRANK-2"]["type"] == "answer-legibility"
+        and not any(k.startswith("A-LEG-PIECE") or k.startswith("Q-LEG-LEG") for k in uq)
+        and not UN.reviewable(uq["Q-VER-1-1-1"])                         # a record without an explanation opens no review
+        and tr.index("== Q-GEN-1") < tr.index("== Q-RES-1-1") < tr.index("legibility review by @frank") < tr.index("== Q-ADV-1-1")
+        and "It never says which step carries the weight." in tr)
+print("ok   legibility review: never by the unit's own contributors, quotes exactly, its own explanation appended; the "
+      "chain reads from the question down" if good else "FAIL legibility review\n" + tr[:2000])
+if not good: FAILS.append(("legibility-review", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

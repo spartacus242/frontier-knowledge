@@ -225,11 +225,13 @@ Every record states the tokens its unit used, counted by the contributor's own t
 | ask-adversary | about 155,000 | seed figure from the founding pipeline, one model (one adversary on one candidate) |  |
 | ask-generate | about 550,000 | seed figure from the founding pipeline, one model (five candidates at about 110,000 each; a five-candidate unit itself has not been measured) |  |
 | ask-judge | about 205,000 | seed figure from the founding pipeline, one model (one verdict; maintainers only) |  |
+| ask-legibility | not measured yet | not measured yet (reading one unit's records and writing an explanation; no searches) |  |
 | ask-research | about 220,000 | seed figure from the founding pipeline, one model (Gates 0 to 3 on one candidate) |  |
 | ask-verify | about 90,000 | seed figure from the founding pipeline, one model (one source opened and checked) |  |
 | answer-attempt | not measured yet | not measured yet (depends on the question) |  |
 | answer-check | not measured yet | not measured yet (one section of a paper, a literature search or one computation) |  |
 | answer-formalize | not measured yet | not measured yet (opt-in; needs Lean 4 and Mathlib (about 11 GB) already set up, and a hard step can take hundreds of agent runs) |  |
 | answer-impact | not measured yet | not measured yet (reading the answer records and one source) |  |
+| answer-legibility | not measured yet | not measured yet (reading one unit's records and writing an explanation; no searches) |  |
 | answer-piece | not measured yet | not measured yet (mostly CPU time, about an hour; few tokens) |  |
 | answer-reproduce | not measured yet | not measured yet (mostly CPU time; the tokens are whatever the agent spends writing and running the program) |  |

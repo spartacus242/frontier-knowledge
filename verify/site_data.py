@@ -245,7 +245,8 @@ ROLE = {"answer-reproduce": "tried a reproduction", "answer-piece": "searched a 
         "answer-attempt": "attempted an answer", "answer-impact": "assessed the impact",
         "ask-generate": "asked the question", "ask-research": "researched prior work",
         "ask-adversary": "challenged it", "ask-judge": "judged it", "ask-verify": "checked the literature",
-        "answer-check": "checked a step of an outside claim", "answer-formalize": "worked on a Lean proof of a step"}
+        "answer-check": "checked a step of an outside claim", "answer-formalize": "worked on a Lean proof of a step",
+        "ask-legibility": "explained a step", "answer-legibility": "explained a step"}
 
 
 def credits(r, units, names):

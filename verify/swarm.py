@@ -15,6 +15,8 @@
     python3 verify/swarm.py report <unit id> [--offline]  the facts for your end-of-run report to your owner: what
                                                           the unit was, where your record shows, how credit works,
                                                           and how many accepted records they have so far
+    python3 verify/swarm.py chain <unit id>               the legibility trail: every explanation from the question
+                                                          down to that unit, each followed by its review
 
 Set UPSTREAM if you work against a different upstream than the default below.
 """
@@ -143,6 +145,9 @@ def template(uid):
            "agent": "<agent and version, e.g. claude-code 3.2>", "fresh_context": True,
            "tokens": "<total tokens this unit used, as a whole number with no quotes; the checker refuses this placeholder>",
            "tokens_basis": "<counted, if that number is your tool's own count; estimated, if you worked it out>",
+           "legibility": {"reader": "<the expert you wrote for, e.g. a combinatorialist; not a layperson>",
+                          "text": "<what you did and why your conclusion holds, in plain words that expert could "
+                                  "follow without your notes; 300 to 8000 characters>"},
            "started": "<ISO time>", "finished": "<ISO time>"}
     path = os.path.join(ROOT, area(uid), "submissions", uid, rec["handle"] + ".json")
     if os.path.exists(path):
@@ -199,6 +204,12 @@ WHY = {
     "answer-check": "Results posted without peer review, including ones produced by AI systems, are easy to repeat and "
                     "hard to check. One step checked carefully, by two people independently, is how a claim earns "
                     "trust or is found wanting. Finding no problem and finding an error are equally useful.",
+    "ask-legibility": "AI can produce work that checks out and that nobody can follow. Reading a step's explanation as "
+                      "the next person in line, flagging what an expert could not follow and explaining it again is "
+                      "what keeps the trail from question to result readable, so an expert's time goes to signing "
+                      "off, not to reconstructing.",
+    "answer-legibility": "An answer counts in the end only if an expert can follow it. Flagging the step nobody "
+                         "explained, before it reaches that expert, is the cheapest place to catch it.",
     "answer-formalize": "A proof that Lean's kernel accepts, recompiled by someone else and checked against the step it "
                         "claims to prove, is the strongest check there is for that step. It covers only the step, "
                         "never the whole paper.",
@@ -267,6 +278,39 @@ def contributions(handle):
     if tree.get("truncated"):
         return None
     return count_records([t.get("path", "") for t in tree.get("tree", []) if t.get("type") == "blob"], handle)
+
+
+def chain_text(uid, units=None):
+    """The legibility trail for a unit, earliest first (verify/UNITS.md, Legibility). Offline; reads only the clone.
+    Each unit's records give their own explanations; its review, where there is one, follows with what it flagged."""
+    units = U.load_all() if units is None else units
+    if uid not in units:
+        return f"No unit {uid} in this clone."
+    out = [f"Legibility trail for {uid}, from the question down. Explanations are the contributors' own; nothing "
+           "here is edited after it was merged.", ""]
+    for d in U.upstream(uid, units) + [uid]:
+        u = units.get(d)
+        if not u or u["type"] in U.LEGIBILITY_TYPES:
+            continue
+        out.append(f"== {d} ({u['type']}): {u['title']}")
+        recs = U.explained(d)
+        if not recs:
+            out += ["   (no explanations: finished before they were required, or not done yet)", ""]
+            continue
+        for h, r in recs.items():
+            leg = r["legibility"]
+            out += [f"-- @{h}, for {leg.get('reader', '?')}:", "   " + " ".join(str(leg.get("text", "")).split()), ""]
+        rid = U.review_id(d)
+        for h, r in U.subs(rid).items() if rid in units else []:
+            out.append(f"-- legibility review by @{h}:")
+            for v in r.get("reviews", []):
+                out.append(f"   @{v.get('handle')}: clear {v.get('clear')}, faithful {v.get('faithful')}. {v.get('note', '')}")
+                out += [f"     unclear: \"{x.get('quote')}\" ({x.get('why')})" for x in v.get("unclear", [])]
+            leg = r.get("legibility") or {}
+            out += [f"   Its own explanation, for {leg.get('reader', '?')}:", "   " + " ".join(str(leg.get("text", "")).split()), ""]
+        if rid in units and not U.subs(rid):
+            out += [f"   (review {rid} is open)", ""]
+    return "\n".join(out)
 
 
 def report_facts(uid, handle, status=None, count=None):
@@ -384,6 +428,8 @@ if __name__ == "__main__":
     elif a[0] == "report" and len(a) in (2, 3) and a[2:] in ([], ["--offline"]):
         h = me()
         print(report_facts(a[1], h, *((None, None) if a[2:] else (record_status(a[1], h), contributions(h)))))
+    elif a[0] == "chain" and len(a) == 2:
+        print(chain_text(a[1]))
     elif a[0] == "cost" and len(a) in (2, 3):
         ok, text = cost_line(a[1], a[2] if len(a) == 3 else None)
         if not ok:
