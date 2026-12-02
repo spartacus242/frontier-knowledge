@@ -1,0 +1,251 @@
+{
+  "unit": "Q-GEN-BIO-DIVERSITY-1",
+  "handle": "spartacus242",
+  "statement_sha256": "a1bfa0ff83e55efbf65ccd8b9415b3878eab2ef3d974cc5f88b68499fa361d56",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 6104391,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Community ecologists working on plant demography, rocky shores, temporary ponds or cavity-nesting birds",
+    "text": "A local species count depends on what qualifies as living there and for how long. The two plant questions follow viable seeds through annual transitions. A bee that revisits an earlier flower patch can increase visits to its successor without delivering enough compatible pollen for that plant to replace itself. The proposed bloom-gap comparison asks whether full seed replacement crosses that threshold. For desert annuals, keeping the frequency of good seasons fixed while changing how often they follow the first wet spell tests whether committing the seed bank at the wrong time can cost particular species their capacity to recover. Both tests need low-density plants among realistic residents and repeated years.\n\nThe rocky-shore question counts resident species surviving a sequence of hot tides. Cool habitat that switches places could expose an animal returning to yesterday's refuge. Marked movements and whole-plot survival distinguish movement within a plot from actual species loss. The pond question counts species producing offspring after refilling. Putting back the fairy shrimp lost in an earlier failed hatch tests whether their absence made room for other species. A second hatch could instead restore the shrimp without any intervention.\n\nFor cavity nesters the relevant count is species fledging young anywhere in the patch. Switching which chambers receive the narrow openings creates nesting opportunities for some species at a possible cost to others. Counting total species alongside identities distinguishes more successful breeders from a simple exchange of species. These five candidates specify evidence about different components of local richness. A short survival interval or one successful brood alone cannot establish a self-sustaining population, and novelty remains for independent review."
+  },
+  "started": "2026-12-02T16:42:47Z",
+  "finished": "2026-12-02T16:54:55Z",
+  "candidates": [
+    {
+      "domain": "Biology - plant population ecology",
+      "headline": "Can returning bees rescue a rare wildflower after its neighbor stops blooming?",
+      "question": "In an assemblage of outcrossing annual wildflowers, over what interval between blooms, if any, can bees returning to the former patch of a common species raise a later rare species above local seed replacement?",
+      "alternatives": [
+        "Can the flowering history of a patch change the sign of a rare annual's population growth when its current neighbors and floral display are the same?",
+        "How long after an earlier bloom can pollinator fidelity to its location turn a declining local seed population into a growing one?"
+      ],
+      "motivation": "A bee that expects a reward at a familiar patch can transfer its visits to the next species in bloom. Enough extra compatible pollen could allow a rare annual to replace the viable seeds it loses each year. Extra visits might also carry little compatible pollen or yield offspring that fail to establish.",
+      "presuppositions": [
+        "The two species share pollinators, and the rare species has compatible potential mates at the densities tested.",
+        "Local seed inputs, viable carryover and the fates of subsequent recruits can be estimated independently of seed immigration."
+      ],
+      "answer_test": "In replicated resident patches offer an earlier display locally, at a matched neighboring site, or nowhere, over several gaps before a fixed focal bloom. Isolate donor roots and equalize current floral rewards and focal density. Mark visitors to the earlier display and track their returns, pollen delivery, surviving dormant seeds and viable descendants over annual transitions. Compare open flowers with flowers given compatible pollen by hand. Estimate low-density log growth in each treatment and its uncertainty across years. A sign reversal at the same density that disappears with pollen supplementation and coincides with return of marked bees supports demographic rescue. Test a range of rare densities for mate limitation. Reciprocal tests of resident persistence are needed to infer a gain in coexisting species.",
+      "significance": "This would establish whether visitation left over from a vanished bloom can sustain local membership through a temporal gap in floral resources.",
+      "nearest_prior": "Ogilvie and Thomson manipulated flowering history and tracked pollinator fidelity. Johnson and colleagues linked pollinator competition to predicted plant coexistence. The threshold here is the bloom gap at which the same rare population crosses seed replacement in a resident community.",
+      "depth": {
+        "object_test": "The answer would be a fact about plant replacement through pollination by bees returning to a previously rewarding place.",
+        "deletion_test": "Bees return to patches, pollen is transferred and annual seeds survive or reproduce irrespective of how flowering histories are recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1890/15-0903.1",
+          "first_author": "Ogilvie",
+          "year": 2016,
+          "title": "Site fidelity by bees drives pollination facilitation in sequentially blooming plant species"
+        },
+        {
+          "id": "doi:10.1038/s41586-022-04973-x",
+          "first_author": "Johnson",
+          "year": 2022,
+          "title": "Competition for pollinators destabilizes plant coexistence"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "If a bloom gap changes whether a rare annual replaces itself, the flowering schedule of its neighbors can help explain membership in local plant communities with overlapping pollinator use."
+        }
+      ]
+    },
+    {
+      "domain": "Biology - desert annual communities",
+      "headline": "Which desert annuals lose ground when the first rain becomes a poor forecast?",
+      "question": "In Sonoran winter annual communities, can independently measured germination responses to the first wet spell predict which species lose positive low-density growth when that spell stops forecasting the rest of the growing season?",
+      "alternatives": [
+        "Which annual plants fail to replace their seed bank when the association between early rain and later moisture weakens at unchanged frequencies of each?",
+        "Can species differences in the decision to germinate identify the local losers when formerly informative early wet spells come before poor growing seasons as often as before good ones?"
+      ],
+      "motivation": "Rain can release dormant seeds before the conditions that determine the seed harvest are known. Species may differ in how much of their seed bank they commit to that signal. The same rainfall frequencies can therefore yield different community members if the early cue's meaning changes.",
+      "presuppositions": [
+        "Early wet spells and subsequent growing conditions each admit ecologically realistic contrasts and can vary partly independently.",
+        "The candidates can be grown rare among established residents, and viable dormant seed carryover can be measured."
+      ],
+      "answer_test": "Independently estimate species-specific germination responses, dormant survival and established-plant fecundity across realistic early and late moisture treatments. Make a prospective species-level prediction of crossings of zero low-density log growth. In independent experimental plots or seasons change the within-season pairing of short versus long first spells with poor versus good later moisture, keeping both marginal frequencies and between-year autocorrelation comparable. Count viable seed-bank transitions in replicated rare introductions against resident assemblages allowed to respond to the same regime. Neighbor-free plots and a demographic projection holding germination fixed help distinguish cue-triggered depletion from direct effects of rain on competitors. Evaluate prediction and uncertainty in held-out sequences. A species surviving through dormancy or immigration alone for a few years is insufficient evidence of positive growth.",
+      "significance": "A successful forecast would connect an independently measured seed decision to losses of local plant populations even where frequencies of favorable years are unchanged.",
+      "nearest_prior": "Gremer and colleagues studied predictive germination in desert annuals. Snyder and Adler modeled germination-fecundity correlations and coexistence. Hallett and colleagues tested rainfall variability and coexistence. The target here is a prospective prediction of individual species crossing zero after changing within-season cue reliability. Q-GEN-7 instead varied persistence between years at fixed germination rates in a two-species model.",
+      "depth": {
+        "object_test": "The answer would be a fact about which annual plant populations can recover from rarity when an early environmental cue changes its reliability.",
+        "deletion_test": "Dormant seeds still emerge in response to water and leave different numbers of descendants depending on subsequent conditions.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/ele.12655",
+          "first_author": "Gremer",
+          "year": 2016,
+          "title": "Within\u2010and among\u2010year germination in Sonoran Desert winter annuals: bet hedging and predictive germination in a variable environment"
+        },
+        {
+          "id": "doi:10.1086/661905",
+          "first_author": "Snyder",
+          "year": 2011,
+          "title": "Coexistence and Coevolution in Fluctuating Environments: Can the Storage Effect Evolve?"
+        },
+        {
+          "id": "doi:10.1111/ele.13341",
+          "first_author": "Hallett",
+          "year": 2019,
+          "title": "Rainfall variability maintains grass\u2010forb species coexistence"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "Predicting which members lose positive growth identifies species at risk of local exclusion through mistimed germination, one contribution to the persistent richness of desert annual communities."
+        }
+      ]
+    },
+    {
+      "domain": "Biology - rocky intertidal ecology",
+      "headline": "Does it matter which crevices stay cool on successive tides?",
+      "question": "During successive hot low tides, do equal areas of thermal refuge retain more resident gastropod species on a rocky-shore plot if the same crevices stay cool each tide than if the cool locations change?",
+      "alternatives": [
+        "Can relocating the same amount of cool habitat between low tides cause a resident grazer species to disappear from a plot?",
+        "How does continuity in the location of cool refuges affect the number of rocky-shore snail and limpet species that survive a sequence of hot tides?"
+      ],
+      "motivation": "A grazer returning to a home scar may miss cool shelter that has moved a short distance. A mobile grazer able to find a new crevice each tide may benefit just as much from moving shelter. The amount of thermally suitable surface on one tide does not separate these cases.",
+      "presuppositions": [
+        "Several co-occurring grazer species can inhabit comparable plots, with meaningful differences in movements and use of crevices.",
+        "Operative temperature and humidity at the animals' scale can be checked while keeping refuge area, shell-size structure and starting species composition comparable."
+      ],
+      "answer_test": "Randomize replicated tidal mesocosms with the same native grazer assemblages, crevice array, food and starting abundances to fixed cool locations, a regular rotation, or an irregular rotation. Match the distribution of available thermal conditions per tide and the cumulative cooling per crevice between the two rotations. Apply comparable apparatus and handling everywhere. Track individual returns, experienced temperature and survival, counting surviving species across the entire plot after the same sequence of tides. Selective losses of site-faithful species in moving treatments support a role for fixed refuges. A regular versus irregular difference tests predictability among moving refuges. Changed abundance or location without loss of a species leaves the richness prediction unsupported. Long-term richness in open plots also depends on recruitment and emigration.",
+      "significance": "The answer could distinguish shores with the same daily extent of cool habitat but different capacities to retain local grazers through a heat event.",
+      "nearest_prior": "Schaefer and colleagues varied light intensity and habitat type on rocky shores. Virgin and colleagues linked microclimates and behavior to heat exposure in limpets. The proposed comparison changes the identity of safe crevices across tides at fixed thermal refuge area and measures whole-plot species loss.",
+      "depth": {
+        "object_test": "The answer would be a fact about the survival of grazer species when thermal refuges recur at different places.",
+        "deletion_test": "The crevice an animal reaches and the temperatures it experiences still determine its chances of surviving a hot low tide.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/s00442-024-05591-2",
+          "first_author": "Schaefer",
+          "year": 2024,
+          "title": "Investigating the interactive effects of habitat type and light intensity on rocky shores"
+        },
+        {
+          "id": "doi:10.1002/ecy.70155",
+          "first_author": "Virgin",
+          "year": 2025,
+          "title": "The importance of fine\u2010scale refugia and behavioral thermoregulation in the resilience of intertidal limpet populations"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "Loss of even one resident grazer species at fixed refuge area would show that the spatial persistence of shelter helps determine local richness during repeated heat exposure."
+        }
+      ]
+    },
+    {
+      "domain": "Biology - temporary pond communities",
+      "headline": "Can a pond that dries too soon leave room for more species in the next flood?",
+      "question": "Can a brief first inundation that ends after fairy shrimp hatch but before they reproduce increase the number of other crustacean species producing offspring during the next sustained inundation by reducing fairy shrimp density?",
+      "alternatives": [
+        "Does the loss of an early fairy shrimp cohort release enough later-hatching crustaceans from suppression to increase reproductive richness at the next filling?",
+        "If fairy shrimp return at their original density after a failed early flood, does a gain in the number of other reproducing species disappear?"
+      ],
+      "motivation": "Fairy shrimp can emerge early and suppress later crustaceans. An abortive filling might deplete early hatchers, but refilling can also trigger another shrimp cohort, and other taxa can spend their own dormant eggs during the first pulse. These possibilities give opposite predictions for the same later flood.",
+      "presuppositions": [
+        "The local pool includes fairy shrimp and several other crustacean species with different hatch and maturation schedules.",
+        "An early, ecologically plausible wet pulse can be verified to end before the fairy shrimp reproduce. Viable egg supply and hatching must be measured."
+      ],
+      "answer_test": "Split sediment from multiple donor ponds among replicated mesocosms and randomize to a brief wet-dry pulse or continuous dry storage before a common sustained fill. Count first-pulse hatchlings and verify absence of reproduction. Follow age-specific shrimp densities after refilling. If the pulse lowers shrimp density, restore it in a subset and thin shrimp in dry controls to match the lower density, with sham transfers. Monitor resources and water chemistry. Compare the number and identity of other species producing offspring in a fixed later interval. A gain reversed by restoration and reproduced by thinning supports shrimp mediation. Count shrimp in a separate total-richness endpoint. If a second shrimp cohort removes the density deficit, that failure of the mechanism is informative.",
+      "significance": "The answer would identify when a failed wet season can increase later local reproductive diversity by changing which consumers emerge together.",
+      "nearest_prior": "Jocque and colleagues tested suppression of cladocerans by early fairy shrimp. Waterkeyn and colleagues studied effects of disturbance regimes on active and dormant communities. Kneitel and colleagues studied hydroperiod stability and large branchiopod emergence. The question isolates a path from a pre-reproductive hatch to subsequent reproductive richness by independently restoring or lowering the putative suppressor.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a failed first inundation changes the number of crustacean species that reproduce locally during a subsequent flood.",
+        "deletion_test": "Hatching uses dormant eggs and alters interactions among living animals regardless of whether the cohorts are sampled or named.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1127/1863-9135/2010/0176-0127",
+          "first_author": "Jocque",
+          "year": 2010,
+          "title": "Anostracan monopolisation of early successional phases in temporary waters?"
+        },
+        {
+          "id": "doi:10.4319/lo.2011.56.3.1008",
+          "first_author": "Waterkeyn",
+          "year": 2011,
+          "title": "Long\u2010term effects of salinity and disturbance regime on active and dormant crustacean communities"
+        },
+        {
+          "id": "doi:10.1007/s10750-017-3174-7",
+          "first_author": "Kneitel",
+          "year": 2017,
+          "title": "California vernal pool endemic responses to hydroperiod, plant thatch, and nutrients"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "If early hatching and subsequent suppression account for a richness change, the history of previous floods helps determine how many pond species reproduce under the same present water conditions."
+        }
+      ]
+    },
+    {
+      "domain": "Biology - forest bird community ecology",
+      "headline": "Does it matter which nest entrances lead to roomy chambers?",
+      "question": "In cavity-limited woodland, does reassigning narrow and wide entrances among small and large nest chambers change the number of secondary cavity-nesting bird species that fledge young locally when the supply of each entrance size and chamber size stays fixed?",
+      "alternatives": [
+        "Can woodland patches with equal numbers of cavities and the same separate distributions of opening width and floor area support different numbers of successfully breeding bird species because the features occur in different combinations?",
+        "When more of the roomy chambers have narrow entrances, do gains among smaller cavity nesters outweigh losses among larger birds that need a roomy chamber and a wide entrance?"
+      ],
+      "motivation": "A narrow opening can shelter a small breeder from a larger competitor or predator. A roomy interior may also matter for its brood. Pairing those features creates one type of nesting opportunity while taking a roomy, accessible cavity away from larger birds. Stand-level counts of entrances and of roomy chambers miss that trade.",
+      "presuppositions": [
+        "The local bird pool contains secondary cavity nesters that use the available cavity types, and each experimental size combination falls within a locally plausible range.",
+        "Breeding attempts and fates in natural holes as well as experimental cavities can be estimated over a common patch area."
+      ],
+      "answer_test": "Assign matched woodland patches to positive, independent or negative pairing of entrance width and floor area using empty modular cavities of the same depth, distribution, material and insulation. Fix numbers of narrow and wide entrances and small and roomy floors in each patch. Randomize locations within blocks, measure background natural cavities, temperature, visitors, takeovers and predation, and replicate across seasons. Independently predict which bird species can breed in each combination from natural-cavity records. Compare the number of species fledging young in all cavities per patch, and track species identities and nearby nesting to detect mere relocation. Gains that equal losses show turnover at constant richness. Pairing effects alone do not identify competitor exclusion, and repeated breeding does not establish lifetime replacement.",
+      "significance": "The answer would distinguish the supply of individual nesting resources from the supply of combinations that different species can actually use.",
+      "nearest_prior": "Martin and colleagues related cavity characteristics to niche partitioning among nesters. Ke and colleagues compared box designs in which large entrances came with large chambers. Trzcinski and colleagues linked cavity supply to secondary cavity-nester richness. The proposed comparison redistributes widths among chambers while keeping each distribution fixed and counts successful breeders across a whole patch.",
+      "depth": {
+        "object_test": "The answer would be a fact about how joint variation in entrance and chamber sizes affects membership of a local breeding bird community.",
+        "deletion_test": "Birds have to fit through actual entrances and rear young inside actual spaces, and their competitors can reach only some of those spaces.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/condor/106.1.5",
+          "first_author": "Martin",
+          "year": 2004,
+          "title": "Nest Sites and Nest Webs for Cavity-Nesting Communities in Interior British Columbia, Canada: Nest Characteristics and Niche Partitioning"
+        },
+        {
+          "id": "doi:10.1111/btp.13252",
+          "first_author": "Ke",
+          "year": 2023,
+          "title": "Cavity\u2010nesting birds are limited by nesting habitat in Neotropical agricultural landscapes"
+        },
+        {
+          "id": "doi:10.1111/1365-2656.13626",
+          "first_author": "Trzcinski",
+          "year": 2021,
+          "title": "Woodpeckers and other excavators maintain the diversity of cavity\u2010nesting vertebrates"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "A pairing effect would show that how nest-site traits are combined, beyond their separate supply, helps determine the number of species reproducing in a cavity-limited patch."
+        }
+      ]
+    }
+  ]
+}
