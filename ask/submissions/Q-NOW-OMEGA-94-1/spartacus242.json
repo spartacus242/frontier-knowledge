@@ -1,0 +1,164 @@
+{
+  "unit": "Q-NOW-OMEGA-94-1",
+  "handle": "spartacus242",
+  "statement_sha256": "fc729803bd08bcd2c1a4504295d5d9a2b909a68b700eb71faa414d39874c1238",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 7506540,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A researcher in algebraic complexity familiar with tensor restriction and degeneration",
+    "text": "The seed concerns the arithmetic cost of square matrix multiplication. I used the construction in the Do\u011fan, Lysikov, Sakabe and Walter exposition to formulate five questions about specific tensors and maps. In a full direct sum all three spaces are separate. In a partially direct sum the blocks share their first space. The first question counts the copies required to separate such blocks while keeping a dot product on each. The next two ask whether the three-sector polynomial construction survives a change of geometry: triangular bivariate monomial supports in one case, a change of basis on a single shared input in the other. The fourth fixes the paper's fractional value and asks what fraction of the rank scale survives, keeping a multiplicative constant that exponent estimates discard. It expressly assumes the equality claimed in a separate later manuscript. The fifth converts a border degeneration into a question about exact linear maps and gives explicit lower and upper starting bounds. I compared the proposals with the ledger, shared-leg separation, barrier and partial-degeneration literature, and later work on spectral points and rectangular multiplication. The questions concern finite conversion costs, relative block position or a limiting constant. Acceptance of the question record does not establish their novelty or verify either exponent manuscript."
+  },
+  "started": "2026-12-02T03:42:38.644Z",
+  "finished": "2026-12-02T03:49:51.320380+00:00",
+  "candidates": [
+    {
+      "domain": "Computer science - algebraic complexity",
+      "question": "Is the coefficient two in the worst-case copy cost of simultaneously separating m shared-leg blocks and retaining an m-dimensional dot product in each block asymptotically sharp?",
+      "alternatives": [
+        "Can a fixed fraction of the 2m-1 copies in the polynomial separator be saved uniformly over all block families?",
+        "Does some sequence of families require (2-o(1))m copies for this amplified separation?"
+      ],
+      "motivation": "The proof takes tensor powers and drops constant factors. In a single conversion those factors count how many independent input tensors must be supplied. Identical scalar blocks need only m copies, so a stronger lower bound must detect how more complicated blocks use their common space.",
+      "presuppositions": [
+        "Work over C. Given T_h in U tensor V_h tensor W_h, put T=sum_h T_h in U tensor (direct sum V_h) tensor (direct sum W_h). Let s(m) be the least k working for every such family of m blocks, with arbitrary finite dimensions.",
+        "Require a degeneration from the full direct sum of k copies of T to the full direct sum of the tensors T_h tensor D_m, with D_m the format (1,m,m) dot-product tensor. All three local maps may depend rationally on one parameter. The target has independent first spaces for the m blocks. No auxiliary tensor is supplied."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the number of copies needed for a specified conversion between tensors.",
+        "deletion_test": "The orbit closures and the integer copy counts determine this quantity.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove limsup s(m)/m=2 by a family with a matching lower bound along a subsequence, or prove a uniform s(m)<=(2-delta)m for some fixed delta>0 and all sufficiently large m.",
+      "askable_because": "The 9/4 proof links separation to retention of a dot-product factor; Lu and Lemma 3.4 give 2m-1 for these two demands together. This joint target and explicit benchmark supply the sharpness question. If the exponent claim is withdrawn the finite conversion still makes sense; the upper benchmark requires only the separator lemma."
+    },
+    {
+      "domain": "Computer science - complexity of polynomial multiplication",
+      "question": "For total-degree bivariate polynomial multiplication, can a shared-leg degeneration into three equal blocks with a transposed middle block attain the second-flattening dimension bound asymptotically?",
+      "alternatives": [
+        "Can the bivariate analogue of the three-sector split pack the three targets with input degree parameter (sqrt(6)+o(1))a?",
+        "Does the triangular monomial support force a positive asymptotic overhead over that dimension bound?"
+      ],
+      "motivation": "The paper's univariate split uses contiguous intervals; reflecting the middle interval preserves its shape. Reflecting a total-degree triangle reverses its orientation. Flattening ranks see only dimensions, so any additional obstruction would reveal geometry invisible in the univariate count.",
+      "presuppositions": [
+        "Over C let H_j consist of bivariate polynomials of total degree less than j, of dimension d_j=j(j+1)/2. Q_(a,b) is the three-leg multiplication tensor of H_a times H_b into H_(a+b-1).",
+        "Let L_a be the smallest L such that Q_(a,L) degenerates to Q_(a,a) diamond (23)Q_(a,a) diamond Q_(a,a). The diamond shares the first space in the same monomial basis and separates the other two; (23) swaps the private legs. Allow all linear local maps in a one-parameter degeneration. Set L_a=infinity if there is no such L.",
+        "The target's second flattening has rank 2d_a+d_(2a-1), so d_L must reach that number. This gives liminf L_a/a>=sqrt(6).",
+        "A finite comparison uses t=a-1 and the exponent triangle Delta_t. Keep second-leg triangles Delta_t, (2t+1,2t+1)-Delta_(2t), and (3t+2,0)+Delta_t. Their matching output triangles are Delta_(2t), (2t+1,2t+1)-Delta_t, and (3t+2,0)+Delta_(2t). Total degree separates the first and middle outputs, and first coordinate separates the third. This gives L_a<=4a-1."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimal polynomial degree needed to encode three specified multiplication tensors with one common input.",
+        "deletion_test": "Bilinear multiplication on polynomial spaces and the tensor degeneration relation define the threshold.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove limsup L_a/a=sqrt(6), or find delta>0 and an unbounded sequence on which L_a/a>=sqrt(6)+delta. An obstruction to one chosen monomial placement alone does not settle the second alternative.",
+      "askable_because": "Lemma 5.5 supplies the oriented three-block target and a dimension-tight univariate construction. The total-degree version asks whether that specific reflected sharing pattern survives a non-product support. Withdrawal of the exponent claim leaves this degeneration problem intact; withdrawal of Lemma 5.5 removes its motivating comparison."
+    },
+    {
+      "domain": "Computer science - tensor degenerations",
+      "question": "Can a degeneration of PM_(3,11) twist only the middle shared input of its three-sector split by a change of basis that cannot be absorbed into the middle block's private legs?",
+      "alternatives": [
+        "Can three polynomial multiplication blocks in the tripling degeneration use genuinely different identifications of the same three-dimensional input?",
+        "Is every realizable middle twist in this fixed split a shared-leg symmetry of the transposed block?"
+      ],
+      "motivation": "The paper identifies all three outputs of its split using identity maps on the shared factor. An independently twisted block is individually isomorphic to the usual one. A realization would show freedom in how the three isomorphisms fit on their common input.",
+      "presuppositions": [
+        "Work over C. PM_(a,b) encodes univariate multiplication of input lengths a and b. Set A=PM_(3,3), B=(23)A and U=C^3, the common first space. Fix the two outer A blocks in the same standard frame.",
+        "Let H be the set of g in GL(U) for which (g tensor id tensor id)B can be transformed back to B using invertible maps on only its second and third legs. For a given g form the target A diamond ((g tensor id tensor id)B) diamond A. Each block has separate private spaces. Degenerations from PM_(3,11) may use arbitrary rational one-parameter local maps, including changes of basis on the source."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relative positions of three polynomial multiplication blocks in the orbit closure of one tensor.",
+        "deletion_test": "Multiplying polynomials and taking orbit closures define which configurations of blocks coexist.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Exhibit g outside H and a degeneration to its specified target, verifying g is outside H, or prove every target reached in this family has g in H. The standard untwisted split gives the base case.",
+      "askable_because": "Remark 3.3 explains why separate block isomorphisms need not combine on a common leg. Lemma 5.5 supplies a concrete tight three-sector degeneration where that distinction can be tested. The particular orbit-closure locus uses both ingredients. It remains defined if the exponent claim is withdrawn."
+    },
+    {
+      "domain": "Computer science - asymptotic tensor complexity",
+      "question": "Assuming the complex matrix multiplication exponent is 9/4, does the fractional symmetrized value at 3/4 recover asymptotically the full rank scale 2a-1 of PM_(a,a), including its leading constant?",
+      "alternatives": [
+        "Is the limit of V_(3/4)(PM_(a,a))/(2a-1) equal to one?",
+        "Does a constant fractional loss persist when polynomial multiplication is converted into square matrix products in the fractional-value model?"
+      ],
+      "motivation": "A power-law exponent leaves open a loss by a constant fraction. The proof's recurrence already controls this question more tightly than an exponent comparison: after division by its gamma-function bound the resulting sequence is monotone.",
+      "presuppositions": [
+        "Use C and the fractional value in Definition 4.3, with unrestricted auxiliary matrix products and all six permutations. The endpoint hypothesis omega_C=9/4 is explicit; the queue seed itself establishes only the upper-bound claim.",
+        "Let P_a=V_(3/4)(PM_(a,a))^(4/3) and G_a=(3a-1)Gamma(a+1/3)/(2 Gamma(4/3)Gamma(a)). Equation (6.2) gives P_(a+1)/G_(a+1)>=P_a/G_a. The bound P_a<=(2a-1)^(4/3) keeps this normalized sequence bounded. Since G_a/a^(4/3) has a positive limit, the desired limit exists under the hypothesis."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the limiting efficiency of converting polynomial multiplication tensors into matrix products.",
+        "deletion_test": "The finite-dimensional tensors and the supremum of their conversion ratios specify the limit.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the ratio tends to one, or bound its limit above by 1-delta for an explicit or existential delta>0. Improving only the exponent of a lower bound does not decide the leading constant.",
+      "askable_because": "Definition 4.3 and Lemma 6.1 specify a fractional conversion value and a matching power at the proposed endpoint. Their combination singles out the constant left after those powers cancel. A separate November 24 manuscript claims the endpoint equality. If the endpoint premise fails, the question loses its interpretation at the finite endpoint."
+    },
+    {
+      "domain": "Computer science - algebraic complexity theory",
+      "question": "Can a bounded number of exact copies per tensor power realize the specific three-block degeneration of PM_(2,7) used in the 9/4 proof?",
+      "alternatives": [
+        "Is the sequence of exact copy counts h(k) bounded for the PM_(2,7) tripling pair?",
+        "Must the extra copies needed to recover the limiting three-block tensor grow without bound along some sequence of powers, even with arbitrary local maps?"
+      ],
+      "motivation": "Interpolation of the displayed degeneration uses k+1 evaluations at power k. The exponent bound cannot distinguish that growing cost from a constant. This small example isolates whether the information lost in the limit can be restored at bounded cost.",
+      "presuppositions": [
+        "Over C put S=PM_(2,7), A=PM_(2,2), and D=A diamond (23)A diamond A, sharing the first factor in the standard frame. Define h(k) as the minimum c such that a full direct sum of c copies of S^(tensor k) restricts exactly to D^(tensor k) by three linear maps. The maps may mix all copies and coordinates.",
+        "Lemma 5.5 gives a representative D+tE for each nonzero t. Interpolation at k+1 nonzero points recovers its k-th tensor power at t=0, giving h(k)<=k+1. Both tensors are concise of format (2,7,8). Every nonzero first-leg slice of S^(tensor k) is multiplication by a nonzero multivariate polynomial, hence has rank 7^k. D^(tensor k) has a product slice of rank 6^k. Thus one exact copy cannot work, as a restriction between concise tensors of identical formats would have to be an isomorphism."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about exact convertibility of powers of two explicit bilinear maps.",
+        "deletion_test": "The coefficient arrays and exact linear maps alone determine h(k) at each k.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Construct a constant C with exact restrictions using at most C copies for every k, or prove h(k) is unbounded over k. A lower bound limited to interpolation of the paper's one-parameter family would leave arbitrary exact restrictions open.",
+      "askable_because": "The source and target are the explicit smallest nontrivial equal-block case of the new three-sector degeneration. Its two off-diagonal terms have the same first-order parameter, giving the particular interpolation benchmark. If the exponent claim is withdrawn the exact-copy question survives; only the explicit degeneration is needed for its upper bound."
+    }
+  ],
+  "sources": [
+    {
+      "id": "url:https://arxiv.org/abs/2611.09716",
+      "first_author": "Do\u011fan",
+      "year": 2026,
+      "title": "Tensor value and the 9/4 bound for matrix multiplication"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2610.18914",
+      "first_author": "L\u00fc",
+      "year": 2026,
+      "title": "Polynomial Separation of a Shared Tensor Leg and Matrix Multiplication in Arbitrary Characteristic"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2610.30054",
+      "first_author": "Amanov",
+      "year": 2026,
+      "title": "Multiplying matrices via polynomials: exposition and barriers"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2212.14095",
+      "first_author": "Christandl",
+      "year": 2022,
+      "title": "Partial Degeneration of Tensors"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2611.34664",
+      "first_author": "Vrana",
+      "year": 2026,
+      "title": "The asymptotic spectrum of tensors is connected"
+    },
+    {
+      "id": "url:https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026",
+      "first_author": "OpenAI",
+      "year": 2026,
+      "title": "The matrix multiplication exponent is nine fourths"
+    },
+    {
+      "id": "url:https://people.csail.mit.edu/virgi/rectangularmultopt.pdf",
+      "first_author": "Vassilevska Williams",
+      "year": 2026,
+      "title": "The exponents for rectangular matrix multiplication are also tight"
+    }
+  ]
+}
