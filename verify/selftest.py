@@ -405,6 +405,34 @@ print("ok   outside claims: checks need their place, sources or program; a Lean 
       "recompiles it; Lean units go only to --formalize" if good else
       f"FAIL outside claims unf={unf} opened={opened} gate={gate} checked={UN.lean_checked(uq['A-LEAN-FACTOR13-1'])}")
 if not good: FAILS.append(("outside-claims", "", ""))
+# --- legibility review: someone who did not do a unit reads its explanations, quotes what is unclear, adds their own ---
+rv = lambda **ch: {"reviews": [dict({"handle": "bob", "clear": "Partly",
+                   "unclear": [{"quote": "written for an expert in the field", "why": "It never says which step carries the weight."}],
+                   "faithful": "Yes", "note": "The record ran the searches it lists and the explanation matches them."}, **ch)],
+                   "legibility": {"reader": "a combinatorialist", "text": "My own account of the research record, for the same expert. " * 6}}
+put("Q-LEG-RES-1-1", "bob", rv(), "REJECTED")                                              # reviewing your own explanation
+put("Q-LEG-RES-1-1", "frank", dict(rv(), reviews=[]), "REJECTED")                           # no review
+put("Q-LEG-RES-1-1", "frank", rv(handle="carol"), "REJECTED")                              # reviews the wrong record
+put("Q-LEG-RES-1-1", "frank", rv(unclear=[{"quote": "words that are not in the explanation", "why": "x" * 30}]), "REJECTED")
+put("Q-LEG-RES-1-1", "frank", rv(unclear=[]), "REJECTED")                                  # Partly needs a quoted part
+put("Q-LEG-RES-1-1", "frank", rv(clear="Mostly"), "REJECTED")
+put("Q-LEG-RES-1-1", "frank", dict(rv(), legibility=LEG), "REJECTED")                      # copies the explanation it reviews
+put("Q-LEG-RES-1-1", "frank", rv())
+uq = UN.load_all()
+tr = SW.chain_text("Q-ADV-1-1", uq)
+old = json.load(open(f"{R}/ask/submissions/Q-VER-1-1-1/carol.json")); old.pop("legibility")
+json.dump(old, open(f"{R}/ask/submissions/Q-VER-1-1-1/carol.json", "w"))
+good = (UN.review_id("Q-RES-1-1") == "Q-LEG-RES-1-1" and UN.review_id("A-CHK-X-2") == "A-LEG-CHK-X-2"
+        and UN.review_id("V-LR-BOOK-2014") == "Q-LEG-V-LR-BOOK-2014"
+        and uq["Q-LEG-RES-1-1"]["distinct_from_units"] == ["Q-RES-1-1"] and uq["Q-LEG-RES-1-1"]["inputs"]["handles"] == ["bob"]
+        and uq["Q-LEG-RES-1-1"]["inputs"]["chain"] == ["Q-GEN-1"] and uq["A-LEG-CHK-LOGRANK-2"]["type"] == "answer-legibility"
+        and not any(k.startswith("A-LEG-PIECE") or k.startswith("Q-LEG-LEG") for k in uq)
+        and not UN.reviewable(uq["Q-VER-1-1-1"])                         # a record without an explanation opens no review
+        and tr.index("== Q-GEN-1") < tr.index("== Q-RES-1-1") < tr.index("legibility review by @frank") < tr.index("== Q-ADV-1-1")
+        and "It never says which step carries the weight." in tr)
+print("ok   legibility review: never by the unit's own contributors, quotes exactly, its own explanation appended; the "
+      "chain reads from the question down" if good else "FAIL legibility review\n" + tr[:2000])
+if not good: FAILS.append(("legibility-review", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

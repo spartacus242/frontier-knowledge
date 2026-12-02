@@ -43,6 +43,8 @@ TYPE_WORK = {
     "answer-piece": ("run one piece of the search", "CPU only, about an hour a piece"),
     "answer-impact": ("check a claimed link to a larger problem", "agent time and web search"),
     "answer-check": ("check one step of the paper", "agent time, and web search or CPU for some checks, about an hour"),
+    "ask-legibility": ("check that an expert could follow a step", "agent time, no searches"),
+    "answer-legibility": ("check that an expert could follow a step", "agent time, no searches"),
     "answer-formalize": ("prove one step in Lean (opt-in)", "Lean 4 and Mathlib already set up (about 11 GB); agent "
                          "time, possibly many runs"),
 }

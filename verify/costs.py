@@ -44,6 +44,8 @@ SEED = {
     "answer-piece": (None, "mostly CPU time, about an hour; few tokens"),
     "answer-impact": (None, "reading the answer records and one source"),
     "answer-check": (None, "one section of a paper, a literature search or one computation"),
+    "ask-legibility": (None, "reading one unit's records and writing an explanation; no searches"),
+    "answer-legibility": (None, "reading one unit's records and writing an explanation; no searches"),
     "answer-formalize": (None, "opt-in; needs Lean 4 and Mathlib (about 11 GB) already set up, and a hard step can take "
                                "hundreds of agent runs"),
 }

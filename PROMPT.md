@@ -114,7 +114,10 @@ folder: a plain explanation pitched at an expert in the field (not a layperson) 
 reached, which step carries the weight, and where an expert should push first. Use the field's own terms, and explain
 everything specific to this claim. Write it before the gate and do NOT hand it to the skeptics: they rebuild from the
 packet alone. Each skeptic's report ends with its own short explanation of why the claim does or does not hold, so the
-folder keeps a trail an expert can read from claim to verdict. Any record you file in `ask/` or `answer/` carries the
+folder keeps a trail an expert can read from claim to verdict. After the gate, spawn one more fresh agent, the
+legibility reviewer: not you and not a skeptic. It reads `explanation.md` and the skeptics' explanations, quotes every
+part an expert could not follow and says why, then writes its own explanation, all in `legibility-review.md`. Nobody
+edits `explanation.md` or a skeptic's report afterwards; a correction is a new file. Any record you file in `ask/` or `answer/` carries the
 same kind of explanation in its `legibility` field (verify/UNITS.md, Legibility).
 
 ## OUTCOME LABELS

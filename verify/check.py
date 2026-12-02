@@ -493,6 +493,56 @@ def t_answer_formalize(rec, unit, errs, root):
         errs.append("result: the file compiled with allowed axioms and a faithful statement, so it is Accepts")
 
 
+def _flat(s):
+    return " ".join(str(s).split())
+
+
+def t_legibility(rec, unit, errs, root):
+    """A legibility review (ask/units/ask-legibility.md): one review of every explained record of the reviewed unit,
+    quoting what is unclear, plus the reviewer's own explanation in the common legibility field."""
+    rid = unit["inputs"]["reviewed_unit"]
+    want = list(unit["inputs"].get("handles", []))
+    if rec.get("handle") in want:
+        errs.append("independence: this unit reviews your own explanation, so another contributor must take it")
+    texts = {}
+    for h in want:
+        try:
+            with open(os.path.join(root, area(rid), "submissions", rid, h + ".json"), encoding="utf-8") as f:
+                texts[h] = _flat((json.load(f).get("legibility") or {}).get("text", ""))
+        except (OSError, ValueError):
+            texts[h] = ""
+    reviews = need_list(rec, "reviews", errs, 1)
+    got = [str(r.get("handle")) for r in reviews if isinstance(r, dict)]
+    if sorted(got) != sorted(want):
+        errs.append(f"reviews: exactly one review for each of {', '.join(want)}, named by handle")
+    for i, r in enumerate(reviews):
+        w = f"reviews[{i}]."
+        if not isinstance(r, dict):
+            errs.append(w + " must be an object")
+            continue
+        clear = need_enum(r, "clear", {"Yes", "Partly", "No"}, errs, w)
+        unclear = r.get("unclear", [])
+        if not isinstance(unclear, list):
+            errs.append(w + "unclear: a list of {quote, why}")
+            unclear = []
+        if clear in ("Partly", "No") and not unclear:
+            errs.append(w + "unclear: Partly or No needs at least one quoted part an expert could not follow")
+        for j, u in enumerate(unclear):
+            ww = f"{w}unclear[{j}]."
+            if not isinstance(u, dict):
+                errs.append(ww + " must be an object")
+                continue
+            q = need_str(u, "quote", errs, 10, ww)
+            need_str(u, "why", errs, 20, ww)
+            if q and _flat(q) not in texts.get(str(r.get("handle")), ""):
+                errs.append(ww + "quote: must be copied exactly from that record's legibility.text")
+        need_enum(r, "faithful", {"Yes", "No", "Unsure"}, errs, w)
+        need_str(r, "note", errs, 20, w)
+    own = _flat((rec.get("legibility") or {}).get("text", "")) if isinstance(rec.get("legibility"), dict) else ""
+    if own and own in texts.values():
+        errs.append("legibility.text: write your own explanation; copying a reviewed one adds nothing to the chain")
+
+
 def t_ask_judge(rec, unit, errs, root):
     if rec.get("handle") not in maintainers(root):
         errs.append("handle: judge units are taken by maintainers only (see MAINTAINERS)")
@@ -506,6 +556,7 @@ TYPES = {
     "ask-verify": t_ask_verify, "ask-judge": t_ask_judge,
     "answer-attempt": t_answer_attempt, "answer-reproduce": t_answer_reproduce, "answer-piece": t_answer_piece,
     "answer-impact": t_answer_impact, "answer-check": t_answer_check, "answer-formalize": t_answer_formalize,
+    "ask-legibility": t_legibility, "answer-legibility": t_legibility,
 }
 
 
