@@ -1,0 +1,22 @@
+{
+  "id": "Q-LEG-GEN-17",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Ask: five un-asked questions, in mathematics, physics, computer science, biology or medicine",
+  "statement": "Read the records of unit Q-GEN-17 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Propose five candidate un-asked questions in mathematics, physics, computer science, biology or medicine, each passing the Depth requirement of LEDGER.md (deep, with a clear test of what would count as an answer, and important if answered), none a duplicate of ledger/INDEX.md.",
+  "inputs": {
+    "reviewed_unit": "Q-GEN-17",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-GEN-17/spartacus242.json"
+    ],
+    "chain": [],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-GEN-17"
+  ],
+  "statement_sha256": "0df09088ab78348a31bd8401118c38ed57f4568db4aadbfe9b9cd10a1f381492"
+}

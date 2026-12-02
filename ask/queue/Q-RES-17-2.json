@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-17-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Arabidopsis thaliana, does a lower leaf show less upward growth when its tran",
+  "statement": "In Arabidopsis thaliana, does a lower leaf show less upward growth when its transient shade signals coincide with movement of an upper leaf on the same plant than when the same signals and movements occur out of alignment?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant perception and shade avoidance",
+      "headline": "Does a plant respond less to a passing shadow when the shadow tracks the motion of its own leaf?",
+      "question": "In Arabidopsis thaliana, does a lower leaf show less upward growth when its transient shade signals coincide with movement of an upper leaf on the same plant than when the same signals and movements occur out of alignment?",
+      "alternatives": [
+        "Does the timing of upper-leaf displacement relative to a shadow at a lower leaf tip affect the lower leaf's growth response at identical light and movement doses?",
+        "Can the relation between an upper leaf's movement and a lower leaf's illumination suppress the normal elevation response to passing shade?"
+      ],
+      "motivation": "Lower leaf tips can perceive far-red-enriched light and regulate upward growth. Leaf motion also changes the light reaching leaves below. Where self-cast shadows predictably follow a particular leaf's motion, their timing could carry information about the source of shade.",
+      "derivation": "Spatial recognition of neighbors at leaf tips suggests a second possible discriminator. Shift the timing of movement relative to illumination while preserving the complete sequence within each channel.",
+      "presuppositions": [
+        "There are geometries and timescales where local displacement predicts a plant's own shadow better than a neighbor's under the same breeze. This can be tested separately by tracking leaves and illumination in intact rosettes.",
+        "It is possible to deflect one leaf without touching the lower leaf and independently replay the natural spectrum at the lower tip. Strain, airflow, heat, spectrum and light dose are observable.",
+        "The upper leaf detects the displacement and the lower leaf can respond to the chosen shade strength and duration. Passive motion of the petiole can be separated from sustained growth."
+      ],
+      "answer_test": "Measure natural shadow and movement relationships first. Replay irregular upper-leaf displacement and lower-tip light traces on paired plants. Preserve their natural timing on one plant and vary their relative lag on the other, counterbalancing clock time and sequence origin. Include light-only, movement-only and sustained-shade controls. Measure lower-leaf elevation and growth after any forced motion has ceased. A reproducible minimum in upward growth near the natural lag supports discounting. A maximum supports reinforcement. A narrow interval around zero bounds timing sensitivity at the tested timescale. Even if the laboratory response depends on coincidence, distinguishing actual competitors in shared wind requires a separate natural-scene test.",
+      "significance": "The answer would determine whether the shade response can use a mechanical signal from another leaf to change the plant's investment in growing out of shade.",
+      "nearest_prior": "Pantazopoulou and colleagues localized neighbor detection to the leaf tip and considered how sensor position helps with self-shading. Belmonte and colleagues measured responses to fluctuating light. Durand and colleagues linked canopy movement to light fluctuations in wheat. None of these comparisons holds both input traces fixed and changes their timing relative to one another.",
+      "recommended_solving_method": "Combine natural motion and light tracking with a controlled two-input replay and subsequent leaf-growth measurements.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a plant integrates mechanical motion and changing light across leaves to direct growth.",
+        "deletion_test": "Leaves move, cast shadows and grow in response to light without a measurement protocol.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1702275114",
+          "first_author": "Pantazopoulou",
+          "year": 2017,
+          "title": "Neighbor detection at the leaf tip adaptively regulates upward leaf movement through spatial auxin dynamics"
+        },
+        {
+          "id": "doi:10.1111/pce.15633",
+          "first_author": "Belmonte",
+          "year": 2025,
+          "title": "Sensory Perception of Fluctuating Light in Arabidopsis"
+        },
+        {
+          "id": "doi:10.1111/nph.70975",
+          "first_author": "Durand",
+          "year": 2026,
+          "title": "When wuthering winds create fluttering fields: structural and biomechanical properties determine canopy light fluctuation properties of 10 wheat cultivars"
+        }
+      ]
+    },
+    "area": "Biology - plant perception and shade avoidance"
+  },
+  "distinct_from_units": [
+    "Q-GEN-17"
+  ],
+  "statement_sha256": "663e9dad487ec0cb32c855fd2e25a921120e46eb17fc72a055cbe344341975be"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "Q-RES-17-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When only one of two electric-fish mimics can illuminate an object's impedance f",
+  "statement": "When only one of two electric-fish mimics can illuminate an object's impedance from its current position, does an elephantnose fish preferentially echo that mimic to elicit an informative pulse?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - collective sensory behavior in electric fish",
+      "headline": "Can an electric fish choose a neighbor for the information that neighbor's pulse can reveal?",
+      "question": "When only one of two electric-fish mimics can illuminate an object's impedance from its current position, does an elephantnose fish preferentially echo that mimic to elicit an informative pulse?",
+      "alternatives": [
+        "Does the choice of which partner to echo switch when their positions exchange which partner can reveal an external object's electrical properties?",
+        "Can Gnathonemus petersii use the timing of its own reply to obtain an inspection pulse from the more informative of two neighbors?"
+      ],
+      "motivation": "Elephantnose fish can discriminate an object using electric pulses emitted by another source. Mormyrid fish can also switch the partner with which they synchronize. These two abilities raise the possibility that a fish chooses a signaling partner for the sensory view that partner provides.",
+      "derivation": "Pedraja and Sawtell showed object sensing with a neighbor's electric discharge. Giving two partners different views of an object turns passive access to a pulse into a choice of where to obtain it.",
+      "presuppositions": [
+        "At the fish's measured body position, the difference between two object impedances is detectable during one source's inspection pulse and weak or absent during the other's. Single-source trials can verify the difference behaviorally.",
+        "The fish can time a reply to one of two separated probe pulses. Those initial pulses and its own discharge do not disclose the randomized impedance. The fish has an independent cue to the object's location.",
+        "The mapping between source location and useful information can be reversed independently of pulse order, fish position and proximity to the target."
+      ],
+      "answer_test": "Use two mimics that respond identically to an appropriately timed echo. Give the fish an opportunity to elicit one inspection pulse before reporting which of two impedances the object has. Switch the impedance to its test value only for the inspection pulse. Measure the first partner echoed and subsequent discrimination. Vary field geometries, including cases where the nearest emitter is less informative. Reverse order and side and include trials where the same pulses are replayed independently of the fish's choice. A preference following independently calibrated informativeness across new configurations, with better discrimination when choice controls inspection, supports active selection. A precise null is interpretable if the animal can both select a mimic and use each source when informative. A trained capacity would leave its use in the wild unresolved.",
+      "significance": "The result would establish whether a fish can control where collective electrolocation samples the environment, beyond using whatever pulses its neighbors happen to emit.",
+      "nearest_prior": "Pedraja and Sawtell supplied external pulses during object detection or discrimination. Worm and colleagues observed switching of synchronization partners in social groups. The proposed comparison makes the information a partner can supply about an external object vary independently of the partner's identity.",
+      "recommended_solving_method": "Measure the electrical images and each fish's single-source discrimination before testing its partner choices with responsive mimics.",
+      "depth": {
+        "object_test": "The answer would be a fact about how an animal selects a social partner to sense its surroundings.",
+        "deletion_test": "The fish can reply to a neighbor and acquire an electric image of an object independently of any current study or instrument.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-024-07157-x",
+          "first_author": "Pedraja",
+          "year": 2024,
+          "title": "Collective sensing in electric fish"
+        },
+        {
+          "id": "doi:10.1007/s00422-021-00892-8",
+          "first_author": "Worm",
+          "year": 2021,
+          "title": "Electric signal synchronization as a behavioural strategy to generate social attention in small groups of mormyrid weakly electric fish and a mobile fish robot"
+        }
+      ]
+    },
+    "area": "Biology - collective sensory behavior in electric fish"
+  },
+  "distinct_from_units": [
+    "Q-GEN-17"
+  ],
+  "statement_sha256": "b134fe226b077264cb81292f1854fdddcaf4d79be0f84a2d95ce9e986ea0fcec"
+}

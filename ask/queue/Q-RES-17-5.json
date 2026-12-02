@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-17-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When an initially quiescent liquid bridge ruptures between unequal coaxial ellip",
+  "statement": "When an initially quiescent liquid bridge ruptures between unequal coaxial elliptical rims, does mirroring the fixed angle between their major axes reverse a nonzero mean axial angular momentum of the freely detached central drop about its own center?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - capillary breakup and angular momentum",
+      "headline": "Can the fixed geometry of a liquid bridge set the spin of the droplet it leaves behind?",
+      "question": "When an initially quiescent liquid bridge ruptures between unequal coaxial elliptical rims, does mirroring the fixed angle between their major axes reverse a nonzero mean axial angular momentum of the freely detached central drop about its own center?",
+      "alternatives": [
+        "Do mirror-image pairs of stationary elliptical rims give central satellite drops reproducibly opposite intrinsic angular momentum after breakup?",
+        "Can a capillary bridge transfer the handedness of its fixed boundaries to a detached mass of liquid that initially had no spin?"
+      ],
+      "motivation": "Twisted elliptical rims constrain the equilibrium shape and stability of a liquid bridge. Breakup of an asymmetric bridge can give its satellite drop linear momentum. Unequal, mutually rotated rims permit a separate question about intrinsic angular momentum, which translational recoil or rotation of an outline cannot establish.",
+      "derivation": "Gao and colleagues linked asymmetric breakup to a satellite's linear momentum. Breaking mirror and end-exchange symmetries by using unequal twisted rims makes an axial angular impulse on the detached satellite possible. Geometric symmetry alone does not require it to be nonzero.",
+      "presuppositions": [
+        "Both mirror geometries admit comparable bridges and a reproducible regime in which two necks sever and a central drop detaches. Rim sizes differ so that an end-exchange symmetry does not force the mean axial spin to vanish.",
+        "The rims can be preset before filling and held against rotation. Initial circulation, fixture yaw, gravity, contact-line pinning, and angular or axial impulse from triggering can be bounded or matched.",
+        "The three-dimensional liquid velocity and the drop's boundary can be measured soon after detachment with enough resolution to subtract center-of-mass motion and quantify internal angular momentum."
+      ],
+      "answer_test": "Prepare mirror twists and an aligned control in randomized order. Trigger the same instability by slow axial extension with negligible measured initial swirl. Verify robustness as the trigger rate decreases. Count all breakup outcomes. For each freely detached central drop reconstruct internal velocities, subtract its center-of-mass translation and integrate the axial angular momentum about that center. Report the individual sign distributions and half the difference of the two means with uncertainty, conditional on a comparable detachment regime. A nonzero mirror-odd component beyond calibration and fixture bias establishes transfer of handedness to the satellite. Zero with a narrow interval bounds the effect in that regime. Fixed supports can exchange torque. Remnant motion and fixture torque can locate balancing impulse. Visible rotation of the interface alone cannot establish the result.",
+      "significance": "The answer would determine whether a stationary asymmetric boundary can select the internal angular momentum exported by capillary fragmentation even when no rotation is imposed.",
+      "nearest_prior": "Laveron-Simavilla and colleagues treated equilibrium stability with twisted elliptical disks. Bedarkar and Wu calculated capillary torque on angled supports. Gao and colleagues analyzed axial satellite momentum. None of these observables measures the intrinsic angular momentum partitioned into the free drop.",
+      "recommended_solving_method": "Measure three-dimensional tracer motion during capillary breakup, record fixture torques and use mirror pairs and a calibrated rotating-drop control.",
+      "depth": {
+        "object_test": "The answer would be a fact about how angular momentum is partitioned into a separated fluid mass when a capillary bridge ruptures.",
+        "deletion_test": "A bridge can pinch off, and the detached liquid can carry angular momentum, regardless of whether an observer images it.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.asr.2005.03.078",
+          "first_author": "Laveron-Simavilla",
+          "year": 2005,
+          "title": "Stability of liquid bridges between twisted elliptical disks"
+        },
+        {
+          "id": "doi:10.1103/bjp7-pwnp",
+          "first_author": "Gao",
+          "year": 2026,
+          "title": "Spontaneous breakup and satellite formation of an inviscid liquid bridge"
+        },
+        {
+          "id": "doi:10.1063/1.3267150",
+          "first_author": "Bedarkar",
+          "year": 2009,
+          "title": "Capillary torque in a liquid bridge between two angled filaments"
+        }
+      ]
+    },
+    "area": "Physics - capillary breakup and angular momentum"
+  },
+  "distinct_from_units": [
+    "Q-GEN-17"
+  ],
+  "statement_sha256": "346d8add6133505fab486ad4099cb79b082d0271bfb67b3d976ca3e3c81e0c77"
+}

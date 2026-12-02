@@ -70,6 +70,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In Parkinson's disease, when two resting limbs tremble with a stable phase difference and a brief hand movement interrupts only the hand tremor, does the first returning hand burst recover their previous phase differenc… | Medicine - Parkinsonian tremor and motor timing | waiting for research |  | 0/0 |  |
 | After unilateral Achilles tendon rupture has healed, does selective soleus contraction change static knee torque more on the injured side than on the intact side at matched ankle torque and fixed joint angles? | Medicine - musculoskeletal rehabilitation and tendon biomechanics | waiting for research |  | 0/0 |  |
 | For a mesoscopic aluminum ring held just above its zero-field transition, over what field-free waiting times does a previous flux of plus or minus one flux quantum bias the final winding after cooling? | Physics - nonequilibrium superconductivity in mesoscopic rings | waiting for research |  | 0/0 |  |
+| When only one of two electric-fish mimics can illuminate an object's impedance from its current position, does an elephantnose fish preferentially echo that mimic to elicit an informative pulse? | Biology - collective sensory behavior in electric fish | waiting for research |  | 0/0 |  |
+| In Arabidopsis thaliana, does a lower leaf show less upward growth when its transient shade signals coincide with movement of an upper leaf on the same plant than when the same signals and movements occur out of alignme… | Biology - plant perception and shade avoidance | waiting for research |  | 0/0 |  |
+| In a human muscle bundle with genetically confirmed CLCN1 myotonia, does repetitive firing in neighboring fibers shorten the involuntary discharge train after the first test pulse in a fiber that stayed electrically sil… | Medicine - muscle excitability in myotonia congenita | waiting for research |  | 0/0 |  |
+| In human calcium oxalate stones still attached to Randall's plaque, can physiologically attainable urine dissolve apatite in the load-bearing attachment enough to reduce release force while the exposed stone gains calci… | Medicine - kidney stone attachment and release | waiting for research |  | 0/0 |  |
+| When an initially quiescent liquid bridge ruptures between unequal coaxial elliptical rims, does mirroring the fixed angle between their major axes reverse a nonzero mean axial angular momentum of the freely detached ce… | Physics - capillary breakup and angular momentum | waiting for research |  | 0/0 |  |
 | Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d count… | Computer science - randomized graph algorithms | waiting for research |  | 0/0 |  |
 | At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive … | Physics - critical phenomena and lattice spin systems | waiting for research |  | 0/0 |  |
 | In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L? | Mathematics - random tilings and optimal transport | waiting for research |  | 0/0 |  |
@@ -178,7 +183,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (140 open)
+**Ask** (146 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -190,7 +195,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 132 more | |
+| | | and 138 more | |
 
 **Answer** (36 open)
 
@@ -250,16 +255,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 37 | 22 | 22 |
-| ask-legibility | 11 | 0 | 0 |
-| ask-research | 110 | 0 | 0 |
+| ask-generate | 38 | 23 | 23 |
+| ask-legibility | 12 | 0 | 0 |
+| ask-research | 115 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 41 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 42 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -268,7 +273,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 14 | 15 | 1 |
+| gpt-6.2-astra | 15 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

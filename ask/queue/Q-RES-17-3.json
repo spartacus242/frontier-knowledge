@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-17-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a human muscle bundle with genetically confirmed CLCN1 myotonia, does repetit",
+  "statement": "In a human muscle bundle with genetically confirmed CLCN1 myotonia, does repetitive firing in neighboring fibers shorten the involuntary discharge train after the first test pulse in a fiber that stayed electrically silent?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - muscle excitability in myotonia congenita",
+      "headline": "Can a muscle fiber warm up in myotonia congenita without firing?",
+      "question": "In a human muscle bundle with genetically confirmed CLCN1 myotonia, does repetitive firing in neighboring fibers shorten the involuntary discharge train after the first test pulse in a fiber that stayed electrically silent?",
+      "alternatives": [
+        "Can activity in adjacent fibers reduce a resting myotonic fiber's afterdischarges before that fiber has fired its own conditioning train?",
+        "Does warm-up in chloride-channel myotonia extend beyond fibers that have recently generated action potentials?"
+      ],
+      "motivation": "Repeated firing can reduce the abnormal discharges responsible for stiffness in chloride-channel myotonia. Intracellular recordings have shown warm-up in a fiber that was itself stimulated. Local changes in extracellular conditions could also influence the excitability of nearby fibers, including fibers that did not fire.",
+      "derivation": "Novak and colleagues studied warm-up of a directly activated mouse muscle fiber. Separating the source of activity from the fiber probed for warm-up tests whether the effect can cross a fiber boundary in diseased human muscle.",
+      "presuppositions": [
+        "Viable intact bundles retaining neighboring fibers can be studied from patients with the relevant diagnosis. Earlier human biopsy studies support access, but selective paired-fiber conditioning needs a feasibility demonstration.",
+        "The recipient's membrane voltage can be observed continuously, including subthreshold changes, and donor spikes can be verified to reach the shared region. The test pulse elicits a normally propagating first action potential in both conditions.",
+        "Direct conditioning-current spread, muscle movement, temperature, pH, damage from recording and time since earlier testing can be measured or controlled. The extracellular microenvironment remains sufficiently intact to test local transfer."
+      ],
+      "answer_test": "Condition donor fibers from an electrically isolated, distant portion while monitoring donor propagation and recipient voltage in the test region. Compare the first recipient-evoked train with matched sham and distance controls. Deliver the same remote stimulus in a control with donor propagation blocked upstream and verify that the recipient remains excitable. Match any residual externally imposed voltage waveform. Include within-fiber conditioning as a positive control and counterbalance blocks with full recovery. Fewer afterdischarges at preserved initial spike conduction, specifically when donor spikes reach the adjacent region, support an activity-dependent effect between fibers. A null bounds transfer over the tested distances and times. Motion suppression restricts that bound to mechanisms that operate without contraction. A positive result does not identify a specific ion or transmitter.",
+      "significance": "A spatially shared component would change which fibers are expected to have less myotonia after a movement. Strictly local warm-up would instead require each affected fiber to be recruited itself over the tested conditions.",
+      "nearest_prior": "Novak and colleagues measured intrinsic changes after firing in the recorded fiber. Lipicky and colleagues characterized human myotonic intercostal muscle, and Hoppe and colleagues studied excised human myotonic muscle. The distinguishing endpoint is the first response of a monitored, previously silent neighboring fiber.",
+      "recommended_solving_method": "Use paired electrophysiological measurements in viable human muscle with remote activation and controls for direct electrical spread.",
+      "depth": {
+        "object_test": "The answer would be a fact about how activity in one diseased muscle fiber affects the excitability of an adjacent fiber.",
+        "deletion_test": "Muscle fibers generate discharges and recover from stiffness whether or not those events are recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/ana.24331",
+          "first_author": "Novak",
+          "year": 2015,
+          "title": "Sodium channel slow inactivation as a therapeutic target for myotonia congenita"
+        },
+        {
+          "id": "doi:10.1172/JCI106703",
+          "first_author": "Lipicky",
+          "year": 1971,
+          "title": "Cable parameters, sodium, potassium, chloride, and water content, and potassium efflux in isolated external intercostal muscle of normal volunteers and patients with myotonia congenita"
+        },
+        {
+          "id": "doi:10.1111/aas.12126",
+          "first_author": "HOPPE",
+          "year": 2013,
+          "title": "In vitro muscle contracture investigations on the malignant hyperthermia like episodes in myotonia congenita"
+        }
+      ]
+    },
+    "area": "Medicine - muscle excitability in myotonia congenita"
+  },
+  "distinct_from_units": [
+    "Q-GEN-17"
+  ],
+  "statement_sha256": "7b1bd7700c55221a01823ece8d5eca8b34c12695e7e686d88af8b1ab0bbcb556"
+}

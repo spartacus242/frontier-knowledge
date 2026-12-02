@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-17-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In human calcium oxalate stones still attached to Randall's plaque, can physiolo",
+  "statement": "In human calcium oxalate stones still attached to Randall's plaque, can physiologically attainable urine dissolve apatite in the load-bearing attachment enough to reduce release force while the exposed stone gains calcium oxalate?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - kidney stone attachment and release",
+      "headline": "Can the urine bathing a growing calcium oxalate stone weaken its attachment to the kidney?",
+      "question": "In human calcium oxalate stones still attached to Randall's plaque, can physiologically attainable urine dissolve apatite in the load-bearing attachment enough to reduce release force while the exposed stone gains calcium oxalate?",
+      "alternatives": [
+        "Can a calcium oxalate stone become easier to dislodge through mineral loss at its papillary anchor while its crown continues growing?",
+        "When a stone's crown gains calcium oxalate, does urine reaching the mature apatite attachment ever erode the attachment enough to change its mechanical strength?"
+      ],
+      "motivation": "A calcium oxalate stone can grow over a calcium phosphate plaque on the renal papilla. Measurements in stone formers show that urine favoring calcium oxalate deposition can simultaneously be undersaturated with respect to hydroxyapatite. The mechanical consequence depends on whether that fluid can reach a mature attachment and remove load-bearing mineral.",
+      "derivation": "Clinical urine measurements permit opposite chemical drives in the stone and its anchor. Following those opposite drives to a physical endpoint leads to a test of weakening before detachment.",
+      "presuppositions": [
+        "A stone and its underlying papillary tissue can be obtained intact and imaged without creating an artificial fluid path to the attachment. Access via the native urinary surface can be distinguished from fluid leaking through cut edges.",
+        "Fluid in a measured physiological range can support net calcium oxalate deposition and net loss of the relevant apatitic mineral over an accessible interval. Calculated saturation alone is insufficient because urinary inhibitors and mineral composition matter.",
+        "Specimens with comparable attachment geometry can be compared destructively for release force. Tissue deterioration, attachment size, hydration, viable exposure time and non-mineral planes of failure can be assessed."
+      ],
+      "answer_test": "Seal cut tissue surfaces and test entry of a small tracer from the natural urinary face toward the intact anchor. Compare matched exposures with comparable calcium oxalate supersaturation, pH and flow but different apatite saturation. Confirm the direction of mineral change with material controls and measure both new crown deposition and loss from the load-bearing region in serial mineral-resolved images. Compare terminal release force and the fracture plane with those in matched specimens, and assess softening in adjacent tissue. A lower release load accompanying verified local apatite loss and crown gain supports chemical undermining of an established attachment. Failure to reach the interface bounds applicability for that geometry. Ex vivo weakening alone cannot establish its frequency in patients.",
+      "significance": "This would connect urine chemistry to the release of a growing stone and distinguish weakening of its mineral attachment from avulsion of intact tissue.",
+      "nearest_prior": "Sethmann and colleagues characterized plaque-stone interfaces. Borofsky and colleagues documented papillary pits and anchors. Dong and colleagues discussed plaque dissolution during stone formation. The distinctive endpoint is loss of mechanical strength of an already established anchor, a different event from the location of a replacement stone after detachment in Q-GEN-13.",
+      "recommended_solving_method": "Combine urine chemistry, tracer access, repeated mineral-resolved imaging and a calibrated terminal force measurement on intact attachments.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether urine can undermine the connection between a growing human stone and its tissue of origin.",
+        "deletion_test": "Mineral can precipitate or dissolve and attachments can weaken or hold in a kidney independently of any record of the event.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.acra.2013.08.018",
+          "first_author": "Liu",
+          "year": 2013,
+          "title": "Differentiating Calcium Oxalate and Hydroxyapatite Stones In Vivo Using Dual-Energy CT and Urine Supersaturation and pH Values"
+        },
+        {
+          "id": "doi:10.1007/s00240-016-0925-2",
+          "first_author": "Sethmann",
+          "year": 2016,
+          "title": "Microstructures of Randall’s plaques and their interfaces with calcium oxalate monohydrate kidney stones reflect underlying mineral precipitation mechanisms"
+        },
+        {
+          "id": "doi:10.1089/end.2018.0589",
+          "first_author": "Borofsky",
+          "year": 2019,
+          "title": "Association Between Randall's Plaque Stone Anchors and Renal Papillary Pits"
+        },
+        {
+          "id": "doi:10.1111/jcmm.18235",
+          "first_author": "Dong",
+          "year": 2024,
+          "title": "Understanding formation processes of calcareous nephrolithiasis in renal interstitium and tubule lumen"
+        }
+      ]
+    },
+    "area": "Medicine - kidney stone attachment and release"
+  },
+  "distinct_from_units": [
+    "Q-GEN-17"
+  ],
+  "statement_sha256": "42817974f54ddad58ff08bbccd9eff885c5dedb19d449a2f148a5f6302c47af9"
+}
