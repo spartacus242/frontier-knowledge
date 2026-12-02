@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-27-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At matched initial leaflet state and matched subsequent main-lumen flow and pres",
+  "statement": "At matched initial leaflet state and matched subsequent main-lumen flow and pressure histories, does circulation left in a bicuspid leg-vein valve sinus by the preceding pulse shift the onset of leaflet closure?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - venous valve hemodynamics",
+      "headline": "Can a vein valve's closing time depend on the previous calf-pump pulse?",
+      "question": "At matched initial leaflet state and matched subsequent main-lumen flow and pressure histories, does circulation left in a bicuspid leg-vein valve sinus by the preceding pulse shift the onset of leaflet closure?",
+      "alternatives": [
+        "Can two calf-pump-like pulse histories give different valve closing times during the same subsequent deceleration because different flow persists behind the cusps?",
+        "Does the strength of rotation in the pocket behind a venous leaflet predict an advance or delay in its first inward motion once the main stream is matched?"
+      ],
+      "motivation": "Valve leaflets begin to move as forward flow slows. Fluid rotating in the pocket behind a cusp provides a possible route by which an earlier pulse could alter the forces during a later deceleration. Static pocket geometry and instantaneous main-stream slowing alone cannot distinguish that history effect.",
+      "presuppositions": [
+        "The pocket can support reproducibly different residual circulation fields at the same macroscopic valve geometry.",
+        "Starting wall motion, material preconditioning and the main-lumen velocity profile can be matched closely enough to bound their timing effects."
+      ],
+      "answer_test": "Use a compliant bicuspid replica validated against human venous flow and leaflet trajectories. Vary the preceding pulse to create different pocket circulations, quantified by time-resolved particle imaging. Select matched pairs with the same leaflet position and velocity, sinus dimensions, main-lumen velocity profile and transvalvular pressure at the start of the test. Impose the same subsequent bulk deceleration and pressure course while allowing local pressures near the cusps to differ. Measure time to the first sustained inward motion and, separately, coaptation. If residual circulation assists closure, a larger appropriately oriented vortex should advance the onset. Matched timings within a stated uncertainty would bound this contribution. Reproduce the contrast with a second preparation history and test wall and leaflet hysteresis separately. Unmatched prestrain or other differences in local flow prevent attributing a timing shift uniquely to circulation.",
+      "significance": "This would say whether the preceding calf-pump pulse is an independent determinant of closure timing in a valve of a given shape. Extrapolation to reflux in patients requires measurements in living veins.",
+      "nearest_prior": "Lurie and colleagues measured closure timing during physiologic flow and described recirculation in normal valve pockets. Tien and colleagues studied prosthetic valve geometry and sinus vortices. Here residual circulation varies between otherwise matched starts of closure in the same geometry.",
+      "derivation": "Presupposition inversion. Reproduce the bulk deceleration after unequal pocket-flow histories. Flow measurements and compliant-valve mechanics can identify when a local circulation contrast is separable from wall memory.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether fluid remaining in a venous sinus carries mechanical history across calf-pump pulses.",
+        "deletion_test": "A valve experiences local pressure and shear and its cusps start moving at some time during deceleration whether or not they are imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1067/mva.2002.121123",
+          "title": "The mechanism of venous valve closure in normal physiologic conditions",
+          "first_author": "Lurie",
+          "year": 2002
+        },
+        {
+          "id": "doi:10.1016/S0741-5214(03)00711-0",
+          "title": "Mechanism of venous valve closure and role of the valve in circulation: a new concept",
+          "first_author": "Lurie",
+          "year": 2003
+        },
+        {
+          "id": "doi:10.1016/j.ejvs.2014.03.041",
+          "title": "Role of Sinus in Prosthetic Venous Valve",
+          "first_author": "Tien",
+          "year": 2014
+        }
+      ]
+    },
+    "area": "Medicine - venous valve hemodynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-27"
+  ],
+  "statement_sha256": "5516b5897af14d2777e01b50c5f93d8733c2c8e5d190a4ef7190fb3d7b032f92"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-27-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At the same resting glottal gap and surface-fluid load, does a mucus bridge span",
+  "statement": "At the same resting glottal gap and surface-fluid load, does a mucus bridge spanning the vocal folds after a pause raise the pressure for sustained phonation, or only the brief pressure required to first separate the folds?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - laryngeal physiology",
+      "headline": "Does a mucus bridge change the pressure needed to start a voice after a pause?",
+      "question": "At the same resting glottal gap and surface-fluid load, does a mucus bridge spanning the vocal folds after a pause raise the pressure for sustained phonation, or only the brief pressure required to first separate the folds?",
+      "alternatives": [
+        "Does the physical connection of two mucus films affect the onset of self-sustained vocal-fold oscillation once the bridge has ruptured?",
+        "When matched fluid deposits are joined across the glottis before a pressure ramp, do bridge rupture and onset of regular vibration occur at distinct pressures?"
+      ],
+      "motivation": "Starting a voice can require a higher pressure than sustaining it. A fluid bridge could briefly resist opening, while the fluid left on each fold could alter damping during subsequent cycles. The two processes need not alter the same threshold.",
+      "presuppositions": [
+        "Bridged and separated deposits can both be prepared at comparable glottal gaps with matched total mass, composition and bilateral coverage.",
+        "A stable run of oscillations can be defined independently of the first opening or the first acoustic transient."
+      ],
+      "answer_test": "Randomize paired trials in an excised larynx preparation with the same posture, tissue hydration, pause length, gap, fluid composition and pressure ramp. Image the distribution of fluid on both folds and compare a single visible bridge with separated deposits of matched mass and near-matched coverage, including a sham manipulation. Record subglottal pressure and flow at first separation, bridge rupture, and the onset of a prespecified run of sustained vibration, plus offset pressure on a downward ramp. If only opening pressure rises, the bridge acts as a transient barrier. A reproducible rise in sustained-onset pressure at matched post-rupture fluid distribution would support a longer effect. Redistribution, differing tissue preload, or bridge reformation would complicate attribution and should be tracked explicitly.",
+      "significance": "The comparison would separate an adhesive opening cost from the pressure needed to maintain vibration and clarify how surface secretions affect voice onset.",
+      "nearest_prior": "Mau and colleagues measured onset and offset thresholds in human donor larynges. Murugappan and colleagues tested liquid loading during phonation. Heinrich and colleagues simulated breakup of a mucus bridge under imposed glottal motion. The question allows fold motion to emerge and measures two distinct pressures at matched fluid load.",
+      "derivation": "Separate two events normally grouped together as onset. Synchronized high-speed images, airflow and pressure distinguish a transient bridge rupture from the onset of sustained phonation.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the connectivity of surface fluid affects opening and sustained oscillation of vocal folds.",
+        "deletion_test": "The mucus bridge ruptures and the folds either establish sustained vibration or remain still even without a microphone or pressure trace.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/lary.21880",
+          "title": "Phonation threshold pressure and flow in excised human larynges",
+          "first_author": "Mau",
+          "year": 2011
+        },
+        {
+          "id": "doi:10.1121/1.3308478",
+          "title": "Acoustic characteristics of phonation in “wet voice” conditions",
+          "first_author": "Murugappan",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1103/qq23-l918",
+          "title": "CFD analysis of mucus bridge instability and breakup in the vocal folds",
+          "first_author": "Heinrich",
+          "year": 2026
+        }
+      ]
+    },
+    "area": "Medicine - laryngeal physiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-27"
+  ],
+  "statement_sha256": "507aab1ad534f21ef691b8cc098b26b3724a245aa9b78a98adf0f7b5f1141ab9"
+}

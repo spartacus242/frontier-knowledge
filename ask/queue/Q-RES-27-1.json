@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-27-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After prey repeatedly appears a fixed angular offset from a vibratory cue, will ",
+  "statement": "After prey repeatedly appears a fixed angular offset from a vibratory cue, will a hub-resting orb-weaving spider turn by the learned offset on its first response to a cue at an untrained angle with the leg-level vibration pattern held fixed across training groups?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - spatial learning and vibration sensing",
+      "headline": "Can an orb-weaving spider learn an angular correction and use it on an unfamiliar part of its web?",
+      "question": "After prey repeatedly appears a fixed angular offset from a vibratory cue, will a hub-resting orb-weaving spider turn by the learned offset on its first response to a cue at an untrained angle with the leg-level vibration pattern held fixed across training groups?",
+      "alternatives": [
+        "Does a spider apply a learned clockwise or anticlockwise offset to a vibration on a radius that has never served as a training cue?",
+        "Can first turns on new radii follow a learned relation between two directions when neither a preferred web sector nor a change in transmission predicts the turn?"
+      ],
+      "motivation": "Orb weavers can change tension in threads serving profitable sectors. They also use vibration on radial threads when orienting. A spider could learn where prey usually lie, modify its measuring apparatus, or learn how to transform a cue direction into a pursuit direction. These mechanisms make different predictions on a new radius.",
+      "presuppositions": [
+        "The test species first shows a reliable orienting response to a controlled web pulse and can learn the spatially offset association.",
+        "Training and probe radii can be chosen so absolute reward location, body posture, leg contact and stimulus direction can be balanced."
+      ],
+      "answer_test": "Assign spiders to equal clockwise and anticlockwise offsets between a prey-like pulse and a subsequent food location. Train on several cue radii, distribute rewards around the web, and reserve probe cues and neighboring potential turn destinations from training. Rotate layouts between animals and include a group given the same marginal locations and rewards in shuffled pairings. On unrewarded probes measure the signed first-turn angle before any food appears. Record waveforms on threads near the feet, foot positions, posture and pre-turn tension, then compare groups over matched inputs. Opposite offsets on held-out radii would support transfer. Turns explained by changed input waveforms or a fixed trained sector would support mechanical tuning or place learning. Failure to acquire the association on trained radii leaves transfer undecided.",
+      "significance": "This would distinguish learning a general directional relation from improving sensitivity in particular parts of an external sensory structure.",
+      "nearest_prior": "Hung and colleagues linked first-turn direction to radial-thread vibration in Uloborus. Nakata found that trained Cyclosa adjusted tension in rewarded web sectors. Q-GEN-13 asked whether a newly built web mechanically preserves an axis of prior capture. The present question concerns the animal's first turn on a new cue angle with the input to its legs matched.",
+      "derivation": "Presupposition inversion. Transfer to new radii tests whether learning needs a previously rewarded location. Synchronized vibration and motion records can separate altered sensory input from altered turning.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial rule an orb weaver can learn and apply to vibrations on its web.",
+        "deletion_test": "A spider turns in a definite direction relative to the disturbance and its reward history even without a description of the web.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1371/journal.pcbi.1014802",
+          "title": "Dynamic vibration-driven feedback shapes predator–prey interactions in an orb-weaving spider",
+          "first_author": "Hung",
+          "year": 2026
+        },
+        {
+          "id": "doi:10.1098/rsbl.2013.0052",
+          "title": "Spatial learning affects thread tension control in orb-web spiders",
+          "first_author": "Nakata",
+          "year": 2013
+        }
+      ]
+    },
+    "area": "Biology - spatial learning and vibration sensing"
+  },
+  "distinct_from_units": [
+    "Q-GEN-27"
+  ],
+  "statement_sha256": "e99b02f69e2477b80a51fecfb8d1c2cbd8eab2c95ff5322c020afea35ab1c598"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-27-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can gentle lateral contacts at intervals near a rice root's natural circumnutati",
+  "statement": "Can gentle lateral contacts at intervals near a rice root's natural circumnutation period lock the phase of its rotating pattern of elongation and leave a phase shift after contacts cease?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant growth and touch responses",
+      "headline": "Can intermittent contact set the rhythm of circling growth in a rice root?",
+      "question": "Can gentle lateral contacts at intervals near a rice root's natural circumnutation period lock the phase of its rotating pattern of elongation and leave a phase shift after contacts cease?",
+      "alternatives": [
+        "When an expected contact is omitted, does the fastest-growing flank of the root keep the timing acquired during a regular series of taps?",
+        "Can tap trains just above and below the natural frequency cause different stable phase relationships in local root growth that survive release from contact?"
+      ],
+      "motivation": "A circling root can slide past obstacles by mechanical deflection. If touch also changes the timing of the physiological growth cycle, the effect should remain in the pattern of elongation after the obstacle is gone.",
+      "presuppositions": [
+        "Individual roots show measurable baseline cycles in the preparation and continue elongating without visible injury.",
+        "Differential longitudinal growth can be distinguished from elastic displacement and rotation of the entire organ."
+      ],
+      "answer_test": "Track tip motion and the elongation of material marks on several flanks in three dimensions. Estimate each unmodified seedling's free-running period. Compare periodic lateral taps at a few detunings around that period, irregular taps matched for force, count and duration, and a single final tap with the same timing as the last tap in a train. Start trains at varied growth phases. Include a near-miss and a matched transient-tilt control for fluid disturbance and gravity. Look for convergence to a reproducible phase relative to the train over successive cycles, a change of phase lag with detuning, and return to the natural rate from the acquired phase over undisturbed cycles following omission. Compare to predictions from the single-tap response and cumulative growth inhibition. An immediate tip kink alone does not establish entrainment.",
+      "significance": "A positive result would show that an environmental obstacle can set the timing of a growth process and shape the subsequent search path in free space.",
+      "nearest_prior": "Taylor and colleagues studied how rice root circumnutation contributes to exploration. Yoshihara and Iino reported re-initiation of rice coleoptile circumnutation at a definable phase after gravitropic curvature. The proposed experiment concerns intermittent touch in a root and the phase of local elongation after the train stops. Okada and Shimura described periodic reversals of root tip rotation in Arabidopsis on an inclined agar surface. The externally imposed tap frequencies and post-contact flank growth distinguish entrainment from this obstacle-associated reversal.",
+      "derivation": "Cross-organ comparison. Phase resetting in a rice shoot suggests a timing question for touch in the root. Trajectory analysis and direct measurement of flank elongation can distinguish a changed growth phase from passive bending.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether mechanical contact entrains endogenous differential growth in roots.",
+        "deletion_test": "Each side of a root lengthens at a physical rate and can retain a phase shift after an obstacle disappears regardless of how a growth trajectory is recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2018940118",
+          "title": "Mechanism and function of root circumnutation",
+          "first_author": "Taylor",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1111/j.1365-3040.2005.01444.x",
+          "title": "Circumnutation of rice coleoptiles: its relationships with gravitropism and absence in lazy mutants",
+          "first_author": "YOSHIHARA",
+          "year": 2006
+        },
+        {
+          "id": "doi:10.1126/science.250.4978.274",
+          "title": "Reversible Root Tip Rotation in Arabidopsis Seedlings Induced by Obstacle-Touching Stimulus",
+          "first_author": "Okada",
+          "year": 1990
+        }
+      ]
+    },
+    "area": "Biology - plant growth and touch responses"
+  },
+  "distinct_from_units": [
+    "Q-GEN-27"
+  ],
+  "statement_sha256": "360ec6993883a0a94ff705527d2b8da0957938f08efb2ea84119e8654104839f"
+}

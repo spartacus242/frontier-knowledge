@@ -125,6 +125,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | At a previously stable patch of human corneal epithelium, does focal drying through a single tear-film breakup shorten the time to local breakup in the next freshly applied film after thickness, temperature and lipid co… | Medicine - ocular surface physiology | waiting for research |  | 0/0 |  |
 | After opposing cartilage rests under load over a focal articular defect, does a longer pause increase new collagen damage specifically at the rim toward which the protruding cartilage is first driven when sliding resume… | Medicine - cartilage mechanics and focal joint injury | waiting for research |  | 0/0 |  |
 | In a stationary circular well on a vertically vibrated bath, does the circulation direction of a removed walking droplet bias the first settled orbit of a different drop launched with zero tangential velocity at a unifo… | Physics - experimental hydrodynamic pilot waves | waiting for research |  | 0/0 |  |
+| After prey repeatedly appears a fixed angular offset from a vibratory cue, will a hub-resting orb-weaving spider turn by the learned offset on its first response to a cue at an untrained angle with the leg-level vibrati… | Biology - spatial learning and vibration sensing | waiting for research |  | 0/0 |  |
+| Can gentle lateral contacts at intervals near a rice root's natural circumnutation period lock the phase of its rotating pattern of elongation and leave a phase shift after contacts cease? | Biology - plant growth and touch responses | waiting for research |  | 0/0 |  |
+| At matched initial leaflet state and matched subsequent main-lumen flow and pressure histories, does circulation left in a bicuspid leg-vein valve sinus by the preceding pulse shift the onset of leaflet closure? | Medicine - venous valve hemodynamics | waiting for research |  | 0/0 |  |
+| At the same resting glottal gap and surface-fluid load, does a mucus bridge spanning the vocal folds after a pause raise the pressure for sustained phonation, or only the brief pressure required to first separate the fo… | Medicine - laryngeal physiology | waiting for research |  | 0/0 |  |
+| After a two-stage drive makes a colloidal bead recoil first toward one side and later past its release point toward the other, can increasing the distance to two symmetric targets reverse which target is more likely to … | Physics - experimental nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
 | For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled positi… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge j… | Mathematics - probabilistic coding theory | waiting for research |  | 0/0 |  |
 | In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
@@ -238,7 +243,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (212 open)
+**Ask** (218 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -250,7 +255,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 204 more | |
+| | | and 210 more | |
 
 **Answer** (36 open)
 
@@ -310,16 +315,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 49 | 34 | 34 |
-| ask-legibility | 23 | 0 | 0 |
-| ask-research | 170 | 0 | 0 |
+| ask-generate | 50 | 35 | 35 |
+| ask-legibility | 24 | 0 | 0 |
+| ask-research | 175 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 53 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 54 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -328,7 +333,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 26 | 15 | 1 |
+| gpt-6.2-astra | 27 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

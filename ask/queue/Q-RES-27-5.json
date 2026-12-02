@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-27-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a two-stage drive makes a colloidal bead recoil first toward one side and ",
+  "statement": "After a two-stage drive makes a colloidal bead recoil first toward one side and later past its release point toward the other, can increasing the distance to two symmetric targets reverse which target is more likely to be reached first?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental nonequilibrium statistical mechanics",
+      "headline": "Can the same recoiling bead favor opposite directions at near and far targets?",
+      "question": "After a two-stage drive makes a colloidal bead recoil first toward one side and later past its release point toward the other, can increasing the distance to two symmetric targets reverse which target is more likely to be reached first?",
+      "alternatives": [
+        "Can the probability of reaching the right target before the left cross one half as their common distance from the bead's release point increases under a fixed recoil preparation?",
+        "Can opposite fast and slow relaxations in a viscoelastic liquid produce a reversal with distance in the sign of a two-target first-passage bias?"
+      ],
+      "motivation": "A bead's mean displacement can reverse during recovery of a viscoelastic liquid with more than one relaxation time. A first hit depends on the full noisy path up to the encounter. In particular, paths already reaching one target early keep that outcome even if they later pass the other one. A reversal of the mean position therefore need not produce a reversal of first-hit preference.",
+      "presuppositions": [
+        "The chosen preparation yields independently verified mean displacements on opposite sides of the release point at early and late times, with unbiased long-time diffusion.",
+        "There is a resolvable range of symmetric target distances for which first encounters span both relaxation times."
+      ],
+      "answer_test": "In a viscoelastic fluid use an optical trap to prepare repeated forward and reverse drive segments. In separate calibration data confirm a two-stage mean recoil that crosses the release point and characterize the displacement fluctuations. Define equal-distance virtual targets on either side of each release position and score which is hit first in independent trajectories. Use distances and predicted sign ranges chosen from calibration, resolve early crossings, and follow long paths or bound the effect of censoring. Account for dependence among distances scored on one path. Demonstrate a crossing of one half with uncertainty on both sides and reversal of the effects upon mirroring the drive. Include a rested viscoelastic bath and an otherwise matched Newtonian fluid as controls. If the mean crosses but first-hit probabilities stay on one side, the preparation did not reverse the preferred destination at the measured scales.",
+      "significance": "This would show when the competing relaxation modes of a medium can select the direction of a first encounter according to travel distance. A change in the endpoint of a mean trajectory would not suffice.",
+      "nearest_prior": "Vaidya and colleagues demonstrated controlled nonmonotonic recoil and mode suppression. Dolgushev and colleagues measured competitive first passage and memory effects for tracers in polymer solutions. The proposed observable is a sign change with distance between equally spaced targets after a specified nonequilibrium preparation.",
+      "derivation": "Connect the observed two-mode recoil with competitive first passage. A calibrated stochastic model can predict where to seek the crossing before symmetric targets are scored in independent trajectory data.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the history of a viscoelastic medium reverses the direction favored at a first encounter as a function of distance.",
+        "deletion_test": "Trajectories cross specified positions in a definite order even if no absorbing object or detector is placed there.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/74nx-3t1h",
+          "title": "Observation and control of nonmonotonic recoils in a viscoelastic fluid",
+          "first_author": "Vaidya",
+          "year": 2025
+        },
+        {
+          "id": "doi:10.1126/sciadv.adp2386",
+          "title": "Evidence and quantification of memory effects in competitive first-passage events",
+          "first_author": "Dolgushev",
+          "year": 2025
+        }
+      ]
+    },
+    "area": "Physics - experimental nonequilibrium statistical mechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-27"
+  ],
+  "statement_sha256": "90d201aead8dd8e0332537ee3f1d79eedc88394966cb58fe859609d4b8296bba"
+}
