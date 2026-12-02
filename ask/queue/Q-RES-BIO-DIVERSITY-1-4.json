@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-BIO-DIVERSITY-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a brief first inundation that ends after fairy shrimp hatch but before they ",
+  "statement": "Can a brief first inundation that ends after fairy shrimp hatch but before they reproduce increase the number of other crustacean species producing offspring during the next sustained inundation by reducing fairy shrimp density?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - temporary pond communities",
+      "headline": "Can a pond that dries too soon leave room for more species in the next flood?",
+      "question": "Can a brief first inundation that ends after fairy shrimp hatch but before they reproduce increase the number of other crustacean species producing offspring during the next sustained inundation by reducing fairy shrimp density?",
+      "alternatives": [
+        "Does the loss of an early fairy shrimp cohort release enough later-hatching crustaceans from suppression to increase reproductive richness at the next filling?",
+        "If fairy shrimp return at their original density after a failed early flood, does a gain in the number of other reproducing species disappear?"
+      ],
+      "motivation": "Fairy shrimp can emerge early and suppress later crustaceans. An abortive filling might deplete early hatchers, but refilling can also trigger another shrimp cohort, and other taxa can spend their own dormant eggs during the first pulse. These possibilities give opposite predictions for the same later flood.",
+      "presuppositions": [
+        "The local pool includes fairy shrimp and several other crustacean species with different hatch and maturation schedules.",
+        "An early, ecologically plausible wet pulse can be verified to end before the fairy shrimp reproduce. Viable egg supply and hatching must be measured."
+      ],
+      "answer_test": "Split sediment from multiple donor ponds among replicated mesocosms and randomize to a brief wet-dry pulse or continuous dry storage before a common sustained fill. Count first-pulse hatchlings and verify absence of reproduction. Follow age-specific shrimp densities after refilling. If the pulse lowers shrimp density, restore it in a subset and thin shrimp in dry controls to match the lower density, with sham transfers. Monitor resources and water chemistry. Compare the number and identity of other species producing offspring in a fixed later interval. A gain reversed by restoration and reproduced by thinning supports shrimp mediation. Count shrimp in a separate total-richness endpoint. If a second shrimp cohort removes the density deficit, that failure of the mechanism is informative.",
+      "significance": "The answer would identify when a failed wet season can increase later local reproductive diversity by changing which consumers emerge together.",
+      "nearest_prior": "Jocque and colleagues tested suppression of cladocerans by early fairy shrimp. Waterkeyn and colleagues studied effects of disturbance regimes on active and dormant communities. Kneitel and colleagues studied hydroperiod stability and large branchiopod emergence. The question isolates a path from a pre-reproductive hatch to subsequent reproductive richness by independently restoring or lowering the putative suppressor.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a failed first inundation changes the number of crustacean species that reproduce locally during a subsequent flood.",
+        "deletion_test": "Hatching uses dormant eggs and alters interactions among living animals regardless of whether the cohorts are sampled or named.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1127/1863-9135/2010/0176-0127",
+          "first_author": "Jocque",
+          "year": 2010,
+          "title": "Anostracan monopolisation of early successional phases in temporary waters?"
+        },
+        {
+          "id": "doi:10.4319/lo.2011.56.3.1008",
+          "first_author": "Waterkeyn",
+          "year": 2011,
+          "title": "Long‐term effects of salinity and disturbance regime on active and dormant crustacean communities"
+        },
+        {
+          "id": "doi:10.1007/s10750-017-3174-7",
+          "first_author": "Kneitel",
+          "year": 2017,
+          "title": "California vernal pool endemic responses to hydroperiod, plant thatch, and nutrients"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "If early hatching and subsequent suppression account for a richness change, the history of previous floods helps determine how many pond species reproduce under the same present water conditions."
+        }
+      ]
+    },
+    "area": "Biology - temporary pond communities"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-DIVERSITY-1"
+  ],
+  "statement_sha256": "e5519e05ba75c2905325af5658b54cdd524711cfe8e468fd3599b7f9d1f1bec5"
+}

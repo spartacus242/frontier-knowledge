@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-BIO-DIVERSITY-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an assemblage of outcrossing annual wildflowers, over what interval between b",
+  "statement": "In an assemblage of outcrossing annual wildflowers, over what interval between blooms, if any, can bees returning to the former patch of a common species raise a later rare species above local seed replacement?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant population ecology",
+      "headline": "Can returning bees rescue a rare wildflower after its neighbor stops blooming?",
+      "question": "In an assemblage of outcrossing annual wildflowers, over what interval between blooms, if any, can bees returning to the former patch of a common species raise a later rare species above local seed replacement?",
+      "alternatives": [
+        "Can the flowering history of a patch change the sign of a rare annual's population growth when its current neighbors and floral display are the same?",
+        "How long after an earlier bloom can pollinator fidelity to its location turn a declining local seed population into a growing one?"
+      ],
+      "motivation": "A bee that expects a reward at a familiar patch can transfer its visits to the next species in bloom. Enough extra compatible pollen could allow a rare annual to replace the viable seeds it loses each year. Extra visits might also carry little compatible pollen or yield offspring that fail to establish.",
+      "presuppositions": [
+        "The two species share pollinators, and the rare species has compatible potential mates at the densities tested.",
+        "Local seed inputs, viable carryover and the fates of subsequent recruits can be estimated independently of seed immigration."
+      ],
+      "answer_test": "In replicated resident patches offer an earlier display locally, at a matched neighboring site, or nowhere, over several gaps before a fixed focal bloom. Isolate donor roots and equalize current floral rewards and focal density. Mark visitors to the earlier display and track their returns, pollen delivery, surviving dormant seeds and viable descendants over annual transitions. Compare open flowers with flowers given compatible pollen by hand. Estimate low-density log growth in each treatment and its uncertainty across years. A sign reversal at the same density that disappears with pollen supplementation and coincides with return of marked bees supports demographic rescue. Test a range of rare densities for mate limitation. Reciprocal tests of resident persistence are needed to infer a gain in coexisting species.",
+      "significance": "This would establish whether visitation left over from a vanished bloom can sustain local membership through a temporal gap in floral resources.",
+      "nearest_prior": "Ogilvie and Thomson manipulated flowering history and tracked pollinator fidelity. Johnson and colleagues linked pollinator competition to predicted plant coexistence. The threshold here is the bloom gap at which the same rare population crosses seed replacement in a resident community.",
+      "depth": {
+        "object_test": "The answer would be a fact about plant replacement through pollination by bees returning to a previously rewarding place.",
+        "deletion_test": "Bees return to patches, pollen is transferred and annual seeds survive or reproduce irrespective of how flowering histories are recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1890/15-0903.1",
+          "first_author": "Ogilvie",
+          "year": 2016,
+          "title": "Site fidelity by bees drives pollination facilitation in sequentially blooming plant species"
+        },
+        {
+          "id": "doi:10.1038/s41586-022-04973-x",
+          "first_author": "Johnson",
+          "year": 2022,
+          "title": "Competition for pollinators destabilizes plant coexistence"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "If a bloom gap changes whether a rare annual replaces itself, the flowering schedule of its neighbors can help explain membership in local plant communities with overlapping pollinator use."
+        }
+      ]
+    },
+    "area": "Biology - plant population ecology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-DIVERSITY-1"
+  ],
+  "statement_sha256": "3e0528da03f990bfda2fd5152f1f80ebda45d69a03574fdbd4105fecfa6bbd15"
+}

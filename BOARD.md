@@ -155,6 +155,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | For n symbols with iid exponential weights, does the fraction of sibling leaf pairs in a Huffman tree that remain siblings after one weight is redrawn converge to one in probability? | Computer science - prefix coding | waiting for research |  | 0/0 |  |
 | In the minimum-total-length bipartite matching of two independent samples of n uniform points in the unit square, what is the asymptotic order of the expected number of matched segments crossing the vertical midline? | Mathematics - Euclidean optimization | waiting for research |  | 0/0 |  |
 | For n iid uniform points in the unit cube, does the largest number of previously dominated points exposed by deleting a single maximal point, divided by log log n, converge in probability to a positive finite constant? | Mathematics - random partial orders | waiting for research |  | 0/0 |  |
+| In an assemblage of outcrossing annual wildflowers, over what interval between blooms, if any, can bees returning to the former patch of a common species raise a later rare species above local seed replacement? | Biology - plant population ecology | waiting for research |  | 0/0 |  |
+| In Sonoran winter annual communities, can independently measured germination responses to the first wet spell predict which species lose positive low-density growth when that spell stops forecasting the rest of the grow… | Biology - desert annual communities | waiting for research |  | 0/0 |  |
+| During successive hot low tides, do equal areas of thermal refuge retain more resident gastropod species on a rocky-shore plot if the same crevices stay cool each tide than if the cool locations change? | Biology - rocky intertidal ecology | waiting for research |  | 0/0 |  |
+| Can a brief first inundation that ends after fairy shrimp hatch but before they reproduce increase the number of other crustacean species producing offspring during the next sustained inundation by reducing fairy shrimp… | Biology - temporary pond communities | waiting for research |  | 0/0 |  |
+| In cavity-limited woodland, does reassigning narrow and wide entrances among small and large nest chambers change the number of secondary cavity-nesting bird species that fledge young locally when the supply of each ent… | Biology - forest bird community ecology | waiting for research |  | 0/0 |  |
 | For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows o… | Computer science - exact counting and sparse sketches | waiting for research |  | 0/0 |  |
 | For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂\|C_Q{0,1}^(4^Q/2)\| divided by rank over ℚ of C_Q, with exceptional weights \|j−Q/4\|>√(Q ln Q)? | Computer science - exact counting and Boolean Fourier analysis | waiting for research |  | 0/0 |  |
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
@@ -223,7 +228,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (194 open)
+**Ask** (200 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -235,7 +240,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 186 more | |
+| | | and 192 more | |
 
 **Answer** (36 open)
 
@@ -268,7 +273,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **Graph isomorphism in polynomial time** (`OP-CS-GI`): Can it be decided in polynomial time whether two finite graphs are isomorphic? | Computer science | Babai 2015, arxiv:1512.03547 | 0 | 0 | `Q-GEN-CS-GI-1` |
 | **The origin of life** (`OP-BIO-ORIGIN`): How and where did life on Earth arise? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-ORIGIN-1` |
 | **Organ regeneration** (`OP-BIO-REGEN`): What controls organ regeneration, and why can some animals regrow organs that others cannot? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-REGEN-1` |
-| **Species diversity** (`OP-BIO-DIVERSITY`): What determines how many species live in a place? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-DIVERSITY-1` |
+| **Species diversity** (`OP-BIO-DIVERSITY`): What determines how many species live in a place? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-DIVERSITY-2` |
 | **Peto's paradox** (`OP-MED-PETO`): Why does cancer risk not rise across species with body size and lifespan, although larger and longer-lived animals have more cell divisions in which to acquire… | Medicine | Caulin 2011, doi:10.1016/j.tree.2011.01.002 | 0 | 0 | `Q-GEN-MED-PETO-1` |
 | **An effective HIV vaccine** (`OP-MED-HIV-VACCINE`): Is a vaccine that reliably prevents HIV infection feasible? | Medicine | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-MED-HIV-VACCINE-1` |
 | Does the palindromic gap pdg(2;3,t) = w(2;3,t) − q(t) attain 0 infinitely often? Computable part: extend pdw(2;3,t) (OEIS A198685) past t = 20 and compare with w(2;3,t). (`OP-UQ-20261015-02`) | Combinatorics (van der Waerden numbers) | Ahmed, Kullmann & Snevily, arXiv:1102.5433 §5.4 open problem 2 | 0 | 0 | `A-OPEN-UQ-20261015-02` |
@@ -295,16 +300,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 46 | 31 | 31 |
-| ask-legibility | 20 | 0 | 0 |
-| ask-research | 155 | 0 | 0 |
+| ask-generate | 47 | 32 | 32 |
+| ask-legibility | 21 | 0 | 0 |
+| ask-research | 160 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 50 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 51 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -313,7 +318,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 23 | 15 | 1 |
+| gpt-6.2-astra | 24 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

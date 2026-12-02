@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-BIO-DIVERSITY-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Sonoran winter annual communities, can independently measured germination res",
+  "statement": "In Sonoran winter annual communities, can independently measured germination responses to the first wet spell predict which species lose positive low-density growth when that spell stops forecasting the rest of the growing season?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - desert annual communities",
+      "headline": "Which desert annuals lose ground when the first rain becomes a poor forecast?",
+      "question": "In Sonoran winter annual communities, can independently measured germination responses to the first wet spell predict which species lose positive low-density growth when that spell stops forecasting the rest of the growing season?",
+      "alternatives": [
+        "Which annual plants fail to replace their seed bank when the association between early rain and later moisture weakens at unchanged frequencies of each?",
+        "Can species differences in the decision to germinate identify the local losers when formerly informative early wet spells come before poor growing seasons as often as before good ones?"
+      ],
+      "motivation": "Rain can release dormant seeds before the conditions that determine the seed harvest are known. Species may differ in how much of their seed bank they commit to that signal. The same rainfall frequencies can therefore yield different community members if the early cue's meaning changes.",
+      "presuppositions": [
+        "Early wet spells and subsequent growing conditions each admit ecologically realistic contrasts and can vary partly independently.",
+        "The candidates can be grown rare among established residents, and viable dormant seed carryover can be measured."
+      ],
+      "answer_test": "Independently estimate species-specific germination responses, dormant survival and established-plant fecundity across realistic early and late moisture treatments. Make a prospective species-level prediction of crossings of zero low-density log growth. In independent experimental plots or seasons change the within-season pairing of short versus long first spells with poor versus good later moisture, keeping both marginal frequencies and between-year autocorrelation comparable. Count viable seed-bank transitions in replicated rare introductions against resident assemblages allowed to respond to the same regime. Neighbor-free plots and a demographic projection holding germination fixed help distinguish cue-triggered depletion from direct effects of rain on competitors. Evaluate prediction and uncertainty in held-out sequences. A species surviving through dormancy or immigration alone for a few years is insufficient evidence of positive growth.",
+      "significance": "A successful forecast would connect an independently measured seed decision to losses of local plant populations even where frequencies of favorable years are unchanged.",
+      "nearest_prior": "Gremer and colleagues studied predictive germination in desert annuals. Snyder and Adler modeled germination-fecundity correlations and coexistence. Hallett and colleagues tested rainfall variability and coexistence. The target here is a prospective prediction of individual species crossing zero after changing within-season cue reliability. Q-GEN-7 instead varied persistence between years at fixed germination rates in a two-species model.",
+      "depth": {
+        "object_test": "The answer would be a fact about which annual plant populations can recover from rarity when an early environmental cue changes its reliability.",
+        "deletion_test": "Dormant seeds still emerge in response to water and leave different numbers of descendants depending on subsequent conditions.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/ele.12655",
+          "first_author": "Gremer",
+          "year": 2016,
+          "title": "Within‐and among‐year germination in Sonoran Desert winter annuals: bet hedging and predictive germination in a variable environment"
+        },
+        {
+          "id": "doi:10.1086/661905",
+          "first_author": "Snyder",
+          "year": 2011,
+          "title": "Coexistence and Coevolution in Fluctuating Environments: Can the Storage Effect Evolve?"
+        },
+        {
+          "id": "doi:10.1111/ele.13341",
+          "first_author": "Hallett",
+          "year": 2019,
+          "title": "Rainfall variability maintains grass‐forb species coexistence"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "Predicting which members lose positive growth identifies species at risk of local exclusion through mistimed germination, one contribution to the persistent richness of desert annual communities."
+        }
+      ]
+    },
+    "area": "Biology - desert annual communities"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-DIVERSITY-1"
+  ],
+  "statement_sha256": "42efdcb618ed40563c088d830924564214a013312b20ec7dae865ebce1e07138"
+}

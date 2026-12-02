@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-BIO-DIVERSITY-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In cavity-limited woodland, does reassigning narrow and wide entrances among sma",
+  "statement": "In cavity-limited woodland, does reassigning narrow and wide entrances among small and large nest chambers change the number of secondary cavity-nesting bird species that fledge young locally when the supply of each entrance size and chamber size stays fixed?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - forest bird community ecology",
+      "headline": "Does it matter which nest entrances lead to roomy chambers?",
+      "question": "In cavity-limited woodland, does reassigning narrow and wide entrances among small and large nest chambers change the number of secondary cavity-nesting bird species that fledge young locally when the supply of each entrance size and chamber size stays fixed?",
+      "alternatives": [
+        "Can woodland patches with equal numbers of cavities and the same separate distributions of opening width and floor area support different numbers of successfully breeding bird species because the features occur in different combinations?",
+        "When more of the roomy chambers have narrow entrances, do gains among smaller cavity nesters outweigh losses among larger birds that need a roomy chamber and a wide entrance?"
+      ],
+      "motivation": "A narrow opening can shelter a small breeder from a larger competitor or predator. A roomy interior may also matter for its brood. Pairing those features creates one type of nesting opportunity while taking a roomy, accessible cavity away from larger birds. Stand-level counts of entrances and of roomy chambers miss that trade.",
+      "presuppositions": [
+        "The local bird pool contains secondary cavity nesters that use the available cavity types, and each experimental size combination falls within a locally plausible range.",
+        "Breeding attempts and fates in natural holes as well as experimental cavities can be estimated over a common patch area."
+      ],
+      "answer_test": "Assign matched woodland patches to positive, independent or negative pairing of entrance width and floor area using empty modular cavities of the same depth, distribution, material and insulation. Fix numbers of narrow and wide entrances and small and roomy floors in each patch. Randomize locations within blocks, measure background natural cavities, temperature, visitors, takeovers and predation, and replicate across seasons. Independently predict which bird species can breed in each combination from natural-cavity records. Compare the number of species fledging young in all cavities per patch, and track species identities and nearby nesting to detect mere relocation. Gains that equal losses show turnover at constant richness. Pairing effects alone do not identify competitor exclusion, and repeated breeding does not establish lifetime replacement.",
+      "significance": "The answer would distinguish the supply of individual nesting resources from the supply of combinations that different species can actually use.",
+      "nearest_prior": "Martin and colleagues related cavity characteristics to niche partitioning among nesters. Ke and colleagues compared box designs in which large entrances came with large chambers. Trzcinski and colleagues linked cavity supply to secondary cavity-nester richness. The proposed comparison redistributes widths among chambers while keeping each distribution fixed and counts successful breeders across a whole patch.",
+      "depth": {
+        "object_test": "The answer would be a fact about how joint variation in entrance and chamber sizes affects membership of a local breeding bird community.",
+        "deletion_test": "Birds have to fit through actual entrances and rear young inside actual spaces, and their competitors can reach only some of those spaces.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/condor/106.1.5",
+          "first_author": "Martin",
+          "year": 2004,
+          "title": "Nest Sites and Nest Webs for Cavity-Nesting Communities in Interior British Columbia, Canada: Nest Characteristics and Niche Partitioning"
+        },
+        {
+          "id": "doi:10.1111/btp.13252",
+          "first_author": "Ke",
+          "year": 2023,
+          "title": "Cavity‐nesting birds are limited by nesting habitat in Neotropical agricultural landscapes"
+        },
+        {
+          "id": "doi:10.1111/1365-2656.13626",
+          "first_author": "Trzcinski",
+          "year": 2021,
+          "title": "Woodpeckers and other excavators maintain the diversity of cavity‐nesting vertebrates"
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-DIVERSITY",
+          "relation": "evidence",
+          "how": "A pairing effect would show that how nest-site traits are combined, beyond their separate supply, helps determine the number of species reproducing in a cavity-limited patch."
+        }
+      ]
+    },
+    "area": "Biology - forest bird community ecology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-DIVERSITY-1"
+  ],
+  "statement_sha256": "65619ff534e54063305f051e87ab08310d3ce8b003cfd08658108fae8099169c"
+}
