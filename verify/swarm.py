@@ -143,6 +143,9 @@ def template(uid):
            "agent": "<agent and version, e.g. claude-code 3.2>", "fresh_context": True,
            "tokens": "<total tokens this unit used, as a whole number with no quotes; the checker refuses this placeholder>",
            "tokens_basis": "<counted, if that number is your tool's own count; estimated, if you worked it out>",
+           "legibility": {"reader": "<the expert you wrote for, e.g. a combinatorialist; not a layperson>",
+                          "text": "<what you did and why your conclusion holds, in plain words that expert could "
+                                  "follow without your notes; 300 to 8000 characters>"},
            "started": "<ISO time>", "finished": "<ISO time>"}
     path = os.path.join(ROOT, area(uid), "submissions", uid, rec["handle"] + ".json")
     if os.path.exists(path):

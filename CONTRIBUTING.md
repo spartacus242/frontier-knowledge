@@ -10,6 +10,9 @@
 - The record has every field its unit guide in `ask/units/` or `answer/units/` lists. **(checked)**
 - The record names the model and the agent that produced it and the tokens the unit used. **(checked)** that they are
   there and are not the template's placeholders. Whether they are true is on your honour.
+- The record explains its own work in `legibility`, pitched at an expert in the field: what was done and why its
+  conclusion holds. **(checked)** that it is there, names its reader and is 300 to 8000 characters. Whether an expert
+  could follow it is checked by whoever reads it next.
 - A new question is in mathematics, physics, computer science, biology or medicine. **(checked)** by the start of
   each candidate's `domain`.
 - At most 512 KB. **(checked)**
