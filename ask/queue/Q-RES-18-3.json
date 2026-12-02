@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-18-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adults with obstructive sleep apnea and lateral pharyngeal collapse, does the",
+  "statement": "In adults with obstructive sleep apnea and lateral pharyngeal collapse, does the previously dependent wall move farther inward on the first comparable flow-limited supine breaths after side-sleeping, with the asymmetry reversing after sleep on the opposite side?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - upper airway mechanics in obstructive sleep apnea",
+      "headline": "Can the side a person slept on determine which throat wall narrows after they turn onto their back?",
+      "question": "In adults with obstructive sleep apnea and lateral pharyngeal collapse, does the previously dependent wall move farther inward on the first comparable flow-limited supine breaths after side-sleeping, with the asymmetry reversing after sleep on the opposite side?",
+      "alternatives": [
+        "Can prior left- versus right-side sleep reverse the direction of lateral pharyngeal wall collapse at the same supine head position and inspiratory pressure?",
+        "After the body returns to its back, is the left-right difference in pharyngeal motion predicted by which side was down, and how quickly does that difference decay?"
+      ],
+      "motivation": "Posture can alter the structure that limits airflow during sleep, and moving fluid toward the head can increase upper airway mucosal water in people with obstructive sleep apnea. Returning left- and right-side sleepers to the same supine posture tests whether vulnerability follows the recent history of load on a wall.",
+      "derivation": "Studies of anatomical obstruction have compared different current positions. Reversing the previous side while matching present gravity makes any residual lateralized response observable.",
+      "presuppositions": [
+        "Both side-sleeping conditions and a return to a common supine position can be observed in the same individuals during comparable natural sleep. Arousal, delay to resumed sleep and duration of lateral exposure are observable.",
+        "Left and right anatomical landmarks can be registered across the turn despite endoscope rotation or tissue displacement. Wall movement can be evaluated at common inspiratory effort, jaw position and lung volume.",
+        "Head rotation, facial support, nasal obstruction and breathing route can affect sidedness. Bilateral narrowing and transitions without flow limitation can be retained in the accounting."
+      ],
+      "answer_test": "Use a randomized crossover of equal left- and right-side dwell times. On return to supine, track signed left-minus-right medial displacement relative to that breath's expiratory position on early and later breaths. Compare breaths at matched stage, inspiratory pressure, head and jaw position. Include a sustained supine reference, record all turns and estimate how often comparable breaths occur after each condition so event selection is visible. A within-person reversal with prior side that fades over time supports a history-dependent asymmetry. Fixed anatomy predicts the same preferred side across conditions. Monitor side-specific nasal patency, external pressure and arousal. Demonstrating wall edema as the cause would also require regional fluid measurements timed to the change.",
+      "significance": "The result would show whether the first vulnerable breaths after a turn are governed partly by how the airway was loaded beforehand. This would affect physical models of obstruction immediately after repositioning.",
+      "nearest_prior": "Kasai and colleagues linked rostral fluid displacement to airway size and mucosal water. Marques and colleagues and Lee and colleagues identified structures involved in obstruction in different sleeping positions. The proposed contrast compares the same supine endpoint after opposite lateral histories.",
+      "recommended_solving_method": "Combine sleep staging and registered wall imaging with respiratory pressure and flow through counterbalanced positional transitions.",
+      "depth": {
+        "object_test": "The answer would be a fact about how prior body position affects the mechanics of an obstructing airway during sleep.",
+        "deletion_test": "The walls experience load and move during a breath regardless of how that motion is monitored.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.5664/jcsm.4102",
+          "first_author": "Kasai",
+          "year": 2014,
+          "title": "Influence of Rostral Fluid Shift on Upper Airway Size and Mucosal Water Content"
+        },
+        {
+          "id": "doi:10.1093/sleep/zsx005",
+          "first_author": "Marques",
+          "year": 2017,
+          "title": "Effect of Sleeping Position on Upper Airway Patency in Obstructive Sleep Apnea Is Determined by the Pharyngeal Structure Causing Collapse"
+        },
+        {
+          "id": "doi:10.1002/lary.24825",
+          "first_author": "Lee",
+          "year": 2014,
+          "title": "Changes in site of obstruction in obstructive sleep apnea patients according to sleep position: A DISE study"
+        }
+      ]
+    },
+    "area": "Medicine - upper airway mechanics in obstructive sleep apnea"
+  },
+  "distinct_from_units": [
+    "Q-GEN-18"
+  ],
+  "statement_sha256": "c2237ccc38f2d8372ee0524131d537de60e418f3959cbe367323430aa7fbff9f"
+}

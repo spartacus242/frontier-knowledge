@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-18-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Pocillopora damicornis, can a locally bleached patch start an advancing front",
+  "statement": "In Pocillopora damicornis, can a locally bleached patch start an advancing front of algal symbiont loss after the initiating stress ends, with each newly bleached strip raising the light exposure of the next?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - coral physiology and optical ecology",
+      "headline": "Can a bleached patch of coral spread by redirecting light into healthy tissue?",
+      "question": "In Pocillopora damicornis, can a locally bleached patch start an advancing front of algal symbiont loss after the initiating stress ends, with each newly bleached strip raising the light exposure of the next?",
+      "alternatives": [
+        "Does a coral bleaching front continue past the area illuminated by the original pale patch because successive strips relay the optical effect?",
+        "Under light and temperature that leave intact coral pigmented, can loss of symbionts in one part cause serial loss in neighboring tissue through changes in the local light field?"
+      ],
+      "motivation": "Light can travel laterally through living coral, and bleaching can increase the exposure of the symbionts that remain. Those two observations allow a spatial feedback loop. They also allow a short-lived halo around an initial injury that never spreads on its own.",
+      "derivation": "Wangpraseurt and colleagues measured lateral light transfer in corals and increased internal irradiance during experimental bleaching. Applying those findings across a moving boundary asks whether the optical change can renew itself at each step.",
+      "presuppositions": [
+        "After a local stress has ended, a background light and temperature regime exists in which control fragments retain symbionts for the observation period.",
+        "The spatial reach and magnitude of the original perturbation, including latent photodamage, can be bounded independently. Symbiont cell loss can be separated from pigment loss, tissue contraction, and host tissue death.",
+        "A spatial adjustment of illumination can cancel excess light in the next intact strip while preserving its ordinary background exposure. Temperature, water flow and host condition can be monitored at that strip."
+      ],
+      "answer_test": "Compare matched fragments from multiple colonies with and without an initial focal bleached patch. Follow host tissue integrity, symbiont density and the scalar light field through successive neighboring strips. Require light to rise before cell loss in each new strip and ask whether the advance exceeds both the measured initial exposure footprint and the halo attributable to the original patch alone. After one advance, optically cancel the excess contributed by the freshly pale strip and then restore it, with matched optical shams. Arrest of the front on cancellation and renewed advance on restoration would support serial optical feedback. A persistent front despite verified cancellation leaves host signaling or delayed injury as alternatives. A null bounds the phenomenon under the tested exposure and colony geometry.",
+      "significance": "The result would distinguish a bounded patch of heat or light injury from damage that can continue expanding after the initiating episode. This changes how spatial patterns of bleaching within one colony are interpreted.",
+      "nearest_prior": "Wangpraseurt and colleagues measured lateral light transport and separately measured the internal light environment during bleaching. Morais and colleagues mapped within-colony bleaching hotspots in Porites. Static patterns and elevated irradiance in already bleached tissue do not determine whether an optical front can advance.",
+      "recommended_solving_method": "Combine local light mapping with longitudinal imaging of symbiont retention, then interrupt the predicted light transfer at the moving boundary.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether changes in coral optics transmit symbiont loss across otherwise viable tissue.",
+        "deletion_test": "Light is redistributed and symbionts survive or are lost in a colony independently of any imaging method.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.091116",
+          "first_author": "Wangpraseurt",
+          "year": 2014,
+          "title": "Lateral light transfer ensures efficient resource distribution in symbiont-bearing corals"
+        },
+        {
+          "id": "doi:10.3389/fmicb.2017.00059",
+          "first_author": "Wangpraseurt",
+          "year": 2017,
+          "title": "In vivo Microscale Measurements of Light and Photosynthesis during Coral Bleaching: Evidence for the Optical Feedback Loop?"
+        },
+        {
+          "id": "doi:10.1016/j.marenvres.2023.106276",
+          "first_author": "Morais",
+          "year": 2024,
+          "title": "Hot spots of bleaching in massive Porites coral colonies"
+        }
+      ]
+    },
+    "area": "Biology - coral physiology and optical ecology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-18"
+  ],
+  "statement_sha256": "4a3ef85afacd935c354cc4daf7f72b6882f2560b6c01568c0b1dfd7d7f0ac382"
+}

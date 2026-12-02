@@ -1,0 +1,53 @@
+{
+  "id": "Q-RES-18-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an arm with lymphedema after axillary node dissection, can the refilling pres",
+  "statement": "In an arm with lymphedema after axillary node dissection, can the refilling pressure drop of a patent collecting lymphatic draw lymph across a dermal detour from a neighboring collector with a blocked outlet while that source collector is between ejections?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - lymphatic drainage after breast cancer treatment",
+      "headline": "Can a surviving lymphatic vessel draw fluid out of a neighboring obstructed territory as it refills?",
+      "question": "In an arm with lymphedema after axillary node dissection, can the refilling pressure drop of a patent collecting lymphatic draw lymph across a dermal detour from a neighboring collector with a blocked outlet while that source collector is between ejections?",
+      "alternatives": [
+        "Does refilling of a working lymphatic collector pull fluid through the intervening skin vessels draining an adjacent obstructed territory?",
+        "In a mapped bridge between two collectors, can pressure fall first at the receiving vessel and drive flow at the obstructed end without a simultaneous source ejection?"
+      ],
+      "motivation": "Clinical imaging has shown dermal routes connecting obstructed collectors to patent ones. Experiments in isolated rat collecting lymphatics show a pressure dip during post-contraction filling. A compliant or leaky dermal route could transmit that dip, attenuate it, or drain predominantly when the source collector ejects.",
+      "derivation": "Putting the measured filling pressure transient at the outlet of a known dermal detour leads to a question about who supplies the pressure difference that moves fluid across the bridge.",
+      "presuppositions": [
+        "The source collector's usual downstream outlet is obstructed, but its communication with a mapped receiving collector is patent. Transport confined to lymphatic channels can be distinguished from dye spreading through tissue.",
+        "Source ejection, receiver refilling, respiration, arterial pulse and externally applied pressure can be distinguished in time. There are periods when the receiver refills without a simultaneous source ejection.",
+        "A causal pressure-replay test requires viable human tissue that retains the mapped channel, valves and tissue tethering, or equivalent direct pressure evidence. Clinical imaging of diffuse tracer alone cannot supply it."
+      ],
+      "answer_test": "Map a directed bridge in a supported arm and record tracer transport at both ends during spontaneous pumping without massage. Compare isolated receiver refills with source ejections and control for respiration and nearby unrelated vessels. To test suction directly, use a viable mapped preparation where feasible. At fixed mean pressure difference, flatten and then replay the measured receiver inlet pressure dip while the source is quiescent. Require a pressure change starting at the receiver and directed transport from the source end that falls on flattening and returns on replay. Estimate transmitted pressure and transported volume per cycle. Flow correlated with the receiver in vivo is suggestive, since both ends can respond to a common driver. A negative result requires confirmed bridge patency and sensitivity to a pressure change of relevant size.",
+      "significance": "The result would establish whether a detour around a blocked lymphatic outlet can depend on a neighboring pump's filling phase. Two anatomically similar detours could then drain differently according to the function of their receiving vessels.",
+      "nearest_prior": "Suami and colleagues mapped dermal rerouting in human arms, including channels observed during assisted drainage. Jamalian and colleagues measured post-contraction suction in a different preparation. The distinguishing endpoint is receiver-driven transfer across an obstructed human drainage territory.",
+      "recommended_solving_method": "Use phase-resolved vessel and flow imaging to locate candidate bridges, then test pressure transmission with controlled, matched-mean waveforms.",
+      "depth": {
+        "object_test": "The answer would be a fact about which pressure source moves lymph through a drainage detour in an affected human arm.",
+        "deletion_test": "Lymphatic segments contract, refill and exchange fluid whether or not they are labeled or imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1186/s12885-019-6192-1",
+          "first_author": "Suami",
+          "year": 2019,
+          "title": "A new indocyanine green fluorescence lymphography protocol for identification of the lymphatic drainage pathway for patients with breast cancer-related lymphoedema"
+        },
+        {
+          "id": "doi:10.1038/s41598-017-11599-x",
+          "first_author": "Jamalian",
+          "year": 2017,
+          "title": "Demonstration and Analysis of the Suction Effect for Pumping Lymph from Tissue Beds at Subatmospheric Pressure"
+        }
+      ]
+    },
+    "area": "Medicine - lymphatic drainage after breast cancer treatment"
+  },
+  "distinct_from_units": [
+    "Q-GEN-18"
+  ],
+  "statement_sha256": "29c73ce61b00543231336d7e4b64af7e71d26dc1bf3b06c30cb01a51ff802429"
+}

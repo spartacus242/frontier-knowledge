@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-18-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After dry silica nanocontacts age under load and separate completely, does reuni",
+  "statement": "After dry silica nanocontacts age under load and separate completely, does reunion with the original patch give the tip a different first-slip force than contact with a patch aged equally long against another tip?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - friction and aging of nanoscale contacts",
+      "headline": "Can two silica surfaces retain a preference for their original contact partner after they separate?",
+      "question": "After dry silica nanocontacts age under load and separate completely, does reunion with the original patch give the tip a different first-slip force than contact with a patch aged equally long against another tip?",
+      "alternatives": [
+        "Does a previously aged silica tip regain more resistance to sliding on its original patch than on an equally aged substitute at the same load?",
+        "Does exchanging the partners of two fully separated silica junctions change first-slip strength in a way that grows with the original hold time?"
+      ],
+      "motivation": "Silica nanocontacts strengthen during a stationary hold. Breaking a junction might erase this history, leave each surface changed in a transferable way, or leave the two previously opposed regions especially compatible. Measurements made during persistent contact cannot distinguish these possibilities.",
+      "derivation": "The increase in friction during a stationary hold supplies the seed. A partner exchange after a verified separation turns contact age into a test of the predictive value of pair identity.",
+      "presuppositions": [
+        "Silica tips and patches can be assigned to randomized original pairs and the original footprint can be relocated with measured precision. Individual load histories, geometry and surface preparation are comparable.",
+        "The tips fully disengage and remain apart for a measured duration. Current contact time, sliding direction, normal load, environment, and lateral travel while separated can be matched at the first-slip measurement.",
+        "The instrument resolves ordinary uninterrupted contact aging and can register wear, contact stiffness or area changes. Each first-slip trial is an endpoint because testing can change the surface."
+      ],
+      "answer_test": "Age randomized pairs A-a and B-b for either a long or a minimal conditioning hold. Lift completely. Re-form the initial pairs or form A-b and B-a at matched open and recontact delays. In independent replicated blocks compare the original-minus-exchanged mean first-slip force after long versus brief conditioning, reporting both signs and uncertainty. Include shifted recontacts with original partners, return-path shams and an uninterrupted aging control. Quantify registration error and changes in contact area, topography and stiffness. A pairing contrast that depends on hold duration shows that prior partner identity predicts strength beyond individual exposure times. Complementary deformation, material transfer or chemical site matching can all produce it. A precise null bounds the effect at the tested delays and alignment precision, including the possibility of faster relaxation.",
+      "significance": "The result would tell models of friction during repeated contact whether calibration on a previously aged surface can transfer to an equally conditioned new partner or requires the original pairing.",
+      "nearest_prior": "Vorholzer and colleagues measured silica aging during stationary contact. Tian and colleagues studied erasure of frictional memory during sliding. Milne and colleagues studied adhesion after sliding and separation in silicon contacts. The crossed-pair first-slip test preserves prior exposure on both surfaces while changing who contacted whom.",
+      "recommended_solving_method": "Use registered nanotribology measurements on counterbalanced sets of crossed and reunited pairs, with separate replicates for each destructive first-slip readout.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the identity of a former silica contact partner affects the force needed to initiate later sliding.",
+        "deletion_test": "The two surfaces acquire, retain or lose a partner-specific strength difference as a physical consequence of contact and separation.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevX.9.041045",
+          "first_author": "Vorholzer",
+          "year": 2019,
+          "title": "Temperature Activates Contact Aging in Silica Nanocontacts"
+        },
+        {
+          "id": "doi:10.1021/acsnano.8b09714",
+          "first_author": "Tian",
+          "year": 2019,
+          "title": "Memory Distance for Interfacial Chemical Bond-Induced Friction at the Nanoscale"
+        },
+        {
+          "id": "doi:10.1021/acs.langmuir.9b02029",
+          "first_author": "Milne",
+          "year": 2019,
+          "title": "Sliding History-Dependent Adhesion of Nanoscale Silicon Contacts Revealed by in Situ Transmission Electron Microscopy"
+        }
+      ]
+    },
+    "area": "Physics - friction and aging of nanoscale contacts"
+  },
+  "distinct_from_units": [
+    "Q-GEN-18"
+  ],
+  "statement_sha256": "d35a8debaa3686ac524bb7eace78228343a5f2e4c2bcc5a7808c587ff55ae23a"
+}

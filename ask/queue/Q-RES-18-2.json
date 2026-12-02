@@ -1,0 +1,60 @@
+{
+  "id": "Q-RES-18-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In eight-armed Aurelia coerulea ephyrae, does a marked arm wound regenerate a pa",
+  "statement": "In eight-armed Aurelia coerulea ephyrae, does a marked arm wound regenerate a patterned arm less frequently when the second missing arm was directly opposite it than when the two losses were three arm positions apart?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - animal regeneration and body patterning",
+      "headline": "Does the position of a second missing arm change whether a young jellyfish replaces the first?",
+      "question": "In eight-armed Aurelia coerulea ephyrae, does a marked arm wound regenerate a patterned arm less frequently when the second missing arm was directly opposite it than when the two losses were three arm positions apart?",
+      "alternatives": [
+        "At the same marked injury in a moon jellyfish, does replacement depend on whether two arm losses preserve half-turn symmetry?",
+        "When two nonadjacent arms are lost, does their angular separation alter the chance of forming a new arm with its own canal and sensory organ?"
+      ],
+      "motivation": "A young moon jellyfish can restore a more regular body outline by moving its remaining arms. Under permissive conditions it can also grow a new arm. Two equally sized injuries distributed differently around the bell separate the total amount lost from the layout of the remaining body.",
+      "derivation": "Abrams and colleagues described both reorganization and true appendage replacement. Changing the angular arrangement at fixed loss tests whether the fate of a local wound depends on the layout of a second wound.",
+      "presuppositions": [
+        "Comparable eight-armed juveniles are studied at a stage and under conditions that permit discernible whole-arm regeneration. The two matched injuries leave the marked wound flanked by intact arms.",
+        "Matched losses preserve comparable amounts of tissue, adjacent canal anatomy and local wound geometry. Pre-injury arm identity, orientation, age, body size and feeding are recorded or balanced.",
+        "New tissue arising at the marked wound can be tracked continuously and distinguished from a surviving arm moving into that sector."
+      ],
+      "answer_test": "Randomize which arm is marked and which second arm is lost. Compare arrangements separated by four versus three positions around the eight-arm bell. Follow the marked wound and all remaining arms through regrowth and rearrangement. Require a de novo arm with a radial canal and distal sensory organ for the primary outcome. Compare per-animal probabilities with uncertainty and a predeclared meaningful difference, using a known regeneration-permissive reference. Track pulse asymmetry and changes in arm spacing separately. A difference in either direction would show that injury layout affects replacement. Distance-dependent signals, swimming mechanics or altered feeding could mediate it. A precise null with a successful reference bounds layout sensitivity under these conditions.",
+      "significance": "A layout effect would imply that the same local loss can trigger a different repair outcome depending on which other structure is missing. It would help distinguish control of new arm formation from control of body shape by rearrangement.",
+      "nearest_prior": "Abrams and colleagues followed mechanically driven redistribution of surviving arms and later reported conditions permitting organized arm regrowth after amputation. The proposed comparison holds wound count and local injury constant while changing the position of the second loss.",
+      "recommended_solving_method": "Use longitudinal imaging in matched juveniles to score true arm formation and movement of existing arms as separate outcomes.",
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "A difference would identify the location of a second injury as a determinant of whether a new arm and its distal sensory organ form in one animal. This addresses control of regeneration within a species and leaves cross-species differences open."
+        }
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the spatial distribution of injury influences regeneration of a missing appendage and sensory organ.",
+        "deletion_test": "The animal either replaces the patterned arm or changes its shape using the arms that remain, with or without an observer.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1502497112",
+          "first_author": "Abrams",
+          "year": 2015,
+          "title": "Self-repairing symmetry in jellyfish through mechanically driven reorganization"
+        },
+        {
+          "id": "doi:10.7554/eLife.65092",
+          "first_author": "Abrams",
+          "year": 2021,
+          "title": "A conserved strategy for inducing appendage regeneration in moon jellyfish, Drosophila, and mice"
+        }
+      ]
+    },
+    "area": "Biology - animal regeneration and body patterning"
+  },
+  "distinct_from_units": [
+    "Q-GEN-18"
+  ],
+  "statement_sha256": "a9d81fd4cd29ae72460027530746b53eff820b8a384d59b81f145181f536f94a"
+}
