@@ -1,8 +1,41 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "news": {
   "OP-MATH-RH": [
+   {
+    "date": "2026-11-26",
+    "status": "Claim, machine-checked, not refereed",
+    "headline": "A much shorter version of the formal proof is released and passes an independent check; still nothing a person can read",
+    "summary": "A second Lean library, in the GitHub repository lsernau/grh-lean, states the Riemann hypothesis and its generalization to Dirichlet L-functions in about 76,000 lines, against the more than 17 million lines of Levent Alpöge's release. Its README says it is \"based on Levent Alpöge's, with Claude\", and was produced with colleagues at Anthropic and the AI system Claude; Tech Times names the author as Luke Sernau, a researcher at Anthropic. A page linked to the Waterloo mathematician Michael Rubinstein, last updated on 26 November 2026, reports an independent check: all 794 modules compiled, six proof checkers accepted them, and only Lean's three standard axioms are used. That page says the result holds \"assuming the Lean kernel is sound\" and that Mathlib's definitions mean what they should, and that the check says nothing about whether the argument is clear. The README itself says: \"No mathematician has read it through, and no paper comes with it.\" The Clay Mathematics Institute's page for the problem, last modified on 30 November, carries the label \"Active\" and does not mention any claim. There is still no refereed or human-readable account, so this page keeps the problem listed as open.",
+    "sources": [
+     {
+      "publisher": "GitHub, lsernau/grh-lean",
+      "title": "A Lean 4 proof of the Riemann Hypothesis and of the Generalized Riemann Hypothesis for Dirichlet L-functions (README)",
+      "date": "2026-11-25",
+      "url": "https://github.com/lsernau/grh-lean"
+     },
+     {
+      "publisher": "Michael Rubinstein (GitHub Pages)",
+      "title": "An independent check of the short Lean proof of RH and GRH",
+      "date": "2026-11-26",
+      "url": "https://mrubinst.github.io/grh-lean-compact-check/"
+     },
+     {
+      "publisher": "Tech Times",
+      "title": "Riemann Hypothesis Proof Claim Shrinks to 76,000 Lines of Code; No Mathematician Has Read It",
+      "date": "2026-11-27",
+      "url": "https://www.techtimes.com/articles/331657/20261127/riemann-hypothesis-proof-claim-shrinks-76000-lines-code-no-mathematician-has-read-it.htm"
+     },
+     {
+      "publisher": "Clay Mathematics Institute",
+      "title": "Riemann Hypothesis (problem page)",
+      "date": "2026-11-30",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+     }
+    ],
+    "checked": "2026-12-02"
+   },
    {
     "date": "2026-11-24",
     "status": "Claim, machine-checked, not refereed",
@@ -22,7 +55,28 @@
       "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
      }
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "Claim, under expert review",
+    "headline": "A separate, human-written proof is announced the same day; readers report problems within hours",
+    "summary": "Hours after Alpöge's announcement on 20 November 2026, Ravi Vakil of Stanford, president of the American Mathematical Society, released a 940-page draft by the mathematician Alessandro Masullo, titled \"The Music of the Primes\", that claims a proof of the Riemann hypothesis by a different route. Vakil described the work as \"all human, with no AI\". Melissa Lee of Monash University writes that the draft was \"still being checked when it was released, and potential problems had been found within hours of publication\", and that it remains to be seen whether they can be corrected. TechRadar reported on 30 November that Vakil said several people had found potential problems, with the help of AI systems, and that neither this draft nor Alpöge's formal proof should be treated as a confirmed solution. We did not open Vakil's own post or the draft. This is an unrefereed draft with reported problems, and this page keeps the problem listed as open.",
+    "sources": [
+     {
+      "publisher": "Monash Lens (republished from The Conversation), Melissa Lee",
+      "title": "'The sacred object in mathematics': the Riemann hypothesis, AI and a proof no human can read",
+      "date": "2026-11-25",
+      "url": "https://lens.monash.edu/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read/"
+     },
+     {
+      "publisher": "TechRadar",
+      "title": "Claude may have solved a $1 million math problem, but a human claims to have cracked it on the very same day",
+      "date": "2026-11-30",
+      "url": "https://techradar.com/ai-platforms-assistants/claude-may-have-solved-a-usd1-million-math-problem-thats-baffled-mathematicians-since-1859-but-a-human-claims-to-have-cracked-it-on-the-very-same-day"
+     }
+    ],
+    "checked": "2026-12-02"
    },
    {
     "date": "2026-11-20",
@@ -49,7 +103,7 @@
       "url": "https://github.com/nasqret/riemann-rev"
      }
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-02"
    }
   ],
   "OP-CS-OMEGA": [
