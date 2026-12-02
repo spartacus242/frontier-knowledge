@@ -1,0 +1,270 @@
+{
+  "unit": "Q-GEN-11",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 13732544,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Plant physiologists, clinical investigators and experimental soft-matter physicists evaluating whether these five questions merit independent novelty checks",
+    "text": "Each question names a measurement that can distinguish its proposed effect from a familiar observation. In a leaf, only a sustained disagreement between the measured tissue clocks can identify which dawn predicts starch depletion. In silver birch, tracking gas movement into an old embolus and following its neighbor through thaw can distinguish local protection from the movement of water or the spread of gas blockage.\n\nThe retinal question follows each approaching border separately because two borders advancing at constant speeds will also close a gap. The hand question asks whether cross-finger strain predicts the later position of a nodule after accounting for location and the neighboring finger's own movement. The sheet question compares fluctuations in crease length across an increasing range of disk sizes. A small variance at one or two grid sizes cannot determine its limiting growth law.\n\nI screened the 240 entries in the ledger index and 55 candidates in earlier question-generation submissions for overlapping questions, then compared these formulations with primary work on the relevant observables. These are candidates for independent literature review. The proposed tests specify what evidence could settle them."
+  },
+  "started": "2026-12-02T09:12:42Z",
+  "finished": "2026-12-02T09:30:30Z",
+  "candidates": [
+    {
+      "domain": "Biology - plant chronobiology and carbon metabolism",
+      "question": "When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve?",
+      "alternatives": [
+        "If the companion-cell clock leads and then lags the mesophyll clock in reciprocal groups of otherwise matched leaves, which clock does starch depletion follow?",
+        "Does the timing of nocturnal starch use in photosynthetic cells follow the timing signal in the leaf veins, the mesophyll's own phase, or a deadline tied to the last actual dawn?"
+      ],
+      "motivation": "A leaf usually consumes almost all of its transient starch by anticipated dawn. Vascular and mesophyll clocks can influence each other asymmetrically. Severe disruption of clock-gene rhythms can still leave starch use paced to dawn. These observations leave open where the timing information governing the mesophyll reserve resides.",
+      "derivation": "Endo et al. showed that the vascular clock can influence the mesophyll clock. Put the two timing signals in conflict and ask which predicts when a different output, starch use, reaches its endpoint.",
+      "presuppositions": [
+        "A phase offset can be verified independently in both tissues and persists through the relevant part of the night. Recoupling before depletion makes the comparison inconclusive.",
+        "Matched leaves begin darkness with comparable mesophyll starch, soluble carbon status, sink demand and light history. Discordant phases do not simply switch off starch mobilization or phloem export.",
+        "Anticipated dawn in each tissue and elapsed time since the last physical dawn can be estimated independently of the starch measurement."
+      ],
+      "answer_test": "Keep the last actual dawn and onset of darkness fixed. Compare reciprocal phloem-leading and mesophyll-leading conditions and an aligned control in an extended night. Define depletion in advance as use of 95% of dusk mesophyll starch. Determine whether its timing moves with phloem phase, mesophyll phase, both, or neither. Measure the phases throughout so a phloem-induced resetting of mesophyll before depletion can be distinguished from phloem control during a sustained offset.",
+      "significance": "Locating the timer would explain how a leaf matches its stored carbon to nocturnal growth and would distinguish tissue coordination from an independent starch timer.",
+      "nearest_prior": "Graf et al. measured adjustment to anticipated dawn at the whole-plant level. Endo et al. established asymmetric coupling of tissue clocks. Moraes et al. found pacing to dawn in a severely clock-disrupted mutant. The proposed contrast requires simultaneous disagreement of the two measured tissue phases.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about which timing signal governs nighttime release of stored carbon from living photosynthetic cells.",
+        "deletion_test": "These cells still consume starch in darkness and can differ in phase if every clock reporter, protocol and publication vanishes."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.0914299107",
+          "first_author": "Graf",
+          "year": 2010,
+          "title": "Circadian control of carbohydrate availability for growth in Arabidopsis plants at night"
+        },
+        {
+          "id": "doi:10.1038/nature13919",
+          "first_author": "Endo",
+          "year": 2014,
+          "title": "Tissue-specific clocks in Arabidopsis show asymmetric coupling"
+        },
+        {
+          "id": "doi:10.1093/plphys/kiac226",
+          "first_author": "Moraes",
+          "year": 2022,
+          "title": "The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despite severely disrupted circadian clock function"
+        }
+      ],
+      "search_terms": [
+        "tissue-specific clock phase",
+        "phloem mesophyll anticipated dawn",
+        "nocturnal starch depletion"
+      ]
+    },
+    {
+      "domain": "Biology - woody plant hydraulics",
+      "question": "During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on thaw?",
+      "alternatives": [
+        "Does dissolved gas rejected by an ice front move into an old embolus in enough quantity to protect an adjoining birch vessel when the stem thaws?",
+        "At matched anatomy and water tension, does a water-filled birch vessel freeze with smaller bubbles and reopen more often when its connected neighbor already contains air?"
+      ],
+      "motivation": "Birch freezing studies connect ice formation, gas redistribution and subsequent loss of water transport. Earlier emboli have been proposed as sources of air for damage to spread. Gas can also leave freezing sap for nearby air spaces. The direction of transfer between a still-functional vessel and one old embolus could determine whether hydraulic damage spreads or stops.",
+      "derivation": "Invert the proposed direction of local gas transfer at an advancing ice front. An old, equilibrated gas space could accept newly supersaturated dissolved gas even after the transient pressure deficit of fresh cavitation has ended.",
+      "presuppositions": [
+        "The two vessels share a pit-connected interface. The target starts water-filled, and the neighboring gas space has equilibrated before freezing.",
+        "Targets with water-filled neighbors provide a nonzero background rate of new embolism. Vessel size, position, local connectivity, freeze-front speed, bulk gas escape and thaw water tension are comparable.",
+        "Gas transfer can be distinguished from compression, expansion and water movement into an existing gas space."
+      ],
+      "answer_test": "Compare otherwise matched targets bordering an equilibrated gas-filled or water-filled neighbor. The sink hypothesis requires evidence of net target-to-neighbor gas movement during freezing, smaller bubbles remaining in the target, and a lower probability of target blockage after thaw. Tracking gas separately from lumen volume distinguishes gas uptake from water displacement. Reverse flux with increased blockage supports a source mechanism; a volume change alone is inconclusive.",
+      "significance": "The result would establish whether prior damage can protect nearby working vessels during winter freezing, changing how loss of tree water transport propagates.",
+      "nearest_prior": "Charra-Vaskou et al. discuss old emboli as air sources and observe water movement into gas-filled vessels. Lintunen et al. examine frozen bubbles and whole-stem gas escape. Avila et al. discuss buffering during the transient equilibration following fresh cavitation in drought. The proposed event starts with an old, equilibrated embolus and traces the fate of its water-filled neighbor across freezing and thaw.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about the direction of gas transfer across vessel connections and the survival of water transport after freezing.",
+        "deletion_test": "Dissolved gas partitions as sap freezes, and the neighboring conduit either recovers water transport or becomes gas-blocked, independent of how this is observed."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/jxb/erad275",
+          "first_author": "Charra-Vaskou",
+          "year": 2023,
+          "title": "Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems"
+        },
+        {
+          "id": "doi:10.1111/ppl.13749",
+          "first_author": "Lintunen",
+          "year": 2022,
+          "title": "Inspection of gas bubbles in frozen Betula pendula xylem with micro\u2010CT: Conduit size, water status and bark permeability affect bubble characteristics"
+        },
+        {
+          "id": "doi:10.1093/aob/mcu190",
+          "first_author": "Lintunen",
+          "year": 2014,
+          "title": "Bursts of CO2 released during freezing offer a new perspective on avoidance of winter embolism in trees"
+        },
+        {
+          "id": "doi:10.1111/pce.14253",
+          "first_author": "Avila",
+          "year": 2022,
+          "title": "Xylem embolism spread is largely prevented by interconduit pit membranes until the majority of conduits are gas-filled"
+        }
+      ],
+      "search_terms": [
+        "freeze-thaw embolism",
+        "intervessel gas diffusion",
+        "embolized conduit gas sink"
+      ]
+    },
+    {
+      "domain": "Medicine - retinal degeneration in age-related macular degeneration",
+      "question": "In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predict?",
+      "alternatives": [
+        "Does proximity to a second atrophic front accelerate local tissue loss at the first front before the two lesions meet?",
+        "Do narrow retinal bridges disappear at the speed predicted by adding two independently advancing fronts, or does the local speed of each front rise as separation falls?"
+      ],
+      "motivation": "The speed of geographic atrophy varies around the margin of a lesion. A bridge of retina between two lesions is exposed to both margins. Its rapid disappearance could reflect simple geometry or interaction between the two zones of tissue injury.",
+      "derivation": "Start with maps of local margin speed and distinguish two mechanisms that give the same short closure time. Only interaction predicts extra speed at a particular margin as an opposing margin approaches.",
+      "presuppositions": [
+        "Both margins can be tracked before contact in a common retinal coordinate system. Bridge width and each margin's displacement are resolved beyond registration error.",
+        "Comparable sectors exist at similar eccentricity, curvature, orientation, prior speed and baseline outer retinal and vascular condition. New lesions inside a bridge can be distinguished from movement of an existing front.",
+        "Sites are enrolled before their outcome is known, regardless of eventual fusion; coexisting neovascular disease or changes in treatment do not drive the comparison."
+      ],
+      "answer_test": "Across serial visits, forecast the next normal displacement of each facing margin using its earlier trajectory and matched within-eye control margins. Compare forecast residuals against the separation measured before that interval. A systematic increase on both sides with narrowing distance supports interacting fronts. A narrowing gap with unchanged per-margin speed is explained by the sum of ordinary speeds. Shared underlying damage is a rival explanation to examine before assigning a tissue mechanism.",
+      "significance": "An interaction would change how one predicts the survival of islands of seeing retina in multifocal disease and which areas neighboring a lesion are most at risk.",
+      "nearest_prior": "Moult et al. and Shen et al. mapped local lesion growth and its dependence on location. Shen and colleagues' later pixel model includes distance to the nearest lesion margin and fovea. The candidate asks whether a second facing margin adds speed to the first margin before merger.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about whether approaching zones of retinal degeneration alter each other's rate of advance in human eyes.",
+        "deletion_test": "The tissue fronts continue to advance and may interact even in the absence of retinal images or disease-progression models."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1167/tvst.10.7.26",
+          "first_author": "Moult",
+          "year": 2021,
+          "title": "Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics"
+        },
+        {
+          "id": "doi:10.1167/iovs.62.13.28",
+          "first_author": "Shen",
+          "year": 2021,
+          "title": "Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Location"
+        },
+        {
+          "id": "doi:10.1016/j.xops.2026.101330",
+          "first_author": "Shen",
+          "year": 2026,
+          "title": "A Novel Pixel-Based Spatial Modeling Framework for Mapping At-Risk Retina in Geographic Atrophy Progression"
+        }
+      ],
+      "search_terms": [
+        "geographic atrophy coalescence",
+        "opposing margin interaction",
+        "local junctional zone growth"
+      ]
+    },
+    {
+      "domain": "Medicine - Dupuytren disease and palmar fibrosis",
+      "question": "In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the neighboring finger stays still?",
+      "alternatives": [
+        "Does strain transmitted from a diseased finger anticipate the locations of new fibrotic nodules in adjacent palmar fascia?",
+        "Among initially normal sites in the same neighboring finger ray, does deformation caused specifically by movement of the affected finger predict where a nodule first appears?"
+      ],
+      "motivation": "Some fingers are affected together more often than others. Anatomical work shows that fascial sheets from neighboring fingers converge, and cell experiments show that mechanics can influence the contractile behavior of Dupuytren fibroblasts. These observations leave open whether affected tissue redistributes load to the sites where additional disease starts.",
+      "derivation": "Connect the anatomy of neighboring fascial sheets with load-sensitive fibrosis, then test a directional prediction about the first site of new disease across finger rays.",
+      "presuppositions": [
+        "Movement of the involved finger produces spatially resolvable strain in at least part of the adjacent ray when that neighboring finger stays at a fixed posture.",
+        "The same initially nodule-free sites can be registered over time. Occult pre-existing disease is a possible cause of both altered strain and later nodule detection.",
+        "Comparisons can account for distance from the original cord, strain from the neighboring finger's own motion, habitual loading, baseline thickness and tissue appearance; follow-up can distinguish treatment effects."
+      ],
+      "answer_test": "Compare prospectively mapped sites within the same adjacent ray, matched on those baseline properties. Relate persistent new nodules to the component of strain induced by extension of the affected finger. Include movement of an unaffected finger as a within-site control and repeat the analysis excluding very early nodules. An excess confined to sites loaded from the diseased ray supports mechanical coupling; even a positive association would require further evidence to establish causation.",
+      "significance": "This asks whether multi-finger fibrosis has a local route of propagation through the hand's load-bearing tissue, in addition to shared susceptibility.",
+      "nearest_prior": "Lanting et al. studied finger co-involvement, Malsagova et al. described interdigit fascial anatomy, and Verhoekx et al. examined mechanically responsive cells. The proposed endpoint is a new nodule at a previously mapped site in an untreated neighboring ray.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about where human palmar fibrosis starts relative to mechanical loads transmitted across an affected hand.",
+        "deletion_test": "Hands transmit mechanical strain and can develop fibrotic nodules without clinical records, diagnostic labels or an imaging apparatus."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1097/PRS.0000000000000429",
+          "first_author": "Lanting",
+          "year": 2014,
+          "title": "Patterns of Dupuytren Disease in Fingers"
+        },
+        {
+          "id": "doi:10.1177/1753193419863418",
+          "first_author": "Malsagova",
+          "year": 2019,
+          "title": "New insights into the anatomy at the palmodigital junction in Dupuytren\u2019s disease: the palmodigital spiralling sheet"
+        },
+        {
+          "id": "doi:10.1002/jor.22220",
+          "first_author": "Verhoekx",
+          "year": 2012,
+          "title": "The mechanical environment in dupuytren's contracture determines cell contractility and associated MMP\u2010mediated matrix remodeling"
+        }
+      ],
+      "search_terms": [
+        "Dupuytren cross-ray strain",
+        "prospective nodule localization",
+        "interdigital fascial coupling"
+      ]
+    },
+    {
+      "domain": "Physics - experimental statistical mechanics of crumpled sheets",
+      "question": "In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius increases?",
+      "alternatives": [
+        "Is the unsigned crease-length density in a disordered crumpled sheet hyperuniform at scales much larger than an individual facet?",
+        "For matched sheet ensembles, does Var[C(R)]/(\u03c0R\u00b2) tend to zero when the mean facet span is much smaller than R and R remains much smaller than the sheet width, with C(R) the total crease length in the disk?"
+      ],
+      "motivation": "Repeated compaction leaves disordered networks of permanent creases. Total crease length predicts aspects of damage accumulation, and fragmentation studies describe the preferential subdivision of larger facets. Neither result fixes whether long-wavelength density fluctuations are suppressed in a homogeneous sheet interior.",
+      "derivation": "Apply the statistical-mechanical criterion of hyperuniformity to line length in an irreversible fragmentation process. A reduced density contrast on one grid, or a uniform mean, can coexist with extensive large-window variance.",
+      "presuppositions": [
+        "In a chosen repeated-compaction regime, registered maps in the material coordinates of reopened sheets track persistent creases before tearing or fatigue qualitatively changes the material. Each curve is counted once, irrespective of mountain or valley sign.",
+        "A statistically homogeneous interior can be identified without subtracting the long-wavelength fluctuations being tested. Replicate sheets at matched nonzero mean crease density allow facet span \u226a R \u226a sheet width.",
+        "Independent sheet sizes and window locations separate genuine bulk fluctuations from edge effects, sensor resolution, and the constraint from a fixed whole-sheet total."
+      ],
+      "answer_test": "For independently crumpled sheets of increasing width at a common material state, integrate crease length intersecting interior disks in the unfolded coordinates. Test whether Var[C(R)]/(\u03c0R\u00b2) decays toward zero with increasing R while R/width tends to zero, or approaches a positive plateau or grows. Check small nonzero wave numbers independently. A single-grid variance or the zero-wave-number constraint is insufficient. To test a possible mechanism separately, track whether newly created creases erase an absolute long-wavelength deficit in local line length, with independent baseline maps.",
+      "significance": "A positive result would show that irreversible local fragmentation can organize damage over distances far exceeding the size of a facet. A plateau would distinguish ordinary statistical homogeneity from this stronger form of order.",
+      "nearest_prior": "Gottesman et al. related total crease length to damage kinetics. Andrejevic et al. studied fragmentation and size-biased splitting. Li's thesis explicitly discussed sparse regions filling and measured the concentration and standard deviation of crease length in grid cells at two selected resolutions. Hoffmann et al. found local ridge\u2013valley predictability. None of these specific observables fixes the scaling of unsigned line-length variance across an increasing range of bulk window sizes.",
+      "depth": {
+        "result": "Pass",
+        "object_test": "The answer would be a fact about the spatial statistics of permanent mechanical damage created by repeated compaction.",
+        "deletion_test": "A large physical sheet retains its crease-length distribution after crumpling whether or not its creases are mapped or a model is fit."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s42005-018-0072-x",
+          "first_author": "Gottesman",
+          "year": 2018,
+          "title": "A state variable for crumpled thin sheets"
+        },
+        {
+          "id": "doi:10.1038/s41467-021-21625-2",
+          "first_author": "Andrejevic",
+          "year": 2021,
+          "title": "A model for the fragmentation kinetics of crumpled thin sheets"
+        },
+        {
+          "id": "doi:10.1126/sciadv.aau6792",
+          "first_author": "Hoffmann",
+          "year": 2019,
+          "title": "Machine learning in a data-limited regime: Augmenting experiments with synthetic data uncovers order in crumpled sheets"
+        },
+        {
+          "id": "url:https://dash.harvard.edu/entities/publication/c3197f36-452c-4f30-a441-4bf3b8876f5b",
+          "first_author": "Li",
+          "year": 2017,
+          "title": "Shape Memory in Crumpled Thin Sheets"
+        }
+      ],
+      "search_terms": [
+        "crease-length hyperuniformity",
+        "low-wavenumber line-length density",
+        "crumpling spatial mileage variance"
+      ]
+    }
+  ]
+}
