@@ -136,7 +136,7 @@ Results posted elsewhere and not yet peer reviewed, checked one step at a time (
 | Claim | Posted | Checks done | Findings | Lean (recompiled by a second person) |
 |---|---|---|---|---|
 | [Breaking the Square-Root Barrier for the Log-Rank Conjecture](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture) | 2026-11-25 | 0 of 6 | Gap: `A-CHK-LOGRANK-1`; No problem found: `A-CHK-LOGRANK-2`, `A-CHK-LOGRANK-3`, `A-CHK-LOGRANK-4`, `A-CHK-LOGRANK-5`, `A-CHK-LOGRANK-6` | none |
-| [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization) | 2026-11-25 | 0 of 5 | Gap: `A-CHK-FACTOR13-3`; No problem found: `A-CHK-FACTOR13-1`, `A-CHK-FACTOR13-2` | `A-LEAN-FACTOR13-1` open |
+| [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization) | 2026-11-25 | 0 of 5 | Gap: `A-CHK-FACTOR13-3`; No problem found: `A-CHK-FACTOR13-1`, `A-CHK-FACTOR13-2`, `A-CHK-FACTOR13-4` | `A-LEAN-FACTOR13-1` open |
 | [Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Con…](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34) | 2026-11-25 | 0 of 4 | none yet | `A-LEAN-DETFACTOR-1` open |
 | [Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm) | 2026-11-25 | 0 of 2 | none yet | none |
 | [An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium) | 2026-11-25 | 0 of 3 | none yet | none |
@@ -215,7 +215,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | Unit type | Units | Done | Conclusive records |
 |---|---|---|---|
 | answer-attempt | 11 | 0 | 0 |
-| answer-check | 22 | 0 | 9 |
+| answer-check | 22 | 0 | 10 |
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
@@ -229,7 +229,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 29 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 30 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -238,7 +238,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 8 | 9 | 1 |
+| gpt-6.2-astra | 8 | 10 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
