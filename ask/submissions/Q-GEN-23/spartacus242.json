@@ -1,0 +1,216 @@
+{
+  "unit": "Q-GEN-23",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 6619913,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Plant hydraulic physiologists, animal navigation researchers, respiratory physiologists, cardiac electrophysiologists and experimental atomic physicists",
+    "text": "Once air crosses from one sunflower vessel to its neighbor, both vessels can refill. Randomizing the gas side independently at the first and second crossings separates a directional history effect from ordinary weakening in both directions. Refill failure or gas left in the pit field could otherwise masquerade as a change in the pressure threshold. For the ants, first verify that mismatched journeys at one feeder actually change the outbound heading to that feeder. The critical measurement is the first heading to a second remembered destination before the ant can update it by another visit. Mirroring the imposed error tests the sign, and varying the angle between the two goals distinguishes a shared rotation from a shifted target position.\n\nCollateral ventilation in emphysema can produce large flows that reverse within a breath. A persistent excess entering one bronchus and leaving the other over whole breaths requires a different circulation pattern. Stable end-cycle lobar gas contents, two open bronchi and tight leak bounds are essential. For cardiac memory, compare two responses to precisely the same second pacing site after the first exposure came from different sites. A reciprocal advantage for the previously used site, with the regional recovery map already back at baseline, is the signature of pattern-specific reacquisition. Undetected residual activity sets a limit on that inference.\n\nIn a superfluid ring, a slip changes the overall phase winding and can also emit sound. A new crossing at another link could follow either change. Moving the receiver changes the arrival time of the first acoustic pulse, and replaying that pulse at the same final winding tests whether it suffices. Tracking vortices is necessary to exclude passage of the original defect. These are five proposals with distinct discriminating observations. The cited work motivates the questions, and independent review will assess whether each has already been posed or answered."
+  },
+  "started": "2026-12-02T15:12:46Z",
+  "finished": "2026-12-02T15:22:16Z",
+  "candidates": [
+    {
+      "domain": "Biology - plant hydraulics",
+      "headline": "Does a refilled connection between water vessels remember which way air crossed it?",
+      "question": "After air crosses a shared pit field between two sunflower xylem vessels and the vessels refill, does the pressure difference required for a second crossing depend on whether air approaches from the original side or the opposite side?",
+      "alternatives": [
+        "Can one air-seeding event leave a refilled sunflower vessel pair easier to cross in one direction?",
+        "Does reversing the gas donor change the repeat air-seeding threshold of the same pit field compared with keeping the original donor?"
+      ],
+      "motivation": "Embolism can temporarily weaken the refilled water-conducting tissue of sunflower stems. If the first crossing leaves a directional change at a vessel-to-vessel connection, two tissues with the same overall loss of resistance could route their next embolism differently.",
+      "presuppositions": [
+        "A directly connected pair of sunflower vessels can be isolated, their shared pit field verified and alternative gas paths and leaks excluded.",
+        "The pair can be refilled and remeasured over a fixed recovery interval with enough resolution to distinguish a threshold change from trapped gas and measurement variability."
+      ],
+      "answer_test": "Randomize which member of each mapped pair receives gas for the first crossing. After refilling at matched pressure, sap composition and recovery time, independently randomize the donor for the second crossing. Estimate the mean second-minus-first threshold for each of the four direction sequences. Balance original donor identities, report censored crossings and refill failures, and compare with virgin pairs and liquid-only pressure controls. Image for residual gas. A difference between same- and reverse-direction histories that follows the randomized first direction supports directional memory. If both directions weaken equally and the confidence interval excludes a specified fraction of the virgin threshold, the test bounds directional fatigue for that recovery time.",
+      "significance": "The result would show whether the direction of a previous embolism contributes to the next path gas can take through rehydrated tissue. The pressure result alone would not establish a particular membrane deformation or pore.",
+      "nearest_prior": "Stiller and Sperry measured cavitation fatigue and recovery in sunflower stems. Choat and colleagues measured seeding pressures at a shared pit field in other species. Neither comparison crosses first and second donor direction after refill in the same sunflower connection. A prior project proposal concerns gas movement during freezing in birch.",
+      "depth": {
+        "object_test": "The answer would be a fact about history-dependent passage of gas through the connection between plant water vessels.",
+        "deletion_test": "Whether gas next crosses a refilled pit field at a different pressure from the other side depends on the tissue's physical state.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/jexbot/53.371.1155",
+          "first_author": "Stiller",
+          "year": 2002,
+          "title": "Cavitation fatigue and its reversal in sunflower (Helianthus annuus L.)"
+        },
+        {
+          "id": "doi:10.1093/jxb/erh173",
+          "first_author": "Choat",
+          "year": 2004,
+          "title": "Changes in pit membrane porosity due to deflection and stretching: the role of vestured pits"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - animal navigation",
+      "headline": "Does correcting one remembered food direction turn a desert ant's route to another?",
+      "question": "In Cataglyphis fortis foragers that know two food sites, does a verified correction of the outbound bearing to one site shift the first outbound bearing toward the other in the same rotational direction before that site is revisited?",
+      "alternatives": [
+        "Does an ant apply part of a signed route correction learned at one feeder to a second unvisited goal?",
+        "After mismatched outward and homeward journeys shift the remembered heading to feeder A, how much of that rotation appears when the ant next sets out for feeder B?"
+      ],
+      "motivation": "Desert ants can use two remembered food vectors and recalibrate a vector after incompatible outgoing and return journeys. A correction could stay with the goal where the error occurred, or alter the frame in which multiple remembered directions are expressed.",
+      "presuppositions": [
+        "Separate nondirectional cues allow reliable retrieval of each goal without supplying an azimuth, and ants retain the second goal across the training interval.",
+        "Clockwise and counterclockwise displacements on route A produce measurable, opposite corrections at A in a matched validation group."
+      ],
+      "answer_test": "Balance feeder geometry and cue identity, train two distinct headings, then displace the ant only between the outbound and inbound legs at A. Following nest re-entry, randomly probe either A or B once without food, directional cues or guiding landmarks. Compare signed shifts with handled controls and reverse the imposed mismatch across groups. In addition to initial heading, record the search endpoint. Use multiple angular separations to distinguish a shared rotation from a shared shift in expected goal position. Compare with a neutral steering or newly integrated home-vector probe to detect a global steering bias. Report the B shift relative to the verified A shift with uncertainty, including partial transfer and a bound on transfer if B is unchanged.",
+      "significance": "This distinguishes location-specific calibration from a directional correction expressed across remembered destinations. A behavioral transfer by itself does not locate the change within the ant's nervous system.",
+      "nearest_prior": "Wehner and colleagues measured recalibration on discrepant journeys. Two-feeder experiments demonstrated a new route between remembered goals. Neither result establishes whether a correction at one familiar goal transfers before renewed experience at another. An earlier ledger proposal concerns recognition of a route junction from panoramic views.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a foraging animal propagates a spatial error across memories of different destinations.",
+        "deletion_test": "An ant leaving its nest takes a physical bearing whose dependence on prior navigation errors exists regardless of any experiment.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/s00359-002-0340-8",
+          "first_author": "R. Wehner",
+          "year": 2002,
+          "title": "Calibration processes in desert ant navigation: vector courses and systematic search"
+        },
+        {
+          "id": "doi:10.1007/s00359-024-01725-2",
+          "first_author": "Voegeli",
+          "year": 2024,
+          "title": "Vector-based navigation in desert ants: the significance of path-integration vectors"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - respiratory mechanics in emphysema",
+      "headline": "Can a diseased lung take air in through one lobar bronchus and return part of it through the other?",
+      "question": "In an emphysematous human left lung with patent collateral connections and both lobar bronchi open at equal upstream pressures, can repeated tidal breaths produce sustained net gas entry through one bronchus and equal net exit through the other?",
+      "alternatives": [
+        "Can open lobes in emphysema form a circulating gas pathway over full breathing cycles while the amount of gas in each lobe repeatedly returns to baseline?",
+        "Can a native interlobar connection carry a persistent net tidal flow when neither lobar bronchus is obstructed or valved?"
+      ],
+      "motivation": "Emphysematous lungs can have low-resistance passages between lobes. Different time constants can shift gas back and forth during a breath. A different possibility is that changing resistance during inspiration and expiration converts that oscillation into net circulation over complete breaths.",
+      "presuppositions": [
+        "A pleura-intact two-lobed explant with a confirmed collateral connection can be brought to a reproducible periodic state, with stable end-cycle gas content in each lobe and external leaks bounded.",
+        "Both patent bronchi can be measured bidirectionally at nearly equal upstream pressures without the measuring system imposing a directional resistance sufficient to produce the effect."
+      ],
+      "answer_test": "In nonperfused human left-lung explants, drive negative-pressure tidal cycles around a stable baseline. Integrate mass-corrected flows separately at both bronchi and verify lobar volumes, end-cycle pressures, temperature and humidity. Require opposing nonzero net flows with negligible summed imbalance, repeatable across breaths and larger than the leak and drift bounds. Swap meters and connections, check that the sign follows anatomy, and repeat in independent lungs. Include complete-fissure controls and an apparatus-only calibration. Estimate the net volume per breath as a fraction of tidal volume. If only within-breath redistribution occurs, a tight interval around zero bounds net circulation for that drive and preparation.",
+      "significance": "If this circuit exists, a lobe's inspiratory and expiratory pathways can differ systematically even with both airways open. A positive explant finding would establish the mechanical possibility and leave frequency and gas-exchange consequences in patients for separate work.",
+      "nearest_prior": "Hogg and colleagues measured collateral resistance, Higuchi and colleagues selectively inflated lobes in explanted emphysematous lungs, and Gesierich and colleagues studied flow during assessment with an occluding catheter and one-way outlet. These measurements establish access to a collateral path under imposed boundary conditions. They do not quantify full-cycle net transfer with both native bronchi open.",
+      "depth": {
+        "object_test": "The answer would be a fact about full-cycle redistribution of gas in structurally diseased human lungs.",
+        "deletion_test": "If changes in airway resistance during a breath rectify gas flow, the net movement across a collateral connection exists even without instruments.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1172/JCI105999",
+          "first_author": "Hogg",
+          "year": 1969,
+          "title": "The resistance of collateral channels in excised human lungs"
+        },
+        {
+          "id": "doi:10.1136/thx.2005.051219",
+          "first_author": "Higuchi",
+          "year": 2006,
+          "title": "Relation of interlobar collaterals to radiological heterogeneity in severe emphysema"
+        },
+        {
+          "id": "doi:10.1183/13993003.01973-2015",
+          "first_author": "Gesierich",
+          "year": 2016,
+          "title": "Collapse phenomenon during Chartis collateral ventilation assessment"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - cardiac electrophysiology",
+      "headline": "Does the ventricle reacquire a familiar electrical recovery pattern faster?",
+      "question": "After measurable repolarization changes from ventricular pacing have faded, does a brief second exposure from the same site restore that site's recovery pattern more quickly than the same exposure after priming at a different site?",
+      "alternatives": [
+        "Does prior pacing leave human ventricles selectively more responsive to a previously experienced activation sequence once their resting recovery map returns to baseline?",
+        "Is the early response to a fixed pacing sequence larger after prior exposure to that sequence than after comparable exposure at another ventricular site?"
+      ],
+      "motivation": "Repeated abnormal activation can produce accumulating T-wave changes during subsequent native beats. Residual remodeling could facilitate a range of later responses, or could selectively favor re-expression of one experienced recovery pattern even after its observable signature fades.",
+      "presuppositions": [
+        "Two accessible ventricular sites give reproducibly distinguishable recovery maps at the same pacing rate, and native ventricular conduction can be measured consistently between exposures.",
+        "A recovery window exists in which baseline maps are stable within measured bounds and regional changes on short re-exposure are detectable."
+      ],
+      "answer_test": "Where two sites are already available for electrophysiological measurement, independently allocate first and second exposures to site A or B with a rate-matched atrial-primed control for each test site. Match pulse counts and timing. Confirm recovery in both the T vector and regional maps. Use fixed early probe durations and identical native-conduction beat windows to estimate the time course of the map's projection onto an independently defined test-site pattern. Compare AA against BA and BB against AB. Require faster or stronger early reacquisition in both repeat-site comparisons and against unprimed responses. First-exposure-only controls bound drift and delayed additive effects. Equal enhancement across sites would support general priming. Undetectable changes during the probe leave selectivity unresolved.",
+      "significance": "The answer would distinguish a lasting pattern-specific response to past ventricular activation from a generalized history effect. It would sharpen the meaning of apparently recovered repolarization before another episode of abnormal activation.",
+      "nearest_prior": "Goyal and colleagues documented accumulation after repeated ventricular trains. Chiale and colleagues studied pacing-induced modification of existing T-wave abnormalities, and Marrus and colleagues mapped regional remodeling following one pacing history. Reacquisition after observable washout requires comparisons at the same second site with different first-site histories.",
+      "depth": {
+        "object_test": "The answer would be a fact about persistence and specificity of activation-dependent changes in human ventricular repolarization.",
+        "deletion_test": "The speed with which myocardial recovery patterns respond to a previously experienced activation sequence is a property of living tissue and its history.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/j.1540-8167.1998.tb00912.x",
+          "first_author": "Goyal",
+          "year": 1998,
+          "title": "Changes in Cardiac Repolarization Following Short Periods of Ventricular Pacing"
+        },
+        {
+          "id": "doi:10.1007/s10840-010-9473-9",
+          "first_author": "Chiale",
+          "year": 2010,
+          "title": "Reversal of primary and pseudo-primary T wave abnormalities by ventricular pacing. A novel manifestation of cardiac memory"
+        },
+        {
+          "id": "doi:10.1161/CIRCEP.112.970491",
+          "first_author": "Marrus",
+          "year": 2012,
+          "title": "Repolarization Changes Underlying Long-Term Cardiac Memory Due to Right Ventricular Pacing"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - ultracold superfluid dynamics",
+      "headline": "Can the sound from one phase slip trigger a second slip elsewhere on a superfluid ring?",
+      "question": "In a ring-shaped Bose condensate with two weak links, can the first acoustic pulse from a resolved phase slip at one link transiently increase the probability of a new vortex crossing at the other above that for the same post-slip winding without the pulse?",
+      "alternatives": [
+        "Does moving a second weak link around a superfluid ring move an excess of vortex crossings to the independently measured sound-arrival time from the first slip?",
+        "Can a local loss of circulation trigger another slip through a traveling sound pulse even after accounting for the resulting change of persistent current?"
+      ],
+      "motivation": "A phase slip changes the circulation around a whole ring. A slip can also radiate sound. If a nearby weak link subsequently slips, shared drive, the new winding and the arrival of a local disturbance are distinct explanations with different timing predictions.",
+      "presuppositions": [
+        "A first crossing can be localized and timed in repeated realizations with held barrier settings, and a pulse leaving it can be distinguished from preparation transients, a moving vortex and reflections.",
+        "At the destination, a new vortex crossing can be distinguished from arrival of the original defect. A time interval exists between the direct acoustic arrival along the shorter arc and later arrivals."
+      ],
+      "answer_test": "Prepare matched rings at fixed temperature, density and barrier settings. Select spatially identified spontaneous slips at the source after preparation transients have died away. Calibrate acoustic travel times independently for both directions at the measured background flow, then vary the short-arc length while holding the receiving link's local state and baseline slip rate fixed. In predetermined first-arrival windows, estimate the conditional hazard of a newly nucleated crossing at the receiver, score its sign, and track the original vortex separately. Compare with rings quietly prepared at the same final winding, time-shuffled events, and a calibrated replay of the measured incident pulse at that winding. An excess moving with acoustic arrival and reproduced by replay supports acoustic triggering. A narrow null with resolved sound, verified detector sensitivity and adequate crossing counts bounds the effect in that regime. Distance dependence alone cannot exclude propagation of a material defect.",
+      "significance": "The answer would show whether dissipative transitions in an atomic superfluid can excite one another over a distance, beyond the coupling imposed by their common circulation.",
+      "nearest_prior": "Xhani and colleagues analyzed vortex formation and acoustic emission at a single atomic junction. A. C. Mathey and L. Mathey studied circulation fluctuations produced by phonons from barrier initialization and motion in a ring. Gan and colleagues studied two movable junctions in a closed condensate. The proposed comparison conditions on a resolved source slip at fixed settings and measures the first remote crossing relative to the sound travel time.",
+      "depth": {
+        "object_test": "The answer would be a fact about retarded coupling between localized topological transitions in a compressible quantum fluid.",
+        "deletion_test": "An acoustic disturbance and a vortex propagate through a condensate according to its physical dynamics even without a description in terms of circuit elements.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.124.045301",
+          "first_author": "Xhani",
+          "year": 2020,
+          "title": "Critical Transport and Vortex Dynamics in a Thin Atomic Josephson Junction"
+        },
+        {
+          "id": "doi:10.1088/1367-2630/18/5/055016",
+          "first_author": "Mathey",
+          "year": 2016,
+          "title": "Realizing and optimizing an atomtronic SQUID"
+        },
+        {
+          "id": "doi:10.1103/3249-x994",
+          "first_author": "Gan",
+          "year": 2026,
+          "title": "Josephson dynamics in two-dimensional ring-shaped condensates"
+        }
+      ]
+    }
+  ]
+}
