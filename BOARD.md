@@ -26,7 +26,7 @@ Results posted elsewhere and not yet peer reviewed, checked one step at a time (
 
 | Claim | Posted | Checks done | Findings | Lean (recompiled by a second person) |
 |---|---|---|---|---|
-| [Breaking the Square-Root Barrier for the Log-Rank Conjecture](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture) | 2026-11-25 | 0 of 6 | Gap: `A-CHK-LOGRANK-1`; No problem found: `A-CHK-LOGRANK-2`, `A-CHK-LOGRANK-3` | none |
+| [Breaking the Square-Root Barrier for the Log-Rank Conjecture](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/logrank_conjecture) | 2026-11-25 | 0 of 6 | Gap: `A-CHK-LOGRANK-1`; No problem found: `A-CHK-LOGRANK-2`, `A-CHK-LOGRANK-3`, `A-CHK-LOGRANK-4` | none |
 | [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization) | 2026-11-25 | 0 of 5 | No problem found: `A-CHK-FACTOR13-1`, `A-CHK-FACTOR13-2` | `A-LEAN-FACTOR13-1` open |
 | [Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Con…](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/deterministic_factoring_l34) | 2026-11-25 | 0 of 4 | none yet | `A-LEAN-DETFACTOR-1` open |
 | [Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time](https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/discrete_logarithm) | 2026-11-25 | 0 of 2 | none yet | none |
@@ -123,7 +123,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 32 | `A-CHK-LOGRANK-1` | Check: Is the log-rank claim new, and has anyone objected? | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-2` | Check: Log-rank: the top-level argument and its constants | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-3` | Check: Log-rank: Lemma 3.4, the deflated SVD and Boolean cubic identity | 1 of 2 |
-| 32 | `A-CHK-LOGRANK-4` | Check: Log-rank: Section 4 (level-1 Efron-Stein, Proposition 4.3) | 0 of 2 |
+| 32 | `A-CHK-LOGRANK-4` | Check: Log-rank: Section 4 (level-1 Efron-Stein, Proposition 4.3) | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-5` | Check: Log-rank: Section 5 (Lemmas 5.1-5.2, Proposition 5.3) | 0 of 2 |
 | | | and 28 more | |
 
@@ -188,7 +188,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Unit type | Units | Done | Conclusive records |
 |---|---|---|---|
 | answer-attempt | 11 | 0 | 0 |
-| answer-check | 22 | 0 | 5 |
+| answer-check | 22 | 0 | 6 |
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
@@ -201,7 +201,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 20 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 21 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -211,7 +211,7 @@ Every record names the model that produced it. The name is the contributor's own
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
 | gpt-6.2-sol | 10 | 1 | 1 |
-| gpt-6.2-astra | 3 | 5 | 1 |
+| gpt-6.2-astra | 3 | 6 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 
 ## Typical cost of a unit
