@@ -215,6 +215,42 @@ good = (all(x.startswith("REFUSED") for x in refused) and "UQ-20261101-02: Endor
 print("ok   expert endorsement: a badge with the expert's words that changes no status, named only with consent, and "
       "a record that breaks a rule is refused" if good else f"FAIL endorsement {refused} {anon} {t3} {t4} {shown}")
 if not good: FAILS.append(("endorsement", "", ""))
+# Plain explanation of an admitted question (verify/UNITS.md, Legibility): ledger/legibility.json, beside the
+# append-only ledger. The open questions page shows it next to the question as posed; one that breaks a rule is refused.
+os.makedirs(f"{R}/ledger/tools", exist_ok=True)
+shutil.copy(f"{SRC}/ledger/tools/make-index.py", f"{R}/ledger/tools/make-index.py")
+with open(f"{R}/ledger/unasked-ledger.md", "w") as f:
+    f.write("# Ledger\n\n" + entry(1, "Rejected", "An unrelated question about colourings that was rejected long ago?",
+                                     "An unrelated question about colourings that was rejected long ago?")
+            + "\n---\n\n" + entry(2, "Provisional", "A reworded headline for the first candidate, as a judge might write it?",
+                                   cands[0]["question"]) + "\n---\n")
+subprocess.run([sys.executable, "-I", f"{R}/ledger/tools/make-index.py"], capture_output=True, text=True)
+LEGF = f"{R}/ledger/legibility.json"
+PLAIN = "It asks how the palindromic colourings at the extremal length behave as t grows. " * 5
+def plain(q="UQ-20261101-02", **ch):
+    rec = {"reader": "a combinatorialist", "text": PLAIN, "written_by": "selftest", "date": "2026-12-02"}
+    rec.update(ch)
+    json.dump({q: {k: v for k, v in rec.items() if v is not None}}, open(LEGF, "w"))
+    r = subprocess.run([sys.executable, "-I", f"{R}/verify/site_data.py", "--legibility"], capture_output=True, text=True)
+    return r.stdout + r.stderr, r.returncode
+refused = [plain(text="Too short."), plain(text="<what it asks " + "x" * 300 + ">"), plain(reader="a layperson"),
+           plain(reader=None), plain(date="today"), plain(written_by=None), plain(q="UQ-20261101-01"),
+           plain(q="UQ-20990101-01")]
+ok_out, ok_code = plain()
+qd = subprocess.run([sys.executable, "-I", f"{R}/verify/questions_data.py"], capture_output=True, text=True).stdout
+row = [r for r in json.loads(qd.split("window.QUESTIONS_DATA = ", 1)[1].rstrip().rstrip(";"))["questions"]
+       if r["id"] == "UQ-20261101-02"]
+json.dump({}, open(LEGF, "w"))
+r = subprocess.run([sys.executable, "-I", f"{R}/verify/site_data.py", "--legibility"], capture_output=True, text=True)
+shutil.rmtree(f"{R}/ledger")
+good = (all(x[0].startswith("REFUSED") for x in refused) and ok_code == 0 and "1 of 1 admitted" in ok_out
+        and row and row[0]["plain"]["reader"] == "a combinatorialist" and row[0]["plain"]["text"] == PLAIN.strip()
+        and row[0]["text"] == cands[0]["question"]
+        and r.returncode == 1 and "no plain explanation yet: UQ-20261101-02" in r.stdout)
+print("ok   plain explanation: an admitted question's explanation reaches the open questions page beside the question "
+      "as posed, one that breaks a rule is refused, and a missing one is listed" if good
+      else f"FAIL plain explanation {refused} {ok_out} {row} {r.stdout}")
+if not good: FAILS.append(("plain-explanation", "", ""))
 # Typical cost: a median over contributors, each counted once. carol alone filed the three ask-verify records above,
 # so the seed figure still stands; made-up rows then check the median, the per-model figure and the wording.
 sys.path.insert(0, f"{R}/verify"); import costs as C

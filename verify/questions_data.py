@@ -10,7 +10,8 @@ split into ninety pieces is one row. Four kinds of question, each read from the 
   landmark    well-known open problems                     problems/open.json
   literature  posed in print and still open                ledger/routed-open-problems.md
   new         candidate questions that have survived so far  ledger/INDEX.md (Provisional and Validated rows), with
-                                                           an optional expert badge from ledger/endorsements.json
+                                                           an optional expert badge from ledger/endorsements.json and
+                                                           the plain explanation from ledger/legibility.json
   check       a claimed result waiting for outside checks  answer/results.json and its units, and the claims posted
                                                            elsewhere in answer/outside-claims.json
 
@@ -133,6 +134,7 @@ def main():
     probs = P.load(U.ROOT)
     led = ledger_questions()
     endorsed = S.endorsements()      # raises on a record that breaks a rule, which stops the build
+    plain = S.legibility()           # the same: an explanation that breaks a rule stops the build
     res = json.load(open(os.path.join(U.ROOT, "answer", "results.json")))
     res_rows = {r["claim"]: r for r in S.results(units)}
     outside = U.outside_claims()
@@ -199,7 +201,7 @@ def main():
         full = e["full"] or e["short"]
         recs = endorsed.get(eid, [])
         add(eid, "new", S.field_of(e["domain"]), e.get("headline") or first_sentence(full), full, us,
-            badge=e["status"], domain=e["domain"], endorsed=S.endorsed_by(recs) if recs else "",
+            badge=e["status"], domain=e["domain"], endorsed=S.endorsed_by(recs) if recs else "", plain=plain.get(eid),
             endorsement=[{"by": ", ".join(x for x in (r.get("name"), r.get("role")) if x) or "An expert, not named "
                           "here", "date": r["date"], "agreement": r["agreement"]} for r in recs])
 
