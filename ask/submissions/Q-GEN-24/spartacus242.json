@@ -1,0 +1,229 @@
+{
+  "unit": "Q-GEN-24",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 7640646,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Plant and vertebrate developmental biologists, metabolic and vascular researchers, and physicists working on floating elastic sheets",
+    "text": "A plant root has two possible sides on which a lateral branch can start. Tracking a prebranch site before either side commits lets us ask what happens when the usually favored wet side is blocked: is the opportunity lost or is a branch initiated across the root at that same location? Both sides must first be shown to be competent at the moisture levels tested. In the zebrafish sheath, opposite patches of mineralizing cells grow together. When the two rows are misaligned, the nearest seed and the oldest seed can be different. Following cells through actual ring closure would distinguish a change in the identity of the partner from a passing contact or merger of two entire segments.\n\nFor post-bypass hypoglycemia, an early glucagon pulse could raise glucose at the time yet reduce the incremental effect of another pulse later. Comparing late pulse with late sham separately after each early condition subtracts the ongoing effect of the first pulse. Liver glycogen and an independent check on the tissue source of released glucose matter for interpreting the mechanism. For intestinal angiodysplasia, cleaved subunits of von Willebrand factor can remain incorporated into circulating multimers. Holding multimer size and concentration fixed while altering the abundance of cleavage-bearing forms tests an effect that a size profile can miss. The endpoint is a connected lumen that conducts flow. A culture result alone cannot establish the cause of a patient's lesions.\n\nFor the folded sheet, the starting fact is equality of static energy at fixed shortening in the ideal long-sheet model. Energy reflected by an incident wave is insensitive to a mere translation of the fold but depends on motion of the liquid and sheet. A comparison across fold shapes, with end effects and weight under control, tests whether dynamic equivalence accompanies static degeneracy. Each proposed question identifies a physical or physiological outcome and a limit on what can be inferred from the comparison."
+  },
+  "started": "2026-12-02T15:42:47Z",
+  "finished": "2026-12-02T15:52:26Z",
+  "candidates": [
+    {
+      "domain": "Biology - plant root development",
+      "headline": "Can a root redirect a planned branch to its less-wet side?",
+      "question": "At a marked prebranch site in Arabidopsis exposed to a persistent cross-root moisture gradient, does selectively preventing founder-cell specification at the wetter xylem pole increase the chance that the opposite pole initiates a lateral root at that same site?",
+      "alternatives": [
+        "Can the less-wet side take over a branching opportunity when cells on the wetter side cannot become founders?",
+        "Does a fixed moisture gradient gate the two sides independently, or can disabling the favored pole reassign branch initiation across the root at the same axial position?"
+      ],
+      "motivation": "Roots preferentially place lateral branches toward available water. Both poles belong to the same longitudinal branching zone, and opposite-facing primordia can occur in some mutants. The normal moisture bias could reflect independent local thresholds or a choice that can be redirected before one pole commits.",
+      "presuppositions": [
+        "Both moisture levels support lateral-root initiation in uniform-moisture controls, and the gradient biases which pole initiates without making the less-wet pole incapable of doing so.",
+        "A prebranch site can be marked before founder fate is established. Selective and reversible suppression on one side can be verified without direct perturbation of the other pole or altered water availability there."
+      ],
+      "answer_test": "Track cell coordinates and founder fate at both poles from before selection through the first formative divisions. Compare a temporary early wet-pole block to a sham at matched marked sites. Mirror the gradient, monitor curvature, water status and elongation, and include a late intervention and uniform-moisture controls. Score all sites as neither, favored only, opposite only or both. An increase in opposite-pole initiation within the same marked cohort relative to sham shows functional reallocation. Branches at newly marked positions farther along the root cannot count as replacements. A precise null after effective early blockade, with retained opposite-pole competence, bounds reallocation under this gradient. A positive result alone cannot identify the signaling molecule.",
+      "significance": "This would establish whether uneven water supply can allocate a shared developmental opportunity across the root, which changes how plants can maintain branching when a locally favored site fails.",
+      "nearest_prior": "Bao and colleagues identified moisture-dependent patterning before branch emergence. Orosa-Puente and colleagues identified an asymmetric transcriptional pathway. De Smet and colleagues reported opposite initiation and altered division restriction in an ACR4 mutant. These studies motivate testing conditional replacement at a premarked site while the original moisture gradient persists.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the two sides of a developing root compete for the same branching opportunity.",
+        "deletion_test": "A root growing across heterogeneous water supplies either redirects a missed branch to the other side of that growth zone or loses it, independent of how the site is labeled.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1400966111",
+          "first_author": "Bao",
+          "year": 2014,
+          "title": "Plant roots use a patterning mechanism to position lateral root branches toward available water"
+        },
+        {
+          "id": "doi:10.1126/science.aau3956",
+          "first_author": "Orosa-Puente",
+          "year": 2018,
+          "title": "Root branching toward water involves posttranslational modification of transcription factor ARF7"
+        },
+        {
+          "id": "doi:10.1126/science.1160158",
+          "first_author": "De Smet",
+          "year": 2008,
+          "title": "Receptor-Like Kinase ACR4 Restricts Formative Cell Divisions in the Arabidopsis Root"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - vertebral skeletal patterning",
+      "headline": "Does a head start change which patches join to form a vertebral ring?",
+      "question": "In the developing zebrafish notochord sheath, can reversing the onset order of two neighboring dorsal mineralizing patches change which one joins the same ventral patch into a lasting ring when the initial seed positions are matched?",
+      "alternatives": [
+        "When two dorsal patches could complete a ventral patch's ring, can an earlier start allow the more distant dorsal seed to become its partner?",
+        "At the same positions on the notochord, does changing the relative age of dorsal seeds alter the pairing observed after the mineralizing ring closes?"
+      ],
+      "motivation": "Mineralizing regions normally begin as patches on opposite sides of the notochord sheath and join around it. When the dorsal and ventral rows are misaligned, the closest seed center and the first expanding front need not belong to the same patch.",
+      "presuppositions": [
+        "Sites with two plausible partners can be identified before the patches meet, and each seed can be followed in coordinates attached to the growing sheath.",
+        "Initiation order can be altered or compared independently enough of seed spacing, attachment geometry, strain and loss of competence to estimate its effect on eventual pairing."
+      ],
+      "answer_test": "Track the onset, seed positions, advancing edges and lineages of all three patches on an unwrapped three-dimensional image of the sheath. Compare geometrically matched configurations with opposite onset orders, including a validated local timing perturbation and sham. Measure strain and attachment recovery, and track through closure and mineral deposition. Count a changed persistent partner separately from a brief contact, a fused double segment or complete failure of closure. If the more distant seed becomes the final partner preferentially when it starts first, relative timing helps assign rings. Continued nearest-seed pairing despite a verified head start that lets the farther front reach the encounter region bounds the timing contribution. If timing and deformation covary, causality remains open.",
+      "significance": "The answer would tell how a repeating skeletal pattern handles errors in the alignment of its two sides during assembly.",
+      "nearest_prior": "Wopat and colleagues followed dorsal and ventral seeds through fusion and found altered segmentation when muscle boundaries were disorganized. Lleras Forero and colleagues documented later correction and fusion of segment patterns. An earlier project proposal asks when a skipped site initiates. Here the outcome is the identity of the partner incorporated into a ring after seeds have formed.",
+      "depth": {
+        "object_test": "The answer would be a fact about the rule by which growing tissue domains assemble into vertebral segments.",
+        "deletion_test": "When competing patches expand through the living sheath, their timing and geometry determine which cells ultimately belong to each ring.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.devcel.2024.04.013",
+          "first_author": "Wopat",
+          "year": 2024,
+          "title": "Notochord segmentation in zebrafish controlled by iterative mechanical signaling"
+        },
+        {
+          "id": "doi:10.7554/eLife.33843",
+          "first_author": "Lleras Forero",
+          "year": 2018,
+          "title": "Segmentation of the zebrafish axial skeleton relies on notochord sheath cells and not on the segmentation clock"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - post-bariatric glucose regulation",
+      "headline": "Does an early glucagon surge weaken the liver's later defense against falling glucose?",
+      "question": "In adults with postprandial hypoglycemia after Roux-en-Y gastric bypass, does a meal-sized early glucagon pulse reduce the incremental hepatic glucose release elicited by a second pulse about an hour later at matched falling glucose and insulin levels?",
+      "alternatives": [
+        "Does prior exposure to an early glucagon peak change how much glucose the liver releases for an identical later rise in glucagon after gastric bypass?",
+        "Could the order of two physiological glucagon signals help explain weak late glucose counterregulation after bypass even when circulating glucagon is abundant?"
+      ],
+      "motivation": "Early post-meal glucagon can be associated with a higher subsequent glucose nadir. Yet a bypass cohort showed blunted endogenous glucose production during prandial hypoglycemia despite high glucagon. An immediate beneficial effect and reduced responsiveness to a later signal can coexist.",
+      "presuppositions": [
+        "Early and late hormone exposures can be varied independently under clinical research supervision with comparable glucose, insulin and meal-related substrate histories.",
+        "Baseline glycogen can be standardized across study days. Tracer kinetics, hepatic glycogen measurements and metabolic controls can distinguish altered endogenous release from altered appearance of ingested glucose."
+      ],
+      "answer_test": "Use a randomized within-person comparison of early pulse or basal replacement crossed with identical late pulse or late sham. Match glucose and insulin trajectories and measure achieved glucagon, counterregulatory hormones, meal appearance and endogenous glucose production. Compare late pulse-minus-sham release between early conditions. Follow liver glycogen before each phase and through the late response. A reproducible negative interaction indicates carryover. Lower pre-probe stores would implicate substrate availability as a possible mediator. A storage-independent claim needs overlapping glycogen and corroborating liver-specific evidence, since whole-body tracer appearance also includes renal production. A precise null bounds carryover at the selected interval and exposure.",
+      "significance": "The result would distinguish a history-dependent reduction in the response to glucagon from an ongoing reduction at all comparable meal stages. It concerns a physiological mechanism in symptomatic patients.",
+      "nearest_prior": "Studies have associated early hormone responses with the later nadir and documented blunted prandial glucose production in postsurgical participants. Repeated glucagon dosing has also been studied in type 1 diabetes. Those comparisons leave the early-by-late interaction in symptomatic bypass patients unresolved.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a prior hormone signal changes subsequent glucose counterregulation after gastric bypass.",
+        "deletion_test": "The liver's available substrate and its response to successive endogenous glucagon signals affect glucose release whether or not the signals are measured.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.3389/fendo.2020.608248",
+          "first_author": "Lobato",
+          "year": 2020,
+          "title": "A Potential Role for Endogenous Glucagon in Preventing Post-Bariatric Hypoglycemia"
+        },
+        {
+          "id": "doi:10.1016/j.metabol.2022.155199",
+          "first_author": "Salehi",
+          "year": 2022,
+          "title": "Prandial hepatic glucose production during hypoglycemia is altered after gastric bypass surgery and sleeve gastrectomy"
+        },
+        {
+          "id": "doi:10.2337/dc15-0754",
+          "first_author": "Castle",
+          "year": 2015,
+          "title": "Effect of Repeated Glucagon Doses on Hepatic Glycogen in Type 1 Diabetes: Implications for a Bihormonal Closed-Loop System"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - intestinal vascular disease in aortic stenosis",
+      "headline": "Can cleaved clotting protein disrupt intestinal vessel formation despite normal multimer size?",
+      "question": "In severe aortic stenosis with small-bowel angiodysplasia and a normal proportion of large von Willebrand factor multimers, do circulating cleavage-bearing forms of the protein impair formation of continuous, perfusable lumens by human intestinal microvascular cells at their observed concentrations?",
+      "alternatives": [
+        "Can native von Willebrand factor bearing cleavage products impair intestinal capillary maturation even when the distribution of multimer sizes is preserved?",
+        "At matched concentration and multimer size, does the cleavage state of circulating von Willebrand factor from patients with aortic stenosis change the fraction of intestinal sprouts that form a patent lumen?"
+      ],
+      "motivation": "Intestinal vascular lesions can regress after valve replacement even in a cohort in which many patients had routine von Willebrand factor results within reference ranges. Cleavage-bearing forms can remain within multimers. A normal size distribution could therefore coexist with altered activity toward growing vessels.",
+      "presuppositions": [
+        "Native circulating fractions can be distinguished by cleavage state, and enriched and depleted preparations can be matched for total antigen, multimer size, carryover proteins and relevant clotting activity.",
+        "Donor-matched intestinal microvascular cultures can form sprouts with open, connected lumens under flow, and an assay can distinguish failed lumen formation from loss of cells or a change in sprout number."
+      ],
+      "answer_test": "Measure cleavage-bearing forms and multimer distributions in samples from patients with and without bowel lesions, including paired samples before and after clinically planned valve replacement. In a common plasma background compare natively isolated cleavage-enriched and cleavage-poor material at matched multimer distribution and antigen level. Use sham fractionation, targeted depletion and add-back at observed physiological abundances. Verify compositional separation with independent assays. Follow individual sprouts through lumen opening and perfusion under fixed flow, matrix and oxygen. Loss of patency with enriched material, rescue on depletion and return on add-back would establish direct circulating activity in this system. A narrow null bounds that activity at the concentrations tested. Paired patient imaging would test clinical concordance separately.",
+      "significance": "The result would distinguish a functional consequence of circulating protein cleavage from explanations involving simple multimer loss or deficient production by endothelial cells. Reproduction in culture would leave lesion causation in patients unresolved.",
+      "nearest_prior": "A valve-replacement cohort linked treatment to regression of intestinal lesions. A ventricular-assist-device study connected shear-generated VWF fragments to endothelial growth assays. Work on inherited deficiency documented abnormal lumen formation. None compares native cleavage states at a preserved large-multimer proportion in the proposed human disease subgroup.",
+      "depth": {
+        "object_test": "The answer would be a fact about the action of circulating von Willebrand factor species on intestinal microvascular maturation in valvular disease.",
+        "deletion_test": "The state of the circulating protein and the development of a hollow, perfusable vessel are properties of the patient's biology that exist apart from the assays.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1001/jamanetworkopen.2024.42324",
+          "first_author": "Goltstein",
+          "year": 2024,
+          "title": "Gastrointestinal Angiodysplasia Resolution After Transcatheter Aortic Valve Implantation"
+        },
+        {
+          "id": "doi:10.1161/CIRCHEARTFAILURE.117.004638",
+          "first_author": "Bartoli",
+          "year": 2018,
+          "title": "Clinical and In Vitro Evidence That Left Ventricular Assist Device\u2013Induced von Willebrand Factor Degradation Alters Angiogenesis"
+        },
+        {
+          "id": "doi:10.1182/blood.2025031558",
+          "first_author": "Constantinescu-Bercu",
+          "year": 2026,
+          "title": "Von Willebrand factor deficiency impairs angiogenesis via angiopoietin-2: relevance for gut angiodysplasia"
+        },
+        {
+          "id": "doi:10.1172/JCI115376",
+          "first_author": "Dent",
+          "year": 1991,
+          "title": "Heterogeneity of plasma von Willebrand factor multimers resulting from proteolysis of the constituent subunit."
+        }
+      ]
+    },
+    {
+      "domain": "Physics - hydroelastic waves",
+      "headline": "Can a weak wave distinguish two floating folds with the same static energy?",
+      "question": "At the same end shortening, do the symmetric and antisymmetric localized folds of a long, uniformly compressed floating elastic sheet have different reflected-energy spectra for small hydroelastic waves in the limit of negligible boundary and sheet-weight effects?",
+      "alternatives": [
+        "Does the degeneracy of two static floating-fold shapes extend to the fraction of incident wave energy each reflects?",
+        "Can a wave probing the same sheet at the same compression distinguish a fold with an even height profile from one with an odd profile by its energy reflection alone?"
+      ],
+      "motivation": "An ideal, weightless, inextensible floating strip admits a continuous family of equal-energy folds before self-contact. Its symmetric and antisymmetric members have distinct shapes. The symmetry is a property of the static folding problem. Whether the moving liquid and sheet respond equivalently to a small incident wave requires a dynamical test.",
+      "derivation": "A translated localized scatterer changes the phase of reflection even when it returns the same energy. Use reflected energy to eliminate this trivial effect. Equal total static energy does not by itself determine the small-oscillation operator or the motion set up in the liquid by each fold.",
+      "presuppositions": [
+        "Both smooth fold profiles can be prepared at matched end shortening on the same long homogeneous sheet and remain effectively stationary during a weak probe after the shaping force is removed.",
+        "A common propagating incident mode can be identified in the far field. Attenuation, finite-length splitting of the equilibria, weight and edge reflections can be measured or bounded."
+      ],
+      "answer_test": "In a deep bath, prepare and image each fold, match far-field force and sheet properties, and launch identical small wave packets at wavelengths spanning the fold width and the local wrinkle spacing. Measure the total backward energy flux over all reflected propagating modes, normalized by incident flux, before echoes return from the ends. Check both incident directions, the amplitude dependence, repeat preparations, and energy loss in a flat reference region. Repeat for longer strips and reduced effective weight. In parallel linearize coupled liquid and sheet dynamics about the two ideal profiles with distant outgoing-wave boundaries. A resolvable difference that survives these limits would separate static and dynamical equivalence. Agreement within uncertainty bounds the difference over the tested band. Exact equality across all frequencies would require a symmetry or spectral argument.",
+      "significance": "A difference would show that waves can distinguish members of a continuous family of equal-energy elastic equilibria. A demonstrated dynamical equivalence would constrain models of wave propagation on folded interfaces.",
+      "nearest_prior": "Diamant and Witten derived the static hidden symmetry. Gordillo and Knobloch studied equilibrium folds and finite-size energy splitting. Hydroelastic wake experiments measured wave dispersion on floating elastic sheets. None of these comparisons tests energy reflection from two members of the same localized-fold family.",
+      "depth": {
+        "object_test": "The answer would be a fact about which aspects of static fold symmetry survive the real dynamics of an elastic interface and the supporting liquid.",
+        "deletion_test": "Gravity, bending elasticity and the motion of liquid around the actual fold determine the energy carried by a reflected wave without reference to a model or measurement.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevE.88.012401",
+          "first_author": "Diamant",
+          "year": 2013,
+          "title": "Shape and symmetry of a fluid-supported elastic sheet"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.99.043001",
+          "first_author": "Gordillo",
+          "year": 2019,
+          "title": "Fluid-supported elastic sheet under compression: Multifold solutions"
+        },
+        {
+          "id": "doi:10.1103/PhysRevFluids.4.014808",
+          "first_author": "Ono-dit-Biot",
+          "year": 2019,
+          "title": "Hydroelastic wake on a thin elastic sheet floating on water"
+        }
+      ]
+    }
+  ]
+}
