@@ -28,6 +28,8 @@ Open problems (problems/, verify/problems.py):
     A-IMP-<unit>       two people who did not make the claim say whether an answer advances the problem it is linked to
 Askable now (ask/askable-now.json): results that make new questions possible to pose.
     Q-NOW-<seed>-1   five candidates that only this result makes askable  -> Q-RES-NOW-<seed>-1-1 .. -5, then as Q-GEN-n
+Suggested questions (ask/suggestions.json, from the issue form): a question a person asked, taken in by a maintainer.
+    Q-RES-SUG-<issue>-1  Gates 0-3 on it, as written; then as Q-RES-n-k. Its author can take no unit on it.
 Outside claims (answer/outside-claims.json): results posted elsewhere and not yet peer reviewed, checked step by step.
     A-CHK-<claim>-n    one bounded check of one claim: its literature, one section as a referee, or one computation
     A-LEAN-<claim>-n   opt-in, for contributors with Lean set up: formalize one step in Lean 4 and Mathlib   -> A-LEAN-<claim>-n-R
@@ -363,7 +365,7 @@ def outside_claims():
 
 
 ASKABLE = os.path.join(ROOT, "ask", "askable-now.json")
-NOW_PRIORITY = 38   # before an ordinary generate unit (40): a new result's questions are the ones nobody has asked yet
+NOW_PRIORITY = 30   # with research (30): ahead of every answering unit, since a new result's questions are the ones nobody has asked yet
 
 
 def askable_seeds():
@@ -396,6 +398,48 @@ def seed_askable():
     never rewritten, so its statement stays frozen even if the seed's entry changes."""
     units = load_all()
     return [write(now_unit(s)) for s in askable_seeds().values() if f"Q-NOW-{s['id']}-1" not in units]
+
+
+SUGGESTIONS = os.path.join(ROOT, "ask", "suggestions.json")
+FIVE_FIELDS = ("mathematics", "physics", "computer science", "biology", "medicine")
+
+
+def suggestions():
+    """The questions in ask/suggestions.json, in order. Raises ValueError on an entry the pipeline could not use, so a
+    bad entry stops the run instead of opening a unit nobody can work."""
+    if not os.path.exists(SUGGESTIONS):
+        return []
+    out = json.load(open(SUGGESTIONS, encoding="utf-8")).get("suggestions", [])
+    for s in out:
+        w = f"suggestions.json issue {s.get('issue')}"
+        if not isinstance(s.get("issue"), int) or s["issue"] < 1:
+            raise ValueError(f"{w}: issue must be the issue's number")
+        for k, n in (("handle", 1), ("question", 30), ("domain", 3), ("motivation", 30), ("test", 20), ("why", 20)):
+            if len(str(s.get(k, "")).strip()) < n:
+                raise ValueError(f"{w}: {k} must be at least {n} characters")
+        if not s["domain"].strip().lower().startswith(FIVE_FIELDS):
+            raise ValueError(f"{w}: domain must start with one of the five fields (LEDGER.md, DOMAIN SCOPE)")
+    return out
+
+
+def seed_suggestions():
+    """One research unit per suggested question that has none yet; safe to run again (advance runs it)."""
+    units = load_all()
+    ids = []
+    for s in suggestions():
+        uid = f"Q-RES-SUG-{s['issue']}-1"
+        if uid in units:
+            continue
+        cand = {"question": s["question"].strip(), "domain": s["domain"].strip(), "motivation": s["motivation"].strip(),
+                "presuppositions": [], "what_would_answer_it": s["test"].strip(), "why_it_matters": s["why"].strip(),
+                "suggested_by": s["handle"], "suggestion_issue": s["issue"]}
+        if s.get("priors"):
+            cand["priors_the_author_named"] = s["priors"]
+        ids.append(write({"id": uid, "type": "ask-research", "replicas": 1,
+                          "title": f"Research a suggested question: {cand['question'][:70]}"[:110],
+                          "statement": cand["question"], "inputs": {"candidate": cand, "area": cand["domain"]},
+                          "distinct_from_handles": [s["handle"]]}))
+    return ids
 
 
 def gen_tail(uid):
@@ -491,7 +535,7 @@ def lean_checked(u):
 # ---------- advance ----------
 
 def advance():
-    new = seed_problems() + seed_checks() + seed_askable()
+    new = seed_problems() + seed_checks() + seed_askable() + seed_suggestions()
     units = load_all()
 
     def add(u):
@@ -527,9 +571,10 @@ def advance():
             tail = u["id"][len("Q-RES-"):]
             rec = next(iter(s.values()))
             chain = u.get("distinct_from_units", []) + [u["id"]]
+            barred = {"distinct_from_handles": u["distinct_from_handles"]} if u.get("distinct_from_handles") else {}
             add({"id": f"Q-ADV-{tail}", "type": "ask-adversary", "replicas": 2,
                  "title": f"Attack: {u['statement'][:80]}", "statement": u["statement"],
-                 "inputs": {"research_unit": u["id"]}, "distinct_from_units": chain})
+                 "inputs": {"research_unit": u["id"]}, "distinct_from_units": chain, **barred})
             for p, prior in enumerate(rec["gate2"]["nearest_priors"], 1):
                 c = prior["citation"]
                 add({"id": f"Q-VER-{tail}-{p}", "type": "ask-verify", "replicas": 1,
@@ -538,7 +583,7 @@ def advance():
                                   f"it says what research unit {u['id']} says it says.",
                      "inputs": {"citation": c, "claim_in_record": prior.get("difference", ""),
                                 "research_unit": u["id"]},
-                     "distinct_from_units": [u["id"]]})
+                     "distinct_from_units": [u["id"]], **barred})
     for u in list(units.values()):
         if u["type"] == "ask-research" and done(u):
             tail = u["id"][len("Q-RES-"):]

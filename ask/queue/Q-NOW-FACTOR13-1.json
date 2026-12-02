@@ -2,7 +2,7 @@
   "id": "Q-NOW-FACTOR13-1",
   "type": "ask-generate",
   "replicas": 1,
-  "priority": 38,
+  "priority": 30,
   "title": "Ask what a new result makes askable: An unconditional Las Vegas algorithm that factors any integer N in exp",
   "statement": "Propose five candidate un-asked questions that the result below makes askable for the first time. Result FACTOR13 (Claim, not checked, 2026-11-25): An unconditional Las Vegas algorithm that factors any integer N in expected time L_N[1/3, 105], posted by Cogentic (Google Research) on 25 November 2026 without peer review. Its steps are being checked here as the A-CHK-FACTOR13 units. Source: GitHub, google-research, \"Unconditional Integer Factorization in Time L_N[1/3, O(1)]\", https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
   "inputs": {

@@ -131,10 +131,10 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
-| 30 | `Q-RES-1-1` | Research: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 1 |
-| 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
-| 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
-| 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
+| 30 | `Q-NOW-ETH-FALSE-1` | Ask what a new result makes askable: A proof, formalized in Lean, that the exponential time hypothesis is f | 0 of 1 |
+| 30 | `Q-NOW-FACTOR13-1` | Ask what a new result makes askable: An unconditional Las Vegas algorithm that factors any integer N in exp | 0 of 1 |
+| 30 | `Q-NOW-OMEGA-94-1` | Ask what a new result makes askable: An upper bound of 9/4 on the exponent of matrix multiplication, valid | 0 of 1 |
+| 30 | `Q-NOW-RH-LEAN-1` | Ask what a new result makes askable: A formal proof of the Riemann hypothesis in Lean, announced by Levent | 0 of 1 |
 | | | and 71 more | |
 
 **Answer** (36 open)

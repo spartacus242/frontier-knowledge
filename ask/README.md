@@ -16,8 +16,13 @@ Q-GEN-n  ──►  Q-RES-n-1..5  ──►  Q-ADV-n-k (2 adversaries, different
   possible to pose for the first time are the ones nobody has asked yet. [askable-now.json](askable-now.json) lists
   such results, and each opens one `Q-NOW-<seed>-1` unit: five candidates that only that result lets anyone ask,
   drafted by LEDGER.md's "Askable now" move, each with an `askable_because` line saying what in the result makes it
-  askable and what becomes of it if the result is withdrawn. They go ahead of ordinary new candidates in the order
-  of work. A maintainer adds a seed by pull request.
+  askable and what becomes of it if the result is withdrawn. They are worked at the same priority as research,
+  ahead of every answering unit. A maintainer adds a seed by pull request.
+- **Suggested by people.** Anyone can suggest a question with the
+  [issue form](https://github.com/spartacus242/frontier-knowledge/issues/new?template=suggest-question.yml). A
+  maintainer copies one that is in scope into [suggestions.json](suggestions.json), which opens a research unit
+  `Q-RES-SUG-<issue>-1` on it. From there it goes through the same gates as any candidate, no gate softened, and the
+  person who suggested it can take no unit on it and is credited as the one who asked it.
 - **Five fields.** Since 2026-11-27 a question must come from mathematics, physics, computer science (AI included),
   biology or medicine, and the checker refuses a candidate whose `domain` does not start with one of them. From
   2026-11-24 until then any field was open. Inside the five, the depth check is applied to every candidate at Gate 0

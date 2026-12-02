@@ -2,7 +2,7 @@
   "id": "Q-NOW-RH-LEAN-1",
   "type": "ask-generate",
   "replicas": 1,
-  "priority": 38,
+  "priority": 30,
   "title": "Ask what a new result makes askable: A formal proof of the Riemann hypothesis in Lean, announced by Levent ",
   "statement": "Propose five candidate un-asked questions that the result below makes askable for the first time. Result RH-LEAN (Claim, machine-checked, not refereed, 2026-11-20): A formal proof of the Riemann hypothesis in Lean, announced by Levent Alpöge on 20 November 2026: every non-trivial zero of the Riemann zeta function has real part 1/2. Several groups have compiled it and the Lean and Mathlib organisations certified it on 21 November; no refereed human-readable account exists yet. Source: Quanta Magazine, \"A claimed proof of the Riemann hypothesis\", https://www.quantamagazine.org/update/169564/. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
   "inputs": {
