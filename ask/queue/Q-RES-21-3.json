@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-21-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can fibroblasts from a clinically healed psoriatic plaque make descendants of pr",
+  "statement": "Can fibroblasts from a clinically healed psoriatic plaque make descendants of previously never-lesional epidermal progenitors more responsive to inflammatory signals after the fibroblasts are removed?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - inflammatory skin disease",
+      "headline": "Can skin beneath a healed plaque pass inflammatory memory to replacement epidermis?",
+      "question": "Can fibroblasts from a clinically healed psoriatic plaque make descendants of previously never-lesional epidermal progenitors more responsive to inflammatory signals after the fibroblasts are removed?",
+      "alternatives": [
+        "Can dermal cells from a resolved plaque transfer increased inflammatory responsiveness to a new epidermal lineage that retains it through cell division?",
+        "Does prior contact with healed-plaque fibroblasts lower the inflammatory response threshold of daughter keratinocytes even after both their environment and their basal activity have been equalized?"
+      ],
+      "motivation": "Psoriatic plaques can recur at the same site. Residual changes have been measured in resolved epidermis, and signals from inflammatory fibroblasts can change keratinocyte expression during exposure. It remains possible that a clinically quiet dermis can also impart a durable change to replacement epidermal cells.",
+      "derivation": "The two observations predict different outcomes when the epidermal and dermal histories are uncoupled. A progenitor that never experienced the plaque can acquire a site-specific response only if some component of the old environment conveys it.",
+      "presuppositions": [
+        "Resolved and never-lesional sites can be documented and anatomically matched within a person, with treatment histories recorded.",
+        "Sister cultures from a basal-cell clone can be followed through multiple divisions, with fibroblast carryover, basal activation and differential survival measurable."
+      ],
+      "answer_test": "Expose sister cultures from each never-lesional basal-cell clone to fibroblasts from either site in the same donor. Isolate the epithelial cells, change the matrix and allow several divisions in identical conditions. After basal responses converge, compare the IL-17A dose required for a prespecified CCL20 response at fixed TNF. Check clone representation, proliferation, viability, residual dermal cells and whether the immediate exposure elicited a response. A reproducible threshold shift in the same direction across clones and donors would demonstrate transfer under these conditions. A precise null after an acute response would bound the persistence detectable here.",
+      "significance": "A transferable response could help explain how a previously affected site remains susceptible as the epidermis turns over. The experiment alone cannot establish how often it contributes to relapse in people.",
+      "nearest_prior": "Francis and colleagues found a fibroblast inflammatory state that diminished during treatment and measured acute responses of keratinocytes. Ghaffarinia and colleagues documented molecular differences in resolved epidermis from paired human skin sites. Neither comparison followed never-lesional recipient cells after withdrawal of fibroblasts from a healed plaque.",
+      "recommended_solving_method": "Paired human skin samples, donor-matched split keratinocyte clones and delayed dose-response measurements after separation.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a healed dermal compartment can impart a durable change in inflammatory responsiveness to a replacement epidermal lineage.",
+        "deletion_test": "Whether daughter keratinocytes retain the effect of an earlier encounter with healed-plaque fibroblasts is a property of the cells and their history.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-024-44994-w",
+          "first_author": "Francis",
+          "year": 2024,
+          "title": "Single-cell analysis of psoriasis resolution demonstrates an inflammatory fibroblast state targeted by IL-23 blockade"
+        },
+        {
+          "id": "doi:10.3390/ijms24054556",
+          "first_author": "Ghaffarinia",
+          "year": 2023,
+          "title": "Psoriatic Resolved Skin Epidermal Keratinocytes Retain Disease-Residual Transcriptomic and Epigenomic Profiles"
+        }
+      ]
+    },
+    "area": "Medicine - inflammatory skin disease"
+  },
+  "distinct_from_units": [
+    "Q-GEN-21"
+  ],
+  "statement_sha256": "d31e3320021a67167ca11c3ec87f29e695556e55ed1946ccf79e810077e469a6"
+}

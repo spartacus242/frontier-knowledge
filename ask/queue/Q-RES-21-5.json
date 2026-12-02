@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-21-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In graphite with steady circulating phonon drift, does the directional delay of ",
+  "statement": "In graphite with steady circulating phonon drift, does the directional delay of a weak second-sound wave around a closed contour agree across chamber sizes with the integrated local drift response calibrated in straight channels?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental thermal transport",
+      "headline": "Does a graphite heat-current vortex carry temperature waves with it?",
+      "question": "In graphite with steady circulating phonon drift, does the directional delay of a weak second-sound wave around a closed contour agree across chamber sizes with the integrated local drift response calibrated in straight channels?",
+      "alternatives": [
+        "Can straight-channel directional wave delays predict the signed loop delay around a graphite heat-current vortex when the chamber size approaches a phonon transport length?",
+        "At a matched prediction for the loop delay based on local drift, do two graphite chambers show the same difference between clockwise and counterclockwise thermal-wave travel times?"
+      ],
+      "motivation": "Steady graphite backflow in a side chamber has been predicted and propagating thermal disturbances have been measured in graphite. Uniform-drift theory permits unequal wave speeds along and against phonon flow. The extension of this result to spatially varying drift is testable when the chamber, wave and transport lengths compete.",
+      "derivation": "Calibrate the directional change of group delay per unit path against weak drift in a straight channel at the temperatures, wave bands and orientations of interest. A local description then predicts the clockwise-minus-counterclockwise delay as a sum of signed contributions along the contour. Chambers of different diameters can be driven to comparable integrated predictions. Their curvature and boundary proximity still differ.",
+      "presuppositions": [
+        "There is an overlapping range of drive, temperature, chamber size and wave frequency in which steady recirculation and a resolvable weak thermal wave can coexist in the same specimen.",
+        "Steady circulation can be constrained independently of the wave delay, with sufficient precision to separate the local prediction from zero. A steady temperature map alone need not uniquely determine the circulating drift."
+      ],
+      "answer_test": "Measure directional group delays by swapping localized excitation and detection on each short edge of a closed polygon, using a common frequency band. Sum the signed delays and retain the part odd under reversal of the steady heater bias. Compare two chamber sizes against predictions fixed in advance from straight-channel measurements and independent bounds on the steady flow, boundary slip and local temperature. Use zero-drive and nonenclosing contours, mirrored geometries, and calibrated optical delays. Check for elastic and ballistic arrivals and boundary reflections. Agreement in sign and magnitude within stated resolution would support local advection over the tested scales. A size-dependent residual larger than combined uncertainties would bound its failure. An unresolved wave or unconstrained steady circulation leaves the comparison open.",
+      "significance": "The result would establish whether a collective temperature wave samples the local phonon drift through a vortex or retains information about geometry that a straight-channel transport law misses.",
+      "nearest_prior": "Nielsen and Shklovskii derived second-sound speeds in a uniformly drifting idealized phonon gas. Dragašević and Simoncelli computed steady heat backflow in graphite and separated drift from the temperature-gradient contribution. Jeong and colleagues measured transient hydrodynamic cooling in graphite. Those results motivate the comparison but do not measure the bias-odd loop delay on a steady vortex.",
+      "recommended_solving_method": "Directional thermal-wave measurements on lithographically patterned graphite, independent characterization of steady transport and a preregistered comparison across chamber sizes.",
+      "depth": {
+        "object_test": "The answer would be a fact about how thermal waves propagate through a nonuniform, circulating flow of phonon momentum in graphite.",
+        "deletion_test": "Wave delay in a driven crystal depends on scattering, boundaries and the underlying phonon distribution even in the absence of transport models or published measurements.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/nbbn-56hr",
+          "first_author": "Dragašević",
+          "year": 2026,
+          "title": "Viscous Heat Backflow and Temperature Resonances in Extreme Thermal Conductors"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.127.085901",
+          "first_author": "Jeong",
+          "year": 2021,
+          "title": "Transient Hydrodynamic Lattice Cooling by Picosecond Laser Irradiation of Graphite"
+        },
+        {
+          "id": "url:https://www.jetp.ras.ru/cgi-bin/dn/e_029_02_0386.pdf",
+          "first_author": "Nielsen",
+          "year": 1969,
+          "title": "Heat Transfer and Second Sound in Dielectrics at Large Drift Velocities of the Phonon Gas"
+        }
+      ]
+    },
+    "area": "Physics - experimental thermal transport"
+  },
+  "distinct_from_units": [
+    "Q-GEN-21"
+  ],
+  "statement_sha256": "63408e5175138bffb05753bbe934bb2b95ff2989ff071aa022031964114c69d7"
+}

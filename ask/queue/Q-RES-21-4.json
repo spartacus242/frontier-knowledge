@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-21-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In autosomal dominant polycystic kidney disease, do existing cysts that touched ",
+  "statement": "In autosomal dominant polycystic kidney disease, do existing cysts that touched a subsequently collapsed cyst gain fluid volume faster after collapse and expand preferentially toward the space it occupied?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - polycystic kidney disease",
+      "headline": "Does collapse of one kidney cyst free its immediate neighbors to grow faster?",
+      "question": "In autosomal dominant polycystic kidney disease, do existing cysts that touched a subsequently collapsed cyst gain fluid volume faster after collapse and expand preferentially toward the space it occupied?",
+      "alternatives": [
+        "Does the loss of a shared boundary predict both a change of growth rate and the direction of subsequent growth in established renal cysts?",
+        "When one cyst deflates, does sustained extra volume accrue specifically to previously contacting cysts on the side that faced it?"
+      ],
+      "motivation": "Individual kidney cysts have widely differing growth trajectories and some shrink or disappear. Kidney volume can be followed after a large cyst is drained, but the organ total cannot show whether neighboring cysts gain fluid faster or merely move into a gap.",
+      "derivation": "If cyst walls compete for space, decompression should preferentially change the trajectory of a cyst already in contact. Independent fluid accumulation allows an equally strong immediate change of shape without any later acceleration in volume gain.",
+      "presuppositions": [
+        "Serial images can resolve the contact surface, follow separate fluid-filled cavities and distinguish a change in shape or position from a change in volume.",
+        "Enough pre-event observations exist to estimate each neighbor's trajectory, and event size, timing and intervention history can be documented."
+      ],
+      "answer_test": "Register serial three-dimensional scans around clinically indicated decompression or spontaneous collapse. Measure movement of each neighbor's contact face and whole lumen volume. After the first post-event scan, compare growth rates against each cyst's own pre-event rate and against nearby noncontacting cysts matched for size, location, imaging type and pre-event trend. Require both sustained excess volume gain and directed expansion. Estimate the excess volume relative to volume freed. Analyze drainage and spontaneous collapse separately, with sensitivity analyses for leakage, hemorrhage, perfusion changes, medication and registration errors. If only the boundary moves and an interval excludes the prespecified excess growth, reshaping fits without accelerated filling.",
+      "significance": "The result would determine whether the local pattern of cyst packing helps predict which existing cysts gain volume after decompression. It would also clarify the interpretation of changes in total kidney volume after a large cyst shrinks.",
+      "nearest_prior": "Hu and colleagues tracked individual cyst transitions on serial MRI. A foam sclerotherapy cohort measured treated-cyst and organ responses. These contrasts do not directly estimate whether a previously contacting neighbor accelerates relative to its own earlier trajectory.",
+      "recommended_solving_method": "Event-aligned longitudinal imaging, blinded surface segmentation and within-kidney matched comparisons.",
+      "depth": {
+        "object_test": "The answer would be a fact about how local crowding and the loss of a neighbor relate to the growth of human renal cysts.",
+        "deletion_test": "When a cyst collapses in a kidney, changes in the volume and growth direction of adjacent cavities occur independently of whether anyone measures them.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s43856-025-01318-3",
+          "first_author": "Hu",
+          "year": 2026,
+          "title": "Natural history of simple and complex cysts in autosomal dominant polycystic kidney disease on MRI"
+        },
+        {
+          "id": "doi:10.1093/ndt/gfaf111",
+          "first_author": "Neidert",
+          "year": 2025,
+          "title": "Foam sclerotherapy for symptomatic cysts in ADPKD, ADPLD and solitary cysts"
+        }
+      ]
+    },
+    "area": "Medicine - polycystic kidney disease"
+  },
+  "distinct_from_units": [
+    "Q-GEN-21"
+  ],
+  "statement_sha256": "4609f9cae8611791e607216acfa30900f7fd7d7212a526c669860d54c759160d"
+}

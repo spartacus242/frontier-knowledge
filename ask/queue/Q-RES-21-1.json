@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-21-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Japanese quail, does distributing the same sequence of shell-transmitted clic",
+  "statement": "In Japanese quail, does distributing the same sequence of shell-transmitted clicks across two alternating contact points reduce its ability to advance hatching when each contact alone receives a subthreshold click rate?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - developmental behavior",
+      "headline": "Do quail embryos combine the click rates of neighboring eggs?",
+      "question": "In Japanese quail, does distributing the same sequence of shell-transmitted clicks across two alternating contact points reduce its ability to advance hatching when each contact alone receives a subthreshold click rate?",
+      "alternatives": [
+        "Will two individually slow sources of vibration advance hatching as much as one source delivering their combined rhythm?",
+        "With every click arriving at the same time as before, does changing where alternate clicks enter the shell change the focal embryo's hatching time?"
+      ],
+      "motivation": "A quail embryo can advance hatching in response to a sufficiently rapid artificial click train. In a clutch it can touch several eggs. The total number of clicks could therefore reflect the number of neighbors as well as the developmental state of any one of them.",
+      "derivation": "Changing the source of every other click preserves the combined rhythm and halves the rate at any one site. This separates sensitivity to local rhythms from sensitivity to their aggregate using the same embryo stage and received timing.",
+      "presuppositions": [
+        "A total click rate and a half-rate can be identified for which a single source advances hatching at the former and has little or no accelerating effect at the latter.",
+        "Transducers at two shell contacts can be matched for received click intensity and spectrum while producing distinguishable spatial vibration patterns in the egg."
+      ],
+      "answer_test": "Within clutch and developmental stage, randomize eggs to a fast train at either one of two positions, the identical train split across the positions, either half-rate train alone, or sham. Keep both contacts physically in place in every condition. Characterize shell vibrations at several sites, balance source position, and monitor ventilation onset and emergence. A smaller advance under alternation despite equal total timing and energy supports source-sensitive integration. Equivalent advances within a predeclared hatching-time margin, with each half-rate control inactive, support pooling for these patterns. Confirm sensitivity to natural timing jitter before generalizing to a clutch.",
+      "significance": "The result would say whether several less mature neighbors can collectively supply a cue normally associated with one faster-breathing embryo. That changes how clutch composition could influence hatch synchrony.",
+      "nearest_prior": "Vince varied the stimulation rate. Vince and Cheng compared embryos in contact with two neighbors of different developmental ages across treatment groups. The first comparison changes received timing and the second does not hold the combined click sequence fixed across spatial arrangements.",
+      "recommended_solving_method": "Calibrated within-clutch playback, respiratory staging and an equivalence analysis of hatch timing.",
+      "depth": {
+        "object_test": "The answer would be a fact about spatial and temporal integration of clutchmates' mechanical cues by a developing bird.",
+        "deletion_test": "An embryo in a clutch still responds to vibrations from several shell contacts and hatches at a particular time in the absence of records or equipment.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1080/00071666808415697",
+          "first_author": "Vince",
+          "year": 1968,
+          "title": "Effect of rate of stimulation on hatching time in Japanese quail"
+        },
+        {
+          "id": "doi:10.1002/jez.1401750407",
+          "first_author": "Vince",
+          "year": 1970,
+          "title": "Effects of stimulation on the duration of lung ventilation in quail fetuses"
+        }
+      ]
+    },
+    "area": "Biology - developmental behavior"
+  },
+  "distinct_from_units": [
+    "Q-GEN-21"
+  ],
+  "statement_sha256": "e2d8cfb955cb8b6733829a32b81bc5b3c199a03906f1b9e0df376355a365b4e0"
+}

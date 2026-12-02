@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-21-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In small blue mussels, does tension in a neighboring mussel's thread attached to",
+  "statement": "In small blue mussels, does tension in a neighboring mussel's thread attached to the focal shell delay release of the focal animal's intact byssus stem at comparable tension in its own holdfast?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - marine invertebrate behavior",
+      "headline": "Does a neighbor's tether change when a blue mussel releases its own holdfast?",
+      "question": "In small blue mussels, does tension in a neighboring mussel's thread attached to the focal shell delay release of the focal animal's intact byssus stem at comparable tension in its own holdfast?",
+      "alternatives": [
+        "Does a small Mytilus edulis keep its own byssus longer when a thread laid by another mussel restrains its shell?",
+        "At matched loads on the recipient's own byssus, does making an incoming thread slack change the time at which the recipient sheds its stem?"
+      ],
+      "motivation": "A mussel can release the living interface with its own byssus, but the adhesive threads that other mussels have placed on its shell can continue to hold it down. Watching a tethered mussel stay in place leaves open whether it has shed its own holdfast.",
+      "derivation": "An incoming tether provides a mechanical cue about the possibility of relocation. If that cue affects the release of the animal's own holdfast, neighbor attachment can change the sequence of events even before there is any movement.",
+      "presuppositions": [
+        "Threads made by the focal animal and its neighbor can be distinguished, and stem release can be distinguished from a torn thread or a detached adhesive plaque.",
+        "Incoming tension can be varied at comparable subfailure loading on the focal stem without obstructing the stem or disturbing the donor."
+      ],
+      "answer_test": "Identify the donor of each thread and randomize pairs with comparable attachments to an externally supported taut or slack condition on the incoming thread. Keep donor proximity, shell loading geometry, water flow and disturbance comparable. Record the strain history of the focal stem, match its loading through time, and directly score time to intact stem release separately from displacement. Include sham adjustments and an inert tether with the same direction and force. A delay with matched own-stem strain supports a response to external restraint. Unchanged release times despite reduced displacement, with a narrow interval and verified tether tension, fit passive restraint. Any residual difference in own-stem loading limits the interpretation.",
+      "significance": "The answer would distinguish two ways that bed structure can limit individual relocation. Only one requires that an attachment made by a neighbor changes when the focal mussel relinquishes its own attachment.",
+      "nearest_prior": "Sivasundarampillai and colleagues identified a controllable cilia-based stem attachment. Garner and Litvaitis observed less bundle shedding by small mussels bearing artificial epibionts, which move with the shell. Hutchison and colleagues discussed how inter-mussel attachment may affect emergence from burial. None of those comparisons independently varies a load-bearing incoming thread while observing intact release by its recipient.",
+      "recommended_solving_method": "Paired mechanical measurements, identified thread donors and blinded scoring of the focal release event.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether mechanical connections made by neighbors alter blue mussel holdfast release.",
+        "deletion_test": "Neighbors build threads onto shells and mussels release their own holdfasts in natural beds, regardless of whether those events are observed.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.adi7401",
+          "first_author": "Sivasundarampillai",
+          "year": 2023,
+          "title": "A strong quick-release biointerface in mussels mediated by serotonergic cilia-based adhesion"
+        },
+        {
+          "id": "doi:10.1111/ivb.12144",
+          "first_author": "Garner",
+          "year": 2016,
+          "title": "Effects of artificial epibionts on byssogenesis, attachment strength, and movement in two size classes of the blue mussel, Mytilus edulis"
+        },
+        {
+          "id": "doi:10.1371/journal.pone.0151471",
+          "first_author": "Hutchison",
+          "year": 2016,
+          "title": "Buried Alive: The Behavioural Response of the Mussels, Modiolus modiolus and Mytilus edulis to Sudden Burial by Sediment"
+        }
+      ]
+    },
+    "area": "Biology - marine invertebrate behavior"
+  },
+  "distinct_from_units": [
+    "Q-GEN-21"
+  ],
+  "statement_sha256": "7261c6560e92d4b6b69377b70d187568e432927847babeda7e3a285bcf782ab7"
+}
