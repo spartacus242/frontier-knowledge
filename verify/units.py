@@ -26,6 +26,8 @@ Open problems (problems/, verify/problems.py):
     Q-GEN-<PROBLEM>-r  five smaller un-asked questions that bear on one well-known open problem; then as Q-GEN-n
     A-OPEN-<UQ id>     a direct attempt at a routed open problem that has a computable part
     A-IMP-<unit>       two people who did not make the claim say whether an answer advances the problem it is linked to
+Askable now (ask/askable-now.json): results that make new questions possible to pose.
+    Q-NOW-<seed>-1   five candidates that only this result makes askable  -> Q-RES-NOW-<seed>-1-1 .. -5, then as Q-GEN-n
 Outside claims (answer/outside-claims.json): results posted elsewhere and not yet peer reviewed, checked step by step.
     A-CHK-<claim>-n    one bounded check of one claim: its literature, one section as a referee, or one computation
     A-LEAN-<claim>-n   opt-in, for contributors with Lean set up: formalize one step in Lean 4 and Mathlib   -> A-LEAN-<claim>-n-R
@@ -360,6 +362,48 @@ def outside_claims():
     return {c["id"]: c for c in json.load(open(OUTSIDE))["claims"]}
 
 
+ASKABLE = os.path.join(ROOT, "ask", "askable-now.json")
+NOW_PRIORITY = 38   # before an ordinary generate unit (40): a new result's questions are the ones nobody has asked yet
+
+
+def askable_seeds():
+    """The results in ask/askable-now.json, by id."""
+    if not os.path.exists(ASKABLE):
+        return {}
+    return {s["id"]: s for s in json.load(open(ASKABLE, encoding="utf-8"))["seeds"]}
+
+
+def now_unit(s, r=1):
+    src = s["source"]
+    return {"id": f"Q-NOW-{s['id']}-{r}", "type": "ask-generate", "replicas": 1, "priority": NOW_PRIORITY,
+            "title": f"Ask what a new result makes askable: {s['result'][:70]}"[:110],
+            "statement": f"Propose five candidate un-asked questions that the result below makes askable for the first "
+                         f"time. Result {s['id']} ({s['status']}, {s['posted']}): {s['result']} Source: {src['publisher']}, "
+                         f"\"{src['title']}\", {src['url']}. Draft by LEDGER.md, 'Where candidates come from', Askable "
+                         f"now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of "
+                         f"ledger/INDEX.md, must be a question that could not have been posed before this result, and must "
+                         f"ask about something the result's authors did not state; a question that only restates the "
+                         f"result, re-expresses what was already known, or asks whether the result is true fails. Each "
+                         f"carries askable_because: which part of the result makes it askable, why it could not be posed "
+                         f"before, and what becomes of the question if the result is withdrawn.",
+            "inputs": {"area": s["area"], "askable_now": True, "seed": s["id"], "seed_source": src,
+                       **({"related_problem": s["related_problem"]} if s.get("related_problem") else {}),
+                       **({"outside_claim": s["outside_claim"]} if s.get("outside_claim") else {})}}
+
+
+def seed_askable():
+    """One askable-now unit per seed that has none yet; safe to run again (advance runs it). A unit that exists is
+    never rewritten, so its statement stays frozen even if the seed's entry changes."""
+    units = load_all()
+    return [write(now_unit(s)) for s in askable_seeds().values() if f"Q-NOW-{s['id']}-1" not in units]
+
+
+def gen_tail(uid):
+    """The part of a generate unit's id its research units are numbered under: Q-GEN-7 -> 7, Q-GEN-MATH-RH-1 ->
+    MATH-RH-1, Q-NOW-RH-LEAN-1 -> NOW-RH-LEAN-1."""
+    return uid.split("-", 2)[2] if uid.startswith("Q-GEN-") else uid[len("Q-"):]
+
+
 def opt_in(u):
     """What a contributor must have opted into to be offered this unit ("lean"), or "" for ordinary units.
     `swarm.py next` never offers an opt-in unit unless asked to (`--formalize`)."""
@@ -447,7 +491,7 @@ def lean_checked(u):
 # ---------- advance ----------
 
 def advance():
-    new = seed_problems() + seed_checks()
+    new = seed_problems() + seed_checks() + seed_askable()
     units = load_all()
 
     def add(u):
@@ -460,7 +504,7 @@ def advance():
             continue
         s = subs(u["id"])
         if u["type"] == "ask-generate":
-            n = u["id"].split("-", 2)[2]
+            n = gen_tail(u["id"])
             rec = next(iter(s.values()))
             target = u["inputs"].get("problem")
             for k, c in enumerate(rec["candidates"], 1):
@@ -468,6 +512,8 @@ def advance():
                      "title": f"Research: {c['question'][:80]}",
                      "statement": c["question"], "inputs": {"candidate": c, "area": c.get("domain", "")},
                      "distinct_from_units": [u["id"]]})
+            if u["inputs"].get("askable_now"):   # one round per result; a maintainer adds a seed for another
+                continue
             if target:   # the next round toward the same problem, while it is still listed as open
                 p = P.load(ROOT).get(target)
                 if p and p.get("status") == "open":

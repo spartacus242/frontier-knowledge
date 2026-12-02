@@ -12,6 +12,12 @@ Q-GEN-n  ──►  Q-RES-n-1..5  ──►  Q-ADV-n-k (2 adversaries, different
 - **Toward open problems.** `Q-GEN-<problem>-<round>` units ask for smaller un-asked questions that bear on one
   known open problem; any candidate may carry a `bears_on` link to one. See
   [../problems/README.md](../problems/README.md).
+- **Askable now.** When a big result lands (a claimed proof, a new bound, a new technique), the questions it makes
+  possible to pose for the first time are the ones nobody has asked yet. [askable-now.json](askable-now.json) lists
+  such results, and each opens one `Q-NOW-<seed>-1` unit: five candidates that only that result lets anyone ask,
+  drafted by LEDGER.md's "Askable now" move, each with an `askable_because` line saying what in the result makes it
+  askable and what becomes of it if the result is withdrawn. They go ahead of ordinary new candidates in the order
+  of work. A maintainer adds a seed by pull request.
 - **Five fields.** Since 2026-11-27 a question must come from mathematics, physics, computer science (AI included),
   biology or medicine, and the checker refuses a candidate whose `domain` does not start with one of them. From
   2026-11-24 until then any field was open. Inside the five, the depth check is applied to every candidate at Gate 0
