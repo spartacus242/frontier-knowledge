@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-24-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adults with postprandial hypoglycemia after Roux-en-Y gastric bypass, does a ",
+  "statement": "In adults with postprandial hypoglycemia after Roux-en-Y gastric bypass, does a meal-sized early glucagon pulse reduce the incremental hepatic glucose release elicited by a second pulse about an hour later at matched falling glucose and insulin levels?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - post-bariatric glucose regulation",
+      "headline": "Does an early glucagon surge weaken the liver's later defense against falling glucose?",
+      "question": "In adults with postprandial hypoglycemia after Roux-en-Y gastric bypass, does a meal-sized early glucagon pulse reduce the incremental hepatic glucose release elicited by a second pulse about an hour later at matched falling glucose and insulin levels?",
+      "alternatives": [
+        "Does prior exposure to an early glucagon peak change how much glucose the liver releases for an identical later rise in glucagon after gastric bypass?",
+        "Could the order of two physiological glucagon signals help explain weak late glucose counterregulation after bypass even when circulating glucagon is abundant?"
+      ],
+      "motivation": "Early post-meal glucagon can be associated with a higher subsequent glucose nadir. Yet a bypass cohort showed blunted endogenous glucose production during prandial hypoglycemia despite high glucagon. An immediate beneficial effect and reduced responsiveness to a later signal can coexist.",
+      "presuppositions": [
+        "Early and late hormone exposures can be varied independently under clinical research supervision with comparable glucose, insulin and meal-related substrate histories.",
+        "Baseline glycogen can be standardized across study days. Tracer kinetics, hepatic glycogen measurements and metabolic controls can distinguish altered endogenous release from altered appearance of ingested glucose."
+      ],
+      "answer_test": "Use a randomized within-person comparison of early pulse or basal replacement crossed with identical late pulse or late sham. Match glucose and insulin trajectories and measure achieved glucagon, counterregulatory hormones, meal appearance and endogenous glucose production. Compare late pulse-minus-sham release between early conditions. Follow liver glycogen before each phase and through the late response. A reproducible negative interaction indicates carryover. Lower pre-probe stores would implicate substrate availability as a possible mediator. A storage-independent claim needs overlapping glycogen and corroborating liver-specific evidence, since whole-body tracer appearance also includes renal production. A precise null bounds carryover at the selected interval and exposure.",
+      "significance": "The result would distinguish a history-dependent reduction in the response to glucagon from an ongoing reduction at all comparable meal stages. It concerns a physiological mechanism in symptomatic patients.",
+      "nearest_prior": "Studies have associated early hormone responses with the later nadir and documented blunted prandial glucose production in postsurgical participants. Repeated glucagon dosing has also been studied in type 1 diabetes. Those comparisons leave the early-by-late interaction in symptomatic bypass patients unresolved.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a prior hormone signal changes subsequent glucose counterregulation after gastric bypass.",
+        "deletion_test": "The liver's available substrate and its response to successive endogenous glucagon signals affect glucose release whether or not the signals are measured.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.3389/fendo.2020.608248",
+          "first_author": "Lobato",
+          "year": 2020,
+          "title": "A Potential Role for Endogenous Glucagon in Preventing Post-Bariatric Hypoglycemia"
+        },
+        {
+          "id": "doi:10.1016/j.metabol.2022.155199",
+          "first_author": "Salehi",
+          "year": 2022,
+          "title": "Prandial hepatic glucose production during hypoglycemia is altered after gastric bypass surgery and sleeve gastrectomy"
+        },
+        {
+          "id": "doi:10.2337/dc15-0754",
+          "first_author": "Castle",
+          "year": 2015,
+          "title": "Effect of Repeated Glucagon Doses on Hepatic Glycogen in Type 1 Diabetes: Implications for a Bihormonal Closed-Loop System"
+        }
+      ]
+    },
+    "area": "Medicine - post-bariatric glucose regulation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-24"
+  ],
+  "statement_sha256": "f5057a9db07496fa2c89351f6623249186682c21dec1b5577d8fa037e5838441"
+}

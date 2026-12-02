@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-24-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At the same end shortening, do the symmetric and antisymmetric localized folds o",
+  "statement": "At the same end shortening, do the symmetric and antisymmetric localized folds of a long, uniformly compressed floating elastic sheet have different reflected-energy spectra for small hydroelastic waves in the limit of negligible boundary and sheet-weight effects?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - hydroelastic waves",
+      "headline": "Can a weak wave distinguish two floating folds with the same static energy?",
+      "question": "At the same end shortening, do the symmetric and antisymmetric localized folds of a long, uniformly compressed floating elastic sheet have different reflected-energy spectra for small hydroelastic waves in the limit of negligible boundary and sheet-weight effects?",
+      "alternatives": [
+        "Does the degeneracy of two static floating-fold shapes extend to the fraction of incident wave energy each reflects?",
+        "Can a wave probing the same sheet at the same compression distinguish a fold with an even height profile from one with an odd profile by its energy reflection alone?"
+      ],
+      "motivation": "An ideal, weightless, inextensible floating strip admits a continuous family of equal-energy folds before self-contact. Its symmetric and antisymmetric members have distinct shapes. The symmetry is a property of the static folding problem. Whether the moving liquid and sheet respond equivalently to a small incident wave requires a dynamical test.",
+      "derivation": "A translated localized scatterer changes the phase of reflection even when it returns the same energy. Use reflected energy to eliminate this trivial effect. Equal total static energy does not by itself determine the small-oscillation operator or the motion set up in the liquid by each fold.",
+      "presuppositions": [
+        "Both smooth fold profiles can be prepared at matched end shortening on the same long homogeneous sheet and remain effectively stationary during a weak probe after the shaping force is removed.",
+        "A common propagating incident mode can be identified in the far field. Attenuation, finite-length splitting of the equilibria, weight and edge reflections can be measured or bounded."
+      ],
+      "answer_test": "In a deep bath, prepare and image each fold, match far-field force and sheet properties, and launch identical small wave packets at wavelengths spanning the fold width and the local wrinkle spacing. Measure the total backward energy flux over all reflected propagating modes, normalized by incident flux, before echoes return from the ends. Check both incident directions, the amplitude dependence, repeat preparations, and energy loss in a flat reference region. Repeat for longer strips and reduced effective weight. In parallel linearize coupled liquid and sheet dynamics about the two ideal profiles with distant outgoing-wave boundaries. A resolvable difference that survives these limits would separate static and dynamical equivalence. Agreement within uncertainty bounds the difference over the tested band. Exact equality across all frequencies would require a symmetry or spectral argument.",
+      "significance": "A difference would show that waves can distinguish members of a continuous family of equal-energy elastic equilibria. A demonstrated dynamical equivalence would constrain models of wave propagation on folded interfaces.",
+      "nearest_prior": "Diamant and Witten derived the static hidden symmetry. Gordillo and Knobloch studied equilibrium folds and finite-size energy splitting. Hydroelastic wake experiments measured wave dispersion on floating elastic sheets. None of these comparisons tests energy reflection from two members of the same localized-fold family.",
+      "depth": {
+        "object_test": "The answer would be a fact about which aspects of static fold symmetry survive the real dynamics of an elastic interface and the supporting liquid.",
+        "deletion_test": "Gravity, bending elasticity and the motion of liquid around the actual fold determine the energy carried by a reflected wave without reference to a model or measurement.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevE.88.012401",
+          "first_author": "Diamant",
+          "year": 2013,
+          "title": "Shape and symmetry of a fluid-supported elastic sheet"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.99.043001",
+          "first_author": "Gordillo",
+          "year": 2019,
+          "title": "Fluid-supported elastic sheet under compression: Multifold solutions"
+        },
+        {
+          "id": "doi:10.1103/PhysRevFluids.4.014808",
+          "first_author": "Ono-dit-Biot",
+          "year": 2019,
+          "title": "Hydroelastic wake on a thin elastic sheet floating on water"
+        }
+      ]
+    },
+    "area": "Physics - hydroelastic waves"
+  },
+  "distinct_from_units": [
+    "Q-GEN-24"
+  ],
+  "statement_sha256": "9f786b4a0815426e965867a1ee52fae7d10a7c68ba19cae1ed75cecd081db291"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "Q-RES-24-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In severe aortic stenosis with small-bowel angiodysplasia and a normal proportio",
+  "statement": "In severe aortic stenosis with small-bowel angiodysplasia and a normal proportion of large von Willebrand factor multimers, do circulating cleavage-bearing forms of the protein impair formation of continuous, perfusable lumens by human intestinal microvascular cells at their observed concentrations?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - intestinal vascular disease in aortic stenosis",
+      "headline": "Can cleaved clotting protein disrupt intestinal vessel formation despite normal multimer size?",
+      "question": "In severe aortic stenosis with small-bowel angiodysplasia and a normal proportion of large von Willebrand factor multimers, do circulating cleavage-bearing forms of the protein impair formation of continuous, perfusable lumens by human intestinal microvascular cells at their observed concentrations?",
+      "alternatives": [
+        "Can native von Willebrand factor bearing cleavage products impair intestinal capillary maturation even when the distribution of multimer sizes is preserved?",
+        "At matched concentration and multimer size, does the cleavage state of circulating von Willebrand factor from patients with aortic stenosis change the fraction of intestinal sprouts that form a patent lumen?"
+      ],
+      "motivation": "Intestinal vascular lesions can regress after valve replacement even in a cohort in which many patients had routine von Willebrand factor results within reference ranges. Cleavage-bearing forms can remain within multimers. A normal size distribution could therefore coexist with altered activity toward growing vessels.",
+      "presuppositions": [
+        "Native circulating fractions can be distinguished by cleavage state, and enriched and depleted preparations can be matched for total antigen, multimer size, carryover proteins and relevant clotting activity.",
+        "Donor-matched intestinal microvascular cultures can form sprouts with open, connected lumens under flow, and an assay can distinguish failed lumen formation from loss of cells or a change in sprout number."
+      ],
+      "answer_test": "Measure cleavage-bearing forms and multimer distributions in samples from patients with and without bowel lesions, including paired samples before and after clinically planned valve replacement. In a common plasma background compare natively isolated cleavage-enriched and cleavage-poor material at matched multimer distribution and antigen level. Use sham fractionation, targeted depletion and add-back at observed physiological abundances. Verify compositional separation with independent assays. Follow individual sprouts through lumen opening and perfusion under fixed flow, matrix and oxygen. Loss of patency with enriched material, rescue on depletion and return on add-back would establish direct circulating activity in this system. A narrow null bounds that activity at the concentrations tested. Paired patient imaging would test clinical concordance separately.",
+      "significance": "The result would distinguish a functional consequence of circulating protein cleavage from explanations involving simple multimer loss or deficient production by endothelial cells. Reproduction in culture would leave lesion causation in patients unresolved.",
+      "nearest_prior": "A valve-replacement cohort linked treatment to regression of intestinal lesions. A ventricular-assist-device study connected shear-generated VWF fragments to endothelial growth assays. Work on inherited deficiency documented abnormal lumen formation. None compares native cleavage states at a preserved large-multimer proportion in the proposed human disease subgroup.",
+      "depth": {
+        "object_test": "The answer would be a fact about the action of circulating von Willebrand factor species on intestinal microvascular maturation in valvular disease.",
+        "deletion_test": "The state of the circulating protein and the development of a hollow, perfusable vessel are properties of the patient's biology that exist apart from the assays.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1001/jamanetworkopen.2024.42324",
+          "first_author": "Goltstein",
+          "year": 2024,
+          "title": "Gastrointestinal Angiodysplasia Resolution After Transcatheter Aortic Valve Implantation"
+        },
+        {
+          "id": "doi:10.1161/CIRCHEARTFAILURE.117.004638",
+          "first_author": "Bartoli",
+          "year": 2018,
+          "title": "Clinical and In Vitro Evidence That Left Ventricular Assist Device–Induced von Willebrand Factor Degradation Alters Angiogenesis"
+        },
+        {
+          "id": "doi:10.1182/blood.2025031558",
+          "first_author": "Constantinescu-Bercu",
+          "year": 2026,
+          "title": "Von Willebrand factor deficiency impairs angiogenesis via angiopoietin-2: relevance for gut angiodysplasia"
+        },
+        {
+          "id": "doi:10.1172/JCI115376",
+          "first_author": "Dent",
+          "year": 1991,
+          "title": "Heterogeneity of plasma von Willebrand factor multimers resulting from proteolysis of the constituent subunit."
+        }
+      ]
+    },
+    "area": "Medicine - intestinal vascular disease in aortic stenosis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-24"
+  ],
+  "statement_sha256": "3aa0e13595a83341f50bbaf8f28554af9aebc413c20b31c63001e2a9ebdccbe0"
+}

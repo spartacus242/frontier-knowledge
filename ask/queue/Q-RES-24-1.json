@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-24-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At a marked prebranch site in Arabidopsis exposed to a persistent cross-root moi",
+  "statement": "At a marked prebranch site in Arabidopsis exposed to a persistent cross-root moisture gradient, does selectively preventing founder-cell specification at the wetter xylem pole increase the chance that the opposite pole initiates a lateral root at that same site?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant root development",
+      "headline": "Can a root redirect a planned branch to its less-wet side?",
+      "question": "At a marked prebranch site in Arabidopsis exposed to a persistent cross-root moisture gradient, does selectively preventing founder-cell specification at the wetter xylem pole increase the chance that the opposite pole initiates a lateral root at that same site?",
+      "alternatives": [
+        "Can the less-wet side take over a branching opportunity when cells on the wetter side cannot become founders?",
+        "Does a fixed moisture gradient gate the two sides independently, or can disabling the favored pole reassign branch initiation across the root at the same axial position?"
+      ],
+      "motivation": "Roots preferentially place lateral branches toward available water. Both poles belong to the same longitudinal branching zone, and opposite-facing primordia can occur in some mutants. The normal moisture bias could reflect independent local thresholds or a choice that can be redirected before one pole commits.",
+      "presuppositions": [
+        "Both moisture levels support lateral-root initiation in uniform-moisture controls, and the gradient biases which pole initiates without making the less-wet pole incapable of doing so.",
+        "A prebranch site can be marked before founder fate is established. Selective and reversible suppression on one side can be verified without direct perturbation of the other pole or altered water availability there."
+      ],
+      "answer_test": "Track cell coordinates and founder fate at both poles from before selection through the first formative divisions. Compare a temporary early wet-pole block to a sham at matched marked sites. Mirror the gradient, monitor curvature, water status and elongation, and include a late intervention and uniform-moisture controls. Score all sites as neither, favored only, opposite only or both. An increase in opposite-pole initiation within the same marked cohort relative to sham shows functional reallocation. Branches at newly marked positions farther along the root cannot count as replacements. A precise null after effective early blockade, with retained opposite-pole competence, bounds reallocation under this gradient. A positive result alone cannot identify the signaling molecule.",
+      "significance": "This would establish whether uneven water supply can allocate a shared developmental opportunity across the root, which changes how plants can maintain branching when a locally favored site fails.",
+      "nearest_prior": "Bao and colleagues identified moisture-dependent patterning before branch emergence. Orosa-Puente and colleagues identified an asymmetric transcriptional pathway. De Smet and colleagues reported opposite initiation and altered division restriction in an ACR4 mutant. These studies motivate testing conditional replacement at a premarked site while the original moisture gradient persists.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the two sides of a developing root compete for the same branching opportunity.",
+        "deletion_test": "A root growing across heterogeneous water supplies either redirects a missed branch to the other side of that growth zone or loses it, independent of how the site is labeled.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1400966111",
+          "first_author": "Bao",
+          "year": 2014,
+          "title": "Plant roots use a patterning mechanism to position lateral root branches toward available water"
+        },
+        {
+          "id": "doi:10.1126/science.aau3956",
+          "first_author": "Orosa-Puente",
+          "year": 2018,
+          "title": "Root branching toward water involves posttranslational modification of transcription factor ARF7"
+        },
+        {
+          "id": "doi:10.1126/science.1160158",
+          "first_author": "De Smet",
+          "year": 2008,
+          "title": "Receptor-Like Kinase ACR4 Restricts Formative Cell Divisions in the Arabidopsis Root"
+        }
+      ]
+    },
+    "area": "Biology - plant root development"
+  },
+  "distinct_from_units": [
+    "Q-GEN-24"
+  ],
+  "statement_sha256": "a228320487f554901757f7312b7acdc58eb8475301e5727a32fdb0369ac15e21"
+}

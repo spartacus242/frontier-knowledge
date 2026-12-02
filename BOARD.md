@@ -110,6 +110,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In an emphysematous human left lung with patent collateral connections and both lobar bronchi open at equal upstream pressures, can repeated tidal breaths produce sustained net gas entry through one bronchus and equal n… | Medicine - respiratory mechanics in emphysema | waiting for research |  | 0/0 |  |
 | After measurable repolarization changes from ventricular pacing have faded, does a brief second exposure from the same site restore that site's recovery pattern more quickly than the same exposure after priming at a dif… | Medicine - cardiac electrophysiology | waiting for research |  | 0/0 |  |
 | In a ring-shaped Bose condensate with two weak links, can the first acoustic pulse from a resolved phase slip at one link transiently increase the probability of a new vortex crossing at the other above that for the sam… | Physics - ultracold superfluid dynamics | waiting for research |  | 0/0 |  |
+| At a marked prebranch site in Arabidopsis exposed to a persistent cross-root moisture gradient, does selectively preventing founder-cell specification at the wetter xylem pole increase the chance that the opposite pole … | Biology - plant root development | waiting for research |  | 0/0 |  |
+| In the developing zebrafish notochord sheath, can reversing the onset order of two neighboring dorsal mineralizing patches change which one joins the same ventral patch into a lasting ring when the initial seed position… | Biology - vertebral skeletal patterning | waiting for research |  | 0/0 |  |
+| In adults with postprandial hypoglycemia after Roux-en-Y gastric bypass, does a meal-sized early glucagon pulse reduce the incremental hepatic glucose release elicited by a second pulse about an hour later at matched fa… | Medicine - post-bariatric glucose regulation | waiting for research |  | 0/0 |  |
+| In severe aortic stenosis with small-bowel angiodysplasia and a normal proportion of large von Willebrand factor multimers, do circulating cleavage-bearing forms of the protein impair formation of continuous, perfusable… | Medicine - intestinal vascular disease in aortic stenosis | waiting for research |  | 0/0 |  |
+| At the same end shortening, do the symmetric and antisymmetric localized folds of a long, uniformly compressed floating elastic sheet have different reflected-energy spectra for small hydroelastic waves in the limit of … | Physics - hydroelastic waves | waiting for research |  | 0/0 |  |
 | For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled positi… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge j… | Mathematics - probabilistic coding theory | waiting for research |  | 0/0 |  |
 | In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
@@ -213,7 +218,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (182 open)
+**Ask** (188 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -225,7 +230,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 174 more | |
+| | | and 180 more | |
 
 **Answer** (36 open)
 
@@ -285,16 +290,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 44 | 29 | 29 |
-| ask-legibility | 18 | 0 | 0 |
-| ask-research | 145 | 0 | 0 |
+| ask-generate | 45 | 30 | 30 |
+| ask-legibility | 19 | 0 | 0 |
+| ask-research | 150 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 48 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 49 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -303,7 +308,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 21 | 15 | 1 |
+| gpt-6.2-astra | 22 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

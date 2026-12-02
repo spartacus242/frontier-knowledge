@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-24-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the developing zebrafish notochord sheath, can reversing the onset order of t",
+  "statement": "In the developing zebrafish notochord sheath, can reversing the onset order of two neighboring dorsal mineralizing patches change which one joins the same ventral patch into a lasting ring when the initial seed positions are matched?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - vertebral skeletal patterning",
+      "headline": "Does a head start change which patches join to form a vertebral ring?",
+      "question": "In the developing zebrafish notochord sheath, can reversing the onset order of two neighboring dorsal mineralizing patches change which one joins the same ventral patch into a lasting ring when the initial seed positions are matched?",
+      "alternatives": [
+        "When two dorsal patches could complete a ventral patch's ring, can an earlier start allow the more distant dorsal seed to become its partner?",
+        "At the same positions on the notochord, does changing the relative age of dorsal seeds alter the pairing observed after the mineralizing ring closes?"
+      ],
+      "motivation": "Mineralizing regions normally begin as patches on opposite sides of the notochord sheath and join around it. When the dorsal and ventral rows are misaligned, the closest seed center and the first expanding front need not belong to the same patch.",
+      "presuppositions": [
+        "Sites with two plausible partners can be identified before the patches meet, and each seed can be followed in coordinates attached to the growing sheath.",
+        "Initiation order can be altered or compared independently enough of seed spacing, attachment geometry, strain and loss of competence to estimate its effect on eventual pairing."
+      ],
+      "answer_test": "Track the onset, seed positions, advancing edges and lineages of all three patches on an unwrapped three-dimensional image of the sheath. Compare geometrically matched configurations with opposite onset orders, including a validated local timing perturbation and sham. Measure strain and attachment recovery, and track through closure and mineral deposition. Count a changed persistent partner separately from a brief contact, a fused double segment or complete failure of closure. If the more distant seed becomes the final partner preferentially when it starts first, relative timing helps assign rings. Continued nearest-seed pairing despite a verified head start that lets the farther front reach the encounter region bounds the timing contribution. If timing and deformation covary, causality remains open.",
+      "significance": "The answer would tell how a repeating skeletal pattern handles errors in the alignment of its two sides during assembly.",
+      "nearest_prior": "Wopat and colleagues followed dorsal and ventral seeds through fusion and found altered segmentation when muscle boundaries were disorganized. Lleras Forero and colleagues documented later correction and fusion of segment patterns. An earlier project proposal asks when a skipped site initiates. Here the outcome is the identity of the partner incorporated into a ring after seeds have formed.",
+      "depth": {
+        "object_test": "The answer would be a fact about the rule by which growing tissue domains assemble into vertebral segments.",
+        "deletion_test": "When competing patches expand through the living sheath, their timing and geometry determine which cells ultimately belong to each ring.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.devcel.2024.04.013",
+          "first_author": "Wopat",
+          "year": 2024,
+          "title": "Notochord segmentation in zebrafish controlled by iterative mechanical signaling"
+        },
+        {
+          "id": "doi:10.7554/eLife.33843",
+          "first_author": "Lleras Forero",
+          "year": 2018,
+          "title": "Segmentation of the zebrafish axial skeleton relies on notochord sheath cells and not on the segmentation clock"
+        }
+      ]
+    },
+    "area": "Biology - vertebral skeletal patterning"
+  },
+  "distinct_from_units": [
+    "Q-GEN-24"
+  ],
+  "statement_sha256": "c9678df94f247db6afe3a4930a006faac6efb7e3bccb2fef2a7a3aca895ef968"
+}
