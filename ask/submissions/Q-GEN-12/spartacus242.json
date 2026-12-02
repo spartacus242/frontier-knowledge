@@ -1,0 +1,215 @@
+{
+  "unit": "Q-GEN-12",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 9628227,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in fungal ecology, developmental biology, ophthalmology, vascular physiology and turbulent transport evaluating proposed questions for independent novelty review",
+    "text": "The fungus question changes the location of a food source while keeping fixed the route by which the colony left its starting block. That separates two explanations for a known direction of regrowth. The Hydra question asks whether tissue has already acquired the ability to organize a head while its muscle fibres still have no radial focus. A persistent signal and evidence that the tissue instructs other cells are both essential.\n\nThe two clinical questions use the order of events to distinguish explanations. In a calcified eye membrane, a shortage of parallel cracks beside an old break could reflect how the membrane was built. A drop in their local incidence starting when the break appears is a prediction of stress relief. In a finger affected by Raynaud phenomenon, slow recovery can look like two different blood-flow states. Repeatable switching in both directions, including persistence during sham trials, gives a stronger test.\n\nThe turbulence question asks whether regions of locally similar handedness affect the outward flow of energy from a patch of turbulent water after stirring ends. Equal amounts of opposite handedness can cancel in the total. Two preparations need a demonstrated difference in their local correlations, and the experiment must distinguish energy lost to dissipation from energy moved outward.\n\nThe duplicate screen covered 240 ledger index entries and 60 earlier generated candidates. The comparisons with nearby papers identify why each proposal might merit an independent search. Originality and the feasibility of the proposed discriminating measurements remain for subsequent review."
+  },
+  "started": "2026-12-02T09:42:42Z",
+  "finished": "2026-12-02T09:57:02Z",
+  "candidates": [
+    {
+      "domain": "Biology - fungal ecology and spatial foraging",
+      "question": "When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block?",
+      "alternatives": [
+        "If two Phanerochaete velutina networks leave identical blocks through the same face and find wood on opposite sides, will regrowth later favor opposite sides of the transferred blocks?",
+        "Does a surviving fungal fragment retain directional information about the distal food location beyond the imprint of the first segment of its cord?"
+      ],
+      "motivation": "Fukasawa and colleagues found that a transferred block regrew preferentially from the side previously connected to bait. The direction in which the mycelium grew out, its local biomass distribution and the direction toward the bait could all coincide. A detour puts those directions in conflict.",
+      "presuppositions": [
+        "This saprotrophic fungus can follow alternative routes to equal resources and later regrow from the marked original block after all exterior mycelium has been removed.",
+        "The position, orientation and initial length of the common exit can be held fixed. Former endpoint bearing can vary independently of the first turn, route length, resource size, colonization time and wood grain.",
+        "Local soil or airborne cues from bait can be isolated or monitored. Variation in viability and asymmetry in the block can be measured without selecting only the most directional regrowth."
+      ],
+      "answer_test": "Compare early angular outgrowth in fresh, uniform soil relative to landmarks on randomly oriented blocks. Cross endpoint bearing with route shape using different detours to the same endpoint and mirrored endpoints after the same initial bend. Include straight routes, mirrored routes without bait and comparators exposed to wood cues without contact. Record total regrowth and failures separately. A reproducible signed shift toward the former endpoint across route shapes would support a distal directional trace. A precise exit-aligned response with the straight-route bias intact would bound such a trace.",
+      "significance": "The comparison asks how much spatial information can survive loss of the external network in a decentralized forager. A distal trace could support rebuilding toward a lost resource through a new route. An effect alone would leave the physical carrier of the trace open.",
+      "nearest_prior": "Fukasawa, Savoury and Boddy measured directional regrowth after transfer and discussed unequal growth area and intrablock biomass as explanations. Their straight route did not dissociate the original cord exit from the distal bearing.",
+      "recommended_solving_method": "Use replicated mirroring and route crossovers with time-lapse imaging of block regrowth.",
+      "depth": {
+        "object_test": "The answer would be a fact about which features of a former growth route remain in a surviving part of a fungal colony.",
+        "deletion_test": "A fragmented living colony either retains that directional bias or it does not, whether anyone maps the hyphae or calls it memory.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41396-019-0536-3",
+          "first_author": "Fukasawa",
+          "year": 2020,
+          "title": "Ecological memory and relocation decisions in fungal mycelial networks: responses to quantity and location of new resources"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - developmental mechanics in freshwater Hydra",
+      "question": "Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster?",
+      "alternatives": [
+        "Does a patch of a defect-free Hydra torus become capable of instructing neighboring tissue to form a head axis before any persistent local aster forms?",
+        "Is an aster in the actin orientation field necessary for commitment to head-organizer function in a Wnt-stimulated tissue ring?"
+      ],
+      "motivation": "Defect-free toroids can fail to regenerate, and extra Wnt3 can enable head regeneration in noninflating spheroids. These observations leave open when tissue acquires lasting organizer function relative to the appearance of a radial focus in the actin fibres.",
+      "presuppositions": [
+        "A viable ring without a residual pre-existing head organizer can be observed over its full surface, with enough spatial and temporal resolution to detect asters of stated minimum size and lifetime.",
+        "A localized, temporary biochemical stimulus is separable from native Wnt3 activity, tissue injury and residual stimulus carried into a host. Matched tissues can be sampled before and after an aster first appears.",
+        "A functional organizer recruits neighboring cells into a secondary axis. Native signaling and host-cell recruitment can be traced independently of donor shape change or donor outgrowth."
+      ],
+      "answer_test": "Track the same marked patch and its fibres through stimulation and after washout. Compare grafts taken during the verified aster-free interval with sham-treated patches and patches with established asters at the same host position. Require persistent native organizer activity in the intact donor, then early host recruitment and a predominantly host-derived secondary axis. Follow donor actin during transfer and distinguish host-induced activation caused by graft injury. If a new aster or wound response precedes the first functional evidence, the temporal ordering is unresolved. An intact-ring response that instructs adjacent cells before any detectable aster would strengthen the result.",
+      "significance": "If organizing activity can precede this structural defect, a mechanical requirement for making a head can be separated from a requirement for committing tissue to the organizer state. A negative result would constrain the ordering only at the resolution and under the stimuli tested.",
+      "nearest_prior": "Ravichandran et al. compared regeneration in rings with and without actin defects. Ferenc et al. linked stretching and head specification through Wnt3 in spheroids. Maroudas-Sacks et al. proposed mutual reinforcement between strain focusing and signaling. This question isolates a possible interval of functional commitment in an aster-free ring.",
+      "recommended_solving_method": "Combine continuous imaging of the actin orientation field with a time-resolved organizer activity assay and matched injury controls.",
+      "depth": {
+        "object_test": "The answer would be a fact about the order in which regenerating animal tissue acquires an instructive identity and an organized fibre pattern.",
+        "deletion_test": "Living tissue can acquire the ability to organize neighboring cells before or after a radial fibre defect appears regardless of the existence of a reporter or graft assay.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/sciadv.adr9855",
+          "first_author": "Ravichandran",
+          "year": 2025,
+          "title": "Topology changes of Hydra define actin orientation defects as organizers of morphogenesis"
+        },
+        {
+          "id": "doi:10.1126/sciadv.abj6897",
+          "first_author": "Ferenc",
+          "year": 2021,
+          "title": "Mechanical oscillations orchestrate axial patterning through Wnt activation in Hydra"
+        },
+        {
+          "id": "doi:10.1242/dev.204514",
+          "first_author": "Maroudas-Sacks",
+          "year": 2025,
+          "title": "Mechanical strain focusing at topological defect sites in regenerating Hydra"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - retinal biomechanics in pseudoxanthoma elasticum",
+      "question": "In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft?",
+      "alternatives": [
+        "After one crack forms in the calcified membrane beneath the retina, are the intact strips along its flanks temporarily less likely to develop a second parallel crack?",
+        "Is there a post-onset zone of reduced parallel-break incidence along an angioid streak once eccentricity, pre-existing tissue changes and the prior distribution of breaks are accounted for?"
+      ],
+      "motivation": "New angioid streaks, branching and elongation have been observed over time. A brittle layer can unload beside a crack even as stress remains concentrated near its tip. If this occurs in a living eye, an existing streak alters the map of future structural failure.",
+      "presuppositions": [
+        "Serial near-infrared and optical coherence tomography images can date incident streaks, estimate local orientations and distinguish detached new breaks from extensions, junctions and old undetected lesions.",
+        "The at-risk intact membrane and local orientation can be registered over time. Imaging quality, distance to the optic disc, local undulations, visible mineralization and pre-event break rates can be compared within eyes.",
+        "Enough independent events occur to measure risk per intact area and follow-up time. An eye with only one visible streak supplies no direct evidence of protection."
+      ],
+      "answer_test": "Define the intact strips beside the new shaft and matched same-eye comparison strips before adjudicating subsequent events. Estimate rates of separate, approximately parallel new breaks per area-time in those strips with a prespecified distance and angle definition. Compare the change with matched sites and pre-event local patterns, tracking censoring as visible breaks consume intact tissue. Score tip elongation and branching separately. A selective post-onset lateral deficit that weakens with distance supports local shielding. A deficit already present before onset, or explained by visibility or mineralization, favors a baseline spatial pattern.",
+      "significance": "Predicting the next site of structural failure would require accounting for existing cracks if a streak changes risk in its neighborhood. The comparison can detect a spatial signature of shielding, although unmeasured changes in tissue properties would still limit a causal interpretation.",
+      "nearest_prior": "Marchese et al. followed membrane undulations progressing to breaks. Risseeuw et al. documented incident or branching streaks and streak elongation. These endpoints do not estimate a change in nearby independent-break risk after a first streak appears.",
+      "recommended_solving_method": "Register longitudinal retinal images across centers and compare orientation-specific incident breaks in matched, time-varying regions of intact membrane.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a fracture in human calcified Bruch's membrane changes where the next independent fracture forms.",
+        "deletion_test": "The geometry and sequence of membrane failure have physical consequences for the eye even if no images or digital maps are made.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/eye.2017.112",
+          "first_author": "Marchese",
+          "year": 2017,
+          "title": "Optical coherence tomography analysis of evolution of Bruch\u2019s membrane features in angioid streaks"
+        },
+        {
+          "id": "doi:10.1016/j.xops.2020.100001",
+          "first_author": "Risseeuw",
+          "year": 2021,
+          "title": "The Natural History of Bruch\u2019s Membrane Calcification in Pseudoxanthoma Elasticum"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - digital vascular regulation in primary Raynaud phenomenon",
+      "question": "In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition?",
+      "alternatives": [
+        "Can normal and markedly low perfusion each persist in the same Raynaud-affected digit after opposite local temperature pulses have ended under a common background condition?",
+        "After allowing for passive thermal recovery, can a transient local perturbation reproducibly set or reset a finger's perfusion while the rest of the hand stays stable?"
+      ],
+      "motivation": "Fingers affected by primary Raynaud phenomenon can have prolonged flow reduction after cooling. Skin blood flow can also lag passive rewarming. A local vascular state that can be switched in both directions would make a different prediction from a single, slowly recovering flow trajectory.",
+      "presuppositions": [
+        "Within a clinically supervised range, both candidate states can be observed with stable ambient conditions, core temperature, arterial pressure and hand position. Finger temperature and flow in an unperturbed digit can be monitored.",
+        "Repeated measurements resolve arterial inflow and nutritive capillary flow, the time needed for passive finger temperature changes to relax, and ordinary spontaneous fluctuations.",
+        "Thermal history, order of trials and spontaneous attack resolution can be handled separately. Periodic cold-induced flow oscillations and systemic sympathetic responses could otherwise mimic switching."
+      ],
+      "answer_test": "In a within-finger crossover, compare opposite brief perturbations and shams against the same background. Test whether two reproducible flow plateaus outlast measured passive thermal transients, whether an opposite perturbation can reverse each state, and whether sham trials retain the starting state over that interval. Track tissue temperature and contralateral flow, compare with a single-state slow-relaxation model on held-out time courses, and include unaffected controls. Finite observations can establish a lower bound on state lifetime. They cannot establish indefinite bistability or its molecular mechanism.",
+      "significance": "Reversible persistence would distinguish a locally maintainable low-flow state from an attack that follows only ongoing cooling or decays along one path. The result would change what a physiological account of attack duration needs to explain.",
+      "nearest_prior": "Kristensen et al. measured prolonged low flow after cooling in primary Raynaud's. Engelhart and Seibold measured arterial and capillary responses over controlled cooling and warming cycles. Khoshnevis et al. showed that skin perfusion can remain low during passive rewarming. The discriminating observation here is bidirectional switching at a common background with sham persistence.",
+      "recommended_solving_method": "Use a supervised within-subject physiological study with simultaneous finger temperature, perfusion and systemic monitoring.",
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence and reversibility of a diseased human digit's local circulatory state.",
+        "deletion_test": "A finger can maintain low or ordinary blood flow under the same surrounding conditions independently of how perfusion is measured.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "url:https://pubmed.ncbi.nlm.nih.gov/6191488/",
+          "first_author": "Kristensen",
+          "year": 1983,
+          "title": "Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon"
+        },
+        {
+          "id": "doi:10.1177/000331979004100906",
+          "first_author": "Engelhart",
+          "year": 1990,
+          "title": "The Effect of Local Temperature Versus Sympathetic Tone on Digital Perfusion in Raynaud's Phenomenon"
+        },
+        {
+          "id": "url:https://www.oldcitypublishing.com/journals/ijtp-home/ijtp-issue-contents/ijtp-volume-13-number-4-2014/ijtp-13-4-p-277-301/",
+          "first_author": "Khoshnevis",
+          "year": 2014,
+          "title": "Experimental Characterization of the Domains of Coupling and Uncoupling between Surface Temperature and Skin Blood Flow"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - experimental fluid dynamics and turbulent transport",
+      "question": "When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy field and characteristic eddy size?",
+      "alternatives": [
+        "Do equally energetic turbulent patches export energy at different radial rates if left- and right-handed motion is clustered in one and more finely interleaved in the other?",
+        "Can a common energy-transport coefficient predict free spreading in zero-net-helicity blobs with different measured spatial correlations of the local velocity\u2013vorticity alignment?"
+      ],
+      "motivation": "Two balanced arrangements of left- and right-handed vortex rings have been used to create isolated turbulence. A later experiment described spreading after forcing stopped using the turbulent energy and integral length. The measured total helicity can vanish for both coarse and fine mixtures of opposite local handedness.",
+      "presuppositions": [
+        "At switch-off, the spatial covariance of the fluctuating helicity density h = u' dot curl(u') can be resolved in three dimensions, including its positive near-neighbor correlation range. Input ring labels alone do not establish such a contrast in the fluid.",
+        "Initial radial energy profiles, velocity spectra and integral scales, helicity variance, anisotropy, mean flows and net impulses can be matched or quantified across replicate ensembles, with net helicity indistinguishable from zero.",
+        "An early interval begins after the final injected rings arrive and ends before the spreading patch interacts appreciably with the walls. Dissipation, motion of the patch center and energy transport can be distinguished."
+      ],
+      "answer_test": "Measure the normalized two-point covariance of h in matched radial shells to verify that like-sign regions extend different distances at comparable rms amplitude. After switch-off, follow radial turbulent-energy flux and energy profiles, independently estimating dissipation. Test whether the transport coefficient fitted in one preparation predicts the second without refitting, using the evolving energy and eddy scale. Rotate or permute the two source layouts, compare independent preparations and quantify uncertainty in derivatives and pressure transport. A persistent flux difference at matched controls supports a role for spatial handedness. A matched null bounds the effect in that regime. Failure to produce distinct helicity correlations leaves the question open.",
+      "significance": "The answer would show whether a statistical property invisible in total helicity contributes to the transfer of turbulent energy into initially quiet fluid. A difference in radius alone could also arise through unequal dissipation near the center.",
+      "nearest_prior": "Polifke examined helicity fluctuations in homogeneous turbulence. Matsuzawa et al. measured integrated helicity from balanced and unbalanced source arrangements in 2023, and modeled radial spreading and decay of isolated turbulence in 2026. The candidate targets energy transport in real space conditioned on measured helicity correlations under zero net helicity.",
+      "recommended_solving_method": "Combine volumetric velocimetry in a vortex-ring tank with the radial energy budget. Matched numerical flow ensembles can check sensitivity to velocity-spectrum and anisotropy differences.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the spatial organization of opposite handedness changes the transport of kinetic energy through a fluid.",
+        "deletion_test": "A patch of turbulent water spreads and dissipates after forcing ends regardless of whether velocity fields are sampled or any closure model exists.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1063/1.857871",
+          "first_author": "Polifke",
+          "year": 1991,
+          "title": "Statistics of helicity fluctuations in homogeneous turbulence"
+        },
+        {
+          "id": "doi:10.1038/s41567-023-02052-0",
+          "first_author": "Matsuzawa",
+          "year": 2023,
+          "title": "Creation of an isolated turbulent blob fed by vortex rings"
+        },
+        {
+          "id": "doi:10.1073/pnas.2526858123",
+          "first_author": "Matsuzawa",
+          "year": 2026,
+          "title": "Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent fluid"
+        }
+      ]
+    }
+  ]
+}
