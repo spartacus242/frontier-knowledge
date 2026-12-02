@@ -1,0 +1,245 @@
+{
+  "unit": "Q-GEN-20",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 13384443,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Behavioral and developmental biologists, clinical vision and hand researchers, and condensed-matter experimentalists assessing proposed questions",
+    "text": "For meerkats, the test joins two previously studied links. Pups improve with practice, and helpers respond to age-related begging calls. Playing back calls after randomized practice in same-age littermates tests whether the pup's experience influences the helper's next provisioning choice. For zebrafish, an organ can approach equal proportions of directional receptors just by adding matched pairs. Counting the absolute difference and following the surviving cells asks whether regeneration actively corrects it.\n\nThe aura question makes a prediction from each participant's own visual map. Two threshold losses should track the same detectable cortical front and the extent of overlap if both represented locations depend on the affected tissue. In trigger finger the force budget comes first. If the measured pressure difference cannot supply a meaningful fraction of the excess resistance, finding fluid around the affected tendon cannot rescue a direct hydraulic explanation.\n\nFor spin ice, neither a one-axis burst nor an isotropic linear susceptibility settles whether rare, three-dimensional excursions prefer cube axes. The comparison must retain the lattice constraints on individual magnetic monopole paths. An additional directional excess tied to the crystal would identify organization of the net burst. I screened the 240 ledger entries and 100 previously submitted Q-GEN formulations. Independent research and novelty review are still required."
+  },
+  "started": "2026-12-02T13:42:45Z",
+  "finished": "2026-12-02T13:53:58Z",
+  "candidates": [
+    {
+      "domain": "Biology - social learning and vocal communication in meerkats",
+      "headline": "Can a young meerkat's calls tell a helper how much practice it has had handling prey?",
+      "question": "In same-age meerkat littermates, does additional practice handling mobile prey change begging calls in a way that causes helpers who did not witness the practice to offer less-processed prey?",
+      "alternatives": [
+        "When age and hunger are matched, do helpers prepare prey differently after hearing calls from a practiced pup and its less-practiced littermate?",
+        "Can a pup's prior handling experience influence the difficulty of prey it receives later through its begging calls alone?"
+      ],
+      "motivation": "Meerkat helpers change how they prepare prey in response to age-related differences in pup calls. Providing pups with opportunities to handle mobile prey also improves their skill. These findings leave open whether the call changes with actual practice between pups of the same age or primarily tracks maturation and hunger.",
+      "derivation": "Thornton and McAuliffe demonstrated effects of playback on prey provisioning and of practice on handling in separate comparisons. Connecting those comparisons asks whether practice feeds back on the signal controlling the next opportunity.",
+      "presuppositions": [
+        "Practice and control groups can be matched for food consumed, exposure to the same prey, human contact, developmental stage and hunger at the time of recording. Independent later handling performance can verify that the experience changed skill.",
+        "Comparable pre- and post-practice calls can be recorded from the same pups. Helpers can be kept unaware of training history and tested in a normal provisioning context with the class and size of available prey balanced.",
+        "Differences between voices, litters, helpers, playback order and local prey availability can be separated from training effects. The opportunity to keep prey or to give no prey can be observed."
+      ],
+      "answer_test": "Randomize same-age littermates to extra practice with mobile prey or matched feeding and exposure without that practice. Test separately that handling improves. Play pre- and post-practice recordings to helpers that did not observe training, counterbalancing caller identity and provisioning opportunity. Record whether the helper offers an intact or prepared item, keeps it, or makes no offer. Test natural calls first and use rate-matched playbacks to ask which acoustic features mediate any response. A practice-dependent shift toward less preparation, beyond a change in the overall probability of feeding, supports the proposed feedback. A precise null is informative when training changed handling proficiency and helpers respond to established age-related call differences. A positive result leaves open effects of arousal or prey experience and does not require an intention to communicate skill.",
+      "significance": "The answer would show whether cooperative care can adjust the difficulty of a pup's next learning opportunity in response to its individual experience, even when the helper did not see that experience.",
+      "nearest_prior": "Thornton and McAuliffe tested age-related calls and the effects of practice on handling. Manser and colleagues studied hunger-related calls and feeding. Madden and colleagues studied the transition away from begging. The missing link is randomized practice at fixed age, followed by a helper's response to that pup's recorded calls.",
+      "recommended_solving_method": "Use within-litter training comparisons and blinded, counterbalanced playbacks with the prey opportunity held constant.",
+      "depth": {
+        "object_test": "The answer would be a fact about how experience changes the information a pup provides to a cooperative caregiver.",
+        "deletion_test": "Pups gain experience, call and receive food from helpers regardless of the availability of playbacks or field records.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1128727",
+          "first_author": "Thornton",
+          "year": 2006,
+          "title": "Teaching in Wild Meerkats"
+        },
+        {
+          "id": "doi:10.1016/j.anbehav.2009.03.011",
+          "first_author": "Madden",
+          "year": 2009,
+          "title": "Why do meerkat pups stop begging?"
+        },
+        {
+          "id": "doi:10.1016/j.anbehav.2008.07.027",
+          "first_author": "Manser",
+          "year": 2008,
+          "title": "Signals of need in a cooperatively breeding mammal with mobile offspring"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - regeneration of directional sensory organs",
+      "headline": "Can a regenerating sensory organ correct an excess of receptors pointing in one direction?",
+      "question": "After selective loss of one hair-cell orientation in a larval zebrafish lateral-line neuromast, does the absolute difference between the two orientation counts decline faster than neutral turnover predicts while surviving original cells remain?",
+      "alternatives": [
+        "Does repair of a neuromast favor whichever hair-cell orientation was selectively depleted?",
+        "Can a partially injured neuromast correct a directional imbalance before ordinary replacement of the old cohort would erase it?"
+      ],
+      "motivation": "Hair cells that respond to opposite directions of water motion commonly arise as oppositely oriented siblings. Adding one of each moves their proportions closer to equality in an injured organ while leaving the absolute difference in counts unchanged. Recovery after complete loss therefore leaves a distinct question about a surviving excess.",
+      "derivation": "Pairwise production supplies a quantitative baseline for regeneration. Selectively removing one orientation breaks the usual balance and exposes any corrective process that changes the absolute count difference.",
+      "presuppositions": [
+        "Both hair-bundle orientations and their original identities can be tracked over time in individual mature neuromasts. Supporting cells and the remaining hair cells can be kept intact after matched focal losses.",
+        "Cell birth, maturation, changes in orientation and loss can be observed individually. Age, location and sibling status can affect survival and must be included in the neutral turnover reference.",
+        "An intact injury response, reciprocal depletion of the two orientations and an appropriate follow-up interval can be demonstrated before the original cohort vanishes."
+      ],
+      "answer_test": "Create reciprocal imbalances of equal size in comparable organs. Compare with sham and balanced losses matched for injury sites and the number of surviving cells that lost a sibling. Reconstruct both orientation counts and lineage events. Estimate expected imbalance from ordinary pair births and control cell-loss rates, accounting for finite organ size and stochastic turnover. Ask whether the excess is corrected beyond that range in both directions, then identify whether maturation, reorientation or selective loss produces the difference. Equal recovery of total cell number or a ratio closer to one-half cannot answer it. A result driven by the loss of an injured cell's immediate sibling would point to local repair rather than establish organ-wide sensing. A null bounds additional correction only when regeneration and lineage tracking are effective.",
+      "significance": "The result would show whether directional receptor composition can be corrected after partial injury or depends on balanced birth and gradual replacement of the surviving cells.",
+      "nearest_prior": "L\u00f3pez-Schier and Hudspeth studied opposite polarity in regenerated hair cells. Viader-Llargu\u00e9s and colleagues reconstructed lineages during organ regeneration. Jacobo and colleagues identified a mechanism for choosing polarity within sibling pairs. The proposed test starts with an excess of surviving mature cells and tracks its absolute size.",
+      "recommended_solving_method": "Use single-cell longitudinal tracking and predict a neutral turnover trajectory independently from matched injuries.",
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Correction of a directional cell-type imbalance beyond ordinary turnover would identify a compositional constraint in the rebuilding of a sensory organ. The experiment addresses a control mechanism within one species."
+        }
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a regenerating organ adjusts its population of directional receptors in response to a specific imbalance.",
+        "deletion_test": "The cells have orientations and fates, and the organ either corrects or retains their imbalance whether or not it is imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.0608536103",
+          "first_author": "L\u00f3pez-Schier",
+          "year": 2006,
+          "title": "A two-step mechanism underlies the planar polarization of regenerating sensory hair cells"
+        },
+        {
+          "id": "doi:10.7554/eLife.30823",
+          "first_author": "Viader-Llargu\u00e9s",
+          "year": 2018,
+          "title": "Live cell-lineage tracing and machine learning reveal patterns of organ regeneration"
+        },
+        {
+          "id": "doi:10.1016/j.cub.2019.08.060",
+          "first_author": "Jacobo",
+          "year": 2019,
+          "title": "Notch-Mediated Determination of Hair-Bundle Polarity in Mechanosensory Hair Cells of the Zebrafish Lateral Line"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - migraine aura and visual pathway misrouting in albinism",
+      "headline": "Can one advancing migraine aura cause two separated blind spots in the visual field of a single eye?",
+      "question": "In people with albinism and visual migraine aura, when a unilateral occipital disturbance reaches cortex representing two separated locations in one eye's visual field, does sensitivity fall at both locations in step with its passage?",
+      "alternatives": [
+        "Can the advancing edge of one detectable cortical aura front predict two simultaneous moving regions of sensitivity loss within a single eye's field?",
+        "Does a second visual defect appear and end where the individual's mapped dual visual-field representation begins and ends?"
+      ],
+      "motivation": "During migraine aura, an advancing cortical imaging signal has been observed to follow the organization of the visual field. In albinism, visual pathways can be misrouted such that a patch of cortex responds to locations on both sides of the visual midline. Co-location of the responses does not establish that the two locations depend equally on that patch during perception.",
+      "derivation": "Combining retinotopic aura progression with individually mapped overlapping representations creates a spatial prediction: one cortical trajectory can intersect two mapped visual locations at once.",
+      "presuppositions": [
+        "In a participant with recurrent aura, monocular field sensitivity, fixation stability and the two responsive regions of each relevant cortical patch can be measured between attacks. The two mapped locations need not be perfect mirror images.",
+        "A spontaneous attack can be captured with sufficiently rapid, bilateral cortical imaging and interleaved monocular visual probes. One detectable front must be traceable through the mapped region.",
+        "Baseline sensitivity and eye movements permit detection of a transient deficit at both sites. Other causes of a global sensitivity change, including attention and interrupted fixation, can be distinguished."
+      ],
+      "answer_test": "Use each person's map to predict the field locations and order of impairment before scoring the attack. Follow detection thresholds at those sites and comparable unpaired locations while imaging both hemispheres. Test whether loss of sensitivity occurs together at the mapped pair as the front arrives, and whether the second defect ceases or fails to appear in a singly mapped region. Compare with spatially shuffled pairs and with the same person's interictal baseline. One deficit with preserved sensitivity at its reliably measurable partner would favor dissociation of the perceptual pathways. A bilateral complaint alone is inconclusive, and the imaging resolution limits exclusion of a second cortical event. The main feasibility limit is capturing qualifying spontaneous attacks in people with a mapped overlap.",
+      "significance": "This would establish when a disturbance confined to one detectable cortical territory can predict perceptual loss on both sides of a single eye's field. It tests the functional meaning of overlapping maps in a clinical event.",
+      "nearest_prior": "Hadjikhani and colleagues imaged the cortical course of spontaneous aura. Duwell and colleagues mapped aberrant population receptive fields in albinism. The proposed prediction concerns an individual's time-resolved loss of sensitivity at both mapped sites during one aura.",
+      "recommended_solving_method": "Use individual monocular mapping before attacks and compare prespecified paired and unpaired visual probes during spontaneous aura.",
+      "depth": {
+        "object_test": "The answer would be a fact about which locations in a person's visual field lose sensitivity during a focal cortical disturbance given their visual pathway anatomy.",
+        "deletion_test": "The pathways carry visual information, and the person can experience a field defect during an aura, regardless of how the event is mapped.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.071582498",
+          "first_author": "Hadjikhani",
+          "year": 2001,
+          "title": "Mechanisms of migraine aura revealed by functional MRI in human visual cortex"
+        },
+        {
+          "id": "doi:10.1167/jov.21.5.19",
+          "first_author": "Duwell",
+          "year": 2021,
+          "title": "Aberrant visual population receptive fields in human albinism"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - hand biomechanics and stenosing flexor tenosynovitis",
+      "headline": "Can trapped fluid contribute to the force needed to release a trigger finger?",
+      "question": "In adult trigger fingers with sheath fluid and catching at the first annular pulley, does a fluid-pressure difference across the pulley contribute appreciably to the force needed to move the thickened tendon through it?",
+      "alternatives": [
+        "Does fluid displaced by a nearly occluding flexor tendon exert a measurable axial force opposing passage through the A1 pulley?",
+        "At matched tendon loading and pulley geometry, does equalizing the fluid pressure on the two sides reduce the excess force before the tendon snaps through?"
+      ],
+      "motivation": "Enlarged flexor tendons can impinge at the A1 pulley. Fluid is visible in the tendon sheath in a subset of affected digits. During a catch, the tendon might create a temporary hydraulic restriction in addition to solid contact, or the resulting pressure difference might be too small to affect motion.",
+      "derivation": "The combination of a narrowed passage and an observed fluid compartment suggests an additional force that can be bounded mechanically and tested while keeping the contact geometry fixed.",
+      "presuppositions": [
+        "A reproducible catch can be localized to the A1 pulley in an affected non-thumb digit, with fluid accessible on both sides. A catch at a different pulley is a separate condition.",
+        "Pressure sampling on each side can resolve the pre-snap transient without materially relieving it. Tendon movement, pulley aperture, local tissue contact, baseline gliding force and flexor tension can be measured synchronously.",
+        "A pressure-equalization comparison can preserve sheath fluid volume, lubrication, tissue hydration, aperture and tendon speed sufficiently well. Instrumentation leaks and drift from repeated cycling can be bounded."
+      ],
+      "answer_test": "In intact human specimens that reproduce the catch, measure the signed pressure difference, effective obstruction area and excess axial force above smooth gliding. Establish whether each side behaves as a pressure pocket. Under that verified geometry, use the full projected blocked area to bound the possible direct pressure force and compare it with a prespecified meaningful fraction of the force peak. If large enough, test a reversible low-resistance fluid connection between the two sides, opened and closed in randomized order at matched volume, speed and joint position. A measured reduction of both gradient and resisting force, recovering on closure without detectable change in geometry, supports a hydraulic contribution. A small force bound rules out a large direct contribution even when pressure changes during movement. Pressure-induced tissue deformation and effects in modeled digits require separate interpretation.",
+      "significance": "The answer would quantify whether a fluid-filled sheath adds an axial source of resistance to solid impingement in a clinically identifiable subset of trigger fingers.",
+      "nearest_prior": "Chuang and colleagues characterized tendon anatomy at the catch. Kim and Lee reported sheath fluid on ultrasound in a subset of trigger digits. Wu and colleagues quantified triggering mechanics in cadaver hands. The proposed test isolates the force due to a pressure difference along the sheath.",
+      "recommended_solving_method": "First bound the direct force from pressure and geometry, then test it by reversible pressure equalization with matched solid mechanics.",
+      "depth": {
+        "object_test": "The answer would be a fact about which physical forces prevent a diseased finger tendon from gliding through a constriction.",
+        "deletion_test": "A pressure difference can resist a tendon, and the tendon can catch and release, without a diagnostic scan or force recording.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.bjps.2017.05.037",
+          "first_author": "Chuang",
+          "year": 2017,
+          "title": "What triggers in trigger finger? The flexor tendons at the flexor digitorum superficialis bifurcation"
+        },
+        {
+          "id": "doi:10.1007/s00296-009-1165-3",
+          "first_author": "Kim",
+          "year": 2009,
+          "title": "Ultrasonographic assessment of clinically diagnosed trigger fingers"
+        },
+        {
+          "id": "doi:10.21037/jxym-21-21",
+          "first_author": "Wu",
+          "year": 2021,
+          "title": "The role of the A0 pulley in trigger finger: a cadaver model"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - magnetic fluctuations in spin ice",
+      "headline": "Do the largest spontaneous magnetic-current bursts in spin ice pick out the axes of the crystal?",
+      "question": "In supercooled Dy2Ti2O7 in zero applied field, do large spontaneous magnetization excursions during current bursts favor the six cube-axis directions more strongly than independent, lattice-constrained monopole trajectories predict?",
+      "alternatives": [
+        "Does the upper tail of the three-dimensional magnetization change in spin ice show an excess of excursions along cube edges?",
+        "Do the directions favored by rare magnetic-current bursts rotate with the crystal, beyond the directional bias expected from individual walks on its lattice?"
+      ],
+      "motivation": "A recent spin-ice experiment observed bursts through a single magnetization projection. An individual moment has a body-diagonal easy axis, while the net moment of an ice-rule tetrahedron can lie along a cube axis. Cubic symmetry allows equal linear responses on all three axes even when the directions of rare vector excursions are far from uniformly distributed.",
+      "derivation": "Dasini and colleagues resolved intermittent spontaneous monopole-current bursts. Comparing their full vector direction with a lattice-aware null tests whether local orientations survive in the collective fluctuation.",
+      "presuppositions": [
+        "Three magnetization components can be measured synchronously in the same crystal with sufficient bandwidth and signal-to-noise for rare bursts. Gains, phase delays, cross-talk, crystal orientation and residual fields can be calibrated.",
+        "The crystal can be held at a stable temperature in the burst regime with a documented preparation history. Sample shape, demagnetization, thermal drift and detector anisotropy can be distinguished from a lattice-locked signal.",
+        "A null distribution can be constrained from ordinary fluctuations and simulated trajectories preserving single-monopole lattice turns, backtracking and slow hops. The uncertainty of extrapolation to rare event sizes must be measurable."
+      ],
+      "answer_test": "Use a nearly spherical single crystal and define events from the magnitude of the three-component signal, then measure the direction from onset to peak vector displacement. Count events in prespecified cones about the six cube axes versus excursion size and check directional persistence during the rise. Compare with independent superpositions of lattice-constrained walks calibrated on separate ordinary-fluctuation data. Pass the null through the same instrument response, bandwidth and size-duration selection. Repeat after a non-cubic remount and check angular recovery using injected signals. An excess beyond the null range that rotates with the lattice supports collective directional organization. Agreement gives a bound only for resolved net excursions and distinguishable null predictions. Local aligned regions could cancel, and an excess by itself would not determine their shape.",
+      "significance": "An event-level directional preference would reveal organization in rare fluctuations that bulk linear susceptibility can miss. It would constrain models of how many local monopole motions combine in a burst.",
+      "nearest_prior": "Dasini and colleagues detected bursts using a single projection. Samarakoon and colleagues analyzed local orientational structure in magnetic glassiness. Hall\u00e9n and colleagues studied constrained monopole motion and anomalous noise. The proposed observable is the angular distribution of the full vector conditional on burst size.",
+      "recommended_solving_method": "Combine simultaneous vector magnetometry with a forward model of the three pickup channels and a separately calibrated lattice-trajectory null.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial organization of spontaneous, collective magnetic rearrangements in a cubic material.",
+        "deletion_test": "Spin moments rearrange along physical directions fixed relative to the crystal even if no magnetometer measures them.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2528457123",
+          "first_author": "Dasini",
+          "year": 2026,
+          "title": "Discovery of dynamical heterogeneity in a supercooled magnetic monopole fluid"
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.4.033159",
+          "first_author": "Samarakoon",
+          "year": 2022,
+          "title": "Structural magnetic glassiness in the spin ice \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msub><mml:mi mathvariant=\"normal\">Dy</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi mathvariant=\"normal\">Ti</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi mathvariant=\"normal\">O</mml:mi><mml:mn>7</mml:mn></mml:msub></mml:math>",
+          "plain_title": "Structural magnetic glassiness in the spin ice Dy2Ti2O7"
+        },
+        {
+          "id": "doi:10.1126/science.add1644",
+          "first_author": "Hall\u00e9n",
+          "year": 2022,
+          "title": "Dynamical fractal and anomalous noise in a clean magnetic crystal"
+        }
+      ]
+    }
+  ]
+}
