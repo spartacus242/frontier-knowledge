@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-23-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Cataglyphis fortis foragers that know two food sites, does a verified correct",
+  "statement": "In Cataglyphis fortis foragers that know two food sites, does a verified correction of the outbound bearing to one site shift the first outbound bearing toward the other in the same rotational direction before that site is revisited?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - animal navigation",
+      "headline": "Does correcting one remembered food direction turn a desert ant's route to another?",
+      "question": "In Cataglyphis fortis foragers that know two food sites, does a verified correction of the outbound bearing to one site shift the first outbound bearing toward the other in the same rotational direction before that site is revisited?",
+      "alternatives": [
+        "Does an ant apply part of a signed route correction learned at one feeder to a second unvisited goal?",
+        "After mismatched outward and homeward journeys shift the remembered heading to feeder A, how much of that rotation appears when the ant next sets out for feeder B?"
+      ],
+      "motivation": "Desert ants can use two remembered food vectors and recalibrate a vector after incompatible outgoing and return journeys. A correction could stay with the goal where the error occurred, or alter the frame in which multiple remembered directions are expressed.",
+      "presuppositions": [
+        "Separate nondirectional cues allow reliable retrieval of each goal without supplying an azimuth, and ants retain the second goal across the training interval.",
+        "Clockwise and counterclockwise displacements on route A produce measurable, opposite corrections at A in a matched validation group."
+      ],
+      "answer_test": "Balance feeder geometry and cue identity, train two distinct headings, then displace the ant only between the outbound and inbound legs at A. Following nest re-entry, randomly probe either A or B once without food, directional cues or guiding landmarks. Compare signed shifts with handled controls and reverse the imposed mismatch across groups. In addition to initial heading, record the search endpoint. Use multiple angular separations to distinguish a shared rotation from a shared shift in expected goal position. Compare with a neutral steering or newly integrated home-vector probe to detect a global steering bias. Report the B shift relative to the verified A shift with uncertainty, including partial transfer and a bound on transfer if B is unchanged.",
+      "significance": "This distinguishes location-specific calibration from a directional correction expressed across remembered destinations. A behavioral transfer by itself does not locate the change within the ant's nervous system.",
+      "nearest_prior": "Wehner and colleagues measured recalibration on discrepant journeys. Two-feeder experiments demonstrated a new route between remembered goals. Neither result establishes whether a correction at one familiar goal transfers before renewed experience at another. An earlier ledger proposal concerns recognition of a route junction from panoramic views.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a foraging animal propagates a spatial error across memories of different destinations.",
+        "deletion_test": "An ant leaving its nest takes a physical bearing whose dependence on prior navigation errors exists regardless of any experiment.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/s00359-002-0340-8",
+          "first_author": "R. Wehner",
+          "year": 2002,
+          "title": "Calibration processes in desert ant navigation: vector courses and systematic search"
+        },
+        {
+          "id": "doi:10.1007/s00359-024-01725-2",
+          "first_author": "Voegeli",
+          "year": 2024,
+          "title": "Vector-based navigation in desert ants: the significance of path-integration vectors"
+        }
+      ]
+    },
+    "area": "Biology - animal navigation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-23"
+  ],
+  "statement_sha256": "3e8effa4f1498984a656f9dced888b257100498eebfa2109f7cad38ccda0106c"
+}

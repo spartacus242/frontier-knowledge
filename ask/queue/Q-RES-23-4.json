@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-23-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After measurable repolarization changes from ventricular pacing have faded, does",
+  "statement": "After measurable repolarization changes from ventricular pacing have faded, does a brief second exposure from the same site restore that site's recovery pattern more quickly than the same exposure after priming at a different site?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - cardiac electrophysiology",
+      "headline": "Does the ventricle reacquire a familiar electrical recovery pattern faster?",
+      "question": "After measurable repolarization changes from ventricular pacing have faded, does a brief second exposure from the same site restore that site's recovery pattern more quickly than the same exposure after priming at a different site?",
+      "alternatives": [
+        "Does prior pacing leave human ventricles selectively more responsive to a previously experienced activation sequence once their resting recovery map returns to baseline?",
+        "Is the early response to a fixed pacing sequence larger after prior exposure to that sequence than after comparable exposure at another ventricular site?"
+      ],
+      "motivation": "Repeated abnormal activation can produce accumulating T-wave changes during subsequent native beats. Residual remodeling could facilitate a range of later responses, or could selectively favor re-expression of one experienced recovery pattern even after its observable signature fades.",
+      "presuppositions": [
+        "Two accessible ventricular sites give reproducibly distinguishable recovery maps at the same pacing rate, and native ventricular conduction can be measured consistently between exposures.",
+        "A recovery window exists in which baseline maps are stable within measured bounds and regional changes on short re-exposure are detectable."
+      ],
+      "answer_test": "Where two sites are already available for electrophysiological measurement, independently allocate first and second exposures to site A or B with a rate-matched atrial-primed control for each test site. Match pulse counts and timing. Confirm recovery in both the T vector and regional maps. Use fixed early probe durations and identical native-conduction beat windows to estimate the time course of the map's projection onto an independently defined test-site pattern. Compare AA against BA and BB against AB. Require faster or stronger early reacquisition in both repeat-site comparisons and against unprimed responses. First-exposure-only controls bound drift and delayed additive effects. Equal enhancement across sites would support general priming. Undetectable changes during the probe leave selectivity unresolved.",
+      "significance": "The answer would distinguish a lasting pattern-specific response to past ventricular activation from a generalized history effect. It would sharpen the meaning of apparently recovered repolarization before another episode of abnormal activation.",
+      "nearest_prior": "Goyal and colleagues documented accumulation after repeated ventricular trains. Chiale and colleagues studied pacing-induced modification of existing T-wave abnormalities, and Marrus and colleagues mapped regional remodeling following one pacing history. Reacquisition after observable washout requires comparisons at the same second site with different first-site histories.",
+      "depth": {
+        "object_test": "The answer would be a fact about persistence and specificity of activation-dependent changes in human ventricular repolarization.",
+        "deletion_test": "The speed with which myocardial recovery patterns respond to a previously experienced activation sequence is a property of living tissue and its history.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/j.1540-8167.1998.tb00912.x",
+          "first_author": "Goyal",
+          "year": 1998,
+          "title": "Changes in Cardiac Repolarization Following Short Periods of Ventricular Pacing"
+        },
+        {
+          "id": "doi:10.1007/s10840-010-9473-9",
+          "first_author": "Chiale",
+          "year": 2010,
+          "title": "Reversal of primary and pseudo-primary T wave abnormalities by ventricular pacing. A novel manifestation of cardiac memory"
+        },
+        {
+          "id": "doi:10.1161/CIRCEP.112.970491",
+          "first_author": "Marrus",
+          "year": 2012,
+          "title": "Repolarization Changes Underlying Long-Term Cardiac Memory Due to Right Ventricular Pacing"
+        }
+      ]
+    },
+    "area": "Medicine - cardiac electrophysiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-23"
+  ],
+  "statement_sha256": "861f5fc203b973eaea3e0379629690a044d72cf2160bd907e7e8e4bb11ed62af"
+}

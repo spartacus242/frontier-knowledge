@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-23-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an emphysematous human left lung with patent collateral connections and both ",
+  "statement": "In an emphysematous human left lung with patent collateral connections and both lobar bronchi open at equal upstream pressures, can repeated tidal breaths produce sustained net gas entry through one bronchus and equal net exit through the other?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - respiratory mechanics in emphysema",
+      "headline": "Can a diseased lung take air in through one lobar bronchus and return part of it through the other?",
+      "question": "In an emphysematous human left lung with patent collateral connections and both lobar bronchi open at equal upstream pressures, can repeated tidal breaths produce sustained net gas entry through one bronchus and equal net exit through the other?",
+      "alternatives": [
+        "Can open lobes in emphysema form a circulating gas pathway over full breathing cycles while the amount of gas in each lobe repeatedly returns to baseline?",
+        "Can a native interlobar connection carry a persistent net tidal flow when neither lobar bronchus is obstructed or valved?"
+      ],
+      "motivation": "Emphysematous lungs can have low-resistance passages between lobes. Different time constants can shift gas back and forth during a breath. A different possibility is that changing resistance during inspiration and expiration converts that oscillation into net circulation over complete breaths.",
+      "presuppositions": [
+        "A pleura-intact two-lobed explant with a confirmed collateral connection can be brought to a reproducible periodic state, with stable end-cycle gas content in each lobe and external leaks bounded.",
+        "Both patent bronchi can be measured bidirectionally at nearly equal upstream pressures without the measuring system imposing a directional resistance sufficient to produce the effect."
+      ],
+      "answer_test": "In nonperfused human left-lung explants, drive negative-pressure tidal cycles around a stable baseline. Integrate mass-corrected flows separately at both bronchi and verify lobar volumes, end-cycle pressures, temperature and humidity. Require opposing nonzero net flows with negligible summed imbalance, repeatable across breaths and larger than the leak and drift bounds. Swap meters and connections, check that the sign follows anatomy, and repeat in independent lungs. Include complete-fissure controls and an apparatus-only calibration. Estimate the net volume per breath as a fraction of tidal volume. If only within-breath redistribution occurs, a tight interval around zero bounds net circulation for that drive and preparation.",
+      "significance": "If this circuit exists, a lobe's inspiratory and expiratory pathways can differ systematically even with both airways open. A positive explant finding would establish the mechanical possibility and leave frequency and gas-exchange consequences in patients for separate work.",
+      "nearest_prior": "Hogg and colleagues measured collateral resistance, Higuchi and colleagues selectively inflated lobes in explanted emphysematous lungs, and Gesierich and colleagues studied flow during assessment with an occluding catheter and one-way outlet. These measurements establish access to a collateral path under imposed boundary conditions. They do not quantify full-cycle net transfer with both native bronchi open.",
+      "depth": {
+        "object_test": "The answer would be a fact about full-cycle redistribution of gas in structurally diseased human lungs.",
+        "deletion_test": "If changes in airway resistance during a breath rectify gas flow, the net movement across a collateral connection exists even without instruments.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1172/JCI105999",
+          "first_author": "Hogg",
+          "year": 1969,
+          "title": "The resistance of collateral channels in excised human lungs"
+        },
+        {
+          "id": "doi:10.1136/thx.2005.051219",
+          "first_author": "Higuchi",
+          "year": 2006,
+          "title": "Relation of interlobar collaterals to radiological heterogeneity in severe emphysema"
+        },
+        {
+          "id": "doi:10.1183/13993003.01973-2015",
+          "first_author": "Gesierich",
+          "year": 2016,
+          "title": "Collapse phenomenon during Chartis collateral ventilation assessment"
+        }
+      ]
+    },
+    "area": "Medicine - respiratory mechanics in emphysema"
+  },
+  "distinct_from_units": [
+    "Q-GEN-23"
+  ],
+  "statement_sha256": "8ab08526b1dbf6a465854f0e1b2d835ba4c962472880b5d8e347563813fd6a0a"
+}

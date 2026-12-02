@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-23-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a ring-shaped Bose condensate with two weak links, can the first acoustic pul",
+  "statement": "In a ring-shaped Bose condensate with two weak links, can the first acoustic pulse from a resolved phase slip at one link transiently increase the probability of a new vortex crossing at the other above that for the same post-slip winding without the pulse?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - ultracold superfluid dynamics",
+      "headline": "Can the sound from one phase slip trigger a second slip elsewhere on a superfluid ring?",
+      "question": "In a ring-shaped Bose condensate with two weak links, can the first acoustic pulse from a resolved phase slip at one link transiently increase the probability of a new vortex crossing at the other above that for the same post-slip winding without the pulse?",
+      "alternatives": [
+        "Does moving a second weak link around a superfluid ring move an excess of vortex crossings to the independently measured sound-arrival time from the first slip?",
+        "Can a local loss of circulation trigger another slip through a traveling sound pulse even after accounting for the resulting change of persistent current?"
+      ],
+      "motivation": "A phase slip changes the circulation around a whole ring. A slip can also radiate sound. If a nearby weak link subsequently slips, shared drive, the new winding and the arrival of a local disturbance are distinct explanations with different timing predictions.",
+      "presuppositions": [
+        "A first crossing can be localized and timed in repeated realizations with held barrier settings, and a pulse leaving it can be distinguished from preparation transients, a moving vortex and reflections.",
+        "At the destination, a new vortex crossing can be distinguished from arrival of the original defect. A time interval exists between the direct acoustic arrival along the shorter arc and later arrivals."
+      ],
+      "answer_test": "Prepare matched rings at fixed temperature, density and barrier settings. Select spatially identified spontaneous slips at the source after preparation transients have died away. Calibrate acoustic travel times independently for both directions at the measured background flow, then vary the short-arc length while holding the receiving link's local state and baseline slip rate fixed. In predetermined first-arrival windows, estimate the conditional hazard of a newly nucleated crossing at the receiver, score its sign, and track the original vortex separately. Compare with rings quietly prepared at the same final winding, time-shuffled events, and a calibrated replay of the measured incident pulse at that winding. An excess moving with acoustic arrival and reproduced by replay supports acoustic triggering. A narrow null with resolved sound, verified detector sensitivity and adequate crossing counts bounds the effect in that regime. Distance dependence alone cannot exclude propagation of a material defect.",
+      "significance": "The answer would show whether dissipative transitions in an atomic superfluid can excite one another over a distance, beyond the coupling imposed by their common circulation.",
+      "nearest_prior": "Xhani and colleagues analyzed vortex formation and acoustic emission at a single atomic junction. A. C. Mathey and L. Mathey studied circulation fluctuations produced by phonons from barrier initialization and motion in a ring. Gan and colleagues studied two movable junctions in a closed condensate. The proposed comparison conditions on a resolved source slip at fixed settings and measures the first remote crossing relative to the sound travel time.",
+      "depth": {
+        "object_test": "The answer would be a fact about retarded coupling between localized topological transitions in a compressible quantum fluid.",
+        "deletion_test": "An acoustic disturbance and a vortex propagate through a condensate according to its physical dynamics even without a description in terms of circuit elements.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.124.045301",
+          "first_author": "Xhani",
+          "year": 2020,
+          "title": "Critical Transport and Vortex Dynamics in a Thin Atomic Josephson Junction"
+        },
+        {
+          "id": "doi:10.1088/1367-2630/18/5/055016",
+          "first_author": "Mathey",
+          "year": 2016,
+          "title": "Realizing and optimizing an atomtronic SQUID"
+        },
+        {
+          "id": "doi:10.1103/3249-x994",
+          "first_author": "Gan",
+          "year": 2026,
+          "title": "Josephson dynamics in two-dimensional ring-shaped condensates"
+        }
+      ]
+    },
+    "area": "Physics - ultracold superfluid dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-23"
+  ],
+  "statement_sha256": "b12c5a9e953f8bdd67b3cbe56186cdc5e38a61290be8f177a05d88c4207ff023"
+}

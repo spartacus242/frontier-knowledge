@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-23-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After air crosses a shared pit field between two sunflower xylem vessels and the",
+  "statement": "After air crosses a shared pit field between two sunflower xylem vessels and the vessels refill, does the pressure difference required for a second crossing depend on whether air approaches from the original side or the opposite side?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant hydraulics",
+      "headline": "Does a refilled connection between water vessels remember which way air crossed it?",
+      "question": "After air crosses a shared pit field between two sunflower xylem vessels and the vessels refill, does the pressure difference required for a second crossing depend on whether air approaches from the original side or the opposite side?",
+      "alternatives": [
+        "Can one air-seeding event leave a refilled sunflower vessel pair easier to cross in one direction?",
+        "Does reversing the gas donor change the repeat air-seeding threshold of the same pit field compared with keeping the original donor?"
+      ],
+      "motivation": "Embolism can temporarily weaken the refilled water-conducting tissue of sunflower stems. If the first crossing leaves a directional change at a vessel-to-vessel connection, two tissues with the same overall loss of resistance could route their next embolism differently.",
+      "presuppositions": [
+        "A directly connected pair of sunflower vessels can be isolated, their shared pit field verified and alternative gas paths and leaks excluded.",
+        "The pair can be refilled and remeasured over a fixed recovery interval with enough resolution to distinguish a threshold change from trapped gas and measurement variability."
+      ],
+      "answer_test": "Randomize which member of each mapped pair receives gas for the first crossing. After refilling at matched pressure, sap composition and recovery time, independently randomize the donor for the second crossing. Estimate the mean second-minus-first threshold for each of the four direction sequences. Balance original donor identities, report censored crossings and refill failures, and compare with virgin pairs and liquid-only pressure controls. Image for residual gas. A difference between same- and reverse-direction histories that follows the randomized first direction supports directional memory. If both directions weaken equally and the confidence interval excludes a specified fraction of the virgin threshold, the test bounds directional fatigue for that recovery time.",
+      "significance": "The result would show whether the direction of a previous embolism contributes to the next path gas can take through rehydrated tissue. The pressure result alone would not establish a particular membrane deformation or pore.",
+      "nearest_prior": "Stiller and Sperry measured cavitation fatigue and recovery in sunflower stems. Choat and colleagues measured seeding pressures at a shared pit field in other species. Neither comparison crosses first and second donor direction after refill in the same sunflower connection. A prior project proposal concerns gas movement during freezing in birch.",
+      "depth": {
+        "object_test": "The answer would be a fact about history-dependent passage of gas through the connection between plant water vessels.",
+        "deletion_test": "Whether gas next crosses a refilled pit field at a different pressure from the other side depends on the tissue's physical state.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/jexbot/53.371.1155",
+          "first_author": "Stiller",
+          "year": 2002,
+          "title": "Cavitation fatigue and its reversal in sunflower (Helianthus annuus L.)"
+        },
+        {
+          "id": "doi:10.1093/jxb/erh173",
+          "first_author": "Choat",
+          "year": 2004,
+          "title": "Changes in pit membrane porosity due to deflection and stretching: the role of vestured pits"
+        }
+      ]
+    },
+    "area": "Biology - plant hydraulics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-23"
+  ],
+  "statement_sha256": "81e32997c7619cee406e762e7b94f1c8cabafda59c6756aa5953dfc769f09a8b"
+}
