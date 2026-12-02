@@ -1,0 +1,60 @@
+{
+  "id": "Q-RES-20-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In supercooled Dy2Ti2O7 in zero applied field, do large spontaneous magnetizatio",
+  "statement": "In supercooled Dy2Ti2O7 in zero applied field, do large spontaneous magnetization excursions during current bursts favor the six cube-axis directions more strongly than independent, lattice-constrained monopole trajectories predict?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - magnetic fluctuations in spin ice",
+      "headline": "Do the largest spontaneous magnetic-current bursts in spin ice pick out the axes of the crystal?",
+      "question": "In supercooled Dy2Ti2O7 in zero applied field, do large spontaneous magnetization excursions during current bursts favor the six cube-axis directions more strongly than independent, lattice-constrained monopole trajectories predict?",
+      "alternatives": [
+        "Does the upper tail of the three-dimensional magnetization change in spin ice show an excess of excursions along cube edges?",
+        "Do the directions favored by rare magnetic-current bursts rotate with the crystal, beyond the directional bias expected from individual walks on its lattice?"
+      ],
+      "motivation": "A recent spin-ice experiment observed bursts through a single magnetization projection. An individual moment has a body-diagonal easy axis, while the net moment of an ice-rule tetrahedron can lie along a cube axis. Cubic symmetry allows equal linear responses on all three axes even when the directions of rare vector excursions are far from uniformly distributed.",
+      "derivation": "Dasini and colleagues resolved intermittent spontaneous monopole-current bursts. Comparing their full vector direction with a lattice-aware null tests whether local orientations survive in the collective fluctuation.",
+      "presuppositions": [
+        "Three magnetization components can be measured synchronously in the same crystal with sufficient bandwidth and signal-to-noise for rare bursts. Gains, phase delays, cross-talk, crystal orientation and residual fields can be calibrated.",
+        "The crystal can be held at a stable temperature in the burst regime with a documented preparation history. Sample shape, demagnetization, thermal drift and detector anisotropy can be distinguished from a lattice-locked signal.",
+        "A null distribution can be constrained from ordinary fluctuations and simulated trajectories preserving single-monopole lattice turns, backtracking and slow hops. The uncertainty of extrapolation to rare event sizes must be measurable."
+      ],
+      "answer_test": "Use a nearly spherical single crystal and define events from the magnitude of the three-component signal, then measure the direction from onset to peak vector displacement. Count events in prespecified cones about the six cube axes versus excursion size and check directional persistence during the rise. Compare with independent superpositions of lattice-constrained walks calibrated on separate ordinary-fluctuation data. Pass the null through the same instrument response, bandwidth and size-duration selection. Repeat after a non-cubic remount and check angular recovery using injected signals. An excess beyond the null range that rotates with the lattice supports collective directional organization. Agreement gives a bound only for resolved net excursions and distinguishable null predictions. Local aligned regions could cancel, and an excess by itself would not determine their shape.",
+      "significance": "An event-level directional preference would reveal organization in rare fluctuations that bulk linear susceptibility can miss. It would constrain models of how many local monopole motions combine in a burst.",
+      "nearest_prior": "Dasini and colleagues detected bursts using a single projection. Samarakoon and colleagues analyzed local orientational structure in magnetic glassiness. Hallén and colleagues studied constrained monopole motion and anomalous noise. The proposed observable is the angular distribution of the full vector conditional on burst size.",
+      "recommended_solving_method": "Combine simultaneous vector magnetometry with a forward model of the three pickup channels and a separately calibrated lattice-trajectory null.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial organization of spontaneous, collective magnetic rearrangements in a cubic material.",
+        "deletion_test": "Spin moments rearrange along physical directions fixed relative to the crystal even if no magnetometer measures them.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2528457123",
+          "first_author": "Dasini",
+          "year": 2026,
+          "title": "Discovery of dynamical heterogeneity in a supercooled magnetic monopole fluid"
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.4.033159",
+          "first_author": "Samarakoon",
+          "year": 2022,
+          "title": "Structural magnetic glassiness in the spin ice \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msub><mml:mi mathvariant=\"normal\">Dy</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi mathvariant=\"normal\">Ti</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi mathvariant=\"normal\">O</mml:mi><mml:mn>7</mml:mn></mml:msub></mml:math>",
+          "plain_title": "Structural magnetic glassiness in the spin ice Dy2Ti2O7"
+        },
+        {
+          "id": "doi:10.1126/science.add1644",
+          "first_author": "Hallén",
+          "year": 2022,
+          "title": "Dynamical fractal and anomalous noise in a clean magnetic crystal"
+        }
+      ]
+    },
+    "area": "Physics - magnetic fluctuations in spin ice"
+  },
+  "distinct_from_units": [
+    "Q-GEN-20"
+  ],
+  "statement_sha256": "59ab52e91a94ab9cf4a672a1df79bc3e27bf78134e1320cb76d6fe72e2884f2f"
+}

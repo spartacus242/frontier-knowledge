@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-20-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In same-age meerkat littermates, does additional practice handling mobile prey c",
+  "statement": "In same-age meerkat littermates, does additional practice handling mobile prey change begging calls in a way that causes helpers who did not witness the practice to offer less-processed prey?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - social learning and vocal communication in meerkats",
+      "headline": "Can a young meerkat's calls tell a helper how much practice it has had handling prey?",
+      "question": "In same-age meerkat littermates, does additional practice handling mobile prey change begging calls in a way that causes helpers who did not witness the practice to offer less-processed prey?",
+      "alternatives": [
+        "When age and hunger are matched, do helpers prepare prey differently after hearing calls from a practiced pup and its less-practiced littermate?",
+        "Can a pup's prior handling experience influence the difficulty of prey it receives later through its begging calls alone?"
+      ],
+      "motivation": "Meerkat helpers change how they prepare prey in response to age-related differences in pup calls. Providing pups with opportunities to handle mobile prey also improves their skill. These findings leave open whether the call changes with actual practice between pups of the same age or primarily tracks maturation and hunger.",
+      "derivation": "Thornton and McAuliffe demonstrated effects of playback on prey provisioning and of practice on handling in separate comparisons. Connecting those comparisons asks whether practice feeds back on the signal controlling the next opportunity.",
+      "presuppositions": [
+        "Practice and control groups can be matched for food consumed, exposure to the same prey, human contact, developmental stage and hunger at the time of recording. Independent later handling performance can verify that the experience changed skill.",
+        "Comparable pre- and post-practice calls can be recorded from the same pups. Helpers can be kept unaware of training history and tested in a normal provisioning context with the class and size of available prey balanced.",
+        "Differences between voices, litters, helpers, playback order and local prey availability can be separated from training effects. The opportunity to keep prey or to give no prey can be observed."
+      ],
+      "answer_test": "Randomize same-age littermates to extra practice with mobile prey or matched feeding and exposure without that practice. Test separately that handling improves. Play pre- and post-practice recordings to helpers that did not observe training, counterbalancing caller identity and provisioning opportunity. Record whether the helper offers an intact or prepared item, keeps it, or makes no offer. Test natural calls first and use rate-matched playbacks to ask which acoustic features mediate any response. A practice-dependent shift toward less preparation, beyond a change in the overall probability of feeding, supports the proposed feedback. A precise null is informative when training changed handling proficiency and helpers respond to established age-related call differences. A positive result leaves open effects of arousal or prey experience and does not require an intention to communicate skill.",
+      "significance": "The answer would show whether cooperative care can adjust the difficulty of a pup's next learning opportunity in response to its individual experience, even when the helper did not see that experience.",
+      "nearest_prior": "Thornton and McAuliffe tested age-related calls and the effects of practice on handling. Manser and colleagues studied hunger-related calls and feeding. Madden and colleagues studied the transition away from begging. The missing link is randomized practice at fixed age, followed by a helper's response to that pup's recorded calls.",
+      "recommended_solving_method": "Use within-litter training comparisons and blinded, counterbalanced playbacks with the prey opportunity held constant.",
+      "depth": {
+        "object_test": "The answer would be a fact about how experience changes the information a pup provides to a cooperative caregiver.",
+        "deletion_test": "Pups gain experience, call and receive food from helpers regardless of the availability of playbacks or field records.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1128727",
+          "first_author": "Thornton",
+          "year": 2006,
+          "title": "Teaching in Wild Meerkats"
+        },
+        {
+          "id": "doi:10.1016/j.anbehav.2009.03.011",
+          "first_author": "Madden",
+          "year": 2009,
+          "title": "Why do meerkat pups stop begging?"
+        },
+        {
+          "id": "doi:10.1016/j.anbehav.2008.07.027",
+          "first_author": "Manser",
+          "year": 2008,
+          "title": "Signals of need in a cooperatively breeding mammal with mobile offspring"
+        }
+      ]
+    },
+    "area": "Biology - social learning and vocal communication in meerkats"
+  },
+  "distinct_from_units": [
+    "Q-GEN-20"
+  ],
+  "statement_sha256": "272f933dc2accce47de97c17b1c0ccc77258cbbf4f55930641def1b8c3b30866"
+}

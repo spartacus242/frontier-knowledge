@@ -1,0 +1,53 @@
+{
+  "id": "Q-RES-20-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In people with albinism and visual migraine aura, when a unilateral occipital di",
+  "statement": "In people with albinism and visual migraine aura, when a unilateral occipital disturbance reaches cortex representing two separated locations in one eye's visual field, does sensitivity fall at both locations in step with its passage?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - migraine aura and visual pathway misrouting in albinism",
+      "headline": "Can one advancing migraine aura cause two separated blind spots in the visual field of a single eye?",
+      "question": "In people with albinism and visual migraine aura, when a unilateral occipital disturbance reaches cortex representing two separated locations in one eye's visual field, does sensitivity fall at both locations in step with its passage?",
+      "alternatives": [
+        "Can the advancing edge of one detectable cortical aura front predict two simultaneous moving regions of sensitivity loss within a single eye's field?",
+        "Does a second visual defect appear and end where the individual's mapped dual visual-field representation begins and ends?"
+      ],
+      "motivation": "During migraine aura, an advancing cortical imaging signal has been observed to follow the organization of the visual field. In albinism, visual pathways can be misrouted such that a patch of cortex responds to locations on both sides of the visual midline. Co-location of the responses does not establish that the two locations depend equally on that patch during perception.",
+      "derivation": "Combining retinotopic aura progression with individually mapped overlapping representations creates a spatial prediction: one cortical trajectory can intersect two mapped visual locations at once.",
+      "presuppositions": [
+        "In a participant with recurrent aura, monocular field sensitivity, fixation stability and the two responsive regions of each relevant cortical patch can be measured between attacks. The two mapped locations need not be perfect mirror images.",
+        "A spontaneous attack can be captured with sufficiently rapid, bilateral cortical imaging and interleaved monocular visual probes. One detectable front must be traceable through the mapped region.",
+        "Baseline sensitivity and eye movements permit detection of a transient deficit at both sites. Other causes of a global sensitivity change, including attention and interrupted fixation, can be distinguished."
+      ],
+      "answer_test": "Use each person's map to predict the field locations and order of impairment before scoring the attack. Follow detection thresholds at those sites and comparable unpaired locations while imaging both hemispheres. Test whether loss of sensitivity occurs together at the mapped pair as the front arrives, and whether the second defect ceases or fails to appear in a singly mapped region. Compare with spatially shuffled pairs and with the same person's interictal baseline. One deficit with preserved sensitivity at its reliably measurable partner would favor dissociation of the perceptual pathways. A bilateral complaint alone is inconclusive, and the imaging resolution limits exclusion of a second cortical event. The main feasibility limit is capturing qualifying spontaneous attacks in people with a mapped overlap.",
+      "significance": "This would establish when a disturbance confined to one detectable cortical territory can predict perceptual loss on both sides of a single eye's field. It tests the functional meaning of overlapping maps in a clinical event.",
+      "nearest_prior": "Hadjikhani and colleagues imaged the cortical course of spontaneous aura. Duwell and colleagues mapped aberrant population receptive fields in albinism. The proposed prediction concerns an individual's time-resolved loss of sensitivity at both mapped sites during one aura.",
+      "recommended_solving_method": "Use individual monocular mapping before attacks and compare prespecified paired and unpaired visual probes during spontaneous aura.",
+      "depth": {
+        "object_test": "The answer would be a fact about which locations in a person's visual field lose sensitivity during a focal cortical disturbance given their visual pathway anatomy.",
+        "deletion_test": "The pathways carry visual information, and the person can experience a field defect during an aura, regardless of how the event is mapped.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.071582498",
+          "first_author": "Hadjikhani",
+          "year": 2001,
+          "title": "Mechanisms of migraine aura revealed by functional MRI in human visual cortex"
+        },
+        {
+          "id": "doi:10.1167/jov.21.5.19",
+          "first_author": "Duwell",
+          "year": 2021,
+          "title": "Aberrant visual population receptive fields in human albinism"
+        }
+      ]
+    },
+    "area": "Medicine - migraine aura and visual pathway misrouting in albinism"
+  },
+  "distinct_from_units": [
+    "Q-GEN-20"
+  ],
+  "statement_sha256": "cfa968437e138677aabc92880914134e2822496820de327b69f3747ff34f456f"
+}

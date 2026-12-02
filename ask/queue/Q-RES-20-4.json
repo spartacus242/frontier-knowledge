@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-20-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adult trigger fingers with sheath fluid and catching at the first annular pul",
+  "statement": "In adult trigger fingers with sheath fluid and catching at the first annular pulley, does a fluid-pressure difference across the pulley contribute appreciably to the force needed to move the thickened tendon through it?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - hand biomechanics and stenosing flexor tenosynovitis",
+      "headline": "Can trapped fluid contribute to the force needed to release a trigger finger?",
+      "question": "In adult trigger fingers with sheath fluid and catching at the first annular pulley, does a fluid-pressure difference across the pulley contribute appreciably to the force needed to move the thickened tendon through it?",
+      "alternatives": [
+        "Does fluid displaced by a nearly occluding flexor tendon exert a measurable axial force opposing passage through the A1 pulley?",
+        "At matched tendon loading and pulley geometry, does equalizing the fluid pressure on the two sides reduce the excess force before the tendon snaps through?"
+      ],
+      "motivation": "Enlarged flexor tendons can impinge at the A1 pulley. Fluid is visible in the tendon sheath in a subset of affected digits. During a catch, the tendon might create a temporary hydraulic restriction in addition to solid contact, or the resulting pressure difference might be too small to affect motion.",
+      "derivation": "The combination of a narrowed passage and an observed fluid compartment suggests an additional force that can be bounded mechanically and tested while keeping the contact geometry fixed.",
+      "presuppositions": [
+        "A reproducible catch can be localized to the A1 pulley in an affected non-thumb digit, with fluid accessible on both sides. A catch at a different pulley is a separate condition.",
+        "Pressure sampling on each side can resolve the pre-snap transient without materially relieving it. Tendon movement, pulley aperture, local tissue contact, baseline gliding force and flexor tension can be measured synchronously.",
+        "A pressure-equalization comparison can preserve sheath fluid volume, lubrication, tissue hydration, aperture and tendon speed sufficiently well. Instrumentation leaks and drift from repeated cycling can be bounded."
+      ],
+      "answer_test": "In intact human specimens that reproduce the catch, measure the signed pressure difference, effective obstruction area and excess axial force above smooth gliding. Establish whether each side behaves as a pressure pocket. Under that verified geometry, use the full projected blocked area to bound the possible direct pressure force and compare it with a prespecified meaningful fraction of the force peak. If large enough, test a reversible low-resistance fluid connection between the two sides, opened and closed in randomized order at matched volume, speed and joint position. A measured reduction of both gradient and resisting force, recovering on closure without detectable change in geometry, supports a hydraulic contribution. A small force bound rules out a large direct contribution even when pressure changes during movement. Pressure-induced tissue deformation and effects in modeled digits require separate interpretation.",
+      "significance": "The answer would quantify whether a fluid-filled sheath adds an axial source of resistance to solid impingement in a clinically identifiable subset of trigger fingers.",
+      "nearest_prior": "Chuang and colleagues characterized tendon anatomy at the catch. Kim and Lee reported sheath fluid on ultrasound in a subset of trigger digits. Wu and colleagues quantified triggering mechanics in cadaver hands. The proposed test isolates the force due to a pressure difference along the sheath.",
+      "recommended_solving_method": "First bound the direct force from pressure and geometry, then test it by reversible pressure equalization with matched solid mechanics.",
+      "depth": {
+        "object_test": "The answer would be a fact about which physical forces prevent a diseased finger tendon from gliding through a constriction.",
+        "deletion_test": "A pressure difference can resist a tendon, and the tendon can catch and release, without a diagnostic scan or force recording.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.bjps.2017.05.037",
+          "first_author": "Chuang",
+          "year": 2017,
+          "title": "What triggers in trigger finger? The flexor tendons at the flexor digitorum superficialis bifurcation"
+        },
+        {
+          "id": "doi:10.1007/s00296-009-1165-3",
+          "first_author": "Kim",
+          "year": 2009,
+          "title": "Ultrasonographic assessment of clinically diagnosed trigger fingers"
+        },
+        {
+          "id": "doi:10.21037/jxym-21-21",
+          "first_author": "Wu",
+          "year": 2021,
+          "title": "The role of the A0 pulley in trigger finger: a cadaver model"
+        }
+      ]
+    },
+    "area": "Medicine - hand biomechanics and stenosing flexor tenosynovitis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-20"
+  ],
+  "statement_sha256": "be9d9bfba19f2327d90bc8860806a5d80f9c18e6b7e02a9d3afab059f0e4f5de"
+}

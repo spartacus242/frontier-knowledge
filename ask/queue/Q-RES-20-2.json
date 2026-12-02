@@ -1,0 +1,66 @@
+{
+  "id": "Q-RES-20-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After selective loss of one hair-cell orientation in a larval zebrafish lateral-",
+  "statement": "After selective loss of one hair-cell orientation in a larval zebrafish lateral-line neuromast, does the absolute difference between the two orientation counts decline faster than neutral turnover predicts while surviving original cells remain?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - regeneration of directional sensory organs",
+      "headline": "Can a regenerating sensory organ correct an excess of receptors pointing in one direction?",
+      "question": "After selective loss of one hair-cell orientation in a larval zebrafish lateral-line neuromast, does the absolute difference between the two orientation counts decline faster than neutral turnover predicts while surviving original cells remain?",
+      "alternatives": [
+        "Does repair of a neuromast favor whichever hair-cell orientation was selectively depleted?",
+        "Can a partially injured neuromast correct a directional imbalance before ordinary replacement of the old cohort would erase it?"
+      ],
+      "motivation": "Hair cells that respond to opposite directions of water motion commonly arise as oppositely oriented siblings. Adding one of each moves their proportions closer to equality in an injured organ while leaving the absolute difference in counts unchanged. Recovery after complete loss therefore leaves a distinct question about a surviving excess.",
+      "derivation": "Pairwise production supplies a quantitative baseline for regeneration. Selectively removing one orientation breaks the usual balance and exposes any corrective process that changes the absolute count difference.",
+      "presuppositions": [
+        "Both hair-bundle orientations and their original identities can be tracked over time in individual mature neuromasts. Supporting cells and the remaining hair cells can be kept intact after matched focal losses.",
+        "Cell birth, maturation, changes in orientation and loss can be observed individually. Age, location and sibling status can affect survival and must be included in the neutral turnover reference.",
+        "An intact injury response, reciprocal depletion of the two orientations and an appropriate follow-up interval can be demonstrated before the original cohort vanishes."
+      ],
+      "answer_test": "Create reciprocal imbalances of equal size in comparable organs. Compare with sham and balanced losses matched for injury sites and the number of surviving cells that lost a sibling. Reconstruct both orientation counts and lineage events. Estimate expected imbalance from ordinary pair births and control cell-loss rates, accounting for finite organ size and stochastic turnover. Ask whether the excess is corrected beyond that range in both directions, then identify whether maturation, reorientation or selective loss produces the difference. Equal recovery of total cell number or a ratio closer to one-half cannot answer it. A result driven by the loss of an injured cell's immediate sibling would point to local repair rather than establish organ-wide sensing. A null bounds additional correction only when regeneration and lineage tracking are effective.",
+      "significance": "The result would show whether directional receptor composition can be corrected after partial injury or depends on balanced birth and gradual replacement of the surviving cells.",
+      "nearest_prior": "López-Schier and Hudspeth studied opposite polarity in regenerated hair cells. Viader-Llargués and colleagues reconstructed lineages during organ regeneration. Jacobo and colleagues identified a mechanism for choosing polarity within sibling pairs. The proposed test starts with an excess of surviving mature cells and tracks its absolute size.",
+      "recommended_solving_method": "Use single-cell longitudinal tracking and predict a neutral turnover trajectory independently from matched injuries.",
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Correction of a directional cell-type imbalance beyond ordinary turnover would identify a compositional constraint in the rebuilding of a sensory organ. The experiment addresses a control mechanism within one species."
+        }
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a regenerating organ adjusts its population of directional receptors in response to a specific imbalance.",
+        "deletion_test": "The cells have orientations and fates, and the organ either corrects or retains their imbalance whether or not it is imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.0608536103",
+          "first_author": "López-Schier",
+          "year": 2006,
+          "title": "A two-step mechanism underlies the planar polarization of regenerating sensory hair cells"
+        },
+        {
+          "id": "doi:10.7554/eLife.30823",
+          "first_author": "Viader-Llargués",
+          "year": 2018,
+          "title": "Live cell-lineage tracing and machine learning reveal patterns of organ regeneration"
+        },
+        {
+          "id": "doi:10.1016/j.cub.2019.08.060",
+          "first_author": "Jacobo",
+          "year": 2019,
+          "title": "Notch-Mediated Determination of Hair-Bundle Polarity in Mechanosensory Hair Cells of the Zebrafish Lateral Line"
+        }
+      ]
+    },
+    "area": "Biology - regeneration of directional sensory organs"
+  },
+  "distinct_from_units": [
+    "Q-GEN-20"
+  ],
+  "statement_sha256": "ab5fc5d594457658ef5c1a62db8c9fdaf1c5112ebf416491af3b263f9f70004d"
+}
