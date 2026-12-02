@@ -1,0 +1,243 @@
+{
+  "unit": "Q-GEN-17",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 11151130,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Sensory ecologists, plant physiologists, clinical muscle and kidney researchers, and experimental fluid dynamicists assessing candidate research questions",
+    "text": "The fish question changes which neighbor can provide an informative view of an object while preserving both partners and the number of inspection pulses. Timing a reply to a familiar partner is already documented. Following the useful view when the geometry changes would show something more specific. The plant question varies the relative timing of two intact traces, leaf movement and shade. Whether their timing distinguishes self-shade in nature is a separate empirical premise.\n\nIn myotonia, the important observation is the first evoked response of a muscle fiber that did not fire during its neighbors' activity. Direct spread of the conditioning stimulus could itself change the test fiber's excitability and needs a dedicated control. In the stone question, previous authors have considered plaque dissolution during stone formation. Demonstrating loss of holding strength in a mature attachment also requires showing that urine reaches its load-bearing region through an intact surface and that tissue softening alone cannot explain release.\n\nFor the liquid bridge, mirrored rim angles could produce either opposite mean angular momenta or two means consistent with zero. Only material velocities relative to the satellite's own center can establish a nonzero intrinsic impulse. Equilibrium torque on an attached bridge does not specify the fraction exported to a free fragment. The duplicate screen covered 240 indexed entries and 85 previous Q-GEN formulations. The five proposals await independent novelty review."
+  },
+  "started": "2026-12-02T12:12:44Z",
+  "finished": "2026-12-02T12:31:19Z",
+  "candidates": [
+    {
+      "domain": "Biology - collective sensory behavior in electric fish",
+      "headline": "Can an electric fish choose a neighbor for the information that neighbor's pulse can reveal?",
+      "question": "When only one of two electric-fish mimics can illuminate an object's impedance from its current position, does an elephantnose fish preferentially echo that mimic to elicit an informative pulse?",
+      "alternatives": [
+        "Does the choice of which partner to echo switch when their positions exchange which partner can reveal an external object's electrical properties?",
+        "Can Gnathonemus petersii use the timing of its own reply to obtain an inspection pulse from the more informative of two neighbors?"
+      ],
+      "motivation": "Elephantnose fish can discriminate an object using electric pulses emitted by another source. Mormyrid fish can also switch the partner with which they synchronize. These two abilities raise the possibility that a fish chooses a signaling partner for the sensory view that partner provides.",
+      "derivation": "Pedraja and Sawtell showed object sensing with a neighbor's electric discharge. Giving two partners different views of an object turns passive access to a pulse into a choice of where to obtain it.",
+      "presuppositions": [
+        "At the fish's measured body position, the difference between two object impedances is detectable during one source's inspection pulse and weak or absent during the other's. Single-source trials can verify the difference behaviorally.",
+        "The fish can time a reply to one of two separated probe pulses. Those initial pulses and its own discharge do not disclose the randomized impedance. The fish has an independent cue to the object's location.",
+        "The mapping between source location and useful information can be reversed independently of pulse order, fish position and proximity to the target."
+      ],
+      "answer_test": "Use two mimics that respond identically to an appropriately timed echo. Give the fish an opportunity to elicit one inspection pulse before reporting which of two impedances the object has. Switch the impedance to its test value only for the inspection pulse. Measure the first partner echoed and subsequent discrimination. Vary field geometries, including cases where the nearest emitter is less informative. Reverse order and side and include trials where the same pulses are replayed independently of the fish's choice. A preference following independently calibrated informativeness across new configurations, with better discrimination when choice controls inspection, supports active selection. A precise null is interpretable if the animal can both select a mimic and use each source when informative. A trained capacity would leave its use in the wild unresolved.",
+      "significance": "The result would establish whether a fish can control where collective electrolocation samples the environment, beyond using whatever pulses its neighbors happen to emit.",
+      "nearest_prior": "Pedraja and Sawtell supplied external pulses during object detection or discrimination. Worm and colleagues observed switching of synchronization partners in social groups. The proposed comparison makes the information a partner can supply about an external object vary independently of the partner's identity.",
+      "recommended_solving_method": "Measure the electrical images and each fish's single-source discrimination before testing its partner choices with responsive mimics.",
+      "depth": {
+        "object_test": "The answer would be a fact about how an animal selects a social partner to sense its surroundings.",
+        "deletion_test": "The fish can reply to a neighbor and acquire an electric image of an object independently of any current study or instrument.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-024-07157-x",
+          "first_author": "Pedraja",
+          "year": 2024,
+          "title": "Collective sensing in electric fish"
+        },
+        {
+          "id": "doi:10.1007/s00422-021-00892-8",
+          "first_author": "Worm",
+          "year": 2021,
+          "title": "Electric signal synchronization as a behavioural strategy to generate social attention in small groups of mormyrid weakly electric fish and a mobile fish robot"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - plant perception and shade avoidance",
+      "headline": "Does a plant respond less to a passing shadow when the shadow tracks the motion of its own leaf?",
+      "question": "In Arabidopsis thaliana, does a lower leaf show less upward growth when its transient shade signals coincide with movement of an upper leaf on the same plant than when the same signals and movements occur out of alignment?",
+      "alternatives": [
+        "Does the timing of upper-leaf displacement relative to a shadow at a lower leaf tip affect the lower leaf's growth response at identical light and movement doses?",
+        "Can the relation between an upper leaf's movement and a lower leaf's illumination suppress the normal elevation response to passing shade?"
+      ],
+      "motivation": "Lower leaf tips can perceive far-red-enriched light and regulate upward growth. Leaf motion also changes the light reaching leaves below. Where self-cast shadows predictably follow a particular leaf's motion, their timing could carry information about the source of shade.",
+      "derivation": "Spatial recognition of neighbors at leaf tips suggests a second possible discriminator. Shift the timing of movement relative to illumination while preserving the complete sequence within each channel.",
+      "presuppositions": [
+        "There are geometries and timescales where local displacement predicts a plant's own shadow better than a neighbor's under the same breeze. This can be tested separately by tracking leaves and illumination in intact rosettes.",
+        "It is possible to deflect one leaf without touching the lower leaf and independently replay the natural spectrum at the lower tip. Strain, airflow, heat, spectrum and light dose are observable.",
+        "The upper leaf detects the displacement and the lower leaf can respond to the chosen shade strength and duration. Passive motion of the petiole can be separated from sustained growth."
+      ],
+      "answer_test": "Measure natural shadow and movement relationships first. Replay irregular upper-leaf displacement and lower-tip light traces on paired plants. Preserve their natural timing on one plant and vary their relative lag on the other, counterbalancing clock time and sequence origin. Include light-only, movement-only and sustained-shade controls. Measure lower-leaf elevation and growth after any forced motion has ceased. A reproducible minimum in upward growth near the natural lag supports discounting. A maximum supports reinforcement. A narrow interval around zero bounds timing sensitivity at the tested timescale. Even if the laboratory response depends on coincidence, distinguishing actual competitors in shared wind requires a separate natural-scene test.",
+      "significance": "The answer would determine whether the shade response can use a mechanical signal from another leaf to change the plant's investment in growing out of shade.",
+      "nearest_prior": "Pantazopoulou and colleagues localized neighbor detection to the leaf tip and considered how sensor position helps with self-shading. Belmonte and colleagues measured responses to fluctuating light. Durand and colleagues linked canopy movement to light fluctuations in wheat. None of these comparisons holds both input traces fixed and changes their timing relative to one another.",
+      "recommended_solving_method": "Combine natural motion and light tracking with a controlled two-input replay and subsequent leaf-growth measurements.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a plant integrates mechanical motion and changing light across leaves to direct growth.",
+        "deletion_test": "Leaves move, cast shadows and grow in response to light without a measurement protocol.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1702275114",
+          "first_author": "Pantazopoulou",
+          "year": 2017,
+          "title": "Neighbor detection at the leaf tip adaptively regulates upward leaf movement through spatial auxin dynamics"
+        },
+        {
+          "id": "doi:10.1111/pce.15633",
+          "first_author": "Belmonte",
+          "year": 2025,
+          "title": "Sensory Perception of Fluctuating Light in Arabidopsis"
+        },
+        {
+          "id": "doi:10.1111/nph.70975",
+          "first_author": "Durand",
+          "year": 2026,
+          "title": "When wuthering winds create fluttering fields: structural and biomechanical properties determine canopy light fluctuation properties of 10 wheat cultivars"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - muscle excitability in myotonia congenita",
+      "headline": "Can a muscle fiber warm up in myotonia congenita without firing?",
+      "question": "In a human muscle bundle with genetically confirmed CLCN1 myotonia, does repetitive firing in neighboring fibers shorten the involuntary discharge train after the first test pulse in a fiber that stayed electrically silent?",
+      "alternatives": [
+        "Can activity in adjacent fibers reduce a resting myotonic fiber's afterdischarges before that fiber has fired its own conditioning train?",
+        "Does warm-up in chloride-channel myotonia extend beyond fibers that have recently generated action potentials?"
+      ],
+      "motivation": "Repeated firing can reduce the abnormal discharges responsible for stiffness in chloride-channel myotonia. Intracellular recordings have shown warm-up in a fiber that was itself stimulated. Local changes in extracellular conditions could also influence the excitability of nearby fibers, including fibers that did not fire.",
+      "derivation": "Novak and colleagues studied warm-up of a directly activated mouse muscle fiber. Separating the source of activity from the fiber probed for warm-up tests whether the effect can cross a fiber boundary in diseased human muscle.",
+      "presuppositions": [
+        "Viable intact bundles retaining neighboring fibers can be studied from patients with the relevant diagnosis. Earlier human biopsy studies support access, but selective paired-fiber conditioning needs a feasibility demonstration.",
+        "The recipient's membrane voltage can be observed continuously, including subthreshold changes, and donor spikes can be verified to reach the shared region. The test pulse elicits a normally propagating first action potential in both conditions.",
+        "Direct conditioning-current spread, muscle movement, temperature, pH, damage from recording and time since earlier testing can be measured or controlled. The extracellular microenvironment remains sufficiently intact to test local transfer."
+      ],
+      "answer_test": "Condition donor fibers from an electrically isolated, distant portion while monitoring donor propagation and recipient voltage in the test region. Compare the first recipient-evoked train with matched sham and distance controls. Deliver the same remote stimulus in a control with donor propagation blocked upstream and verify that the recipient remains excitable. Match any residual externally imposed voltage waveform. Include within-fiber conditioning as a positive control and counterbalance blocks with full recovery. Fewer afterdischarges at preserved initial spike conduction, specifically when donor spikes reach the adjacent region, support an activity-dependent effect between fibers. A null bounds transfer over the tested distances and times. Motion suppression restricts that bound to mechanisms that operate without contraction. A positive result does not identify a specific ion or transmitter.",
+      "significance": "A spatially shared component would change which fibers are expected to have less myotonia after a movement. Strictly local warm-up would instead require each affected fiber to be recruited itself over the tested conditions.",
+      "nearest_prior": "Novak and colleagues measured intrinsic changes after firing in the recorded fiber. Lipicky and colleagues characterized human myotonic intercostal muscle, and Hoppe and colleagues studied excised human myotonic muscle. The distinguishing endpoint is the first response of a monitored, previously silent neighboring fiber.",
+      "recommended_solving_method": "Use paired electrophysiological measurements in viable human muscle with remote activation and controls for direct electrical spread.",
+      "depth": {
+        "object_test": "The answer would be a fact about how activity in one diseased muscle fiber affects the excitability of an adjacent fiber.",
+        "deletion_test": "Muscle fibers generate discharges and recover from stiffness whether or not those events are recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/ana.24331",
+          "first_author": "Novak",
+          "year": 2015,
+          "title": "Sodium channel slow inactivation as a therapeutic target for myotonia congenita"
+        },
+        {
+          "id": "doi:10.1172/JCI106703",
+          "first_author": "Lipicky",
+          "year": 1971,
+          "title": "Cable parameters, sodium, potassium, chloride, and water content, and potassium efflux in isolated external intercostal muscle of normal volunteers and patients with myotonia congenita"
+        },
+        {
+          "id": "doi:10.1111/aas.12126",
+          "first_author": "HOPPE",
+          "year": 2013,
+          "title": "In vitro muscle contracture investigations on the malignant hyperthermia like episodes in myotonia congenita"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - kidney stone attachment and release",
+      "headline": "Can the urine bathing a growing calcium oxalate stone weaken its attachment to the kidney?",
+      "question": "In human calcium oxalate stones still attached to Randall's plaque, can physiologically attainable urine dissolve apatite in the load-bearing attachment enough to reduce release force while the exposed stone gains calcium oxalate?",
+      "alternatives": [
+        "Can a calcium oxalate stone become easier to dislodge through mineral loss at its papillary anchor while its crown continues growing?",
+        "When a stone's crown gains calcium oxalate, does urine reaching the mature apatite attachment ever erode the attachment enough to change its mechanical strength?"
+      ],
+      "motivation": "A calcium oxalate stone can grow over a calcium phosphate plaque on the renal papilla. Measurements in stone formers show that urine favoring calcium oxalate deposition can simultaneously be undersaturated with respect to hydroxyapatite. The mechanical consequence depends on whether that fluid can reach a mature attachment and remove load-bearing mineral.",
+      "derivation": "Clinical urine measurements permit opposite chemical drives in the stone and its anchor. Following those opposite drives to a physical endpoint leads to a test of weakening before detachment.",
+      "presuppositions": [
+        "A stone and its underlying papillary tissue can be obtained intact and imaged without creating an artificial fluid path to the attachment. Access via the native urinary surface can be distinguished from fluid leaking through cut edges.",
+        "Fluid in a measured physiological range can support net calcium oxalate deposition and net loss of the relevant apatitic mineral over an accessible interval. Calculated saturation alone is insufficient because urinary inhibitors and mineral composition matter.",
+        "Specimens with comparable attachment geometry can be compared destructively for release force. Tissue deterioration, attachment size, hydration, viable exposure time and non-mineral planes of failure can be assessed."
+      ],
+      "answer_test": "Seal cut tissue surfaces and test entry of a small tracer from the natural urinary face toward the intact anchor. Compare matched exposures with comparable calcium oxalate supersaturation, pH and flow but different apatite saturation. Confirm the direction of mineral change with material controls and measure both new crown deposition and loss from the load-bearing region in serial mineral-resolved images. Compare terminal release force and the fracture plane with those in matched specimens, and assess softening in adjacent tissue. A lower release load accompanying verified local apatite loss and crown gain supports chemical undermining of an established attachment. Failure to reach the interface bounds applicability for that geometry. Ex vivo weakening alone cannot establish its frequency in patients.",
+      "significance": "This would connect urine chemistry to the release of a growing stone and distinguish weakening of its mineral attachment from avulsion of intact tissue.",
+      "nearest_prior": "Sethmann and colleagues characterized plaque-stone interfaces. Borofsky and colleagues documented papillary pits and anchors. Dong and colleagues discussed plaque dissolution during stone formation. The distinctive endpoint is loss of mechanical strength of an already established anchor, a different event from the location of a replacement stone after detachment in Q-GEN-13.",
+      "recommended_solving_method": "Combine urine chemistry, tracer access, repeated mineral-resolved imaging and a calibrated terminal force measurement on intact attachments.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether urine can undermine the connection between a growing human stone and its tissue of origin.",
+        "deletion_test": "Mineral can precipitate or dissolve and attachments can weaken or hold in a kidney independently of any record of the event.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.acra.2013.08.018",
+          "first_author": "Liu",
+          "year": 2013,
+          "title": "Differentiating Calcium Oxalate and Hydroxyapatite Stones In Vivo Using Dual-Energy CT and Urine Supersaturation and pH Values"
+        },
+        {
+          "id": "doi:10.1007/s00240-016-0925-2",
+          "first_author": "Sethmann",
+          "year": 2016,
+          "title": "Microstructures of Randall\u2019s plaques and their interfaces with calcium oxalate monohydrate kidney stones reflect underlying mineral precipitation mechanisms"
+        },
+        {
+          "id": "doi:10.1089/end.2018.0589",
+          "first_author": "Borofsky",
+          "year": 2019,
+          "title": "Association Between Randall's Plaque Stone Anchors and Renal Papillary Pits"
+        },
+        {
+          "id": "doi:10.1111/jcmm.18235",
+          "first_author": "Dong",
+          "year": 2024,
+          "title": "Understanding formation processes of calcareous nephrolithiasis in renal interstitium and tubule lumen"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - capillary breakup and angular momentum",
+      "headline": "Can the fixed geometry of a liquid bridge set the spin of the droplet it leaves behind?",
+      "question": "When an initially quiescent liquid bridge ruptures between unequal coaxial elliptical rims, does mirroring the fixed angle between their major axes reverse a nonzero mean axial angular momentum of the freely detached central drop about its own center?",
+      "alternatives": [
+        "Do mirror-image pairs of stationary elliptical rims give central satellite drops reproducibly opposite intrinsic angular momentum after breakup?",
+        "Can a capillary bridge transfer the handedness of its fixed boundaries to a detached mass of liquid that initially had no spin?"
+      ],
+      "motivation": "Twisted elliptical rims constrain the equilibrium shape and stability of a liquid bridge. Breakup of an asymmetric bridge can give its satellite drop linear momentum. Unequal, mutually rotated rims permit a separate question about intrinsic angular momentum, which translational recoil or rotation of an outline cannot establish.",
+      "derivation": "Gao and colleagues linked asymmetric breakup to a satellite's linear momentum. Breaking mirror and end-exchange symmetries by using unequal twisted rims makes an axial angular impulse on the detached satellite possible. Geometric symmetry alone does not require it to be nonzero.",
+      "presuppositions": [
+        "Both mirror geometries admit comparable bridges and a reproducible regime in which two necks sever and a central drop detaches. Rim sizes differ so that an end-exchange symmetry does not force the mean axial spin to vanish.",
+        "The rims can be preset before filling and held against rotation. Initial circulation, fixture yaw, gravity, contact-line pinning, and angular or axial impulse from triggering can be bounded or matched.",
+        "The three-dimensional liquid velocity and the drop's boundary can be measured soon after detachment with enough resolution to subtract center-of-mass motion and quantify internal angular momentum."
+      ],
+      "answer_test": "Prepare mirror twists and an aligned control in randomized order. Trigger the same instability by slow axial extension with negligible measured initial swirl. Verify robustness as the trigger rate decreases. Count all breakup outcomes. For each freely detached central drop reconstruct internal velocities, subtract its center-of-mass translation and integrate the axial angular momentum about that center. Report the individual sign distributions and half the difference of the two means with uncertainty, conditional on a comparable detachment regime. A nonzero mirror-odd component beyond calibration and fixture bias establishes transfer of handedness to the satellite. Zero with a narrow interval bounds the effect in that regime. Fixed supports can exchange torque. Remnant motion and fixture torque can locate balancing impulse. Visible rotation of the interface alone cannot establish the result.",
+      "significance": "The answer would determine whether a stationary asymmetric boundary can select the internal angular momentum exported by capillary fragmentation even when no rotation is imposed.",
+      "nearest_prior": "Laveron-Simavilla and colleagues treated equilibrium stability with twisted elliptical disks. Bedarkar and Wu calculated capillary torque on angled supports. Gao and colleagues analyzed axial satellite momentum. None of these observables measures the intrinsic angular momentum partitioned into the free drop.",
+      "recommended_solving_method": "Measure three-dimensional tracer motion during capillary breakup, record fixture torques and use mirror pairs and a calibrated rotating-drop control.",
+      "depth": {
+        "object_test": "The answer would be a fact about how angular momentum is partitioned into a separated fluid mass when a capillary bridge ruptures.",
+        "deletion_test": "A bridge can pinch off, and the detached liquid can carry angular momentum, regardless of whether an observer images it.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.asr.2005.03.078",
+          "first_author": "Laveron-Simavilla",
+          "year": 2005,
+          "title": "Stability of liquid bridges between twisted elliptical disks"
+        },
+        {
+          "id": "doi:10.1103/bjp7-pwnp",
+          "first_author": "Gao",
+          "year": 2026,
+          "title": "Spontaneous breakup and satellite formation of an inviscid liquid bridge"
+        },
+        {
+          "id": "doi:10.1063/1.3267150",
+          "first_author": "Bedarkar",
+          "year": 2009,
+          "title": "Capillary torque in a liquid bridge between two angled filaments"
+        }
+      ]
+    }
+  ]
+}
