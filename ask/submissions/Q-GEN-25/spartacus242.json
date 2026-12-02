@@ -1,0 +1,205 @@
+{
+  "unit": "Q-GEN-25",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 11382914,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Comparative vision and behavioral researchers, corneal physiologists, bone-remodeling researchers, and experimental condensed-matter physicists",
+    "text": "For the chiton, changing the viewing plate moves the test to shell eyes that did not see the repeated approach. Comparing two bearings within both plates' fields distinguishes direction-selective transfer from an animal that has generally stopped clamping. Both the original attenuation and the responsiveness of the second patch need to be verified. For the leafcutter bee, interrupting the trip before the bee fits the piece separates the work already done from the change made to the nest. The first piece cut after an unsuccessful trip is informative when cavity geometry is restored to the same value after a completed trip and when lost-load disturbance and effort are accounted for.\n\nTwo nearby water-laden corneal patches can look like one large swollen region even if their effects simply add. The four-way comparison of both deficits, each alone and neither estimates an interaction in actual retained water. A positive interaction could arise from limited transport capacity, leakage or nonlinear tissue swelling, so additional flux measurements matter. For the bone question, follow an osteoclast to identify the start and end of its excavation before it leaves. A second labeled cell extending the former leading end per encounter would show directional persistence across cells. Counting deepening and widening separately avoids mistaking reuse of a cavity for continuation in the original direction.\n\nFor a thermal skyrmion, equal counts of trips between two traps cannot show whether the outward and return paths pass on different sides of the same barrier. The proposed signed-area statistic cancels a purely retraced path. Comparing opposite topological charges and matching the potential landscapes tests the gyrotropic contribution. The quantitative prediction comes from calibrations independent of the test paths. A camera that sees only the two endpoints could give a spurious zero and cannot decide the question. These are candidate questions with explicit tests for independent review."
+  },
+  "started": "2026-12-02T16:12:47Z",
+  "finished": "2026-12-02T16:26:14Z",
+  "candidates": [
+    {
+      "domain": "Biology - distributed visual systems",
+      "headline": "Can a chiton recognize a familiar approach direction through shell eyes that never saw it?",
+      "question": "In Acanthopleura granulata, does the decline in defensive clamping after repeated looming cues to one shell plate transfer to previously shielded eyes on another plate preferentially for the same approach direction?",
+      "alternatives": [
+        "Does a second set of shell eyes show selective attenuation for a looming cue at the bearing previously seen only by the first set?",
+        "When the viewing plate changes, is a chiton's reduced response tied to the trained location in its visual field or equally expressed across bearings?"
+      ],
+      "motivation": "A chiton's eight shell plates carry many small eyes. Their fields overlap and their projections suggest a shared representation of visual space. A behavioral effect seen through fresh detectors at one trained bearing would test whether visual experience transfers across that array.",
+      "presuppositions": [
+        "Two disjoint patches on different plates can each detect looming stimuli at two bearings in their common visual field, with comparable untrained response probabilities.",
+        "Training produces measurable attenuation that survives a change of the viewing aperture; masks do not obscure the comparison during testing or allow the untrained eyes to see the induction cue."
+      ],
+      "answer_test": "Fix body orientation and calibrate responses through each aperture separately. Present repeated isoluminant looming cues to patch A at one bearing. On a single first probe through previously shielded patch B, compare the trained and untrained bearings across animals. Counterbalance aperture, bearing and order with sham switches and untrained controls. Verify attenuation at A in a separate probe group and retained ability to clamp. Selective transfer to B at the trained bearing supports a direction-specific history shared across detectors. Equal attenuation at both bearings fits generalized suppression; a precise absence of transfer despite attenuation at A limits sharing across these plates. This design tests transfer for a fixed posture and cannot distinguish world-centered from body-centered coordinates.",
+      "significance": "The result would identify a functional level at which experience is shared in an animal with many physically separate eyes. It would leave the anatomical site of storage open.",
+      "nearest_prior": "Speiser and colleagues showed visual discrimination in a shell-eyed chiton. Chappell and Speiser demonstrated looming responses and proposed overlapping representations from shell-eye projections. Cross-plate transfer of experience at a particular bearing is a separate behavioral prediction.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial specificity of visual experience in a distributed sensory system.",
+        "deletion_test": "The animal's clamping response depends on which eyes saw past and present approaches even without maps or written descriptions of its visual system.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.244710",
+          "first_author": "Chappell",
+          "year": 2023,
+          "title": "Polarization sensitivity and decentralized visual processing in an animal with a distributed visual system"
+        },
+        {
+          "id": "doi:10.1016/j.cub.2011.03.033",
+          "first_author": "Speiser",
+          "year": 2011,
+          "title": "A Chiton Uses Aragonite Lenses to Form Images"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - insect construction behavior",
+      "headline": "Does losing a leaf piece advance a bee's building sequence?",
+      "question": "During brood-cell lining in Megachile tsurugensis, does cutting and carrying a leaf disc that is lost before fitting cause the bee to cut a smaller next disc than after an equally long interval without construction, when the cavity it next inspects is identical?",
+      "alternatives": [
+        "Does an unfinished construction trip change the size of the next leaf piece even when no new layer has entered the nest?",
+        "When cell geometry is held fixed, can work performed before placement advance the progression from larger to smaller lining pieces?"
+      ],
+      "motivation": "These bees cut progressively smaller lining discs. Adding or removing already fitted layers does not simply reset cutting to the size appropriate to the new opening. What stage of the bee's own work advances the sequence is unresolved.",
+      "presuppositions": [
+        "Bees at comparable lining stages resume construction after a lost piece, and their next choice can be measured without substituting a lid or a piece for a different cell.",
+        "Experimental cells can be presented with verified equivalent shape, depth and lining at the next inspection, and elapsed time, disturbance and cutting material can be controlled."
+      ],
+      "answer_test": "Compare a disc intercepted after return but before fitting, a disc fitted and then removed before the next common inspection, and a matched interval without building. Include sham handling, matched flight or load effort where feasible, and unaltered successful trips to estimate the normal decrement. Record the first next piece, refusal to resume, elapsed time and whether the bee changes tasks. A decrement after the intercepted trip comparable to the completed-trip decrement supports updating before installation. A decrease only after successful fitting makes installation-associated feedback necessary under these conditions. If fatigue or loss-related disturbance reproduces the decrease, it cannot be attributed specifically to progress through the construction sequence.",
+      "significance": "The question distinguishes progress tracked during work from progress registered only when the structure changes. The comparison does not assign the update separately to cutting or carrying.",
+      "nearest_prior": "Kim altered the number of discs already in the brood cell and observed how the bee sized the following disc. Those manipulations preserve the bee's prior experience of installing the discs. Interrupting the trip beforehand dissociates that experience from the cutting and transport that precede it.",
+      "depth": {
+        "object_test": "The answer would be a fact about when an insect updates its behavior during a sequence of construction acts.",
+        "deletion_test": "A bee that drops a leaf on its way into a nest still chooses the size of its next piece in relation to its experience and the cavity.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/s00114-007-0277-4",
+          "first_author": "Kim",
+          "year": 2007,
+          "title": "Disc size regulation in the brood cell building behavior of leaf-cutter bee, Megachile tsurugensis"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - corneal endothelial failure",
+      "headline": "Do two nearby failures of corneal fluid pumping leave more swelling than their individual effects predict?",
+      "question": "After matched initial swelling in human corneal tissue, do two nearby patches of impaired endothelial pumping together retain more excess stromal water than the sum of the excesses produced by each patch alone?",
+      "alternatives": [
+        "Does the hydration cost of losing function in a second endothelial patch depend on its distance from the first?",
+        "Can the spatial clustering of two equal pump deficits prolong corneal edema beyond what independent local effects predict?"
+      ],
+      "motivation": "The human cornea clears water more slowly in advanced Fuchs endothelial corneal dystrophy. Water can also move sideways through corneal tissue. Two damaged patches could draw on the same surrounding cells' capacity to clear fluid, or their local effects could simply add even when their swollen regions overlap.",
+      "presuppositions": [
+        "Two nonoverlapping local pump deficits of known strength and extent can be produced in viable human donor corneas while tracking barrier permeability, drug or stimulus spread and cell movement.",
+        "Tissue water can be quantified over the same fixed field at a common recovery time with correction for baseline thickness, geometry and nonlinear thickness-to-water conversion."
+      ],
+      "answer_test": "In matched, equally swollen preparations compare sham, deficit A, deficit B and both. For each spacing calculate water remaining with both minus water with A minus water with B plus sham, using the same integration field. Repeat at a wider spacing at matched eccentricity, deficits and total affected area. Use direct hydration calibration, pump and leakage readouts, and an interval before repair or cell migration changes the patches. A positive interaction that diminishes with distance would show that clustering impairs clearance. Measure interpatch fluid transport and pressure-dependent swelling before attributing the effect to a shared pump reserve. A tight interaction bound around zero supports additivity for the tested spacings and recovery time. Examine naturally affected Fuchs tissue separately to assess clinical relevance.",
+      "significance": "If local deficits interact, two corneas with the same amount of impaired endothelium may clear swelling differently because of how the damage is arranged.",
+      "nearest_prior": "Human Fuchs studies measured recovery from swelling. Rabbit experiments found pump-dependent horizontal tracer movement, and clinical studies have measured localized edema near a graft gap. The factorial, spacing-dependent interaction in residual water is a distinct physical outcome.",
+      "depth": {
+        "object_test": "The answer would be a fact about how neighboring regions of damaged corneal endothelium share the task of fluid removal.",
+        "deletion_test": "Spatial overlap of fluid transport between regions either changes the retained amount of tissue water or leaves their deficits additive, independent of how swelling is recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1167/iovs.16-20205",
+          "first_author": "Wacker",
+          "year": 2016,
+          "title": "Corneal Hydration Control in Fuchs' Endothelial Corneal Dystrophy"
+        },
+        {
+          "id": "doi:10.1167/iovs.14-14762",
+          "first_author": "Inoue",
+          "year": 2014,
+          "title": "Horizontal Intracorneal Swirling Water Migration Indicative of Corneal Endothelial Function"
+        },
+        {
+          "id": "doi:10.1097/ICO.0000000000003745",
+          "first_author": "Romano",
+          "year": 2024,
+          "title": "Off-Centered Descemet Membrane Endothelial Keratoplasty Grafts: Impact and Resolution"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - human skeletal remodeling",
+      "headline": "Can one bone-resorbing cell pass the direction of an excavation on to the next?",
+      "question": "When one human osteoclast leaves a resorption trench in bone, is a different osteoclast with comparable access to both ends more likely to extend the end where the first cell stopped?",
+      "alternatives": [
+        "Does the direction of localized bone removal persist across replacement of the cell doing the excavation?",
+        "At the two ends of a tracked human bone trench, do newly arrived osteoclasts extend its old leading end more often per encounter than its old starting end?"
+      ],
+      "motivation": "A single osteoclast can move while resorbing, leaving a trench. Secondary osteoclasts have been observed along existing human remodeling cavities, and osteoclasts can deposit proteins on the exposed matrix. A trench could therefore direct a successor even though the cell that established its orientation has left.",
+      "presuppositions": [
+        "Founder and successor are distinguishable individual cells, the two endpoints retain their identities, and new subtraction of bone can be separated from occupancy, deepening and widening.",
+        "Both ends are encountered often enough to measure extension conditional on access; tissue alignment, existing cracks, local geometry and the orientation of fluid flow can be documented."
+      ],
+      "answer_test": "Track the original cell while it cuts a trench on human bone. After its verified departure, introduce independently identified mature osteoclasts. Record arrivals at each end and three-dimensional matrix loss relative to the pre-arrival surface. Score the first new outward extension, retaining encounters with neither extension and with side or depth changes. Compare ends within the same trench per eligible encounter. Balance donor, slice and flow orientation, map pre-existing matrix damage, and include replicated trenches with opposite travel directions along comparable matrix. A preference following the founder's old leading end supports directional persistence across turnover. A precise null with frequent verified opportunities at both ends bounds it. End geometry, matrix age or deposited proteins could mediate a positive result, and bone slices cannot establish its frequency in patients.",
+      "significance": "The result would establish whether direction in focal bone erosion can persist without persistence of the same osteoclast, a relevant distinction when interpreting advancing resorption surfaces.",
+      "nearest_prior": "Time-lapse studies tracked one moving, bone-resorbing cell. Reconstructions identified later osteoclasts that widen remodeling cavities. Matrix studies identified deposited osteopontin. These results do not compare new excavation at the two known ends by a distinct successor.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether directional information in a local bone-resorption site persists across cells.",
+        "deletion_test": "A replacement osteoclast interacting with the surface of an old trench removes bone in a physical location regardless of how that trench is imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jcs.202036",
+          "first_author": "S\u00f8e",
+          "year": 2017,
+          "title": "Time-lapse reveals that osteoclasts can move across the bone surface while resorbing"
+        },
+        {
+          "id": "doi:10.1002/jbmr.3091",
+          "first_author": "Lassen",
+          "year": 2017,
+          "title": "Coupling of Bone Resorption and Formation in Real Time: New Knowledge Gained From Human Haversian BMUs"
+        },
+        {
+          "id": "doi:10.1007/s00418-019-01770-y",
+          "first_author": "Luukkonen",
+          "year": 2019,
+          "title": "Osteoclasts secrete osteopontin into resorption lacunae during bone resorption"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - thermal motion of magnetic textures",
+      "headline": "Does a skyrmion take different routes between the same two traps on its outward and return trips?",
+      "question": "For a magnetic skyrmion hopping thermally between two pinning sites without a drive, does a rigid-texture model calibrated independently of the hopping paths predict the signed area between outward and return trajectories that reverses with topological charge?",
+      "alternatives": [
+        "When the magnetization and bias field are reversed together, do outward and return hops enclose a mean area of opposite sign and of the magnitude predicted from motion within the wells?",
+        "Can a skyrmion's gyrotropic response in its traps quantitatively account for the handedness of its paths across the intervening saddle, including when the saddle varies over a skyrmion diameter?"
+      ],
+      "motivation": "Thermal skyrmions can show gyromotion, and hopping between pinning sites can be modeled from position and residence-time data. Two trajectories can visit the same wells at the same rates yet take different paths over the saddle. An internal deformation that matters mainly during transit can be nearly invisible in the well populations.",
+      "derivation": "In a two-dimensional rigid-texture description a topological term deflects velocity across a potential gradient and changes sign with topological charge. At a fixed charge the path ascending to a saddle need not retrace the relaxation path back down. A scalar reversible diffusion in the same static potential predicts equality of forward and time-reversed return path ensembles, even for an irregular potential. Neither equal well occupancy nor equal counts of forward and return hops settles the path comparison.",
+      "presuppositions": [
+        "The same pair of wells supports observable thermal hops by isolated textures of both charges after reversal of the field and magnetization. The energy maps, radii, temperatures and low-drive mobility can be measured separately for each preparation.",
+        "Transitions can be resolved at multiple positions between basins, with sufficient time resolution to distinguish center motion from changes of shape or imaging contrast."
+      ],
+      "answer_test": "Define basins before collecting test trajectories. Keep segments from the last exit from one core to the first arrival in the other, so dwelling and failed excursions do not dominate the statistic. Close each segment via the same fixed well centers and their connecting line, using endpoint connectors that reverse on path reversal. Average the oriented areas for A-to-B and B-to-A in their actual directions with equal weights, then take half the difference between opposite-charge preparations. Recompute after changing frame rate and basin size. Estimate the potential and mobility on independent data, propagate a stochastic Thiele model with thermal noise through the measured saddle, and apply the identical analysis and camera exposure to simulated paths. Verify no measurement current, thermal gradient, systematic optical drift or polarity-dependent change in pinning can account for the effect. Compare broad saddles with saddles comparable in width to the texture. A charge-odd residual larger than prediction uncertainty would set a limit on the rigid model; a well-resolved match supports it over those widths. A zero area bounds the effect only if the predicted separation and transition times were resolvable.",
+      "significance": "This would determine whether measurements dominated by motion inside a trap can predict the geometry of a rare magnetic transition. A handed path at fixed charge need not imply heat dissipation by an external drive.",
+      "nearest_prior": "Zhao and colleagues reported topology-dependent Brownian gyromotion. A later experiment reconstructed a two-dimensional pinning landscape and modeled thermal diffusion and dwell times; intersite transitions often occupied a single camera frame. The proposed comparison concerns the spatially resolved forward-and-return path statistic and its magnitude under reversal.",
+      "depth": {
+        "object_test": "The answer would be a fact about gyrotropic motion and deformation during thermal transitions in a magnetic film.",
+        "deletion_test": "A magnetic texture follows a spatial path as it crosses a barrier regardless of whether its motion is recorded or treated as a rigid particle.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.125.027206",
+          "first_author": "Zhao",
+          "year": 2020,
+          "title": "Topology-Dependent Brownian Gyromotion of a Single Skyrmion"
+        },
+        {
+          "id": "doi:10.1038/s42005-026-02766-6",
+          "first_author": "Fr\u00f6hlich",
+          "year": 2026,
+          "title": "Real-Time Modeling of Skyrmion Dynamics in Arbitrary 2D Spatially Dependent Pinning Potential Landscapes"
+        }
+      ]
+    }
+  ]
+}
