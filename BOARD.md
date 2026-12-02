@@ -160,6 +160,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | During successive hot low tides, do equal areas of thermal refuge retain more resident gastropod species on a rocky-shore plot if the same crevices stay cool each tide than if the cool locations change? | Biology - rocky intertidal ecology | waiting for research |  | 0/0 |  |
 | Can a brief first inundation that ends after fairy shrimp hatch but before they reproduce increase the number of other crustacean species producing offspring during the next sustained inundation by reducing fairy shrimp… | Biology - temporary pond communities | waiting for research |  | 0/0 |  |
 | In cavity-limited woodland, does reassigning narrow and wide entrances among small and large nest chambers change the number of secondary cavity-nesting bird species that fledge young locally when the supply of each ent… | Biology - forest bird community ecology | waiting for research |  | 0/0 |  |
+| When a calcite crystal grows in water containing equal amounts of D- and L-aspartate, can later weathering of mirror-related growth sectors deliver opposite enantiomeric excesses to separate water films after the origin… | Biology - origins of biochemical handedness | waiting for research |  | 0/0 |  |
+| As a carbonate-rich pond freezes, drains brine and thaws, can transient formation and dissolution of ikaite shift dissolved orthophosphate export from winter brine into the first meltwater at unchanged starting phosphat… | Biology - astrobiology and phosphate availability | waiting for research |  | 0/0 |  |
+| Across plausible early-Earth entry columns, what fraction of intact glycine reaching the surface from an incoming dust grain can travel on a second mineral aerosol after escaping the original grain? | Physics - atmospheric transport of prebiotic organic material | waiting for research |  | 0/0 |  |
+| During a pressure-driven flow reversal in a weakly discharging alkaline vent, what fraction of mineral wall area retains a pH difference of its original sign between adjacent pores while both pores still exchange water … | Physics - chemical gradients in hydrothermal pores | waiting for research |  | 0/0 |  |
+| In a shallow anoxic lake receiving a volcanic sulfur pulse, what fraction of the sulfur deposited as dissolved S(IV) during the pulse can undergo direct aqueous photolysis after surface ultraviolet light has recovered t… | Biology - prebiotic environmental photochemistry | waiting for research |  | 0/0 |  |
 | For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows o… | Computer science - exact counting and sparse sketches | waiting for research |  | 0/0 |  |
 | For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂\|C_Q{0,1}^(4^Q/2)\| divided by rank over ℚ of C_Q, with exceptional weights \|j−Q/4\|>√(Q ln Q)? | Computer science - exact counting and Boolean Fourier analysis | waiting for research |  | 0/0 |  |
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
@@ -228,7 +233,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (200 open)
+**Ask** (206 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -240,7 +245,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 192 more | |
+| | | and 198 more | |
 
 **Answer** (36 open)
 
@@ -271,7 +276,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **P versus NP** (`OP-CS-PNP`): Can every problem whose solution is verifiable in polynomial time also be solved in polynomial time? | Computer science | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-CS-PNP-1` |
 | **The exponent of matrix multiplication** (`OP-CS-OMEGA`): Is the exponent omega of matrix multiplication equal to 2? | Computer science | Alman 2020, arxiv:2010.05846 | 0 | 0 | `Q-GEN-CS-OMEGA-1` |
 | **Graph isomorphism in polynomial time** (`OP-CS-GI`): Can it be decided in polynomial time whether two finite graphs are isomorphic? | Computer science | Babai 2015, arxiv:1512.03547 | 0 | 0 | `Q-GEN-CS-GI-1` |
-| **The origin of life** (`OP-BIO-ORIGIN`): How and where did life on Earth arise? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-ORIGIN-1` |
+| **The origin of life** (`OP-BIO-ORIGIN`): How and where did life on Earth arise? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-ORIGIN-2` |
 | **Organ regeneration** (`OP-BIO-REGEN`): What controls organ regeneration, and why can some animals regrow organs that others cannot? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-REGEN-1` |
 | **Species diversity** (`OP-BIO-DIVERSITY`): What determines how many species live in a place? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-DIVERSITY-2` |
 | **Peto's paradox** (`OP-MED-PETO`): Why does cancer risk not rise across species with body size and lifespan, although larger and longer-lived animals have more cell divisions in which to acquire… | Medicine | Caulin 2011, doi:10.1016/j.tree.2011.01.002 | 0 | 0 | `Q-GEN-MED-PETO-1` |
@@ -300,16 +305,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 47 | 32 | 32 |
-| ask-legibility | 21 | 0 | 0 |
-| ask-research | 160 | 0 | 0 |
+| ask-generate | 48 | 33 | 33 |
+| ask-legibility | 22 | 0 | 0 |
+| ask-research | 165 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 51 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 52 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -318,7 +323,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 24 | 15 | 1 |
+| gpt-6.2-astra | 25 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

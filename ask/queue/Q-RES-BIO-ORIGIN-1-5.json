@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-BIO-ORIGIN-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a shallow anoxic lake receiving a volcanic sulfur pulse, what fraction of the",
+  "statement": "In a shallow anoxic lake receiving a volcanic sulfur pulse, what fraction of the sulfur deposited as dissolved S(IV) during the pulse can undergo direct aqueous photolysis after surface ultraviolet light has recovered to half its pre-eruption value?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - prebiotic environmental photochemistry",
+      "headline": "Can a clearing volcanic haze expose a lake's stored sulfite to sunlight?",
+      "question": "In a shallow anoxic lake receiving a volcanic sulfur pulse, what fraction of the sulfur deposited as dissolved S(IV) during the pulse can undergo direct aqueous photolysis after surface ultraviolet light has recovered to half its pre-eruption value?",
+      "alternatives": [
+        "Can a lake carry a substantial fraction of its pulse-derived sulfite into the returning sunlight, and under which ratios of haze clearance, water residence and dark chemical loss times?",
+        "How much deposited sulfite absorbs effective sunlight after the haze clears compared with the amount already lost during the dim interval?"
+      ],
+      "motivation": "Volcanic sulfur can contribute both dissolved sulfite or bisulfite and a haze that dims ultraviolet light. The dim episode can lengthen the lifetime of those solutes. Returning sunlight can act on that inventory only if seepage, outgassing and chemical sinks have left some of it in the illuminated water.",
+      "presuppositions": [
+        "A pulse is large enough to dim the surface flux below the stated recovery threshold for some interval. Dimmer and clearer histories lie within the bracketed atmosphere models.",
+        "Pulse-derived S(IV), the sum of dissolved sulfite and bisulfite for this budget, can be separated from background inputs and its competing loss terms estimated."
+      ],
+      "answer_test": "For specified lake depths, chemistry and mixing regimes, couple time-resolved plausible deposition and spectral attenuation histories to an aqueous mass balance. Define the returning-light time on the clearing limb by the surface photon flux weighted with a fixed reference sulfite photolysis action spectrum, with half of the clear-sky value as a reporting convention. Allow concentration, speciation, self-shielding and competing absorbers to determine the actual depth-integrated photolysis. Count moles of pulse-derived S(IV) first lost through direct photolysis after recovery and divide by moles deposited as S(IV) during the pulse. Test the loss terms in abiotic lake-water analogues using a marked pulse, paired dark controls and matched inputs with different light-recovery timing. Vary the reporting threshold, mixing, seepage and dark loss rates, and close the inventory. A zero residual at recovery rules out a delayed photon exposure in that regime. Report absolute moles per area alongside any large fraction.",
+      "significance": "The fraction bounds the volcanic sulfur inventory that can meet returning sunlight in one place. Actual product formation and historical eruption conditions would require independent evidence.",
+      "nearest_prior": "Ranjan and colleagues quantified dissolved sulfur from volcanism and its interaction with ultraviolet screening. Their later work included aqueous photolysis, estimated steady-state inventories and discussed transient volcanic and hazy episodes. The proposed quantity tracks the fate of a finite deposited cohort specifically after the clearing limb, including competition from nonphotochemical losses.",
+      "depth": {
+        "object_test": "The answer would be a fact about the fraction of volcanic sulfite that survives a dim interval and is then processed by returning sunlight in a lake.",
+        "deletion_test": "A volcanic haze clears and a lake inventory evolves on physical timescales regardless of how the interval is defined for reporting.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1029/2023AV000926",
+          "title": "Geochemical and Photochemical Constraints on S[IV] Concentrations in Natural Waters on Prebiotic Earth",
+          "first_author": "Ranjan",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1089/ast.2017.1770",
+          "title": "Sulfidic Anion Concentrations on Early Earth for Surficial Origins-of-Life Chemistry",
+          "first_author": "Ranjan",
+          "year": 2018
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "A high delayed fraction would support temporal overlap of a proposed prebiotic reagent with sunlight during recovery. A small upper bound would exclude this route for the tested volcanic lake conditions."
+        }
+      ]
+    },
+    "area": "Biology - prebiotic environmental photochemistry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-ORIGIN-1"
+  ],
+  "statement_sha256": "05b9fdcc04f688798061de87aa38726bc8d2ef9553450dcfb555f7cff548ecc6"
+}

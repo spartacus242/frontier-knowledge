@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-BIO-ORIGIN-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: As a carbonate-rich pond freezes, drains brine and thaws, can transient formatio",
+  "statement": "As a carbonate-rich pond freezes, drains brine and thaws, can transient formation and dissolution of ikaite shift dissolved orthophosphate export from winter brine into the first meltwater at unchanged starting phosphate inventory?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - astrobiology and phosphate availability",
+      "headline": "Which water carries a freezing pond's phosphate away?",
+      "question": "As a carbonate-rich pond freezes, drains brine and thaws, can transient formation and dissolution of ikaite shift dissolved orthophosphate export from winter brine into the first meltwater at unchanged starting phosphate inventory?",
+      "alternatives": [
+        "Under which carbonate and calcium conditions can mineral formation in pond ice delay phosphate release until the beginning of thaw?",
+        "Does first meltwater export an appreciable phosphate mass enriched relative to a conservative salt after brine has already drained from a freezing carbonate pond?"
+      ],
+      "motivation": "Ice exclusion alone concentrates salts together in brine. A cold calcium carbonate mineral may briefly take up phosphate, leave it behind during drainage, and release it into another water body when thaw begins. Nucleation and subsequent slow crystal growth need not give the same partitioning.",
+      "presuppositions": [
+        "A carbonate pond can freeze far enough to precipitate ikaite while permitting liquid brine to drain. Ikaite is hydrated calcium carbonate.",
+        "A conservative tracer remains dissolved and the receiver of winter drainage is distinct from the receiver or time of first thaw."
+      ],
+      "answer_test": "Compare freezing and thawing abiotic pond waters across carbonate-to-calcium ratios, recording mineral identity during cooling and warming. Collect the winter drainage, successive meltwater fractions and remaining solids. For each fraction measure phosphate mass and its ratio to a conservative solute verified to stay in solution. Compare open and sealed drainage, matched freeze extent and cooling history, and mineral-free controls. Define first thaw in advance by a fraction of total melt volume and report the whole cumulative release curve. Evidence requires phosphate missing from winter drainage to appear in the tracked solid inventory and then in early melt. Retained liquid pockets can cause a pulse by themselves and must be traced separately. A high concentration carrying negligible initial mass would supply little material.",
+      "significance": "The timing and location of phosphate delivery matter if prebiotic chemistry is assigned to a thaw-fed shore. A soluble inventory at summer evaporation maximum alone cannot specify that supply.",
+      "nearest_prior": "Toner and Catling studied carbonate control of dissolved phosphate. Hu and colleagues observed phosphate removal during ikaite precipitation in sea-ice experiments. Strohm and colleagues detected no clear phosphate uptake in their seeded-growth regime. The open question concerns where the phosphate mass goes during a complete freeze, drainage and thaw in carbonate pond water.",
+      "depth": {
+        "object_test": "The answer would be a fact about the timing and receiving water of a phosphate flux from a seasonally frozen carbonate pond.",
+        "deletion_test": "Dissolved salts and mineral grains can leave a basin at different times even in the absence of sampling or a chemical model.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/2014JC010079",
+          "title": "Laboratory study on coprecipitation of phosphate with ikaite in sea ice",
+          "first_author": "Hu",
+          "year": 2014
+        },
+        {
+          "id": "doi:10.1007/s10498-023-09418-z",
+          "title": "A Study on Ikaite Growth in the Presence of Phosphate",
+          "first_author": "Strohm",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1073/pnas.1916109117",
+          "title": "A carbonate-rich lake solution to the phosphate problem of the origin of life",
+          "first_author": "Toner",
+          "year": 2019
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "Quantifying the fraction carried by the first melt would establish or bound a seasonal source of accessible phosphate for prebiotic lake margins, under specified water compositions."
+        }
+      ]
+    },
+    "area": "Biology - astrobiology and phosphate availability"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-ORIGIN-1"
+  ],
+  "statement_sha256": "3ede713490c1ba9e854e07579d66ae00830d44d32b92a68678a79c849c548cb2"
+}

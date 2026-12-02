@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-BIO-ORIGIN-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a calcite crystal grows in water containing equal amounts of D- and L-aspar",
+  "statement": "When a calcite crystal grows in water containing equal amounts of D- and L-aspartate, can later weathering of mirror-related growth sectors deliver opposite enantiomeric excesses to separate water films after the original adsorbing faces have been buried?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - origins of biochemical handedness",
+      "headline": "Can weathering release a buried preference for one amino-acid handedness?",
+      "question": "When a calcite crystal grows in water containing equal amounts of D- and L-aspartate, can later weathering of mirror-related growth sectors deliver opposite enantiomeric excesses to separate water films after the original adsorbing faces have been buried?",
+      "alternatives": [
+        "Does the handedness selected at a calcite face survive overgrowth and reappear in the water dissolving that sector?",
+        "Can two locally separated weathering flows receive opposite aspartate biases from the buried growth layers of one originally racemate-fed crystal?"
+      ],
+      "motivation": "Face-selective adsorption gives a bias at an exposed surface. An early-Earth water film could inherit it at a later time only if growth preserves enough of the selected material and the two sectors discharge into waters that have yet to mix.",
+      "presuppositions": [
+        "Mirror-related faces with opposite initial adsorption biases can be identified on the same calcite specimen.",
+        "Sector-specific water films can remain separate for a measurable interval, and burial, washing and dissolution can be distinguished."
+      ],
+      "answer_test": "Expose paired faces to isotopically marked racemic aspartate and verify the initial adsorption bias on companion specimens. Grow a clean calcite layer, wash away free solute and collect independent dissolution fractions from each sector as erosion reaches the buried layer. Measure both amounts and signed enantiomeric excess of the labeled material in the water and residual solid. Include cleavage faces, blank rinses, and specimens without overgrowth. Opposite signs that track the labeled depth and cancel in a mass-weighted pooled sample support storage and later local release. An equal mixture recovered from each sector despite initial selectivity bounds preservation. Unequal recovery requires a measured D/L balance before interpreting its sign.",
+      "significance": "This would test whether a mineral surface can pass a chiral starting condition to a later aqueous environment after the surrounding water has changed.",
+      "nearest_prior": "Hazen and colleagues recovered different enantiomer ratios from exposed calcite faces. Kim and colleagues established that amino acids including aspartate can be incorporated into growing calcite. The test follows a particular biased layer through burial and sector-specific release into fresh water.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a mineral can store and later export spatially separated differences in molecular handedness.",
+        "deletion_test": "Aspartate adsorbs, becomes enclosed or is lost during growth, and enters water during weathering irrespective of the existence of a chiral assay.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.101085998",
+          "title": "Selective adsorption of L- and D-amino acids on calcite: Implications for biochemical homochirality",
+          "first_author": "Hazen",
+          "year": 2001
+        },
+        {
+          "id": "doi:10.1038/nmat4631",
+          "title": "Tuning hardness in calcite by incorporation of amino acids",
+          "first_author": "Kim",
+          "year": 2016
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "An enduring local bias would supply a concrete starting condition for scenarios of prebiotic chiral selection in carbonate environments. Opposite local signs would leave the origin of a universal sign open."
+        }
+      ]
+    },
+    "area": "Biology - origins of biochemical handedness"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-ORIGIN-1"
+  ],
+  "statement_sha256": "1a491fba9b11452b9ff689e1ae041154a12387e081fbd181be9300b9155adaeb"
+}

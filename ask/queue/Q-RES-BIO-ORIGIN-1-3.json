@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-BIO-ORIGIN-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Across plausible early-Earth entry columns, what fraction of intact glycine reac",
+  "statement": "Across plausible early-Earth entry columns, what fraction of intact glycine reaching the surface from an incoming dust grain can travel on a second mineral aerosol after escaping the original grain?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - atmospheric transport of prebiotic organic material",
+      "headline": "Can glycine reach the surface on a different grain from the one that brought it?",
+      "question": "Across plausible early-Earth entry columns, what fraction of intact glycine reaching the surface from an incoming dust grain can travel on a second mineral aerosol after escaping the original grain?",
+      "alternatives": [
+        "Does capture of vaporized glycine by a different particle contribute appreciably to surface delivery compared with survival on its incoming grain?",
+        "When a hot meteoritic grain releases glycine, do transfer to cooler aerosols and subsequent descent deliver an intact fraction distinguishable from direct deposition?"
+      ],
+      "motivation": "A glycine molecule leaving a hot grain can survive on a nearby cold collector. In an atmosphere it must first encounter another particle in diluting gas and remain associated long enough to be delivered. The probability of capture and the probability of surviving descent are separate constraints.",
+      "presuppositions": [
+        "A bounded range of entry conditions and atmospheric aerosol abundances can be specified independently of the proposed transport route.",
+        "Intact glycine on recipient particles can be distinguished from vapor deposited on apparatus and from fragments of the incoming grain."
+      ],
+      "answer_test": "Release isotope-marked glycine from analog grains with a second, refractory marker identifying donor fragments. Track intact labeled glycine in diluted gas, on compositionally distinguishable recipient particles, on the residual donor and on walls. Separate fragments before the recipient stage and compare no-recipient and dark controls. Determine capture and desorption or photochemical loss rates over plausible temperature and illumination histories. Propagate them through independently constrained dilution and descent histories to calculate surface-delivered mass on each carrier as well as a fraction of the incident inventory, with uncertainty. A laboratory transfer supports atmospheric delivery only if a meaningful mass survives transit; where uncertain aerosol abundance controls the answer, report the boundary as a function of that abundance.",
+      "significance": "This separates two possible routes for extraterrestrial amino acids to reach an early aqueous environment and could change how much supply is inferred from the surviving dust grains alone.",
+      "nearest_prior": "Glavin and Bada recovered intact glycine on a cold collector during heating of Murchison material and discussed atmospheric scavenging. DeLuca and colleagues measured differential loss of organic coatings from micrometeoroid analogues. The proposed quantity is a two-carrier surface-delivery fraction constrained by dilution, recapture and subsequent loss.",
+      "depth": {
+        "object_test": "The answer would be a fact about which particles transport intact extraterrestrial glycine across the atmosphere to the surface.",
+        "deletion_test": "Molecules escape, encounter particles and survive or break down during descent regardless of whether a laboratory collector exists.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1089/15311070152757456",
+          "title": "Survival of Amino Acids in Micrometeorites During Atmospheric Entry",
+          "first_author": "Glavin",
+          "year": 2001
+        },
+        {
+          "id": "doi:10.1029/2021JE007168",
+          "title": "Differential Ablation of Organic Coatings From Micrometeoroids Simulated in the Laboratory",
+          "first_author": "DeLuca",
+          "year": 2022
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "An upper bound or a substantial surviving flux would constrain an external source of prebiotic amino acids, conditional on an early atmosphere and dust supply. It would not identify where life began."
+        }
+      ]
+    },
+    "area": "Physics - atmospheric transport of prebiotic organic material"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-ORIGIN-1"
+  ],
+  "statement_sha256": "0e612373c11beede1bf5d7ab8fdf87662d05a100a330da02991c5df895cb11c9"
+}

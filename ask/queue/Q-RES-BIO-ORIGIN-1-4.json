@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-BIO-ORIGIN-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During a pressure-driven flow reversal in a weakly discharging alkaline vent, wh",
+  "statement": "During a pressure-driven flow reversal in a weakly discharging alkaline vent, what fraction of mineral wall area retains a pH difference of its original sign between adjacent pores while both pores still exchange water with their source reservoirs within the cycle?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - chemical gradients in hydrothermal pores",
+      "headline": "Can an open vent pore keep its pH difference when the flow reverses?",
+      "question": "During a pressure-driven flow reversal in a weakly discharging alkaline vent, what fraction of mineral wall area retains a pH difference of its original sign between adjacent pores while both pores still exchange water with their source reservoirs within the cycle?",
+      "alternatives": [
+        "Do pore walls with access to renewed solutes retain a local pH contrast through seawater backflow, or is persistence confined to isolated pockets?",
+        "How does the volume displaced in a reversal change the overlap between accessible mineral surfaces and sustained contrasts in proton activity?"
+      ],
+      "motivation": "An apparently durable pH difference in a sheltered pocket is of limited value to chemistry requiring fresh material. Conversely, a shortcut around a wall might supply both sides but erase their contrast. The two conditions for a useful location must hold at the same part of the porous structure and at the same time.",
+      "presuppositions": [
+        "The considered range of pressure cycles includes weak discharge regimes in which local reversal is physically possible.",
+        "Mapped paired pores can be sampled at a spatial and temporal resolution that separates their water from the two bulk reservoirs."
+      ],
+      "answer_test": "Map communicating pores and bypass channels in intact abiotic chimney material. Under steady and reversing pressure histories with matched net throughflow, record pH on both sides of mapped walls and water exchange using independent conservative tracers in the two source reservoirs. Verify the tracers do not bind or interfere with the pH measurement. Compute the area and duration retaining the initial sign above several stated detection thresholds while both sides renew water within one period. Vary displaced volume relative to mapped pore volume. Compare results with steady-flow controls, an inert geometry-matched control and isolated pockets. A persistent joint area unlike that of isolated pockets or reservoir mixing would support accessible gradients. Its existence alone gives no energy-delivery rate or coupling to a reaction.",
+      "significance": "The joint measurement would constrain how much mineral surface in a reversing vent can simultaneously encounter renewed solutes and a sustained chemical contrast.",
+      "nearest_prior": "Crone and Wilcock modeled tidal forcing including conditions for reversal. Weingart and colleagues characterized gradients in two-dimensional precipitate systems under injection. Lee and colleagues studied natural vent material, filling macropores with silicone for membrane measurements. Unsealed paths around each wall during backflow are central here.",
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence and accessibility of pH differences across mineral walls during changing vent flow.",
+        "deletion_test": "Pore connectivity controls which waters meet and how fast they mix whether or not the walls are mapped.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/sciadv.adi1884",
+          "title": "Alkaline vents recreated in two dimensions to study pH gradients, precipitation morphology, and molecule accumulation",
+          "first_author": "Weingart",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1038/s41467-024-52332-3",
+          "title": "Osmotic energy conversion in serpentinite-hosted deep-sea hydrothermal vents",
+          "first_author": "Lee",
+          "year": 2024
+        },
+        {
+          "id": "doi:10.1029/2004GC000905",
+          "title": "Modeling the effects of tidal loading on mid‐ocean ridge hydrothermal systems",
+          "first_author": "Crone",
+          "year": 2005
+        }
+      ],
+      "bears_on": [
+        {
+          "problem": "OP-BIO-ORIGIN",
+          "relation": "evidence",
+          "how": "A bound on the wall area meeting both conditions would constrain vent-origin scenarios in which reactions need continuing access to fresh solutes at naturally maintained gradients."
+        }
+      ]
+    },
+    "area": "Physics - chemical gradients in hydrothermal pores"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-ORIGIN-1"
+  ],
+  "statement_sha256": "4bf2954da582791cf5bd2286aec36a4843ed98afd7b5e81f42bc2183c5403781"
+}
