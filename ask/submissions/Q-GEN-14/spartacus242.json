@@ -1,0 +1,239 @@
+{
+  "unit": "Q-GEN-14",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 10244208,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Ornithologists, behavioral ecologists, clinical sensory physiologists and soft-matter physicists evaluating proposals for independent literature review",
+    "text": "The pigeon question separates two events that normally occur together. A growing primary matures while its vane closes the gap in the wing. Restoring coverage early would test whether a functioning wing surface can advance the loss of the next intact feather. The ant question separates the worker's daily schedule from the recent thermal history of an individual pupa by bringing different cohorts to the same temperature and giving them to the same nurses.\n\nThe hearing question follows two frequency matches during an episode of fluctuating hearing. One makes tones in the two ears sound equally high. The other best conveys a difference in their time of arrival. A patient can provide evidence for a dissociation only if both matches can be estimated precisely. The rectal question asks whether a fading desire to defecate returns when the same volume shifts to a previously unloaded region. Local wall mechanics and loading rate are important because the same volume can produce different stretches.\n\nFor the physics question, two ridges left by a moving drop might guide a later one. A change in forward speed cannot tell whether the centered trajectory is stable. The distinguishing evidence would be a reversal of the force near the center and two laterally stable off-center positions while the ridges remain. The initial duplicate screen covered 240 ledger index entries and 70 previously submitted candidate formulations. These five proposals remain subject to independent novelty and feasibility review."
+  },
+  "started": "2026-12-02T10:42:43Z",
+  "finished": "2026-12-02T10:52:07Z",
+  "candidates": [
+    {
+      "domain": "Biology - avian physiology and the control of molt",
+      "question": "During a rock pigeon's primary molt, does restoring the wing surface across a natural gap advance the shedding of the intact next outer primary while the feather growing into the gap is still short?",
+      "alternatives": [
+        "Can recovery of local wing coverage, ahead of regrowth of the missing primary, advance the next step of the molt wave?",
+        "At the same stage of shaft growth, will a pigeon with restored coverage at the molt front shed the neighboring primary sooner than a bird with an open gap?"
+      ],
+      "motivation": "An observational pigeon study found that a neighboring old primary tended to drop when the preceding replacement was about three-quarters grown. At that point both the follicle and the flight surface have changed. A timing cue from local wing function makes a different prediction from a schedule fixed by follicular growth.",
+      "presuppositions": [
+        "A natural molt front can be identified before the next follicle is committed. The neighboring primary is intact and can be followed until natural loss.",
+        "Local wing coverage can be restored temporarily without contacting either the growing feather or the next feather, and without physically loosening a feather. The restored area can be verified with the wing extended.",
+        "Sham and remote-site comparisons account for handling, support, load and generalized changes in activity. Shaft elongation and preening are observable. Some transitions can occur out of order."
+      ],
+      "answer_test": "Compare time to natural loss of the prespecified neighboring primary after early restoration of local coverage, a matched sham, or a control that changes coverage away from the molt front. Independently confirm normal shaft growth and actual coverage during wing use. Analyze all prospectively eligible transitions across independent birds, including interruptions, distant shedding and out-of-order events. A selective advance at the local site, at a shorter replacement length, supports a role for wing-surface feedback. A precise null under verified early restoration bounds the sufficiency of external coverage. It leaves open a cue requiring mechanical load on the growing shaft itself.",
+      "significance": "Flight-feather replacement must preserve a usable wing. The answer would distinguish a sequence that responds to the current functional gap from one that proceeds according to the state of the growing follicles.",
+      "nearest_prior": "Mallet-Rodrigues recorded the timing and sequence of adjacent primary replacement in pigeons. Ellis and colleagues found that heavily damaged mature tail feathers on one captive golden eagle were replaced early. Here the endpoint is the natural loss of an undamaged neighboring primary after restoring the missing coverage.",
+      "recommended_solving_method": "Follow naturally molting birds longitudinally and compare a reversible local coverage change against matched controls.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a living bird times replacement of a flight feather as its wing recovers functional area.",
+        "deletion_test": "Feathers still regrow and are shed in an ordered or interrupted sequence in a bird's wing independently of any observer or molt scoring system.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1590/S1984-46702012000200004",
+          "first_author": "Mallet-Rodrigues",
+          "year": 2012,
+          "title": "Replacement and growth of primary feathers in captive rock pigeons, Columba livia (Aves: Columbidae)"
+        },
+        {
+          "id": "doi:10.1111/ibi.12416",
+          "first_author": "Ellis",
+          "year": 2016,
+          "title": "Experimental evidence that a large raptor can detect and replace heavily damaged flight feathers long before their scheduled moult dates"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - social insect development and thermal regulation",
+      "question": "Do Camponotus mus nurse ants give individual pupae longer at a warm nest site if those pupae missed more of their preceding daily warm period, even after the pupae's temperatures have equalized?",
+      "alternatives": [
+        "Can nestmate pupae brought to the same current temperature receive different subsequent warming according to their own recent thermal histories?",
+        "Within a mixed brood cared for by the same workers, does the next day's warm-site residence compensate for warmth missed by a particular pupa?"
+      ],
+      "motivation": "Workers routinely move brood to different temperatures over the day, and pupal thermal fluctuations affect later development. A common nurse schedule could regulate all brood together. Alternatively, information that persists in each pupa or cocoon could lead workers to compensate individual thermal deficits.",
+      "presuppositions": [
+        "Nestmates of comparable age and initial developmental stage can experience different durations of the ordinary warm period while staying within the colony's normal temperature range.",
+        "At reunion, current pupa and cocoon temperatures, position, humidity, handling, odor transferred by containers and prior contact with nurses are comparable. Workers in the test have no knowledge of group assignment.",
+        "Cocoons can be distinguished without markings altering pickup, and workers have access to both sites. Colony-level replication and tracking individual residence are feasible."
+      ],
+      "answer_test": "Assign same-stage nestmates within each colony to different portions of the normal warm interval, keeping all other conditions matched. After temperature equilibration, mix them at one circadian phase with nurses unfamiliar with their histories. Measure cumulative warm-site residence over the next full cycle, with chamber side, marking and initial position counterbalanced. A gradient in residence with the amount of warming missed supports individual compensation in direction. Equal residence within a useful bound despite normal brood transfers supports a common schedule in this regime. Track developmental stage at reunion, because a cue of stage or altered activity could mediate the response. A separate developmental endpoint would be needed to show a benefit.",
+      "significance": "The result would identify whether a colony regulates brood temperature only through its shared daily routine or can correct differences between individuals in the same brood.",
+      "nearest_prior": "Roces and N\u00fa\u00f1ez observed circadian brood translocation and entrainment or masking by whole-nest temperature cycles. Falibene and colleagues measured how pupal temperature schedules affected later brain development. The distinguishing comparison gives individual pupae different recent histories and then puts them under the same nurses at the same time.",
+      "recommended_solving_method": "Randomize thermal histories within colonies and track individual brood placement through a complete nursing cycle.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether social care compensates for individual differences in the temperature histories of developing ants.",
+        "deletion_test": "Nurses still carry real pupae between nest sites, and different pupae experience the consequences, whether or not anybody tracks them.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/BF00377006",
+          "first_author": "Roces",
+          "year": 1989,
+          "title": "Brood translocation and circadian variation of temperature preference in the ant Camponotus mus"
+        },
+        {
+          "id": "doi:10.1111/j.1365-3032.1996.tb00846.x",
+          "first_author": "Roces",
+          "year": 1996,
+          "title": "A circadian rhythm of thermal preference in the ant Camponotus mus: masking and entrainment by temperature cycles"
+        },
+        {
+          "id": "doi:10.3389/fnbeh.2016.00073",
+          "first_author": "Falibene",
+          "year": 2016,
+          "title": "Daily Thermal Fluctuations Experienced by Pupae via Rhythmic Nursing Behavior Increase Numbers of Mushroom Body Microglomeruli in the Adult Ant Brain"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - neurotology and binaural hearing",
+      "question": "In people with unilateral M\u00e9ni\u00e8re's disease whose interaural pitch match changes during an episode, does the pairing of sound frequencies that best conveys an interaural envelope delay shift with the pitch match and return with it during recovery?",
+      "alternatives": [
+        "When one tone sounds different in pitch across the ears, do the frequencies best matched for spatial timing move by the same amount as those judged equal in pitch?",
+        "Can the pitch match return to baseline after a M\u00e9ni\u00e8re's fluctuation while the frequency pairing best suited for comparing sound timing remains displaced?"
+      ],
+      "motivation": "A tone can have different pitches in the two ears. In fluctuating inner-ear disease its interaural pitch match can change over time. Comparing that trajectory with a separate measure of the frequencies used for binaural timing could reveal whether those two functions remain aligned during a reversible perturbation.",
+      "presuppositions": [
+        "Repeated measurements can establish a within-person pitch shift larger than baseline variation in a frequency band audible in both ears. The physical reference tone is held fixed and both ears' hearing is assessed at each visit.",
+        "Listeners can discriminate shifts in the timing of an amplitude envelope separately from carrier phase, loudness imbalance and monaural cues in the affected band. The optimum or its confidence interval is narrow enough to resolve the pitch shift.",
+        "Stable, symptomatic and recovery observations can be distinguished independently of either task. Changes in vigilance, level dependence and the width of each ear's auditory filters can be assessed."
+      ],
+      "answer_test": "For a fixed reference frequency, measure perceived pitch equality and the carrier-frequency tuning curve for envelope-delay discrimination in separate, randomized tasks. Follow each participant at baseline, during a measurable fluctuation and through recovery. Use level roving, appropriate carrier-phase controls, repeated thresholds and independent monaural audibility and modulation checks. Compare signed within-person shifts with uncertainty in both estimates. Tracking, a stationary timing optimum despite a moving pitch match, and a resolvable lag on recovery distinguish predictions. Flat tuning or an unstable reference leaves the comparison indeterminate. Behavioral agreement alone cannot locate a physical change along the cochlea.",
+      "significance": "A naturally reversible hearing change could demonstrate whether the auditory system can maintain a stable pairing for spatial timing while subjective pitch changes. Between-listener differences or global changes in localization performance cannot settle that question.",
+      "nearest_prior": "Br\u00e4nnstr\u00f6m and Grenner followed pitch and intensity in fluctuating hearing loss. Stiepan et al. measured interaural pitch matching in suspected hydrops and discussed possible effects on spatial hearing. Blanks et al. varied carrier mismatch in acoustic envelope timing discrimination, and Dirks et al. tested envelope timing in acoustic-electric hearing. The target is the joint within-person trajectory of the two frequency pairings in acoustic hearing during an episode and recovery.",
+      "recommended_solving_method": "Pair longitudinal pitch matching with independently measured, level-controlled envelope-delay tuning in the same affected frequency band.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the auditory channels used to compare arrival times between ears track the channels judged equal in pitch during fluctuating inner-ear disease.",
+        "deletion_test": "Pitch perception and sensitivity to the relative arrival times of sounds persist outside any psychophysical test or clinical record.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.heares.2026.109568",
+          "first_author": "Stiepan",
+          "year": 2026,
+          "title": "Binaural diplacusis in individuals with suspected endolymphatic hydrops"
+        },
+        {
+          "id": "doi:10.1080/14992020802215870",
+          "first_author": "Br\u00e4nnstr\u00f6m",
+          "year": 2008,
+          "title": "Long-term measurement of binaural intensity and pitch matches. II. Fluctuating low-frequency hearing loss"
+        },
+        {
+          "id": "doi:10.1097/AUD.0b013e3181775e03",
+          "first_author": "Blanks",
+          "year": 2008,
+          "title": "Interaural Time Discrimination of Envelopes Carried on High-Frequency Tones as a Function of Level and Interaural Carrier Mismatch"
+        },
+        {
+          "id": "doi:10.1121/10.0001305",
+          "first_author": "Dirks",
+          "year": 2020,
+          "title": "Sensitivity to binaural temporal-envelope beats with single-sided deafness and a cochlear implant as a measure of tonotopic match (L)"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - neurogastroenterology and continence",
+      "question": "When the desire to defecate fades during sustained filling of the human rectum, can shifting the same volume onto a previously unloaded region renew that desire because the attenuation is specific to the region that was stretched?",
+      "alternatives": [
+        "Does adaptation of the desire to defecate transfer between two distinct regions of the rectum after differences in their mechanical responses are accounted for?",
+        "For an identical stretch of a particular rectal region, is the desire it elicits weaker after that same region was loaded than after a different region was loaded?"
+      ],
+      "motivation": "Perception during sustained rectal distension can wane, and repeated stretches can change the relation between wall strain and sensation. If the attenuation is spatially selective, redistribution of contents could renew the desire without an increase in total filling. Shared adaptation across the rectum predicts a different response.",
+      "presuppositions": [
+        "The initial stimulus produces a nonpainful desire to defecate that demonstrably decreases during sustained filling. Desire, generic awareness of distension, immediate urgency and pain can be distinguished in the observations.",
+        "Two intrarectal regions can be loaded separately without significant overlap or inadvertent stretching of the anal canal or sigmoid. Local stretch, pressure, loading rate, contractions and anal pressure can be quantified.",
+        "Comparisons can be made with the same filling, timing and delivery cues and after adequate recovery between trials. Intrinsic sensitivity differences between the two sites and individual differences in habituation can be measured."
+      ],
+      "answer_test": "Use the same target region on separate occasions after conditioning either that region or a distinct region. Compare its response to an identical local test stretch relative to its own baseline, then reverse the roles of the regions. Require reproducible attenuation in the same-site comparison before interpreting cross-site transfer. In separate trials test constant-total-volume redistribution into a recently conditioned versus previously unloaded target, matching the local stretch history of the final maneuver, rate and timing, with sham movement controls. Selective renewal at the previously unloaded site would support regional adaptation. Equivalent attenuation across sites would bound spatial specificity. A response explained by changes in compliance, contraction or movement cues would not identify a local sensory effect.",
+      "significance": "A spatially specific response would provide a physiological explanation for a returning call to stool even when no material has entered the rectum. The experiment could resolve the spatial extent of adaptation without identifying its precise neural or tissue source.",
+      "nearest_prior": "\u00c5kervall et al. studied sensation during maintained rectal loading. Zhao et al. studied sensory and mechanical changes during repeated loading at one site. Sun et al. documented dependence on inflation rate and pattern. Chang et al. studied the effect of a painful sigmoid conditioning stimulus on rectal discomfort. The proposal tests transfer of a declining nonpainful desire between regions of the rectum itself.",
+      "recommended_solving_method": "In a supervised human physiology study, pair within-person site-transfer comparisons with measurement of local wall mechanics and a fixed-total-volume redistribution test.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether adaptation of a normal human visceral sensation follows the stretch history of individual rectal regions.",
+        "deletion_test": "Rectal contents can redistribute and the desire to defecate can return or remain diminished regardless of whether those experiences are experimentally recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1136/gut.30.4.496",
+          "first_author": "Akervall",
+          "year": 1989,
+          "title": "Rectal reservoir and sensory function studied by graded isobaric distension in normal man."
+        },
+        {
+          "id": "doi:10.1016/j.jbiomech.2019.109541",
+          "first_author": "Zhao",
+          "year": 2020,
+          "title": "Implications of rectal preconditioning for interpretation of sensory-motor data"
+        },
+        {
+          "id": "doi:10.1152/ajpregu.00729.2005",
+          "first_author": "Chang",
+          "year": 2006,
+          "title": "Effect of sex on perception of rectosigmoid stimuli in irritable bowel syndrome"
+        },
+        {
+          "id": "doi:10.1016/0016-5085(90)90620-G",
+          "first_author": "Sun",
+          "year": 1990,
+          "title": "Sensory and motor responses to rectal distention vary according to rate and pattern of balloon inflation"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - dynamic wetting of soft materials",
+      "question": "As the footprint of a driven water drop narrows relative to the spacing of two ridges left in a soft gel by an earlier drop, does the centered path become unstable and give way to two stable off-center paths before the ridges relax?",
+      "alternatives": [
+        "Can a following drop switch from straddling the two elastocapillary ridges of a wake to tracking either one, solely as its footprint changes relative to their spacing?",
+        "At fixed speed and wake age, does the sign of the transverse restoring force at the wake center reverse as the follower width changes, with restoring forces around matched offsets on each side?"
+      ],
+      "motivation": "A sufficiently fast water drop can leave two slowly relaxing ridges in silicone gel. A second drop with a matching footprint might center itself on the pair, while a narrower one might engage one ridge more strongly. The wake might instead change drag without selecting any transverse path.",
+      "presuppositions": [
+        "In the driven, capillary-supported geometry, the first drop leaves two measurable, approximately symmetric ridges in an initially isotropic gel. The leader's current contact line is far enough away that a simultaneous two-drop interaction is negligible or separately quantified.",
+        "Follower width can be measured and varied with wake age and driving speed held fixed. Transverse force from the apparatus and virgin-surface drift can be calibrated as drop size changes.",
+        "There is enough time and spatial resolution to measure force and lateral stability before the wake fades or the follower reshapes it. Surface residue and residual liquid films are distinguishable from gel relief to the extent needed for attribution."
+      ],
+      "answer_test": "Measure the undisturbed ridge spacing and height, then compare the lateral force on a driven follower at matched offsets on each side over a range of footprint-to-spacing ratios. With positive force defined away from the center on its positive side, stable paths have negative local force slope. The proposed transition requires a sign change of the central slope and two off-center zero-force positions with restoring slopes. Test path recovery after small transverse releases, repeat with reversed drive direction, and compare with virgin and fully relaxed tracks. Report coexistence or hysteresis if the center remains stable alongside off-center paths. A change only in forward speed, or an effect smaller than transverse-force resolution, does not establish the transition.",
+      "significance": "The proposed effect would show how a temporary deformation in an initially smooth solid can transmit a choice of trajectory between successive drops. Its existence or absence bounds the conditions under which the history of wetting guides subsequent flow.",
+      "nearest_prior": "Xue et al. observed the two ridges and studied single-drop drag. Karpitschka et al. measured interactions between nearby drops through simultaneous substrate deformations. Bottone and Seeger found a low-friction trace left by successive drops on liquid-infused surfaces. The present observable is the transverse stability of a follower on a pair of relaxing gel ridges.",
+      "recommended_solving_method": "Combine interferometry of the wake with transverse force mapping and release tests at matched wake ages.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a transient deformation in a soft solid can destabilize and select the lateral trajectories of successive droplets.",
+        "deletion_test": "A disturbed drop returns to a path or drifts away according to its physical interaction with the gel even if no one maps the force.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1039/D4SM01041H",
+          "first_author": "Xue",
+          "year": 2025,
+          "title": "Droplets sliding on soft solids shed elastocapillary rails"
+        },
+        {
+          "id": "doi:10.1073/pnas.1601411113",
+          "first_author": "Karpitschka",
+          "year": 2016,
+          "title": "Liquid drops attract or repel by the inverted Cheerios effect"
+        },
+        {
+          "id": "doi:10.1021/acs.langmuir.3c00289",
+          "first_author": "Bottone",
+          "year": 2023,
+          "title": "Droplet Memory on Liquid-Infused Surfaces"
+        }
+      ]
+    }
+  ]
+}
