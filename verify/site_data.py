@@ -17,6 +17,9 @@ change here:
 - a result's "also_units" (unit ids whose records also earn credit on the claim), and CONTRIBUTORS.json at the
   repository root (display names contributors chose for themselves). `--credits` prints the credit sentence per claim
 - answer/open-problems.json, if it exists: a list of {"field", "title", ...} shown per field
+- ledger/endorsements.json: experts' written agreement with a ledger question, set by a maintainer (endorsements()).
+  An optional mark: it changes no question's status, and the ledger totals count it separately as "endorsed". `--endorsements` checks the file and prints each
+  endorsement as the site will show it
 """
 import datetime
 import importlib.util
@@ -54,6 +57,82 @@ def ledger_rows():
                 rows.append({"id": m.group(1), "date": "-".join(m.group(2, 3, 4)), "status": m.group(5),
                              "field": field_of(m.group(6)), "question": m.group(7)})
     return rows
+
+
+ENDORSABLE = ("Provisional", "Validated")     # a question must have survived the gates before an expert endorses it
+
+
+def maintainers():
+    path = os.path.join(U.ROOT, "MAINTAINERS")
+    return [x.strip() for x in open(path) if x.strip() and not x.startswith("#")] if os.path.exists(path) else []
+
+
+def endorsements(strict=False):
+    """ledger/endorsements.json: one record per expert who agreed in writing with a ledger question
+    (ANNOUNCEMENTS.md, "Questions endorsed by an expert"). Returns {question id: [public record, ...]}, with the
+    expert's name only where their consent to be named is recorded. A record that breaks a rule stops the build
+    (ValueError), so the site never shows a name, or an endorsement, that the file does not support. One exception:
+    a question whose ledger status has since changed (a re-check rejected it) is left out with a warning instead of
+    stopping every later build; strict=True (the maintainer's --endorsements check) refuses it."""
+    path = os.path.join(U.ROOT, "ledger", "endorsements.json")
+    if not os.path.exists(path):
+        return {}
+    data = json.load(open(path, encoding="utf-8"))
+    if not isinstance(data, list):
+        raise ValueError("ledger/endorsements.json must be a list of records")
+    status = {r["id"]: r["status"] for r in ledger_rows()}
+    maint = {m.lower() for m in maintainers()}
+    is_day = lambda d: isinstance(d, str) and re.match(r"^\d{4}-\d{2}-\d{2}$", d)
+    out = {}
+    for i, e in enumerate(data):
+        where = "ledger/endorsements.json, record %d" % (i + 1)
+        if not isinstance(e, dict):
+            raise ValueError(where + ": not an object")
+        q, consent, expert = e.get("question"), e.get("consent"), e.get("expert")
+        stale = q in status and status[q] not in ENDORSABLE
+        if (q not in status or strict) and status.get(q) not in ENDORSABLE:
+            raise ValueError("%s: %r is not a ledger question with status %s" % (where, q, " or ".join(ENDORSABLE)))
+        if not is_day(e.get("date")):
+            raise ValueError(where + ": date must be YYYY-MM-DD, the day the expert's written agreement was received")
+        words = " ".join(str(e.get("agreement", "")).split())
+        if len(words) < 20:
+            raise ValueError(where + ": agreement must quote the expert's written agreement, word for word")
+        if not isinstance(consent, dict) or consent.get("agreement") is not True or not isinstance(consent.get("name"), bool) \
+                or not is_day(consent.get("recorded")):
+            raise ValueError(where + ': consent must be {"agreement": true, "name": true or false, "recorded": '
+                             '"YYYY-MM-DD"}: the expert agreed in writing that their words may be published, and said '
+                             "whether they may be named")
+        if consent["name"]:
+            if not isinstance(expert, dict) or not str(expert.get("name", "")).strip():
+                raise ValueError(where + ": consent to be named is recorded, so expert.name is required")
+        elif expert is not None:
+            raise ValueError(where + ": no consent to be named, so the record must carry no expert block at all: "
+                             "a name or a role stays out of this public file until the expert agrees")
+        if str(e.get("recorded_by", "")).lower() not in maint:
+            raise ValueError(where + ": recorded_by must be a handle in MAINTAINERS")
+        if stale:
+            print("site_data.py: %s: %s is now %s in the ledger, so its endorsement is not shown" % (where, q, status[q]),
+                  file=sys.stderr)
+            continue
+        rec = {"date": e["date"], "agreement": words}
+        if consent["name"]:
+            rec["name"] = " ".join(str(expert["name"]).split())[:80]
+            role = " ".join(str(expert.get("role", "")).split())[:160]
+            if role:
+                rec["role"] = role
+        out.setdefault(q, []).append(rec)
+    for recs in out.values():
+        recs.sort(key=lambda r: r["date"])
+    return out
+
+
+def endorsed_by(recs):
+    """"Endorsed by Jane Doe", "Endorsed by an expert", "Endorsed by Jane Doe and 2 experts": names only where the
+    record carries one, which is only where the expert agreed to be named."""
+    named = [r["name"] for r in recs if r.get("name")]
+    rest = len(recs) - len(named)
+    parts = named + (["an expert"] if rest == 1 else ["%d experts" % rest] if rest else [])
+    return "Endorsed by " + (parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1])
 
 
 def norm_question(q):
@@ -250,11 +329,21 @@ def main():
         for row in results(units):
             print(row["claim"].split(". ")[0] + "\n  " + credit_line(row) + "\n")
         return
+    if "--endorsements" in sys.argv:     # check ledger/endorsements.json and show each one as the site will
+        try:
+            endorsed = endorsements(strict=True)
+        except ValueError as err:
+            sys.exit("REFUSED: %s" % err)
+        for q, recs in endorsed.items():
+            print("%s: %s" % (q, endorsed_by(recs)))
+            for r in recs:
+                print("  %s%s, %s: \u201c%s\u201d" % (r.get("name", "an expert, not named"),
+                                                     ", " + r["role"] if r.get("role") else "", r["date"], r["agreement"]))
+        print("%d endorsed question%s" % (len(endorsed), "" if len(endorsed) == 1 else "s"))
+        return
     led = ledger_rows()
     ledger_field = {r["id"]: r["field"] for r in led}
-    maint_path = os.path.join(U.ROOT, "MAINTAINERS")
-    maintainers = [x.strip() for x in open(maint_path) if x.strip() and not x.startswith("#")] \
-        if os.path.exists(maint_path) else []
+    maint = maintainers()
 
     people, days, by_type, open_by_field, models = {}, {}, {}, {}, {}
     total_records = 0
@@ -272,7 +361,7 @@ def main():
         for h, rec in U.subs(uid).items():
             total_records += 1
             p = people.setdefault(h, {"handle": h, "records": 0, "conclusive": 0, "ask": 0, "answer": 0,
-                                      "units": 0, "last": "", "maintainer": h in maintainers})
+                                      "units": 0, "last": "", "maintainer": h in maint})
             p["records"] += 1
             p["conclusive"] += U.conclusive(rec)
             p[U.area(uid)] += 1
@@ -311,6 +400,9 @@ def main():
         d["tried"] += 1
         d["surviving"] += key in ("Validated", "Provisional", "checking")
     totals["standing"] = totals["Validated"] + totals["Provisional"] + totals["checking"]
+    # An expert's endorsement is an optional mark on a question, not a stage: it changes no status above and is
+    # counted on its own (ledger/endorsements.json).
+    totals["endorsed"] = len(endorsements())
     # One point per day up to the data date, so the chart runs to today and stays flat on days nothing changed.
     if timeline:
         day = datetime.date.fromisoformat(min(timeline))

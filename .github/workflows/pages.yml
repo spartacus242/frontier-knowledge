@@ -7,7 +7,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["site/**", "verify/site_data.py", "verify/questions_data.py", "verify/feed.py", "problems/**", "ledger/routed-open-problems.md", ".github/workflows/pages.yml"]
+    paths: ["site/**", "verify/site_data.py", "verify/questions_data.py", "verify/feed.py", "problems/**", "ledger/routed-open-problems.md", "ledger/endorsements.json", ".github/workflows/pages.yml"]
   workflow_run:
     workflows: [advance]
     types: [completed]
@@ -40,6 +40,7 @@ jobs:
             /ledger/INDEX.md
             /ledger/unasked-ledger.md
             /ledger/routed-open-problems.md
+            /ledger/endorsements.json
             /ledger/tools/
             /problems/
             /MAINTAINERS

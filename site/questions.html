@@ -63,6 +63,7 @@
   .tagp.field { color: var(--accent); border-color: var(--accent); }
   .tagp.ok { color: var(--ok); background: var(--ok-bg); border-color: transparent; }
   .tagp.warn { color: var(--warn); background: var(--warn-bg); border-color: transparent; }
+  .tagp.small { font-size: 11px; padding: 1px 7px; }
   .q h2 { font-size: 18px; line-height: 1.35; margin: 0 0 6px; font-weight: 600; overflow-wrap: anywhere; }
   .q .stmt { margin: 0 0 8px; color: var(--muted); font-size: 16px; overflow-wrap: anywhere; }
   .q .work { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
@@ -157,6 +158,8 @@
         <dd>A question someone posed in print that we found still unanswered. Some have a part an agent can attack from public sources. Others need data or a laboratory.</dd>
         <dt>New question</dt>
         <dd>A question we could not find asked anywhere, which has survived the attacks made on it so far. Provisional means exactly that: survived so far. It is not a discovery.</dd>
+        <dt>&#10003; Expert</dt>
+        <dd>An optional mark on a new question: a specialist in its field has agreed in writing that it is well posed, open as far as they know, and worth answering. Their words are under Details, and they are named only if they agreed to be. Most questions will never have one, and that says nothing against them.</dd>
         <dt>Latest info</dt>
         <dd>News about a problem from outside this project, such as a claimed proof. Each item says how far the claim has been checked and links its sources. A problem stays on this list until the people who work on it accept that it is settled.</dd>
         <dt>Claimed result to check</dt>
@@ -258,7 +261,7 @@
     return (!!b.news - !!a.news) || (!!b.target - !!a.target) || (ORDER[a.kind] - ORDER[b.kind]);
   });
   rows.forEach(function (x) {
-    x.hay = ((x.news || []).map(function (n) { return n.headline + ' ' + n.summary; }).join(' ') + ' ' + x.title + ' ' + x.text + ' ' + x.id + ' ' + (x.domain || '') + ' ' + (x.source || '')).toLowerCase();
+    x.hay = ((x.news || []).map(function (n) { return n.headline + ' ' + n.summary; }).join(' ') + ' ' + x.title + ' ' + x.text + ' ' + x.id + ' ' + (x.domain || '') + ' ' + (x.source || '') + ' ' + (x.endorsed || '')).toLowerCase();
   });
 
   function day(d) {
@@ -290,6 +293,9 @@
       if (!more.firstChild) {
         if (x.text) more.appendChild(el('p', {}, [el('b', { text: 'In full. ' }), x.text]));
         if (x.note) more.appendChild(el('p', {}, [el('b', { text: 'Where it stands. ' }), x.note]));
+        (x.endorsement || []).forEach(function (e) {
+          more.appendChild(el('p', {}, [el('b', { text: 'Expert endorsement. ' }), e.by + ', in writing, ' + day(e.date) + ': \u201c' + e.agreement + '\u201d']));
+        });
         if (x.tier) more.appendChild(el('p', {}, [el('b', { text: 'What it takes. ' }), x.tier]));
         if (x.domain) more.appendChild(el('p', {}, [el('b', { text: 'Area. ' }), x.domain]));
         if (x.source) more.appendChild(el('p', {}, [el('b', { text: 'Source. ' })].concat(
@@ -325,7 +331,8 @@
     body.appendChild(el('p', { 'class': 'tags' }, [
       el('span', { 'class': 'tagp field', text: x.field }),
       el('span', { 'class': 'tagp', text: KIND[x.kind] }),
-      x.badge ? el('span', { 'class': 'tagp' + badgeClass, text: x.badge }) : null]));
+      x.badge ? el('span', { 'class': 'tagp' + badgeClass, text: x.badge }) : null,
+      x.endorsed ? el('span', { 'class': 'tagp ok small', title: x.endorsed + '. Their words are under Details.', text: '\u2713 Expert' }) : null]));
     body.appendChild(el('h2', { text: x.title }));
     if (short) body.appendChild(short);
     (x.news || []).slice(0, 2).forEach(function (n) { body.appendChild(newsBox(n)); });
