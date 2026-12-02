@@ -1,0 +1,20 @@
+{
+  "id": "Q-NOW-ETH-FALSE-1",
+  "type": "ask-generate",
+  "replicas": 1,
+  "priority": 30,
+  "title": "Ask what a new result makes askable: A proof, formalized in Lean, that the exponential time hypothesis is f",
+  "statement": "Propose five candidate un-asked questions that the result below makes askable for the first time. Result ETH-FALSE (Claim, under expert review, 2026-10-28): A proof, formalized in Lean, that the exponential time hypothesis is false: k-SAT can be solved faster than the hypothesis allows, announced by OpenAI in late October 2026. P versus NP is untouched. Source: Computational Complexity (blog), Lance Fortnow, \"The Exponential Time Refutation\", https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
+  "inputs": {
+    "area": "Computer science",
+    "askable_now": true,
+    "seed": "ETH-FALSE",
+    "seed_source": {
+      "publisher": "Computational Complexity (blog), Lance Fortnow",
+      "title": "The Exponential Time Refutation",
+      "url": "https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html"
+    },
+    "related_problem": "OP-CS-PNP"
+  },
+  "statement_sha256": "3594e78325b37b4b326a1a0109f249552387474fab7791dd10c961d022060568"
+}

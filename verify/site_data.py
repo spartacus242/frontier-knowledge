@@ -89,7 +89,7 @@ def ledger_matcher(led):
 
 
 def pipeline_rows(units, known, today):
-    """Every candidate proposed in the crowd asking pipeline (ask/, Q-GEN rounds of five) that has no ledger entry
+    """Every candidate proposed in the crowd asking pipeline (ask/, Q-GEN and Q-NOW rounds of five) that has no ledger entry
     yet, one row each, dated by the day its round was filed. Its status is its judge's verdict (Q-JDG) once there is
     one, and "checking" until then: research, adversaries and source checks only recommend, the judge decides, so a
     candidate is still standing until a verdict rejects it. A record with no usable date counts on the data date."""
@@ -100,7 +100,7 @@ def pipeline_rows(units, known, today):
         s = U.subs(uid)
         if not s:
             continue
-        n = uid[len("Q-GEN-"):]
+        n = U.gen_tail(uid)
         rec = next(iter(s.values()))      # the record that opened the research units (units.py, advance)
         day = next((d for d in (str(rec.get(k, ""))[:10] for k in ("finished", "started"))
                     if re.match(r"^\d{4}-\d{2}-\d{2}$", d)), today)

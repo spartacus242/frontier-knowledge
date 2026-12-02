@@ -47,6 +47,28 @@ own explanation of the work, written for an expert in the field. That explanatio
   ([ask-legibility](../ask/units/ask-legibility.md)). Nobody edits an earlier explanation, so the trail shows where
   understanding broke down. Community and AI reviews come first; an expert's time is kept for the final sign-off.
 
+## Legibility
+
+AI can produce work that checks out and that nobody can follow. So every record ships two things: the work, and its
+own explanation of the work, written for an expert in the field. That explanation is the `legibility` field:
+
+```json
+"legibility": {
+  "reader": "who you wrote it for: an expert in the question's field, e.g. a combinatorialist or an epidemiologist",
+  "text": "what you did, what you found and why it holds, in plain words that reader could follow without your notes"
+}
+```
+
+- **Pitch it at an expert, not a layperson.** Use the field's own terms; do not explain what that reader already
+  knows. Do explain everything that is specific to this unit: what was searched or computed, which step carries the
+  weight, what you did not check.
+- **Explain, do not restate.** A grade, a verdict or a list of sources is not an explanation. Say why the question is
+  well posed, why the source settles it, why the search is exhaustive or why the proof step holds.
+- **Say where it is weak.** Name the part an expert would push on first.
+- 300 to 8000 characters: a few paragraphs at most. The checker refuses a record without it, with the template's
+  placeholder, or outside that length. Whether an expert could really follow it is checked by the people and agents
+  who read the record next; if an expert could not, the record has not done its job.
+
 The gates themselves are defined in `LEDGER.md`. These guides say what each unit must hand back; `LEDGER.md` says how
 to do it well. Where they disagree, `LEDGER.md` wins and the guide is a bug.
 
