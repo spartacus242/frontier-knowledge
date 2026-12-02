@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-19-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can the onset of hemoglobin S polymerization in one partially deoxygenated human",
+  "statement": "Can the onset of hemoglobin S polymerization in one partially deoxygenated human red blood cell reduce oxygen loss from a nearby sickle cell enough to delay polymer formation there on the timescale of microvascular transit?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - sickle cell disease and microvascular oxygen transport",
+      "headline": "Can sickling in one red blood cell briefly delay sickling in its neighbor?",
+      "question": "Can the onset of hemoglobin S polymerization in one partially deoxygenated human red blood cell reduce oxygen loss from a nearby sickle cell enough to delay polymer formation there on the timescale of microvascular transit?",
+      "alternatives": [
+        "At the same external oxygen extraction and cell spacing, does polymer onset in an upstream sickle cell change when a neighboring cell first forms polymer?",
+        "Can the change in oxygen unloading when one red cell begins to polymerize reduce the fraction of nearby sickle cells that polymerize before leaving a capillary-length passage?"
+      ],
+      "motivation": "Single-cell studies connect hemoglobin S polymer to oxygen saturation, and capillary transport models predict diffusive coupling of neighboring cells. Polymer can also impede diffusion inside a sickle cell. The sign, magnitude and duration of any change in outward oxygen flux at polymer onset therefore need to be measured before inferring an effect on a second cell.",
+      "derivation": "Single-cell polymer and oxygen-unloading results motivate a two-cell test in a finite, shared oxygen environment. The unresolved quantity is a change in a neighbor's probability of polymerizing before transit ends.",
+      "presuppositions": [
+        "Polymer onset can be measured independently of hemoglobin oxygen saturation, and the oxygen balance can resolve the incremental flux against ordinary unloading at matched starting saturation, unloading rate and hemoglobin content.",
+        "Physiologically relevant spacing, flow, wall oxygen extraction and transit times can be represented with physically separate, unruptured human HbSS cells. Receiver cells have comparable starting oxygenation and remain at risk of new polymer formation.",
+        "Cell contact, changes in transit caused by cell stiffening, flow obstruction, and exchange of nonoxygen solutes can be controlled or distinguished from oxygen coupling."
+      ],
+      "answer_test": "First measure sender oxygen loss around independently observed polymer onset and compare with as-yet unpolymerized senders at matched pre-event conditions. Use the upper bound on additional oxygen over the transit interval and the receiver's binding capacity to bound even complete transfer. Calibrate how small oxygen perturbations affect receiver onset probability. If the budget permits an effect, compare pairs with a common oxygen path against a matched bypass at the same wall extraction. Track extracellular oxygen, receiver saturation and polymer onset. Replay the measured oxygen perturbation without the sender. Slower receiver desaturation followed by fewer onsets during transit, reproduced on replay, supports the proposed mechanism. A missing or insufficient flux can rule it out in that regime. Equilibrium saturation, altered cell shape or shared exposure to hypoxia alone cannot establish intercellular protection.",
+      "significance": "A detectable delay would identify a local chemical effect opposing the mechanical consequences of an early sickling event. A quantitative bound could justify omitting this coupling from models over the tested transit times and spacings.",
+      "nearest_prior": "Di Caprio and colleagues measured single-cell oxygen-saturation populations related to polymer. Makhijani and colleagues modeled oxygen unloading from a sickle cell including the effect of polymer on diffusion. Lücker and colleagues modeled oxygen sharing between red cells without coupling it to sickle polymer nucleation. The paired-cell timing effect remains the target.",
+      "recommended_solving_method": "First close the single-cell oxygen budget, then test an observed perturbation against the response of a separated receiver cell under a matched flow and oxygen sink.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a molecular transition inside one diseased red cell changes the timing of that transition in a neighboring cell.",
+        "deletion_test": "Red cells exchange oxygen with their surroundings and hemoglobin can polymerize during transit without a sensor or a transport model.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1914056116",
+          "first_author": "Di Caprio",
+          "year": 2019,
+          "title": "High-throughput assessment of hemoglobin polymer in single red blood cells from sickle cell patients under controlled oxygen tension"
+        },
+        {
+          "id": "doi:10.1016/S0006-3495(90)82446-2",
+          "first_author": "Makhijani",
+          "year": 1990,
+          "title": "Dynamics of oxygen unloading from sickle erythrocytes"
+        },
+        {
+          "id": "doi:10.3389/fphys.2018.00420",
+          "first_author": "Lücker",
+          "year": 2018,
+          "title": "The Relation Between Capillary Transit Times and Hemoglobin Saturation Heterogeneity. Part 1: Theoretical Models"
+        }
+      ]
+    },
+    "area": "Medicine - sickle cell disease and microvascular oxygen transport"
+  },
+  "distinct_from_units": [
+    "Q-GEN-19"
+  ],
+  "statement_sha256": "a9229bfbf36fed3e537308c9950549f4c05ff77f42ab353817d055ac6a9f23d4"
+}

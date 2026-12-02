@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-19-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In patients with gastroparesis, do solid food particles have prolonged residence",
+  "statement": "In patients with gastroparesis, do solid food particles have prolonged residence near an interior site where opposing antral contractions repeatedly meet, and does the zone of prolonged residence shift when the meeting site moves?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - gastric motility in gastroparesis",
+      "headline": "Can colliding stomach contractions trap food away from the outlet in gastroparesis?",
+      "question": "In patients with gastroparesis, do solid food particles have prolonged residence near an interior site where opposing antral contractions repeatedly meet, and does the zone of prolonged residence shift when the meeting site moves?",
+      "alternatives": [
+        "Does a collision between forward and backward stomach contractions create a moving region of particle retention despite preserved contraction strength?",
+        "When two opposing antral waves repeatedly converge at a new site in the same stomach, does food begin dwelling there for longer than at the old site?"
+      ],
+      "motivation": "Electrical waves can collide in human gastroparesis. In ordinary gastric mechanics, contractions drive recirculation and shuttling of food particles. A repeated meeting of opposing mechanical waves in the interior of the antrum could retain solids there or could instead expel them from that region.",
+      "derivation": "Human electrical mapping motivates a check for the corresponding mechanical collision. Shifting the site within the same antrum gives a test of particle retention that is separable from a fixed anatomical pocket or weak peristalsis.",
+      "presuppositions": [
+        "There are patients with repeated mechanical contractions approaching from opposite directions, and sufficiently large spontaneous shifts of their meeting site. An electrical collision alone does not establish either condition.",
+        "The stomach wall and distinguishable, meal-like particles of known initial size and density can be tracked through several cycles in three dimensions. Particle visibility, breakup and exit can be accounted for.",
+        "Collision and comparison epochs can be matched for posture, gastric filling, local contraction strength and pyloric opening. The terminal antrum can be distinguished from the prespecified interior region."
+      ],
+      "answer_test": "Map wall deformation and trajectories of individual solids during the same meal. Identify recurring mechanical meeting sites independently of the particle data. Compare particle dwell times in fixed anatomical bands before and after the site moves and during strength-matched noncollision epochs. Normalize for particle entry into each band and quantify loss from the field, fragmentation, and downstream passage. A zone of multicycle residence that relocates with the meeting site would support a mobile trap. Concentration alone could reflect increased delivery to the band. Replaying the measured waves at different relative phases in a physical model would help test the mechanical explanation. A null requires documented moving collisions, trackable particles and precision to exclude a meaningful dwell-time increase.",
+      "significance": "This would establish whether disordered wave direction can retain solids before they reach the terminal grinding region even when the contraction amplitude is preserved.",
+      "nearest_prior": "O'Grady and colleagues documented colliding electrical waves in gastroparesis. Berry and colleagues mapped normal terminal antral physiology and modeled mixing. Kuhar and colleagues simulated the dynamics of solid particles in the stomach. The proposed endpoint is a prolonged particle residence zone following a measured interior meeting of opposing human contractions.",
+      "recommended_solving_method": "Track meal particles and wall deformation together in patients, then use measured kinematics in a controlled physical replay.",
+      "depth": {
+        "object_test": "The answer would be a fact about how abnormal peristaltic wave directions affect the movement of solid food through a human stomach.",
+        "deletion_test": "Contractions meet and food particles move, linger or leave regardless of how the stomach is imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1053/j.gastro.2012.05.036",
+          "first_author": "O'Grady",
+          "year": 2012,
+          "title": "Abnormal Initiation and Conduction of Slow-Wave Activity in Gastroparesis, Defined by High-Resolution Electrical Mapping"
+        },
+        {
+          "id": "doi:10.1152/ajpgi.00255.2016",
+          "first_author": "Berry",
+          "year": 2016,
+          "title": "Functional physiology of the human terminal antrum defined by high-resolution electrical mapping and computational modeling"
+        },
+        {
+          "id": "doi:10.1098/rsif.2025.0291",
+          "first_author": "Kuhar",
+          "year": 2025,
+          "title": "In silico study of the dynamics of solid food particles in the stomach during gastric digestion"
+        }
+      ]
+    },
+    "area": "Medicine - gastric motility in gastroparesis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-19"
+  ],
+  "statement_sha256": "6be6d10de27f7c5df37d25c70841d81b598c3fafba9539d5b4dc3b1e1be8a882"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-19-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In nondividing wild-type Chlamydomonas reinhardtii with both flagella intact, ca",
+  "statement": "In nondividing wild-type Chlamydomonas reinhardtii with both flagella intact, can sustained preferential loading of one beating flagellum produce a persistent difference in structural length that reverses when the more heavily loaded side is exchanged?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - organelle size control and algal motility",
+      "headline": "Can unequal mechanical loads give one alga two persistently different flagellar lengths?",
+      "question": "In nondividing wild-type Chlamydomonas reinhardtii with both flagella intact, can sustained preferential loading of one beating flagellum produce a persistent difference in structural length that reverses when the more heavily loaded side is exchanged?",
+      "alternatives": [
+        "Can an intact flagellum's local fluid load shift its maintained length relative to its partner despite their common cytoplasm?",
+        "Does exchanging the load on the two sides of an alga reverse a late difference between the full contour lengths of its flagella?"
+      ],
+      "motivation": "After unilateral flagellar loss, Chlamydomonas can restore equal lengths. Applied flow can also load its two flagella unequally and affect their coordination. Whether persistent local mechanical demand can bias structural length despite the cell's equalizing response is a separate question.",
+      "derivation": "Ludington and colleagues characterized size equalization after one flagellum was severed. Keeping both flagella intact while reversing a persistent difference in fluid load tests whether mechanical environment enters the length-control process.",
+      "presuppositions": [
+        "Cells can be held without adhesion to a flagellum or damage, with the eyespot providing a reference for cis and trans identity. The difference in force on the two flagella can be calibrated from the applied flow and observed beating.",
+        "A directional bias in load can be maintained for several length-relaxation times while both flagella remain intact and beating. Light, medium, cell-cycle state and total mechanical exposure can be matched.",
+        "True contour length can be measured despite waveform and out-of-plane motion, including during brief common-flow readouts too short for remodeling. Breakage, shedding and regrowth are observable."
+      ],
+      "answer_test": "Randomize the order in which the heavier load falls on each side and include symmetric-flow, sham and recovery intervals. Track both contours and beats in individual cells long enough to compare late differences with spontaneous fluctuations. Estimate the signed cis-minus-trans length difference at baseline and after each direction of bias. A stable, reversible difference beyond the measurement uncertainty and baseline side bias would support local load-dependent maintenance. A transient change in projected length or a change following breakage is inconclusive. With verified sustained force asymmetry, a competent length-control response and adequate observation time, a null bounds the effect over the tested load range. A positive result would not by itself identify a force sensor or show adaptation improves swimming.",
+      "significance": "Evidence that external load can sustain unequal lengths would introduce a local environmental input into the control of paired organelles supplied by the same cell.",
+      "nearest_prior": "Ludington and colleagues studied equalization after severing. Wei and colleagues measured coordination under biased oscillatory load. Bauer and colleagues analyzed spontaneous length fluctuations and their implications for motility. The proposed test asks whether differential load itself can drive a maintained structural difference.",
+      "recommended_solving_method": "Combine side-resolved force calibration with longitudinal flagellar contour tracking during a counterbalanced load reversal.",
+      "depth": {
+        "object_test": "The answer would be a fact about how external mechanical demand influences the lengths of two organelles in the same cell.",
+        "deletion_test": "The flagella experience fluid forces and maintain or change their physical lengths independently of a published size-control model.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.cub.2012.09.040",
+          "first_author": "Ludington",
+          "year": 2012,
+          "title": "Organelle Size Equalization by a Constitutive Process"
+        },
+        {
+          "id": "doi:10.7554/eLife.86102",
+          "first_author": "Wei",
+          "year": 2024,
+          "title": "The younger flagellum sets the beat for Chlamydomonas reinhardtii"
+        },
+        {
+          "id": "doi:10.1016/j.isci.2021.102354",
+          "first_author": "Bauer",
+          "year": 2021,
+          "title": "Analysis of biological noise in the flagellar length control system"
+        }
+      ]
+    },
+    "area": "Biology - organelle size control and algal motility"
+  },
+  "distinct_from_units": [
+    "Q-GEN-19"
+  ],
+  "statement_sha256": "c1da1972f248bf78c0ef520b4f35714a27e9e5ac7c1b3e3402070b66258abec5"
+}

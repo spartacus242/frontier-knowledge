@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-19-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an illuminated, filling pea pod, does carbon dioxide entering the shared cavi",
+  "statement": "In an illuminated, filling pea pod, does carbon dioxide entering the shared cavity at one seed's surface and fixed by the pod wall contribute more to that seed than expected from its share of uniformly supplied cavity carbon?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant carbon allocation during seed development",
+      "headline": "Does a pea pod return recycled carbon preferentially to the seed that released it?",
+      "question": "In an illuminated, filling pea pod, does carbon dioxide entering the shared cavity at one seed's surface and fixed by the pod wall contribute more to that seed than expected from its share of uniformly supplied cavity carbon?",
+      "alternatives": [
+        "When the site of carbon dioxide release moves from one pea seed to another, does the largest excess of wall-recycled carbon move to the new source seed?",
+        "Does a seed's position as the emitter predict its share of carbon returned from the pod wall after accounting for its normal strength as a sink?"
+      ],
+      "motivation": "Pea seeds release carbon dioxide as they respire. The illuminated pod wall can recapture cavity carbon and supply organic carbon to developing seeds. Whole-pod recycling does not reveal whether a shared cavity pools the seeds' contributions or whether local fixation and export tend to return carbon to its source position.",
+      "derivation": "Flinn and colleagues traced carbon exchange between the pea pod and its seeds. Varying the source position inside one shared cavity asks whether the route preserves spatial information through gas transport, fixation and export.",
+      "presuppositions": [
+        "Attached pods of comparable cultivar, developmental stage and seed geometry can be studied. A tracer confined to the gas phase can represent the location and rate of natural respiratory release without providing a direct vascular label.",
+        "Local tracer delivery can preserve native carbon dioxide concentration, pressure, temperature and light. Leaks, delivery-induced mixing and gas that escapes the pod can be measured or bounded.",
+        "The amount of label fixed directly by a seed or its coat can be bounded separately from carbon fixed first by the pod wall. Ordinary differences among seeds in size and carbon import can be estimated."
+      ],
+      "answer_test": "In matched pods, reciprocally assign different seed positions as the source of a distributed gas-phase tracer pulse. Include a uniform-cavity pulse at matched total dose. Map early labeling of wall regions, seed coats and embryos, then measure absolute tracer carbon in organic storage fractions of each seed during the chase. Compare each position's recovered share with its own uniform-label baseline. An excess following the source seed across position reversals would support local return, provided direct seed fixation and label leakage cannot explain it. Geometry and vascular connections could suffice. A precise null under measurable wall export bounds source-specific recycling. A localized gas release that fails to reproduce native efflux can establish a delivery-site effect only.",
+      "significance": "The result would determine whether a pea fruit redistributes carbon salvaged from respiration through a shared pool or whether individual seeds retain a spatial advantage in recovering it.",
+      "nearest_prior": "Flinn and Pate estimated recycling and transfer at fruit scale. Flinn, Atkins and Pate examined fixation of cavity carbon. Lovell and Lovell studied seed import from labeled carpel tissue. None of those comparisons independently varied the location of gas release to distinguish source identity from seed sink strength.",
+      "recommended_solving_method": "Use reciprocal source-location tracing with uniform-label controls and a time-resolved carbon balance across wall and seeds.",
+      "depth": {
+        "object_test": "The answer would be a fact about the route taken by recycled respiratory carbon among siblings in a developing fruit.",
+        "deletion_test": "Carbon dioxide moves through the cavity, is fixed, and contributes to the growth of particular seeds regardless of the availability of isotopic tracers.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/jxb/21.1.71",
+          "first_author": "FLINN",
+          "year": 1970,
+          "title": "A Quantitative Study of Carbon Transfer from Pod and Subtending Leaf to the Ripening Seeds of the Field Pea (Pisum arvense L.)"
+        },
+        {
+          "id": "doi:10.1104/pp.60.3.412",
+          "first_author": "Flinn",
+          "year": 1977,
+          "title": "Significance of Photosynthetic and Respiratory Exchanges in the Carbon Economy of the Developing Pea Fruit"
+        },
+        {
+          "id": "doi:10.1111/j.1399-3054.1970.tb06421.x",
+          "first_author": "Lovell",
+          "year": 1970,
+          "title": "Fixation of CO2 and Export of Photosynthate by the Carpel in Pisum sativum"
+        }
+      ]
+    },
+    "area": "Biology - plant carbon allocation during seed development"
+  },
+  "distinct_from_units": [
+    "Q-GEN-19"
+  ],
+  "statement_sha256": "6c1bcafe51541eccf789f9a7e1d20d2c82c904da9e056d3aa84982b981b2074b"
+}

@@ -80,6 +80,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In adults with obstructive sleep apnea and lateral pharyngeal collapse, does the previously dependent wall move farther inward on the first comparable flow-limited supine breaths after side-sleeping, with the asymmetry … | Medicine - upper airway mechanics in obstructive sleep apnea | waiting for research |  | 0/0 |  |
 | In an arm with lymphedema after axillary node dissection, can the refilling pressure drop of a patent collecting lymphatic draw lymph across a dermal detour from a neighboring collector with a blocked outlet while that … | Medicine - lymphatic drainage after breast cancer treatment | waiting for research |  | 0/0 |  |
 | After dry silica nanocontacts age under load and separate completely, does reunion with the original patch give the tip a different first-slip force than contact with a patch aged equally long against another tip? | Physics - friction and aging of nanoscale contacts | waiting for research |  | 0/0 |  |
+| In nondividing wild-type Chlamydomonas reinhardtii with both flagella intact, can sustained preferential loading of one beating flagellum produce a persistent difference in structural length that reverses when the more … | Biology - organelle size control and algal motility | waiting for research |  | 0/0 |  |
+| In an illuminated, filling pea pod, does carbon dioxide entering the shared cavity at one seed's surface and fixed by the pod wall contribute more to that seed than expected from its share of uniformly supplied cavity c… | Biology - plant carbon allocation during seed development | waiting for research |  | 0/0 |  |
+| Can the onset of hemoglobin S polymerization in one partially deoxygenated human red blood cell reduce oxygen loss from a nearby sickle cell enough to delay polymer formation there on the timescale of microvascular tran… | Medicine - sickle cell disease and microvascular oxygen transport | waiting for research |  | 0/0 |  |
+| In patients with gastroparesis, do solid food particles have prolonged residence near an interior site where opposing antral contractions repeatedly meet, and does the zone of prolonged residence shift when the meeting … | Medicine - gastric motility in gastroparesis | waiting for research |  | 0/0 |  |
+| In a hexagonal crystal of repulsive colloidal spheres, can bringing two dumbbell impurities of a separately calibrated, usually neutral length within several lattice spacings make opposite dislocations bound to the two … | Physics - defects in two-dimensional colloidal crystals | waiting for research |  | 0/0 |  |
 | Conditional on the root being selected by random greedy independent-set construction on the infinite d-regular tree, what is the limiting distribution, if any, of log(1+C_d)/log d as d tends to infinity, where C_d count… | Computer science - randomized graph algorithms | waiting for research |  | 0/0 |  |
 | At the two-dimensional critical Ising point, does the covariance of two horizontal plus-spin crossing indicators built by independently recoloring one shared free-boundary FK bond configuration have a strictly positive … | Physics - critical phenomena and lattice spin systems | waiting for research |  | 0/0 |  |
 | In a uniform domino tiling of a 2L by 2L square, is the minimum expected number of changed matching edges under a coupling of the laws conditioned on presence and absence of one central horizontal domino of order log L? | Mathematics - random tilings and optimal transport | waiting for research |  | 0/0 |  |
@@ -188,7 +193,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (152 open)
+**Ask** (158 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -200,7 +205,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 144 more | |
+| | | and 150 more | |
 
 **Answer** (36 open)
 
@@ -260,16 +265,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 39 | 24 | 24 |
-| ask-legibility | 13 | 0 | 0 |
-| ask-research | 120 | 0 | 0 |
+| ask-generate | 40 | 25 | 25 |
+| ask-legibility | 14 | 0 | 0 |
+| ask-research | 125 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 43 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 44 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -278,7 +283,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 16 | 15 | 1 |
+| gpt-6.2-astra | 17 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

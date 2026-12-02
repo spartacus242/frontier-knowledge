@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-19-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a hexagonal crystal of repulsive colloidal spheres, can bringing two dumbbell",
+  "statement": "In a hexagonal crystal of repulsive colloidal spheres, can bringing two dumbbell impurities of a separately calibrated, usually neutral length within several lattice spacings make opposite dislocations bound to the two sites more probable than two neutral sites?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - defects in two-dimensional colloidal crystals",
+      "headline": "Can two individually neutral impurities jointly stabilize a pair of dislocations in a crystal?",
+      "question": "In a hexagonal crystal of repulsive colloidal spheres, can bringing two dumbbell impurities of a separately calibrated, usually neutral length within several lattice spacings make opposite dislocations bound to the two sites more probable than two neutral sites?",
+      "alternatives": [
+        "Can the preferred defect state at one dumbbell switch when another, equally long dumbbell is brought nearby?",
+        "Does reducing the separation between two individually neutral impurities reverse the probability ratio of a split dislocation dipole to the doubly neutral state?"
+      ],
+      "motivation": "At a single dumbbell impurity, the preferred lattice distortion depends on its length. Opposite dislocations also interact in an undoped crystal. Their mutual attraction alone does not give the free-energy cost of forming two cores bound to particular impurities.",
+      "derivation": "Meester and colleagues measured defect types around isolated dumbbells. Combining that result with measured dislocation pair interactions gives a concrete test of whether a dilute pair of shape impurities can change the preferred local defect state.",
+      "presuppositions": [
+        "Dumbbell lengths, lattice spacing, separation and the angle of the pair relative to the lattice can be calibrated. Select a length band on the short, predominantly neutral side of the isolated-impurity crossover using a separate sample.",
+        "A close pair can be resolved with disjoint Burgers circuits that enclose all of each site's core. The reference grains have matched density and temperature, few unrelated defects, and comparable distances to boundaries.",
+        "Relative state occupancies can approach equilibrium despite the barriers to forming or moving a dislocation. Pair placement or a pinning potential must not itself supply an uncontrolled shear stress."
+      ],
+      "answer_test": "Compare pairs across prespecified near and distant separations in independently prepared grains, with the same weak positional constraints at each separation and with isolated and undoped controls. Trace an external Burgers circuit around each site. Count states with opposite elementary Burgers vectors and states with zero vector at each site, retaining other states in the record. Require the ratio of the first two probabilities to exceed one for close pairs and to lie below one for distant pairs, with uncertainty across grains. Test convergence from preparations initialized with and without a pair, and account for impurity orientation. A ratio change without a reversal shows an interaction but falls short of the proposed switch. Without equilibration the result concerns trapping kinetics. Tracking the approach of other dislocations is necessary before inferring local nucleation.",
+      "significance": "The answer would establish whether the nearby presence of another shape impurity can reverse a crystal's preferred topological defect configuration. That determines when isolated-impurity models cease to describe even a sparse disordered crystal.",
+      "nearest_prior": "Meester and colleagues resolved the length dependence of isolated dumbbells. Eisenmann and colleagues measured the potential between existing dislocations. Chen and colleagues studied collective disorder in crystals with anisotropic impurities. The unresolved comparison is the equilibrium ordering of two local states in a calibrated two-impurity geometry.",
+      "recommended_solving_method": "Use particle-resolved microscopy and repeat equilibrium sampling from both defect configurations, with independent single-site calibration.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the proximity of two material inclusions changes a crystal's preferred topological state.",
+        "deletion_test": "The particles still arrange themselves with or without a Burgers-vector defect around each inclusion even without a microscope or a published classifier.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.133.158202",
+          "first_author": "Meester",
+          "year": 2024,
+          "title": "Dumbbell Impurities in 2D Crystals of Repulsive Colloidal Spheres Trap Dislocations"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.95.185502",
+          "first_author": "Eisenmann",
+          "year": 2005,
+          "title": "Pair Interaction of Dislocations in Two-Dimensional Crystals"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.127.018004",
+          "first_author": "Chen",
+          "year": 2021,
+          "title": "2D Colloidal Crystals with Anisotropic Impurities"
+        }
+      ]
+    },
+    "area": "Physics - defects in two-dimensional colloidal crystals"
+  },
+  "distinct_from_units": [
+    "Q-GEN-19"
+  ],
+  "statement_sha256": "070b3b8d9c999a9a6b0b7b7e844c638dfaeb71cee22da31ba40a2a81517c329b"
+}
