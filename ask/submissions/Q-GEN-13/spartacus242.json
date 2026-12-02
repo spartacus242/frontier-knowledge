@@ -1,0 +1,221 @@
+{
+  "unit": "Q-GEN-13",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 8492920,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Sensory ecologists, tree biomechanists, clinical investigators and experimental soft-matter physicists evaluating the five questions for independent literature review",
+    "text": "The spider question asks if the newly spun web can still favor signals from a learned direction once the spider releases its threads. Prior experiments show that both active pulling and the size of the capture area respond to experience. Neither observation measures what happens to an equal vibration applied at the same distance. The poplar question uses a second bend perpendicular to the first tilt. Contractile wood that follows the new bend specifically in previously tilted stems would reveal a lasting change in their ability to respond to curvature.\n\nThe clinical questions compare small regions that share their surroundings. For kidney stones, the comparison is between surviving plaque beside an old attachment pit and plaque elsewhere on the same papilla. The original stone must be completely removed to distinguish another attachment from a fragment that continued to grow. For heart valves, a scan between the early lesion and the later mineral deposit is essential. It establishes that the tissue appeared to recover and that neither comparison region had visible calcium. Imperfect registration and injury invisible at baseline limit what either comparison can establish about cause.\n\nFor melting crystals, count bound defect pairs with both outcomes, escape and recombination. A study of the places where free defects first appear can miss an orientation preference among neighboring pairs. Comparing events before the defects reach a scar separates the proposed bias from migration after release. The duplicate screen covered 240 ledger index entries and 65 earlier generated candidates. Each question still needs independent literature review."
+  },
+  "started": "2026-12-02T10:12:43Z",
+  "finished": "2026-12-02T10:23:26Z",
+  "candidates": [
+    {
+      "domain": "Biology - animal behavior and the mechanics of sensory webs",
+      "question": "After an orb-weaving spider repeatedly catches prey along one axis, does its next web transmit vibrations from that axis to the hub more strongly even when the spider has released the threads?",
+      "alternatives": [
+        "Does the learned location of prey predict the direction of strongest vibration transmission in a newly built, unoccupied Cyclosa octotuberculata web?",
+        "If training shifts from the vertical to the horizontal sectors across groups of spiders, does the directional gain of their fresh webs shift with it after active leg tension ceases?"
+      ],
+      "motivation": "Spiders can change the area of the web that intercepts prey, and Cyclosa can learn to pull harder on particular radii. An external sensory structure might also retain experience in the way it carries a vibration from a particular capture site to the hub.",
+      "presuppositions": [
+        "A spider can rebuild using fresh silk while retaining external orientation cues. Earlier silk, prey remains and damaged capture threads do not contribute to the new test web.",
+        "Hub vibration can be compared for equal local input at the same distance, over a prespecified band of prey-like signals. Removing the animal and applying a common passive hub load preserve sufficient web integrity.",
+        "Feeding amount, hunger, gravity relative to the frame, light, humidity, attachment points and time since building can be matched. Independent spiders, rather than multiple threads of the same web, define replication."
+      ],
+      "answer_test": "Randomly assign spiders to prey on opposing vertical sectors, opposing horizontal sectors or all sectors. At the next fresh web verify acquisition with an occupied-web measure of directional pulling, then let the spider release it without damaging the silk. Measure the ratio of hub vibration to input vibration in both axes at matched distances after mechanical relaxation, with a common passive hub load. Compare the training-axis by test-axis interaction, allowing for the normal vertical asymmetry. Record capture area and mesh geometry to separate signal gain from the chance that prey hits the web. A persistent gain shift would support passive tuning. A narrow equivalence interval with an occupied-web response would bound its size. Its carrier could be geometry, silk material, or residual tension.",
+      "significance": "A directional gain change would show that the lasting sensory consequences of foraging experience extend into a rebuilt external organ. It could let a sitting predator benefit from previous captures even between active adjustments.",
+      "nearest_prior": "Nakata measured how far radial threads relaxed when a trained spider was removed. Heiling and Herberstein measured changes in the size of sectors following capture experience. Watanabe linked web type and tension to prey capture in another orb weaver. Measuring directional signal transmission in a relaxed rebuilt web separates these observations from persistence of directional sensitivity.",
+      "recommended_solving_method": "Compare vibration transfer functions of fresh webs from randomized feeding histories and measure active thread pulling as a positive control.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a predator's spatial experience changes the lasting signal-transmission properties of the sensory structure it builds.",
+        "deletion_test": "Silk still carries a disturbance from prey to the hub after the spider releases it regardless of whether anyone records those vibrations.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1098/rsbl.2013.0052",
+          "first_author": "Nakata",
+          "year": 2013,
+          "title": "Spatial learning affects thread tension control in orb-web spiders"
+        },
+        {
+          "id": "doi:10.1007/s100710050037",
+          "first_author": "Heiling",
+          "year": 1999,
+          "title": "The role of experience in web-building spiders (Araneidae)"
+        },
+        {
+          "id": "doi:10.1098/rspb.2000.1038",
+          "first_author": "Watanabe",
+          "year": 2000,
+          "title": "Web tuning of an orb-web spider, Octonoba sybotides, regulates prey-catching behaviour"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - plant biomechanics and secondary growth",
+      "question": "Does a temporary tilt make hybrid poplar more likely to form contractile tension wood on a formerly lateral face when the stem is later bent in a perpendicular plane under directionally averaged gravity?",
+      "alternatives": [
+        "After a straight poplar experiences a one-sided gravity cue, can a later perpendicular bend direct contractile wood to its convex side more strongly than the same bend in a tilt-naive stem?",
+        "Does previous inclination change the cambium's ability to recruit a new sector for postural correction when the next bend is outside the inclination plane?"
+      ],
+      "motivation": "Poplars can produce tension wood during active straightening after a directional gravity cue ends, but prior experiments have also found little evidence for contractile wood when directional gravity is averaged away from the start. An initial tilt might confer a temporary capacity to respond to curvature in another plane.",
+      "presuppositions": [
+        "A supported stem can receive a gravity cue while remaining straight enough to separate inclination from initial curvature. Clonal stems of the same developmental stage can be compared.",
+        "Subsequent matched bends can be imposed on either side of an axis perpendicular to the old inclination plane. Clinorotation averages gravity direction over the relevant sensing time and light supplies no competing direction.",
+        "Newly specified wood can be distinguished from cells already committed during the tilt. Contractile tension wood can be identified from its anatomy and a direct measure of maturation strain, separately from an ordinary response to bending."
+      ],
+      "answer_test": "Cross prior tilt or sham with equal left or right bends in the new plane or with no bend. Keep brace contact and rotation history comparable, mark the original upper side and track sectors of newly formed xylem. Verify that the initial tilt is biologically effective with suitable same-plane controls. Test whether the mechanically confirmed contractile sector switches with bend direction and whether this response is larger after tilt. Similar active responses in both histories support curvature sensing without prior inclination. A sector remaining on the old axis suggests simple carryover. Match measured local strain as well as imposed geometry so changes in stiffness alone cannot explain the interaction.",
+      "significance": "The result would distinguish two roles of gravisensing in tree posture. Previous inclination could provide a lasting direction for new wood or temporarily change the capacity of other sectors to respond to later deformation.",
+      "nearest_prior": "Caulus et al. followed active straightening and tension wood in the original bending plane. Zhang et al. separated gravistimulation and mechanical strain in poplar. Roignant et al. characterized flexure wood, including features that can resemble tension wood. The proposed observation is the interaction of prior inclination and a newly imposed, perpendicular bend.",
+      "recommended_solving_method": "Use crossed tilt and bend histories, then map contractile maturation strain and dated wood anatomy around the stem.",
+      "depth": {
+        "object_test": "The answer would be a fact about how prior gravisensing changes the spatial control of mechanically active wood growth in a living tree.",
+        "deletion_test": "A tree stem can retain a past orientation signal and form wood that exerts force in another plane independently of any apparatus used to study it.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/nph.71238",
+          "first_author": "Caulus",
+          "year": 2026,
+          "title": "Proprioception drives tension wood formation for autotropic straightening and postural control in trees"
+        },
+        {
+          "id": "doi:10.1111/jipb.70325",
+          "first_author": "Zhang",
+          "year": 2026,
+          "title": "Gravity\u2010induced PIN3b polarization redirects auxin fluxes and transcriptional reprogramming to drive tension wood formation in Populus"
+        },
+        {
+          "id": "doi:10.1093/aob/mcx211",
+          "first_author": "Roignant",
+          "year": 2018,
+          "title": "Feeling stretched or compressed? The multiple mechanosensitive responses of wood formation to bending"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - calcium oxalate nephrolithiasis",
+      "question": "After a plaque-attached calcium oxalate stone comes away from a human renal papilla, do new attached stones occur more frequently per unit of residual plaque at the rim of the resulting pit than on remote plaque on the same papilla?",
+      "alternatives": [
+        "Is the surviving edge of a documented stone-avulsion pit a preferred site for the next calcium oxalate stone to attach?",
+        "In comparable, initially stone-free patches of Randall plaque on one papilla, does adjacency to a previous attachment pit predict where a new stone base will be found?"
+      ],
+      "motivation": "Stones can pull away a piece of a renal papilla together with their mineral anchor, leaving a pit. Removing the original anchor might deplete a local growth site or expose residual mineral around its edge. These possibilities predict different locations of subsequent attachments even with the same urine chemistry.",
+      "presuppositions": [
+        "Patients with clinically indicated serial endoscopy can have the same papilla and its landmarks registered with an error smaller than the prespecified rim width. The relevant population is recurrent idiopathic calcium oxalate stone formers with adequate serial observations.",
+        "Prior plaque attachment and pit formation are documented, and all visible residual plaque used in the comparison is free of stones and fragments at baseline. Ductal plugs and nearby free stones can be distinguished from attached stones.",
+        "Visible plaque area, location relative to the tip, local flow geometry and subsequent intervention can be recorded. Urine-exposed plaque and plaque seen through an intact surface can differ even at the same apparent area."
+      ],
+      "answer_test": "After documented intact removal, map remaining plaque adjacent to the pit and comparable remote plaque on the same papilla before outcome ascertainment. At later clinically indicated examinations, localize the base of each new attached calcium oxalate stone before manipulation. Compare newly documented attachments per eligible baseline plaque area over the same follow-up. Track registration error, residual fragments, differential detachment before imaging, and pits that heal or cannot be remapped. A rim excess persisting across plausible registration errors supports localized susceptibility. Equivalent or lower attachment density bounds the prediction. Reappearance of plaque in the crater is a separate endpoint.",
+      "significance": "The comparison asks whether loss of one stone leaves an adjacent site preferentially occupied by the next. A spatial association would constrain explanations for local recurrence while leaving tissue exposure, flow and prior surface injury as possible causes.",
+      "nearest_prior": "Miller et al. established that attached stones commonly grow on plaque in idiopathic calcium oxalate stone formers. Borofsky et al. documented stone removal creating pits, examined pit persistence and raised the possibility of plaque reformation. The proposed endpoint is a later stone base on already visible residual rim plaque.",
+      "recommended_solving_method": "Register papillary maps from serial clinically indicated procedures, with blinded adjudication of new attachment bases and within-papilla comparisons.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial propensity of injured human papillary tissue and its remaining mineral deposits to host a subsequent stone.",
+        "deletion_test": "Stone attachment and local tissue disruption occur in a kidney irrespective of imaging, labels or follow-up records.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1089/end.2018.0589",
+          "first_author": "Borofsky",
+          "year": 2019,
+          "title": "Association Between Randall's Plaque Stone Anchors and Renal Papillary Pits"
+        },
+        {
+          "id": "doi:10.1111/j.1464-410X.2008.08193.x",
+          "first_author": "Miller",
+          "year": 2009,
+          "title": "A formal test of the hypothesis that idiopathic calcium oxalate stones grow on Randall\u2019s plaque"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - degeneration of transcatheter aortic bioprostheses",
+      "question": "After focal hypoattenuated leaflet thickening completely resolves on imaging of a transcatheter aortic valve, is new calcification more likely just inside its former lateral boundary than just outside it at the same distance from the leaflet base?",
+      "alternatives": [
+        "Does an apparently recovered valve leaflet retain a spatially bounded susceptibility to mineralization corresponding to an earlier patch of suspected thrombus?",
+        "Among initially calcium-free sectors with normal motion on the same valve leaflet, does the former border of a resolved thickening predict the later location of calcium deposits?"
+      ],
+      "motivation": "Subclinical leaflet thickening can resolve, and explanted bioprosthetic valves can show thrombosis and mineralization together. A lasting local effect predicts that future calcium should respect the position of a past lesion even after its thickness and motion have returned to normal.",
+      "presuppositions": [
+        "An early localized patch has a lateral boundary that can be registered in leaflet material coordinates across gated scans. Paired regions can be larger than registration uncertainty while remaining similar in distance from the hinge and commissures.",
+        "A subsequent scan documents normal thickness and motion with no detectable calcium in either region. Contrast, blooming from the valve frame, phase and motion do not systematically mimic incident calcium.",
+        "Sufficient multiyear observations are available, including intervals of recurrent thickening and competing valve replacement or loss to follow-up. Subresolution calcium or residual thrombus may persist despite apparent recovery."
+      ],
+      "answer_test": "Within the same leaflet pair equal-area regions on opposite sides of the old lateral border and at comparable basal distance. After documented clearance, compare the appearance of confirmed new calcium between paired regions, including sham boundaries in never-thickened regions. Measure registration error and local bending geometry. Analyze calcification before and after recurrent thickening separately. Persistent excess confined to the former patch would support a local footprint. A precise null or reversed pattern argues against it at the resolution tested. Occult mineral, disturbed flow and leaflet bending could explain an association without the prior lesion causing calcification.",
+      "significance": "A previous transient lesion could help locate later structural deterioration even in a valve that appears to have recovered. This would distinguish a spatially localized history from a general propensity of the whole valve to develop both findings.",
+      "nearest_prior": "The PARTNER 3 CT substudy followed appearance and resolution of leaflet thickening. Cartlidge et al. related bioprosthetic mineralization to deterioration and documented clot and calcium together in explanted tissue. Neither observation identifies mineral newly appearing across a mapped border after radiographic recovery.",
+      "recommended_solving_method": "Use archival multiyear gated valve imaging, with follow-up calcium adjudication blinded to the historical edge and explicit registration uncertainty.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial development of mineral deposits on a valve leaflet in a living patient after localized thickening subsides.",
+        "deletion_test": "Leaflet tissue can sustain local damage and accumulate mineral in the same place later regardless of whether the patient has serial scans.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.jacc.2020.04.043",
+          "first_author": "Makkar",
+          "year": 2020,
+          "title": "Subclinical Leaflet Thrombosis in Transcatheter and Surgical Bioprosthetic Valves"
+        },
+        {
+          "id": "doi:10.1016/j.jacc.2018.12.056",
+          "first_author": "Cartlidge",
+          "year": 2019,
+          "title": "Detection and Prediction of Bioprosthetic Aortic Valve Degeneration"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - experimental soft matter and melting of spherical crystals",
+      "question": "At the onset of melting in a spherical colloidal crystal, does the residual stress of its grain-boundary scars bias which oppositely signed dislocation pairs unbind at a fixed angular distance from a scar, and how does that bias change with sphere size?",
+      "alternatives": [
+        "Far from the scars on a curved crystal, do bound dislocations escape recombination preferentially when the stress from the measured scar pattern favors separation along their slip direction?",
+        "As sphere radius grows relative to lattice spacing, does scar-directed unbinding remain measurable at a fixed fraction of the radius or contract to a neighborhood only a few lattice spacings wide?"
+      ],
+      "motivation": "Experiments found that free dislocations first appeared throughout a melting sphere and could later migrate to scars. Pooling all orientations could hide a bias favoring unbinding of some pairs and suppressing others. That bias could reveal the reach of residual elastic stress after other defects screen it.",
+      "presuppositions": [
+        "Near melting, bound pairs of dislocations with opposite Burgers vectors can be resolved before they escape. A pair of dislocations is distinct from the five- and seven-coordinated sites making up one dislocation.",
+        "The curvature and contemporaneous scar pattern predict the signed elastic work on a pair before it moves. Independent strain measurements or calibration can assess that prediction without using the pair's later trajectory.",
+        "Spheres at several radii in lattice units provide comparable coupling, defect densities, local orientation and detectable separation ranges. Sampling can resolve bulk pairs that recombine rapidly as well as those that escape."
+      ],
+      "answer_test": "From frames preceding each event, reconstruct scar and curvature stress in the local tangent plane, omitting the tested pair. At a fixed geodesic distance from the nearest scar in units of sphere radius, compare the probability of exceeding a prespecified pair separation before recombination for pairs whose predicted force favors opening versus closing. Match initial separation, slip mobility, orientation, local strain unrelated to scars and reduced distance from the melting transition. Score events before either dislocation reaches a scar. Check alternative separation thresholds, cross-sphere scar-map permutations and the size trend at both fixed angular and fixed lattice distance. An odds ratio tightly near one would bound bulk orientation selection even if later capture remains common.",
+      "significance": "The answer would establish whether curvature-induced defects select microscopic routes to melting well beyond their immediate neighborhood. The phase boundary and a map of the first appearances of free defects could look similar under either outcome.",
+      "nearest_prior": "Singh et al. observed dislocation-pair unbinding, mapped first appearances of free dislocations and documented subsequent migration toward scars. Garc\u00eda-Aguilar et al. analyzed elastic screening on spheres. Amir et al. calculated stress-assisted unbinding on cylinders. The target here is the orientation-conditioned escape probability in the actual scar field of a melting sphere and its range as system size varies.",
+      "recommended_solving_method": "Track dislocation pairs in fast local imaging registered to whole-sphere scar maps and compare measured pair escape against independently reconstructed stress.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial range over which curvature-induced scars influence the microscopic melting pathways of a particle crystal.",
+        "deletion_test": "Pairs of defects in the particle lattice split or recombine in the material even in the absence of a microscope, model or published phase diagram.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2206470119",
+          "first_author": "Singh",
+          "year": 2022,
+          "title": "Observation of two-step melting on a sphere"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.101.063005",
+          "first_author": "Garc\u00eda-Aguilar",
+          "year": 2020,
+          "title": "Dislocation screening in crystals with spherical topology"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.87.042314",
+          "first_author": "Amir",
+          "year": 2013,
+          "title": "Theory of interacting dislocations on cylinders"
+        }
+      ]
+    }
+  ]
+}
