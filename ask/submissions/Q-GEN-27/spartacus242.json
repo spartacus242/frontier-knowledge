@@ -1,0 +1,221 @@
+{
+  "unit": "Q-GEN-27",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 7210633,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in animal sensory behavior, plant movement, cardiovascular and laryngeal physiology, and experimental statistical physics",
+    "text": "An orb weaver can improve its information by tightening particular threads. Testing untrained angles and matching waveforms near its feet makes a turn in the learned direction informative about how the animal uses that information. For the rice root, a touch can bend the tip immediately. The relevant observation is whether the fastest-elongating flank acquires a reproducible phase during a train of contacts and continues its cycle from that phase when the taps stop. A single final tap is an important control for resetting without progressive locking.\n\nThe venous question asks what happens at the first inward movement of the leaflet. A small pocket of rotating fluid could remember the preceding pulse, but prestrain of the wall could also affect the outcome, so both flow and wall motion have to be resolved. The voice question likewise separates events that can look simultaneous. A mucus bridge might raise the pressure for the first opening without changing the pressure at which vibration goes on by itself. The fluid's redistribution after rupture matters to that comparison.\n\nFor the bead, finding that its average position changes sides during recoil would satisfy only a prerequisite. Once a path has reached one of two targets, a later excursion cannot change which one came first. The question asks whether independent trajectories actually exchange their preferred first target when the target distance changes. These are proposals for independent novelty research and empirical tests."
+  },
+  "started": "2026-12-02T19:45:19Z",
+  "finished": "2026-12-02T19:52:33Z",
+  "candidates": [
+    {
+      "domain": "Biology - spatial learning and vibration sensing",
+      "headline": "Can an orb-weaving spider learn an angular correction and use it on an unfamiliar part of its web?",
+      "question": "After prey repeatedly appears a fixed angular offset from a vibratory cue, will a hub-resting orb-weaving spider turn by the learned offset on its first response to a cue at an untrained angle with the leg-level vibration pattern held fixed across training groups?",
+      "alternatives": [
+        "Does a spider apply a learned clockwise or anticlockwise offset to a vibration on a radius that has never served as a training cue?",
+        "Can first turns on new radii follow a learned relation between two directions when neither a preferred web sector nor a change in transmission predicts the turn?"
+      ],
+      "motivation": "Orb weavers can change tension in threads serving profitable sectors. They also use vibration on radial threads when orienting. A spider could learn where prey usually lie, modify its measuring apparatus, or learn how to transform a cue direction into a pursuit direction. These mechanisms make different predictions on a new radius.",
+      "presuppositions": [
+        "The test species first shows a reliable orienting response to a controlled web pulse and can learn the spatially offset association.",
+        "Training and probe radii can be chosen so absolute reward location, body posture, leg contact and stimulus direction can be balanced."
+      ],
+      "answer_test": "Assign spiders to equal clockwise and anticlockwise offsets between a prey-like pulse and a subsequent food location. Train on several cue radii, distribute rewards around the web, and reserve probe cues and neighboring potential turn destinations from training. Rotate layouts between animals and include a group given the same marginal locations and rewards in shuffled pairings. On unrewarded probes measure the signed first-turn angle before any food appears. Record waveforms on threads near the feet, foot positions, posture and pre-turn tension, then compare groups over matched inputs. Opposite offsets on held-out radii would support transfer. Turns explained by changed input waveforms or a fixed trained sector would support mechanical tuning or place learning. Failure to acquire the association on trained radii leaves transfer undecided.",
+      "significance": "This would distinguish learning a general directional relation from improving sensitivity in particular parts of an external sensory structure.",
+      "nearest_prior": "Hung and colleagues linked first-turn direction to radial-thread vibration in Uloborus. Nakata found that trained Cyclosa adjusted tension in rewarded web sectors. Q-GEN-13 asked whether a newly built web mechanically preserves an axis of prior capture. The present question concerns the animal's first turn on a new cue angle with the input to its legs matched.",
+      "derivation": "Presupposition inversion. Transfer to new radii tests whether learning needs a previously rewarded location. Synchronized vibration and motion records can separate altered sensory input from altered turning.",
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial rule an orb weaver can learn and apply to vibrations on its web.",
+        "deletion_test": "A spider turns in a definite direction relative to the disturbance and its reward history even without a description of the web.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1371/journal.pcbi.1014802",
+          "title": "Dynamic vibration-driven feedback shapes predator\u2013prey interactions in an orb-weaving spider",
+          "first_author": "Hung",
+          "year": 2026
+        },
+        {
+          "id": "doi:10.1098/rsbl.2013.0052",
+          "title": "Spatial learning affects thread tension control in orb-web spiders",
+          "first_author": "Nakata",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "domain": "Biology - plant growth and touch responses",
+      "headline": "Can intermittent contact set the rhythm of circling growth in a rice root?",
+      "question": "Can gentle lateral contacts at intervals near a rice root's natural circumnutation period lock the phase of its rotating pattern of elongation and leave a phase shift after contacts cease?",
+      "alternatives": [
+        "When an expected contact is omitted, does the fastest-growing flank of the root keep the timing acquired during a regular series of taps?",
+        "Can tap trains just above and below the natural frequency cause different stable phase relationships in local root growth that survive release from contact?"
+      ],
+      "motivation": "A circling root can slide past obstacles by mechanical deflection. If touch also changes the timing of the physiological growth cycle, the effect should remain in the pattern of elongation after the obstacle is gone.",
+      "presuppositions": [
+        "Individual roots show measurable baseline cycles in the preparation and continue elongating without visible injury.",
+        "Differential longitudinal growth can be distinguished from elastic displacement and rotation of the entire organ."
+      ],
+      "answer_test": "Track tip motion and the elongation of material marks on several flanks in three dimensions. Estimate each unmodified seedling's free-running period. Compare periodic lateral taps at a few detunings around that period, irregular taps matched for force, count and duration, and a single final tap with the same timing as the last tap in a train. Start trains at varied growth phases. Include a near-miss and a matched transient-tilt control for fluid disturbance and gravity. Look for convergence to a reproducible phase relative to the train over successive cycles, a change of phase lag with detuning, and return to the natural rate from the acquired phase over undisturbed cycles following omission. Compare to predictions from the single-tap response and cumulative growth inhibition. An immediate tip kink alone does not establish entrainment.",
+      "significance": "A positive result would show that an environmental obstacle can set the timing of a growth process and shape the subsequent search path in free space.",
+      "nearest_prior": "Taylor and colleagues studied how rice root circumnutation contributes to exploration. Yoshihara and Iino reported re-initiation of rice coleoptile circumnutation at a definable phase after gravitropic curvature. The proposed experiment concerns intermittent touch in a root and the phase of local elongation after the train stops. Okada and Shimura described periodic reversals of root tip rotation in Arabidopsis on an inclined agar surface. The externally imposed tap frequencies and post-contact flank growth distinguish entrainment from this obstacle-associated reversal.",
+      "derivation": "Cross-organ comparison. Phase resetting in a rice shoot suggests a timing question for touch in the root. Trajectory analysis and direct measurement of flank elongation can distinguish a changed growth phase from passive bending.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether mechanical contact entrains endogenous differential growth in roots.",
+        "deletion_test": "Each side of a root lengthens at a physical rate and can retain a phase shift after an obstacle disappears regardless of how a growth trajectory is recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2018940118",
+          "title": "Mechanism and function of root circumnutation",
+          "first_author": "Taylor",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1111/j.1365-3040.2005.01444.x",
+          "title": "Circumnutation of rice coleoptiles: its relationships with gravitropism and absence in lazy mutants",
+          "first_author": "YOSHIHARA",
+          "year": 2006
+        },
+        {
+          "id": "doi:10.1126/science.250.4978.274",
+          "title": "Reversible Root Tip Rotation in Arabidopsis Seedlings Induced by Obstacle-Touching Stimulus",
+          "first_author": "Okada",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - venous valve hemodynamics",
+      "headline": "Can a vein valve's closing time depend on the previous calf-pump pulse?",
+      "question": "At matched initial leaflet state and matched subsequent main-lumen flow and pressure histories, does circulation left in a bicuspid leg-vein valve sinus by the preceding pulse shift the onset of leaflet closure?",
+      "alternatives": [
+        "Can two calf-pump-like pulse histories give different valve closing times during the same subsequent deceleration because different flow persists behind the cusps?",
+        "Does the strength of rotation in the pocket behind a venous leaflet predict an advance or delay in its first inward motion once the main stream is matched?"
+      ],
+      "motivation": "Valve leaflets begin to move as forward flow slows. Fluid rotating in the pocket behind a cusp provides a possible route by which an earlier pulse could alter the forces during a later deceleration. Static pocket geometry and instantaneous main-stream slowing alone cannot distinguish that history effect.",
+      "presuppositions": [
+        "The pocket can support reproducibly different residual circulation fields at the same macroscopic valve geometry.",
+        "Starting wall motion, material preconditioning and the main-lumen velocity profile can be matched closely enough to bound their timing effects."
+      ],
+      "answer_test": "Use a compliant bicuspid replica validated against human venous flow and leaflet trajectories. Vary the preceding pulse to create different pocket circulations, quantified by time-resolved particle imaging. Select matched pairs with the same leaflet position and velocity, sinus dimensions, main-lumen velocity profile and transvalvular pressure at the start of the test. Impose the same subsequent bulk deceleration and pressure course while allowing local pressures near the cusps to differ. Measure time to the first sustained inward motion and, separately, coaptation. If residual circulation assists closure, a larger appropriately oriented vortex should advance the onset. Matched timings within a stated uncertainty would bound this contribution. Reproduce the contrast with a second preparation history and test wall and leaflet hysteresis separately. Unmatched prestrain or other differences in local flow prevent attributing a timing shift uniquely to circulation.",
+      "significance": "This would say whether the preceding calf-pump pulse is an independent determinant of closure timing in a valve of a given shape. Extrapolation to reflux in patients requires measurements in living veins.",
+      "nearest_prior": "Lurie and colleagues measured closure timing during physiologic flow and described recirculation in normal valve pockets. Tien and colleagues studied prosthetic valve geometry and sinus vortices. Here residual circulation varies between otherwise matched starts of closure in the same geometry.",
+      "derivation": "Presupposition inversion. Reproduce the bulk deceleration after unequal pocket-flow histories. Flow measurements and compliant-valve mechanics can identify when a local circulation contrast is separable from wall memory.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether fluid remaining in a venous sinus carries mechanical history across calf-pump pulses.",
+        "deletion_test": "A valve experiences local pressure and shear and its cusps start moving at some time during deceleration whether or not they are imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1067/mva.2002.121123",
+          "title": "The mechanism of venous valve closure in normal physiologic conditions",
+          "first_author": "Lurie",
+          "year": 2002
+        },
+        {
+          "id": "doi:10.1016/S0741-5214(03)00711-0",
+          "title": "Mechanism of venous valve closure and role of the valve in circulation: a new concept",
+          "first_author": "Lurie",
+          "year": 2003
+        },
+        {
+          "id": "doi:10.1016/j.ejvs.2014.03.041",
+          "title": "Role of Sinus in Prosthetic Venous Valve",
+          "first_author": "Tien",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - laryngeal physiology",
+      "headline": "Does a mucus bridge change the pressure needed to start a voice after a pause?",
+      "question": "At the same resting glottal gap and surface-fluid load, does a mucus bridge spanning the vocal folds after a pause raise the pressure for sustained phonation, or only the brief pressure required to first separate the folds?",
+      "alternatives": [
+        "Does the physical connection of two mucus films affect the onset of self-sustained vocal-fold oscillation once the bridge has ruptured?",
+        "When matched fluid deposits are joined across the glottis before a pressure ramp, do bridge rupture and onset of regular vibration occur at distinct pressures?"
+      ],
+      "motivation": "Starting a voice can require a higher pressure than sustaining it. A fluid bridge could briefly resist opening, while the fluid left on each fold could alter damping during subsequent cycles. The two processes need not alter the same threshold.",
+      "presuppositions": [
+        "Bridged and separated deposits can both be prepared at comparable glottal gaps with matched total mass, composition and bilateral coverage.",
+        "A stable run of oscillations can be defined independently of the first opening or the first acoustic transient."
+      ],
+      "answer_test": "Randomize paired trials in an excised larynx preparation with the same posture, tissue hydration, pause length, gap, fluid composition and pressure ramp. Image the distribution of fluid on both folds and compare a single visible bridge with separated deposits of matched mass and near-matched coverage, including a sham manipulation. Record subglottal pressure and flow at first separation, bridge rupture, and the onset of a prespecified run of sustained vibration, plus offset pressure on a downward ramp. If only opening pressure rises, the bridge acts as a transient barrier. A reproducible rise in sustained-onset pressure at matched post-rupture fluid distribution would support a longer effect. Redistribution, differing tissue preload, or bridge reformation would complicate attribution and should be tracked explicitly.",
+      "significance": "The comparison would separate an adhesive opening cost from the pressure needed to maintain vibration and clarify how surface secretions affect voice onset.",
+      "nearest_prior": "Mau and colleagues measured onset and offset thresholds in human donor larynges. Murugappan and colleagues tested liquid loading during phonation. Heinrich and colleagues simulated breakup of a mucus bridge under imposed glottal motion. The question allows fold motion to emerge and measures two distinct pressures at matched fluid load.",
+      "derivation": "Separate two events normally grouped together as onset. Synchronized high-speed images, airflow and pressure distinguish a transient bridge rupture from the onset of sustained phonation.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the connectivity of surface fluid affects opening and sustained oscillation of vocal folds.",
+        "deletion_test": "The mucus bridge ruptures and the folds either establish sustained vibration or remain still even without a microphone or pressure trace.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/lary.21880",
+          "title": "Phonation threshold pressure and flow in excised human larynges",
+          "first_author": "Mau",
+          "year": 2011
+        },
+        {
+          "id": "doi:10.1121/1.3308478",
+          "title": "Acoustic characteristics of phonation in \u201cwet voice\u201d conditions",
+          "first_author": "Murugappan",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1103/qq23-l918",
+          "title": "CFD analysis of mucus bridge instability and breakup in the vocal folds",
+          "first_author": "Heinrich",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "domain": "Physics - experimental nonequilibrium statistical mechanics",
+      "headline": "Can the same recoiling bead favor opposite directions at near and far targets?",
+      "question": "After a two-stage drive makes a colloidal bead recoil first toward one side and later past its release point toward the other, can increasing the distance to two symmetric targets reverse which target is more likely to be reached first?",
+      "alternatives": [
+        "Can the probability of reaching the right target before the left cross one half as their common distance from the bead's release point increases under a fixed recoil preparation?",
+        "Can opposite fast and slow relaxations in a viscoelastic liquid produce a reversal with distance in the sign of a two-target first-passage bias?"
+      ],
+      "motivation": "A bead's mean displacement can reverse during recovery of a viscoelastic liquid with more than one relaxation time. A first hit depends on the full noisy path up to the encounter. In particular, paths already reaching one target early keep that outcome even if they later pass the other one. A reversal of the mean position therefore need not produce a reversal of first-hit preference.",
+      "presuppositions": [
+        "The chosen preparation yields independently verified mean displacements on opposite sides of the release point at early and late times, with unbiased long-time diffusion.",
+        "There is a resolvable range of symmetric target distances for which first encounters span both relaxation times."
+      ],
+      "answer_test": "In a viscoelastic fluid use an optical trap to prepare repeated forward and reverse drive segments. In separate calibration data confirm a two-stage mean recoil that crosses the release point and characterize the displacement fluctuations. Define equal-distance virtual targets on either side of each release position and score which is hit first in independent trajectories. Use distances and predicted sign ranges chosen from calibration, resolve early crossings, and follow long paths or bound the effect of censoring. Account for dependence among distances scored on one path. Demonstrate a crossing of one half with uncertainty on both sides and reversal of the effects upon mirroring the drive. Include a rested viscoelastic bath and an otherwise matched Newtonian fluid as controls. If the mean crosses but first-hit probabilities stay on one side, the preparation did not reverse the preferred destination at the measured scales.",
+      "significance": "This would show when the competing relaxation modes of a medium can select the direction of a first encounter according to travel distance. A change in the endpoint of a mean trajectory would not suffice.",
+      "nearest_prior": "Vaidya and colleagues demonstrated controlled nonmonotonic recoil and mode suppression. Dolgushev and colleagues measured competitive first passage and memory effects for tracers in polymer solutions. The proposed observable is a sign change with distance between equally spaced targets after a specified nonequilibrium preparation.",
+      "derivation": "Connect the observed two-mode recoil with competitive first passage. A calibrated stochastic model can predict where to seek the crossing before symmetric targets are scored in independent trajectory data.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the history of a viscoelastic medium reverses the direction favored at a first encounter as a function of distance.",
+        "deletion_test": "Trajectories cross specified positions in a definite order even if no absorbing object or detector is placed there.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/74nx-3t1h",
+          "title": "Observation and control of nonmonotonic recoils in a viscoelastic fluid",
+          "first_author": "Vaidya",
+          "year": 2025
+        },
+        {
+          "id": "doi:10.1126/sciadv.adp2386",
+          "title": "Evidence and quantification of memory effects in competitive first-passage events",
+          "first_author": "Dolgushev",
+          "year": 2025
+        }
+      ]
+    }
+  ]
+}
