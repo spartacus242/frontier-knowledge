@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-12-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak ",
+  "statement": "In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - retinal biomechanics in pseudoxanthoma elasticum",
+      "question": "In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft?",
+      "alternatives": [
+        "After one crack forms in the calcified membrane beneath the retina, are the intact strips along its flanks temporarily less likely to develop a second parallel crack?",
+        "Is there a post-onset zone of reduced parallel-break incidence along an angioid streak once eccentricity, pre-existing tissue changes and the prior distribution of breaks are accounted for?"
+      ],
+      "motivation": "New angioid streaks, branching and elongation have been observed over time. A brittle layer can unload beside a crack even as stress remains concentrated near its tip. If this occurs in a living eye, an existing streak alters the map of future structural failure.",
+      "presuppositions": [
+        "Serial near-infrared and optical coherence tomography images can date incident streaks, estimate local orientations and distinguish detached new breaks from extensions, junctions and old undetected lesions.",
+        "The at-risk intact membrane and local orientation can be registered over time. Imaging quality, distance to the optic disc, local undulations, visible mineralization and pre-event break rates can be compared within eyes.",
+        "Enough independent events occur to measure risk per intact area and follow-up time. An eye with only one visible streak supplies no direct evidence of protection."
+      ],
+      "answer_test": "Define the intact strips beside the new shaft and matched same-eye comparison strips before adjudicating subsequent events. Estimate rates of separate, approximately parallel new breaks per area-time in those strips with a prespecified distance and angle definition. Compare the change with matched sites and pre-event local patterns, tracking censoring as visible breaks consume intact tissue. Score tip elongation and branching separately. A selective post-onset lateral deficit that weakens with distance supports local shielding. A deficit already present before onset, or explained by visibility or mineralization, favors a baseline spatial pattern.",
+      "significance": "Predicting the next site of structural failure would require accounting for existing cracks if a streak changes risk in its neighborhood. The comparison can detect a spatial signature of shielding, although unmeasured changes in tissue properties would still limit a causal interpretation.",
+      "nearest_prior": "Marchese et al. followed membrane undulations progressing to breaks. Risseeuw et al. documented incident or branching streaks and streak elongation. These endpoints do not estimate a change in nearby independent-break risk after a first streak appears.",
+      "recommended_solving_method": "Register longitudinal retinal images across centers and compare orientation-specific incident breaks in matched, time-varying regions of intact membrane.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a fracture in human calcified Bruch's membrane changes where the next independent fracture forms.",
+        "deletion_test": "The geometry and sequence of membrane failure have physical consequences for the eye even if no images or digital maps are made.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/eye.2017.112",
+          "first_author": "Marchese",
+          "year": 2017,
+          "title": "Optical coherence tomography analysis of evolution of Bruch’s membrane features in angioid streaks"
+        },
+        {
+          "id": "doi:10.1016/j.xops.2020.100001",
+          "first_author": "Risseeuw",
+          "year": 2021,
+          "title": "The Natural History of Bruch’s Membrane Calcification in Pseudoxanthoma Elasticum"
+        }
+      ]
+    },
+    "area": "Medicine - retinal biomechanics in pseudoxanthoma elasticum"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12"
+  ],
+  "statement_sha256": "087c8477cd0f925eaf434c3e2563f79254f57f18630e9e333693414f1401e450"
+}

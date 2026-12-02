@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-12-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In primary Raynaud phenomenon, can a brief change in local temperature switch th",
+  "statement": "In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - digital vascular regulation in primary Raynaud phenomenon",
+      "question": "In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition?",
+      "alternatives": [
+        "Can normal and markedly low perfusion each persist in the same Raynaud-affected digit after opposite local temperature pulses have ended under a common background condition?",
+        "After allowing for passive thermal recovery, can a transient local perturbation reproducibly set or reset a finger's perfusion while the rest of the hand stays stable?"
+      ],
+      "motivation": "Fingers affected by primary Raynaud phenomenon can have prolonged flow reduction after cooling. Skin blood flow can also lag passive rewarming. A local vascular state that can be switched in both directions would make a different prediction from a single, slowly recovering flow trajectory.",
+      "presuppositions": [
+        "Within a clinically supervised range, both candidate states can be observed with stable ambient conditions, core temperature, arterial pressure and hand position. Finger temperature and flow in an unperturbed digit can be monitored.",
+        "Repeated measurements resolve arterial inflow and nutritive capillary flow, the time needed for passive finger temperature changes to relax, and ordinary spontaneous fluctuations.",
+        "Thermal history, order of trials and spontaneous attack resolution can be handled separately. Periodic cold-induced flow oscillations and systemic sympathetic responses could otherwise mimic switching."
+      ],
+      "answer_test": "In a within-finger crossover, compare opposite brief perturbations and shams against the same background. Test whether two reproducible flow plateaus outlast measured passive thermal transients, whether an opposite perturbation can reverse each state, and whether sham trials retain the starting state over that interval. Track tissue temperature and contralateral flow, compare with a single-state slow-relaxation model on held-out time courses, and include unaffected controls. Finite observations can establish a lower bound on state lifetime. They cannot establish indefinite bistability or its molecular mechanism.",
+      "significance": "Reversible persistence would distinguish a locally maintainable low-flow state from an attack that follows only ongoing cooling or decays along one path. The result would change what a physiological account of attack duration needs to explain.",
+      "nearest_prior": "Kristensen et al. measured prolonged low flow after cooling in primary Raynaud's. Engelhart and Seibold measured arterial and capillary responses over controlled cooling and warming cycles. Khoshnevis et al. showed that skin perfusion can remain low during passive rewarming. The discriminating observation here is bidirectional switching at a common background with sham persistence.",
+      "recommended_solving_method": "Use a supervised within-subject physiological study with simultaneous finger temperature, perfusion and systemic monitoring.",
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence and reversibility of a diseased human digit's local circulatory state.",
+        "deletion_test": "A finger can maintain low or ordinary blood flow under the same surrounding conditions independently of how perfusion is measured.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "url:https://pubmed.ncbi.nlm.nih.gov/6191488/",
+          "first_author": "Kristensen",
+          "year": 1983,
+          "title": "Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon"
+        },
+        {
+          "id": "doi:10.1177/000331979004100906",
+          "first_author": "Engelhart",
+          "year": 1990,
+          "title": "The Effect of Local Temperature Versus Sympathetic Tone on Digital Perfusion in Raynaud's Phenomenon"
+        },
+        {
+          "id": "url:https://www.oldcitypublishing.com/journals/ijtp-home/ijtp-issue-contents/ijtp-volume-13-number-4-2014/ijtp-13-4-p-277-301/",
+          "first_author": "Khoshnevis",
+          "year": 2014,
+          "title": "Experimental Characterization of the Domains of Coupling and Uncoupling between Surface Temperature and Skin Blood Flow"
+        }
+      ]
+    },
+    "area": "Medicine - digital vascular regulation in primary Raynaud phenomenon"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12"
+  ],
+  "statement_sha256": "88ab380fafe784f10082e3fcec5c5ee72f0419218bae423198db02667b22d4f8"
+}

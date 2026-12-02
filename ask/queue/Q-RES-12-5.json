@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-12-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When an isolated turbulent patch with zero net helicity spreads into still water",
+  "statement": "When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy field and characteristic eddy size?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental fluid dynamics and turbulent transport",
+      "question": "When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy field and characteristic eddy size?",
+      "alternatives": [
+        "Do equally energetic turbulent patches export energy at different radial rates if left- and right-handed motion is clustered in one and more finely interleaved in the other?",
+        "Can a common energy-transport coefficient predict free spreading in zero-net-helicity blobs with different measured spatial correlations of the local velocity–vorticity alignment?"
+      ],
+      "motivation": "Two balanced arrangements of left- and right-handed vortex rings have been used to create isolated turbulence. A later experiment described spreading after forcing stopped using the turbulent energy and integral length. The measured total helicity can vanish for both coarse and fine mixtures of opposite local handedness.",
+      "presuppositions": [
+        "At switch-off, the spatial covariance of the fluctuating helicity density h = u' dot curl(u') can be resolved in three dimensions, including its positive near-neighbor correlation range. Input ring labels alone do not establish such a contrast in the fluid.",
+        "Initial radial energy profiles, velocity spectra and integral scales, helicity variance, anisotropy, mean flows and net impulses can be matched or quantified across replicate ensembles, with net helicity indistinguishable from zero.",
+        "An early interval begins after the final injected rings arrive and ends before the spreading patch interacts appreciably with the walls. Dissipation, motion of the patch center and energy transport can be distinguished."
+      ],
+      "answer_test": "Measure the normalized two-point covariance of h in matched radial shells to verify that like-sign regions extend different distances at comparable rms amplitude. After switch-off, follow radial turbulent-energy flux and energy profiles, independently estimating dissipation. Test whether the transport coefficient fitted in one preparation predicts the second without refitting, using the evolving energy and eddy scale. Rotate or permute the two source layouts, compare independent preparations and quantify uncertainty in derivatives and pressure transport. A persistent flux difference at matched controls supports a role for spatial handedness. A matched null bounds the effect in that regime. Failure to produce distinct helicity correlations leaves the question open.",
+      "significance": "The answer would show whether a statistical property invisible in total helicity contributes to the transfer of turbulent energy into initially quiet fluid. A difference in radius alone could also arise through unequal dissipation near the center.",
+      "nearest_prior": "Polifke examined helicity fluctuations in homogeneous turbulence. Matsuzawa et al. measured integrated helicity from balanced and unbalanced source arrangements in 2023, and modeled radial spreading and decay of isolated turbulence in 2026. The candidate targets energy transport in real space conditioned on measured helicity correlations under zero net helicity.",
+      "recommended_solving_method": "Combine volumetric velocimetry in a vortex-ring tank with the radial energy budget. Matched numerical flow ensembles can check sensitivity to velocity-spectrum and anisotropy differences.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the spatial organization of opposite handedness changes the transport of kinetic energy through a fluid.",
+        "deletion_test": "A patch of turbulent water spreads and dissipates after forcing ends regardless of whether velocity fields are sampled or any closure model exists.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1063/1.857871",
+          "first_author": "Polifke",
+          "year": 1991,
+          "title": "Statistics of helicity fluctuations in homogeneous turbulence"
+        },
+        {
+          "id": "doi:10.1038/s41567-023-02052-0",
+          "first_author": "Matsuzawa",
+          "year": 2023,
+          "title": "Creation of an isolated turbulent blob fed by vortex rings"
+        },
+        {
+          "id": "doi:10.1073/pnas.2526858123",
+          "first_author": "Matsuzawa",
+          "year": 2026,
+          "title": "Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent fluid"
+        }
+      ]
+    },
+    "area": "Physics - experimental fluid dynamics and turbulent transport"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12"
+  ],
+  "statement_sha256": "a7295fd8412b79f138ca213d4c862064028c55b620eb722264fb00fc3c9f1ab3"
+}

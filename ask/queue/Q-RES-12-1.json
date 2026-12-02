@@ -1,0 +1,45 @@
+{
+  "id": "Q-RES-12-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a wood-decay fungus reaches food by a detour, does the direction of regrowt",
+  "statement": "When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - fungal ecology and spatial foraging",
+      "question": "When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block?",
+      "alternatives": [
+        "If two Phanerochaete velutina networks leave identical blocks through the same face and find wood on opposite sides, will regrowth later favor opposite sides of the transferred blocks?",
+        "Does a surviving fungal fragment retain directional information about the distal food location beyond the imprint of the first segment of its cord?"
+      ],
+      "motivation": "Fukasawa and colleagues found that a transferred block regrew preferentially from the side previously connected to bait. The direction in which the mycelium grew out, its local biomass distribution and the direction toward the bait could all coincide. A detour puts those directions in conflict.",
+      "presuppositions": [
+        "This saprotrophic fungus can follow alternative routes to equal resources and later regrow from the marked original block after all exterior mycelium has been removed.",
+        "The position, orientation and initial length of the common exit can be held fixed. Former endpoint bearing can vary independently of the first turn, route length, resource size, colonization time and wood grain.",
+        "Local soil or airborne cues from bait can be isolated or monitored. Variation in viability and asymmetry in the block can be measured without selecting only the most directional regrowth."
+      ],
+      "answer_test": "Compare early angular outgrowth in fresh, uniform soil relative to landmarks on randomly oriented blocks. Cross endpoint bearing with route shape using different detours to the same endpoint and mirrored endpoints after the same initial bend. Include straight routes, mirrored routes without bait and comparators exposed to wood cues without contact. Record total regrowth and failures separately. A reproducible signed shift toward the former endpoint across route shapes would support a distal directional trace. A precise exit-aligned response with the straight-route bias intact would bound such a trace.",
+      "significance": "The comparison asks how much spatial information can survive loss of the external network in a decentralized forager. A distal trace could support rebuilding toward a lost resource through a new route. An effect alone would leave the physical carrier of the trace open.",
+      "nearest_prior": "Fukasawa, Savoury and Boddy measured directional regrowth after transfer and discussed unequal growth area and intrablock biomass as explanations. Their straight route did not dissociate the original cord exit from the distal bearing.",
+      "recommended_solving_method": "Use replicated mirroring and route crossovers with time-lapse imaging of block regrowth.",
+      "depth": {
+        "object_test": "The answer would be a fact about which features of a former growth route remain in a surviving part of a fungal colony.",
+        "deletion_test": "A fragmented living colony either retains that directional bias or it does not, whether anyone maps the hyphae or calls it memory.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41396-019-0536-3",
+          "first_author": "Fukasawa",
+          "year": 2020,
+          "title": "Ecological memory and relocation decisions in fungal mycelial networks: responses to quantity and location of new resources"
+        }
+      ]
+    },
+    "area": "Biology - fungal ecology and spatial foraging"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12"
+  ],
+  "statement_sha256": "2d751cc349c049ce028161a9c86ea2bc8a5fb5a431793a8d4421ea9115c8fd87"
+}

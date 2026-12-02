@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-12-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer ",
+  "statement": "Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - developmental mechanics in freshwater Hydra",
+      "question": "Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster?",
+      "alternatives": [
+        "Does a patch of a defect-free Hydra torus become capable of instructing neighboring tissue to form a head axis before any persistent local aster forms?",
+        "Is an aster in the actin orientation field necessary for commitment to head-organizer function in a Wnt-stimulated tissue ring?"
+      ],
+      "motivation": "Defect-free toroids can fail to regenerate, and extra Wnt3 can enable head regeneration in noninflating spheroids. These observations leave open when tissue acquires lasting organizer function relative to the appearance of a radial focus in the actin fibres.",
+      "presuppositions": [
+        "A viable ring without a residual pre-existing head organizer can be observed over its full surface, with enough spatial and temporal resolution to detect asters of stated minimum size and lifetime.",
+        "A localized, temporary biochemical stimulus is separable from native Wnt3 activity, tissue injury and residual stimulus carried into a host. Matched tissues can be sampled before and after an aster first appears.",
+        "A functional organizer recruits neighboring cells into a secondary axis. Native signaling and host-cell recruitment can be traced independently of donor shape change or donor outgrowth."
+      ],
+      "answer_test": "Track the same marked patch and its fibres through stimulation and after washout. Compare grafts taken during the verified aster-free interval with sham-treated patches and patches with established asters at the same host position. Require persistent native organizer activity in the intact donor, then early host recruitment and a predominantly host-derived secondary axis. Follow donor actin during transfer and distinguish host-induced activation caused by graft injury. If a new aster or wound response precedes the first functional evidence, the temporal ordering is unresolved. An intact-ring response that instructs adjacent cells before any detectable aster would strengthen the result.",
+      "significance": "If organizing activity can precede this structural defect, a mechanical requirement for making a head can be separated from a requirement for committing tissue to the organizer state. A negative result would constrain the ordering only at the resolution and under the stimuli tested.",
+      "nearest_prior": "Ravichandran et al. compared regeneration in rings with and without actin defects. Ferenc et al. linked stretching and head specification through Wnt3 in spheroids. Maroudas-Sacks et al. proposed mutual reinforcement between strain focusing and signaling. This question isolates a possible interval of functional commitment in an aster-free ring.",
+      "recommended_solving_method": "Combine continuous imaging of the actin orientation field with a time-resolved organizer activity assay and matched injury controls.",
+      "depth": {
+        "object_test": "The answer would be a fact about the order in which regenerating animal tissue acquires an instructive identity and an organized fibre pattern.",
+        "deletion_test": "Living tissue can acquire the ability to organize neighboring cells before or after a radial fibre defect appears regardless of the existence of a reporter or graft assay.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/sciadv.adr9855",
+          "first_author": "Ravichandran",
+          "year": 2025,
+          "title": "Topology changes of Hydra define actin orientation defects as organizers of morphogenesis"
+        },
+        {
+          "id": "doi:10.1126/sciadv.abj6897",
+          "first_author": "Ferenc",
+          "year": 2021,
+          "title": "Mechanical oscillations orchestrate axial patterning through Wnt activation in Hydra"
+        },
+        {
+          "id": "doi:10.1242/dev.204514",
+          "first_author": "Maroudas-Sacks",
+          "year": 2025,
+          "title": "Mechanical strain focusing at topological defect sites in regenerating Hydra"
+        }
+      ]
+    },
+    "area": "Biology - developmental mechanics in freshwater Hydra"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12"
+  ],
+  "statement_sha256": "459dd4e230b99ed76e4e34632dd9aa79b9ae6cfaeb30ed8740d4ecd2a63717f7"
+}
