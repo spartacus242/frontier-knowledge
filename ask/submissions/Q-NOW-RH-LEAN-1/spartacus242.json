@@ -1,0 +1,175 @@
+{
+  "unit": "Q-NOW-RH-LEAN-1",
+  "handle": "spartacus242",
+  "statement_sha256": "16600d141b490cbb464e374e52c17b64dd55141fa630f9474524d514a08da672",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 9026426,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A number theorist familiar with theta lifts, CM fields and local valuations",
+    "text": "I used Alp\u00f6ge's announcement and the shorter public proof to identify mathematical questions that depend on the construction itself. The regular-family theorem supplies a character after the residual prime and embedding are fixed. The first question measures how many different characters are actually necessary. Theorem B estimates the number of Poincar\u00e9 translates needed to fill almost all the target. The second asks whether the translated subspaces in this particular representation overlap enough to require the logarithm in that estimate. The third compares the best Taylor coefficients at two inert primes after dividing out the unrelated normalization at each prime. The last two concern the weights at infinite places. One isolates the combinatorial cost of forbidding unequally spaced triples in short Frobenius orbits. The other asks whether a legal placement can distribute inert primes evenly across the starting places. I checked the formulas in the released sources and compared them with the ledger, the independent Waterloo account, and work on individual CM theta functions. The published machine checks and the queue's status are the basis for describing the seed; I did not compile the proof. These are proposed questions. Their priority and their answers still require independent research."
+  },
+  "started": "2026-12-02T04:12:38.889Z",
+  "finished": "2026-12-02T04:20:02.223082+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - automorphic forms",
+      "question": "In the Alp\u00f6ge construction, can a bounded number of distinct anticyclotomic characters supply all the local choices of a regular twist family as the theta chain grows?",
+      "alternatives": [
+        "With the initial modulus and quadratic field fixed, is the minimum image size of a regular assignment bounded independently of the admissible datum?",
+        "Can an increasing sequence of the proof's data force arbitrarily many genuinely different global characters in every regular family?"
+      ],
+      "motivation": "The determinant estimate chooses a global character separately for each residual prime and identification of coefficient fields. Using a short common list would show that the congruences seen by different residual characteristics can be controlled by the same characters.",
+      "presuppositions": [
+        "Fix initial parameters P=(q_0,d) as in the proof. For each admissible D of growing length x, range over assignments theta(l,iota) of m-fold tame anticyclotomic twists satisfying the full IsRegularFamily predicate. Count distinct characters including their ramification, without counting a repeat at different identifications twice.",
+        "Retain all the original conditions, including conductor prime to l at that index, the inverse critical L-value ratio height bound x_1 for the prescribed powers and signs, and the original total projection-denominator budget. Define c(D)=infinity if there is no finite-image regular family."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the compatibility across primes of congruences between theta lifts and of critical Hecke values.",
+        "deletion_test": "The characters, projections, valuations and budgets define a minimization problem without reference to its formalization.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "For each fixed P prove c(D)<=C(P) for every sufficiently large admissible D, or exhibit one P and a sequence x tending to infinity with c(D) unbounded. The fact that a ramified character cannot serve its own conductor prime only excludes that single choice there.",
+      "askable_because": "The local-to-global question uses the specific regularity predicate linking m powers, projection denominators and height across all identifications. The existence theorem gives a regular assignment with a separate choice at each index. If the final RH claim is withdrawn, the compatibility problem remains. If regularity itself fails the infinity convention records that failure."
+    },
+    {
+      "domain": "Mathematics - representation theory of automorphic forms",
+      "question": "Do the ramified Poincar\u00e9 images in the proof cover the stated fraction of the good target with a constant times the dimensionally necessary number of translates?",
+      "alternatives": [
+        "Can the logarithm in the arithmetic translate count be removed while retaining the same target dimension and coverage fraction?",
+        "Can overlaps among these translated arithmetic subspaces force an unbounded covering cost after normalization by source and target dimension?"
+      ],
+      "motivation": "A second moment bounds average overlap. It leaves open how many essentially new directions successive translates can contribute. In general even a group orbit with scalar average projection can require many translates to cover almost every coordinate.",
+      "presuppositions": [
+        "For fixed initial parameters P and an admissible D, let S be its ramified source, T its good target, G its chosen finite general linear group, and P_g=D.normalizedPoincare(g) from S to T. Use b=D.b and the exact maps from the construction.",
+        "Let n(D) be the least size of A contained in G for which the sum of the images of P_g over g in A has dimension at least (1-4/b^2)dim T. Normalize by n(D) dim S / dim T, as in Theorem B. The dimension count gives a lower bound 1-4/b^2 and Theorem B gives the upper bound 5 log(1+2b^2)."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the level group moves arithmetic period subspaces inside the space of good forms.",
+        "deletion_test": "The subspaces, their group action and the dimensions of their sums determine the minimum.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Bound n(D) dim S / dim T by C(P) as x tends to infinity along all admissible data, or find fixed P and a sequence where this quotient diverges. Merely sharpening a generic second-moment inequality without establishing it for the required images does not settle the minimum.",
+      "askable_because": "Theorem B furnishes the particular ramified source, projection and moving coverage target; its existence estimate singles out a logarithmic gap. The proposed invariant measures the overlap of those arithmetic images. A withdrawal leaves the finite-dimensional question defined and requires separate justification of its known upper estimate if Theorem B is affected."
+    },
+    {
+      "domain": "Mathematics - p-adic theta functions",
+      "question": "Can the same Taylor coefficient of an indicator theta datum stay within bounded valuation loss of the local optimum at two fixed inert primes throughout the proof's growing family?",
+      "alternatives": [
+        "Are the two local minima of the twelve-copy coefficient array compatible up to a bounded additive valuation error?",
+        "Can every indicator and multi-index nearly optimal at one fixed inert prime be far from optimal at the other?"
+      ],
+      "motivation": "The sharpness theorem takes a common normalization but then picks the indicator and Taylor multi-index after choosing a prime. Compatibility of the optimizing coefficients would give information about the global coefficients that is invisible to separate local bounds.",
+      "presuppositions": [
+        "Fix initial parameters P and distinct odd primes p,r inert in K=Q(sqrt(-d)), prime to q_0 d. For every admissible D take the exact weight multidegree l(tau)=D.weight(tau), the twelve-copy Taylor expansion and a modulus with ideal (pi_M) as in BoundAttained. For each residue indicator y and multi-index gamma with sum over its twelve coordinates at tau equal to l(tau), let a_(y,gamma) be that coefficient. Use the full finite array, discarding zeros.",
+        "Choose p-adic and r-adic places as in the theorem; use normalized valuations v_p(p)=v_r(r)=1. Set m_s=min_i v_s(a_i) for s=p,r, and E=min_i max(v_p(a_i)-m_p,v_r(a_i)-m_r). Common vacuum and factorial normalization factors cancel in these differences. The single-place theorem ensures a nonempty nonzero array."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether two independent local valuations single out compatible extremal coefficients of a CM theta family.",
+        "deletion_test": "All quantities are fixed by the theta functions, their residue indicators and the two valuations.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a bound E<=C(P,p,r) uniform for large admissible D, moduli and choices of places, or give fixed P,p,r and a sequence where E tends to infinity. Each proposed near-optimal witness must use exactly the same y and gamma at both primes.",
+      "askable_because": "The seed's twelve-copy construction identifies a specific coefficient array and proves near attainment prime by prime in a moving multiweight range. It supplies no simultaneous witness. The intrinsic minima survive withdrawal wherever the array is nonzero; a failure of the single-place sharpness theorem would remove the stated baseline."
+    },
+    {
+      "domain": "Mathematics - additive and multiplicative combinatorics",
+      "question": "For the proof's cyclotomic tower, does forbidding all its short Frobenius triples reduce the maximum number of heavy places by an unbounded factor beyond forbidding just the equally spaced triples?",
+      "alternatives": [
+        "Are the two extremal packing numbers within a fixed multiplicative constant at the proof's prime and tower cutoffs?",
+        "Can arbitrarily more heavy places be retained when only the exponent pattern (0,i,2i) is forbidden?"
+      ],
+      "motivation": "The construction assigns the higher archimedean weight to a subset of one congruence class. Its sparsity condition excludes three hits anywhere along a short prime-power orbit. The familiar midpoint obstruction only sees equal steps in the exponent.",
+      "presuppositions": [
+        "For fixed admissible P and scales from any admissible D use s=D.towerExp, L=(r+1-m)5r, modulus q_1=P.q_1(s), and l_0(s) exactly as in AdmissibleData. Let C_s be all units modulo q_1 reducing to -1 modulo q_0. The two maxima range over subsets of this full coset, independently of the particular D.bPlaces chosen.",
+        "For each prime ell<=L project to units modulo the largest divisor of q_1 prime to ell. On that projection forbid triples sigma,tau,rho from the subset with tau/sigma=+/-ell^i and rho/sigma=+/-ell^j, independently signed, with 0<i<j<l_0(s). Use exactly the source convention, with no extra distinctness condition on projected elements. A_all is the maximum under all these tests; A_mid uses just j=2i."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the extremal size of sets avoiding two different families of multiplicative patterns in the same tower.",
+        "deletion_test": "The finite groups, projections and forbidden triples determine both packing numbers exactly.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove A_mid/A_all<=C(P) along all sufficiently large admissible scales, or construct fixed P and admissible scales for which the ratio diverges. A_mid>=A_all, and the seed's sparse set makes the denominator positive.",
+      "askable_because": "The interaction of signed Frobenius powers, the prime-to-ell projections and the growing cutoff comes from the construction of the b-places. An ordinary progression-free subset of an interval has none of these simultaneous projection requirements. The finite packing question survives withdrawal, while its role in assigning automorphic weights depends on the tower construction."
+    },
+    {
+      "domain": "Mathematics - analytic number theory in cyclotomic towers",
+      "question": "Can the proof's sparse heavy places be chosen so that every light-to-heavy prime count from an a-place has asymptotically its place average in the dyadic window ending at x?",
+      "alternatives": [
+        "Can a legal choice of heavy places have vanishing maximum relative deviation for these inert-prime loads?",
+        "Does some sequence of tower scales force a starting a-place with a persistent relative excess or deficit for every legal placement?"
+      ],
+      "motivation": "The prime sum depends on the weight at the translated place -n tau. Summing over all starting places hides how unevenly those contributions are distributed. Requiring both the proof's sparsity and uniform prime loads tests whether the heavy weights themselves force local concentration.",
+      "presuppositions": [
+        "Use the standard large-integer-x scales of the proof's existence construction with epsilon=1/200 and fixed admissible P. Equivalently use its prescribed choices of x_1,b,m,r and s before selecting the heavy-place set. Put A={tau mod q_1 : tau is a unit and tau=1 mod q_0} and C=-A. Allow B contained in C satisfying the original IsSparse(s,(r+1-m)5r,B) with |B|>=|A|/log b, exactly the two constraints on the heavy-place set used here.",
+        "For tau in A set J_B(tau)=sum log(p) over rational primes x/2<p<=x with p=1 mod q_0, chi_K(p)=-1 and -p tau in B. Use only primes, to isolate the prime part of the proof's von Mangoldt sum. In this range q_1 has the same prime divisors as q_0 and multiplication by -p maps A bijectively onto C.",
+        "The mean mu_B over tau equals |B|/|A| times the total log(p) in the same dyadic progression with the inertness condition. It is positive for large x by the prime number theorem for a fixed progression and quadratic character."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about joint equidistribution of inert primes against a prescribed family of sparse weights on CM places.",
+        "deletion_test": "Prime divisors, finite group translations and the prohibited triples determine the loads without any measurement convention.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "For every fixed admissible P, show that the minimum over legal B of max_tau |J_B(tau)/mu_B-1| tends to zero, or give fixed P, delta>0 and unbounded admissible scales on which every legal B has a deviation at least delta. Averaging over tau alone gives the displayed mean exactly.",
+      "askable_because": "The finite-prime gain in PrimeSums uses the weight at -n tau and couples it to the specific sparse CM places from AdmissibleData. That exact placement constraint and the test against every starting a-place make this distinct from equidistribution for fixed residue classes. If the RH claim is withdrawn, the discrepancy remains meaningful for any nonempty family of allowed placements."
+    }
+  ],
+  "sources": [
+    {
+      "id": "url:https://alpo.ge/remark.pdf",
+      "first_author": "Alp\u00f6ge",
+      "year": 2026,
+      "title": "Announcement of the claimed proof of the Riemann hypothesis"
+    },
+    {
+      "id": "url:https://github.com/lsernau/grh-lean",
+      "first_author": "Sernau",
+      "year": 2026,
+      "title": "GRH for Dirichlet L-functions, in Lean 4"
+    },
+    {
+      "id": "url:https://github.com/lsernau/grh-lean/blob/main/grh/src/New/Congruences/FitTwistsExist.lean",
+      "first_author": "Sernau",
+      "year": 2026,
+      "title": "All data have regular families of m-fold twists"
+    },
+    {
+      "id": "url:https://github.com/lsernau/grh-lean/blob/main/grh/src/New/Reduction/ShortAndEnough.lean",
+      "first_author": "Sernau",
+      "year": 2026,
+      "title": "Theorem A (short forms) and Theorem B (enough forms)"
+    },
+    {
+      "id": "url:https://github.com/lsernau/grh-lean/blob/main/grh/src/New/Derivatives/Sharpness/BoundAttained.lean",
+      "first_author": "Sernau",
+      "year": 2026,
+      "title": "Sharpness of the valuation bound"
+    },
+    {
+      "id": "url:https://github.com/lsernau/grh-lean/blob/main/grh/src/New/Reduction/Data/AdmissibleData.lean",
+      "first_author": "Sernau",
+      "year": 2026,
+      "title": "Admissible data"
+    },
+    {
+      "id": "url:https://github.com/lsernau/grh-lean/blob/main/grh/src/New/Reduction/PrimeSums.lean",
+      "first_author": "Sernau",
+      "year": 2026,
+      "title": "Prime sums: main amount, expected value and total remainder"
+    },
+    {
+      "id": "url:https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "first_author": "Rubinstein",
+      "year": 2026,
+      "title": "Alp\u00f6ge/Claude proof of the Generalized Riemann Hypothesis"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/math/0610163",
+      "first_author": "Bannai",
+      "year": 2006,
+      "title": "Algebraic theta functions and p-adic interpolation of Eisenstein-Kronecker numbers"
+    }
+  ]
+}
