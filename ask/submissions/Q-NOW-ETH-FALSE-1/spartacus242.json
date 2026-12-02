@@ -1,0 +1,158 @@
+{
+  "unit": "Q-NOW-ETH-FALSE-1",
+  "handle": "spartacus242",
+  "statement_sha256": "3594e78325b37b4b326a1a0109f249552387474fab7791dd10c961d022060568",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 16594225,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A complexity theorist working on exact counting, algebraic algorithms, or tensor contraction",
+    "text": "I used the October 25 manuscript as the definition of the algorithms in these questions. It claims deterministic exact counting in polynomial space for fixed-width CNF. The authors’ Lean scope note distinguishes the formalized subexponential bound from the sharper rates in the manuscript. The seed is under expert review.\n\nThe first two questions isolate information that the interpolation algorithm discards or enumerates. For the clause filter, a regular family with a realizable singleton violation at every clause pins down a necessary row width. For the swap measurements, the rank and the range of a single measurement bound opposite ends of the possible joint image size. These give concrete baselines for sharper results.\n\nThe three Appendix D questions separate costs at different stages. The packet rank is an exact minimum over all decompositions of one fixed Boolean interaction. The entry question fixes the paper’s decomposition and asks the computational cost of obtaining one coefficient. The jet question concerns what all the observations of an actual network determine about its final parity even with unlimited decoding time. A result on one of these quantities need not decide the others.\n\nI compared the questions against the ledger index, the manuscript, and follow-up work on explicit constants, measurement caches, rank barriers and finite-precision decoding. The weakest point is priority, particularly where different presentations use different names for the same observation map. A prior result in an equivalent model would supersede a candidate. The five proposals make no claim to settle ETH or P versus NP."
+  },
+  "started": "2026-12-02T02:32:48.793Z",
+  "finished": "2026-12-02T02:40:48.908446+00:00",
+  "candidates": [
+    {
+      "question": "For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows of support at most C⌈m/n⌉ apiece, for one absolute constant C?",
+      "alternatives": [
+        "How local can a linear-size parity filter for the attainable violation vectors of nearly regular 3-CNFs be?",
+        "Is the necessary order of m/n clause reads per row sufficient for exact filtering on this family?"
+      ],
+      "domain": "Computer science - exact counting and sparse sketches",
+      "motivation": "Section 6 replaces the clause constraints by parity checks on violation bits. At density B=m/n its construction permits rows of order B²(log m)³. Some formulas already require order B reads somewhere: for positive clauses on the distinct edges of a regular 3-uniform hypergraph, setting exactly one edge’s three variables false realizes a singleton violation for that edge. Every clause column must then be read. The question asks whether this obstruction is the only asymptotic loss. Vandebroek’s later construction reduces the dependence to a polynomial in B for its denser leaves. The target here is linear in B with a uniform constant.",
+      "presuppositions": [
+        "Normalize by deleting tautologies, duplicates and subsumed clauses. The support of a row counts distinct clauses with coefficient one over F₂.",
+        "A may depend on the entire signed formula. For its violation vector v_F(x), require A v_F(x)=0 exactly on the satisfying assignments. The question concerns existence without a construction-time bound."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum number of clauses that one of linearly many parity checks must inspect to preserve the entire set of satisfying assignments.",
+        "deletion_test": "Assignments and finite binary matrices specify the optimization for every F independently of how any solver works.",
+        "result": "Pass"
+      },
+      "askable_because": "The October reduction identifies an attainable-image separation problem as the step that compresses sparse leaves into O(n) equations for exact counting. The new comparison is between the row locality achieved by that construction and its instance-family lower bound. Withdrawal would make its status uncertain as an improvement target for this SAT algorithm. The extremal problem would still be meaningful."
+    },
+    {
+      "question": "For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂|C_Q{0,1}^(4^Q/2)| divided by rank over ℚ of C_Q, with exceptional weights |j−Q/4|>√(Q ln Q)?",
+      "alternatives": [
+        "How many bits per independent row are needed to distinguish the jointly attainable group measurements in this swap block?",
+        "Can one give matching asymptotic bounds on the number of integer signatures of Boolean assignments to one group of the two-symbol construction?"
+      ],
+      "domain": "Computer science - exact counting and Boolean Fourier analysis",
+      "motivation": "The interpolation algorithm enumerates joint measurement values in order to separate its factors. For b=rank(C_Q), linearly independent columns give at least 2^b images. Each retained row is signed with at most 2^Q nonzeros, and b independent rows determine the tuple, leaving the upper bound (2^(Q+1)+1)^b. The gap concerns the actual joint range. Its size constrains any algorithm that lists distinct signatures, though a cardinality bound alone supplies no listing procedure.",
+      "presuppositions": [
+        "Start with columns (a,d) in {0,1}^Q × {0,1}^Q. Form all Q-fold tensor rows from the four one-coordinate functions e00, e11, e01+e10 and e01−e10, with eᵢⱼ the indicator of ordered pair (i,j).",
+        "Keep rows satisfying the stated inequality, where j counts e01−e10 factors. Keep columns with a(1)=0. C_Q acts over the integers on all Boolean vectors on these columns, before any formula variables are copied or identified. Take Q to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information the exceptional swap measurements retain jointly about Boolean assignments in one group.",
+        "deletion_test": "The signed tensor rows, the column restriction and the image cardinalities are determined by Q.",
+        "result": "Pass"
+      },
+      "askable_because": "The contribution of the October construction is the particular exceptional swap space and its groupwise integer measurements. The image being counted depends on both choices. If the SAT argument is withdrawn the matrices survive, but their interpretation as states of that counting routine would need rechecking."
+    },
+    {
+      "question": "For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at T=1+2L and p=⌊L²/log₂L⌋?",
+      "alternatives": [
+        "How many separated functions of the input and output bits are necessary to represent this one Boolean packet kernel at its proportional precision budget?",
+        "Does the weighted-mode upper bound for one even tile have the correct exponential order at the first odd node?"
+      ],
+      "domain": "Computer science - algebraic complexity of tensor contraction",
+      "motivation": "The manuscript groups the powers in a Cauchy expansion by their guaranteed divisibility by two. This crossing tile has one formal mode per weight. Counting integer partitions gives a representation with exp(O(√p)) separated terms. A lower bound at this scale would locate that cost in the interaction of one packet, even allowing arbitrary local functions. A smaller representation would show that summing modes separately overlooks structure.",
+      "presuppositions": [
+        "Let C(T)=∏_{s=−L}^{L−1}(T−s), and W_ij=C(T)/[C′(0)(T−2j+2i)] for 0≤i,j<L/2. Evaluate over ℤ/(2^p) after cancelling powers of two in the rational coefficients. Define l_0(z)=1−z, l_1(z)=z.",
+        "For X,Y in {0,1}^(L/2), put K(Y,X)=∏_i l_{Y_i}(Σ_j W_ij X_j). The minimum is over exact identities K=Σ_h f_h(Y)g_h(X) over the indicated ring. This is a local restriction of the deformation. Its precision is a fraction of a root budget rather than the total budget for a network."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum exact factorization width of an explicitly specified Boolean interaction matrix over a finite ring.",
+        "deletion_test": "For each L the two bit sets, ring, matrix entries and minimum are defined by finite algebra.",
+        "result": "Pass"
+      },
+      "askable_because": "The October appendix identifies this Cauchy packet, Boolean lift and dyadic precision scale as parts of one contraction. They specify which crossing matrix to study and why its width matters. If the claim is withdrawn the matrix still exists, while its significance as a bottleneck for subexponential counting becomes conditional."
+    },
+    {
+      "question": "Can one compute an arbitrary entry of a single Appendix D child packet tensor in deterministic bit time polynomial in L, p, e, ℓ and the input description length, for every admissible target mode tuple and supplied local port assignment?",
+      "alternatives": [
+        "Does the Cauchy form of the crossing coefficients allow polynomial-time extraction of a prescribed mode monomial from one packet's affine row factors?",
+        "Can the local child-entry evaluator avoid enumerating row-factor choices even when the number of occupied tiles and target exponents both grow?"
+      ],
+      "domain": "Computer science - structured coefficient extraction",
+      "motivation": "The appendix constructs a packet tensor for each group and exponent tuple, and evaluates a specified entry by expanding choices from up to L affine row factors. For fixed port bits the coefficients share row shifts and tile poles from the Cauchy deformation. Exploiting those relations could make the local evaluator polynomial. Classical determinant formulas for an ordinary Cauchy permanent suggest testing tiles with several mode orders and local affine terms, where several distinct powers of a pole can enter the same instance.",
+      "presuppositions": [
+        "Use exactly Appendix D’s local entry rule in the subsection on child network descriptions. Inputs include valid packet slot and group labels, the local Boolean port bits, a retained node t, the interpolation value, the creation precision p, and an exponent tuple β with Σ_Z w_Z β_Z < p.",
+        "Return the indicated coefficient of the product of affine row factors times its source-tile factors over the stated truncated ring A_p, using the supplied irreducible-polynomial representation of extension degree e and truncation length ℓ. Only a single packet at its creation precision is queried. No oracle or precomputed exponential table is supplied."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the uniform bit complexity of a structured family of coefficients generated by the local contraction.",
+        "deletion_test": "The finite-ring entry is a function of the given discrete data and has an intrinsic computational complexity.",
+        "result": "Pass"
+      },
+      "askable_because": "The October recursion makes these particular packet entries the interfaces between parent and child contractions. Both the permissible poles and the monomial weights come from that construction. The paper supplies an exponential local evaluator. If its main claim is withdrawn this remains an algebraic complexity question, but a faster answer would require a separate argument to have implications for SAT."
+    },
+    {
+      "question": "For every sufficiently large maximum-degree-three Appendix D root with M wires and Boolean tensor entries, do its retained tapered jets at a uniform precision of ⌈C M log₂ L⌉ bits determine the parity of its contraction, for some absolute C?",
+      "alternatives": [
+        "Within the family of polynomials produced by one known packed network, is the origin parity constant on every fiber of this reduced-precision observation map?",
+        "How far can the precision at odd nodes be reduced when the decoder is promised that the jets arise from zero–one local tables?"
+      ],
+      "domain": "Computer science - finite-precision exact counting",
+      "motivation": "At an odd node the published recovery lemma budgets order ML/u bits in addition to order M log L. Its guarantee applies to a class of locally integral polynomials defined by their degree. Actual network polynomials are generated from bounded-degree Boolean tables. An information-theoretic improvement on that family would identify redundant precision even if finding a fast decoder remains a separate question.",
+      "presuppositions": [
+        "At the root set s=M, ℓ=1, initial precision p=1, u=⌊ε⌈log₂ M⌉⌋ with the appendix's fixed ε, a=2u, and L=2^a. Use any admissible packing of a bipartite Boolean tensor network of maximum degree at most three. F(T) is the appendix's Cauchy-deformed contraction of the zero–one entries.",
+        "For every nonzero t in {−L,…,L−1} with i=v₂(t)<u, give the first ⌈3M/u⌉(u−i) coefficients of F(t+2Lz), each at the stated precision. The decoder knows the graph, labels and packing. Its only information about the tensor entries is these aggregate coefficients.",
+        "Allow arbitrary decoders. A separation consists of two choices of tables on the same admissible packed graph giving identical observations and different contraction parity. To refute an absolute C one needs such pairs for unbounded precision multipliers."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the parity function factors through this specified finite observation map on Boolean tables.",
+        "deletion_test": "Two tables on the same finite graph either share their residues and differ in parity or they do not. The definition is independent of any implementation.",
+        "result": "Pass"
+      },
+      "askable_because": "The particular family of realizable polynomials, retained jets and loss at odd nodes all come from the October deformation. Generic interpolation does not impose this Boolean-network promise. Withdrawal would leave an algebraic fiber question while removing its proposed interpretation as a proposed precision saving for this refutation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "url:https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html",
+      "first_author": "Lance Fortnow",
+      "year": 2026,
+      "title": "The Exponential Time Refutation"
+    },
+    {
+      "id": "url:https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026",
+      "first_author": "OpenAI",
+      "year": 2026,
+      "title": "The Exponential Time Hypothesis is False"
+    },
+    {
+      "id": "url:https://github.com/openai/math/blob/main/lean/docs/378.md",
+      "first_author": "OpenAI",
+      "year": 2026,
+      "title": "The Exponential Time Hypothesis is False"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2611.00517",
+      "first_author": "Fabio Dias",
+      "year": 2026,
+      "title": "Limits and Constants of OpenAI's Claimed ETH Refutation"
+    },
+    {
+      "id": "url:https://www.alphaxiv.org/abs/2611.subexponential-sat-tensor-contraction.pdf",
+      "first_author": "Bjarne Vandebroek",
+      "year": 2026,
+      "title": "Explicit Constants for Subexponential #k-SAT"
+    },
+    {
+      "id": "url:https://raw.githubusercontent.com/chelsinchaos/measurement-indexed-counting/main/paper/main.tex",
+      "first_author": "Chelsea A. McElveen",
+      "year": 2026,
+      "title": "Measurement-Indexed Counting: An Executable Study of OpenAI's #3-SAT Algorithm, Semiring Component Caches, and the Limits of Oblivious Sampling"
+    },
+    {
+      "id": "url:https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint#native-information-and-nonlinear-reconstruction-in-interpolation-counting",
+      "first_author": "Chuhang Ding",
+      "year": 2026,
+      "title": "Native Information and Nonlinear Reconstruction in Interpolation Counting"
+    }
+  ]
+}
