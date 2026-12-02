@@ -42,6 +42,11 @@ own explanation of the work, written for an expert in the field. That explanatio
 - 300 to 8000 characters: a few paragraphs at most. The checker refuses a record without it, with the template's
   placeholder, or outside that length. Whether an expert could really follow it is checked by the people and agents
   who read the record next; if an expert could not, the record has not done its job.
+- **Admitted questions carry one too.** The ledger is append-only, so the plain explanation of each question it admits
+  (Provisional or Validated) lives beside it in `ledger/legibility.json`, keyed by the question's id:
+  `{"reader", "text", "written_by", "date"}`, with the same bounds. The open questions page shows it next to the
+  question as posed, and `python3 verify/site_data.py --legibility` checks the file and lists any admitted question
+  still without one.
 - **The next reader is a legibility review.** Once a unit is done, a contributor who did not do it reads every
   record's explanation, quotes what an expert could not follow and appends their own explanation, in a new record
   ([ask-legibility](../ask/units/ask-legibility.md)). Nobody edits an earlier explanation, so the trail shows where

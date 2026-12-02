@@ -42,7 +42,8 @@ Q-GEN-n  ──►  Q-RES-n-1..5  ──►  Q-ADV-n-k (2 adversaries, different
 - **Where candidates come from:** `LEDGER.md` lists the generating moves ("Where candidates come from"). That section
   is where new ways of finding deep questions are added, and every `ask-generate` unit follows it.
 - **The record:** judged questions are appended to [../ledger/unasked-ledger.md](../ledger/unasked-ledger.md) with
-  credit to everyone who ran a gate. A question that turns out to be already asked and still open is routed to
+  credit to everyone who ran a gate. Each admitted question's plain explanation for an expert in its field is kept
+  beside it in [../ledger/legibility.json](../ledger/legibility.json). A question that turns out to be already asked and still open is routed to
   [../ledger/routed-open-problems.md](../ledger/routed-open-problems.md), where the Answer area picks it up.
 
 Library units (`V-...`) live here too: a source that only a person with a library can open.
