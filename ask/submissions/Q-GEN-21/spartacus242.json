@@ -1,0 +1,220 @@
+{
+  "unit": "Q-GEN-21",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 10806732,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Developmental and marine biologists, researchers in inflammatory skin and cystic kidney disease, and experimental physicists working on thermal transport",
+    "text": "A quail egg in contact with two others receives both respiratory rhythms. A train split between two shell contacts has the same total timing as a train from one contact, yet only half the rate at either source. Provided that both sites can be distinguished mechanically, the difference in hatching time tests whether the embryo pools their clicks. In mussels, the informative event is release of the recipient's own intact stem. A thread from a neighbor can keep the shell stationary even after this event. Matching the load on the recipient's own stem separates the effect of external restraint from the change in load that restraint can produce.\n\nFor psoriasis, start with sister descendants of an epidermal cell from never-lesional skin. Give them different donor-matched fibroblast histories, remove the fibroblasts and compare later inflammatory responses. This asks whether a healed site can confer durable responsiveness on replacement cells. For polycystic kidneys, identify the cysts that actually touched a cyst before it collapsed. Growth into the gap can reflect shape change alone. Evidence for accelerated filling requires excess whole-cavity volume gain after the immediate deformation, measured against both the neighbor's own history and nearby control cysts. Local inflammation or leakage could also cause acceleration and would weaken a mechanical interpretation.\n\nFor graphite the quantitative baseline comes from a wave in a straight, steadily driven channel. Summing its local directional delay law around a vortex predicts a signed delay that can be compared across chamber sizes. The limiting inference is independent knowledge of the steady circulation. A small measured wave delay is ambiguous if the vortex itself is uncertain. The primary studies supply pieces of these five contrasts. Acceptance of a proposal leaves its priority and its answer for independent review."
+  },
+  "started": "2026-12-02T14:12:45Z",
+  "finished": "2026-12-02T14:22:34Z",
+  "candidates": [
+    {
+      "domain": "Biology - developmental behavior",
+      "headline": "Do quail embryos combine the click rates of neighboring eggs?",
+      "question": "In Japanese quail, does distributing the same sequence of shell-transmitted clicks across two alternating contact points reduce its ability to advance hatching when each contact alone receives a subthreshold click rate?",
+      "alternatives": [
+        "Will two individually slow sources of vibration advance hatching as much as one source delivering their combined rhythm?",
+        "With every click arriving at the same time as before, does changing where alternate clicks enter the shell change the focal embryo's hatching time?"
+      ],
+      "motivation": "A quail embryo can advance hatching in response to a sufficiently rapid artificial click train. In a clutch it can touch several eggs. The total number of clicks could therefore reflect the number of neighbors as well as the developmental state of any one of them.",
+      "derivation": "Changing the source of every other click preserves the combined rhythm and halves the rate at any one site. This separates sensitivity to local rhythms from sensitivity to their aggregate using the same embryo stage and received timing.",
+      "presuppositions": [
+        "A total click rate and a half-rate can be identified for which a single source advances hatching at the former and has little or no accelerating effect at the latter.",
+        "Transducers at two shell contacts can be matched for received click intensity and spectrum while producing distinguishable spatial vibration patterns in the egg."
+      ],
+      "answer_test": "Within clutch and developmental stage, randomize eggs to a fast train at either one of two positions, the identical train split across the positions, either half-rate train alone, or sham. Keep both contacts physically in place in every condition. Characterize shell vibrations at several sites, balance source position, and monitor ventilation onset and emergence. A smaller advance under alternation despite equal total timing and energy supports source-sensitive integration. Equivalent advances within a predeclared hatching-time margin, with each half-rate control inactive, support pooling for these patterns. Confirm sensitivity to natural timing jitter before generalizing to a clutch.",
+      "significance": "The result would say whether several less mature neighbors can collectively supply a cue normally associated with one faster-breathing embryo. That changes how clutch composition could influence hatch synchrony.",
+      "nearest_prior": "Vince varied the stimulation rate. Vince and Cheng compared embryos in contact with two neighbors of different developmental ages across treatment groups. The first comparison changes received timing and the second does not hold the combined click sequence fixed across spatial arrangements.",
+      "recommended_solving_method": "Calibrated within-clutch playback, respiratory staging and an equivalence analysis of hatch timing.",
+      "depth": {
+        "object_test": "The answer would be a fact about spatial and temporal integration of clutchmates' mechanical cues by a developing bird.",
+        "deletion_test": "An embryo in a clutch still responds to vibrations from several shell contacts and hatches at a particular time in the absence of records or equipment.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1080/00071666808415697",
+          "first_author": "Vince",
+          "year": 1968,
+          "title": "Effect of rate of stimulation on hatching time in Japanese quail"
+        },
+        {
+          "id": "doi:10.1002/jez.1401750407",
+          "first_author": "Vince",
+          "year": 1970,
+          "title": "Effects of stimulation on the duration of lung ventilation in quail fetuses"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - marine invertebrate behavior",
+      "headline": "Does a neighbor's tether change when a blue mussel releases its own holdfast?",
+      "question": "In small blue mussels, does tension in a neighboring mussel's thread attached to the focal shell delay release of the focal animal's intact byssus stem at comparable tension in its own holdfast?",
+      "alternatives": [
+        "Does a small Mytilus edulis keep its own byssus longer when a thread laid by another mussel restrains its shell?",
+        "At matched loads on the recipient's own byssus, does making an incoming thread slack change the time at which the recipient sheds its stem?"
+      ],
+      "motivation": "A mussel can release the living interface with its own byssus, but the adhesive threads that other mussels have placed on its shell can continue to hold it down. Watching a tethered mussel stay in place leaves open whether it has shed its own holdfast.",
+      "derivation": "An incoming tether provides a mechanical cue about the possibility of relocation. If that cue affects the release of the animal's own holdfast, neighbor attachment can change the sequence of events even before there is any movement.",
+      "presuppositions": [
+        "Threads made by the focal animal and its neighbor can be distinguished, and stem release can be distinguished from a torn thread or a detached adhesive plaque.",
+        "Incoming tension can be varied at comparable subfailure loading on the focal stem without obstructing the stem or disturbing the donor."
+      ],
+      "answer_test": "Identify the donor of each thread and randomize pairs with comparable attachments to an externally supported taut or slack condition on the incoming thread. Keep donor proximity, shell loading geometry, water flow and disturbance comparable. Record the strain history of the focal stem, match its loading through time, and directly score time to intact stem release separately from displacement. Include sham adjustments and an inert tether with the same direction and force. A delay with matched own-stem strain supports a response to external restraint. Unchanged release times despite reduced displacement, with a narrow interval and verified tether tension, fit passive restraint. Any residual difference in own-stem loading limits the interpretation.",
+      "significance": "The answer would distinguish two ways that bed structure can limit individual relocation. Only one requires that an attachment made by a neighbor changes when the focal mussel relinquishes its own attachment.",
+      "nearest_prior": "Sivasundarampillai and colleagues identified a controllable cilia-based stem attachment. Garner and Litvaitis observed less bundle shedding by small mussels bearing artificial epibionts, which move with the shell. Hutchison and colleagues discussed how inter-mussel attachment may affect emergence from burial. None of those comparisons independently varies a load-bearing incoming thread while observing intact release by its recipient.",
+      "recommended_solving_method": "Paired mechanical measurements, identified thread donors and blinded scoring of the focal release event.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether mechanical connections made by neighbors alter blue mussel holdfast release.",
+        "deletion_test": "Neighbors build threads onto shells and mussels release their own holdfasts in natural beds, regardless of whether those events are observed.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.adi7401",
+          "first_author": "Sivasundarampillai",
+          "year": 2023,
+          "title": "A strong quick-release biointerface in mussels mediated by serotonergic cilia-based adhesion"
+        },
+        {
+          "id": "doi:10.1111/ivb.12144",
+          "first_author": "Garner",
+          "year": 2016,
+          "title": "Effects of artificial epibionts on byssogenesis, attachment strength, and movement in two size classes of the blue mussel, Mytilus edulis"
+        },
+        {
+          "id": "doi:10.1371/journal.pone.0151471",
+          "first_author": "Hutchison",
+          "year": 2016,
+          "title": "Buried Alive: The Behavioural Response of the Mussels, Modiolus modiolus and Mytilus edulis to Sudden Burial by Sediment"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - inflammatory skin disease",
+      "headline": "Can skin beneath a healed plaque pass inflammatory memory to replacement epidermis?",
+      "question": "Can fibroblasts from a clinically healed psoriatic plaque make descendants of previously never-lesional epidermal progenitors more responsive to inflammatory signals after the fibroblasts are removed?",
+      "alternatives": [
+        "Can dermal cells from a resolved plaque transfer increased inflammatory responsiveness to a new epidermal lineage that retains it through cell division?",
+        "Does prior contact with healed-plaque fibroblasts lower the inflammatory response threshold of daughter keratinocytes even after both their environment and their basal activity have been equalized?"
+      ],
+      "motivation": "Psoriatic plaques can recur at the same site. Residual changes have been measured in resolved epidermis, and signals from inflammatory fibroblasts can change keratinocyte expression during exposure. It remains possible that a clinically quiet dermis can also impart a durable change to replacement epidermal cells.",
+      "derivation": "The two observations predict different outcomes when the epidermal and dermal histories are uncoupled. A progenitor that never experienced the plaque can acquire a site-specific response only if some component of the old environment conveys it.",
+      "presuppositions": [
+        "Resolved and never-lesional sites can be documented and anatomically matched within a person, with treatment histories recorded.",
+        "Sister cultures from a basal-cell clone can be followed through multiple divisions, with fibroblast carryover, basal activation and differential survival measurable."
+      ],
+      "answer_test": "Expose sister cultures from each never-lesional basal-cell clone to fibroblasts from either site in the same donor. Isolate the epithelial cells, change the matrix and allow several divisions in identical conditions. After basal responses converge, compare the IL-17A dose required for a prespecified CCL20 response at fixed TNF. Check clone representation, proliferation, viability, residual dermal cells and whether the immediate exposure elicited a response. A reproducible threshold shift in the same direction across clones and donors would demonstrate transfer under these conditions. A precise null after an acute response would bound the persistence detectable here.",
+      "significance": "A transferable response could help explain how a previously affected site remains susceptible as the epidermis turns over. The experiment alone cannot establish how often it contributes to relapse in people.",
+      "nearest_prior": "Francis and colleagues found a fibroblast inflammatory state that diminished during treatment and measured acute responses of keratinocytes. Ghaffarinia and colleagues documented molecular differences in resolved epidermis from paired human skin sites. Neither comparison followed never-lesional recipient cells after withdrawal of fibroblasts from a healed plaque.",
+      "recommended_solving_method": "Paired human skin samples, donor-matched split keratinocyte clones and delayed dose-response measurements after separation.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a healed dermal compartment can impart a durable change in inflammatory responsiveness to a replacement epidermal lineage.",
+        "deletion_test": "Whether daughter keratinocytes retain the effect of an earlier encounter with healed-plaque fibroblasts is a property of the cells and their history.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-024-44994-w",
+          "first_author": "Francis",
+          "year": 2024,
+          "title": "Single-cell analysis of psoriasis resolution demonstrates an inflammatory fibroblast state targeted by IL-23 blockade"
+        },
+        {
+          "id": "doi:10.3390/ijms24054556",
+          "first_author": "Ghaffarinia",
+          "year": 2023,
+          "title": "Psoriatic Resolved Skin Epidermal Keratinocytes Retain Disease-Residual Transcriptomic and Epigenomic Profiles"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - polycystic kidney disease",
+      "headline": "Does collapse of one kidney cyst free its immediate neighbors to grow faster?",
+      "question": "In autosomal dominant polycystic kidney disease, do existing cysts that touched a subsequently collapsed cyst gain fluid volume faster after collapse and expand preferentially toward the space it occupied?",
+      "alternatives": [
+        "Does the loss of a shared boundary predict both a change of growth rate and the direction of subsequent growth in established renal cysts?",
+        "When one cyst deflates, does sustained extra volume accrue specifically to previously contacting cysts on the side that faced it?"
+      ],
+      "motivation": "Individual kidney cysts have widely differing growth trajectories and some shrink or disappear. Kidney volume can be followed after a large cyst is drained, but the organ total cannot show whether neighboring cysts gain fluid faster or merely move into a gap.",
+      "derivation": "If cyst walls compete for space, decompression should preferentially change the trajectory of a cyst already in contact. Independent fluid accumulation allows an equally strong immediate change of shape without any later acceleration in volume gain.",
+      "presuppositions": [
+        "Serial images can resolve the contact surface, follow separate fluid-filled cavities and distinguish a change in shape or position from a change in volume.",
+        "Enough pre-event observations exist to estimate each neighbor's trajectory, and event size, timing and intervention history can be documented."
+      ],
+      "answer_test": "Register serial three-dimensional scans around clinically indicated decompression or spontaneous collapse. Measure movement of each neighbor's contact face and whole lumen volume. After the first post-event scan, compare growth rates against each cyst's own pre-event rate and against nearby noncontacting cysts matched for size, location, imaging type and pre-event trend. Require both sustained excess volume gain and directed expansion. Estimate the excess volume relative to volume freed. Analyze drainage and spontaneous collapse separately, with sensitivity analyses for leakage, hemorrhage, perfusion changes, medication and registration errors. If only the boundary moves and an interval excludes the prespecified excess growth, reshaping fits without accelerated filling.",
+      "significance": "The result would determine whether the local pattern of cyst packing helps predict which existing cysts gain volume after decompression. It would also clarify the interpretation of changes in total kidney volume after a large cyst shrinks.",
+      "nearest_prior": "Hu and colleagues tracked individual cyst transitions on serial MRI. A foam sclerotherapy cohort measured treated-cyst and organ responses. These contrasts do not directly estimate whether a previously contacting neighbor accelerates relative to its own earlier trajectory.",
+      "recommended_solving_method": "Event-aligned longitudinal imaging, blinded surface segmentation and within-kidney matched comparisons.",
+      "depth": {
+        "object_test": "The answer would be a fact about how local crowding and the loss of a neighbor relate to the growth of human renal cysts.",
+        "deletion_test": "When a cyst collapses in a kidney, changes in the volume and growth direction of adjacent cavities occur independently of whether anyone measures them.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s43856-025-01318-3",
+          "first_author": "Hu",
+          "year": 2026,
+          "title": "Natural history of simple and complex cysts in autosomal dominant polycystic kidney disease on MRI"
+        },
+        {
+          "id": "doi:10.1093/ndt/gfaf111",
+          "first_author": "Neidert",
+          "year": 2025,
+          "title": "Foam sclerotherapy for symptomatic cysts in ADPKD, ADPLD and solitary cysts"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - experimental thermal transport",
+      "headline": "Does a graphite heat-current vortex carry temperature waves with it?",
+      "question": "In graphite with steady circulating phonon drift, does the directional delay of a weak second-sound wave around a closed contour agree across chamber sizes with the integrated local drift response calibrated in straight channels?",
+      "alternatives": [
+        "Can straight-channel directional wave delays predict the signed loop delay around a graphite heat-current vortex when the chamber size approaches a phonon transport length?",
+        "At a matched prediction for the loop delay based on local drift, do two graphite chambers show the same difference between clockwise and counterclockwise thermal-wave travel times?"
+      ],
+      "motivation": "Steady graphite backflow in a side chamber has been predicted and propagating thermal disturbances have been measured in graphite. Uniform-drift theory permits unequal wave speeds along and against phonon flow. The extension of this result to spatially varying drift is testable when the chamber, wave and transport lengths compete.",
+      "derivation": "Calibrate the directional change of group delay per unit path against weak drift in a straight channel at the temperatures, wave bands and orientations of interest. A local description then predicts the clockwise-minus-counterclockwise delay as a sum of signed contributions along the contour. Chambers of different diameters can be driven to comparable integrated predictions. Their curvature and boundary proximity still differ.",
+      "presuppositions": [
+        "There is an overlapping range of drive, temperature, chamber size and wave frequency in which steady recirculation and a resolvable weak thermal wave can coexist in the same specimen.",
+        "Steady circulation can be constrained independently of the wave delay, with sufficient precision to separate the local prediction from zero. A steady temperature map alone need not uniquely determine the circulating drift."
+      ],
+      "answer_test": "Measure directional group delays by swapping localized excitation and detection on each short edge of a closed polygon, using a common frequency band. Sum the signed delays and retain the part odd under reversal of the steady heater bias. Compare two chamber sizes against predictions fixed in advance from straight-channel measurements and independent bounds on the steady flow, boundary slip and local temperature. Use zero-drive and nonenclosing contours, mirrored geometries, and calibrated optical delays. Check for elastic and ballistic arrivals and boundary reflections. Agreement in sign and magnitude within stated resolution would support local advection over the tested scales. A size-dependent residual larger than combined uncertainties would bound its failure. An unresolved wave or unconstrained steady circulation leaves the comparison open.",
+      "significance": "The result would establish whether a collective temperature wave samples the local phonon drift through a vortex or retains information about geometry that a straight-channel transport law misses.",
+      "nearest_prior": "Nielsen and Shklovskii derived second-sound speeds in a uniformly drifting idealized phonon gas. Draga\u0161evi\u0107 and Simoncelli computed steady heat backflow in graphite and separated drift from the temperature-gradient contribution. Jeong and colleagues measured transient hydrodynamic cooling in graphite. Those results motivate the comparison but do not measure the bias-odd loop delay on a steady vortex.",
+      "recommended_solving_method": "Directional thermal-wave measurements on lithographically patterned graphite, independent characterization of steady transport and a preregistered comparison across chamber sizes.",
+      "depth": {
+        "object_test": "The answer would be a fact about how thermal waves propagate through a nonuniform, circulating flow of phonon momentum in graphite.",
+        "deletion_test": "Wave delay in a driven crystal depends on scattering, boundaries and the underlying phonon distribution even in the absence of transport models or published measurements.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/nbbn-56hr",
+          "first_author": "Draga\u0161evi\u0107",
+          "year": 2026,
+          "title": "Viscous Heat Backflow and Temperature Resonances in Extreme Thermal Conductors"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.127.085901",
+          "first_author": "Jeong",
+          "year": 2021,
+          "title": "Transient Hydrodynamic Lattice Cooling by Picosecond Laser Irradiation of Graphite"
+        },
+        {
+          "id": "url:https://www.jetp.ras.ru/cgi-bin/dn/e_029_02_0386.pdf",
+          "first_author": "Nielsen",
+          "year": 1969,
+          "title": "Heat Transfer and Second Sound in Dielectrics at Large Drift Velocities of the Phonon Gas"
+        }
+      ]
+    }
+  ]
+}
