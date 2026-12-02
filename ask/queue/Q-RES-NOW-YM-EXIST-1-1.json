@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-YM-EXIST-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: On the constructed SU(2) Wilson trajectory at fixed physical volume, is the loga",
+  "statement": "On the constructed SU(2) Wilson trajectory at fixed physical volume, is the logarithm of the one-flux partition ratio of bounded total variation over successive ultraviolet refinements?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - lattice gauge theory",
+      "question": "On the constructed SU(2) Wilson trajectory at fixed physical volume, is the logarithm of the one-flux partition ratio of bounded total variation over successive ultraviolet refinements?",
+      "alternatives": [
+        "Is the sum of absolute changes of the center-flux free energy finite along the specified mesh sequence?",
+        "Can the net cost of changing magnetic flux fluctuate by a nonsummable amount as the construction removes its cutoff?"
+      ],
+      "motivation": "A center flux can be moved between plaquettes by changes of link variables, but it cannot be removed from a periodic box. The cancellation of bulk terms between two topological sectors is a stronger question than the existence of local correlations in one sector.",
+      "presuppositions": [
+        "Use the defining SU(2) representation and the theta-angle-zero periodic Wilson family of the October construction. Fix its blocking parameter and one admitted four-torus size index p. Use its original sequence of mesh levels N and the same bare action coefficient in both sectors at each N.",
+        "At each mesh take a closed Z/2 plaquette cocycle representing one unit of flux through the 12 cycle and zero through the other independent two-cycles. In the twisted partition function replace the plaquette holonomy by its product with the corresponding center sign. Link multiplication by center signs identifies representatives differing by a coboundary.",
+        "Set R_N=log(Z_N[B]/Z_N[0]). Use the normalized Haar product integral with no flux-dependent additive action or sheet counterterm."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the cutoff dependence of the free energy of a noncontractible center flux in the Wilson theory.",
+        "deletion_test": "The finite-volume partition functions and the prescribed family determine every successive difference.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove sum_N |R_(N+1)-R_N|<infinity for each such family and size, or give one allowed family and size where it diverges. A finite limit by itself would leave open this strengthening.",
+      "askable_because": "Vortex free energies were studied before the seed. The new comparison is the absolute interlevel cost on the particular calibrated sequence that gives the full fixed-volume continuum hierarchy, without retuning the twisted sector. Withdrawal leaves the finite partition ratios defined, while identifying their limit with a companion sector of the constructed theory would need fresh justification."
+    },
+    "area": "Physics - lattice gauge theory"
+  },
+  "distinct_from_units": [
+    "Q-NOW-YM-EXIST-1"
+  ],
+  "statement_sha256": "07331bf1441e51541c4386b83a80abf3988b0adac62d36fee5d4a921e040da55"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-YM-EXIST-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can one separated correlation with the construction's stress trace calibrate the",
+  "statement": "Can one separated correlation with the construction's stress trace calibrate the plaquette and clover action densities so that their difference in other separated correlations is of order a^2 up to logarithms?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - lattice operator renormalization",
+      "question": "Can one separated correlation with the construction's stress trace calibrate the plaquette and clover action densities so that their difference in other separated correlations is of order a^2 up to logarithms?",
+      "alternatives": [
+        "Does a single normalization of two explicit bare densities transfer to the other registered spectator words at the quadratic cutoff rate?",
+        "Can another separated probe of those densities reveal a discrepancy larger than any log-corrected quadratic cutoff error after one calibration?"
+      ],
+      "motivation": "The continuum field dictionary controls the fields obtained after renormalization. It leaves a quantitative matching problem for two familiar local formulas measured on the very same Wilson links. Matching their response in one geometry removes one relative normalization; a second geometry tests the physical content of that calibration.",
+      "presuppositions": [
+        "Fix a defining-representation SU(3) Wilson family at one suitable physical side L. At mesh a use the site- and reflection-symmetrized sum of plaquette action densities P_a and the standard clover density C_a formed from the traceless anti-Hermitian parts of the four oriented plaquettes around each site and plane. Use a^(-4) engineering normalization for both, summing the same six planes. Any fixed overall multiplicative convention cancels in the calibration.",
+        "Choose the fixed raw representative of the constructed stress trace Theta_a and one separated two-insertion test F_star for which the connected clover response is nonzero at every sufficiently fine mesh and the plaquette/clover response ratio tends to a finite nonzero value. Define z_a to be that ratio. One may fix the overall sign by using the positive action densities. Use connected Wilson cumulants in the same box and fixed smooth physical tests supported away from every coincidence.",
+        "The question includes existence of at least one such nondegenerate calibration for this family. Hold its z_a fixed when changing the spectator fields or tests. Constants and allowed logarithmic powers may depend on the family, calibration, spectator word and test, but never on a."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the universality and cutoff error of two local energy-density observables on a specified gauge-field trajectory.",
+        "deletion_test": "Their precise lattice formulas, probability law and connected correlation functions fix the errors.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "For each family find one qualifying calibration such that every fixed separated registered spectator word X_a and test F obey |< (P_a-z_a C_a) X_a >_(c,F)| <= C (a/L)^2 (1+log(L/a))^M for all fine meshes. An obstruction must rule out a working calibration for at least one family. The calibration identity at F_star alone does not count.",
+      "askable_because": "Plaquette and clover densities long predate this construction. The new target ties their finite-cutoff error to its chosen normalized stress representative, other registered insertions and the same fully specified Wilson measure. Continuum perturbative matching at separated points does not supply this estimate for two bare formulas. Withdrawal leaves a lattice comparison but removes the certified field dictionary used to interpret it."
+    },
+    "area": "Physics - lattice operator renormalization"
+  },
+  "distinct_from_units": [
+    "Q-NOW-YM-EXIST-1"
+  ],
+  "statement_sha256": "159a97dbd936af8d1b6f1635c04ad492481ed70c75fda4ba36e670304d2da691"
+}

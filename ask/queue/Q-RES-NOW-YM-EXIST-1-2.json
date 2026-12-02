@@ -1,0 +1,35 @@
+{
+  "id": "Q-RES-NOW-YM-EXIST-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does a single periodic Wilson box recover the second moment of the continuum pha",
+  "statement": "Does a single periodic Wilson box recover the second moment of the continuum phase readings of a local stress-trace word when the time separation grows as the square root of the box side in reference units?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - vacuum phases of gauge fields",
+      "question": "Does a single periodic Wilson box recover the second moment of the continuum phase readings of a local stress-trace word when the time separation grows as the square root of the box side in reference units?",
+      "alternatives": [
+        "Does the reflected two-block train have the phase-average limit at the prescribed mesoscopic separation?",
+        "Can finite-volume low-energy states leave a residual contribution at that separation even though the ordered large-volume and large-time limits give the phase moment?"
+      ],
+      "motivation": "In the published phase law the volume limit is taken for fixed words and fixed separation, before sending their separation to infinity. A specified growing separation tests the volume range on which the phase distribution is already visible in a physical correlation.",
+      "presuppositions": [
+        "Fix a constructed SU(2) hierarchy, its Wilson family and its extracted sequence of periodic box sides L_j. Take W to be a fixed word of two real stress-trace insertions with distinct positions in a positive-time block of diameter at most ell. Use the same microscopic representatives in every box and the true OS reflected adjoint W*. Measure all lengths in fixed construction units.",
+        "Use the fixed-volume continuum correlation, with the ultraviolet limit taken first. Evaluate W* and the time translate of W with gap t_j equal to sqrt(ell L_j), rounded down in reference units. For sufficiently large boxes the two blocks are disjoint and do not wrap around. Use the construction's finite-volume point tables on separated configurations, as in the November phase interface.",
+        "Write nu for this hierarchy's character measure and omega_chi(W) for the reading of the same word in phase chi. The proposed right side is the integral of |omega_chi(W)|^2 against nu; the statement concerns the uncentered two-block pairing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the physical scale on which a periodic box displays the vacuum-phase statistics of its continuum limit.",
+        "deletion_test": "The partition law, word, prescribed separation and character moments determine both sides.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove the convergence along the hierarchy's own volume subsequence for every fixed word of this type, or produce admissible data and a word for which it fails. Choosing an arbitrarily slow sequence of separations after observing convergence rates would not test this scale.",
+      "askable_because": "The calibrated Wilson families and their measured character laws link the finite-box train to one particular phase mixture. The November formulation makes the ordered-limit comparison explicit. The square-root separation is an extra, testable scaling question about that link. If the continuum phase construction is withdrawn the finite-box correlations survive but their proposed target must be reconstructed."
+    },
+    "area": "Physics - vacuum phases of gauge fields"
+  },
+  "distinct_from_units": [
+    "Q-NOW-YM-EXIST-1"
+  ],
+  "statement_sha256": "198bb37893cd619f749acd70c696720dc260963368d55cb10663a31b4a015593"
+}
