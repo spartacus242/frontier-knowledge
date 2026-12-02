@@ -1,0 +1,36 @@
+{
+  "id": "Q-RES-NOW-OMEGA-94-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For total-degree bivariate polynomial multiplication, can a shared-leg degenerat",
+  "statement": "For total-degree bivariate polynomial multiplication, can a shared-leg degeneration into three equal blocks with a transposed middle block attain the second-flattening dimension bound asymptotically?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - complexity of polynomial multiplication",
+      "question": "For total-degree bivariate polynomial multiplication, can a shared-leg degeneration into three equal blocks with a transposed middle block attain the second-flattening dimension bound asymptotically?",
+      "alternatives": [
+        "Can the bivariate analogue of the three-sector split pack the three targets with input degree parameter (sqrt(6)+o(1))a?",
+        "Does the triangular monomial support force a positive asymptotic overhead over that dimension bound?"
+      ],
+      "motivation": "The paper's univariate split uses contiguous intervals; reflecting the middle interval preserves its shape. Reflecting a total-degree triangle reverses its orientation. Flattening ranks see only dimensions, so any additional obstruction would reveal geometry invisible in the univariate count.",
+      "presuppositions": [
+        "Over C let H_j consist of bivariate polynomials of total degree less than j, of dimension d_j=j(j+1)/2. Q_(a,b) is the three-leg multiplication tensor of H_a times H_b into H_(a+b-1).",
+        "Let L_a be the smallest L such that Q_(a,L) degenerates to Q_(a,a) diamond (23)Q_(a,a) diamond Q_(a,a). The diamond shares the first space in the same monomial basis and separates the other two; (23) swaps the private legs. Allow all linear local maps in a one-parameter degeneration. Set L_a=infinity if there is no such L.",
+        "The target's second flattening has rank 2d_a+d_(2a-1), so d_L must reach that number. This gives liminf L_a/a>=sqrt(6).",
+        "A finite comparison uses t=a-1 and the exponent triangle Delta_t. Keep second-leg triangles Delta_t, (2t+1,2t+1)-Delta_(2t), and (3t+2,0)+Delta_t. Their matching output triangles are Delta_(2t), (2t+1,2t+1)-Delta_t, and (3t+2,0)+Delta_(2t). Total degree separates the first and middle outputs, and first coordinate separates the third. This gives L_a<=4a-1."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimal polynomial degree needed to encode three specified multiplication tensors with one common input.",
+        "deletion_test": "Bilinear multiplication on polynomial spaces and the tensor degeneration relation define the threshold.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove limsup L_a/a=sqrt(6), or find delta>0 and an unbounded sequence on which L_a/a>=sqrt(6)+delta. An obstruction to one chosen monomial placement alone does not settle the second alternative.",
+      "askable_because": "Lemma 5.5 supplies the oriented three-block target and a dimension-tight univariate construction. The total-degree version asks whether that specific reflected sharing pattern survives a non-product support. Withdrawal of the exponent claim leaves this degeneration problem intact; withdrawal of Lemma 5.5 removes its motivating comparison."
+    },
+    "area": "Computer science - complexity of polynomial multiplication"
+  },
+  "distinct_from_units": [
+    "Q-NOW-OMEGA-94-1"
+  ],
+  "statement_sha256": "098204029792fbc518f43f6eff5aad1b699cad43baa5d726a0ad1b667c182117"
+}

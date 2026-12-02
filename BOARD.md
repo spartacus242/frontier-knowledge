@@ -90,6 +90,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Do the slopes of the weighted relations at a rational root of the FACTOR13 descent have Poisson pair correlation at their mean spacing after unfolding by expected weight? | Mathematics - arithmetic statistics | waiting for research |  | 0/0 |  |
 | For the pinned Laplace fields in Definition 4.1, is the expected number of real embeddings within a bounded additive error of log(d/log A_N)/pi uniformly in the base pair and pin? | Mathematics - random polynomials and number fields | waiting for research |  | 0/0 |  |
 | Does the probability of nontrivial ordinary ideal class group 2-torsion tend to zero in the growing-degree family of fields drawn from the FACTOR13 pinned Laplace law? | Mathematics - algebraic number theory | waiting for research |  | 0/0 |  |
+| Is the coefficient two in the worst-case copy cost of simultaneously separating m shared-leg blocks and retaining an m-dimensional dot product in each block asymptotically sharp? | Computer science - algebraic complexity | waiting for research |  | 0/0 |  |
+| For total-degree bivariate polynomial multiplication, can a shared-leg degeneration into three equal blocks with a transposed middle block attain the second-flattening dimension bound asymptotically? | Computer science - complexity of polynomial multiplication | waiting for research |  | 0/0 |  |
+| Can a degeneration of PM_(3,11) twist only the middle shared input of its three-sector split by a change of basis that cannot be absorbed into the middle block's private legs? | Computer science - tensor degenerations | waiting for research |  | 0/0 |  |
+| Assuming the complex matrix multiplication exponent is 9/4, does the fractional symmetrized value at 3/4 recover asymptotically the full rank scale 2a-1 of PM_(a,a), including its leading constant? | Computer science - asymptotic tensor complexity | waiting for research |  | 0/0 |  |
+| Can a bounded number of exact copies per tensor power realize the specific three-block degeneration of PM_(2,7) used in the 9/4 proof? | Computer science - algebraic complexity theory | waiting for research |  | 0/0 |  |
 | In an optically thin head-on merger of two equal dark-matter halos, does a fourth-Legendre perturbation of the two-body scattering law at fixed total and viscosity cross sections produce a nonzero linear response in the… | Physics - self-interacting dark matter and halo dynamics | waiting for research |  | 0/0 |  |
 | In a local galactic shearing sheet, does the separation at which radial-velocity kick coherence between two cold parallel streams falls to one half remain proportional to the dark-matter wave coherence length after one … | Physics - ultralight dark matter and stellar dynamics | waiting for research |  | 0/0 |  |
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
@@ -133,7 +138,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (89 open)
+**Ask** (94 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -141,11 +146,11 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
-| 30 | `Q-NOW-OMEGA-94-1` | Ask what a new result makes askable: An upper bound of 9/4 on the exponent of matrix multiplication, valid | 0 of 1 |
 | 30 | `Q-NOW-RH-LEAN-1` | Ask what a new result makes askable: A formal proof of the Riemann hypothesis in Lean, announced by Levent | 0 of 1 |
 | 30 | `Q-NOW-YM-EXIST-1` | Ask what a new result makes askable: A proof, formalized in Lean, that pure quantum Yang-Mills theory exist | 0 of 1 |
 | 30 | `Q-RES-1-1` | Research: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 1 |
-| | | and 81 more | |
+| 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
+| | | and 86 more | |
 
 **Answer** (36 open)
 
@@ -205,16 +210,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 3 | 0 | 2 |
-| ask-generate | 31 | 13 | 13 |
-| ask-legibility | 2 | 0 | 0 |
-| ask-research | 65 | 0 | 0 |
+| ask-generate | 31 | 14 | 14 |
+| ask-legibility | 3 | 0 | 0 |
+| ask-research | 70 | 0 | 0 |
 | ask-verify | 1 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 24 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 25 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Models used
@@ -223,7 +228,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 5 | 7 | 1 |
+| gpt-6.2-astra | 6 | 7 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 1 | 1 | 2 |
 

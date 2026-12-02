@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-OMEGA-94-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a degeneration of PM_(3,11) twist only the middle shared input of its three-",
+  "statement": "Can a degeneration of PM_(3,11) twist only the middle shared input of its three-sector split by a change of basis that cannot be absorbed into the middle block's private legs?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - tensor degenerations",
+      "question": "Can a degeneration of PM_(3,11) twist only the middle shared input of its three-sector split by a change of basis that cannot be absorbed into the middle block's private legs?",
+      "alternatives": [
+        "Can three polynomial multiplication blocks in the tripling degeneration use genuinely different identifications of the same three-dimensional input?",
+        "Is every realizable middle twist in this fixed split a shared-leg symmetry of the transposed block?"
+      ],
+      "motivation": "The paper identifies all three outputs of its split using identity maps on the shared factor. An independently twisted block is individually isomorphic to the usual one. A realization would show freedom in how the three isomorphisms fit on their common input.",
+      "presuppositions": [
+        "Work over C. PM_(a,b) encodes univariate multiplication of input lengths a and b. Set A=PM_(3,3), B=(23)A and U=C^3, the common first space. Fix the two outer A blocks in the same standard frame.",
+        "Let H be the set of g in GL(U) for which (g tensor id tensor id)B can be transformed back to B using invertible maps on only its second and third legs. For a given g form the target A diamond ((g tensor id tensor id)B) diamond A. Each block has separate private spaces. Degenerations from PM_(3,11) may use arbitrary rational one-parameter local maps, including changes of basis on the source."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relative positions of three polynomial multiplication blocks in the orbit closure of one tensor.",
+        "deletion_test": "Multiplying polynomials and taking orbit closures define which configurations of blocks coexist.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Exhibit g outside H and a degeneration to its specified target, verifying g is outside H, or prove every target reached in this family has g in H. The standard untwisted split gives the base case.",
+      "askable_because": "Remark 3.3 explains why separate block isomorphisms need not combine on a common leg. Lemma 5.5 supplies a concrete tight three-sector degeneration where that distinction can be tested. The particular orbit-closure locus uses both ingredients. It remains defined if the exponent claim is withdrawn."
+    },
+    "area": "Computer science - tensor degenerations"
+  },
+  "distinct_from_units": [
+    "Q-NOW-OMEGA-94-1"
+  ],
+  "statement_sha256": "f590e7facb8ca51d0c74a0d81dfd2d35b6c1f5b5bbe14e9b3272a4ed2c7cf973"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-OMEGA-94-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a bounded number of exact copies per tensor power realize the specific three",
+  "statement": "Can a bounded number of exact copies per tensor power realize the specific three-block degeneration of PM_(2,7) used in the 9/4 proof?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - algebraic complexity theory",
+      "question": "Can a bounded number of exact copies per tensor power realize the specific three-block degeneration of PM_(2,7) used in the 9/4 proof?",
+      "alternatives": [
+        "Is the sequence of exact copy counts h(k) bounded for the PM_(2,7) tripling pair?",
+        "Must the extra copies needed to recover the limiting three-block tensor grow without bound along some sequence of powers, even with arbitrary local maps?"
+      ],
+      "motivation": "Interpolation of the displayed degeneration uses k+1 evaluations at power k. The exponent bound cannot distinguish that growing cost from a constant. This small example isolates whether the information lost in the limit can be restored at bounded cost.",
+      "presuppositions": [
+        "Over C put S=PM_(2,7), A=PM_(2,2), and D=A diamond (23)A diamond A, sharing the first factor in the standard frame. Define h(k) as the minimum c such that a full direct sum of c copies of S^(tensor k) restricts exactly to D^(tensor k) by three linear maps. The maps may mix all copies and coordinates.",
+        "Lemma 5.5 gives a representative D+tE for each nonzero t. Interpolation at k+1 nonzero points recovers its k-th tensor power at t=0, giving h(k)<=k+1. Both tensors are concise of format (2,7,8). Every nonzero first-leg slice of S^(tensor k) is multiplication by a nonzero multivariate polynomial, hence has rank 7^k. D^(tensor k) has a product slice of rank 6^k. Thus one exact copy cannot work, as a restriction between concise tensors of identical formats would have to be an isomorphism."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about exact convertibility of powers of two explicit bilinear maps.",
+        "deletion_test": "The coefficient arrays and exact linear maps alone determine h(k) at each k.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Construct a constant C with exact restrictions using at most C copies for every k, or prove h(k) is unbounded over k. A lower bound limited to interpolation of the paper's one-parameter family would leave arbitrary exact restrictions open.",
+      "askable_because": "The source and target are the explicit smallest nontrivial equal-block case of the new three-sector degeneration. Its two off-diagonal terms have the same first-order parameter, giving the particular interpolation benchmark. If the exponent claim is withdrawn the exact-copy question survives; only the explicit degeneration is needed for its upper bound."
+    },
+    "area": "Computer science - algebraic complexity theory"
+  },
+  "distinct_from_units": [
+    "Q-NOW-OMEGA-94-1"
+  ],
+  "statement_sha256": "0f85ce394f77dcd15670f60feb5f974f0e5af3bae10ecf10aec4a4b2abb25a31"
+}

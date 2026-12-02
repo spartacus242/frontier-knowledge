@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-OMEGA-94-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is the coefficient two in the worst-case copy cost of simultaneously separating ",
+  "statement": "Is the coefficient two in the worst-case copy cost of simultaneously separating m shared-leg blocks and retaining an m-dimensional dot product in each block asymptotically sharp?",
+  "inputs": {
+    "candidate": {
+      "domain": "Computer science - algebraic complexity",
+      "question": "Is the coefficient two in the worst-case copy cost of simultaneously separating m shared-leg blocks and retaining an m-dimensional dot product in each block asymptotically sharp?",
+      "alternatives": [
+        "Can a fixed fraction of the 2m-1 copies in the polynomial separator be saved uniformly over all block families?",
+        "Does some sequence of families require (2-o(1))m copies for this amplified separation?"
+      ],
+      "motivation": "The proof takes tensor powers and drops constant factors. In a single conversion those factors count how many independent input tensors must be supplied. Identical scalar blocks need only m copies, so a stronger lower bound must detect how more complicated blocks use their common space.",
+      "presuppositions": [
+        "Work over C. Given T_h in U tensor V_h tensor W_h, put T=sum_h T_h in U tensor (direct sum V_h) tensor (direct sum W_h). Let s(m) be the least k working for every such family of m blocks, with arbitrary finite dimensions.",
+        "Require a degeneration from the full direct sum of k copies of T to the full direct sum of the tensors T_h tensor D_m, with D_m the format (1,m,m) dot-product tensor. All three local maps may depend rationally on one parameter. The target has independent first spaces for the m blocks. No auxiliary tensor is supplied."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the number of copies needed for a specified conversion between tensors.",
+        "deletion_test": "The orbit closures and the integer copy counts determine this quantity.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove limsup s(m)/m=2 by a family with a matching lower bound along a subsequence, or prove a uniform s(m)<=(2-delta)m for some fixed delta>0 and all sufficiently large m.",
+      "askable_because": "The 9/4 proof links separation to retention of a dot-product factor; Lu and Lemma 3.4 give 2m-1 for these two demands together. This joint target and explicit benchmark supply the sharpness question. If the exponent claim is withdrawn the finite conversion still makes sense; the upper benchmark requires only the separator lemma."
+    },
+    "area": "Computer science - algebraic complexity"
+  },
+  "distinct_from_units": [
+    "Q-NOW-OMEGA-94-1"
+  ],
+  "statement_sha256": "1e6a599f8d238664b06eacf0ebc0f0b354b0985c63845d7e11fc0d882a72b0d0"
+}
