@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-26-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can harbour seals identify which of two artificial swimming trails was generated",
+  "statement": "Can harbour seals identify which of two artificial swimming trails was generated more recently when the older trail has the larger local water-velocity fluctuations at the whiskers?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - marine mammal sensory ecology",
+      "headline": "Can a seal identify the newer wake when the older one is stronger?",
+      "question": "Can harbour seals identify which of two artificial swimming trails was generated more recently when the older trail has the larger local water-velocity fluctuations at the whiskers?",
+      "alternatives": [
+        "Which trail does a harbour seal select as newer when the usual relation between age and flow strength is reversed?",
+        "Can a seal use the structure of two independently detectable wakes to discriminate their relative age across unfamiliar source speeds?"
+      ],
+      "motivation": "A wake ordinarily weakens as it ages. A seal following the stronger of two wakes could therefore appear to select the more recent passage even without sensitivity to how the wake changes shape as it decays.",
+      "presuppositions": [
+        "Both wakes remain independently detectable at the delays used. Their age is measured from the source passage to sampling by the animal.",
+        "The range of source motions allows the distributions of a defined local velocity statistic to overlap for different delays, without fixed associations between an individual source and a correct choice."
+      ],
+      "answer_test": "Generate wakes in separate matched bays out of view, control other cues from the drive and verify their time course at the location of the whiskers by particle image velocimetry. Present the choices at a common time. Randomize side, apparatus, source speed and passage delay, monitor sampling order and motion, and measure detectability in single-wake trials. Define strength in advance as RMS velocity fluctuation over the sampled space and interval. Test ordinary, strength-matched and strength-reversed trials, including held-out source speeds, among multiple animals. Consistent newer choices across reversal would exclude a rule based solely on that strength statistic. Chance performance at matching and a switch to the stronger wake under reversal would favor that rule. Other age-correlated flow features, including vortex spacing, remain possible cues.",
+      "significance": "Discriminating recency across different wake strengths would help explain how a trailing predator could select between recent and older passages when prey vary in speed. It would not establish an internal clock.",
+      "nearest_prior": "Wieskotten and colleagues tested travel direction from delayed fin wakes and discrimination among wakes made by objects of different sizes or shapes. Those tasks show what remains detectable. Relative time since passage at reversed local strength is the proposed discrimination.",
+      "depth": {
+        "object_test": "The answer would be a fact about the information about relative recency available to a seal from decaying wakes.",
+        "deletion_test": "The wakes evolve and the animal selects a trail regardless of whether an observer timestamps the source.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.041699",
+          "title": "Hydrodynamic determination of the moving direction of an artificial fin by a harbour seal (Phoca vitulina)",
+          "first_author": "Wieskotten",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1242/jeb.053926",
+          "title": "Hydrodynamic discrimination of wakes caused by objects of different size or shape in a harbour seal (Phoca vitulina)",
+          "first_author": "Wieskotten",
+          "year": 2011
+        }
+      ],
+      "derivation": "Presupposition inversion. Discrimination of object wakes and directions in the Wieskotten studies suggests more than one hydrodynamic cue. Reverse the familiar association of signal strength with time since passage to isolate recency information.",
+      "recommended_solving_method": "An agent could reanalyze time-resolved wake fields to select age and strength contrasts. Trained animals and independent sensory controls are needed to establish discrimination."
+    },
+    "area": "Biology - marine mammal sensory ecology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-26"
+  ],
+  "statement_sha256": "f9915148e4175e115b08aa2eedb426403169b4b95011580bd99e9773e2b17fb1"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-26-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At a previously stable patch of human corneal epithelium, does focal drying thro",
+  "statement": "At a previously stable patch of human corneal epithelium, does focal drying through a single tear-film breakup shorten the time to local breakup in the next freshly applied film after thickness, temperature and lipid coverage have been restored?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - ocular surface physiology",
+      "headline": "Can one tear-film breakup leave a new weak spot for the next blink?",
+      "question": "At a previously stable patch of human corneal epithelium, does focal drying through a single tear-film breakup shorten the time to local breakup in the next freshly applied film after thickness, temperature and lipid coverage have been restored?",
+      "alternatives": [
+        "Can a transient, localized drying event make a newly applied tear film thin first at the same epithelial site?",
+        "Does a location chosen before its first induced breakup remain unusually susceptible across tear replacement and then recover over later blinks?"
+      ],
+      "motivation": "Repeated breakup at one location can reflect pre-existing susceptibility or material carried in the film. If a first localized event leaves the underlying surface temporarily less wettable, recurrence can also be a consequence of that event.",
+      "presuppositions": [
+        "A human ocular-surface preparation with controlled blinking can support a renewed, measurable film without permanent damage from the conditioning exposure.",
+        "The same epithelial locations can be registered across blinks independently of the motion of overlying lipid."
+      ],
+      "answer_test": "Map baseline time to local breakup over several blinks on a blinking human ocular-surface model. Among initially stable patches randomize focal drying just through an optical breakup threshold, drying just short of it, or a matched-flow humid sham. Replace bulk tears and check local starting thickness, lipid coverage and temperature. Record time to recurrent local thinning by interferometry and a second optical readout registered to tissue landmarks. Track residual mobile lipid independently and check epithelial integrity. A shorter latency confined to the assigned site through fresh-film replacement, then recovery over blinks, supports short-lived local conditioning. A moving feature that follows residual film or an effect explained by persistent cooling weakens that interpretation. A response increasing smoothly with prior exposure would not establish a special role for the moment of optical breakup.",
+      "significance": "A transient change induced by one drying episode would give a mechanism for clustered tear-film failure and a target timescale for understanding recurrence in dry eye. Transfer from a model to patient eyes remains to be tested.",
+      "nearest_prior": "Liu and colleagues measured spatial recurrence across breakup trials. Kim and colleagues measured localized evaporative cooling and discussed carryover between blinks. Seo and colleagues developed a human blinking ocular-surface model. The proposed contrast deliberately creates an event at an initially stable site and asks whether the effect remains through bulk tear replacement.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether localized drying leaves a reversible tissue-associated susceptibility to subsequent tear-film failure.",
+        "deletion_test": "Corneal surface wettability and tear-film thinning evolve through successive blinks even without an imaging threshold.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1097/01.opx.0000237546.88464.6d",
+          "title": "Temporal Progression and Spatial Repeatability of Tear Breakup",
+          "first_author": "Liu",
+          "year": 2006
+        },
+        {
+          "id": "doi:10.1167/iovs.65.10.15",
+          "title": "Localized Evaporative Cooling Explains Observed Ocular Surface-Temperature Patterns",
+          "first_author": "Kim",
+          "year": 2024
+        },
+        {
+          "id": "doi:10.1038/s41591-019-0531-2",
+          "title": "Multiscale reverse engineering of the human ocular surface",
+          "first_author": "Seo",
+          "year": 2019
+        }
+      ],
+      "derivation": "Presupposition inversion. Published recurrence maps start from naturally occurring breakup sites. Inducing breakup at an initially stable site and replacing the film tests whether the event creates susceptibility there.",
+      "recommended_solving_method": "Paired tests in a blinking ocular-surface model can separate local history from baseline susceptibility. A computational tear-film model can quantify residual differences in starting thickness."
+    },
+    "area": "Medicine - ocular surface physiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-26"
+  ],
+  "statement_sha256": "a6a77535c322719df69234216f3323b35e19f22ac410a8ea1aeae0d19c86417d"
+}

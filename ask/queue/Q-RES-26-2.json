@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-26-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a dandelion fruit is caught between grass blades, can moisture-induced clo",
+  "statement": "After a dandelion fruit is caught between grass blades, can moisture-induced closure and reopening of its pappus leave the dry fruit below a gap that its initially open plume could not pass?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - seed dispersal biomechanics",
+      "headline": "Can a wet night push a trapped dandelion fruit deeper into grass?",
+      "question": "After a dandelion fruit is caught between grass blades, can moisture-induced closure and reopening of its pappus leave the dry fruit below a gap that its initially open plume could not pass?",
+      "alternatives": [
+        "Can reversible plume closure produce a lasting one-way change in the position of a dandelion fruit that has already landed?",
+        "For which gap widths, if any, does a trapped fruit descend during humidification and stay beneath the gap after its plume reopens?"
+      ],
+      "motivation": "The plume changes width with humidity before dispersal and in flight. Once the fruit is resting on vegetation, the same movement changes which supports can carry its weight. Closure could allow passage through a gap and reopening below it could prevent a return.",
+      "presuppositions": [
+        "There are supporting gaps between the measured effective widths of each fruit's open and closed plume, with free space below.",
+        "The grass or a matched support can be held sufficiently still to separate fruit motion from movement of its surroundings."
+      ],
+      "answer_test": "Film individual dry fruits caught on fixed pairs of blades with openings narrower than both plume configurations, intermediate between them, or wider than both. Record pappus angle, actual projected width, support contact and fruit position through humidification and return to the starting humidity. Include dry controls and fruits whose closure is restrained, with a matching sham. Compare humid air without visible condensation to dew and measure blade deflection and wet adhesion. A crossing as the plume narrows, followed by reopening below the blades, supports one-way passage if concentrated in the intermediate gaps and reduced when closure is suppressed. Settling in both wet groups with no relation to gap width would favor added mass or changed adhesion. Measure re-entrainment in a subsequent matched gust separately.",
+      "significance": "This could identify a way humidity alters where a wind-dispersed fruit finally settles after its first interception. A laboratory displacement alone cannot give a field establishment rate.",
+      "nearest_prior": "Seale and colleagues studied environmentally responsive dispersal and the swelling-driven closure mechanism. Ray and colleagues measured seed trapping and retention across alpine plants. Here the predicted result is a persistent displacement during a moisture cycle after the pappus already supports a trapped fruit.",
+      "depth": {
+        "object_test": "The answer would be a fact about the effect of reversible pappus motion on the final position of an intercepted fruit.",
+        "deletion_test": "The fruit can pass a physical opening and remain beneath it whether or not its path is filmed.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.7554/eLife.81962",
+          "title": "Environmental morphing enables informed dispersal of the dandelion diaspore",
+          "first_author": "Seale",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1038/s41467-022-30245-3",
+          "title": "Dandelion pappus morphing is actuated by radially patterned material swelling",
+          "first_author": "Seale",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1002/ajb2.70151",
+          "title": "Wind‐driven seed dispersal differentially promotes seed trapping and retention across alpine plants",
+          "first_author": "Ray",
+          "year": 2026
+        }
+      ],
+      "derivation": "Symmetry and its breaking. Seale and colleagues showed that the plume can open after it closes. A supporting gap introduces a geometric asymmetry that could convert this reversible motion into a one-way change of resting height.",
+      "recommended_solving_method": "A geometric model can predict the gap widths to test. Controlled-humidity imaging of real fruits is needed to measure sliding, adhesion and permanent passage."
+    },
+    "area": "Biology - seed dispersal biomechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-26"
+  ],
+  "statement_sha256": "1cca2cf8a925e464df05ef1a051baf1075ccbe89446f46999bc4ff7acf1ff9ba"
+}

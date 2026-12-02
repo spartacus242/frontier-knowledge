@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-26-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a stationary circular well on a vertically vibrated bath, does the circulatio",
+  "statement": "In a stationary circular well on a vertically vibrated bath, does the circulation direction of a removed walking droplet bias the first settled orbit of a different drop launched with zero tangential velocity at a uniformly randomized azimuth?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - experimental hydrodynamic pilot waves",
+      "headline": "Can a walking droplet leave its choice of orbit to a second drop?",
+      "question": "In a stationary circular well on a vertically vibrated bath, does the circulation direction of a removed walking droplet bias the first settled orbit of a different drop launched with zero tangential velocity at a uniformly randomized azimuth?",
+      "alternatives": [
+        "Is the sense of a new walker's orbit correlated or anticorrelated with its predecessor's after the well has been empty for a controlled fraction of the wave decay time?",
+        "Can the residual bath state select clockwise or counterclockwise motion after the moving drop and its horizontal momentum have been removed?"
+      ],
+      "motivation": "A walking drop leaves an evolving wave field along its path. The same drop can keep circulating when its confining force is removed, but its momentum then points along its old orbit. Replacing it with a fresh drop removes that initial momentum. Uniform sampling around a ring also makes the azimuthal average of the slope of a single-valued wave height vanish, while subsequent wave-drop interactions can still bias the choice of orbit.",
+      "presuppositions": [
+        "The isolated nonrotating well supports both senses of circulation under the same driving conditions and yields reproducible orbit-selection statistics for a fresh drop.",
+        "The preparation drop can be removed without a direction-dependent imposed impulse, and replacement can occur within the independently measured lifetime of the residual field."
+      ],
+      "answer_test": "Prepare clockwise and anticlockwise orbits of matched radii and impact phase, remove the first drop at a randomized azimuth and measure the surface field while the well is empty. Release a size-matched second drop at fixed radius, with uniformly sampled relative azimuth, matched bounce phase, and measured near-zero horizontal velocity. Track the probability of each first settled orbit as a function of delay, recording failures to orbit as a separate outcome. Reverse the preparation direction, use a rested-bath and sham-withdrawal control, and track subsurface mean streaming independently. A direction-dependent change that decays with the measured residual wave and is predicted by its measured slopes sampled over successive impacts would support transfer through the field. Test conditions with different wave decay but matched streaming where feasible. A persistent bias tracking mean flow would support fluid circulation instead. Unseparated wave and streaming lifetimes limit attribution.",
+      "significance": "This would establish whether the angular history of a dissipative wave-particle system can select the direction of a different particle after an empty interval, and place a timescale on any transfer.",
+      "nearest_prior": "Sáenz and colleagues observed clockwise and anticlockwise walking-drop orbits in wells and coupling between simultaneously occupied wells. Labousse and colleagues prepared an orbit and observed the same drop after removal of the trapping force. The proposed statistic compares successive, physically distinct drops in a single well with balanced launch conditions.",
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence of a handed orbital history in a driven liquid after its original moving source is removed.",
+        "deletion_test": "Surface waves, subsurface flow and a newly bouncing droplet still interact in the interval after another droplet leaves the liquid.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-021-03682-1",
+          "title": "Emergent order in hydrodynamic spin lattices",
+          "first_author": "Sáenz",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.94.042224",
+          "title": "Self-attraction into spinning eigenstates of a mobile wave source by its emission back-reaction",
+          "first_author": "Labousse",
+          "year": 2016
+        }
+      ],
+      "derivation": "Presupposition inversion. The previously demonstrated persistence of an orbit retains the original drop. A fresh drop with a balanced launch leaves the bath as the physical carrier of any directional history.",
+      "recommended_solving_method": "Measured wave fields can drive a numerical impact model to predict the orbit bias. Independent tracking of drop trajectories and subsurface fluid motion is needed to distinguish the carriers."
+    },
+    "area": "Physics - experimental hydrodynamic pilot waves"
+  },
+  "distinct_from_units": [
+    "Q-GEN-26"
+  ],
+  "statement_sha256": "d13dc835821a90ee2f80eccb1214495626b4e7a05bd80a6c35321e4531913b3c"
+}
