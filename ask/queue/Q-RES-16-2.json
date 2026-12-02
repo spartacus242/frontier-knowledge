@@ -1,0 +1,53 @@
+{
+  "id": "Q-RES-16-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In larval zebrafish, does the first stable Notch-active cluster at a skipped not",
+  "statement": "In larval zebrafish, does the first stable Notch-active cluster at a skipped notochord segment arise in a recurring phase of the tissue-wide ERK rhythm after local muscle attachment recovers?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - vertebral axial development",
+      "headline": "Does a developing spine wait for its normal segmentation rhythm to fill a gap that it skipped?",
+      "question": "In larval zebrafish, does the first stable Notch-active cluster at a skipped notochord segment arise in a recurring phase of the tissue-wide ERK rhythm after local muscle attachment recovers?",
+      "alternatives": [
+        "Can a missed notochord segment begin between successive ERK pulses once its mechanical connection to muscle has recovered?",
+        "Is the onset of an out-of-order notochord segment better predicted by the next receptive ERK phase or by a fixed delay from the return of local tension?"
+      ],
+      "motivation": "Disruption of muscle attachments can leave a gap between zebrafish notochord segments that fills later. A separate preprint reports tissue-wide ERK oscillations associated with periodic mineralization-marker expression. A gap becoming mechanically competent between pulses allows the local and global timing predictions to come apart.",
+      "derivation": "Wopat and colleagues observed delayed filling of missed sites. The separate observation of ERK oscillations suggests asking whether a late site's first persistent cell cluster, as well as its subsequent growth, obeys the regular developmental timetable.",
+      "presuppositions": [
+        "Out-of-order gaps can be tracked from loss to restoration of local coupling. Recovery can be distinguished from the appearance of the first signaling cluster using local deformation or adhesion measurements.",
+        "The local ERK rhythm can be compared with that in distant regions. Restored attachments occur over a sufficient range of phases to separate phase from elapsed time and developmental age.",
+        "Notch reporter delay can be bounded relative to the oscillation period. The earliest persistent cluster can be traced to a distinct segment rather than transient signaling or an adjacent ring expanding into the gap."
+      ],
+      "answer_test": "At each previously skipped site, record local mechanical recovery, local and remote ERK activity, first persistent Notch activation and later formation of a separate ring. Compare onset times at sites that regain coupling at different phases, including ordinary segment formation in the same larvae. Under phase gating, recoveries just after a receptive window should wait longer than recoveries just before it. A common delay from recovery that spans ERK phases supports a local trigger. A phase shift that preserves recovery and moves the window would strengthen the causal inference. Synchronous injury or reporter maturation could mimic clustering and must be excluded. Later bursts of mineralization alone cannot establish the phase of initiation.",
+      "significance": "The result would show whether a developing vertebral template corrects a missed site on its existing tissue-wide timetable or can initiate a replacement segment between cycles.",
+      "nearest_prior": "Wopat and colleagues connected the position and order of segment initiation to local mechanical attachments. Adhyapok and colleagues reported rhythmic behavior during normal segmentation. The proposed test uses out-of-order recovery to separate first stable commitment at a missed site from the later growth of its ring.",
+      "recommended_solving_method": "Track natural variation in recovery phase with time-resolved mechanical and signaling measurements in the same larvae.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a developing axial skeleton uses a recurring tissue-wide signal to correct a local patterning error.",
+        "deletion_test": "The local attachment heals, cells acquire their fates, and the gap persists or fills on a physical timetable whether or not anyone images it.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.devcel.2024.04.013",
+          "first_author": "Wopat",
+          "year": 2024,
+          "title": "Notochord segmentation in zebrafish controlled by iterative mechanical signaling"
+        },
+        {
+          "id": "doi:10.1101/2025.08.28.672946",
+          "first_author": "Adhyapok",
+          "year": 2025,
+          "title": "Tissue-wide Erk oscillations set the pace of zebrafish notochord segmentation"
+        }
+      ]
+    },
+    "area": "Biology - vertebral axial development"
+  },
+  "distinct_from_units": [
+    "Q-GEN-16"
+  ],
+  "statement_sha256": "98b358893ec64637aa70b8c93f3862e0925f146800e84a4a6a44102e4059f50e"
+}

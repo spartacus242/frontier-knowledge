@@ -1,0 +1,53 @@
+{
+  "id": "Q-RES-16-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Parkinson's disease, when two resting limbs tremble with a stable phase diffe",
+  "statement": "In Parkinson's disease, when two resting limbs tremble with a stable phase difference and a brief hand movement interrupts only the hand tremor, does the first returning hand burst recover their previous phase difference?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - Parkinsonian tremor and motor timing",
+      "headline": "Can one trembling limb keep time for a second limb whose tremor briefly stops?",
+      "question": "In Parkinson's disease, when two resting limbs tremble with a stable phase difference and a brief hand movement interrupts only the hand tremor, does the first returning hand burst recover their previous phase difference?",
+      "alternatives": [
+        "Can the ongoing tremor in one limb predict the very first burst in a previously synchronized hand once that hand returns to rest?",
+        "Does the pre-movement timing relationship between two trembling limbs reappear immediately or develop over several cycles after only one limb's tremor is interrupted?"
+      ],
+      "motivation": "Different limbs can tremble independently in Parkinson's disease, but some pairs temporarily develop a stable phase relationship. The other limb can act as a continuously observed clock during a movement that suppresses visible tremor in the hand.",
+      "derivation": "Moore and colleagues observed transient phase locking among tremulous limbs. Removing visible oscillation from one limb tests whether the timing relationship outlasts the shared period of visible movement.",
+      "presuppositions": [
+        "Some participants provide enough intervals of demonstrable interlimb locking before a movement and maintain measurable tremor in the reference limb throughout the pause.",
+        "The hand returns to its previous supported posture. Muscle contraction associated with the voluntary movement can be distinguished from the first involuntary burst after it.",
+        "Cues, movement onset and return timing can themselves correlate with tremor phase. Their relation to reference phase and their effects on the reference limb can be measured."
+      ],
+      "answer_test": "From an independently identified period of locking, estimate each pair's usual phase lag. During a single hand movement, continue recording both limbs' muscle activity and motion. At the first returning hand burst, measure its circular timing error relative to the reference limb and the initial lag. Compare with matched undisturbed intervals and trial shuffles that preserve movement timing, pause length, frequencies and cues. Require a stable reference and enough variation in movement timing to separate cue effects from reference phase. Compare the first cycle with subsequent cycles across patients. Accurate prediction immediately supports shared timing at restart. Prediction emerging later suggests recoupling. Even a precise first burst leaves open reacquisition during the interval of silence.",
+      "significance": "The answer would distinguish loss of visible tremor amplitude from loss of shared timing and determine when another limb provides information about the restart of hand tremor.",
+      "nearest_prior": "Moore and colleagues described multiple concurrent tremors, including transient phase locking. Leodori and colleagues studied the re-emergence of tremor after movement. The test here predicts the first returning burst using a second limb that continued to tremble.",
+      "recommended_solving_method": "Use simultaneous electromyography in independently supported limbs with a prespecified circular prediction and phase-matched control trials.",
+      "depth": {
+        "object_test": "The answer would be a fact about the coordination of involuntary motor rhythms when one limb stops expressing its tremor.",
+        "deletion_test": "The muscle bursts and their relative timing exist during an interruption and recovery even in the absence of diagnostic labels or instruments.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/j.1469-7793.2000.00273.x",
+          "first_author": "Moore",
+          "year": 2000,
+          "title": "Concurrent Parkinson tremors"
+        },
+        {
+          "id": "doi:10.1002/mds.28022",
+          "first_author": "Leodori",
+          "year": 2020,
+          "title": "Re‐emergent Tremor in Parkinson's Disease: The Role of the Motor Cortex"
+        }
+      ]
+    },
+    "area": "Medicine - Parkinsonian tremor and motor timing"
+  },
+  "distinct_from_units": [
+    "Q-GEN-16"
+  ],
+  "statement_sha256": "ef730e99734705b3a71254f543b992471ef5dc0555fad003fe2eb3d280c1a9d1"
+}

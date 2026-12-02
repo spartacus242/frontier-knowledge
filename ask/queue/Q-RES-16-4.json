@@ -1,0 +1,53 @@
+{
+  "id": "Q-RES-16-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After unilateral Achilles tendon rupture has healed, does selective soleus contr",
+  "statement": "After unilateral Achilles tendon rupture has healed, does selective soleus contraction change static knee torque more on the injured side than on the intact side at matched ankle torque and fixed joint angles?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - musculoskeletal rehabilitation and tendon biomechanics",
+      "headline": "Can a healed Achilles rupture give a calf muscle a measurable effect at a joint it does not cross?",
+      "question": "After unilateral Achilles tendon rupture has healed, does selective soleus contraction change static knee torque more on the injured side than on the intact side at matched ankle torque and fixed joint angles?",
+      "alternatives": [
+        "For the same ankle torque from soleus, is the accompanying change in knee torque larger on the side of a healed Achilles rupture?",
+        "Does altered coupling of calf muscle tendons after Achilles rupture coincide with an increased knee moment when only the soleus contracts?"
+      ],
+      "motivation": "The soleus crosses the ankle, while the gastrocnemius crosses the knee as well and shares the Achilles tendon distally. Human imaging after rupture found altered patterns of relative subtendon motion during selective contractions. This creates a route through which an ankle muscle could alter passive tension acting at the knee.",
+      "derivation": "Strand and colleagues traced motion within the recovering tendon. Following the proposed coupling up the gastrocnemius leads to a new functional endpoint at a joint outside the soleus muscle's anatomical span.",
+      "presuppositions": [
+        "People with a healed unilateral rupture can make safe, comparable low-force contractions on both sides at matched ankle and knee angles. Uninjured controls can estimate ordinary side-to-side variation.",
+        "Soleus activation can be isolated well enough to bound residual gastrocnemius activity, reflex responses and antagonist co-contraction. Passive gastrocnemius tension depends on the joint angles.",
+        "Independently measured support and footplate reaction forces and their moment arms permit a knee moment estimate that distinguishes internal coupling from force transmitted by the fixture."
+      ],
+      "answer_test": "Use selective low-force soleus activation on both sides with independent fixation and force measurements at the ankle and knee. Subtract passive baseline and reconstruct the knee moment after accounting for all external reaction moments. At matched ankle torque compare the signed change, its magnitude, and uncertainty across repeated trials and uninjured controls. Repeat at knee angles that alter passive gastrocnemius tension and use muscle recordings to bound coactivation. A reproducible injury-side increase beyond those bounds supports a functional change in cross-joint force transmission. A precise null would bound the effect despite regional tendon motion. Neither finding alone identifies the pathway as scar tissue or predicts the effect during walking.",
+      "significance": "A measurable acquired knee action would change how rehabilitation and gait models assign forces to the calf after tendon rupture. A tight bound would justify treating the anatomical separation of joint actions as a useful approximation in this setting.",
+      "nearest_prior": "Strand and colleagues measured regional Achilles displacement after unilateral rupture. Tijs and colleagues tested how knee position affects soleus ankle torque in intact rats. The proposed endpoint is the knee's torque response to soleus activation after healing in humans.",
+      "recommended_solving_method": "Combine selective activation with calibrated inverse statics, muscle recordings and paired injured-leg versus intact-leg comparisons.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a healed tendon injury changes how muscle force reaches a second joint.",
+        "deletion_test": "Muscle contraction, tension transmission and any torque at the knee have physical consequences independently of clinical records or tendon imaging.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/jor.70182",
+          "first_author": "Strand",
+          "year": 2026,
+          "title": "A Novel Measurement of Altered Achilles Subtendon Load Sharing 6–12 Months Following Rupture"
+        },
+        {
+          "id": "doi:10.1242/jeb.122747",
+          "first_author": "Tijs",
+          "year": 2015,
+          "title": "No functionally relevant mechanical effects of epimuscular myofascial connections between rat ankle plantar flexors"
+        }
+      ]
+    },
+    "area": "Medicine - musculoskeletal rehabilitation and tendon biomechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-16"
+  ],
+  "statement_sha256": "389f57b19588a5b15599843700d35f7ab18cc2a6b0d2a89525c4c5b3e2bf222f"
+}

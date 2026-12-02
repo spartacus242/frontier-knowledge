@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-16-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a mesoscopic aluminum ring held just above its zero-field transition, over w",
+  "statement": "For a mesoscopic aluminum ring held just above its zero-field transition, over what field-free waiting times does a previous flux of plus or minus one flux quantum bias the final winding after cooling?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - nonequilibrium superconductivity in mesoscopic rings",
+      "headline": "Can a magnetic field removed before a ring becomes superconducting still select the direction of its persistent current?",
+      "question": "For a mesoscopic aluminum ring held just above its zero-field transition, over what field-free waiting times does a previous flux of plus or minus one flux quantum bias the final winding after cooling?",
+      "alternatives": [
+        "Does an aluminum ring preferentially acquire opposite winding numbers after opposite flux pulses that ended while it was still above its transition?",
+        "How does the signed difference in final circulation between opposite field preparations decay as the ring waits above its transition before the same zero-field quench?"
+      ],
+      "motivation": "Mesoscopic aluminum rings show superconducting fluctuations near the transition. Other ring studies found fluxoid trapping on cooling, and simulations considered the survival of spontaneous winding through a quench. A temporary signed field and a separately controlled waiting time would test whether a state prepared above the transition influences the eventual circulation.",
+      "derivation": "Koshnick and colleagues measured fluctuating superconducting currents in rings. Combining that observation with the selection of winding on cooling gives a time-ordering test in which the directional field has already vanished when the ring crosses the transition.",
+      "presuppositions": [
+        "The finite ring has a reproducibly calibrated zero-field transition crossover. Its whole circumference can be held above that crossover while the field is applied and removed.",
+        "The electrical and thermal switching can resolve waits short enough to overlap a possible precursor lifetime. Thermometry, local field pickup and normal-state inductive measurements can bound pulse heating, field tails and ordinary ringdown.",
+        "The final ring supports resolvable and sufficiently long-lived winding states of both signs. Independent cooldowns, a known sign convention and blind winding readout are possible."
+      ],
+      "answer_test": "Randomize preparations at plus or minus one superconducting flux quantum, remove the field, wait at the preparation temperature, then cool with an identical profile. Measure the final integer winding and plot half the difference of the two mean windings with uncertainty versus wait and temperature. Interleave no-field pulses, preparation well above the transition and field-through-transition calibration. Bound the bias expected from the measured residual field and ordinary induced current. Test cooling-rate dependence and final-state retention, since phase slips can erase a bias. A sign-dependent excess that outlasts ordinary ringdown establishes transfer of directional information across the transition. A null bounds the surviving bias for the tested waits and cooling rates. The experiment cannot distinguish an equilibrium winding above the transition from fluctuations driven during field removal by sign alone.",
+      "significance": "This would connect the relaxation of superconducting precursors to the later selection of a quantized circulating state and constrain when models can initialize a cooling ring without its field history.",
+      "nearest_prior": "Koshnick and colleagues measured equilibrium fluctuation currents. Kirtley and colleagues measured fluxoid distributions during cooling in applied fields. Berger simulated spontaneous winding across a quench. Here the signed preparation is wholly above the transition, and a field-free wait at fixed temperature separates it from cooling.",
+      "recommended_solving_method": "Use repeated signed flux preparations, calibrated field and temperature transients, and low-temperature winding readout. Stochastic ring simulations can identify the timing and sensitivity needed.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a fluctuating electronic system carries directional information into a quantized current state.",
+        "deletion_test": "The ring's charge carriers relax, pair and acquire circulation as the ring cools independently of how those events are measured or modeled.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1148758",
+          "first_author": "Koshnick",
+          "year": 2007,
+          "title": "Fluctuation Superconductivity in Mesoscopic Aluminum Rings"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.90.257001",
+          "first_author": "Kirtley",
+          "year": 2003,
+          "title": "Thermally Activated Spontaneous Fluxoid Formation in Superconducting Thin Film Rings"
+        },
+        {
+          "id": "doi:10.1088/0953-8984/25/46/465702",
+          "first_author": "Berger",
+          "year": 2013,
+          "title": "Characterization of the spontaneous symmetry breaking due to quenching of a one-dimensional superconducting loop"
+        }
+      ]
+    },
+    "area": "Physics - nonequilibrium superconductivity in mesoscopic rings"
+  },
+  "distinct_from_units": [
+    "Q-GEN-16"
+  ],
+  "statement_sha256": "efe207d373496d84adf4b461e3cfbdb380f7813023059d5c6cf95e55d5a9657e"
+}

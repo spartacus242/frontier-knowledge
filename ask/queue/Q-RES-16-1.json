@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-16-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In mature European beech, does a switch from lengthening to shortening days on o",
+  "statement": "In mature European beech, does a switch from lengthening to shortening days on one branch enable a subsequent warm spell on a different, still long-day branch to induce flower buds there?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - tree reproduction and seasonal cue perception",
+      "headline": "Can a beech tree combine seasonal signals received by different branches to decide when to flower?",
+      "question": "In mature European beech, does a switch from lengthening to shortening days on one branch enable a subsequent warm spell on a different, still long-day branch to induce flower buds there?",
+      "alternatives": [
+        "Can a warmed branch initiate extra flowers after a sister branch alone has passed its local longest day?",
+        "Does the seasonal change that makes beech flowering responsive to summer warmth have to occur on the branch that receives the warmth?"
+      ],
+      "motivation": "Across European beech populations, the association between summer temperature and subsequent reproduction begins near the solstice. Flowering signals can be synchronized among branches in Japanese beech, while individual buds of mature trees can sense photoperiod for spring leaf-out. These findings leave the spatial scale of the reproductive cue unresolved.",
+      "derivation": "Journé and colleagues found a shared seasonal onset of temperature sensitivity across European beech populations. Separating the two cues in space tests the assumption that the same branch has to perceive both.",
+      "presuppositions": [
+        "Replicated, reproductively mature crowns can be partly enclosed, with a common prior seasonal and reproductive history. A controlled day-length maximum can be imposed on one sector without a matching reversal of day length elsewhere.",
+        "The thermal pulse stays local, and the photoperiod manipulation does not create large differences in carbon gain, water stress or branch temperature. Branch position, prior flowering and bud stage can be recorded.",
+        "Bud dissections and the following spring's flowering distinguish reproductive initiation from changes in vegetative bud development or later flower abortion."
+      ],
+      "answer_test": "In replicated mature grafts, keep a focal sector on lengthening days. Randomize a photoperiod reversal or sham on its sister sector, and subsequently randomize warmth or ambient temperature on the focal sector. Compare the effect of local warmth on reproductive initiation with and without the sister's reversal. Include the same cues together in the focal sector to establish competence, and measure both sectors. Balance branch sides, light integral, bud temperature and tree resource history. A reproducible split-cue interaction supports integration across branches while leaving the mobile signal unidentified. A small split effect with a clear co-located response bounds transfer under the tested timing and distance.",
+      "significance": "The result would identify whether branches can participate jointly in a seasonal decision often modeled at the level of whole trees and forests.",
+      "nearest_prior": "Journé and colleagues located the start of a weather-response window using population records. Satake and colleagues observed branch-level synchrony of flowering gene expression in another beech. Zohner and colleagues localized photoperiod perception for spring leaf-out. The split-cue test asks where temperature and day-length information meet during floral initiation.",
+      "recommended_solving_method": "Separate the photoperiod change and the warming across crown sectors, and follow reproductive buds into the next flowering season.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a mature tree integrates seasonal information across living branches before making flowers.",
+        "deletion_test": "The branches still experience different temperatures and day lengths and the buds still develop as floral or vegetative organs without records of either event.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41477-024-01651-w",
+          "first_author": "Journé",
+          "year": 2024,
+          "title": "Summer solstice orchestrates the subcontinental-scale synchrony of mast seeding"
+        },
+        {
+          "id": "doi:10.1002/1438-390X.1010",
+          "first_author": "Satake",
+          "year": 2018,
+          "title": "Synchronized expression of FLOWERING LOCUS T between branches underlies mass flowering in Fagus crenata"
+        },
+        {
+          "id": "doi:10.1111/nph.13510",
+          "first_author": "Zohner",
+          "year": 2015,
+          "title": "Perception of photoperiod in individual buds of mature trees regulates leaf‐out"
+        }
+      ]
+    },
+    "area": "Biology - tree reproduction and seasonal cue perception"
+  },
+  "distinct_from_units": [
+    "Q-GEN-16"
+  ],
+  "statement_sha256": "dc139edcc96428fedb5d0d37ddafb862c9d25213b78ba333647c798ec15d5cbc"
+}
