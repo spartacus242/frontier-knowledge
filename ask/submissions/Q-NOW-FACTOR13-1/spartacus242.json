@@ -1,0 +1,152 @@
+{
+  "unit": "Q-NOW-FACTOR13-1",
+  "handle": "spartacus242",
+  "statement_sha256": "e3a7b9656c35fe921d005d78cd5edd550d5de9722d9922ce3134bf40601689f8",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex",
+  "fresh_context": true,
+  "tokens": 8903244,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A number theorist familiar with smooth integers and number fields",
+    "text": "The proposed factoring bound was posted without peer review. I used the version at Google Research commit d726dacd9a94 and compared its definitions and lemmas with the ledger and related results. Definition 3.4 counts ordered products of primes and a single unrestricted dyadic integer. Lemma 3.5 predicts its mean on one progression. The first question couples two consecutive values whose unrestricted factors must absorb different divisors. The second marks the largest prime factors of the two unrestricted integers at an algebraic child, after its two forms have been fixed. The third measures how close distinct weighted directions lie to one another at a rational root. The last two questions keep the coefficient law fixed and ask what fields it samples, through their real embeddings and ordinary class numbers. For comparisons I used work on smooth integers, Farey correlations, real roots of random polynomials and class groups of odd-degree fields. Those comparisons have different measures or different limiting parameters. Each proposed limit includes a counterexample criterion. Independent searches and scrutiny are still needed to determine priority and whether the proposed questions survive."
+  },
+  "started": "2026-12-02T03:22:28.119Z",
+  "finished": "2026-12-02T03:28:11.345850+00:00",
+  "candidates": [
+    {
+      "domain": "Mathematics - analytic number theory",
+      "question": "Do adjacent values of the FACTOR13 hybrid smooth weight have asymptotic product mean on a progression that forces a growing power of two into one unrestricted factor and a growing power of three into the other?",
+      "alternatives": [
+        "After division by the two one-point densities, does the mixed second moment tend uniformly to one on these progressions?",
+        "Can adjacent weighted integers retain a nonvanishing correlation when their unrestricted cofactors absorb different prescribed divisors?"
+      ],
+      "motivation": "A one-point density can absorb a fixed divisor while concealing dependence between neighbors. Here all but one of the factors counted on either side are primes in the same dyadic interval. The remaining factor must absorb the entire prescribed power.",
+      "presuppositions": [
+        "Let W denote the normalized weight in Definition 3.4, with parameters (y,u) admissible in Lemma 3.5 as N tends to infinity.",
+        "Set A=2^floor(log_2(y)/4), B'=3^floor(log_3(y)/4), m=AB'. Require z=0 mod A and z=-1 mod B'. Take positive integers z,R for which both centers z and z+1 obey the centrality and interval hypotheses of Lemma 3.5(4)(a) at step m.",
+        "Write nu(x) for the density in Lemma 3.5(3). Average W(z+mt)W(z+mt+1) over integers -R <= t <= R, using the same t on both sides."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the simultaneous ordered factorizations of two consecutive integers.",
+        "deletion_test": "The integer pairs, their prescribed divisors and the number of their dyadic factorizations determine the average.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that the average divided by nu(z)nu(z+1) tends uniformly to one, or give an admissible sequence along which the ratio stays away from one.",
+      "askable_because": "Definition 3.4 singles out one unrestricted dyadic factor, and Lemma 3.5 gives a common one-point benchmark even when the residue and modulus share a growing divisor. The specific two-point prediction needs both features. Withdrawal would leave the integer sum defined, but identification of its denominator with the marginal means would require an independent proof."
+    },
+    {
+      "domain": "Mathematics - probabilistic number theory",
+      "question": "At a first-generation algebraic descent node, do the largest prime factors of the two unrestricted dyadic cofactors follow independent Dickman laws for typical fixed forms?",
+      "alternatives": [
+        "When a direction is sampled by its two-sided relation weight, does marking both unrestricted factors by a smoothness threshold multiply the two Dickman densities?",
+        "Can a fixed admissible root history leave a lasting bias in the joint smoothness of the two unrestricted factors?"
+      ],
+      "motivation": "The forced dyadic primes and the single unrestricted integer play different roles in determining the next prime divisors. A lower bound on the total weight of directions does not give the sizes of the prime factors hidden in those two integers.",
+      "presuppositions": [
+        "Take any admissible sequence in Lemma 4.4(1), with one rational root history, a first algebraic child in bucket I_2, and the parent data and nonempty core slices required there. Fix the parent evaluations, the child prime and residue, the base pair and the mod-3 pin. Draw the two forms from the lemma's conditional product law.",
+        "For the fixed forms, draw a clean direction with probability proportional to X_a. Independently on each side choose a uniform ordered representation in Definition 3.4 of the corresponding integer (divide by q on the child side). Write m_s for its unrestricted factor and y_s for its tuned dyadic scale. Give the probability below value zero when the total weight vanishes.",
+        "For fixed v,w>1 use P^+(m) for the largest prime factor and rho for the Dickman function."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the prime factors of the unrestricted integers in related pairs of represented values.",
+        "deletion_test": "The weighted directions and the ordered representations are finite sets whose multiplicities determine this distribution.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence in probability over the forms of the conditional probability of P^+(m_1)<=y_1^(1/v) and P^+(m_2)<=y_2^(1/w) to rho(v)rho(w) for every fixed v,w>1, or exhibit a violating sequence.",
+      "askable_because": "The marked integers acquire their meaning from Definition 3.4 inside the specific conditional pair of descent forms of Lemma 4.4. The lemma studies total weight and certain forbidden primes. Withdrawal leaves a marked distribution wherever relations exist, but an abundant supply at these nodes would need separate justification."
+    },
+    {
+      "domain": "Mathematics - arithmetic statistics",
+      "question": "Do the slopes of the weighted relations at a rational root of the FACTOR13 descent have Poisson pair correlation at their mean spacing after unfolding by expected weight?",
+      "alternatives": [
+        "In coordinates of cumulative expected weight, does the ordered-pair count within distance t per unit mass converge to 2t?",
+        "Can arithmetic dependence survive at mean spacing among directions that pass the rational filter and receive weight from the same pinned polynomial?"
+      ],
+      "motivation": "Spacing can distinguish clustering from a nearly uniform supply spread among slopes. Bounds on total weight and on angular bins leave the local arrangement of weighted neighbors undetermined.",
+      "presuppositions": [
+        "Fix any admissible sequence of rationally good primes q_0, base pairs and pins under Lemmas 4.3 and 4.4(2). Use the primitive directions in R_{q_0}(g_0,g_1). Draw one form from P_Lap, giving all directions their root weights X_a from Lemma 4.4(2).",
+        "Order directions by slope. Put m_a=E[X_a], M=sum_a m_a and z_a=sum_{slope(b)<=slope(a)}m_b. Count ordered distinct directions with their product weights X_a X_b. These are fractional weights; the statistic uses them directly."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the fine angular distribution of smooth values of a pinned integral form on primitive directions.",
+        "deletion_test": "Primitive directions, their slopes, the coefficient measure and the factorization weights determine the pair statistic.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove that M^(-1) times the sum of X_a X_b over distinct pairs with |z_a-z_b|<=t tends in probability to 2t for every fixed t>0, or exhibit admissible parameters for which the limit fails.",
+      "askable_because": "The rationally filtered directions, their root weights and their common polynomial law are specified together in Section 4. Earlier Farey-slope statistics use different point sets and measures. If the claim is withdrawn, the statistic still exists for each nonempty set, but growth of its expected mass in the stated family needs its own proof."
+    },
+    {
+      "domain": "Mathematics - random polynomials and number fields",
+      "question": "For the pinned Laplace fields in Definition 4.1, is the expected number of real embeddings within a bounded additive error of log(d/log A_N)/pi uniformly in the base pair and pin?",
+      "alternatives": [
+        "Is the expected count equal, up to an absolute bounded error, to the logarithmic real-root count cut off at distance (log A_N)/d from the endpoints?",
+        "Is there an admissible sequence of moving congruences or irreducible pins along which the proposed mean real-signature formula has unbounded error?"
+      ],
+      "motivation": "In a centered independent-coefficient polynomial, the neighborhoods of +1 and -1 contribute logarithmically many real zeros. This family singles out a large leading coefficient and imposes one congruence on the whole coefficient vector. The proposed correction measures where the leading term begins to dominate, and determines a contribution to the field's mean unit rank.",
+      "presuppositions": [
+        "Use the paper's growing odd degree d and parameter choices as N tends to infinity through integers free of prime factors <=B. Fix an admissible (g_0,g_1) and a monic irreducible degree-d pin h_0 over F_3. Draw one form from the exact P_Lap law of Definition 4.1.",
+        "Set A_N=(M+3W+1)/(3W/Lambda_0), the ratio of the leading coefficient's center to the unconditioned coefficient fluctuation scale. Use natural logarithms. Count all real embeddings of K=Q[X]/(f(X,1))."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the real signatures of growing-degree number fields with a distinguished leading coefficient and a prescribed root modulo N.",
+        "deletion_test": "The real zeros and the measure on coefficient vectors determine the expectation with no reference to a factoring procedure.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove a constant bound independent of N, the base pair and the pin on the absolute difference of the two quantities, or exhibit an admissible sequence with unbounded error.",
+      "askable_because": "Definition 4.1 ties a moving leading coefficient, a truncated Laplace scale and a modular root to the same growing degree. Those data specify the secondary logarithmic term and its uniformity question. Withdrawal leaves a well-defined random-polynomial problem, but removes its established role if the claimed construction fails."
+    },
+    {
+      "domain": "Mathematics - algebraic number theory",
+      "question": "Does the probability of nontrivial ordinary ideal class group 2-torsion tend to zero in the growing-degree family of fields drawn from the FACTOR13 pinned Laplace law?",
+      "alternatives": [
+        "Does a field drawn with this coefficient law have odd ordinary class number with probability tending to one?",
+        "Can a sequence of rough composite inputs leave a positive probability that the maximal order has an ideal class of order two?"
+      ],
+      "motivation": "Even ideal valuations leave a possible class-group obstruction to obtaining a field square. The paper bounds a larger space of obstructions in the worst case. A typical-field law for the class-group part would distinguish it from the contribution of units.",
+      "presuppositions": [
+        "Let N tend to infinity through composite integers with no prime factor <=B(N), with the paper's growing odd d. Draw a base pair uniformly from Gbox and, independently, a uniform monic irreducible h_0 of degree d over F_3. This averaging over pins is part of the proposed experiment.",
+        "Draw one form f from the exact conditional law of Definition 4.1 for these data, before any further acceptance screens. Use the ordinary ideal class group of the maximal order of K=Q[X]/(f(X,1)). Weight fields by this sampling law, including multiplicities."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the frequency of even class numbers in an explicit family of number fields.",
+        "deletion_test": "Ideal classes and the weights of the integral polynomials defining the fields determine the probability.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Prove convergence to zero along all such input sequences, or find epsilon>0 and an infinite sequence along which the probability is at least epsilon.",
+      "askable_because": "The growing-degree coefficient law with both the fixed prime pin and a root at a moving modulus specifies the measure here. Earlier fixed-degree binary-form density theorems do not specify this simultaneous limit. Withdrawal of the complexity claim leaves the family defined while its interpretation as the fields seen in an unconditional descent would need reexamination."
+    }
+  ],
+  "sources": [
+    {
+      "id": "url:https://github.com/google-research/google-research/tree/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/integer_factorization",
+      "first_author": "Cogentic",
+      "year": 2026,
+      "title": "Unconditional Integer Factorization in Time L_N[1/3, O(1)]"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/1705.02442",
+      "first_author": "Lichtman",
+      "year": 2017,
+      "title": "Explicit estimates for the distribution of numbers free of large prime factors"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/math/0404114",
+      "first_author": "Boca",
+      "year": 2004,
+      "title": "The correlations of Farey fractions"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/2403.06353",
+      "first_author": "Do",
+      "year": 2024,
+      "title": "A strong law of large numbers for real roots of random polynomials"
+    },
+    {
+      "id": "url:https://arxiv.org/abs/1603.06269",
+      "first_author": "Ho",
+      "year": 2016,
+      "title": "Odd degree number fields with odd class number"
+    }
+  ]
+}
