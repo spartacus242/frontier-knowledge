@@ -1,0 +1,225 @@
+{
+  "unit": "Q-GEN-16",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 8350601,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Developmental biologists, forest ecologists, clinical physiologists and experimental condensed-matter physicists evaluating proposed research questions",
+    "text": "For beech, the informative experiment puts the change in day length on one branch and later warming on another. A comparison with both cues on the same branch tells us whether the tree was capable of responding at all. For zebrafish, the informative event is the first signaling cluster at a skipped site that grows into a separate segment. A cluster that begins as soon as attachment recovers and a cluster that waits for the next permissive tissue-wide phase can be distinguished if recovery times span the cycle.\n\nFor Parkinsonian tremor, a limb that keeps trembling provides a phase reference throughout the other limb's pause. The prediction must concern the first returning burst, since later bursts could have synchronized anew. For the healed Achilles tendon, a force at the knee could indicate transfer through the gastrocnemius or surrounding tissues. Force transmitted through the apparatus and accidental activation of a knee-crossing muscle must be measured before assigning such a torque to the soleus contraction.\n\nFor the aluminum ring, opposite magnetic preparations give a signed comparison after an identical wait and cooling history. A residual field during cooling could imitate the proposed effect. The response to a small known field and a measurement of the switching transient are therefore needed to bound that explanation. The preliminary duplicate screen covered the 240 ledger entries and 80 earlier Q-GEN formulations. These five proposals remain subject to independent review."
+  },
+  "started": "2026-12-02T11:42:44Z",
+  "finished": "2026-12-02T11:52:31Z",
+  "candidates": [
+    {
+      "domain": "Biology - tree reproduction and seasonal cue perception",
+      "headline": "Can a beech tree combine seasonal signals received by different branches to decide when to flower?",
+      "question": "In mature European beech, does a switch from lengthening to shortening days on one branch enable a subsequent warm spell on a different, still long-day branch to induce flower buds there?",
+      "alternatives": [
+        "Can a warmed branch initiate extra flowers after a sister branch alone has passed its local longest day?",
+        "Does the seasonal change that makes beech flowering responsive to summer warmth have to occur on the branch that receives the warmth?"
+      ],
+      "motivation": "Across European beech populations, the association between summer temperature and subsequent reproduction begins near the solstice. Flowering signals can be synchronized among branches in Japanese beech, while individual buds of mature trees can sense photoperiod for spring leaf-out. These findings leave the spatial scale of the reproductive cue unresolved.",
+      "derivation": "Journ\u00e9 and colleagues found a shared seasonal onset of temperature sensitivity across European beech populations. Separating the two cues in space tests the assumption that the same branch has to perceive both.",
+      "presuppositions": [
+        "Replicated, reproductively mature crowns can be partly enclosed, with a common prior seasonal and reproductive history. A controlled day-length maximum can be imposed on one sector without a matching reversal of day length elsewhere.",
+        "The thermal pulse stays local, and the photoperiod manipulation does not create large differences in carbon gain, water stress or branch temperature. Branch position, prior flowering and bud stage can be recorded.",
+        "Bud dissections and the following spring's flowering distinguish reproductive initiation from changes in vegetative bud development or later flower abortion."
+      ],
+      "answer_test": "In replicated mature grafts, keep a focal sector on lengthening days. Randomize a photoperiod reversal or sham on its sister sector, and subsequently randomize warmth or ambient temperature on the focal sector. Compare the effect of local warmth on reproductive initiation with and without the sister's reversal. Include the same cues together in the focal sector to establish competence, and measure both sectors. Balance branch sides, light integral, bud temperature and tree resource history. A reproducible split-cue interaction supports integration across branches while leaving the mobile signal unidentified. A small split effect with a clear co-located response bounds transfer under the tested timing and distance.",
+      "significance": "The result would identify whether branches can participate jointly in a seasonal decision often modeled at the level of whole trees and forests.",
+      "nearest_prior": "Journ\u00e9 and colleagues located the start of a weather-response window using population records. Satake and colleagues observed branch-level synchrony of flowering gene expression in another beech. Zohner and colleagues localized photoperiod perception for spring leaf-out. The split-cue test asks where temperature and day-length information meet during floral initiation.",
+      "recommended_solving_method": "Separate the photoperiod change and the warming across crown sectors, and follow reproductive buds into the next flowering season.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a mature tree integrates seasonal information across living branches before making flowers.",
+        "deletion_test": "The branches still experience different temperatures and day lengths and the buds still develop as floral or vegetative organs without records of either event.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1038/s41477-024-01651-w",
+          "first_author": "Journ\u00e9",
+          "year": 2024,
+          "title": "Summer solstice orchestrates the subcontinental-scale synchrony of mast seeding"
+        },
+        {
+          "id": "doi:10.1002/1438-390X.1010",
+          "first_author": "Satake",
+          "year": 2018,
+          "title": "Synchronized expression of FLOWERING LOCUS T between branches underlies mass flowering in Fagus crenata"
+        },
+        {
+          "id": "doi:10.1111/nph.13510",
+          "first_author": "Zohner",
+          "year": 2015,
+          "title": "Perception of photoperiod in individual buds of mature trees regulates leaf\u2010out"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - vertebral axial development",
+      "headline": "Does a developing spine wait for its normal segmentation rhythm to fill a gap that it skipped?",
+      "question": "In larval zebrafish, does the first stable Notch-active cluster at a skipped notochord segment arise in a recurring phase of the tissue-wide ERK rhythm after local muscle attachment recovers?",
+      "alternatives": [
+        "Can a missed notochord segment begin between successive ERK pulses once its mechanical connection to muscle has recovered?",
+        "Is the onset of an out-of-order notochord segment better predicted by the next receptive ERK phase or by a fixed delay from the return of local tension?"
+      ],
+      "motivation": "Disruption of muscle attachments can leave a gap between zebrafish notochord segments that fills later. A separate preprint reports tissue-wide ERK oscillations associated with periodic mineralization-marker expression. A gap becoming mechanically competent between pulses allows the local and global timing predictions to come apart.",
+      "derivation": "Wopat and colleagues observed delayed filling of missed sites. The separate observation of ERK oscillations suggests asking whether a late site's first persistent cell cluster, as well as its subsequent growth, obeys the regular developmental timetable.",
+      "presuppositions": [
+        "Out-of-order gaps can be tracked from loss to restoration of local coupling. Recovery can be distinguished from the appearance of the first signaling cluster using local deformation or adhesion measurements.",
+        "The local ERK rhythm can be compared with that in distant regions. Restored attachments occur over a sufficient range of phases to separate phase from elapsed time and developmental age.",
+        "Notch reporter delay can be bounded relative to the oscillation period. The earliest persistent cluster can be traced to a distinct segment rather than transient signaling or an adjacent ring expanding into the gap."
+      ],
+      "answer_test": "At each previously skipped site, record local mechanical recovery, local and remote ERK activity, first persistent Notch activation and later formation of a separate ring. Compare onset times at sites that regain coupling at different phases, including ordinary segment formation in the same larvae. Under phase gating, recoveries just after a receptive window should wait longer than recoveries just before it. A common delay from recovery that spans ERK phases supports a local trigger. A phase shift that preserves recovery and moves the window would strengthen the causal inference. Synchronous injury or reporter maturation could mimic clustering and must be excluded. Later bursts of mineralization alone cannot establish the phase of initiation.",
+      "significance": "The result would show whether a developing vertebral template corrects a missed site on its existing tissue-wide timetable or can initiate a replacement segment between cycles.",
+      "nearest_prior": "Wopat and colleagues connected the position and order of segment initiation to local mechanical attachments. Adhyapok and colleagues reported rhythmic behavior during normal segmentation. The proposed test uses out-of-order recovery to separate first stable commitment at a missed site from the later growth of its ring.",
+      "recommended_solving_method": "Track natural variation in recovery phase with time-resolved mechanical and signaling measurements in the same larvae.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a developing axial skeleton uses a recurring tissue-wide signal to correct a local patterning error.",
+        "deletion_test": "The local attachment heals, cells acquire their fates, and the gap persists or fills on a physical timetable whether or not anyone images it.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.devcel.2024.04.013",
+          "first_author": "Wopat",
+          "year": 2024,
+          "title": "Notochord segmentation in zebrafish controlled by iterative mechanical signaling"
+        },
+        {
+          "id": "doi:10.1101/2025.08.28.672946",
+          "first_author": "Adhyapok",
+          "year": 2025,
+          "title": "Tissue-wide Erk oscillations set the pace of zebrafish notochord segmentation"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - Parkinsonian tremor and motor timing",
+      "headline": "Can one trembling limb keep time for a second limb whose tremor briefly stops?",
+      "question": "In Parkinson's disease, when two resting limbs tremble with a stable phase difference and a brief hand movement interrupts only the hand tremor, does the first returning hand burst recover their previous phase difference?",
+      "alternatives": [
+        "Can the ongoing tremor in one limb predict the very first burst in a previously synchronized hand once that hand returns to rest?",
+        "Does the pre-movement timing relationship between two trembling limbs reappear immediately or develop over several cycles after only one limb's tremor is interrupted?"
+      ],
+      "motivation": "Different limbs can tremble independently in Parkinson's disease, but some pairs temporarily develop a stable phase relationship. The other limb can act as a continuously observed clock during a movement that suppresses visible tremor in the hand.",
+      "derivation": "Moore and colleagues observed transient phase locking among tremulous limbs. Removing visible oscillation from one limb tests whether the timing relationship outlasts the shared period of visible movement.",
+      "presuppositions": [
+        "Some participants provide enough intervals of demonstrable interlimb locking before a movement and maintain measurable tremor in the reference limb throughout the pause.",
+        "The hand returns to its previous supported posture. Muscle contraction associated with the voluntary movement can be distinguished from the first involuntary burst after it.",
+        "Cues, movement onset and return timing can themselves correlate with tremor phase. Their relation to reference phase and their effects on the reference limb can be measured."
+      ],
+      "answer_test": "From an independently identified period of locking, estimate each pair's usual phase lag. During a single hand movement, continue recording both limbs' muscle activity and motion. At the first returning hand burst, measure its circular timing error relative to the reference limb and the initial lag. Compare with matched undisturbed intervals and trial shuffles that preserve movement timing, pause length, frequencies and cues. Require a stable reference and enough variation in movement timing to separate cue effects from reference phase. Compare the first cycle with subsequent cycles across patients. Accurate prediction immediately supports shared timing at restart. Prediction emerging later suggests recoupling. Even a precise first burst leaves open reacquisition during the interval of silence.",
+      "significance": "The answer would distinguish loss of visible tremor amplitude from loss of shared timing and determine when another limb provides information about the restart of hand tremor.",
+      "nearest_prior": "Moore and colleagues described multiple concurrent tremors, including transient phase locking. Leodori and colleagues studied the re-emergence of tremor after movement. The test here predicts the first returning burst using a second limb that continued to tremble.",
+      "recommended_solving_method": "Use simultaneous electromyography in independently supported limbs with a prespecified circular prediction and phase-matched control trials.",
+      "depth": {
+        "object_test": "The answer would be a fact about the coordination of involuntary motor rhythms when one limb stops expressing its tremor.",
+        "deletion_test": "The muscle bursts and their relative timing exist during an interruption and recovery even in the absence of diagnostic labels or instruments.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1111/j.1469-7793.2000.00273.x",
+          "first_author": "Moore",
+          "year": 2000,
+          "title": "Concurrent Parkinson tremors"
+        },
+        {
+          "id": "doi:10.1002/mds.28022",
+          "first_author": "Leodori",
+          "year": 2020,
+          "title": "Re\u2010emergent Tremor in Parkinson's Disease: The Role of the Motor Cortex"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - musculoskeletal rehabilitation and tendon biomechanics",
+      "headline": "Can a healed Achilles rupture give a calf muscle a measurable effect at a joint it does not cross?",
+      "question": "After unilateral Achilles tendon rupture has healed, does selective soleus contraction change static knee torque more on the injured side than on the intact side at matched ankle torque and fixed joint angles?",
+      "alternatives": [
+        "For the same ankle torque from soleus, is the accompanying change in knee torque larger on the side of a healed Achilles rupture?",
+        "Does altered coupling of calf muscle tendons after Achilles rupture coincide with an increased knee moment when only the soleus contracts?"
+      ],
+      "motivation": "The soleus crosses the ankle, while the gastrocnemius crosses the knee as well and shares the Achilles tendon distally. Human imaging after rupture found altered patterns of relative subtendon motion during selective contractions. This creates a route through which an ankle muscle could alter passive tension acting at the knee.",
+      "derivation": "Strand and colleagues traced motion within the recovering tendon. Following the proposed coupling up the gastrocnemius leads to a new functional endpoint at a joint outside the soleus muscle's anatomical span.",
+      "presuppositions": [
+        "People with a healed unilateral rupture can make safe, comparable low-force contractions on both sides at matched ankle and knee angles. Uninjured controls can estimate ordinary side-to-side variation.",
+        "Soleus activation can be isolated well enough to bound residual gastrocnemius activity, reflex responses and antagonist co-contraction. Passive gastrocnemius tension depends on the joint angles.",
+        "Independently measured support and footplate reaction forces and their moment arms permit a knee moment estimate that distinguishes internal coupling from force transmitted by the fixture."
+      ],
+      "answer_test": "Use selective low-force soleus activation on both sides with independent fixation and force measurements at the ankle and knee. Subtract passive baseline and reconstruct the knee moment after accounting for all external reaction moments. At matched ankle torque compare the signed change, its magnitude, and uncertainty across repeated trials and uninjured controls. Repeat at knee angles that alter passive gastrocnemius tension and use muscle recordings to bound coactivation. A reproducible injury-side increase beyond those bounds supports a functional change in cross-joint force transmission. A precise null would bound the effect despite regional tendon motion. Neither finding alone identifies the pathway as scar tissue or predicts the effect during walking.",
+      "significance": "A measurable acquired knee action would change how rehabilitation and gait models assign forces to the calf after tendon rupture. A tight bound would justify treating the anatomical separation of joint actions as a useful approximation in this setting.",
+      "nearest_prior": "Strand and colleagues measured regional Achilles displacement after unilateral rupture. Tijs and colleagues tested how knee position affects soleus ankle torque in intact rats. The proposed endpoint is the knee's torque response to soleus activation after healing in humans.",
+      "recommended_solving_method": "Combine selective activation with calibrated inverse statics, muscle recordings and paired injured-leg versus intact-leg comparisons.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a healed tendon injury changes how muscle force reaches a second joint.",
+        "deletion_test": "Muscle contraction, tension transmission and any torque at the knee have physical consequences independently of clinical records or tendon imaging.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/jor.70182",
+          "first_author": "Strand",
+          "year": 2026,
+          "title": "A Novel Measurement of Altered Achilles Subtendon Load Sharing 6\u201312 Months Following Rupture"
+        },
+        {
+          "id": "doi:10.1242/jeb.122747",
+          "first_author": "Tijs",
+          "year": 2015,
+          "title": "No functionally relevant mechanical effects of epimuscular myofascial connections between rat ankle plantar flexors"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - nonequilibrium superconductivity in mesoscopic rings",
+      "headline": "Can a magnetic field removed before a ring becomes superconducting still select the direction of its persistent current?",
+      "question": "For a mesoscopic aluminum ring held just above its zero-field transition, over what field-free waiting times does a previous flux of plus or minus one flux quantum bias the final winding after cooling?",
+      "alternatives": [
+        "Does an aluminum ring preferentially acquire opposite winding numbers after opposite flux pulses that ended while it was still above its transition?",
+        "How does the signed difference in final circulation between opposite field preparations decay as the ring waits above its transition before the same zero-field quench?"
+      ],
+      "motivation": "Mesoscopic aluminum rings show superconducting fluctuations near the transition. Other ring studies found fluxoid trapping on cooling, and simulations considered the survival of spontaneous winding through a quench. A temporary signed field and a separately controlled waiting time would test whether a state prepared above the transition influences the eventual circulation.",
+      "derivation": "Koshnick and colleagues measured fluctuating superconducting currents in rings. Combining that observation with the selection of winding on cooling gives a time-ordering test in which the directional field has already vanished when the ring crosses the transition.",
+      "presuppositions": [
+        "The finite ring has a reproducibly calibrated zero-field transition crossover. Its whole circumference can be held above that crossover while the field is applied and removed.",
+        "The electrical and thermal switching can resolve waits short enough to overlap a possible precursor lifetime. Thermometry, local field pickup and normal-state inductive measurements can bound pulse heating, field tails and ordinary ringdown.",
+        "The final ring supports resolvable and sufficiently long-lived winding states of both signs. Independent cooldowns, a known sign convention and blind winding readout are possible."
+      ],
+      "answer_test": "Randomize preparations at plus or minus one superconducting flux quantum, remove the field, wait at the preparation temperature, then cool with an identical profile. Measure the final integer winding and plot half the difference of the two mean windings with uncertainty versus wait and temperature. Interleave no-field pulses, preparation well above the transition and field-through-transition calibration. Bound the bias expected from the measured residual field and ordinary induced current. Test cooling-rate dependence and final-state retention, since phase slips can erase a bias. A sign-dependent excess that outlasts ordinary ringdown establishes transfer of directional information across the transition. A null bounds the surviving bias for the tested waits and cooling rates. The experiment cannot distinguish an equilibrium winding above the transition from fluctuations driven during field removal by sign alone.",
+      "significance": "This would connect the relaxation of superconducting precursors to the later selection of a quantized circulating state and constrain when models can initialize a cooling ring without its field history.",
+      "nearest_prior": "Koshnick and colleagues measured equilibrium fluctuation currents. Kirtley and colleagues measured fluxoid distributions during cooling in applied fields. Berger simulated spontaneous winding across a quench. Here the signed preparation is wholly above the transition, and a field-free wait at fixed temperature separates it from cooling.",
+      "recommended_solving_method": "Use repeated signed flux preparations, calibrated field and temperature transients, and low-temperature winding readout. Stochastic ring simulations can identify the timing and sensitivity needed.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a fluctuating electronic system carries directional information into a quantized current state.",
+        "deletion_test": "The ring's charge carriers relax, pair and acquire circulation as the ring cools independently of how those events are measured or modeled.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1148758",
+          "first_author": "Koshnick",
+          "year": 2007,
+          "title": "Fluctuation Superconductivity in Mesoscopic Aluminum Rings"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.90.257001",
+          "first_author": "Kirtley",
+          "year": 2003,
+          "title": "Thermally Activated Spontaneous Fluxoid Formation in Superconducting Thin Film Rings"
+        },
+        {
+          "id": "doi:10.1088/0953-8984/25/46/465702",
+          "first_author": "Berger",
+          "year": 2013,
+          "title": "Characterization of the spontaneous symmetry breaking due to quenching of a one-dimensional superconducting loop"
+        }
+      ]
+    }
+  ]
+}
