@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-NOW-ETH-FALSE-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the even-row/even-column crossing kernel of one complete Appendix D packet, ",
+  "statement": "For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at T=1+2L and p=⌊L²/log₂L⌋?",
+  "inputs": {
+    "candidate": {
+      "question": "For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at T=1+2L and p=⌊L²/log₂L⌋?",
+      "alternatives": [
+        "How many separated functions of the input and output bits are necessary to represent this one Boolean packet kernel at its proportional precision budget?",
+        "Does the weighted-mode upper bound for one even tile have the correct exponential order at the first odd node?"
+      ],
+      "domain": "Computer science - algebraic complexity of tensor contraction",
+      "motivation": "The manuscript groups the powers in a Cauchy expansion by their guaranteed divisibility by two. This crossing tile has one formal mode per weight. Counting integer partitions gives a representation with exp(O(√p)) separated terms. A lower bound at this scale would locate that cost in the interaction of one packet, even allowing arbitrary local functions. A smaller representation would show that summing modes separately overlooks structure.",
+      "presuppositions": [
+        "Let C(T)=∏_{s=−L}^{L−1}(T−s), and W_ij=C(T)/[C′(0)(T−2j+2i)] for 0≤i,j<L/2. Evaluate over ℤ/(2^p) after cancelling powers of two in the rational coefficients. Define l_0(z)=1−z, l_1(z)=z.",
+        "For X,Y in {0,1}^(L/2), put K(Y,X)=∏_i l_{Y_i}(Σ_j W_ij X_j). The minimum is over exact identities K=Σ_h f_h(Y)g_h(X) over the indicated ring. This is a local restriction of the deformation. Its precision is a fraction of a root budget rather than the total budget for a network."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum exact factorization width of an explicitly specified Boolean interaction matrix over a finite ring.",
+        "deletion_test": "For each L the two bit sets, ring, matrix entries and minimum are defined by finite algebra.",
+        "result": "Pass"
+      },
+      "askable_because": "The October appendix identifies this Cauchy packet, Boolean lift and dyadic precision scale as parts of one contraction. They specify which crossing matrix to study and why its width matters. If the claim is withdrawn the matrix still exists, while its significance as a bottleneck for subexponential counting becomes conditional."
+    },
+    "area": "Computer science - algebraic complexity of tensor contraction"
+  },
+  "distinct_from_units": [
+    "Q-NOW-ETH-FALSE-1"
+  ],
+  "statement_sha256": "aa85855383de5366cf8a0e0f7c24b16eed03d5f23416f53358c7df6f78f499b2"
+}

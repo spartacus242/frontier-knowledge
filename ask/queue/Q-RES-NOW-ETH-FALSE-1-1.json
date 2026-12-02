@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-NOW-ETH-FALSE-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at ",
+  "statement": "For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows of support at most C⌈m/n⌉ apiece, for one absolute constant C?",
+  "inputs": {
+    "candidate": {
+      "question": "For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows of support at most C⌈m/n⌉ apiece, for one absolute constant C?",
+      "alternatives": [
+        "How local can a linear-size parity filter for the attainable violation vectors of nearly regular 3-CNFs be?",
+        "Is the necessary order of m/n clause reads per row sufficient for exact filtering on this family?"
+      ],
+      "domain": "Computer science - exact counting and sparse sketches",
+      "motivation": "Section 6 replaces the clause constraints by parity checks on violation bits. At density B=m/n its construction permits rows of order B²(log m)³. Some formulas already require order B reads somewhere: for positive clauses on the distinct edges of a regular 3-uniform hypergraph, setting exactly one edge’s three variables false realizes a singleton violation for that edge. Every clause column must then be read. The question asks whether this obstruction is the only asymptotic loss. Vandebroek’s later construction reduces the dependence to a polynomial in B for its denser leaves. The target here is linear in B with a uniform constant.",
+      "presuppositions": [
+        "Normalize by deleting tautologies, duplicates and subsumed clauses. The support of a row counts distinct clauses with coefficient one over F₂.",
+        "A may depend on the entire signed formula. For its violation vector v_F(x), require A v_F(x)=0 exactly on the satisfying assignments. The question concerns existence without a construction-time bound."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum number of clauses that one of linearly many parity checks must inspect to preserve the entire set of satisfying assignments.",
+        "deletion_test": "Assignments and finite binary matrices specify the optimization for every F independently of how any solver works.",
+        "result": "Pass"
+      },
+      "askable_because": "The October reduction identifies an attainable-image separation problem as the step that compresses sparse leaves into O(n) equations for exact counting. The new comparison is between the row locality achieved by that construction and its instance-family lower bound. Withdrawal would make its status uncertain as an improvement target for this SAT algorithm. The extremal problem would still be meaningful."
+    },
+    "area": "Computer science - exact counting and sparse sketches"
+  },
+  "distinct_from_units": [
+    "Q-NOW-ETH-FALSE-1"
+  ],
+  "statement_sha256": "6b9af2da7324fcc7d6c80581cc8623b28cad3fd18feccf65dbfbb12760c7d7cf"
+}

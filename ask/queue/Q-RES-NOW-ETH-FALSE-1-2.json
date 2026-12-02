@@ -1,0 +1,33 @@
+{
+  "id": "Q-RES-NOW-ETH-FALSE-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the two-group swap measurements in Section 4 restricted to one variable grou",
+  "statement": "For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂|C_Q{0,1}^(4^Q/2)| divided by rank over ℚ of C_Q, with exceptional weights |j−Q/4|>√(Q ln Q)?",
+  "inputs": {
+    "candidate": {
+      "question": "For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂|C_Q{0,1}^(4^Q/2)| divided by rank over ℚ of C_Q, with exceptional weights |j−Q/4|>√(Q ln Q)?",
+      "alternatives": [
+        "How many bits per independent row are needed to distinguish the jointly attainable group measurements in this swap block?",
+        "Can one give matching asymptotic bounds on the number of integer signatures of Boolean assignments to one group of the two-symbol construction?"
+      ],
+      "domain": "Computer science - exact counting and Boolean Fourier analysis",
+      "motivation": "The interpolation algorithm enumerates joint measurement values in order to separate its factors. For b=rank(C_Q), linearly independent columns give at least 2^b images. Each retained row is signed with at most 2^Q nonzeros, and b independent rows determine the tuple, leaving the upper bound (2^(Q+1)+1)^b. The gap concerns the actual joint range. Its size constrains any algorithm that lists distinct signatures, though a cardinality bound alone supplies no listing procedure.",
+      "presuppositions": [
+        "Start with columns (a,d) in {0,1}^Q × {0,1}^Q. Form all Q-fold tensor rows from the four one-coordinate functions e00, e11, e01+e10 and e01−e10, with eᵢⱼ the indicator of ordered pair (i,j).",
+        "Keep rows satisfying the stated inequality, where j counts e01−e10 factors. Keep columns with a(1)=0. C_Q acts over the integers on all Boolean vectors on these columns, before any formula variables are copied or identified. Take Q to infinity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information the exceptional swap measurements retain jointly about Boolean assignments in one group.",
+        "deletion_test": "The signed tensor rows, the column restriction and the image cardinalities are determined by Q.",
+        "result": "Pass"
+      },
+      "askable_because": "The contribution of the October construction is the particular exceptional swap space and its groupwise integer measurements. The image being counted depends on both choices. If the SAT argument is withdrawn the matrices survive, but their interpretation as states of that counting routine would need rechecking."
+    },
+    "area": "Computer science - exact counting and Boolean Fourier analysis"
+  },
+  "distinct_from_units": [
+    "Q-NOW-ETH-FALSE-1"
+  ],
+  "statement_sha256": "7fecf93d030cad015a155092dacb7b89e1f5974cbc836a1aba54f5a2934c142d"
+}

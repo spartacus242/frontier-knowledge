@@ -1,0 +1,22 @@
+{
+  "id": "Q-LEG-NOW-ETH-FALSE-1",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Ask what a new result makes askable: A proof, formalized in Lean, that the exponential time hypoth",
+  "statement": "Read the records of unit Q-NOW-ETH-FALSE-1 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Propose five candidate un-asked questions that the result below makes askable for the first time. Result ETH-FALSE (Claim, under expert review, 2026-10-28): A proof, formalized in Lean, that the exponential time hypothesis is false: k-SAT can be solved faster than the hypothesis allows, announced by OpenAI in late October 2026. P versus NP is untouched. Source: Computational Complexity (blog), Lance Fortnow, \"The Exponential Time Refutation\", https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html. Draft by LEDGER.md, 'Where candidates come from', Askable now. Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must be a question that could not have been posed before this result, and must ask about something the result's authors did not state; a question that only restates the result, re-expresses what was already known, or asks whether the result is true fails. Each carries askable_because: which part of the result makes it askable, why it could not be posed before, and what becomes of the question if the result is withdrawn.",
+  "inputs": {
+    "reviewed_unit": "Q-NOW-ETH-FALSE-1",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-NOW-ETH-FALSE-1/spartacus242.json"
+    ],
+    "chain": [],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-NOW-ETH-FALSE-1"
+  ],
+  "statement_sha256": "8286ff5c0a2e0fa800e036302a257fa65a73d0454e1ec212461ae18ff93851df"
+}

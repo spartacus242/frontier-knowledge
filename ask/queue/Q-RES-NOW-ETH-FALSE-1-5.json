@@ -1,0 +1,34 @@
+{
+  "id": "Q-RES-NOW-ETH-FALSE-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For every sufficiently large maximum-degree-three Appendix D root with M wires a",
+  "statement": "For every sufficiently large maximum-degree-three Appendix D root with M wires and Boolean tensor entries, do its retained tapered jets at a uniform precision of ⌈C M log₂ L⌉ bits determine the parity of its contraction, for some absolute C?",
+  "inputs": {
+    "candidate": {
+      "question": "For every sufficiently large maximum-degree-three Appendix D root with M wires and Boolean tensor entries, do its retained tapered jets at a uniform precision of ⌈C M log₂ L⌉ bits determine the parity of its contraction, for some absolute C?",
+      "alternatives": [
+        "Within the family of polynomials produced by one known packed network, is the origin parity constant on every fiber of this reduced-precision observation map?",
+        "How far can the precision at odd nodes be reduced when the decoder is promised that the jets arise from zero–one local tables?"
+      ],
+      "domain": "Computer science - finite-precision exact counting",
+      "motivation": "At an odd node the published recovery lemma budgets order ML/u bits in addition to order M log L. Its guarantee applies to a class of locally integral polynomials defined by their degree. Actual network polynomials are generated from bounded-degree Boolean tables. An information-theoretic improvement on that family would identify redundant precision even if finding a fast decoder remains a separate question.",
+      "presuppositions": [
+        "At the root set s=M, ℓ=1, initial precision p=1, u=⌊ε⌈log₂ M⌉⌋ with the appendix's fixed ε, a=2u, and L=2^a. Use any admissible packing of a bipartite Boolean tensor network of maximum degree at most three. F(T) is the appendix's Cauchy-deformed contraction of the zero–one entries.",
+        "For every nonzero t in {−L,…,L−1} with i=v₂(t)<u, give the first ⌈3M/u⌉(u−i) coefficients of F(t+2Lz), each at the stated precision. The decoder knows the graph, labels and packing. Its only information about the tensor entries is these aggregate coefficients.",
+        "Allow arbitrary decoders. A separation consists of two choices of tables on the same admissible packed graph giving identical observations and different contraction parity. To refute an absolute C one needs such pairs for unbounded precision multipliers."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the parity function factors through this specified finite observation map on Boolean tables.",
+        "deletion_test": "Two tables on the same finite graph either share their residues and differ in parity or they do not. The definition is independent of any implementation.",
+        "result": "Pass"
+      },
+      "askable_because": "The particular family of realizable polynomials, retained jets and loss at odd nodes all come from the October deformation. Generic interpolation does not impose this Boolean-network promise. Withdrawal would leave an algebraic fiber question while removing its proposed interpretation as a proposed precision saving for this refutation."
+    },
+    "area": "Computer science - finite-precision exact counting"
+  },
+  "distinct_from_units": [
+    "Q-NOW-ETH-FALSE-1"
+  ],
+  "statement_sha256": "3d604c00085c2a936c5e73013c54ebc50054b83917a56069f1049dbbcd2b3973"
+}
