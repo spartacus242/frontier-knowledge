@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-14-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When the desire to defecate fades during sustained filling of the human rectum, ",
+  "statement": "When the desire to defecate fades during sustained filling of the human rectum, can shifting the same volume onto a previously unloaded region renew that desire because the attenuation is specific to the region that was stretched?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - neurogastroenterology and continence",
+      "question": "When the desire to defecate fades during sustained filling of the human rectum, can shifting the same volume onto a previously unloaded region renew that desire because the attenuation is specific to the region that was stretched?",
+      "alternatives": [
+        "Does adaptation of the desire to defecate transfer between two distinct regions of the rectum after differences in their mechanical responses are accounted for?",
+        "For an identical stretch of a particular rectal region, is the desire it elicits weaker after that same region was loaded than after a different region was loaded?"
+      ],
+      "motivation": "Perception during sustained rectal distension can wane, and repeated stretches can change the relation between wall strain and sensation. If the attenuation is spatially selective, redistribution of contents could renew the desire without an increase in total filling. Shared adaptation across the rectum predicts a different response.",
+      "presuppositions": [
+        "The initial stimulus produces a nonpainful desire to defecate that demonstrably decreases during sustained filling. Desire, generic awareness of distension, immediate urgency and pain can be distinguished in the observations.",
+        "Two intrarectal regions can be loaded separately without significant overlap or inadvertent stretching of the anal canal or sigmoid. Local stretch, pressure, loading rate, contractions and anal pressure can be quantified.",
+        "Comparisons can be made with the same filling, timing and delivery cues and after adequate recovery between trials. Intrinsic sensitivity differences between the two sites and individual differences in habituation can be measured."
+      ],
+      "answer_test": "Use the same target region on separate occasions after conditioning either that region or a distinct region. Compare its response to an identical local test stretch relative to its own baseline, then reverse the roles of the regions. Require reproducible attenuation in the same-site comparison before interpreting cross-site transfer. In separate trials test constant-total-volume redistribution into a recently conditioned versus previously unloaded target, matching the local stretch history of the final maneuver, rate and timing, with sham movement controls. Selective renewal at the previously unloaded site would support regional adaptation. Equivalent attenuation across sites would bound spatial specificity. A response explained by changes in compliance, contraction or movement cues would not identify a local sensory effect.",
+      "significance": "A spatially specific response would provide a physiological explanation for a returning call to stool even when no material has entered the rectum. The experiment could resolve the spatial extent of adaptation without identifying its precise neural or tissue source.",
+      "nearest_prior": "Åkervall et al. studied sensation during maintained rectal loading. Zhao et al. studied sensory and mechanical changes during repeated loading at one site. Sun et al. documented dependence on inflation rate and pattern. Chang et al. studied the effect of a painful sigmoid conditioning stimulus on rectal discomfort. The proposal tests transfer of a declining nonpainful desire between regions of the rectum itself.",
+      "recommended_solving_method": "In a supervised human physiology study, pair within-person site-transfer comparisons with measurement of local wall mechanics and a fixed-total-volume redistribution test.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether adaptation of a normal human visceral sensation follows the stretch history of individual rectal regions.",
+        "deletion_test": "Rectal contents can redistribute and the desire to defecate can return or remain diminished regardless of whether those experiences are experimentally recorded.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1136/gut.30.4.496",
+          "first_author": "Akervall",
+          "year": 1989,
+          "title": "Rectal reservoir and sensory function studied by graded isobaric distension in normal man."
+        },
+        {
+          "id": "doi:10.1016/j.jbiomech.2019.109541",
+          "first_author": "Zhao",
+          "year": 2020,
+          "title": "Implications of rectal preconditioning for interpretation of sensory-motor data"
+        },
+        {
+          "id": "doi:10.1152/ajpregu.00729.2005",
+          "first_author": "Chang",
+          "year": 2006,
+          "title": "Effect of sex on perception of rectosigmoid stimuli in irritable bowel syndrome"
+        },
+        {
+          "id": "doi:10.1016/0016-5085(90)90620-G",
+          "first_author": "Sun",
+          "year": 1990,
+          "title": "Sensory and motor responses to rectal distention vary according to rate and pattern of balloon inflation"
+        }
+      ]
+    },
+    "area": "Medicine - neurogastroenterology and continence"
+  },
+  "distinct_from_units": [
+    "Q-GEN-14"
+  ],
+  "statement_sha256": "2c1108fd6a697a1b9c0dc9b46360166a1c3675db36aa978c55ae9274ea41f0fc"
+}

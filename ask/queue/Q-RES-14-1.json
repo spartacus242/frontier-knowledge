@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-14-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During a rock pigeon's primary molt, does restoring the wing surface across a na",
+  "statement": "During a rock pigeon's primary molt, does restoring the wing surface across a natural gap advance the shedding of the intact next outer primary while the feather growing into the gap is still short?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - avian physiology and the control of molt",
+      "question": "During a rock pigeon's primary molt, does restoring the wing surface across a natural gap advance the shedding of the intact next outer primary while the feather growing into the gap is still short?",
+      "alternatives": [
+        "Can recovery of local wing coverage, ahead of regrowth of the missing primary, advance the next step of the molt wave?",
+        "At the same stage of shaft growth, will a pigeon with restored coverage at the molt front shed the neighboring primary sooner than a bird with an open gap?"
+      ],
+      "motivation": "An observational pigeon study found that a neighboring old primary tended to drop when the preceding replacement was about three-quarters grown. At that point both the follicle and the flight surface have changed. A timing cue from local wing function makes a different prediction from a schedule fixed by follicular growth.",
+      "presuppositions": [
+        "A natural molt front can be identified before the next follicle is committed. The neighboring primary is intact and can be followed until natural loss.",
+        "Local wing coverage can be restored temporarily without contacting either the growing feather or the next feather, and without physically loosening a feather. The restored area can be verified with the wing extended.",
+        "Sham and remote-site comparisons account for handling, support, load and generalized changes in activity. Shaft elongation and preening are observable. Some transitions can occur out of order."
+      ],
+      "answer_test": "Compare time to natural loss of the prespecified neighboring primary after early restoration of local coverage, a matched sham, or a control that changes coverage away from the molt front. Independently confirm normal shaft growth and actual coverage during wing use. Analyze all prospectively eligible transitions across independent birds, including interruptions, distant shedding and out-of-order events. A selective advance at the local site, at a shorter replacement length, supports a role for wing-surface feedback. A precise null under verified early restoration bounds the sufficiency of external coverage. It leaves open a cue requiring mechanical load on the growing shaft itself.",
+      "significance": "Flight-feather replacement must preserve a usable wing. The answer would distinguish a sequence that responds to the current functional gap from one that proceeds according to the state of the growing follicles.",
+      "nearest_prior": "Mallet-Rodrigues recorded the timing and sequence of adjacent primary replacement in pigeons. Ellis and colleagues found that heavily damaged mature tail feathers on one captive golden eagle were replaced early. Here the endpoint is the natural loss of an undamaged neighboring primary after restoring the missing coverage.",
+      "recommended_solving_method": "Follow naturally molting birds longitudinally and compare a reversible local coverage change against matched controls.",
+      "depth": {
+        "object_test": "The answer would be a fact about how a living bird times replacement of a flight feather as its wing recovers functional area.",
+        "deletion_test": "Feathers still regrow and are shed in an ordered or interrupted sequence in a bird's wing independently of any observer or molt scoring system.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1590/S1984-46702012000200004",
+          "first_author": "Mallet-Rodrigues",
+          "year": 2012,
+          "title": "Replacement and growth of primary feathers in captive rock pigeons, Columba livia (Aves: Columbidae)"
+        },
+        {
+          "id": "doi:10.1111/ibi.12416",
+          "first_author": "Ellis",
+          "year": 2016,
+          "title": "Experimental evidence that a large raptor can detect and replace heavily damaged flight feathers long before their scheduled moult dates"
+        }
+      ]
+    },
+    "area": "Biology - avian physiology and the control of molt"
+  },
+  "distinct_from_units": [
+    "Q-GEN-14"
+  ],
+  "statement_sha256": "ca9d71db4e53ef7bda39ab5ff30a2eb9f5f29a209cc26f8c46a99a3c31a0015a"
+}

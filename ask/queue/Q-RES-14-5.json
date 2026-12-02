@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-14-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: As the footprint of a driven water drop narrows relative to the spacing of two r",
+  "statement": "As the footprint of a driven water drop narrows relative to the spacing of two ridges left in a soft gel by an earlier drop, does the centered path become unstable and give way to two stable off-center paths before the ridges relax?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - dynamic wetting of soft materials",
+      "question": "As the footprint of a driven water drop narrows relative to the spacing of two ridges left in a soft gel by an earlier drop, does the centered path become unstable and give way to two stable off-center paths before the ridges relax?",
+      "alternatives": [
+        "Can a following drop switch from straddling the two elastocapillary ridges of a wake to tracking either one, solely as its footprint changes relative to their spacing?",
+        "At fixed speed and wake age, does the sign of the transverse restoring force at the wake center reverse as the follower width changes, with restoring forces around matched offsets on each side?"
+      ],
+      "motivation": "A sufficiently fast water drop can leave two slowly relaxing ridges in silicone gel. A second drop with a matching footprint might center itself on the pair, while a narrower one might engage one ridge more strongly. The wake might instead change drag without selecting any transverse path.",
+      "presuppositions": [
+        "In the driven, capillary-supported geometry, the first drop leaves two measurable, approximately symmetric ridges in an initially isotropic gel. The leader's current contact line is far enough away that a simultaneous two-drop interaction is negligible or separately quantified.",
+        "Follower width can be measured and varied with wake age and driving speed held fixed. Transverse force from the apparatus and virgin-surface drift can be calibrated as drop size changes.",
+        "There is enough time and spatial resolution to measure force and lateral stability before the wake fades or the follower reshapes it. Surface residue and residual liquid films are distinguishable from gel relief to the extent needed for attribution."
+      ],
+      "answer_test": "Measure the undisturbed ridge spacing and height, then compare the lateral force on a driven follower at matched offsets on each side over a range of footprint-to-spacing ratios. With positive force defined away from the center on its positive side, stable paths have negative local force slope. The proposed transition requires a sign change of the central slope and two off-center zero-force positions with restoring slopes. Test path recovery after small transverse releases, repeat with reversed drive direction, and compare with virgin and fully relaxed tracks. Report coexistence or hysteresis if the center remains stable alongside off-center paths. A change only in forward speed, or an effect smaller than transverse-force resolution, does not establish the transition.",
+      "significance": "The proposed effect would show how a temporary deformation in an initially smooth solid can transmit a choice of trajectory between successive drops. Its existence or absence bounds the conditions under which the history of wetting guides subsequent flow.",
+      "nearest_prior": "Xue et al. observed the two ridges and studied single-drop drag. Karpitschka et al. measured interactions between nearby drops through simultaneous substrate deformations. Bottone and Seeger found a low-friction trace left by successive drops on liquid-infused surfaces. The present observable is the transverse stability of a follower on a pair of relaxing gel ridges.",
+      "recommended_solving_method": "Combine interferometry of the wake with transverse force mapping and release tests at matched wake ages.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a transient deformation in a soft solid can destabilize and select the lateral trajectories of successive droplets.",
+        "deletion_test": "A disturbed drop returns to a path or drifts away according to its physical interaction with the gel even if no one maps the force.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1039/D4SM01041H",
+          "first_author": "Xue",
+          "year": 2025,
+          "title": "Droplets sliding on soft solids shed elastocapillary rails"
+        },
+        {
+          "id": "doi:10.1073/pnas.1601411113",
+          "first_author": "Karpitschka",
+          "year": 2016,
+          "title": "Liquid drops attract or repel by the inverted Cheerios effect"
+        },
+        {
+          "id": "doi:10.1021/acs.langmuir.3c00289",
+          "first_author": "Bottone",
+          "year": 2023,
+          "title": "Droplet Memory on Liquid-Infused Surfaces"
+        }
+      ]
+    },
+    "area": "Physics - dynamic wetting of soft materials"
+  },
+  "distinct_from_units": [
+    "Q-GEN-14"
+  ],
+  "statement_sha256": "7e64408b46622eda2209fd3fab92f4cfd3385b88479d8ee09132f33dc10069d9"
+}

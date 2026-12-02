@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-14-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do Camponotus mus nurse ants give individual pupae longer at a warm nest site if",
+  "statement": "Do Camponotus mus nurse ants give individual pupae longer at a warm nest site if those pupae missed more of their preceding daily warm period, even after the pupae's temperatures have equalized?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - social insect development and thermal regulation",
+      "question": "Do Camponotus mus nurse ants give individual pupae longer at a warm nest site if those pupae missed more of their preceding daily warm period, even after the pupae's temperatures have equalized?",
+      "alternatives": [
+        "Can nestmate pupae brought to the same current temperature receive different subsequent warming according to their own recent thermal histories?",
+        "Within a mixed brood cared for by the same workers, does the next day's warm-site residence compensate for warmth missed by a particular pupa?"
+      ],
+      "motivation": "Workers routinely move brood to different temperatures over the day, and pupal thermal fluctuations affect later development. A common nurse schedule could regulate all brood together. Alternatively, information that persists in each pupa or cocoon could lead workers to compensate individual thermal deficits.",
+      "presuppositions": [
+        "Nestmates of comparable age and initial developmental stage can experience different durations of the ordinary warm period while staying within the colony's normal temperature range.",
+        "At reunion, current pupa and cocoon temperatures, position, humidity, handling, odor transferred by containers and prior contact with nurses are comparable. Workers in the test have no knowledge of group assignment.",
+        "Cocoons can be distinguished without markings altering pickup, and workers have access to both sites. Colony-level replication and tracking individual residence are feasible."
+      ],
+      "answer_test": "Assign same-stage nestmates within each colony to different portions of the normal warm interval, keeping all other conditions matched. After temperature equilibration, mix them at one circadian phase with nurses unfamiliar with their histories. Measure cumulative warm-site residence over the next full cycle, with chamber side, marking and initial position counterbalanced. A gradient in residence with the amount of warming missed supports individual compensation in direction. Equal residence within a useful bound despite normal brood transfers supports a common schedule in this regime. Track developmental stage at reunion, because a cue of stage or altered activity could mediate the response. A separate developmental endpoint would be needed to show a benefit.",
+      "significance": "The result would identify whether a colony regulates brood temperature only through its shared daily routine or can correct differences between individuals in the same brood.",
+      "nearest_prior": "Roces and Núñez observed circadian brood translocation and entrainment or masking by whole-nest temperature cycles. Falibene and colleagues measured how pupal temperature schedules affected later brain development. The distinguishing comparison gives individual pupae different recent histories and then puts them under the same nurses at the same time.",
+      "recommended_solving_method": "Randomize thermal histories within colonies and track individual brood placement through a complete nursing cycle.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether social care compensates for individual differences in the temperature histories of developing ants.",
+        "deletion_test": "Nurses still carry real pupae between nest sites, and different pupae experience the consequences, whether or not anybody tracks them.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1007/BF00377006",
+          "first_author": "Roces",
+          "year": 1989,
+          "title": "Brood translocation and circadian variation of temperature preference in the ant Camponotus mus"
+        },
+        {
+          "id": "doi:10.1111/j.1365-3032.1996.tb00846.x",
+          "first_author": "Roces",
+          "year": 1996,
+          "title": "A circadian rhythm of thermal preference in the ant Camponotus mus: masking and entrainment by temperature cycles"
+        },
+        {
+          "id": "doi:10.3389/fnbeh.2016.00073",
+          "first_author": "Falibene",
+          "year": 2016,
+          "title": "Daily Thermal Fluctuations Experienced by Pupae via Rhythmic Nursing Behavior Increase Numbers of Mushroom Body Microglomeruli in the Adult Ant Brain"
+        }
+      ]
+    },
+    "area": "Biology - social insect development and thermal regulation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-14"
+  ],
+  "statement_sha256": "da19b9a25b34ba5a22c886be2f69ba2d338df74c3b244689192d01f578634e2d"
+}
