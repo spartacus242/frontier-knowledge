@@ -1,0 +1,243 @@
+{
+  "unit": "Q-GEN-19",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.171.0-alpha.13.2",
+  "fresh_context": true,
+  "tokens": 14390864,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Cell and plant physiologists, hematologists, gastric motility researchers and experimental soft-matter physicists assessing research questions",
+    "text": "For the alga, the test changes which flagellum experiences the larger fluid load and tracks each flagellum's full contour. Changes in the shape of a beating flagellum can alter projected length without any structural remodeling. For the pea, a seed that grows faster could receive more carbon from every source. Moving the gas source between seeds and comparing each recipient with its contribution under uniform labeling isolates the effect of source position. Gas-phase tracing also avoids confusing carbon retained by the source seed with carbon that has made a round trip through the pod wall.\n\nFor sickle cells, equilibrium oxygen saturation cannot tell how much oxygen a neighbor receives on the relevant timescale. Comparing the measured, polymer-associated flux with the receiver's oxygen sensitivity can rule out a meaningful delay before undertaking a paired-cell study. For gastroparesis, an electrical wave collision motivates looking for a mechanical one. Tracking both wall motion and individual food particles when the meeting site changes distinguishes prolonged residence from immediate arrival or an anatomical pocket.\n\nFor the colloidal crystal, attraction between pre-existing dislocations leaves open whether two nearby impurities favor paying the energetic cost of having one bound to each. A reversal in equilibrium probabilities would answer that question. Isolated captures and trapped defects left by preparation would not. The initial duplicate screen covered 240 indexed entries and 95 prior Q-GEN questions. All five proposals await independent review."
+  },
+  "started": "2026-12-02T13:12:45Z",
+  "finished": "2026-12-02T13:24:32Z",
+  "candidates": [
+    {
+      "domain": "Biology - organelle size control and algal motility",
+      "headline": "Can unequal mechanical loads give one alga two persistently different flagellar lengths?",
+      "question": "In nondividing wild-type Chlamydomonas reinhardtii with both flagella intact, can sustained preferential loading of one beating flagellum produce a persistent difference in structural length that reverses when the more heavily loaded side is exchanged?",
+      "alternatives": [
+        "Can an intact flagellum's local fluid load shift its maintained length relative to its partner despite their common cytoplasm?",
+        "Does exchanging the load on the two sides of an alga reverse a late difference between the full contour lengths of its flagella?"
+      ],
+      "motivation": "After unilateral flagellar loss, Chlamydomonas can restore equal lengths. Applied flow can also load its two flagella unequally and affect their coordination. Whether persistent local mechanical demand can bias structural length despite the cell's equalizing response is a separate question.",
+      "derivation": "Ludington and colleagues characterized size equalization after one flagellum was severed. Keeping both flagella intact while reversing a persistent difference in fluid load tests whether mechanical environment enters the length-control process.",
+      "presuppositions": [
+        "Cells can be held without adhesion to a flagellum or damage, with the eyespot providing a reference for cis and trans identity. The difference in force on the two flagella can be calibrated from the applied flow and observed beating.",
+        "A directional bias in load can be maintained for several length-relaxation times while both flagella remain intact and beating. Light, medium, cell-cycle state and total mechanical exposure can be matched.",
+        "True contour length can be measured despite waveform and out-of-plane motion, including during brief common-flow readouts too short for remodeling. Breakage, shedding and regrowth are observable."
+      ],
+      "answer_test": "Randomize the order in which the heavier load falls on each side and include symmetric-flow, sham and recovery intervals. Track both contours and beats in individual cells long enough to compare late differences with spontaneous fluctuations. Estimate the signed cis-minus-trans length difference at baseline and after each direction of bias. A stable, reversible difference beyond the measurement uncertainty and baseline side bias would support local load-dependent maintenance. A transient change in projected length or a change following breakage is inconclusive. With verified sustained force asymmetry, a competent length-control response and adequate observation time, a null bounds the effect over the tested load range. A positive result would not by itself identify a force sensor or show adaptation improves swimming.",
+      "significance": "Evidence that external load can sustain unequal lengths would introduce a local environmental input into the control of paired organelles supplied by the same cell.",
+      "nearest_prior": "Ludington and colleagues studied equalization after severing. Wei and colleagues measured coordination under biased oscillatory load. Bauer and colleagues analyzed spontaneous length fluctuations and their implications for motility. The proposed test asks whether differential load itself can drive a maintained structural difference.",
+      "recommended_solving_method": "Combine side-resolved force calibration with longitudinal flagellar contour tracking during a counterbalanced load reversal.",
+      "depth": {
+        "object_test": "The answer would be a fact about how external mechanical demand influences the lengths of two organelles in the same cell.",
+        "deletion_test": "The flagella experience fluid forces and maintain or change their physical lengths independently of a published size-control model.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.cub.2012.09.040",
+          "first_author": "Ludington",
+          "year": 2012,
+          "title": "Organelle Size Equalization by a Constitutive Process"
+        },
+        {
+          "id": "doi:10.7554/eLife.86102",
+          "first_author": "Wei",
+          "year": 2024,
+          "title": "The younger flagellum sets the beat for Chlamydomonas reinhardtii"
+        },
+        {
+          "id": "doi:10.1016/j.isci.2021.102354",
+          "first_author": "Bauer",
+          "year": 2021,
+          "title": "Analysis of biological noise in the flagellar length control system"
+        }
+      ]
+    },
+    {
+      "domain": "Biology - plant carbon allocation during seed development",
+      "headline": "Does a pea pod return recycled carbon preferentially to the seed that released it?",
+      "question": "In an illuminated, filling pea pod, does carbon dioxide entering the shared cavity at one seed's surface and fixed by the pod wall contribute more to that seed than expected from its share of uniformly supplied cavity carbon?",
+      "alternatives": [
+        "When the site of carbon dioxide release moves from one pea seed to another, does the largest excess of wall-recycled carbon move to the new source seed?",
+        "Does a seed's position as the emitter predict its share of carbon returned from the pod wall after accounting for its normal strength as a sink?"
+      ],
+      "motivation": "Pea seeds release carbon dioxide as they respire. The illuminated pod wall can recapture cavity carbon and supply organic carbon to developing seeds. Whole-pod recycling does not reveal whether a shared cavity pools the seeds' contributions or whether local fixation and export tend to return carbon to its source position.",
+      "derivation": "Flinn and colleagues traced carbon exchange between the pea pod and its seeds. Varying the source position inside one shared cavity asks whether the route preserves spatial information through gas transport, fixation and export.",
+      "presuppositions": [
+        "Attached pods of comparable cultivar, developmental stage and seed geometry can be studied. A tracer confined to the gas phase can represent the location and rate of natural respiratory release without providing a direct vascular label.",
+        "Local tracer delivery can preserve native carbon dioxide concentration, pressure, temperature and light. Leaks, delivery-induced mixing and gas that escapes the pod can be measured or bounded.",
+        "The amount of label fixed directly by a seed or its coat can be bounded separately from carbon fixed first by the pod wall. Ordinary differences among seeds in size and carbon import can be estimated."
+      ],
+      "answer_test": "In matched pods, reciprocally assign different seed positions as the source of a distributed gas-phase tracer pulse. Include a uniform-cavity pulse at matched total dose. Map early labeling of wall regions, seed coats and embryos, then measure absolute tracer carbon in organic storage fractions of each seed during the chase. Compare each position's recovered share with its own uniform-label baseline. An excess following the source seed across position reversals would support local return, provided direct seed fixation and label leakage cannot explain it. Geometry and vascular connections could suffice. A precise null under measurable wall export bounds source-specific recycling. A localized gas release that fails to reproduce native efflux can establish a delivery-site effect only.",
+      "significance": "The result would determine whether a pea fruit redistributes carbon salvaged from respiration through a shared pool or whether individual seeds retain a spatial advantage in recovering it.",
+      "nearest_prior": "Flinn and Pate estimated recycling and transfer at fruit scale. Flinn, Atkins and Pate examined fixation of cavity carbon. Lovell and Lovell studied seed import from labeled carpel tissue. None of those comparisons independently varied the location of gas release to distinguish source identity from seed sink strength.",
+      "recommended_solving_method": "Use reciprocal source-location tracing with uniform-label controls and a time-resolved carbon balance across wall and seeds.",
+      "depth": {
+        "object_test": "The answer would be a fact about the route taken by recycled respiratory carbon among siblings in a developing fruit.",
+        "deletion_test": "Carbon dioxide moves through the cavity, is fixed, and contributes to the growth of particular seeds regardless of the availability of isotopic tracers.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1093/jxb/21.1.71",
+          "first_author": "FLINN",
+          "year": 1970,
+          "title": "A Quantitative Study of Carbon Transfer from Pod and Subtending Leaf to the Ripening Seeds of the Field Pea (Pisum arvense L.)"
+        },
+        {
+          "id": "doi:10.1104/pp.60.3.412",
+          "first_author": "Flinn",
+          "year": 1977,
+          "title": "Significance of Photosynthetic and Respiratory Exchanges in the Carbon Economy of the Developing Pea Fruit"
+        },
+        {
+          "id": "doi:10.1111/j.1399-3054.1970.tb06421.x",
+          "first_author": "Lovell",
+          "year": 1970,
+          "title": "Fixation of CO2 and Export of Photosynthate by the Carpel in Pisum sativum"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - sickle cell disease and microvascular oxygen transport",
+      "headline": "Can sickling in one red blood cell briefly delay sickling in its neighbor?",
+      "question": "Can the onset of hemoglobin S polymerization in one partially deoxygenated human red blood cell reduce oxygen loss from a nearby sickle cell enough to delay polymer formation there on the timescale of microvascular transit?",
+      "alternatives": [
+        "At the same external oxygen extraction and cell spacing, does polymer onset in an upstream sickle cell change when a neighboring cell first forms polymer?",
+        "Can the change in oxygen unloading when one red cell begins to polymerize reduce the fraction of nearby sickle cells that polymerize before leaving a capillary-length passage?"
+      ],
+      "motivation": "Single-cell studies connect hemoglobin S polymer to oxygen saturation, and capillary transport models predict diffusive coupling of neighboring cells. Polymer can also impede diffusion inside a sickle cell. The sign, magnitude and duration of any change in outward oxygen flux at polymer onset therefore need to be measured before inferring an effect on a second cell.",
+      "derivation": "Single-cell polymer and oxygen-unloading results motivate a two-cell test in a finite, shared oxygen environment. The unresolved quantity is a change in a neighbor's probability of polymerizing before transit ends.",
+      "presuppositions": [
+        "Polymer onset can be measured independently of hemoglobin oxygen saturation, and the oxygen balance can resolve the incremental flux against ordinary unloading at matched starting saturation, unloading rate and hemoglobin content.",
+        "Physiologically relevant spacing, flow, wall oxygen extraction and transit times can be represented with physically separate, unruptured human HbSS cells. Receiver cells have comparable starting oxygenation and remain at risk of new polymer formation.",
+        "Cell contact, changes in transit caused by cell stiffening, flow obstruction, and exchange of nonoxygen solutes can be controlled or distinguished from oxygen coupling."
+      ],
+      "answer_test": "First measure sender oxygen loss around independently observed polymer onset and compare with as-yet unpolymerized senders at matched pre-event conditions. Use the upper bound on additional oxygen over the transit interval and the receiver's binding capacity to bound even complete transfer. Calibrate how small oxygen perturbations affect receiver onset probability. If the budget permits an effect, compare pairs with a common oxygen path against a matched bypass at the same wall extraction. Track extracellular oxygen, receiver saturation and polymer onset. Replay the measured oxygen perturbation without the sender. Slower receiver desaturation followed by fewer onsets during transit, reproduced on replay, supports the proposed mechanism. A missing or insufficient flux can rule it out in that regime. Equilibrium saturation, altered cell shape or shared exposure to hypoxia alone cannot establish intercellular protection.",
+      "significance": "A detectable delay would identify a local chemical effect opposing the mechanical consequences of an early sickling event. A quantitative bound could justify omitting this coupling from models over the tested transit times and spacings.",
+      "nearest_prior": "Di Caprio and colleagues measured single-cell oxygen-saturation populations related to polymer. Makhijani and colleagues modeled oxygen unloading from a sickle cell including the effect of polymer on diffusion. L\u00fccker and colleagues modeled oxygen sharing between red cells without coupling it to sickle polymer nucleation. The paired-cell timing effect remains the target.",
+      "recommended_solving_method": "First close the single-cell oxygen budget, then test an observed perturbation against the response of a separated receiver cell under a matched flow and oxygen sink.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether a molecular transition inside one diseased red cell changes the timing of that transition in a neighboring cell.",
+        "deletion_test": "Red cells exchange oxygen with their surroundings and hemoglobin can polymerize during transit without a sensor or a transport model.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1914056116",
+          "first_author": "Di Caprio",
+          "year": 2019,
+          "title": "High-throughput assessment of hemoglobin polymer in single red blood cells from sickle cell patients under controlled oxygen tension"
+        },
+        {
+          "id": "doi:10.1016/S0006-3495(90)82446-2",
+          "first_author": "Makhijani",
+          "year": 1990,
+          "title": "Dynamics of oxygen unloading from sickle erythrocytes"
+        },
+        {
+          "id": "doi:10.3389/fphys.2018.00420",
+          "first_author": "L\u00fccker",
+          "year": 2018,
+          "title": "The Relation Between Capillary Transit Times and Hemoglobin Saturation Heterogeneity. Part 1: Theoretical Models"
+        }
+      ]
+    },
+    {
+      "domain": "Medicine - gastric motility in gastroparesis",
+      "headline": "Can colliding stomach contractions trap food away from the outlet in gastroparesis?",
+      "question": "In patients with gastroparesis, do solid food particles have prolonged residence near an interior site where opposing antral contractions repeatedly meet, and does the zone of prolonged residence shift when the meeting site moves?",
+      "alternatives": [
+        "Does a collision between forward and backward stomach contractions create a moving region of particle retention despite preserved contraction strength?",
+        "When two opposing antral waves repeatedly converge at a new site in the same stomach, does food begin dwelling there for longer than at the old site?"
+      ],
+      "motivation": "Electrical waves can collide in human gastroparesis. In ordinary gastric mechanics, contractions drive recirculation and shuttling of food particles. A repeated meeting of opposing mechanical waves in the interior of the antrum could retain solids there or could instead expel them from that region.",
+      "derivation": "Human electrical mapping motivates a check for the corresponding mechanical collision. Shifting the site within the same antrum gives a test of particle retention that is separable from a fixed anatomical pocket or weak peristalsis.",
+      "presuppositions": [
+        "There are patients with repeated mechanical contractions approaching from opposite directions, and sufficiently large spontaneous shifts of their meeting site. An electrical collision alone does not establish either condition.",
+        "The stomach wall and distinguishable, meal-like particles of known initial size and density can be tracked through several cycles in three dimensions. Particle visibility, breakup and exit can be accounted for.",
+        "Collision and comparison epochs can be matched for posture, gastric filling, local contraction strength and pyloric opening. The terminal antrum can be distinguished from the prespecified interior region."
+      ],
+      "answer_test": "Map wall deformation and trajectories of individual solids during the same meal. Identify recurring mechanical meeting sites independently of the particle data. Compare particle dwell times in fixed anatomical bands before and after the site moves and during strength-matched noncollision epochs. Normalize for particle entry into each band and quantify loss from the field, fragmentation, and downstream passage. A zone of multicycle residence that relocates with the meeting site would support a mobile trap. Concentration alone could reflect increased delivery to the band. Replaying the measured waves at different relative phases in a physical model would help test the mechanical explanation. A null requires documented moving collisions, trackable particles and precision to exclude a meaningful dwell-time increase.",
+      "significance": "This would establish whether disordered wave direction can retain solids before they reach the terminal grinding region even when the contraction amplitude is preserved.",
+      "nearest_prior": "O'Grady and colleagues documented colliding electrical waves in gastroparesis. Berry and colleagues mapped normal terminal antral physiology and modeled mixing. Kuhar and colleagues simulated the dynamics of solid particles in the stomach. The proposed endpoint is a prolonged particle residence zone following a measured interior meeting of opposing human contractions.",
+      "recommended_solving_method": "Track meal particles and wall deformation together in patients, then use measured kinematics in a controlled physical replay.",
+      "depth": {
+        "object_test": "The answer would be a fact about how abnormal peristaltic wave directions affect the movement of solid food through a human stomach.",
+        "deletion_test": "Contractions meet and food particles move, linger or leave regardless of how the stomach is imaged.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1053/j.gastro.2012.05.036",
+          "first_author": "O'Grady",
+          "year": 2012,
+          "title": "Abnormal Initiation and Conduction of Slow-Wave Activity in Gastroparesis, Defined by High-Resolution Electrical Mapping"
+        },
+        {
+          "id": "doi:10.1152/ajpgi.00255.2016",
+          "first_author": "Berry",
+          "year": 2016,
+          "title": "Functional physiology of the human terminal antrum defined by high-resolution electrical mapping and computational modeling"
+        },
+        {
+          "id": "doi:10.1098/rsif.2025.0291",
+          "first_author": "Kuhar",
+          "year": 2025,
+          "title": "In silico study of the dynamics of solid food particles in the stomach during gastric digestion"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - defects in two-dimensional colloidal crystals",
+      "headline": "Can two individually neutral impurities jointly stabilize a pair of dislocations in a crystal?",
+      "question": "In a hexagonal crystal of repulsive colloidal spheres, can bringing two dumbbell impurities of a separately calibrated, usually neutral length within several lattice spacings make opposite dislocations bound to the two sites more probable than two neutral sites?",
+      "alternatives": [
+        "Can the preferred defect state at one dumbbell switch when another, equally long dumbbell is brought nearby?",
+        "Does reducing the separation between two individually neutral impurities reverse the probability ratio of a split dislocation dipole to the doubly neutral state?"
+      ],
+      "motivation": "At a single dumbbell impurity, the preferred lattice distortion depends on its length. Opposite dislocations also interact in an undoped crystal. Their mutual attraction alone does not give the free-energy cost of forming two cores bound to particular impurities.",
+      "derivation": "Meester and colleagues measured defect types around isolated dumbbells. Combining that result with measured dislocation pair interactions gives a concrete test of whether a dilute pair of shape impurities can change the preferred local defect state.",
+      "presuppositions": [
+        "Dumbbell lengths, lattice spacing, separation and the angle of the pair relative to the lattice can be calibrated. Select a length band on the short, predominantly neutral side of the isolated-impurity crossover using a separate sample.",
+        "A close pair can be resolved with disjoint Burgers circuits that enclose all of each site's core. The reference grains have matched density and temperature, few unrelated defects, and comparable distances to boundaries.",
+        "Relative state occupancies can approach equilibrium despite the barriers to forming or moving a dislocation. Pair placement or a pinning potential must not itself supply an uncontrolled shear stress."
+      ],
+      "answer_test": "Compare pairs across prespecified near and distant separations in independently prepared grains, with the same weak positional constraints at each separation and with isolated and undoped controls. Trace an external Burgers circuit around each site. Count states with opposite elementary Burgers vectors and states with zero vector at each site, retaining other states in the record. Require the ratio of the first two probabilities to exceed one for close pairs and to lie below one for distant pairs, with uncertainty across grains. Test convergence from preparations initialized with and without a pair, and account for impurity orientation. A ratio change without a reversal shows an interaction but falls short of the proposed switch. Without equilibration the result concerns trapping kinetics. Tracking the approach of other dislocations is necessary before inferring local nucleation.",
+      "significance": "The answer would establish whether the nearby presence of another shape impurity can reverse a crystal's preferred topological defect configuration. That determines when isolated-impurity models cease to describe even a sparse disordered crystal.",
+      "nearest_prior": "Meester and colleagues resolved the length dependence of isolated dumbbells. Eisenmann and colleagues measured the potential between existing dislocations. Chen and colleagues studied collective disorder in crystals with anisotropic impurities. The unresolved comparison is the equilibrium ordering of two local states in a calibrated two-impurity geometry.",
+      "recommended_solving_method": "Use particle-resolved microscopy and repeat equilibrium sampling from both defect configurations, with independent single-site calibration.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the proximity of two material inclusions changes a crystal's preferred topological state.",
+        "deletion_test": "The particles still arrange themselves with or without a Burgers-vector defect around each inclusion even without a microscope or a published classifier.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.133.158202",
+          "first_author": "Meester",
+          "year": 2024,
+          "title": "Dumbbell Impurities in 2D Crystals of Repulsive Colloidal Spheres Trap Dislocations"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.95.185502",
+          "first_author": "Eisenmann",
+          "year": 2005,
+          "title": "Pair Interaction of Dislocations in Two-Dimensional Crystals"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.127.018004",
+          "first_author": "Chen",
+          "year": 2021,
+          "title": "2D Colloidal Crystals with Anisotropic Impurities"
+        }
+      ]
+    }
+  ]
+}
