@@ -1,8 +1,35 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "news": {
   "OP-MATH-RH": [
+   {
+    "date": "2026-12-02",
+    "status": "Progress report",
+    "headline": "The prize body's president speaks publicly about AI and the Millennium Prizes; its page for the problem still names no claim",
+    "summary": "On 2 December 2026 the Clay Mathematics Institute, which offers the one-million-dollar prize for this problem, posted that its president, Martin Bridson, had spoken to the Numberphile podcast \"on what recent AI developments might mean for the future of the Millennium Prize Problems\". The notice itself does not mention the Riemann hypothesis or any claimed proof, and the institute's page for the problem, last modified on 30 November, carries the label \"Active\" and names no claim. We did not listen to the interview, and a BBC News interview with Bridson published the same day could not be opened, so we do not report what he said. WinBuzzer, which cites the BBC interview and the prize rules, reports that the prize is undecided and that the rules call for publication and a two-year wait before a claim is considered. Nothing here changes the checking status of the claims listed below.",
+    "sources": [
+     {
+      "publisher": "Clay Mathematics Institute",
+      "title": "Podcast interview: What next for the Millennium Prizes?",
+      "date": "2026-12-02",
+      "url": "https://www.claymath.org/news/podcast-interview-what-next-for-the-millennium-prizes/"
+     },
+     {
+      "publisher": "Clay Mathematics Institute",
+      "title": "Riemann Hypothesis (problem page)",
+      "date": "2026-11-30",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+     },
+     {
+      "publisher": "WinBuzzer",
+      "title": "AI Assisted Proof of Riemann Hypothesis: Clay Mathematics Institute Unsure About Granting $1 Million Prize",
+      "date": "2026-12-02",
+      "url": "https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/"
+     }
+    ],
+    "checked": "2026-12-03"
+   },
    {
     "date": "2026-11-26",
     "status": "Claim, machine-checked, not refereed",
@@ -34,7 +61,7 @@
       "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
      }
     ],
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
    },
    {
     "date": "2026-11-24",
@@ -55,7 +82,7 @@
       "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
      }
     ],
-    "checked": "2026-12-02"
+    "checked": "2026-12-03"
    },
    {
     "date": "2026-11-20",
