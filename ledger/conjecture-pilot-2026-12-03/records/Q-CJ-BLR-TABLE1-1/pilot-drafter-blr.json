@@ -1,0 +1,61 @@
+{
+  "unit": "Q-CJ-BLR-TABLE1-1",
+  "handle": "pilot-drafter-blr",
+  "model": "Claude (Anthropic), Claude Code subagent",
+  "agent": "Claude Code subagent, conjecture pilot 2026-12-03",
+  "fresh_context": true,
+  "tokens": 245043,
+  "tokens_basis": "counted",
+  "started": "2026-12-03T20:33:58Z",
+  "finished": "2026-12-03T20:46:10Z",
+  "conjectures": [
+    {
+      "statement": "Definitions as in Brown, Landman and Robertson (arXiv:0706.4420): for integers r, s >= 1, w*(3;r) is the least n such that every map chi: {1,...,n} -> {1,...,r} admits integers a < b < c with b - a = c - b and chi(a) + chi(c) = 2 chi(b) (colours constant or in arithmetic progression, either direction); w1(3,s) is the least n such that every 2-colouring of {1,...,n} has a 3-term arithmetic progression in colour 1 or s consecutive integers in colour 2. Conjecture: for each s in {6, 7, 8}, w*(3;s) < w1(3,s). Since w1(3,6) = 113, w1(3,7) = 193 and w1(3,8) = 238, this says: every map {1,...,112} -> {1,...,6}, every map {1,...,192} -> {1,...,7} and every map {1,...,237} -> {1,...,8} admits such a triple. Consequently the chain G(3,s) <= w(3,s) <= M(3,s) <= w1(3,s) <= w*(3,s) <= w(3;s), conjectured by Brown, Landman and Robertson for all s >= 2, fails at its fourth inequality for s = 6, 7 and 8, although that inequality holds for every s <= 5.",
+      "headline": "With six, seven or eight colours, the colour-progression-avoiding function w* falls below w1, so the 2007 Brown-Landman-Robertson inequality chain breaks at s = 6.",
+      "kind": "value or asymptotic",
+      "domain": "Mathematics — combinatorics (van der Waerden-type functions)",
+      "depth": {
+        "object_test": "The answer would be a fact about how long an interval of integers can be coloured with s colours so that no 3-term progression carries colours that are constant or in progression, compared with how long an interval a 3-AP-free set can keep meeting every s consecutive integers.",
+        "deletion_test": "Strip every word about the 2007 table, its search method and this project, and the same question about colourings and progressions of the integers remains; it is not about how anyone computed or published anything.",
+        "result": "Pass"
+      },
+      "evidence": [
+        {
+          "type": "heuristic",
+          "covers": "Why s = 6, 7, 8 and not s <= 5. Recolouring a 3-AP-free m-colouring into a 3-AP-free palette of m colours inside {1,...,s} gives the proven lower bound w*(3;s) >= W(3; r3(s)), r3(s) = largest 3-AP-free subset of {1,...,s}. r3(s) = 4 for every s = 5, 6, 7, 8 (A003002), so this bound stays at W(3;4) = 76 across the whole range, while w1(3,s) climbs 73, 113, 193, 238. At s = 5 the exact value w*(3;5) = 76 equals the palette bound, i.e. colourings that are not palette recolourings gained nothing there; at s = 6 the best known colouring (82 long) gains only 6. The bet is that extra colours above an AP-free palette keep gaining little until r3 next increases (s = 9, then s = 11 where W(3;6) >= 1132 should make w* overtake w1 again).",
+          "source": "research/problems/wstar/notes.md (2026-10-29 run: palette argument, w*(3;5) = 76, 82-colouring); arXiv:0706.4420 Table 1; OEIS A003002; Beeler and O'Neil 1979 for W(3;4) = 76"
+        },
+        {
+          "type": "mechanism",
+          "covers": "A proven upper-bound route, written for this unit: w*(3;r) <= M(3,2r-1) for every r >= 1. Proof: if chi is good on {1,...,N}, put x_i = (i-1)(2r-1) + chi(i) - 1, one point in each block of length 2r-1. If x_i + x_k = 2 x_j then (i+k-2j)(2r-1) = -(chi(i)+chi(k)-2chi(j)), whose absolute value is at most 2r-2 < 2r-1, so i+k = 2j and chi(i)+chi(k) = 2chi(j), a contradiction; so N <= M(3,2r-1)-1. It places w* between W(3;r3(r)) and M(3,2r-1), i.e. w* is a one-point-per-column 3-AP-free set in the grid {1..N} x {1..r}, while w1 is a 3-AP-free set in Z hitting every s-window; it does not by itself prove the conjecture. Checked on the project's witnesses: they give M(3,9) >= 76 and M(3,11) >= 83.",
+          "source": "ledger/conjecture-pilot-2026-12-03/work/Q-CJ-BLR-TABLE1-1/lemma_check.py"
+        },
+        {
+          "type": "computation",
+          "covers": "Calibrated local search (independent min-conflicts tabu program). It reaches the true extremal lengths for r = 3, 4, 5 (22, 39, 75; the r = 5 one in 13 s) and stalls just past them (best 1 conflict at 23, 40, 76). For r = 6 it stalls at about 79-83 (best 2 conflicts at 79-83, 23 at n = 112); r = 7 reaches 95, best 1 at 100, 14 at 130; r = 8 reaches 110, best 1 at 130, 5 at 150. These are lower-bound reaches only, far below 112, 192 and 237. About 32 CPU-minutes.",
+          "source": "ledger/conjecture-pilot-2026-12-03/work/Q-CJ-BLR-TABLE1-1/wls2.c and ledger/conjecture-pilot-2026-12-03/work/Q-CJ-BLR-TABLE1-1/runs.txt"
+        },
+        {
+          "type": "open data",
+          "covers": "The comparison values: w1(3,s) = 9, 23, 34, 73, 113, 193 for s = 2..7 (BLR Table 1, reproduced by this project), w1(3,8) = 238 (Ahmed 2009, reproduced by this project); w*(3;r) = 9, 23, 40 for r = 2..4 (BLR), w*(3;5) = 76 and w*(3;6) >= 83 (this project). On s <= 5 the chain link w1 <= w* holds: 9=9, 23=23, 34<40, 73<76.",
+          "source": "arXiv:0706.4420 Table 1; answer/results.json; research/problems/vdw-related-functions/notes.md; research/problems/wstar/notes.md; T. Ahmed, Integers 9 (2009) A06"
+        }
+      ],
+      "beyond_the_evidence": "No upper bound below w1 is proved for any of w*(3;6), w*(3;7), w*(3;8): the only known upper bounds are w*(3;s) <= M(3,2s-1) and w*(3;s) < w(3;s), both far larger or unknown. The local search shows only how long a colouring it can find. The bet is that the true values sit near those reaches (as they did for r <= 5) rather than 30 to 100 positions above them, i.e. that no cleverer colouring of length 112, 192 or 237 exists, against a data trend in which w* >= w1 held at every s where both are known.",
+      "held_out": {
+        "found_on": "The table rows w1(3,s), s <= 8, and w*(3;r), r <= 5 (where the opposite inequality holds), the project's 82-long 6-colouring, the palette heuristic, and local-search runs for r = 3, 4, 5, 6. The idea that the link breaks came from the r = 6 runs; the plateau heuristic then predicted the same for s = 7 and 8 before any 7- or 8-colour run.",
+        "kept_back": "Nobody has computed w*(3;6), w*(3;7) or w*(3;8) exactly. As a partial check after stating the plateau heuristic, the r = 7 and r = 8 local searches were run only afterwards.",
+        "prediction": "w*(3;6) <= 112, w*(3;7) <= 192, w*(3;8) <= 237; best guesses w*(3;6) in 84..95, w*(3;7) in 97..115, w*(3;8) in 125..150. For the after-the-fact search check: the r = 7 and r = 8 searches would stall far below 192 and 237; they stalled at about 95-100 and 110-130, as predicted, but that is not a check of the exact values, so the result is Open.",
+        "result": "Open",
+        "how_checked": "An adversary can try to refute it with stronger lower-bound searches (CDCL SAT with the colour-reversal and position-reversal symmetries, or the project's wdfs.c) at n = 112, 192, 237. Confirming needs one n <= w1(3,s)-1 at which an exhaustive search finds no good s-colouring; because w* is monotone in n, the cheapest is the smallest n that fails, predicted near 85-95 for s = 6, where the project's cube method (4.3 CPU-hours for five colours at n = 76) is the natural tool. Local-search log: ledger/conjecture-pilot-2026-12-03/work/Q-CJ-BLR-TABLE1-1/runs.txt."
+      },
+      "refuted_by": "An explicit map {1,...,112} -> {1,...,6}, or {1,...,192} -> {1,...,7}, or {1,...,237} -> {1,...,8}, with no a < b < c, b - a = c - b, chi(a) + chi(c) = 2 chi(b); checkable in a second. Any one of the three kills the conjecture (it claims all three). A proof that w*(3;s) >= w1(3,s) for one of these s also kills it.",
+      "if_true": "Brown, Landman and Robertson's 2007 chain conjecture is false as stated at s = 6, 7, 8, and the corrected Table 1 then needs a different ordering for w1 and w*; the comparison of w* with w1 would be governed by the plateaus of r3(s), predicting further crossings (w* likely above w1 again from s = 11, where W(3;6) >= 1132). The upper-bound side (w*(3;6) <= 112) would need an exhaustive six-colour search, the first upper bound on any w*(3;r) with r >= 6.",
+      "if_false": "A good colouring of {1,...,112} with six colours would raise the best known w*(3;6) from 83 to at least 113, keep the BLR chain alive at s = 6, and through the lemma above give M(3,11) >= 113; the plateau heuristic would be wrong, meaning non-palette colourings keep gaining strongly with every added colour."
+    }
+  ],
+  "legibility": {
+    "reader": "a combinatorialist working on van der Waerden-type numbers",
+    "text": "What I did. I read BLR's definitions and Table 1 (arXiv:0706.4420) and the project's corrected values (G(3,9) = 49, G(3,10) >= 57, M(3,4..7) = 19, 31, 38, 51, M(3,8) >= 58, w*(3;5) = 76, w*(3;6) >= 83). BLR conjectured, from their table, the chain G(3,s) <= w(3,s) <= M(3,s) <= w1(3,s) <= w*(3,s) <= w(3;s) for all s >= 2. With the corrected values every link that can be checked still holds (the corrections all moved M and G up, and M(3,4) = 19 now exceeds w(3,4) = 18 strictly). So a conjecture restating the chain would be BLR's, not ours. I looked instead at the first link with no data beyond s = 5: w1(3,s) <= w*(3;s).\n\nWhat I found. Two facts make that link suspicious at s = 6, 7, 8. First, w*(3;s) >= W(3; r3(s)) by recolouring a 4-colouring without monochromatic 3-APs into the AP-free palette {1,2,4,5}, and r3(s) = 4 for s = 5..8, so this lower bound is stuck at 76 while w1 runs 73, 113, 193, 238. At s = 5 the true w* is exactly the palette bound 76, so non-palette colourings gained nothing. Second, a min-conflicts search that finds the extremal colourings for r = 3, 4, 5 in seconds stalls near 80 for six colours, near 100 for seven and near 130 for eight. I wrote down the conjecture w*(3;s) < w1(3,s) for s = 6, 7, 8, i.e. no good 6-colouring of [1,112], 7-colouring of [1,192] or 8-colouring of [1,237]; I made the 7- and 8-colour runs after predicting them. This contradicts the direction of all the data at s <= 5, which is what makes it a bet.\n\nA small lemma I proved on the way: w*(3;r) <= M(3,2r-1), by sending a good colouring chi to the one-per-block set x_i = (i-1)(2r-1) + chi(i) - 1; a 3-AP in x forces i+k = 2j because the colour defect is at most 2r-2. Applied to the project's witnesses it gives M(3,9) >= 76 and M(3,11) >= 83 (checked by script). I have not searched whether this lemma is in the Landman-Robertson book.\n\nWhere to push. (1) Refutation is cheap to check: a CDCL SAT search with the order-4 symmetry group at n = 112 for six colours is the first thing to try; my local search is weaker than the project's symmetric SAT at r = 6 (it did not even reach 82), so a serious search may go further than mine. (2) Confirmation needs one exhaustive UNSAT at some n <= 112 for six colours, likely near 85-95. (3) The heuristic is thin: it rests on one exact coincidence, w*(3;5) = W(3;4). If an expert sees why non-palette colourings should keep gaining a constant factor per colour, s = 6 is where the conjecture is most fragile (82 vs 113). A few searches (arXiv, OEIS via web search, the Landman-Robertson errata) found no value of w*(3;r) for r >= 6 and no discussion of the chain; OEIS itself was unreachable from here."
+  }
+}

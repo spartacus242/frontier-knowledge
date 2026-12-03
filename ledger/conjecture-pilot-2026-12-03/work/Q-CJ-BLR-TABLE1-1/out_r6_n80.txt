@@ -1,0 +1,1 @@
+FAIL n=80 r=6 best=2
