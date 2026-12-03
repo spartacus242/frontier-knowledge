@@ -1,0 +1,159 @@
+{
+  "unit": "Q-CJR-BLR-TABLE1-1-1",
+  "handle": "pilot-research-blr",
+  "model": "claude-opus-5-5",
+  "agent": "Claude Code subagent, conjecture pilot 2026-12-03",
+  "fresh_context": true,
+  "tokens": 233406,
+  "tokens_basis": "counted",
+  "started": "2026-12-03T20:36:00Z",
+  "finished": "2026-12-03T20:58:00Z",
+  "c0": {
+    "depth": {
+      "object_test": "The answer would be a fact about colourings of initial segments of the integers: whether {1,...,112} (6 colours), {1,...,192} (7 colours) and {1,...,237} (8 colours) can be coloured so that no 3-term progression carries colours that are constant or themselves in arithmetic progression.",
+      "deletion_test": "Deleting every mention of the 2007 table, of who computed which value and of this project leaves three finite colouring statements about [1,n] and 3-APs; nothing in them is about how the subject is studied, measured or published.",
+      "result": "Pass"
+    },
+    "quantifiers_explicit": true,
+    "note": "Checked the definitions against arXiv:0706.4420 Section 3 (opened): w*(k;s) there is 'the least positive integer n such that every s-coloring ... admits either a monochromatic k-term arithmetic progression or a k-term arithmetic progression whose colors form an arithmetic progression (increasing or decreasing)', which the draft's condition chi(a)+chi(c) = 2chi(b) with a<b<c, b-a = c-b captures exactly; w1 matches BLR's definition word for word. Every quantifier is written out and the statement reduces to three finite claims. The comparison values w1(3,6) = 113 and w1(3,7) = 193 are BLR's printed values (reproduced by the project); w1(3,8) = 238 rests on Ahmed 2009 plus the project's own UNSAT run. The side claim 'holds for every s <= 5' is true even without the project's unconfirmed upper bound w*(3;5) <= 76, because the classical palette bound w*(3;5) >= W(3;4) = 76 > 73 = w1(3,5) suffices. One wording caution: BLR's chain is a conjecture in the arXiv preprint only; the JCTA version (doi:10.1016/j.jcta.2008.01.005) drops the related functions and the chain, so 'the 2007 chain' should be cited to arXiv:0706.4420 v1 and not to the journal paper."
+  },
+  "c1": {
+    "falsifiable": "Yes",
+    "how": "One explicit colouring kills it: a map {1,...,112} -> {1,...,6} (or {1,...,192} -> {1,...,7}, or {1,...,237} -> {1,...,8}) with no 3-AP whose colours are constant or in AP. Such an object is checked in O(n^2) time, and SAT/CDCL or the project's wdfs.c can search for it directly. Confirmation is also finite: an exhaustive search showing that some n <= 112 admits no good 6-colouring (likewise for 7 and 8). The s = 6 part is plausibly within reach of the project's cube method; the s = 7 and s = 8 parts, whose predicted thresholds are near 100-150 with 7-8 colours, are far harder to confirm exhaustively, so for those two values the conjecture is falsifiable but may stay unconfirmed for a long time."
+  },
+  "c2": {
+    "queries": [
+      {
+        "query": "Brown Landman Robertson \"w*(k;r)\" OR \"w*(3\" colorings arithmetic progression colors in arithmetic progression van der Waerden",
+        "returned": "Only arXiv:0706.4420 itself and unrelated vdW papers; no paper giving values of BLR's w* beyond their Table 1."
+      },
+      {
+        "query": "\"G(3,s) ≤ w(3,s) ≤ M(3,s)\" OR \"w1(3,s) ≤ w*(3,s)\" conjecture Brown Landman Robertson",
+        "returned": "Only the BLR preprint (arXiv PDF, ar5iv, html); no paper restating, proving or refuting the chain."
+      },
+      {
+        "query": "colorings with no 3-term arithmetic progression whose colors form an arithmetic progression rainbow OR colour progression van der Waerden function w* values",
+        "returned": "Rainbow-AP / anti-van der Waerden literature (arXiv:1404.7232, 2102.08995, 1604.08819): all-distinct-colour APs, a different condition; nothing on colour-APs."
+      },
+      {
+        "query": "Brown Landman Robertson \"Bounds on some van der Waerden numbers\" Journal of Combinatorial Theory Series A 2008 cited by",
+        "returned": "The JCTA 115 (2008) 1304-1309 version (opened via core.ac.uk): no w*, M, G, no chain conjecture, Table 1 only w(k,3) and w1(k,3)."
+      },
+      {
+        "query": "\"Ramsey Theory on the Integers\" Landman Robertson second edition research problem colors form an arithmetic progression \"w*\"",
+        "returned": "Gasarch's review and the 2004 errata sheet (opened: no w*, w1(k,s), G or chain); the book's text itself not readable here."
+      },
+      {
+        "query": "Ahmed Kouril Schaal van der Waerden consecutive integers w1(3,8) bounded common difference exact values 2009 2010",
+        "returned": "Ahmed, Integers 9 (2009) A06 (w_d numbers, opened abstract: no w*, no chain) and Ahmed's JIS 'Some more van der Waerden numbers'; no w* values."
+      },
+      {
+        "query": "\"Ramsey Theory on the Integers\" 2014 second edition table of contents chapter arithmetic progressions colors research problems w1 consecutive integers M(k,s)",
+        "returned": "AMS bookstore/post-publication pages and Gasarch notes; no table of contents entry or research problem on w* found."
+      },
+      {
+        "query": "OEIS 9, 23, 40 colorings arithmetic progression colors arithmetic progression (site:oeis.org)",
+        "returned": "No OEIS sequence for w*(3;r) (hits A121385 etc. unrelated). Direct OEIS term search is robots-blocked for this fetcher, so the numeric search was done through the web index only."
+      },
+      {
+        "query": "OEIS 9, 23, 34, 73, 113, 193, 238 van der Waerden consecutive (site:oeis.org)",
+        "returned": "A217237 (Ahmed, mixed vdW numbers w(2,...,2,4,6)) and other vdW sequences; no sequence for w1(3,s) or w*(3;r), no mention of the chain."
+      },
+      {
+        "query": "mathoverflow coloring integers no three-term progression with colors in arithmetic progression monochromatic or arithmetic progression of colors",
+        "returned": "Fox-Hunter arXiv:2606.02541 (three-colour vdW growth; opened, no w*), Brown-Jungic-Poelstra arXiv:1304.1829 (double 3-APs), no MathOverflow thread."
+      },
+      {
+        "query": "\"one element in each block\" OR \"one point in each interval\" 3-term arithmetic progression free set M(k,s) Nathanson blocks van der Waerden",
+        "returned": "BLR and Gasarch notes on 3-free sets; no statement of w*(3;r) <= M(3,2r-1) or of any upper bound on w* other than w(3;r)."
+      },
+      {
+        "query": "\"Bounds on van der Waerden numbers and some related functions\" citations follow-up w1(k,s) M(k,s) G(k,s) computed (extended search)",
+        "returned": "Only copies of the preprint and unrelated vdW papers; no citing work that computes or discusses the related functions."
+      },
+      {
+        "query": "Open Problem Garden OR erdosproblems van der Waerden colors arithmetic progression colours form an arithmetic progression canonical van der Waerden",
+        "returned": "Open Problem Garden vdW category (opened): one problem, Landman's concavity of w(k,l); canonical vdW material; nothing on w* or the chain."
+      },
+      {
+        "query": "scholar Brown Landman Robertson 2007 related functions conjecture w_1(3,s) OR w^*(3 disproved OR counterexample six colors (extended search)",
+        "returned": "Robertson arXiv:1709.07303 (2-large conjecture; opened, no w*), Berger arXiv:1706.01579 (opened, no w*); no refutation or discussion of the chain."
+      },
+      {
+        "query": "site:mathoverflow.net van der Waerden \"colors form an arithmetic progression\" OR \"colours in arithmetic progression\" three-term progression coloring",
+        "returned": "No MathOverflow hit; zero-sum vdW (arXiv:1802.03387) and monochromatic-3-AP papers only."
+      },
+      {
+        "query": "\"w^*(3;6)\" OR \"w*(3;6)\" OR \"w*(3,6)\" van der Waerden six colors progression colors",
+        "returned": "Kim arXiv:2610.32000 (multicolour W(r,k) lower bounds; opened, no w*) and Si arXiv:2610.30711 (Gallai-vdW GW(r;3,3), mono-or-rainbow 3-APs; opened, no w*); no value or bound for w*(3;6)."
+      },
+      {
+        "query": "Wikipedia list of unsolved problems in mathematics Ramsey theory van der Waerden numbers conjectures Landman Robertson",
+        "returned": "Wikipedia unsolved-problems list and vdW number page; BLR chain not listed."
+      },
+      {
+        "query": "additive square-free words bounded alphabet longest word length additive squares Freedman sets of four numbers computation",
+        "returned": "Additive-square literature (Cassaigne-Currie-Schaeffer-Shallit arXiv:1106.5204, Shallit arXiv:2611.24441 infinite additive-square-free word over 6 letters); none with the bounded-partial-sum restriction that w* needs."
+      }
+    ],
+    "nearest": [
+      {
+        "citation": {
+          "id": "arxiv:0706.4420",
+          "first_author": "Brown",
+          "year": 2007,
+          "title": "Bounds on Van der Waerden Numbers and Some Related Functions"
+        },
+        "states": "Defines w*(k;s) and w1(k,s); Table 1 gives w*(3,s) = 9, 23, 40, '>= 75', then '?' and w1(3,s) = 9, 23, 34, 73, 113, 193, then '?'. 'Based on the values in this table, we make the following conjecture (only the last inequality is known to hold).' Conjecture: 'For all s >= 2, G(3, s) <= w(3, s) <= M(3, s) <= w1(3, s) <= w*(3, s) <= w(3; s).' Proposition 3.6(ii) proves M(k,s) <= w*(k;s) <= w(k;s).",
+        "relation": "contradicts it",
+        "difference": "The draft is the negation of BLR's fourth link for s = 6, 7, 8: it bets the published conjecture is false there. BLR give no value or bound for w*(3;s), s >= 6, and no upper bound on w* other than w(3;s)."
+      },
+      {
+        "citation": {
+          "id": "doi:10.1016/j.jcta.2008.01.005",
+          "first_author": "Brown",
+          "year": 2008,
+          "title": "Bounds on some van der Waerden numbers"
+        },
+        "states": "The journal version (J. Combin. Theory Ser. A 115 (2008) 1304-1309) keeps only w(k,3), w1(k,3), w1(k,4) and bounds on w(k,4;2) and w(4;s); its Table 1 is 'Small values of w(k,3) and w1(k,3)'. It does not define w*, M or G and does not state the chain conjecture.",
+        "relation": "neighbour",
+        "difference": "Says nothing about w* or the chain: the chain conjecture survives only in the arXiv preprint, which lowers its profile as a target."
+      },
+      {
+        "citation": {
+          "id": "doi:10.1515/INTEG.2009.007",
+          "first_author": "Ahmed",
+          "year": 2009,
+          "title": "Some new van der Waerden numbers and some van der Waerden-type numbers"
+        },
+        "states": "Exact values of about 30 mixed van der Waerden numbers and a table of w_d numbers (last colour needs an AP of common difference at most d); with d = 1 these include the w1-type values (the project's notes record w1(3,8) = 238 there in Ahmed's notation).",
+        "relation": "neighbour",
+        "difference": "Supplies the comparison value w1(3,8) but nothing on w*(3;r) or on the chain; the draft's new content is entirely on the w* side."
+      },
+      {
+        "citation": {
+          "id": "arxiv:1304.1829",
+          "first_author": "Brown",
+          "year": 2013,
+          "title": "On Double 3-Term Arithmetic Progressions"
+        },
+        "states": "Problem 1: 'Does every increasing sequence of positive integers with bounded gaps contain a double 3-term arithmetic progression?' (indices and values both in AP), equivalent to avoidability of additive squares; computes w*(r,k)-type numbers for double APs (w*(2,3) = 17, w*(3,3) >= 414) and gap-bounded tables.",
+        "relation": "neighbour",
+        "difference": "Different function under the same symbol w*. But it is the structurally nearest literature: a good colouring chi for BLR's w*(3;r) is exactly a word whose difference sequence chi(i+1) - chi(i) has no additive square and whose partial sums stay in a range of width r - 1 (equivalently, x_i = iK + chi(i) has no double 3-AP). No paper found treats that bounded-partial-sum case or gives values for it."
+      }
+    ],
+    "outcome": "Not found"
+  },
+  "c5": {
+    "ambition": 1,
+    "if_yes": "If yes: the fourth link of Brown, Landman and Robertson's arXiv-only 2007 chain conjecture fails at s = 6, 7, 8, a small-values table gets a corrected ordering of w1 and w*, and the draft's r3(s)-plateau heuristic gains one data point; nothing outside small-value van der Waerden-type computation changes.",
+    "if_no": "If no: some 6-, 7- or 8-colouring of length 112, 192 or 237 avoids colour-AP triples, w*(3;s) >= w1(3,s) survives at that s and (through the draft's lemma) M(3,2s-1) gets a better lower bound; again only table entries in one subfield change."
+  },
+  "bears_on": [],
+  "recommended": "Reject",
+  "reason": "C5 (ambition 1). C0 passes, C1 passes and C2 finds the statement not in print (the nearest source states the opposite, as part of BLR's chain conjecture), but either answer only fixes small-value table entries and the status of one link of a low-profile preprint conjecture; both If yes and If no stay inside one subfield, which caps the score at 1 under LEDGER.md Ambition rule 2.",
+  "legibility": {
+    "reader": "a combinatorialist working on van der Waerden-type numbers and Ramsey theory on the integers",
+    "text": "What I checked. I opened arXiv:0706.4420 and confirmed that the draft's definitions of w*(3;s) and w1(3,s) are BLR's, that BLR state the chain G(3,s) <= w(3,s) <= M(3,s) <= w1(3,s) <= w*(3,s) <= w(3;s) as a conjecture for all s >= 2 ('only the last inequality is known to hold'), and that their Table 1 stops at w*(3,5) >= 75 and w1(3,7) = 193. The draft is the negation of the fourth link at s = 6, 7, 8. It is fully quantified and reduces to three finite statements, and one explicit colouring would refute it, so C0 and C1 pass. One correction to the draft's framing: the chain appears only in the arXiv preprint. The JCTA version (115 (2008) 1304-1309), which I opened, drops w*, M, G and the conjecture entirely, so the 'BLR chain' is a low-profile target that later literature never picked up.\n\nC2. I ran 18 queries: the statement and its negation in BLR's notation and in plain words; citing work of both versions; the Landman-Robertson book (only its errata sheet and a review were readable, neither mentions w* or the chain); Ahmed's 2009 w_d paper, the source of w1(3,8) = 238; OEIS through the web index (direct OEIS search is robots-blocked for this fetcher, so no term search on 9, 23, 40, 76 or 9, 23, 34, 73, 113, 193, 238 was possible; no matching sequence turned up through the index); MathOverflow; the Open Problem Garden and Wikipedia lists; recent multicolour vdW, Gallai-vdW and rainbow-AP papers. Nothing gives any value or bound for w*(3;r) with r >= 6, discusses whether w1 <= w* fails, or states the lemma w*(3;r) <= M(3,2r-1). So the outcome is 'Not found': we have not found this stated in print. Two remarks an expert would want. (a) The lemma, though not found in print, is close to BLR's own Proposition 3.3, which recasts M(3,s) as an s-colouring function with colour-AP conditions taken mod s; restricting the colours to [1,r] inside Z/(2r-1) turns a mod-(2r-1) colour AP into a genuine one, so the lemma is a near-immediate corollary (I read Prop. 3.3 only in summary, so this is my reading, not a quotation). (b) The nearest structural literature is not van der Waerden numbers but additive squares: chi is good for w*(3;r) exactly when the word chi(2)-chi(1), chi(3)-chi(2), ... has no additive square (two adjacent blocks of equal length and equal sum) and its partial sums stay in a window of width r-1. Brown-Jungic-Poelstra (arXiv:1304.1829) study the same object without the bounded-partial-sum constraint (double 3-APs in bounded-gap sequences), and Shallit (arXiv:2611.24441, Nov 2026) has just shown an infinite additive-square-free word over a 6-letter alphabet exists. Neither treats the bounded case, but an adversary hunting for long good colourings should know those constructions. Note also the symbol clash: Brown-Jungic-Poelstra's w*(r,k) is a different function, which matters when searching.\n\nC5. I scored Ambition 1 (local). Whichever way it goes, the result fixes entries of one small-values table and the status of one link of a preprint conjecture that nobody has cited or pursued; it changes no model, mechanism or textbook section, and both If yes and If no name nothing outside small-value vdW-type computation, which caps the score at 1 in any case. The plateau heuristic (w* tracks W(3; r3(s)) between jumps of the AP-free palette size r3(s)) is the one idea with any reach, but the conjecture as drafted does not state it. So I recommend Reject at C5. Where this is weak: the novelty search could not read the Landman-Robertson book (2nd ed., 2014) or run a direct OEIS term search; if the book prints w* values for r >= 6, C2 would change, though C5 would not. I did not test C3 or C4 (adversary work); for C4, note that the evidence for s = 7 and 8 is much thinner than for s = 6, and a two-part statement (s = 6 alone) would be easier to confirm, but no rewording raises the ambition score."
+  }
+}

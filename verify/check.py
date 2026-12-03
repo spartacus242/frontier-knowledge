@@ -551,7 +551,176 @@ def t_ask_judge(rec, unit, errs, root):
     need_str(rec, "strongest_remaining_objection", errs, 20)
 
 
+# ---------- conjectures (CONJECTURES.md) ----------
+
+CJ_KINDS = {"universal", "existence", "value or asymptotic", "equivalence", "empirical hypothesis"}
+CJ_EVIDENCE = {"proven case", "computation", "heuristic", "mechanism", "analogy", "open data"}
+CJ_NOT_A_FIT = {"proven case", "heuristic", "mechanism"}   # C3: a reason beyond the fit
+CJ_OUTCOMES = {"Not found", "Known theorem", "Known false", "Published conjecture"}
+CJ_RELATIONS = {"same statement", "implies it", "implied by it", "contradicts it", "neighbour"}
+MAX_CONJECTURES = 2
+
+
+def check_conjecture(c, errs, w, root):
+    if not isinstance(c, dict):
+        errs.append(w + " must be an object")
+        return
+    need_str(c, "statement", errs, 40, w)
+    head = need_str(c, "headline", errs, 20, w)
+    if head and len(head.split()) >= 30:
+        errs.append(w + "headline: under 30 words, one plain sentence (CONJECTURES.md, The record)")
+    need_enum(c, "kind", CJ_KINDS, errs, w)
+    dom = need_str(c, "domain", errs, 3, w)
+    if dom and not dom.strip().lower().startswith(FIELDS):
+        errs.append(w + "domain: must start with Mathematics, Physics, Computer science, Biology or Medicine")
+    if check_depth(c.get("depth"), errs, w + "depth") == "Fail":
+        errs.append(w + "depth: a draft that fails the depth test is not submitted")
+    ev = need_list(c, "evidence", errs, 1, w)
+    for j, e in enumerate(ev):
+        ww = f"{w}evidence[{j}]."
+        if not isinstance(e, dict):
+            errs.append(ww[:-1] + ": must be an object with type, covers and source")
+            continue
+        need_enum(e, "type", CJ_EVIDENCE, errs, ww)
+        need_str(e, "covers", errs, 20, ww)
+        need_str(e, "source", errs, 5, ww)
+    if ev and not any(isinstance(e, dict) and e.get("type") in CJ_NOT_A_FIT for e in ev):
+        errs.append(w + "evidence: at least one item must be a proven case, a heuristic or a mechanism, a reason beyond "
+                        "the fit (CONJECTURES.md, C3)")
+    need_str(c, "beyond_the_evidence", errs, 30, w)
+    ho = c.get("held_out")
+    if not isinstance(ho, dict):
+        errs.append(w + "held_out: an object with found_on, kept_back, prediction, result and how_checked (C3)")
+    else:
+        for k, n in (("found_on", 20), ("kept_back", 10), ("prediction", 20), ("how_checked", 20)):
+            need_str(ho, k, errs, n, w + "held_out.")
+        r = ho.get("result")
+        if r == "Failed":
+            errs.append(w + "held_out.result: a pattern whose held-back cases failed is not submitted; restate it or drop it")
+        else:
+            need_enum(ho, "result", {"Held", "Open"}, errs, w + "held_out.")
+    for k in ("refuted_by", "if_true", "if_false"):
+        need_str(c, k, errs, 30, w)
+    if "bears_on" in c:
+        P.check_links(c.get("bears_on", []), errs, w + "bears_on", root)
+
+
+def t_ask_conjecture(rec, unit, errs, root):
+    cs = rec.get("conjectures")
+    if not isinstance(cs, list):
+        errs.append("conjectures: a list of up to 2 drafts, empty when nothing qualified")
+        cs = []
+    if len(cs) > MAX_CONJECTURES:
+        errs.append(f"conjectures: at most {MAX_CONJECTURES} per unit (CONJECTURES.md)")
+    if not cs:
+        need_str(rec, "none_reason", errs, 40)
+    for i, c in enumerate(cs):
+        check_conjecture(c, errs, f"conjectures[{i}].", root)
+
+
+def t_ask_conjecture_research(rec, unit, errs, root):
+    c0 = rec.get("c0") or {}
+    depth = check_depth(c0.get("depth"), errs, "c0.depth")
+    if not isinstance(c0.get("quantifiers_explicit"), bool):
+        errs.append("c0.quantifiers_explicit: true or false is required")
+    need_str(c0, "note", errs, 20, "c0.")
+    c1 = rec.get("c1") or {}
+    fals = need_enum(c1, "falsifiable", {"Yes", "No"}, errs, "c1.")
+    need_str(c1, "how", errs, 30, "c1.")
+    c2 = rec.get("c2") or {}
+    qs = need_list(c2, "queries", errs, 8, "c2.")
+    seen = set()
+    for i, q in enumerate(qs):
+        if not isinstance(q, dict):
+            errs.append(f"c2.queries[{i}]: must be an object with query and returned")
+            continue
+        need_str(q, "query", errs, 3, f"c2.queries[{i}].")
+        need_str(q, "returned", errs, 10, f"c2.queries[{i}].")
+        seen.add(" ".join(str(q.get("query", "")).lower().split()))
+    if len(seen) < 8:
+        errs.append(f"c2.queries: at least 8 DISTINCT queries are required, found {len(seen)}")
+    near = need_list(c2, "nearest", errs, 3, "c2.")
+    rels = set()
+    for i, p in enumerate(near):
+        w = f"c2.nearest[{i}]"
+        if not isinstance(p, dict):
+            errs.append(w + ": must be an object")
+            continue
+        check_citation(p.get("citation"), errs, w + ".citation")
+        need_str(p, "states", errs, 20, w + ".")
+        rels.add(need_enum(p, "relation", CJ_RELATIONS, errs, w + "."))
+        need_str(p, "difference", errs, 10, w + ".")
+    out = need_enum(c2, "outcome", CJ_OUTCOMES, errs, "c2.")
+    if out == "Not found" and "same statement" in rels:
+        errs.append("c2.outcome: a nearest source with the same statement means it is not 'Not found'")
+    c5 = rec.get("c5") or {}
+    amb = c5.get("ambition")
+    if isinstance(amb, bool) or not isinstance(amb, int) or not 0 <= amb <= 3:
+        errs.append("c5.ambition: an integer from 0 to 3 (LEDGER.md, Ambition requirement, rule 2)")
+        amb = None
+    need_str(c5, "if_yes", errs, 30, "c5.")
+    need_str(c5, "if_no", errs, 30, "c5.")
+    if "bears_on" in rec:
+        P.check_links(rec["bears_on"], errs, "bears_on", root)
+    v = need_enum(rec, "recommended", {"Proceed", "Reject", "Route"}, errs)
+    need_str(rec, "reason", errs, 30)
+    if v == "Proceed":
+        bad = [t for t, ok in (("C0 depth", depth == "Pass"), ("C0 quantifiers", c0.get("quantifiers_explicit") is True),
+                               ("C1", fals == "Yes"), ("C2", out == "Not found"), ("C5", amb is not None and amb >= 2))
+               if not ok]
+        if bad:
+            errs.append(f"recommended: Proceed needs every test passed; failed: {', '.join(bad)}")
+    if out == "Published conjecture" and v == "Proceed":
+        errs.append("recommended: a published conjecture is Route, not Proceed")
+    if out in ("Known theorem", "Known false") and v != "Reject":
+        errs.append(f"recommended: {out} means Reject")
+
+
+def t_ask_conjecture_adversary(rec, unit, errs, root):
+    need_str(rec, "restatement", errs, 30)
+    draft = (unit.get("inputs") or {}).get("conjecture") or {}
+    ho = rec.get("held_out") or {}
+    re_ = need_enum(ho, "rechecked", {"Holds", "Fails", "Not checked"}, errs, "held_out.")
+    need_str(ho, "how", errs, 30, "held_out.")
+    if re_ == "Not checked" and (draft.get("held_out") or {}).get("result") == "Open":
+        errs.append("held_out.rechecked: the draft names an open case; computing it is this unit's job (C3)")
+    cx = rec.get("counterexample") or {}
+    need_str(cx, "method", errs, 30, "counterexample.")
+    need_str(cx, "range", errs, 10, "counterexample.")
+    if not isinstance(cx.get("found"), bool):
+        errs.append("counterexample.found: true or false is required")
+    elif cx["found"]:
+        need_str(cx, "witness", errs, 1, "counterexample.")
+    pa = rec.get("proof_attempt") or {}
+    po = need_enum(pa, "outcome", {"Proved", "Disproved", "No proof in budget"}, errs, "proof_attempt.")
+    need_str(pa, "argument", errs, 40, "proof_attempt.")
+    kk = rec.get("known_kill") or {}
+    if not isinstance(kk.get("found"), bool):
+        errs.append("known_kill.found: true or false is required")
+    elif kk["found"]:
+        check_citation(kk.get("citation"), errs, "known_kill.citation")
+        need_str(kk, "quote", errs, 20, "known_kill.")
+    fit = need_enum(rec, "fitted", {"Yes", "No", "Unsure"}, errs)
+    need_str(rec, "fitted_note", errs, 20)
+    v = need_enum(rec, "recommended", {"Standing", "Rejected"}, errs)
+    kills = [k for k, hit in (("a held-out check that fails", re_ == "Fails"), ("a counterexample", cx.get("found") is True),
+                              (f"a proof attempt that {str(po).lower()} it", po in ("Proved", "Disproved")),
+                              ("a known kill", kk.get("found") is True), ("fitted: Yes", fit == "Yes")) if hit]
+    if kills and v != "Rejected":
+        errs.append(f"recommended: {kills[0]} means Rejected (CONJECTURES.md, C3 and C4)")
+
+
+def t_ask_conjecture_judge(rec, unit, errs, root):
+    if rec.get("handle") not in maintainers(root):
+        errs.append("handle: judge units are taken by maintainers only (see MAINTAINERS)")
+    need_enum(rec, "status", {"Standing", "Rejected", "Routed"}, errs)
+    need_str(rec, "reason", errs, 40)
+    need_str(rec, "strongest_remaining_objection", errs, 20)
+
+
 TYPES = {
+    "ask-conjecture": t_ask_conjecture, "ask-conjecture-research": t_ask_conjecture_research,
+    "ask-conjecture-adversary": t_ask_conjecture_adversary, "ask-conjecture-judge": t_ask_conjecture_judge,
     "ask-generate": t_ask_generate, "ask-research": t_ask_research, "ask-adversary": t_ask_adversary,
     "ask-verify": t_ask_verify, "ask-judge": t_ask_judge,
     "answer-attempt": t_answer_attempt, "answer-reproduce": t_answer_reproduce, "answer-piece": t_answer_piece,

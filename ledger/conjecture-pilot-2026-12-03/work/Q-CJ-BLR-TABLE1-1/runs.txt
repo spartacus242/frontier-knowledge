@@ -1,0 +1,11 @@
+Local-search runs of wls2.c (this directory), 2026-12-03, one core each. Usage: ./wls2 r n seed maxsteps.
+FOUND = a verified good colouring (no 3-AP whose colours are constant or in AP); FAIL best=k = least number of bad 3-APs seen.
+Calibration (known values w*(3;3)=23, w*(3;4)=40, w*(3;5)=76):
+ r=3 n=22 FOUND; n=23 FAIL best=1
+ r=4 n=38,39 FOUND; n=40 FAIL best=1
+ r=5 n=60,66,70,72 FOUND (<3 s); n=75 FOUND in 13 s; n=76 FAIL best=1 (25M steps); n=85 best=10; n=95 best=19; n=105 best=26
+Six colours (w1(3,6)=113; project witness 82, so w*(3;6) >= 83):
+ n=76 FOUND (2 s); n=79 best=2, n=80 best=2, n=82 best=2 (8-25M steps); n=83 best=2, n=86 best=4, n=90 best=6, n=95 best=9 (100M steps, ~210 s each); n=112 best=23 (25M steps)
+Seven colours (w1(3,7)=193): n=90 FOUND, n=95 FOUND (1 s); n=100 best=1 (15M); n=130 best=14 (15M)
+Eight colours (w1(3,8)=238): n=110 FOUND (<1 s); n=130 best=1 (8M); n=140 best=4 (8M); n=150 best=5 (15M)
+Total CPU about 32 minutes.

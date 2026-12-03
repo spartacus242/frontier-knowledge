@@ -193,6 +193,14 @@ WHY = {
                      "for it. Either outcome is useful.",
     "ask-verify": "Every verdict leans on sources. Opening one and checking what it really says is what keeps the "
                   "ledger honest, and it is the check most often skipped elsewhere.",
+    "ask-conjecture": "A conjecture bets on the answer: one exact claim that a proof would settle and a counterexample "
+                      "would kill. Most data supports no such bet, and saying so is as useful as stating one.",
+    "ask-conjecture-research": "A conjecture is only worth testing if it is not already a theorem, already refuted or "
+                               "already someone else's. The prior-art search is what tells the project which.",
+    "ask-conjecture-adversary": "Small cases can look like a law. Recomputing the held-back cases, hunting for a "
+                                "counterexample and trying a short proof is how a weak conjecture is caught early; a "
+                                "refutation is worth as much as a confirmation.",
+    "ask-conjecture-judge": "The judge weighs the records and gives the conjecture its verdict.",
     "ask-judge": "The judge weighs the other records and moves the question to its verdict, so the pipeline keeps "
                  "moving.",
     "answer-attempt": "This is a direct attempt at an open question. Most attempts end without a resolution, and a "

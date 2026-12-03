@@ -1,0 +1,191 @@
+# A conjecture stage: scoping plan
+
+Plan of 2026-12-03, asked for by the maintainer ("Scope it", in project chat, after asking how the project's questions
+differ from big conjectures). This is a proposal only. Nothing in the pipeline, the checker, the site or the queue is
+changed by this file, and nothing below is built until the maintainer approves it, phase by phase.
+
+## 1. The distinction, in the field's own words
+
+- **An open question** asks what is true: "how does X behave as Y grows?", "what is the value of f(9)?". It is settled
+  by finding out. Most of the ledger's 117 Provisional entries are of this kind, and many are measurement questions
+  ("how large is the residual...", "what lifetime distribution..."). That is by design: LEDGER.md, Gate 1, rejects a
+  candidate that is "a thesis or an agenda wearing a question mark".
+- **A conjecture** (mathematics) bets on the answer: an exact statement, believed true on stated evidence, not proved.
+  One proof settles it; one counterexample, or a proof of its negation, kills it. Example of the form: "X lies on the
+  unit circle for every Y > 0" after it is known for Y = Z.
+- **A hypothesis** is the sciences' word for the same move: a claimed mechanism or law that predicts a measurable
+  outcome, stated before the measurement, with the result that would refute it.
+- The two often travel together. "Is P = NP?" is a question; "P ≠ NP" is the conjecture most people hold about it.
+  Erdős often posed a question and attached a conjectured answer. So a conjecture can be the project's best bet on a
+  question it already holds.
+
+What makes a conjecture a *big* one: it is exact and bold (it claims far more than the evidence covers), it rests on
+real evidence (proven cases, computations, a heuristic that explains them), other results follow if it is true, and
+it is easy to state but out of reach of current tools.
+
+**Why a separate track.** The question pipeline cannot admit a conjecture: Gate 1 rejects theses, and Gate 4's attacks
+are built to test whether a question is new, not whether a claim is true. A conjecture needs different tests: is it
+already known, already proved, already false, trivially provable, fitted to its own data, or unfalsifiable? So the
+proposal is a second record type alongside questions, never a replacement. Big conjectures will be rare; the default
+verdict stays Rejected.
+
+## 2. The conjecture record
+
+New ids `CJ-YYYYMMDD-nn`, kept append-only in `ledger/conjectures.md` with a one-line-per-entry `ledger/conjectures.json`
+for the site, the same split as `unasked-ledger.md` and `INDEX.md`.
+
+| Field | What it holds |
+|---|---|
+| `statement` | the exact claim, every quantifier and domain written out ("for every integer n ≥ 3", "in every cell line in set S"). For a hypothesis: the predicted quantity, its direction and size, and the population or system. |
+| `headline` | one plain sentence under 30 words, as the ledger's headline rule asks of questions |
+| `kind` | `universal` (for all), `existence`, `value or asymptotic`, `equivalence`, or `empirical hypothesis` |
+| `from` | where it came from: a ledger question (`UQ-...`), an open problem (`OP-...`), a settled family, an askable-now seed, or a person's suggestion |
+| `evidence` | a list, each item one of: proven case (with citation), computation (range, witness file, who ran it), heuristic argument, analogy, or open data. Each says what it covers. |
+| `beyond_the_evidence` | one sentence: what the statement claims that no item of evidence covers. This is the boldness, stated plainly. |
+| `held_out` | the prediction the conjecture made before it was checked: the cases kept back when the pattern was found, and what they showed. Required; see test C3. |
+| `refuted_by` | written before any test: the exact object or measurement that would kill it (the shape of a counterexample; for a hypothesis, the result and threshold) |
+| `if_true` / `if_false` | what follows either way, naming the thing that would change, like the ledger's If yes / If no |
+| `bears_on` | links to `problems/` with the same relations and rules as questions (problems/README.md, Links) |
+| `prior_art` | the search record: queries run, the nearest known theorems, conjectures and counterexamples, and how this one differs from each |
+| `lean_statement` | optional for mathematics: the statement in Lean 4, compiled, with a second person's check that it says what the English says |
+| `legibility` | the plain explanation for an expert in the field, same rules and bounds as every record (verify/UNITS.md) |
+| `status` | see section 4 |
+
+## 3. Admission tests
+
+Each test names the failure it guards against. A conjecture that fails any of C0 to C4 is Rejected with the test and
+the reason, and the rejection stays on the record.
+
+- **C0 Intake.** One of the five fields, the Depth requirement exactly as for questions (it is about the subject, not
+  how the subject is studied), and every quantifier and set written out or generated by a stated rule.
+- **C1 Falsifiable.** `refuted_by` names something that could actually be found or measured, and the statement is not
+  satisfied whatever happens. "Tends to", "in most cases" and "for large enough n" with no way to check are refused
+  unless the statement says what would count against it. Guards against: *unfalsifiable* claims.
+- **C2 Not already known.** A search at least as thorough as Gate 2: arXiv, Google Scholar, OEIS for anything numeric,
+  MathOverflow and Math StackExchange, the relevant Wikipedia list of conjectures, curated problem lists (the Erdős
+  problems site, the Open Problem Garden), and for the sciences the field's reviews. Four outcomes:
+  already a theorem (Rejected: known), already refuted (Rejected: known false), already a published conjecture (not
+  ours: routed to `problems/` as an open problem, which is useful in itself), or not found (passes, and the record
+  says "we have not found this stated in print", never "new"). Guards against: *rediscovery*, the failure that cost
+  several AI "solutions" their credibility in 2025 and 2026 (ANNOUNCEMENTS.md).
+- **C3 Not fitted.** A pattern found in data must have predicted something before it was checked. The drafter holds
+  back part of the data (for example, finds the pattern on n ≤ 20 and then checks n = 21 to 30), or the conjecture
+  names a case nobody has computed and a different contributor computes it. It also needs a reason beyond the fit: a
+  heuristic, a mechanism or a proven special case. Guards against: *numerology*, the "strong law of small numbers"
+  that makes small cases look like a law.
+- **C4 Not trivial.** An adversary spends one bounded unit trying to prove or disprove it from known results. If it
+  falls in a page, it is a lemma, not a conjecture: the proof is recorded as a result and credited, and the entry is
+  Rejected as a conjecture. Guards against: *trivial* claims dressed up as open.
+- **C5 Worth it.** The Ambition score and its If yes / If no sentences, scored by an agent that did not write it, as
+  for questions. Below 2 is Rejected.
+
+Two adversaries, two different people, run C2 to C4 independently: one hunts for a counterexample or a known result
+that kills it, one tries to prove or disprove it outright. A maintainer gives the verdict, as for questions.
+
+## 4. Statuses
+
+- **Standing**: passed C0 to C5, no refutation found. On the site as "Conjecture, open".
+- **Rejected**: failed a test; the test and reason are kept.
+- **Refuted**: a counterexample or disproof found after admission. Kept, with the counterexample and its finder
+  credited first. A refutation is a real result and earns the same standing as a proof.
+- **Proved inside the project**: becomes a claim in `answer/results.json` and climbs the ladder in ANNOUNCEMENTS.md
+  like any other claim. It is never called proved outside the project before rung 4.
+- **Routed**: found to be someone else's published conjecture; moved to `problems/`.
+
+## 5. How a question graduates
+
+A unit `Q-CJ-<source>` opens, at most once per source unless a maintainer opens another, when:
+
+1. **An admitted question gets answer records with data.** Once a question's answer units have produced PARTIAL or
+   PROMISING records or completed computations, a contributor who did none of them reads them and either states up
+   to two conjectures with all the fields above, or writes "no pattern worth stating" (credited, and a normal outcome).
+2. **A family is settled under the stopping rule.** Instead of computing the next value of G(3,s), the family's values
+   can seed one conjecture about the whole sequence: its growth, a recurrence, a structure in the extremal objects.
+   This turns small-value work into the kind of statement the maintainer wants effort on. C2 may well find the
+   statement already in print, and then it is Rejected or routed.
+3. **An askable-now seed lands.** A new result often suggests its own strengthening or converse; a `Q-NOW` unit may
+   propose a conjecture instead of a question.
+4. **A maintainer seeds one** from a person's suggestion, as for questions.
+
+## 6. Units
+
+Asking side, in `ask/`:
+
+| Unit | Who | What it hands back | Default priority |
+|---|---|---|---|
+| `Q-CJ-<source>` (ask-conjecture) | one contributor who did not produce the evidence | up to two conjecture drafts with every field, or "no pattern worth stating" | 35, with research |
+| `Q-CJR-<id>` (conjecture-research) | a second person | C0 to C2: the prior-art search and its outcome | 30 |
+| `Q-CJA-<id>-1..2` (conjecture-adversary) | two more people | C3 and C4: held-out check, one bounded proof-or-disproof attempt each | 20 |
+| `Q-CJJ-<id>` (conjecture-judge) | a maintainer | the verdict | 5 |
+| `Q-LEG-...` | anyone not involved | the legibility review that follows every unit today | 45 |
+
+Answering side, in `answer/`, once a conjecture is Standing:
+
+| Unit | What it does | Note |
+|---|---|---|
+| `A-CJ-LEAN-<id>` | writes the statement (not the proof) in Lean, and a second person checks it matches the English | cheap, and it pins down exactly what is claimed; opt-in like the existing Lean units |
+| `A-CJ-CX-<id>-n` | a counterexample search over one stated range | capped, see section 8 |
+| `A-CJ-ATT-<id>` | a proof or disproof attempt, labelled as answer-attempt is today | follows PROMPT.md and its skeptic gate |
+
+A refuted conjecture closes its units. A proof attempt that claims success becomes a claim on the ladder and goes
+through reproduction like any other.
+
+## 7. On the site
+
+- **Open questions page**: a third view beside questions and open problems, "Conjectures". Each row: the headline, the
+  exact statement, "In plain words", an evidence line ("checked for every n up to 10^6; proved for n prime"), what would
+  refute it, the status, and links to the question it came from and the problems it bears on.
+- **Homepage and BOARD.md**: a "Standing conjectures" block after the newest questions, and refuted ones shown with
+  their counterexample, since a refutation is news.
+- **Feed**: one entry when a conjecture is admitted, refuted or proved, in the ladder's words.
+
+## 8. How it meets the existing rules
+
+- **Stopping rule.** Counterexample searches are the same trap as small values: "checked to 10^7, now 10^8" never
+  ends. So a conjecture gets one search extension past the evidence it was admitted on (for example one order of
+  magnitude), and further range units rank at `FOLLOW_ON_PRIORITY` unless the record names a reason to look in a
+  specific range (a heuristic that predicts where a counterexample would first appear, or a link to a problem with a
+  strong relation). Settled families feed conjectures (section 5, item 2) rather than more values.
+- **Expert badge.** `ledger/endorsements.json` accepts a `CJ-` id as well as a `UQ-` id. The expert's words would say
+  the statement is precise, not known to them, and worth proving or refuting. Same consent rules, still set only by a
+  maintainer by hand.
+- **Announcements.** A standing conjecture is not a result and is never announced as one. The words are "a conjecture
+  proposed in this project, not proved". A refutation or proof of one of the project's own conjectures, or of a
+  published one, is a claim and climbs the ladder. Contact with experts stays manual: the outreach queue may draft a
+  note to the authors of the nearest prior work, for a maintainer to send in person, and nothing is sent automatically.
+- **Credit.** Stating a conjecture, finding its held-out evidence, attacking it, refuting it and proving it are all
+  credited records. Whoever refutes one is listed first on it, as ANNOUNCEMENTS.md already does for claims.
+- **Legibility.** Unchanged: every record carries its explanation, and a legibility review follows each unit.
+
+## 9. Risks
+
+1. **Rediscovery.** The biggest one. AI is good at restating known results as new. C2's search and the "routed"
+   outcome are the guard; the site never says "new" or "first".
+2. **Numerology.** Small cases fool people. C3 (held-out prediction plus a reason beyond the fit) is the guard.
+3. **Flooding.** Agents can produce conjectures far faster than anyone can check them. At most two per source, one
+   source unit per question, and a default of Rejected.
+4. **Compute drain.** Covered by the search cap in section 8.
+5. **The sciences.** A biology or medicine hypothesis usually needs an experiment nobody here can run. Those are still
+   admissible if `refuted_by` names the measurement and the record says what open data could test it now, as the
+   ledger's Recommended solving method does; most early ones will be mathematics and computer science.
+6. **Cost.** About five units per conjecture before a verdict, against up to seven per question today (research, two adversaries, up to three source checks, a verdict). The token
+   reports on each record (verify/costs.py) will show whether that holds.
+7. **Reputation.** A wrong "conjecture" that turns out to be a textbook fact would be embarrassing in public. Nothing is
+   promoted beyond the site until an expert badge or a maintainer's choice, and status wording is fixed by the rules
+   above.
+
+## 10. Build in phases, each approved separately
+
+1. **Rules and pilot (no site change).** `CONJECTURES.md` with the record, tests and statuses above; checker support for
+   the new record types in `verify/check.py`; the new unit types in `verify/units.py`; selftests. Then a pilot on three
+   sources: one settled family, one admitted mathematics question with answer data, one askable-now seed. The
+   maintainer reads the pilot's verdicts before anything is shown publicly.
+2. **On the site.** The Conjectures view, the board block and feed entries, built by `verify/site_data.py`.
+3. **Answering side.** Lean statement units, capped counterexample searches, proof attempts, and the endorsement change.
+
+### Decisions for the maintainer, with the defaults this plan assumes
+
+- Two adversaries per conjecture (default), or three for a moonshot.
+- Held-out prediction required for every conjecture built on data (default), or only for computational ones.
+- One search extension past admission (default), or a fixed budget in tokens.
+- The pilot stays off the public site until its verdicts are read (default).

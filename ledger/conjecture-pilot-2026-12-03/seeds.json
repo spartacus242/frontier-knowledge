@@ -1,0 +1,17 @@
+{
+  "about": "The pilot's seeds. They are NOT in ask/conjecture-seeds.json, so no unit opens on the live queue; run.py opens them in a throwaway copy.",
+  "seeds": [
+    {"id": "BLR-TABLE1", "source": "settled family", "domain": "Mathematics — combinatorics (van der Waerden-type functions)",
+     "what": "The k = 3 values of G(3,s), M(3,s) and w*(3;r) in Table 1 of Brown, Landman and Robertson (arXiv:0706.4420), with the project's corrections and new values (G(3,9) = 49, G(3,10) = 57, M(3,7) = 51, w*(3;5) = 76, and the rest in answer/results.json). The family is settled under PROMPT.md's stopping rule, so the question is whether the table supports one conjecture about the whole sequence instead of another value.",
+     "read": "answer/results.json; research/problems/vdw-related-functions/notes.md and its claims/ and witness/; research/problems/wstar/notes.md; answer/witness/; arXiv:0706.4420 for the definitions",
+     "added_by": "spartacus242", "produced_by": []},
+    {"id": "A304884", "source": "answer data", "domain": "Mathematics — additive combinatorics",
+     "what": "OEIS A304884, the largest subset of Z_n with no three-term arithmetic progression: the published terms to n = 79 and the project's 21 new terms for n = 80 to 100, each with a witness set. No admitted ledger question has answer data yet, so this research-workstream result stands in for answer data.",
+     "read": "research/problems/cyclic-3ap/notes.md; research/problems/cyclic-3ap/claims/2026-11-25-1/terms.csv and claim.md; https://oeis.org/A304884",
+     "added_by": "spartacus242", "produced_by": []},
+    {"id": "OMEGA-94", "source": "askable now", "domain": "Computer science — algebraic complexity (matrix multiplication)",
+     "what": "The askable-now seed OMEGA-94 in ask/askable-now.json: an upper bound of 9/4 on the exponent of matrix multiplication, valid over every field, attributed to OpenAI and given an independent exposition in arXiv:2611.09716, under expert review. The question is whether the result and its method support a conjecture the result's authors did not state.",
+     "read": "ask/askable-now.json (seed OMEGA-94) and the sources it lists; arXiv:2611.09716",
+     "added_by": "spartacus242", "produced_by": []}
+  ]
+}

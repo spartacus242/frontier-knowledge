@@ -46,6 +46,11 @@ SEED = {
     "answer-check": (None, "one section of a paper, a literature search or one computation"),
     "ask-legibility": (None, "reading one unit's records and writing an explanation; no searches"),
     "answer-legibility": (None, "reading one unit's records and writing an explanation; no searches"),
+    "ask-conjecture": (None, "reading a seed's data, a few searches and code to check the held-back cases"),
+    "ask-conjecture-research": (None, "tests C0, C1, C2 and C5 on one conjecture; like ask-research"),
+    "ask-conjecture-adversary": (None, "one adversary on one conjecture: a held-out check, a counterexample hunt and a "
+                                       "proof attempt"),
+    "ask-conjecture-judge": (None, "one verdict on a conjecture; maintainers only"),
     "answer-formalize": (None, "opt-in; needs Lean 4 and Mathlib (about 11 GB) already set up, and a hard step can take "
                                "hundreds of agent runs"),
 }

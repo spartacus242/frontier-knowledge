@@ -1,0 +1,1 @@
+FAIL n=140 r=8 best=4

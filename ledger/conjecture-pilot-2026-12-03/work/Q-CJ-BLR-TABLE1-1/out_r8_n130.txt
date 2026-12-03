@@ -1,0 +1,1 @@
+FAIL n=130 r=8 best=1
