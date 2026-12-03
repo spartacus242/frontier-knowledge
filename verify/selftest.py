@@ -298,7 +298,10 @@ if not good: FAILS.append(("costs", "", str((solo, all3, m1))))
 q = subprocess.run([sys.executable, "-I", f"{R}/verify/questions_data.py"], capture_output=True, text=True)
 rows = json.loads(q.stdout.split("window.QUESTIONS_DATA = ", 1)[1].rstrip().rstrip(";"))["questions"] if q.returncode == 0 else []
 uids = [n[:-5] for a in ("ask", "answer") for n in os.listdir(f"{R}/{a}/queue") if n.endswith(".json")]
-hit = {u: [r["id"] for r in rows if r["target"] and u.startswith(r["target"])] for u in uids}
+# The same rule as `swarm.py next --unit`: a target that is a unit's exact id selects that unit only (Q-GEN-1 is not
+# Q-GEN-11); any other target selects by shared start.
+sel = lambda u, t: u == t if t in uids else u.startswith(t)
+hit = {u: [r["id"] for r in rows if r["target"] and sel(u, r["target"])] for u in uids}
 g310 = [r for r in rows if any(w["type"] == "answer-piece" and w["units"] == 90 for w in r["work"])]
 good = bool(rows) and all(len(v) <= 1 for v in hit.values()) and len(g310) == 1 and g310[0]["work"][0]["units"] == 90 \
     and g310[0]["work"][0]["retired"] + g310[0]["work"][0]["done"] == 90 and g310[0]["open"] == 0 and g310[0]["target"] == "" \

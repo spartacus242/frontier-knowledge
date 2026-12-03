@@ -104,14 +104,17 @@ def next_unit(kind=None, want_area=None, want_unit=None, formalize=False):
         except (FileNotFoundError, ValueError):
             return (10 ** 6, i["number"])
     out.sort(key=key)
+    # --unit names one unit by its id, or one question's family of units by their shared start. An exact id wins:
+    # Q-GEN-1 must not also select Q-GEN-11.
+    exact = bool(want_unit) and os.path.exists(os.path.join(ROOT, area(want_unit), "queue", want_unit + ".json"))
     for i in out:
         labels = {l["name"] for l in i["labels"]}
         if "maintainers-only" in labels or (kind and f"type:{kind}" not in labels) \
                 or (want_area and f"area:{want_area}" not in labels):
             continue
         uid = i["title"][1:i["title"].index("]")]
-        if want_unit and not uid.startswith(want_unit):
-            continue                  # --unit: one unit by its id, or one question's family of units by their shared start
+        if want_unit and (uid != want_unit if exact else not uid.startswith(want_unit)):
+            continue
         try:
             u = unit(uid)
         except FileNotFoundError:
