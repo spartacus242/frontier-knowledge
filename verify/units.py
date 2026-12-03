@@ -34,6 +34,11 @@ Outside claims (answer/outside-claims.json): results posted elsewhere and not ye
     A-CHK-<claim>-n    one bounded check of one claim: its literature, one section as a referee, or one computation
     A-LEAN-<claim>-n   opt-in, for contributors with Lean set up: formalize one step in Lean 4 and Mathlib   -> A-LEAN-<claim>-n-R
     A-LEAN-<claim>-n-R opt-in: someone else recompiles that proof, checks its axioms and whether it says what the step says
+Conjectures (CONJECTURES.md, ask/conjecture-seeds.json): a maintainer's seed opens a drafting unit.
+    Q-CJ-<seed>-1       up to two conjectures stated from the seed's data   -> Q-CJR-<seed>-1-k for each
+    Q-CJR-<seed>-1-k    tests C0, C1, C2, C5 on conjecture k  -> Q-CJA-<seed>-1-k (2 replicas) if Proceed, else the judge
+    Q-CJA-<seed>-1-k    tests C3, C4: held-out check, counterexample hunt, one proof attempt
+    Q-CJJ-<seed>-1-k    the verdict; maintainers only
 Legibility (verify/UNITS.md, "Legibility"): every done unit whose records carry their own explanation opens one review.
     Q-LEG-<unit> / A-LEG-<unit>   someone who did not do the unit reads its records' explanations, flags what an expert
                        could not follow, and appends their own explanation; earlier explanations are never edited
@@ -76,7 +81,10 @@ GEN_STATEMENT = ("Propose five candidate un-asked questions in " + GEN_FIELDS + 
 # Lower number = do it first. Ask units: finish questions that are closest to a verdict before starting new ones.
 DEFAULT_PRIORITY = {"ask-judge": 5, "ask-verify": 10, "ask-adversary": 20, "ask-research": 30, "ask-generate": 40,
                     "answer-reproduce": 50, "answer-piece": 60, "answer-attempt": 200, "answer-impact": 8,
-                    "answer-check": 35, "answer-formalize": 70, "ask-legibility": 45, "answer-legibility": 45}
+                    "answer-check": 35, "answer-formalize": 70, "ask-legibility": 45, "answer-legibility": 45,
+                    # CONJECTURES.md: as for questions, a conjecture closest to its verdict goes first
+                    "ask-conjecture-judge": 5, "ask-conjecture-adversary": 20, "ask-conjecture-research": 30,
+                    "ask-conjecture": 35}
 LINK_BOOST = 20   # an answer-attempt on a question the researcher linked to an open problem moves up by this much
 OPEN_PRIORITY = 300   # direct attempts at routed open problems come after the questions that survived the Ask area
 SCORE = {"Resolved": 1.0, "Partial": 0.5, "Unverified": 0.25, "Unresolved": 0.0}
@@ -445,6 +453,47 @@ def seed_suggestions():
     return ids
 
 
+CONJECTURE_SEEDS = os.path.join(ROOT, "ask", "conjecture-seeds.json")
+CONJECTURE_SOURCES = ("settled family", "answer data", "askable now", "suggestion")
+
+
+def conjecture_seeds():
+    """The seeds in ask/conjecture-seeds.json, in order. Raises ValueError on an entry the pipeline could not use."""
+    if not os.path.exists(CONJECTURE_SEEDS):
+        return []
+    out = json.load(open(CONJECTURE_SEEDS, encoding="utf-8")).get("seeds", [])
+    for s in out:
+        w = f"conjecture-seeds.json {s.get('id')}"
+        if not isinstance(s.get("id"), str) or not s["id"] or not all(ch.isalnum() or ch == "-" for ch in s["id"]):
+            raise ValueError(f"{w}: id must be letters, digits and hyphens")
+        if s.get("source") not in CONJECTURE_SOURCES:
+            raise ValueError(f"{w}: source must be one of {CONJECTURE_SOURCES}")
+        for k, n in (("domain", 3), ("what", 30), ("read", 10), ("added_by", 1)):
+            if len(str(s.get(k, "")).strip()) < n:
+                raise ValueError(f"{w}: {k} must be at least {n} characters")
+        if not s["domain"].strip().lower().startswith(FIVE_FIELDS):
+            raise ValueError(f"{w}: domain must start with one of the five fields")
+    return out
+
+
+def conjecture_unit(s):
+    return {"id": f"Q-CJ-{s['id']}-1", "type": "ask-conjecture", "replicas": 1,
+            "title": f"State a conjecture: {s['what'][:80]}"[:110],
+            "statement": f"From the source below, state up to two conjectures as CONJECTURES.md defines them, each an "
+                         f"exact, falsifiable claim with its evidence, a held-out prediction, what would refute it and "
+                         f"what follows if it is true; or say that no pattern is worth stating. Source ({s['source']}): "
+                         f"{s['what']} Read: {s['read']}",
+            "inputs": {"seed": s["id"], "source": s["source"], "area": s["domain"], "what": s["what"], "read": s["read"],
+                       "how": "Read ask/units/ask-conjecture.md and CONJECTURES.md first."},
+            "distinct_from_handles": list(s.get("produced_by", []))}
+
+
+def seed_conjectures():
+    """One drafting unit per conjecture seed that has none yet; safe to run again (advance runs it)."""
+    units = load_all()
+    return [write(conjecture_unit(s)) for s in conjecture_seeds() if f"Q-CJ-{s['id']}-1" not in units]
+
+
 def gen_tail(uid):
     """The part of a generate unit's id its research units are numbered under: Q-GEN-7 -> 7, Q-GEN-MATH-RH-1 ->
     MATH-RH-1, Q-NOW-RH-LEAN-1 -> NOW-RH-LEAN-1."""
@@ -607,7 +656,7 @@ def legibility_unit(u, units):
 # ---------- advance ----------
 
 def advance():
-    new = seed_problems() + seed_checks() + seed_askable() + seed_suggestions()
+    new = seed_problems() + seed_checks() + seed_askable() + seed_suggestions() + seed_conjectures()
     units = load_all()
 
     def add(u):
@@ -664,6 +713,40 @@ def advance():
                 add({"id": f"Q-JDG-{tail}", "type": "ask-judge", "replicas": 1,
                      "title": f"Judge: {u['statement'][:80]}", "statement": u["statement"],
                      "inputs": {"records": [u["id"]] + deps}, "maintainers_only": True})
+    # Conjectures (CONJECTURES.md): draft -> research -> two adversaries if it may proceed -> the judge.
+    for u in list(units.values()):
+        if not done(u):
+            continue
+        s = subs(u["id"])
+        barred = {"distinct_from_handles": u["distinct_from_handles"]} if u.get("distinct_from_handles") else {}
+        if u["type"] == "ask-conjecture":
+            tail = u["id"][len("Q-CJ-"):]
+            rec = next(iter(s.values()))
+            for k, c in enumerate(rec.get("conjectures", []), 1):
+                add({"id": f"Q-CJR-{tail}-{k}", "type": "ask-conjecture-research", "replicas": 1,
+                     "title": f"Research a conjecture: {c['headline'][:80]}"[:110], "statement": c["statement"],
+                     "inputs": {"conjecture": c, "area": c.get("domain", ""), "drafting_unit": u["id"]},
+                     "distinct_from_units": [u["id"]], **barred})
+        elif u["type"] == "ask-conjecture-research":
+            tail = u["id"][len("Q-CJR-"):]
+            rec = next(iter(s.values()))
+            chain = u.get("distinct_from_units", []) + [u["id"]]
+            if rec.get("recommended") == "Proceed":
+                add({"id": f"Q-CJA-{tail}", "type": "ask-conjecture-adversary", "replicas": 2,
+                     "title": f"Attack a conjecture: {u['inputs']['conjecture']['headline'][:80]}"[:110],
+                     "statement": u["statement"],
+                     "inputs": {"conjecture": u["inputs"]["conjecture"], "research_unit": u["id"]},
+                     "distinct_from_units": chain, **barred})
+    for u in list(units.values()):
+        if u["type"] == "ask-conjecture-research" and done(u):
+            tail = u["id"][len("Q-CJR-"):]
+            deps = [f"Q-CJA-{tail}"] if f"Q-CJA-{tail}" in units else []
+            if all(done(units[d]) for d in deps):
+                add({"id": f"Q-CJJ-{tail}", "type": "ask-conjecture-judge", "replicas": 1,
+                     "title": f"Judge a conjecture: {u['inputs']['conjecture']['headline'][:80]}"[:110],
+                     "statement": u["statement"],
+                     "inputs": {"records": u.get("distinct_from_units", []) + [u["id"]] + deps},
+                     "maintainers_only": True})
     # A question that survives its verdict gets answering effort, ranked: Validated before Provisional, and within
     # each by how many adversary attacks it withstood.
     for u in list(units.values()):

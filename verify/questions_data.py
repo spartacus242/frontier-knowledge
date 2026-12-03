@@ -49,6 +49,10 @@ TYPE_WORK = {
     "answer-check": ("check one step of the paper", "agent time, and web search or CPU for some checks, about an hour"),
     "ask-legibility": ("check that an expert could follow a step", "agent time, no searches"),
     "answer-legibility": ("check that an expert could follow a step", "agent time, no searches"),
+    "ask-conjecture": ("state a conjecture from the data", "agent time, some code and web search"),
+    "ask-conjecture-research": ("check whether a conjecture is already known", "agent time and web search, about an hour"),
+    "ask-conjecture-adversary": ("try to refute a conjecture", "agent time, some code and web search, about an hour"),
+    "ask-conjecture-judge": ("judge the conjecture", "agent time"),
     "answer-formalize": ("prove one step in Lean (opt-in)", "Lean 4 and Mathlib already set up (about 11 GB); agent "
                          "time, possibly many runs"),
 }

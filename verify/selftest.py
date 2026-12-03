@@ -541,6 +541,79 @@ good = (UN.review_id("Q-RES-1-1") == "Q-LEG-RES-1-1" and UN.review_id("A-CHK-X-2
 print("ok   legibility review: never by the unit's own contributors, quotes exactly, its own explanation appended; the "
       "chain reads from the question down" if good else "FAIL legibility review\n" + tr[:2000])
 if not good: FAILS.append(("legibility-review", "", ""))
+
+# --- conjectures (CONJECTURES.md): seed -> draft -> research -> two adversaries -> judge; each test refuses as it should ---
+json.dump({"seeds": [{"id": "TST", "source": "settled family", "domain": "Mathematics — combinatorics",
+                      "what": "The values of a test sequence a(n) for n = 1 to 40, computed by two programs.",
+                      "read": "answer/results.json", "added_by": "selftest-maintainer", "produced_by": ["zed"]}]},
+          open(f"{R}/ask/conjecture-seeds.json", "w"))
+adv()
+cj = lambda **ch: dict({"statement": "For every integer n >= 1, a(n) equals the number of divisors of n squared, exactly.",
+                        "headline": "The test sequence counts the divisors of n squared.", "kind": "universal",
+                        "domain": "Mathematics — number theory", "depth": depth,
+                        "evidence": [{"type": "computation", "covers": "a(n) for every n from 1 to 30, two programs", "source": "answer/results.json"},
+                                     {"type": "proven case", "covers": "n prime, where both sides equal 3, proved directly", "source": "arxiv:0706.4420"}],
+                        "beyond_the_evidence": "Every n above 40, where nothing has been computed or proved at all.",
+                        "held_out": {"found_on": "n from 1 to 30, the first part of the data", "kept_back": "n = 31 to 40",
+                                     "prediction": "a(n) = d(n^2) for each of n = 31 to 40", "result": "Held",
+                                     "how_checked": "compared against the two programs' values for n = 31 to 40"},
+                        "refuted_by": "Any n with a(n) different from d(n^2), found by direct computation of both sides.",
+                        "if_true": "The sequence has a closed form and its growth follows that of the divisor function.",
+                        "if_false": "The sequence is not multiplicative in this way and needs another description."}, **ch)
+put("Q-CJ-TST-1", "zed", {"conjectures": [cj()]}, "REJECTED")                                         # produced the seed's data
+put("Q-CJ-TST-1", "amy", {"conjectures": [cj()] * 3}, "REJECTED")                                     # more than two
+put("Q-CJ-TST-1", "amy", {"conjectures": []}, "REJECTED")                                             # none, with no reason
+put("Q-CJ-TST-1", "amy", {"conjectures": [cj(evidence=[cj()["evidence"][0]])]}, "REJECTED")           # only a fit (C3)
+put("Q-CJ-TST-1", "amy", {"conjectures": [cj(held_out=dict(cj()["held_out"], result="Failed"))]}, "REJECTED")
+put("Q-CJ-TST-1", "amy", {"conjectures": [cj(headline="word " * 30)]}, "REJECTED")                   # headline too long
+put("Q-CJ-TST-1", "amy", {"conjectures": [cj(), cj(held_out=dict(cj()["held_out"], result="Open"))]})
+adv()
+qs = [{"query": f"divisors of n squared sequence query {k}", "returned": "nothing that states this identity"} for k in range(8)]
+cite = lambda t: {"id": "arxiv:0706.4420", "first_author": "Brown", "year": 2007, "title": t}
+near = [{"citation": cite("Some functions related to van der Waerden numbers"), "states": "values of G, M and w* for small s",
+         "relation": "neighbour", "difference": "a different function entirely"}] * 3
+res = lambda **ch: dict({"c0": {"depth": depth, "quantifiers_explicit": True, "note": "every quantifier is written out in the statement"},
+                         "c1": {"falsifiable": "Yes", "how": "one n with a(n) different from d(n^2) would refute it"},
+                         "c2": {"queries": qs, "nearest": near, "outcome": "Not found"},
+                         "c5": {"ambition": 2, "if_yes": "The sequence gets a closed form that people would use.",
+                                "if_no": "The sequence needs a new description, which is itself a finding."},
+                         "recommended": "Proceed", "reason": "Every test passed and the statement was not found in print."}, **ch)
+put("Q-CJR-TST-1-1", "amy", res(), "REJECTED")                                                        # the drafter
+put("Q-CJR-TST-1-1", "ben", res(c5=dict(res()["c5"], ambition=1)), "REJECTED")                       # Proceed below ambition 2
+put("Q-CJR-TST-1-1", "ben", res(c2=dict(res()["c2"], outcome="Known theorem")), "REJECTED")          # a known theorem is Reject
+put("Q-CJR-TST-1-1", "ben", res(c2=dict(res()["c2"], nearest=[dict(near[0], relation="same statement")] * 3)), "REJECTED")
+put("Q-CJR-TST-1-1", "ben", res(c2=dict(res()["c2"], queries=qs[:7])), "REJECTED")
+put("Q-CJR-TST-1-1", "ben", res())
+put("Q-CJR-TST-1-2", "ben", res(c2=dict(res()["c2"], outcome="Published conjecture"), recommended="Route",
+                               reason="The statement is a published conjecture, so it goes to the open problems."))
+adv()
+uq = UN.load_all()
+ad = lambda **ch: dict({"restatement": "a(n) is the divisor count of n squared for every positive integer n",
+                        "held_out": {"rechecked": "Holds", "how": "my own program recomputed a(n) and d(n^2) for n = 31 to 40"},
+                        "counterexample": {"method": "computed both sides with my own program", "range": "n up to 10^5", "found": False},
+                        "proof_attempt": {"outcome": "No proof in budget", "argument": "Multiplicativity of a(n) is not known, so the reduction to prime powers stalls."},
+                        "known_kill": {"found": False}, "fitted": "No", "fitted_note": "it holds well outside the range it was found on",
+                        "recommended": "Standing"}, **ch)
+put("Q-CJA-TST-1-1", "ben", ad(), "REJECTED")                                                         # the researcher
+put("Q-CJA-TST-1-1", "cat", ad(counterexample={"method": "computed both sides with my own program", "range": "n up to 10^5",
+                                               "found": True, "witness": "n = 4096"}), "REJECTED")   # a counterexample, yet Standing
+put("Q-CJA-TST-1-1", "cat", ad(proof_attempt={"outcome": "Proved", "argument": "x" * 50}), "REJECTED") # a one-page proof is a lemma
+put("Q-CJA-TST-1-1", "cat", ad())
+put("Q-CJA-TST-1-1", "dan", ad(fitted="Unsure", fitted_note="the range is short for a divisor-type identity"))
+adv()
+uq = UN.load_all()
+put("Q-CJJ-TST-1-1", "dan", {"status": "Standing", "reason": "x" * 50, "strongest_remaining_objection": "x" * 30}, "REJECTED")
+put("Q-CJJ-TST-1-1", "selftest-maintainer", {"status": "Standing", "reason": "Every test passed, both adversaries found nothing.",
+                                             "strongest_remaining_objection": "The computation reaches only 10^5."})
+good = (uq["Q-CJ-TST-1"]["distinct_from_handles"] == ["zed"] and uq["Q-CJ-TST-1"]["type"] == "ask-conjecture"
+        and "Q-CJA-TST-1-1" in uq and uq["Q-CJA-TST-1-1"]["replicas"] == 2
+        and uq["Q-CJA-TST-1-1"]["distinct_from_units"] == ["Q-CJ-TST-1", "Q-CJR-TST-1-1"]
+        and "Q-CJA-TST-1-2" not in uq and "Q-CJJ-TST-1-2" in uq                    # a routed conjecture goes straight to the judge
+        and uq["Q-CJJ-TST-1-1"]["maintainers_only"] and "Q-LEG-CJ-TST-1" in uq
+        and UN.priority(uq["Q-CJJ-TST-1-1"]) < UN.priority(uq["Q-CJA-TST-1-1"]) < UN.priority(uq["Q-CJR-TST-1-2"]) < UN.priority(uq["Q-CJ-TST-1"]))
+print("ok   conjectures: a seed opens a draft; research, two adversaries and a maintainer's verdict follow; each test "
+      "refuses a record that skips it" if good else "FAIL conjectures")
+if not good: FAILS.append(("conjectures", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

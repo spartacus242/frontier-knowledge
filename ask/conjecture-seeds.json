@@ -1,0 +1,8 @@
+{
+  "about": "Sources that open a conjecture drafting unit, Q-CJ-<id>-1 (CONJECTURES.md). A maintainer adds one by pull request. source is one of: settled family, answer data, askable now, suggestion. read lists the files and sources the drafter reads. produced_by lists handles who produced the data, who may not draft from it.",
+  "example": {"id": "BLR-TABLE1", "source": "settled family", "domain": "Mathematics — combinatorics",
+              "what": "The values of G(3,s), M(3,s) and w*(3;r) in Table 1 of arXiv:0706.4420, with the project's corrections.",
+              "read": "answer/results.json, research/problems/vdw-related-functions/notes.md",
+              "added_by": "spartacus242", "produced_by": []},
+  "seeds": []
+}
