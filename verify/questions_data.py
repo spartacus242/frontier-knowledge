@@ -19,7 +19,8 @@ split into ninety pieces is one row. Four kinds of question, each read from the 
 plus one row for the standing unit that asks for new questions in the five fields. A problem's row also carries its
 "Latest info" items from problems/news.json (see problems/README.md).
 
-"target" is what the page's per-question agent prompt passes to `python3 verify/swarm.py next --unit <target>`:
+"target" is what the page's per-question agent prompt passes to `python3 verify/swarm.py next --unit <target>`
+(an exact unit id selects that unit only; anything else selects every unit whose id starts with it):
 a unit id, or the shared start of a family of ids. It is set only when it selects units of that question and no
 others, and only while one of them is unfinished.
 """
