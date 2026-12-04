@@ -1,13 +1,13 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "news": {
   "OP-MATH-RH": [
    {
     "date": "2026-12-02",
     "status": "Progress report",
-    "headline": "The prize body's president speaks publicly about AI and the Millennium Prizes; its page for the problem still names no claim",
-    "summary": "On 2 December 2026 the Clay Mathematics Institute, which offers the one-million-dollar prize for this problem, posted that its president, Martin Bridson, had spoken to the Numberphile podcast \"on what recent AI developments might mean for the future of the Millennium Prize Problems\". The notice itself does not mention the Riemann hypothesis or any claimed proof, and the institute's page for the problem, last modified on 30 November, carries the label \"Active\" and names no claim. We did not listen to the interview, and a BBC News interview with Bridson published the same day could not be opened, so we do not report what he said. WinBuzzer, which cites the BBC interview and the prize rules, reports that the prize is undecided and that the rules call for publication and a two-year wait before a claim is considered. Nothing here changes the checking status of the claims listed below.",
+    "headline": "The prize body's president says its rules were drawn up in a pre-AI era; no decision on the prize is reported",
+    "summary": "On 2 December 2026 the Clay Mathematics Institute, which offers the one-million-dollar prize for this problem, posted that its president, Martin Bridson, had spoken to the Numberphile podcast \"on what recent AI developments might mean for the future of the Millennium Prize Problems\". The notice itself does not mention the Riemann hypothesis or any claimed proof, and the institute's page for the problem, last modified on 30 November, carries the label \"Active\" and names no claim. We did not listen to the interview, and a BBC News interview with Bridson published the same day could not be opened, so we rely on two outlets for what he said. WinBuzzer and the International Business Times both report that he told BBC News: \"The rules of the prize were drawn up in a pre-AI era.\" The International Business Times reports that the institute has not decided whether to award the prize, and WinBuzzer, citing the prize rules, that they call for publication and a two-year wait before a claim is considered. Nothing here changes the checking status of the claims listed below.",
     "sources": [
      {
       "publisher": "Clay Mathematics Institute",
@@ -26,9 +26,15 @@
       "title": "AI Assisted Proof of Riemann Hypothesis: Clay Mathematics Institute Unsure About Granting $1 Million Prize",
       "date": "2026-12-02",
       "url": "https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/"
+     },
+     {
+      "publisher": "International Business Times Australia",
+      "title": "Claude-Assisted Proof of the Riemann Hypothesis Leaves Clay Institute Weighing Its $1 Million Prize for AI Era",
+      "date": "2026-12-03",
+      "url": "https://www.ibtimes.com.au/ai-assisted-riemann-hypothesis-proof-prize-review-1879703"
      }
     ],
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
    },
    {
     "date": "2026-11-26",
