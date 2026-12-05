@@ -1,8 +1,29 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "news": {
   "OP-MATH-RH": [
+   {
+    "date": "2026-12-04",
+    "status": "Claim, machine-checked, not refereed",
+    "headline": "The prize body makes its first statement on the claim: historic, not yet understood, and no decision on the prize",
+    "summary": "On 4 December 2026 the Clay Mathematics Institute, which offers the one-million-dollar prize for this problem, published an update on the Millennium Prize Problems. It calls Levent Alpöge's 20 November announcement that a proof had been \"found and formally verified\" \"a moment of enormous historic significance\". It also says the path to rigorous human understanding \"will undoubtedly be arduous\" and that the institute \"will monitor it closely\". The statement does not say the institute accepts the proof, awards nothing and gives no timetable; it refers to \"the unhurried nature of the evaluation process\" and says the prize principles concern \"correctness and the broad acceptance that flows from understanding\". It notes that the prize rules were written when formal proof checking was less developed. The institute's page for the problem, modified the same day, carries the label \"Active\" and still does not mention the claim. There is no refereed or human-readable account yet, so this page keeps the problem listed as open.",
+    "sources": [
+     {
+      "publisher": "Clay Mathematics Institute",
+      "title": "Millennium Prize Problems Update",
+      "date": "2026-12-04",
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+     },
+     {
+      "publisher": "Clay Mathematics Institute",
+      "title": "Riemann Hypothesis (problem page)",
+      "date": "2026-12-04",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+     }
+    ],
+    "checked": "2026-12-05"
+   },
    {
     "date": "2026-12-02",
     "status": "Progress report",
