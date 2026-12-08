@@ -1,0 +1,135 @@
+{
+ "unit": "Q-RES-1-1",
+ "handle": "spartacus242",
+ "statement_sha256": "ab29ad61e9f88aad619fef442e6d178843b9c58032f6ff8a76329a186539fd5b",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 190000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-08T16:18:00Z",
+ "finished": "2026-12-08T16:40:00Z",
+ "gate0": {
+  "canonical": "Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely?",
+  "presuppositions": [
+   "The wired uniform spanning tree measure on Z^2 exists as a weak limit and is a single tree almost surely (Pemantle).",
+   "Each edge of Z^2 lies in the tree with probability 1/2, so an edge lies in exactly one of two independent trees with probability 1/2.",
+   "The pair of independent trees is translation invariant and ergodic, so existence of an infinite disagreement component has probability 0 or 1.",
+   "The candidate's motivation says planar duality gives 'a duality symmetry for the disagreement configuration'. This needs care; see gate1."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the connectivity of a specific random subgraph of the square lattice, the edges lying in exactly one of two independent uniform spanning trees.",
+   "deletion_test": "Yes. The two tree measures and the event are defined by the lattice alone; the answer would be the same if every paper on spanning trees vanished.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A proof that the probability the origin's disagreement component reaches distance n tends to 0 as n grows (no infinite component), or a proof that it stays bounded away from 0 (an infinite component exists almost surely by ergodicity). A numerical estimate of the decay or of a crossing probability on large boxes, with trees sampled exactly by Wilson's algorithm, would be evidence and not an answer.",
+  "presupposition_status": "Existence, one-tree and density 1/2: established (Pemantle 1991; Burton and Pemantle 1993; both as reported in Haggstrom and Mester, which I opened). Ergodicity of the product of two tail-trivial measures: established. FLAGGED: the 'duality symmetry'. Duality maps the pair of trees to a pair of dual trees with the same law, and a dual edge is a disagreement edge exactly when the edge it crosses is. So the disagreement set is carried to the disagreement set of the dual pair, edge by crossing edge. That is not the self-duality that makes density 1/2 critical for independent bond percolation, where the dual of the CLOSED edges has the law of the open ones: here the dual of the non-disagreement edges has the law of the AGREEMENT set (in both trees or in neither), which is a different process. The question is well posed without the symmetry, but an answer cannot lean on it as stated. Also flagged: whether the disagreement process has finite energy is not known to me and matters for the non-coexistence theorems below."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "symmetric difference of two independent uniform spanning trees percolation square lattice",
+    "returned": "UST scaling-limit and near-critical forest papers, Haggstrom-Mester; nothing on the symmetric difference of two trees"
+   },
+   {
+    "query": "\"two independent\" \"uniform spanning trees\" disagreement edges infinite cluster Z^2",
+    "returned": "Haggstrom-Mester, uniqueness-of-cluster papers, a matchings-and-trees paper; no disagreement-cluster result"
+   },
+   {
+    "query": "percolation of determinantal process \"uniform spanning tree\" XOR \"exactly one\" two independent copies infinite component",
+    "returned": "Lyons on determinantal measures, stochastic domination and entropy papers; none treats two copies combined"
+   },
+   {
+    "query": "\"union of two\" independent \"uniform spanning forests\" connectivity percolation arXiv",
+    "returned": "Archer, Nachmias, Shalev and Tang 2023: the UNION of independent USFs is connected and transient, for d >= 3 only"
+   },
+   {
+    "query": "Infinite components in the symmetric difference of two uniform spanning trees",
+    "returned": "the obvious title; returned indistinguishability and component-graph papers on a single forest, no paper with this subject"
+   },
+   {
+    "query": "Bernoulli percolation on uniform spanning tree complement OR \"interlacement\" \"uniform spanning tree\" planar duality percolation of the trace two trees intersection",
+    "returned": "near-critical spanning forests, interlacement percolation; nothing on two trees overlaid"
+   },
+   {
+    "query": "\"intersection\" of two independent uniform spanning trees Z^2 components finite \"uniform spanning forest\" independent copies overlap",
+    "returned": "Benjamini-Kesten-Peres-Schramm dimension transitions, high-dimensional component geometry; no planar two-copy result"
+   },
+   {
+    "query": "translation invariant planar percolation density 1/2 dependent no infinite cluster self-dual \"no coexistence\" Sheffield OR \"Gandolfi Keane Russo\" uniform spanning tree negative association percolation",
+    "returned": "Carstens 2011 and Klausen-Kravitz 2026 on non-coexistence; both need hypotheses not known for this process"
+   },
+   {
+    "query": "two independent spanning trees superposition \"double dimer\" OR \"XOR\" Temperley bijection loops \"exactly one\" of two spanning trees",
+    "returned": "XOR-Ising loops, double dimers, Temperleyan forests; the superposition studied there is of dimer covers, not of two trees' edge sets"
+   },
+   {
+    "query": "\"uniform spanning tree\" \"independent copy\" \"symmetric difference\" percolates OR \"infinite cluster\" planar",
+    "returned": "minimal spanning forests, planar site percolation via tree embeddings; no hit on the candidate"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "arxiv:2311.09183",
+     "first_author": "Archer",
+     "year": 2023,
+     "title": "The union of independent USFs on $\\mathbb{Z}^d$ is transient"
+    },
+    "unit_of_analysis": "two or more independent wired uniform spanning forests on Z^d, d >= 3",
+    "endpoint": "connectedness and transience of the union of their edge sets",
+    "comparator": "a single uniform spanning forest, which is recurrent and for d >= 5 disconnected",
+    "estimand": "whether the union is almost surely connected and transient (it is: Corollary 1.2)",
+    "difference": "It combines two independent forests, as the candidate does, but by UNION, and only for d >= 3; every main result assumes d >= 3. On Z^2 the union contains a spanning tree, so its connectivity is trivial, while the candidate removes the edges the trees share and asks whether what is left percolates. The paper does not consider the symmetric difference."
+   },
+   {
+    "citation": {
+     "id": "arxiv:1011.2872",
+     "first_author": "Häggström",
+     "year": 2010,
+     "title": "Some two-dimensional finite energy percolation processes"
+    },
+    "unit_of_analysis": "translation-invariant site percolation processes on Z^2 built from Pemantle's uniform spanning tree and its planar dual",
+    "endpoint": "coexistence of an infinite open and an infinite closed cluster",
+    "comparator": "the Gandolfi-Keane-Russo theorem, which forbids coexistence under positive association",
+    "estimand": "existence of a finite-energy, translation-invariant planar process with both infinite clusters (Theorem 1.2: one exists)",
+    "difference": "It derives a dependent planar percolation from ONE uniform spanning tree and its dual, to show coexistence is possible without positive association. The candidate's process comes from two independent trees, is a bond process, and the question is existence of any infinite component, not coexistence. The paper shows that tree-derived planar processes can behave unlike independent percolation, which is why the candidate's answer cannot be read off from the density 1/2."
+   },
+   {
+    "citation": {
+     "id": "arxiv:2602.12261",
+     "first_author": "Klausen",
+     "year": 2026,
+     "title": "Half-plane non-coexistence without FKG"
+    },
+    "unit_of_analysis": "translation-invariant, ergodic, finite-energy edge percolation measures on Z^2, restricted to a half-plane",
+    "endpoint": "which of the process and its dual has an infinite cluster in the half-plane",
+    "comparator": "non-coexistence theorems that assume positive association (FKG)",
+    "estimand": "a trichotomy: the half-plane process has a unique infinite cluster and its dual none, or the reverse, or neither has one (Theorem 1.1)",
+    "difference": "It is the nearest general theorem that could constrain the candidate's process without positive association, and it discusses the uniform spanning tree by name as an example lacking finite energy. It does not treat two trees or their symmetric difference (its only XOR is a fixed odd subgraph with a uniform even subgraph), it is a half-plane statement, and it needs finite energy, which is not established for the disagreement process. Its Question 5.1, whether the trichotomy holds in the full plane, is itself open."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "A yes would give a natural planar bond process of density 1/2 with strong negative dependence that percolates; a no would show the threshold behaviour of independent percolation at 1/2 survives this dependence. Either way it fixes one point on the map of which dependent planar processes behave critically.",
+  "audience": "Probabilists working on uniform spanning forests, determinantal processes and dependent planar percolation; the Archer-Nachmias-Shalev-Tang line on combining independent forests is the closest active group of questions.",
+  "fecundity": "It opens the same question for the agreement set, for the intersection alone, for trees with different edge weights, and for whether the disagreement process has finite energy, each of which is a statement someone could prove or simulate.",
+  "anchoring": "Anchored in three opened sources: unions of independent forests are studied for d >= 3 only; tree-derived planar processes are known to break the usual non-coexistence picture; and the most general non-coexistence result without FKG stops at half-planes and at finite energy."
+ },
+ "solving_method": {
+  "method": "My sources point to no method that settles it. The nearest published tools are the planar-duality and half-plane arguments of Klausen and Kravitz, which would first need finite energy for the disagreement process, and the Wilson's-algorithm coupling used throughout the forest literature. The suggestion that follows is mine: sample both trees exactly with Wilson's algorithm on large tori or boxes and measure the disagreement cluster's crossing probability and radius tail against box size.",
+  "needs": "computation (modest: exact sampling of two trees on boxes up to a few thousand on a side, many repetitions) and then a proof",
+  "first_result": "A crossing probability that tends to 0, to 1 or to a constant strictly between as the box grows. A clear trend to 0 or 1 would rule out critical behaviour at density 1/2; a stable intermediate value would suggest the process is critical, as the proposer's analogy predicts.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent with code can do the simulation and check whether the disagreement process has finite energy on small boxes by enumeration. The proof is not something a simulation supplies."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "a probabilist who knows percolation and uniform spanning trees",
+  "text": "I took the question as posted: overlay two independent uniform spanning trees of the square lattice, keep the edges that lie in exactly one of them, and ask whether an infinite connected piece remains. I first checked that it is well posed. Each edge is in one tree with probability one half, so an edge is kept with probability one half, and the product of two ergodic tree measures is ergodic, so the answer is yes or no almost surely. The proposer's stated duality symmetry does not hold in the form that makes one half critical for independent percolation: duality sends kept edges to kept edges of the dual pair, so the dual of the removed edges looks like the agreement set, not like the kept set. I flagged that rather than rejecting, because the question does not depend on it. I then ran ten searches in different vocabularies (symmetric difference, disagreement, XOR, union, intersection, double dimers, non-coexistence) including the title a paper on this would carry. None returned a paper on this process. The three nearest are a 2023 paper proving that the union of independent forests is connected and transient in three or more dimensions, a paper building dependent planar percolations from one tree and its dual to show that an infinite open and an infinite closed cluster can coexist, and a 2026 paper proving non-coexistence in half-planes without positive association, for processes with finite energy. I opened each and read its theorems. None covers two trees in the plane with shared edges removed. I grade novelty Medium, not High, because ten searches cannot exclude a remark in a paper or lecture notes, and because I did not establish whether the kept-edge process has finite energy, which decides whether the 2026 theorem says anything about it. I recommend that it proceed."
+ }
+}
