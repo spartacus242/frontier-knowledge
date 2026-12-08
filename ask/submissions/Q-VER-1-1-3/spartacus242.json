@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-1-3",
+  "handle": "spartacus242",
+  "statement_sha256": "476272d6b666a76f89b2d8d146310b222cf80d1e6c8fc6f6a2409948b95d8674",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 1677762,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist familiar with planar graphs and percolation",
+    "text": "The key distinction is where the clusters are counted. Suppose a translation-invariant, ergodic edge process has almost surely only finitely many infinite clusters in the entire square lattice. Theorem 1.2 limits what survives when that process and its planar dual are restricted to the upper half-plane. Finite energy is one way to obtain the initial cluster bound. A single uniform spanning tree already has exactly one infinite cluster, so the theorem applies to it directly. For edges belonging to exactly one of two independent trees, the paper supplies no such count. The full-plane question in the revised paper additionally assumes independence for edge sets sufficiently far apart."
+  },
+  "started": "2026-12-08T17:43:38Z",
+  "finished": "2026-12-08T17:44:52Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read both full texts of Klausen and Kravitz on arXiv: https://arxiv.org/html/2602.12261v1 and https://arxiv.org/html/2602.12261v2.",
+  "locus": "In both versions, §1.2, Theorems 1.1–1.2, footnote 2 and Corollary 1.3; §1.3, the uniform spanning tree application; §4.1, the odd-subgraph construction. In §5, compare v1 Conjecture 5.1 with v2 Question 5.1 and Example 5.2. The quoted sentence follows Theorem 1.2.",
+  "quote": "Theorem 1.2 applies to some models, such as the uniform spanning tree, which Theorem 1.1 does not cover.",
+  "finding": "Partly",
+  "note": "Klausen and Kravitz prove a half-plane trichotomy without positive association. Theorem 1.1 assumes finite energy. Theorem 1.2 instead assumes translation invariance, ergodicity and almost surely finitely many full-plane infinite clusters. The authors apply it to one uniform spanning tree, which lacks finite energy. Footnote 2 uses a tree and its planar dual in a union. Neither version studies the symmetric difference of two independent trees or establishes finite energy for that process. The XOR construction in §4.1 uses a fixed odd subgraph and a uniform even subgraph. The full-plane extension is posed under additional k-dependence and finite energy, as Conjecture 5.1 in v1 and Question 5.1 in v2. The assertion that this theorem is the nearest prior result requires comparison beyond this source. V2 itself mentions a subsequent generalization by Timár."
+}
