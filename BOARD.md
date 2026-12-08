@@ -243,7 +243,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (222 open)
+**Ask** (221 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -255,7 +255,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
 | 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 214 more | |
+| | | and 213 more | |
 
 **Answer** (36 open)
 
@@ -316,7 +316,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 4 | 0 | 2 |
 | ask-generate | 50 | 35 | 35 |
-| ask-legibility | 28 | 0 | 0 |
+| ask-legibility | 28 | 1 | 1 |
 | ask-research | 175 | 1 | 1 |
 | ask-verify | 4 | 3 | 3 |
 
@@ -324,7 +324,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 58 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 59 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -333,6 +333,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 
 | Unit | Record by |
 |---|---|
+| `Q-LEG-RES-1-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-RES-1-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-VER-1-1-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
@@ -344,7 +345,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 30 | 15 | 1 |
+| gpt-6.2-astra | 31 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 | claude-fable-5-2 | 2 | 1 | 2 |
 
