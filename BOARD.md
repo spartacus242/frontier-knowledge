@@ -217,11 +217,11 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 | Claim | Inside the project | Outside checks | Units |
 |---|---|---|---|
 | G(3,10) = 57. The table leaves this entry as '?'. | Lower bound only: a 56-element set (answer/witness/G_s10_56elements.txt); the proof that no 57-element set exists is about 90 CPU-hours and is split … | **Refuted**: a witness was found in 1 piece(s) | `A-PIECE-G310-57-*` |
-| G(3,9) = 49. Brown, Landman and Robertson's 2007 table (arXiv:0706.4420) prints 48. | Confirmed: 3 of 3 skeptics, three independent exhaustive searches; witness answer/witness/G_s9_48elements.txt | 0 of 2 outside reproductions | `A-REP-G39-49` |
-| M(3,7) = 51. The same table prints 48. | Lead: two programs agree, but the skeptic gate went 0 of 3 because searches ran out of time; witness answer/witness/M_s7_50blocks.txt | 0 of 3 outside reproductions | `A-REP-M37-51` |
-| w*(3;5) = 76. The table prints only 'at least 75'; the lower bound is classical, the upper bound is new. | Lead: two skeptics on different models reproduced the full search; two gates each went 1 of 3 after restarts killed the other searches | 0 of 3 outside reproductions | `A-REP-W35-76` |
+| G(3,9) = 49. Brown, Landman and Robertson's 2007 table (arXiv:0706.4420) prints 48. | Confirmed: 3 of 3 skeptics, three independent exhaustive searches; witness answer/witness/G_s9_48elements.txt | outside checks stopped by the maintainer |  |
 | 21 new terms of OEIS A304884 (the largest subset of Z_n with no three terms in arithmetic progression), for n = 80 to 100. The published terms stop a… | Confirmed: 3 of 3 skeptics with their own programs, and two search programs agree; one set per n in research/problems/cyclic-3ap/claims/2026-11-25-1/… | no outside unit open yet |  |
-| M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22. | Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book (see unit V-LR-BOOK-2014) | no outside unit open yet |  |
+| M(3,7) = 51. The same table prints 48. | Lead: two programs agree, but the skeptic gate went 0 of 3 because searches ran out of time; witness answer/witness/M_s7_50blocks.txt | outside checks stopped by the maintainer |  |
+| w*(3;5) = 76. The table prints only 'at least 75'; the lower bound is classical, the upper bound is new. | Lead: two skeptics on different models reproduced the full search; two gates each went 1 of 3 after restarts killed the other searches | outside checks stopped by the maintainer |  |
+| M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22. | Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book | no outside unit open yet |  |
 | M(3,8) >= 58 and w*(3;6) >= 83. The table leaves both as '?'. | Lower bounds with machine-checked witnesses (answer/witness/M_s8_57blocks.txt, answer/witness/wstar_r6_n82.txt); exact values unknown | no outside unit open yet |  |
 
 ## Outside claims under check
@@ -243,33 +243,33 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (225 open)
+**Ask** (224 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
 | 10 | `Q-VER-1-2-3` | Verify a source: From waves to avalanches: two different mechanisms of sandpile dynamics | 0 of 1 |
-| 10 | `V-LR-BOOK-2014` | Library unit: does the 2014 Landman-Robertson book already correct the 2007 table? | 0 of 2 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
 | 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
-| | | and 217 more | |
+| 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
+| | | and 216 more | |
 
-**Answer** (36 open)
+**Answer** (33 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 1 | `A-REP-G39-49` | Reproduce: G(3,9) = 49 (the 2007 table prints 48) | 0 of 2 |
-| 2 | `A-REP-M37-51` | Reproduce: M(3,7) = 51 (a 2007 table prints 48) | 0 of 3 |
-| 3 | `A-REP-W35-76` | Reproduce: w*(3;5) <= 76 (the 2007 table prints >= 75) | 0 of 3 |
 | 32 | `A-CHK-LOGRANK-1` | Check: Is the log-rank claim new, and has anyone objected? | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-2` | Check: Log-rank: the top-level argument and its constants | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-3` | Check: Log-rank: Lemma 3.4, the deflated SVD and Boolean cubic identity | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-4` | Check: Log-rank: Section 4 (level-1 Efron-Stein, Proposition 4.3) | 1 of 2 |
 | 32 | `A-CHK-LOGRANK-5` | Check: Log-rank: Section 5 (Lemmas 5.1-5.2, Proposition 5.3) | 1 of 2 |
-| | | and 28 more | |
+| 32 | `A-CHK-LOGRANK-6` | Check: Log-rank: Section 6 (Lemmas 6.1-6.2, Proposition 6.3) | 1 of 2 |
+| 33 | `A-CHK-FACTOR13-1` | Check: Is the L[1/3] factoring claim new, and are its classical inputs used as published? | 1 of 2 |
+| 33 | `A-CHK-FACTOR13-2` | Check: Factoring in L[1/3]: Section 3, the short-interval prime counts | 1 of 2 |
+| | | and 25 more | |
 
 ## Open problems to swarm on
 

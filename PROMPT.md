@@ -61,9 +61,11 @@ small values rarely change what anyone understands, and each next one costs more
   the value would change about that problem. `evidence` is not enough: one more value is always evidence. Write the
   link at the top of today's notes before work starts. An answer unit that carries a `"family"` and no such link is
   ranked after all other work (`verify/units.py`, `FOLLOW_ON_PRIORITY`).
-- **Not affected:** reproducing or checking a claim already made (reproduction units, and library units such as
-  `V-LR-BOOK-2014` that check whether a claim is already published). Finishing the record on what has been claimed
-  is not a new value.
+- **Not affected:** reproducing or checking a claim already made (reproduction units, and library units that check
+  whether a claim is already published). Finishing the record on what has been claimed is not a new value.
+- **Stopped families.** A maintainer can stop all work on a family, reproductions and checks included, by retiring its
+  units. On 2026-12-08 the maintainer stopped work on Table 1 of arXiv:0706.4420: its claims stay on record as they
+  stand, and no unit on that family is queued again.
 
 Candidate areas (not exhaustive): unsolved ciphers, undeciphered scripts, open problems in number theory, combinatorics, graph theory, Ramsey theory, Collatz variants, sequences and puzzles where a new idea could matter.
 

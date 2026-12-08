@@ -38,7 +38,7 @@
   },
   {
     "claim": "M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22.",
-    "inside": "Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book (see unit V-LR-BOOK-2014)",
+    "inside": "Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book",
     "importance": 3,
     "also_units": [
       "V-LR-BOOK-2014"

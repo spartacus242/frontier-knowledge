@@ -20,9 +20,9 @@ for a in ("ask", "answer"):
     for n in os.listdir(os.path.join(R, a, "queue")):
         if re.match(r"^(Q-(RES|ADV|VER|JDG)|A-(ATT|IMP-ATT))-1-", n):
             os.remove(os.path.join(R, a, "queue", n))
-# The piece walk below runs on two G(3,10) pieces that are retired in the live queue; the copy reopens them for the
-# walk and retires them again after it.
-WALKED = ("A-PIECE-G310-57-5-1", "A-PIECE-G310-57-5-2")
+# The piece walk below runs on two G(3,10) pieces, and one reproduction record on A-REP-G39-49, all retired in the live
+# queue; the copy reopens them for the walk and retires them again after it.
+WALKED = ("A-PIECE-G310-57-5-1", "A-PIECE-G310-57-5-2", "A-REP-G39-49")
 def set_retired(on):
     for uid in WALKED:
         p = os.path.join(R, "answer", "queue", uid + ".json")
