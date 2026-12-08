@@ -1,0 +1,136 @@
+{
+ "unit": "Q-RES-1-2",
+ "handle": "spartacus242",
+ "statement_sha256": "d1154c6758cf90ee3f2209a73eefa90378e442f1372d8ff382247f7294008104",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 170000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-08T18:18:00Z",
+ "finished": "2026-12-08T18:21:00Z",
+ "gate0": {
+  "canonical": "In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity?",
+  "presuppositions": [
+   "The stationary sandpile measures on growing boxes of Z^2 with wired sink have a weak limit (Athreya and Jarai 2004, as reported in the sources I opened).",
+   "Adding a grain at the origin of the limit configuration gives an avalanche with finitely many waves almost surely, so that a last and a penultimate wave are defined in infinite volume.",
+   "The pair (penultimate wave, last wave) in a box converges in law to that pair in infinite volume, so the box limit can be taken before the limit in r.",
+   "The last wave reaches radius r with positive probability for every r, so the conditioning is on an event of positive probability.",
+   "The answer is not forced by containment: the last wave is not automatically inside the penultimate one."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the dependence between the two final waves of topplings of an avalanche in the stationary two-dimensional sandpile, namely whether a large last wave makes a large wave before it likely.",
+   "deletion_test": "Yes. The stationary measure, the toppling rule and the decomposition into waves fix both radii; the answer would be the same if every paper on sandpiles vanished.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A proof that P(penultimate radius >= r and last radius >= r) is at least a constant times P(last radius >= r) for all large r, or a sequence of radii tending to infinity along which the ratio tends to zero. A simulation that samples the last two waves on large boxes and tracks the ratio against r and box size would be evidence and not an answer, because the box limit comes first.",
+  "presupposition_status": "Infinite-volume measure: established. Finitely many waves: established only recently, by Bou-Rabee (arXiv:2610.13940, October 2026, a preprint whose abstract I read; it proves two-dimensional avalanches are finite, which gives finitely many waves since each wave topples the origin once). Positive tail: established (Bhupatiraju, Hanson and Jarai, Theorem 1.2, give a lower bound r^(-3/4+o(1)) for the avalanche radius, and their Theorem 1.8 an upper power bound for the k-th last wave). FLAGGED: convergence of the pair. The proposer writes that Bhupatiraju, Hanson and Jarai construct the joint infinite-volume law of any fixed number of final waves. As far as I could read (the introduction, not Section 5), their Theorem 1.7 gives a limit for the k-th last wave for each k separately, and a joint limit of the waves only conditional on the avalanche having exactly k waves. A joint limit of the last two waves without that conditioning is plausible from their construction but I did not see it stated, so an answer may first have to prove it. Containment: not forced. By their Corollary 2.8 the last wave is the one in which some neighbour of the origin does not topple, while every earlier wave topples all four; and Paczuski and Boettcher report numerically that a wave is often NOT contained in the one before it. So the question is not trivial in either direction."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Abelian sandpile last wave penultimate wave joint distribution radius infinite volume",
+    "returned": "Bhupatiraju-Hanson-Jarai 2016 and Bou-Rabee 2026 on finiteness; nothing on the pair of final waves"
+   },
+   {
+    "query": "\"Scaling of waves in the Bak-Tang-Wiesenfeld sandpile model\" successive waves conditional distribution",
+    "returned": "Ktitarev, Lubeck, Grassberger and Priezzhev 1999 on single-wave exponents; the Sierpinski gasket paper on consecutive waves"
+   },
+   {
+    "query": "Bhupatiraju Hanson Járai \"Inequalities for critical exponents in d-dimensional sandpiles\" last waves",
+    "returned": "the seed paper and its journal version; no follow-up on dependence between final waves"
+   },
+   {
+    "query": "sandpile \"last wave\" \"two-rooted spanning\" OR \"two-component spanning forest\" exponent 11/8 Dhar Manna inverse avalanches",
+    "returned": "Dhar's review and the last-wave exponent 11/8; single-wave results only"
+   },
+   {
+    "query": "Paczuski Boettcher \"Avalanches and waves in the Abelian sandpile model\" conditional probability consecutive waves",
+    "returned": "Paczuski and Boettcher 1997: numerical conditional law of the next wave's size given the current one, over all waves"
+   },
+   {
+    "query": "\"Dependence between the last two waves\" Abelian sandpile avalanche radius",
+    "returned": "the obvious title; returned Paczuski-Boettcher, the seed paper and a scaling paper, no paper with this subject"
+   },
+   {
+    "query": "De Menech Stella \"From waves to avalanches\" sandpile wave correlations long-range successive waves",
+    "returned": "De Menech and Stella 2000: long-range correlation of wave sizes in the time series of all waves"
+   },
+   {
+    "query": "Járai sandpile \"last k waves\" infinite volume limit joint law radius tail r^{-3/4} two-dimensional wired spanning forest",
+    "returned": "the seed paper, Jarai's overview and Athreya-Jarai; no later result on the joint law of final waves"
+   },
+   {
+    "query": "sandpile waves nested \"last wave\" contained in previous wave monotonicity Ivashkevich Ktitarev Priezzhev \"waves of topplings\"",
+    "returned": "the 1994 waves paper and Paczuski-Boettcher, which disputes that waves are usually nested"
+   },
+   {
+    "query": "abelian sandpile \"penultimate wave\" OR \"second-to-last wave\" OR \"last two waves\" two-dimensional",
+    "returned": "the same handful of papers; no source uses any of the three phrases for a result"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "arxiv:1602.06475",
+     "first_author": "Bhupatiraju",
+     "year": 2016,
+     "title": "Inequalities for critical exponents in $d$-dimensional sandpiles"
+    },
+    "unit_of_analysis": "the avalanche started by one grain at the origin of the stationary sandpile on Z^d, and in d = 2 its k-th last wave",
+    "endpoint": "radius and size of the avalanche; radius of the k-th last wave",
+    "comparator": "power laws in r",
+    "estimand": "bounds on the tail probabilities (Theorem 1.2: avalanche radius at least r^(-3/4+o(1)) in d = 2; Theorem 1.8: the k-th last wave's radius tail at most C_k r^(-alpha_k), with alpha_1 > alpha_2 > ...)",
+    "difference": "It bounds each of the final waves separately, one marginal at a time, and says it lacks a convenient description of the joint law of the waves. The candidate asks for the joint event that both of the last two waves are large, relative to the last being large. The decreasing exponents alpha_k are upper bounds and do not decide the ratio."
+   },
+   {
+    "citation": {
+     "id": "arxiv:cond-mat/9705174",
+     "first_author": "Paczuski",
+     "year": 1997,
+     "title": "Avalanches and waves in the Abelian sandpile model"
+    },
+    "unit_of_analysis": "pairs of consecutive waves (k, k+1) anywhere in an avalanche, in simulations of the two-dimensional model on finite lattices",
+    "endpoint": "number of topplings in wave k+1",
+    "comparator": "number of topplings in wave k",
+    "estimand": "the conditional distribution P(s_{k+1} | s_k), fitted as s_{k+1}^(-3/4) F(s_{k+1}/s_k) with F falling as the power -1/2 of its argument when large",
+    "difference": "It is the closest: a measured law of one wave given its predecessor. It differs in four ways. It conditions forward (next given current), the candidate backward (penultimate given last). It pools all consecutive pairs, and the last wave is a special one with its own exponent 11/8, which the paper reproduces but does not pair with its predecessor. It measures toppling counts, not radius. And it is numerical on finite lattices, while the candidate asks for the infinite-volume limit first. Its scaling form suggests a heuristic answer but does not give one."
+   },
+   {
+    "citation": {
+     "id": "arxiv:cond-mat/0002310",
+     "first_author": "De Menech",
+     "year": 2000,
+     "title": "From waves to avalanches: two different mechanisms of sandpile dynamics"
+    },
+    "unit_of_analysis": "the time series of all wave sizes in simulations of the two-dimensional Bak-Tang-Wiesenfeld and Manna models",
+    "endpoint": "wave size at lag t",
+    "comparator": "wave size at lag 0; the Manna model, whose waves are uncorrelated",
+    "estimand": "the autocorrelation of wave sizes and a Hurst exponent (0.80 +/- 0.03 for Bak-Tang-Wiesenfeld), showing persistence within an avalanche",
+    "difference": "It shows that wave sizes inside an avalanche are positively correlated on average, which makes a positive answer plausible. It averages over every position in the series and does not single out the final pair, it measures size and not radius, and an average correlation does not bound a conditional tail probability from below."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "A positive lower bound would say that a large last wave is, with fixed probability, the end of a run of large waves and not an isolated excursion, so that bounds obtained from the last wave alone lose at most a constant when one more wave is asked for. A ratio tending to zero would say the last wave decouples from what came before, against what the simulations suggest.",
+  "audience": "Probabilists working on the sandpile measure through spanning forests and loop-erased walk (the Jarai, Hanson, Redig line), and physicists who model avalanches as sequences of waves.",
+  "fecundity": "It opens the same question for the last k waves, for size in place of radius, for the forward direction (last given penultimate), and for whether the joint law of the final waves has an infinite-volume limit without conditioning on the number of waves.",
+  "anchoring": "Anchored in three opened sources: marginal tail bounds for each of the final waves exist but no joint statement; a conditional law of consecutive wave sizes has been measured but not for the final pair or for radius; and wave sizes are known numerically to be persistent."
+ },
+ "solving_method": {
+  "method": "The line my sources point to is the one Bhupatiraju, Hanson and Jarai use for the marginals: describe the last wave through a spanning forest sampled by Wilson's algorithm and a loop-erased walk from a neighbour of the origin, then describe the penultimate wave on the configuration with the last wave undone. A lower bound would need an event, built from the same walks, on which both waves reach radius r, with probability comparable to the last-wave tail. Whether that can be done I do not know; the authors say they lack a convenient joint description. The suggestion that follows is mine: first measure the ratio by simulation, recording the last two waves' radii on boxes much larger than r.",
+  "needs": "a proof; before it, computation (modest: millions of avalanches on boxes of side a few thousand)",
+  "first_result": "The ratio P(both radii >= r) / P(last radius >= r) plotted against r for several box sizes. A plateau would support a positive answer and give a target constant; a steady power-law decline would point the other way and would contradict the persistence reported by De Menech and Stella.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent with code can run the simulation and check the nesting and last-wave criteria on small boxes by enumeration. The proof, and the convergence of the joint law, are not supplied by simulation."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "a probabilist who knows the Abelian sandpile and its wave decomposition",
+  "text": "I took the question as posted. Add a grain at the origin of the stationary sandpile on the square lattice, split the avalanche into waves, and ask: given that the last wave reaches distance r, does the wave before it also reach distance r with probability bounded below as r grows? I first checked that it is well posed. The infinite-volume measure exists. That the avalanche has finitely many waves, so that a last wave exists, rests on a preprint from October 2026 proving two-dimensional avalanches are finite; I read its abstract only. I flagged one presupposition. The proposer says the seed paper constructs the joint law of the final waves in infinite volume. In the part I could read, its theorem gives a limit for each of the final waves separately and a joint limit only conditional on the number of waves, so an answer may have to prove the joint limit first. I also checked that the answer is not forced by nesting: the last wave is the one where a neighbour of the origin fails to topple, and simulations report that waves are often not contained in their predecessors. I ran ten searches in different vocabularies, including the title a paper on this would carry and the phrases penultimate wave and last two waves. None returned a result on the final pair. The three nearest are the seed paper, which bounds each final wave's radius tail on its own; a 1997 simulation paper that measures the law of a wave's size given the previous wave's size, pooled over all waves; and a 2000 simulation paper showing wave sizes are persistent in time. I opened all three. The 1997 scaling form makes a positive answer plausible, but it conditions forward, uses size not radius, does not isolate the last wave, and is numerical. I grade novelty Medium, because the neighbouring measurement exists and a physicist could read a heuristic answer off it, and because I read only the introduction of the seed paper, not its Section 5. I recommend that it proceed, with the joint-limit flag attached."
+ }
+}
