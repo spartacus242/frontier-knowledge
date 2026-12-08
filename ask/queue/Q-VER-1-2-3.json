@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-2-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: From waves to avalanches: two different mechanisms of sandpile dynamics",
+  "statement": "Open arxiv:cond-mat/0002310 (De Menech 2000, \"From waves to avalanches: two different mechanisms of sandpile dynamics\") and check whether it says what research unit Q-RES-1-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:cond-mat/0002310",
+      "first_author": "De Menech",
+      "year": 2000,
+      "title": "From waves to avalanches: two different mechanisms of sandpile dynamics"
+    },
+    "claim_in_record": "It shows that wave sizes inside an avalanche are positively correlated on average, which makes a positive answer plausible. It averages over every position in the series and does not single out the final pair, it measures size and not radius, and an average correlation does not bound a conditional tail probability from below.",
+    "research_unit": "Q-RES-1-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-2"
+  ],
+  "statement_sha256": "79e19000c0aa4e4c2ff8a6182b684e6115f9b9d2c96a93f1d56fb713cde991d2"
+}

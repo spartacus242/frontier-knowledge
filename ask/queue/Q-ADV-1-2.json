@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-1-2",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav",
+  "statement": "In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity?",
+  "inputs": {
+    "research_unit": "Q-RES-1-2"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1",
+    "Q-RES-1-2"
+  ],
+  "statement_sha256": "d1154c6758cf90ee3f2209a73eefa90378e442f1372d8ff382247f7294008104"
+}

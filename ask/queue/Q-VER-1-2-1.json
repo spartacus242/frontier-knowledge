@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-2-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Inequalities for critical exponents in $d$-dimensional sandpiles",
+  "statement": "Open arxiv:1602.06475 (Bhupatiraju 2016, \"Inequalities for critical exponents in $d$-dimensional sandpiles\") and check whether it says what research unit Q-RES-1-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1602.06475",
+      "first_author": "Bhupatiraju",
+      "year": 2016,
+      "title": "Inequalities for critical exponents in $d$-dimensional sandpiles"
+    },
+    "claim_in_record": "It bounds each of the final waves separately, one marginal at a time, and says it lacks a convenient description of the joint law of the waves. The candidate asks for the joint event that both of the last two waves are large, relative to the last being large. The decreasing exponents alpha_k are upper bounds and do not decide the ratio.",
+    "research_unit": "Q-RES-1-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-2"
+  ],
+  "statement_sha256": "a04fb1b997e1c54725954be841f04ecb277b6ce6317df1b52d7cd57f61a11ffd"
+}

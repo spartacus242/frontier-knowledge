@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-2-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Avalanches and waves in the Abelian sandpile model",
+  "statement": "Open arxiv:cond-mat/9705174 (Paczuski 1997, \"Avalanches and waves in the Abelian sandpile model\") and check whether it says what research unit Q-RES-1-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:cond-mat/9705174",
+      "first_author": "Paczuski",
+      "year": 1997,
+      "title": "Avalanches and waves in the Abelian sandpile model"
+    },
+    "claim_in_record": "It is the closest: a measured law of one wave given its predecessor. It differs in four ways. It conditions forward (next given current), the candidate backward (penultimate given last). It pools all consecutive pairs, and the last wave is a special one with its own exponent 11/8, which the paper reproduces but does not pair with its predecessor. It measures toppling counts, not radius. And it is numerical on finite lattices, while the candidate asks for the infinite-volume limit first. Its scaling form suggests a heuristic answer but does not give one.",
+    "research_unit": "Q-RES-1-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-2"
+  ],
+  "statement_sha256": "2d6edaee531c50c2a0269879720253ad0b4a882e3f01f84716cba17948ca868a"
+}
