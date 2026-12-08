@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-1-1",
+  "handle": "spartacus242",
+  "statement_sha256": "eade60b6517feb2d3697bef5b96c0a493f99c9f80e8328f6049eab949d8d9ace",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 3258384,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist familiar with uniform spanning forests and lattice percolation",
+    "text": "Start with a path in either of two spanning trees on the square lattice. Every edge of the path survives in their union, so the union connects its endpoints. The proposed symmetric difference deletes any edge appearing in both trees. A path using such an edge can break, leaving open whether an infinite component survives. Corollary 1.2 establishes connectivity and transience of the union in dimensions three and higher. The dimension restriction applies to that theorem. The paper also poses a question about random walk on the union without a stated dimension restriction. Its independent thinning of a single forest is a different operation from deleting all edges common to two trees."
+  },
+  "started": "2026-12-08T16:44:38Z",
+  "finished": "2026-12-08T16:46:20Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read arXiv:2311.09183v1 in full via https://arxiv.org/html/2311.09183v1 and the ten-page PDF at https://arxiv.org/pdf/2311.09183.",
+  "locus": "Theorem 1.1 (p. 1), Corollary 1.2, the paragraph after Conjecture 1.3, and Question 1.4 (p. 2); Theorem 1.6 (p. 3) and Lemma 2.3 (p. 5). The quotation is from Corollary 1.2.",
+  "quote": "The union of two independent samples of the WUSF on ℤᵈ with d ≥ 3 is almost surely connected and transient.",
+  "finding": "Partly",
+  "note": "Archer and coauthors prove connectivity and transience for a union of two independent wired uniform spanning forests in Corollary 1.2. Its dimension restriction, d ≥ 3, also appears in Theorems 1.1 and 1.6. The claim that the paper considers unions only in those dimensions needs qualification. After Conjecture 1.3 the authors discuss unions of sufficiently many forests on any bounded-degree graph. Question 1.4 asks about spectral dimension and Brownian scaling of a union without imposing a dimension bound. Lemma 2.3 includes d = 2 and concerns stochastic domination for a thinned forest. On the square lattice the union contains either sampled spanning tree and is therefore connected. This last statement is a graph-theoretic inference. The paper does not study percolation after deleting the edges shared by the two trees."
+}
