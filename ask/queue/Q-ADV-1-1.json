@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-1-1",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: Does the subgraph of the square lattice consisting of edges present in exactly o",
+  "statement": "Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely?",
+  "inputs": {
+    "research_unit": "Q-RES-1-1"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1",
+    "Q-RES-1-1"
+  ],
+  "statement_sha256": "ab29ad61e9f88aad619fef442e6d178843b9c58032f6ff8a76329a186539fd5b"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-1-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The union of independent USFs on $\\mathbb{Z}^d$ is transient",
+  "statement": "Open arxiv:2311.09183 (Archer 2023, \"The union of independent USFs on $\\mathbb{Z}^d$ is transient\") and check whether it says what research unit Q-RES-1-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:2311.09183",
+      "first_author": "Archer",
+      "year": 2023,
+      "title": "The union of independent USFs on $\\mathbb{Z}^d$ is transient"
+    },
+    "claim_in_record": "It combines two independent forests, as the candidate does, but by UNION, and only for d >= 3; every main result assumes d >= 3. On Z^2 the union contains a spanning tree, so its connectivity is trivial, while the candidate removes the edges the trees share and asks whether what is left percolates. The paper does not consider the symmetric difference.",
+    "research_unit": "Q-RES-1-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-1"
+  ],
+  "statement_sha256": "eade60b6517feb2d3697bef5b96c0a493f99c9f80e8328f6049eab949d8d9ace"
+}

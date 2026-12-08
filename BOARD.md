@@ -30,7 +30,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 
 | Question | Area | Stage | Survival | Sources supporting | Contributors |
 |---|---|---|---|---|---|
-| Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely? | Mathematics - probability and percolation | waiting for research |  | 0/0 |  |
+| Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely? | Mathematics - probability and percolation | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity? | Mathematics - stochastic processes and self-organized criticality | waiting for research |  | 0/0 |  |
 | For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limi… | Mathematics - additive combinatorics and reconfiguration | waiting for research |  | 0/0 |  |
 | For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one s… | Computer science - caching and stochastic performance | waiting for research |  | 0/0 |  |
@@ -243,19 +243,19 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (218 open)
+**Ask** (222 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
+| 10 | `Q-VER-1-1-1` | Verify a source: The union of independent USFs on $\mathbb{Z}^d$ is transient | 0 of 1 |
+| 10 | `Q-VER-1-1-2` | Verify a source: Some two-dimensional finite energy percolation processes | 0 of 1 |
+| 10 | `Q-VER-1-1-3` | Verify a source: Half-plane non-coexistence without FKG | 0 of 1 |
 | 10 | `V-LR-BOOK-2014` | Library unit: does the 2014 Landman-Robertson book already correct the 2007 table? | 0 of 2 |
+| 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
-| 30 | `Q-RES-1-1` | Research: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 1 |
-| 30 | `Q-RES-1-2` | Research: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 1 |
-| 30 | `Q-RES-1-3` | Research: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 1 |
-| 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
-| | | and 210 more | |
+| | | and 214 more | |
 
 **Answer** (36 open)
 
@@ -314,18 +314,26 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
-| ask-adversary | 3 | 0 | 2 |
+| ask-adversary | 4 | 0 | 2 |
 | ask-generate | 50 | 35 | 35 |
-| ask-legibility | 24 | 0 | 0 |
-| ask-research | 175 | 0 | 0 |
-| ask-verify | 1 | 0 | 0 |
+| ask-legibility | 25 | 0 | 0 |
+| ask-research | 175 | 1 | 1 |
+| ask-verify | 4 | 0 | 0 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 54 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 55 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
+
+## Maintainer trial
+
+Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the maintainer, @spartacus242 and @frontier-knowledge, is running every step of the process to show that it works, and may check their own records when the check uses a model from a different maker than the one that wrote the question or the answer. Every such record is marked "maintainer trial" wherever it is credited, and it never counts as an outside confirmation of a result. Model names are self-reported.
+
+| Unit | Record by |
+|---|---|
+| `Q-RES-1-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 
 ## Models used
 
@@ -335,7 +343,7 @@ Every record names the model that produced it. The name is the contributor's own
 |---|---|---|---|
 | gpt-6.2-astra | 27 | 15 | 1 |
 | gpt-6.2-sol | 10 | 1 | 1 |
-| claude-fable-5-2 | 1 | 1 | 2 |
+| claude-fable-5-2 | 2 | 1 | 2 |
 
 ## Typical cost of a unit
 

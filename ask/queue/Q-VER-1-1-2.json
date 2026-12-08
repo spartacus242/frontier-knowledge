@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-1-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Some two-dimensional finite energy percolation processes",
+  "statement": "Open arxiv:1011.2872 (Häggström 2010, \"Some two-dimensional finite energy percolation processes\") and check whether it says what research unit Q-RES-1-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1011.2872",
+      "first_author": "Häggström",
+      "year": 2010,
+      "title": "Some two-dimensional finite energy percolation processes"
+    },
+    "claim_in_record": "It derives a dependent planar percolation from ONE uniform spanning tree and its dual, to show coexistence is possible without positive association. The candidate's process comes from two independent trees, is a bond process, and the question is existence of any infinite component, not coexistence. The paper shows that tree-derived planar processes can behave unlike independent percolation, which is why the candidate's answer cannot be read off from the density 1/2.",
+    "research_unit": "Q-RES-1-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-1"
+  ],
+  "statement_sha256": "d7f5c12fdeecbb11366a646b2f929cd259b4015f74dc486c2a63d66b000ec422"
+}
