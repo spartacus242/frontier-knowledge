@@ -13,5 +13,9 @@
   },
   "statement_sha256": "9c9d8be361cb87cb015a7ba698b2d8d78006f587ec3b974948a86ded19440b2e",
   "priority": 3,
-  "family": "arXiv:0706.4420 Table 1"
+  "family": "arXiv:0706.4420 Table 1",
+  "retired": {
+    "on": "2026-12-08",
+    "why": "Work on the van der Waerden-type number tables (Table 1 of arXiv:0706.4420) has stopped: the maintainer judged further values and reproductions of them not worth the effort. Retired by the maintainer."
+  }
 }

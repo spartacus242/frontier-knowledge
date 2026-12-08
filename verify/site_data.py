@@ -305,7 +305,9 @@ def results(units):
     for r in (json.load(open(path)) if os.path.exists(path) else []):
         row = {"claim": r["claim"], "inside": r.get("inside", ""), "frontier": bool(r.get("frontier")),
                "field": r.get("field", "Mathematics"), "have": 0, "want": 0, "refuted": False, "kind": "none"}
-        if r.get("unit") and r["unit"] in units:
+        if r.get("unit") and r["unit"] in units and U.retired(units[r["unit"]]) and not U.done(units[r["unit"]]):
+            row.update(kind="retired")      # the maintainer stopped outside checks on it; the claim stays on record
+        elif r.get("unit") and r["unit"] in units:
             recs = U.subs(r["unit"]).values()
             row.update(kind="reproductions", unit=r["unit"], want=units[r["unit"]].get("replicas", 1),
                        have=sum(1 for x in recs if x.get("result") == "Confirms"),

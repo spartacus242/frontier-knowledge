@@ -43,7 +43,9 @@ def answers(units):
     results = json.load(open(path)) if os.path.exists(path) else []
     rows = []
     for r in results:
-        if r.get("unit"):
+        if r.get("unit") and r["unit"] in units and U.retired(units[r["unit"]]) and not U.done(units[r["unit"]]):
+            standing, key, where = "outside checks stopped by the maintainer", 4, ""
+        elif r.get("unit"):
             u = units.get(r["unit"])
             recs = U.subs(r["unit"]) if u else {}
             want = u.get("replicas", 1) if u else 0

@@ -325,7 +325,9 @@
         r.frontier ? el('span', { 'class': 'pill warn', text: 'Potentially frontier-expanding' }) : null]));
       detail.appendChild(el('h3', { text: short(r.claim) }));
       detail.appendChild(el('p', { text: r.claim }));
-      if (r.kind !== 'none') {
+      if (r.kind === 'retired') detail.appendChild(el('p', { text: 'Outside checks on this one were stopped by the maintainer. The claim stays on record as it stands.' }));
+      else if (r.kind === 'pieces' && r.refuted) { /* withdrawn: its note below says why */ }
+      else if (r.kind !== 'none') {
         detail.appendChild(el('div', { 'class': 'meter' }, [el('span', { 'class': 'track' }, [el('span', { 'class': 'fill', style: 'width:' + pct + '%' })]),
           el('span', { text: r.have + ' of ' + r.want + ' ' + unit })]));
       } else detail.appendChild(el('p', { text: 'No outside check is open on this one yet.' }));
@@ -364,23 +366,6 @@
     var first = box.querySelector('.claim');
     if (first) first.click();
 
-    // the split search, as a grid of one-hour pieces
-    D.results.forEach(function (r) {
-      if (r.kind !== 'pieces' || !r.pieces || !r.pieces.length || $('pieces').childNodes.length) return;
-      $('pieces-panel').hidden = false;
-      $('pieces-title').textContent = 'One proof, ' + r.pieces.length + ' pieces: ' + short(r.claim);
-      $('pieces-note').textContent = r.refuted
-        ? 'Refuted: one piece found a set of the claimed size, so the claim is withdrawn' +
-          (r.retired ? ' and the other ' + r.retired + ' pieces were retired without a run, their records kept' : '') + '. Hover or tab through to see each one.'
-        : 'A lead, not a result. Each square is about an hour of CPU, run twice by different people. ' +
-          r.have + ' of ' + r.want + ' settled. Hover or tab through to see each one.';
-      r.pieces.forEach(function (p) {
-        var k = p.found ? 'x' : String(Math.min(p.records, 2));
-        var say = p.found ? 'a witness was found' : p.records >= p.want ? 'settled' :
-          (p.retired ? 'retired, ' : '') + plural(p.records, 'record', 'records') + ' of ' + p.want;
-        $('pieces').appendChild(el('span', { 'data-k': k, 'data-tip': p.id + ': ' + say, tabindex: '0', 'aria-label': p.id + ': ' + say }));
-      });
-    });
   })();
 
   // ---- leaderboard tiles ----

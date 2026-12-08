@@ -212,8 +212,10 @@ def main():
     for i, r in enumerate(res):
         us = mine.pop("RESULT-%d" % i, [])
         row = res_rows[r["claim"]]
-        if not us or (row["rung"] < 0 and all(U.done(u) or U.retired(u) for u in us)):
-            continue                         # a claim with no check open, or refuted with its work closed, is on the results tracker, not here
+        if not us or (row["rung"] < 0 and all(U.done(u) or U.retired(u) for u in us)) \
+                or all(U.retired(u) and not U.done(u) for u in us):
+            continue                         # a claim with no check open, refuted with its work closed, or whose checks a
+            #                                  maintainer stopped, is on the results tracker, not here
         lead = min(us, key=lambda u: (U.priority(u), u["id"]))
         add("RESULT-%d" % i, "check", row["field"], r["claim"].split(". ")[0].rstrip("."),
             lead["statement"] if len(us) == 1 else lead["inputs"].get("whole_problem", r["claim"]), us,
@@ -239,6 +241,8 @@ def main():
 
     ledger_field = {k: S.field_of(v["domain"]) for k, v in led.items()}
     for qid, us in mine.items():             # whatever is left: units that stand alone
+        if all(U.retired(x) and not U.done(x) for x in us):
+            continue                         # retired by a maintainer: not open work, so not listed
         u = us[0]
         f = S.unit_field(u, ledger_field)
         add(qid, "check" if qid.startswith(("A-", "V-")) else "new", f if f in S.FIELDS else "Other fields",
