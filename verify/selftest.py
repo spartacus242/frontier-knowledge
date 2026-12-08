@@ -541,6 +541,42 @@ good = (UN.review_id("Q-RES-1-1") == "Q-LEG-RES-1-1" and UN.review_id("A-CHK-X-2
 print("ok   legibility review: never by the unit's own contributors, quotes exactly, its own explanation appended; the "
       "chain reads from the question down" if good else "FAIL legibility review\n" + tr[:2000])
 if not good: FAILS.append(("legibility-review", "", ""))
+# --- the maintainer trial (verify/trial.py): one person's two handles, a last day, a different maker, a mark ---
+import hashlib as _h
+def mk(u):
+    u["statement_sha256"] = _h.sha256(u["statement"].encode()).hexdigest()
+    json.dump(u, open(f"{R}/{ar(u['id'])}/queue/{u['id']}.json", "w"))
+def trial_until(day): json.dump({"handles": ["tina", "tina-alt"], "until": day, "label": "maintainer trial"}, open(f"{R}/verify/trial.json", "w"))
+mk({"id": "Q-GEN-TRIAL-1", "type": "ask-generate", "replicas": 1, "title": "t", "statement": "Trial: propose five.", "inputs": {"area": "any"}})
+mk({"id": "Q-VER-TRIAL-1", "type": "ask-verify", "replicas": 2, "title": "t", "statement": "Trial: open the source and check it.",
+    "inputs": {}, "distinct_from_units": ["Q-GEN-TRIAL-1"]})
+mk({"id": "A-REP-TRIAL-1", "type": "answer-reproduce", "replicas": 2, "title": "t", "statement": "Trial: there is no such set.",
+    "inputs": {"kind": "G", "param": 9, "target_size": 49}})
+tv = {"opened": True, "access_route": "arxiv.org/abs", "quote": "G(3,9) printed as 48 in Table 1", "locus": "Table 1", "finding": "Supports", "note": "checked the table directly"}
+rp = {"method": "x"*60, "independent": True, "code_sha256": "0"*64, "result": "Confirms", "cpu_hours": 1.2}
+trial_until("2999-01-01")
+put("Q-GEN-TRIAL-1", "tina", {"candidates": cands, "model": "claude-opus-5-5", "maintainer_trial": True}, "REJECTED")   # nothing of theirs is checked: no mark
+put("Q-GEN-TRIAL-1", "tina", {"candidates": cands, "model": "claude-opus-5-5"})
+put("Q-VER-TRIAL-1", "tina", dict(tv, model="gpt-5.1"), "REJECTED")                                  # the mark is missing
+put("Q-VER-TRIAL-1", "tina", dict(tv, model="claude-sonnet-5-5", maintainer_trial=True), "REJECTED")  # same maker as the question
+put("Q-VER-TRIAL-1", "tina", dict(tv, model="human", maintainer_trial=True, tokens=0), "REJECTED")    # a person cannot check their own work
+put("Q-VER-TRIAL-1", "tina", dict(tv, model="some-new-model", maintainer_trial=True), "REJECTED")     # maker not known
+put("Q-VER-TRIAL-1", "tina", dict(tv, model="gpt-5.1", maintainer_trial=True))
+put("Q-VER-TRIAL-1", "tina-alt", dict(tv, model="gemini-3-pro"), "REJECTED")                          # the other account is the same person
+put("Q-VER-TRIAL-1", "tina-alt", dict(tv, model="gemini-3-pro", maintainer_trial=True))
+put("A-REP-TRIAL-1", "tina", dict(rp, model="claude-opus-5-5"))
+put("A-REP-TRIAL-1", "tina-alt", dict(rp, model="gpt-5.1", maintainer_trial=True), "REJECTED")        # never for a result's outside confirmations
+os.remove(f"{R}/ask/submissions/Q-VER-TRIAL-1/tina.json"); os.remove(f"{R}/ask/submissions/Q-VER-TRIAL-1/tina-alt.json")
+put("Q-VER-TRIAL-1", "uma", dict(tv, model="gpt-5.1", maintainer_trial=True), "REJECTED")             # not the maintainer: no mark to carry
+put("Q-VER-TRIAL-1", "uma", dict(tv, model="claude-opus-5-5"))                                        # an outsider is unaffected
+trial_until("2000-01-01")
+put("Q-VER-TRIAL-1", "tina", dict(tv, model="gpt-5.1", maintainer_trial=True), "REJECTED")            # the trial is over
+put("Q-VER-TRIAL-1", "tina-alt", dict(tv, model="gpt-5.1"), "REJECTED")                               # and the two accounts stay one person
+import trial as TR
+good = (TR.family("claude-opus-5-5") == "Anthropic" and TR.family("gpt-5.1") == "OpenAI" and TR.family("o3-mini") == "OpenAI"
+        and TR.family("Gemini 3 Pro") == "Google" and TR.family("human") is None and TR.family("test-model") is None)
+print("ok   maintainer trial: model makers are told apart, and an unknown one is not guessed" if good else "FAIL trial families")
+if not good: FAILS.append(("trial", "", ""))
 print()
 print("SELFTEST PASSED" if not FAILS else f"SELFTEST FAILED: {len(FAILS)} unexpected verdicts")
 sys.exit(1 if FAILS else 0)

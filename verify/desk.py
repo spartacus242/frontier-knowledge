@@ -23,6 +23,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import units as U  # noqa: E402
+import trial as T  # noqa: E402
 
 LEASE = dt.timedelta(minutes=45)
 MAX_LEASE = dt.timedelta(hours=6)
@@ -173,15 +174,20 @@ def command(number, handle, text):
             return say(number, f"@{handle} you already hold {held[0]}. One unit at a time: submit or `/release` it first.")
         if handle in U.subs(uid):
             return say(number, f"@{handle} you already submitted this unit.")
-        for dep in u.get("distinct_from_units", []):
-            if handle in U.subs(dep):
-                return say(number, f"@{handle} this unit checks {dep}, which you submitted. Take a different one.")
+        own = T.conflicts(u, handle, U.ROOT)
+        trial = bool(own) and T.is_open(handle, U.ROOT) and u["type"] not in T.NEVER
+        if own and not trial:
+            what = own[0]["unit"] or "a question you suggested"
+            return say(number, f"@{handle} this unit checks {what}, which you submitted. Take a different one.")
         if label_for(u, st) != "open" and handle not in st["holders"]:
             return say(number, f"@{handle} this unit is fully held or done. `python3 verify/swarm.py next` finds another.")
         st["holders"][handle] = iso(t + LEASE)
         st.setdefault("started", {})[handle] = iso(t)
         apply(u, issue, st)
-        say(number, f"@{handle} lease granted to {iso(t + LEASE)}. Renew with `/beat` every 30 minutes.")
+        say(number, f"@{handle} lease granted to {iso(t + LEASE)}. Renew with `/beat` every 30 minutes."
+            + (f" This unit checks your own work: it is allowed as a {T.LABEL} until {T.load(U.ROOT)['until']}, the "
+               "record must say `\"maintainer_trial\": true`, and its model must come from a different maker."
+               if trial else ""))
     elif cmd == "/beat":
         if handle not in st["holders"]:
             return say(number, f"@{handle} you do not hold this unit; `/claim` it first.")

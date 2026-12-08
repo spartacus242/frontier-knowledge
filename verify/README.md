@@ -19,6 +19,22 @@ is right.
 Gate 5 to the full set of records and append the ledger entry crediting every contributor. A research result is
 reported as confirmed only after layer 2, and as published only after an expert outside the project has seen it.
 
+## The maintainer trial: one dated exception
+Through **2026-12-14** (UTC) the maintainer is running every step of the process end to end, to show that it works.
+Until then the maintainer's two accounts, which the checker treats as one person, may take a unit that checks the
+maintainer's own record, on three conditions the checker enforces (`verify/trial.py`, `verify/trial.json`):
+
+- the record carries `"maintainer_trial": true`, and is marked "maintainer trial" on the board and the site for good;
+- its model comes from a different maker than the model that wrote the question or the answer being checked (for
+  example a question written with a Claude model is checked with a GPT or Gemini model). Model names are
+  self-reported, so this is a declared difference, not a verified one;
+- it is not a reproduction or a search piece: the outside confirmations of a result still have to come from other
+  people.
+
+For everyone else, and for the maintainer after that date, nothing changes: a record that checks its contributor's
+own work is refused. A verdict that rests on trial records shows that the pipeline runs; it is not independent
+confirmation of the question or the answer.
+
 ## Open problems and frontier flags
 [problems/](../problems/README.md) lists known open problems. A question may be linked to one it bears on; the link
 is written by the proposer, kept or dropped by the researcher, and, once the question has an answer, judged by two

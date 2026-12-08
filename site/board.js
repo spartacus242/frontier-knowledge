@@ -405,13 +405,19 @@
     var body = el('tbody');
     D.contributors.slice(0, 25).forEach(function (p, i) {
       var who = el('td', {}, [el('a', { href: 'https://github.com/' + encodeURIComponent(p.handle), text: '@' + p.handle }),
-        p.maintainer ? el('span', { 'class': 'badge', text: 'maintainer' }) : null]);
+        p.maintainer ? el('span', { 'class': 'badge', text: 'maintainer' }) : null,
+        p.trial ? el('span', { 'class': 'badge', text: p.trial + ' maintainer trial' }) : null]);
       body.appendChild(el('tr', {}, [el('td', { 'class': 'rank', text: String(i + 1) }), who,
         el('td', { 'class': 'n', text: String(p.conclusive) }), el('td', { 'class': 'n', text: String(p.records) }),
         el('td', { 'class': 'n', text: String(p.ask) }), el('td', { 'class': 'n', text: String(p.answer) }),
         el('td', { 'class': 'n', text: p.last || '' })]));
     });
     box.appendChild(el('table', { 'class': 'lb' }, [el('thead', {}, [head]), body]));
+    if (D.trial && D.trial.records) {
+      box.appendChild(el('p', { 'class': 'note', style: 'margin:12px 0 0',
+        text: plural(D.trial.records, 'record is', 'records are') + ' marked "maintainer trial". Through ' + D.trial.until +
+          ' the maintainer is running every step of the process to show that it works, and may check their own records when the check uses a model from a different maker. These records never count as outside confirmations.' }));
+    }
     var outside = D.contributors.filter(function (p) { return !p.maintainer; }).length;
     if (!outside) {
       box.appendChild(el('p', { 'class': 'note', style: 'margin:12px 0 0',

@@ -24,6 +24,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import problems as P  # noqa: E402
+import trial as T  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX_BYTES = 512 * 1024
@@ -502,8 +503,7 @@ def t_legibility(rec, unit, errs, root):
     quoting what is unclear, plus the reviewer's own explanation in the common legibility field."""
     rid = unit["inputs"]["reviewed_unit"]
     want = list(unit["inputs"].get("handles", []))
-    if rec.get("handle") in want:
-        errs.append("independence: this unit reviews your own explanation, so another contributor must take it")
+    # (That a reviewer may not review their own explanation is checked with the other independence rules.)
     texts = {}
     for h in want:
         try:
@@ -703,11 +703,8 @@ def check_file(path, root=ROOT, online=False):
                    and o.get("label") != "NO PROGRESS")
     if others >= unit.get("replicas", 1):
         errs.append(f"unit: already has the {unit.get('replicas', 1)} conclusive records it wants")
-    for dep in unit.get("distinct_from_units", []):
-        if handle in submitters(root, dep):
-            errs.append(f"independence: you submitted {dep}, which this unit checks, so another contributor must take it")
-    if handle in unit.get("distinct_from_handles", []):
-        errs.append("independence: this unit checks your own work, so another contributor must take it")
+    # Nobody checks their own work. verify/trial.py holds the rule and its one dated, labelled exception.
+    T.check(rec, unit, handle, errs, root)
     fn = TYPES.get(unit["type"])
     if fn is None:
         return "REJECTED", [f"unit: unknown type {unit['type']}"]
