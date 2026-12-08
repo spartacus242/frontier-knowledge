@@ -1,6 +1,6 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "news": {
   "OP-MATH-RH": [
    {
