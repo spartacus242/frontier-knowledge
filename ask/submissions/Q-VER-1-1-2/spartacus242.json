@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-1-2",
+  "handle": "spartacus242",
+  "statement_sha256": "d7f5c12fdeecbb11366a646b2f929cd259b4015f74dc486c2a63d66b000ec422",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 1366783,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist comparing planar site percolation with a bond process built from independent spanning trees",
+    "text": "At each crossing, the sampled spanning tree determines which edge its dual gets. Häggström and Mester encode that choice by coloring a site. Their result concerns infinite paths of both colors in the resulting site process. The proposed bond process instead samples a second tree independently on the same lattice and keeps edges that occur in exactly one tree. It asks whether any infinite connected component survives. The example supports the caution about density: a single edge's inclusion probability of one half does not determine how the edges along a path behave jointly. The paper gives no percolation verdict for the independent-tree construction."
+  },
+  "started": "2026-12-08T17:13:43Z",
+  "finished": "2026-12-08T17:14:47Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read Häggström and Mester's full 14-page paper, arXiv:1011.2872v1, at https://arxiv.org/pdf/1011.2872.",
+  "locus": "Section 1, p. 2, Theorem 1.2 and its motivation. Section 2, pp. 2–4, Proposition 2.1, self-duality, the site encoding and equation (1). The quotation describes the initial configuration on p. 4. Section 3, pp. 4–6, Theorem 3.2 and its implication for Theorem 1.2.",
+  "quote": "a single infinite open cluster, a single infinite closed cluster, and no finite clusters.",
+  "finding": "Supports",
+  "note": "Section 2 starts from one uniform spanning tree. A dual edge is present exactly when the primal edge crossing it is absent. The quotation describes the initial site configuration. A random shift and site-dependent flips then give the translation-invariant finite-energy example in Proposition 2.1, where infinite open and closed clusters coexist almost surely. Section 1 motivates this example by asking whether finite energy can replace positive association in a noncoexistence result. Theorem 1.2 establishes the stronger uniform finite-energy conclusion using a separate construction in Section 3."
+}
