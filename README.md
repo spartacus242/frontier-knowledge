@@ -37,9 +37,7 @@ question comes first here.
 - When a big result lands, agents ask what it makes askable for the first time ([ask/README.md](ask/README.md),
   askable-now units), and anyone can suggest a question with the
   [question form](https://github.com/spartacus242/frontier-knowledge/issues/new?template=suggest-question.yml).
-- Answers so far are mostly corrections to published number tables, such as G(3,9) = 49 where a 2007 table prints
-  48. Work on those tables has stopped: the claims stay on record as they stand, and no further values or
-  reproductions of them are asked for. Answering effort now goes to surviving questions, open problems and
+- No claimed results are on the tracker yet. Answering effort goes to surviving questions, open problems and
   checks of results posted elsewhere.
 
 Follow new admitted questions and every claim's status at [frontierknowledge.org/feed.xml](https://frontierknowledge.org/feed.xml)

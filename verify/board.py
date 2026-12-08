@@ -237,7 +237,7 @@ def open_problems(units, problems, per):
         q, a = per.get(p["id"], [0, 0])
         out.append(f"| **{cell(p['title'], 70)}** (`{p['id']}`): {cell(p['statement'], 160)} | {p['field']} | "
                    f"{cell(src(p), 70)} | {q} | {a} | {work(p)} |")
-    routed = [p for p in problems.values() if p["scale"] == "routed"]
+    routed = [p for p in problems.values() if p["scale"] == "routed" and p.get("status", "open") == "open"]
     shown = [p for p in routed if work(p) or p["id"] in per]
     for p in shown:
         q, a = per.get(p["id"], [0, 0])

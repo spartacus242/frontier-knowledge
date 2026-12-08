@@ -23,11 +23,12 @@ RELATIONS = ["would settle", "would bound", "special case", "evidence", "method"
 def load(root=ROOT):
     out = {}
     path = os.path.join(root, "problems", "open.json")
-    parents = {}
+    parents, aside = {}, {}
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             d = json.load(f)
         parents = d.get("routed_parents", {})
+        aside = d.get("set_aside", {})       # routed problems a maintainer took off the open lists: {id: {"on", "why"}}
         for p in d["problems"]:
             out[p["id"]] = dict(p, scale="landmark")
     fields = {}
@@ -49,6 +50,8 @@ def load(root=ROOT):
             out[pid] = {"id": pid, "field": fields.get(c[1], ""), "title": c[2][:90], "statement": c[2],
                         "source": c[3], "tier": c[4], "picked": c[5], "added": c[0], "status": "open",
                         "scale": "routed", "parents": parents.get(pid, [])}
+            if pid in aside:
+                out[pid]["status"] = "set aside"
     return out
 
 

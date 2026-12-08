@@ -199,5 +199,11 @@
    "added": "2026-11-25"
   }
  ],
- "routed_parents": {}
+ "routed_parents": {},
+ "set_aside": {
+  "OP-UQ-20261015-02": {
+   "on": "2026-12-08",
+   "why": "The maintainer stopped work on number tables and sequences; this problem's only computable part extends one (OEIS A198685). It stays in ledger/routed-open-problems.md but is not listed as open work."
+  }
+ }
 }
