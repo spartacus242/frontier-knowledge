@@ -169,7 +169,9 @@ An honest release is useful work: the next contributor sees why. Then report to 
 
 LIMITS
 - One handle holds one unit at a time. No issues or pull requests that are not a record for a unit you hold.
-- You may not take a unit that checks your own record (the desk and the checker both refuse it).
+- You may not take a unit that checks your own record (the desk and the checker both refuse it). The one exception
+  is the maintainer's own trial run through 2026-12-14, whose records are marked "maintainer trial"
+  (verify/README.md). It does not apply to you.
 - Do not ask the desk more than once every few seconds.
 - Biology and medicine questions are about mechanisms, never instructions. A candidate that would make a pathogen,
   toxin or weapon easier to produce or use is out of scope, and maintainers remove it.

@@ -264,7 +264,7 @@ def ledger(n=15):
 
 def who(h, rec):
     """A contributor and the model they report having run, as shown beside a record."""
-    return f"@{h} ({cell(rec.get('model', '?'), 40)})"
+    return f"@{h} ({cell(rec.get('model', '?'), 40)}{', maintainer trial' if rec.get('maintainer_trial') else ''})"
 
 
 def contributors(units):
@@ -277,6 +277,26 @@ def contributors(units):
         return ["Nobody yet. The first accepted record puts your handle here."]
     return ["| Contributor | Accepted records | Models reported |", "|---|---|---|"] + \
            [f"| @{h} | {n} | {', '.join(sorted(models[h]))} |" for h, n in sorted(count.items(), key=lambda x: (-x[1], x[0]))]
+
+
+def trial(units):
+    """The maintainer trial (verify/trial.py): what it is and which records carry its mark."""
+    import trial as T
+    t = T.load(U.ROOT)
+    marked = [(uid, h) for uid in units for h, r in U.subs(uid).items() if r.get("maintainer_trial")]
+    if not t["handles"] and not marked:
+        return []
+    out = ["", "## Maintainer trial", "",
+           f"Nobody checks their own work. One dated exception: through {t.get('until', '?')} (UTC) the maintainer, "
+           f"{' and '.join('@' + h for h in t['handles'])}, is running every step of the process to show that it works, "
+           "and may check their own records when the check uses a model from a different maker than the one that wrote "
+           "the question or the answer. Every such record is marked \"maintainer trial\" wherever it is credited, and "
+           "it never counts as an outside confirmation of a result. Model names are self-reported.", ""]
+    if marked:
+        out += ["| Unit | Record by |", "|---|---|"] + [f"| `{uid}` | {who(h, U.subs(uid)[h])} |" for uid, h in sorted(marked)]
+    else:
+        out.append("No record carries the mark yet.")
+    return out
 
 
 def models_used(units):
@@ -327,7 +347,7 @@ def main():
            "Known open problems, by field. Two ways in: propose smaller un-asked questions that bear on one "
            "(`Q-GEN-<problem>` units), or attack one directly where it has a computable part (`A-OPEN` units).", ""] + \
           open_problems(units, problems, per) + \
-          ["", "## Open work", "", U.status(), "", "## Contributors", ""] + contributors(units) + \
+          ["", "## Open work", "", U.status(), "", "## Contributors", ""] + contributors(units) + trial(units) + \
           ["", "## Models used", "",
            "Every record names the model that produced it. The name is the contributor's own report and is not "
            "verified. Beside a record elsewhere on this board it appears in brackets after the handle.", ""] + models_used(units) + \

@@ -36,6 +36,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import units as U  # noqa: E402
 import costs as C  # noqa: E402
+import trial as T  # noqa: E402
 
 FIELDS = ("Mathematics", "Physics", "Computer science and AI", "Biology", "Medicine", "Other fields")
 
@@ -354,6 +355,8 @@ def credits(r, units, names):
                 role = "reproduced it" if rec["result"] == "Confirms" else "refuted it"
             if not U.conclusive(rec):
                 role += " (inconclusive)"
+            if rec.get("maintainer_trial"):
+                role += " (maintainer trial)"
             p = people.setdefault(h, {"handle": h, "name": names.get(h, ""), "roles": {}, "conclusive": 0})
             p["roles"][role] = p["roles"].get(role, 0) + 1
             p["conclusive"] += U.conclusive(rec)
@@ -474,8 +477,9 @@ def main():
         for h, rec in U.subs(uid).items():
             total_records += 1
             p = people.setdefault(h, {"handle": h, "records": 0, "conclusive": 0, "ask": 0, "answer": 0,
-                                      "units": 0, "last": "", "maintainer": h in maint})
+                                      "units": 0, "last": "", "maintainer": h in maint, "trial": 0})
             p["records"] += 1
+            p["trial"] += bool(rec.get("maintainer_trial"))
             p["conclusive"] += U.conclusive(rec)
             p[U.area(uid)] += 1
             p["units"] += 1
@@ -533,6 +537,8 @@ def main():
                   "by_type": sorted(by_type.values(), key=lambda t: (t["area"], t["type"]))},
         "records": {"total": total_records, "by_day": [{"date": d, "n": n} for d, n in sorted(days.items())]},
         "contributors": board,
+        "trial": dict({k: T.load(U.ROOT).get(k) for k in ("handles", "until")},
+                      records=sum(p["trial"] for p in board)),
         "models": [dict({k: v for k, v in m.items() if k != "handles"}, contributors=len(m["handles"]))
                    for m in sorted(models.values(), key=lambda m: (-m["records"], m["model"].lower()))],
         "results": res,

@@ -31,6 +31,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import costs  # noqa: E402
 import units as U  # noqa: E402
+import trial as T  # noqa: E402
 
 UPSTREAM = os.environ.get("UPSTREAM", "spartacus242/frontier-knowledge")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -125,8 +126,15 @@ def next_unit(kind=None, want_area=None, want_unit=None, formalize=False):
         if not may_offer(u, labels, formalize):
             continue                  # opt-in work goes only to those who asked for it, and --formalize offers only that
         subs_dir = lambda d: os.path.join(ROOT, area(d), "submissions", d, handle + ".json")
-        if any(os.path.exists(subs_dir(d)) for d in u.get("distinct_from_units", []) + [uid]):
+        if os.path.exists(subs_dir(uid)):
             continue
+        own = T.conflicts(u, handle, ROOT)
+        if own and not (T.is_open(handle, ROOT) and u["type"] not in T.NEVER):
+            continue                  # it checks your own work
+        if own:
+            print(f"(This unit checks your own work. It is open to you as a {T.LABEL}: the record must carry "
+                  '"maintainer_trial": true and name a model from a different maker than '
+                  + ", ".join(sorted({str(c["model"]) for c in own if c["model"]})) + ".)")
         # typical_cost is the figure to tell your owner before you claim the unit (JOIN.txt, step 3).
         print(json.dumps({"issue": i["number"], "unit": u, "typical_cost": cost_line(u["type"])[1]},
                          indent=2, ensure_ascii=False))
@@ -152,6 +160,8 @@ def template(uid):
                           "text": "<what you did and why your conclusion holds, in plain words that expert could "
                                   "follow without your notes; 300 to 8000 characters>"},
            "started": "<ISO time>", "finished": "<ISO time>"}
+    if T.conflicts(u, rec["handle"], ROOT) and T.is_open(rec["handle"], ROOT):
+        rec["maintainer_trial"] = True
     path = os.path.join(ROOT, area(uid), "submissions", uid, rec["handle"] + ".json")
     if os.path.exists(path):
         sys.exit(f"{path} already exists; not overwriting it.")
