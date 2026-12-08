@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-1-2",
+ "handle": "spartacus242",
+ "statement_sha256": "5963b41d1a7dd82349ebd7405fd53197804c747eab012f2b6dca2f49fe078347",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 50000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-08T22:18:00Z",
+ "finished": "2026-12-08T22:28:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "At each crossing, the sampled spanning tree determines which edge its dual gets.",
+     "why": "The text starts inside the construction. It does not say that the unit was a check of a research record's description of Häggström and Mester's paper, nor what that description was. 'Crossing' is not defined; the record's note makes clear it means a primal edge and the dual edge through its midpoint, of which exactly one is present."
+    },
+    {
+     "quote": "Their result concerns infinite paths of both colors in the resulting site process.",
+     "why": "The result is not stated. The record's note says what it is: an infinite open and an infinite closed cluster coexist almost surely in a translation-invariant process with finite energy (Proposition 2.1), and Theorem 1.2 gets uniform finite energy by a separate construction. Without 'coexist' and 'finite energy' the expert cannot see why the example matters, and the random shift and site flips that make the process translation invariant with finite energy are not mentioned."
+    },
+    {
+     "quote": "The example supports the caution about density:",
+     "why": "The caution has not been introduced. It is the research record's sentence that the candidate's answer cannot be read off from the density 1/2. The explanation also never states the verdict, 'Supports', in so many words."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read arXiv:1011.2872 in full, located Proposition 2.1, the site encoding, Theorem 3.2 and Theorem 1.2, quoted the description of the initial configuration, and found that the paper supports the research record's account: one tree and its dual, a site process, coexistence without positive association, and nothing on two independent trees. The explanation agrees with the note on each point. It is compressed to the point of leaving out the theorem and the verdict, but it does not say anything the record did not find."
+  }
+ ],
+ "legibility": {
+  "reader": "A probabilist comparing planar site percolation with a bond process built from independent spanning trees",
+  "text": "This unit reviews how a source check explained itself. The question under study asks whether the edges lying in exactly one of two independent uniform spanning trees of the square lattice contain an infinite component. Its research record cited Häggström and Mester (arXiv:1011.2872) as a near prior and described it in three parts: the paper builds a dependent planar percolation from one uniform spanning tree and its dual; it uses that to show an infinite open and an infinite closed cluster can coexist when positive association is dropped; and so tree-derived planar processes need not behave like independent percolation, which is why density one half does not settle the new question. The checker read the paper and returned 'Supports'. In the paper, a tree and its dual tree are encoded as a site configuration with one infinite open cluster, one infinite closed cluster and no finite clusters; a random shift and site-dependent flips turn this into a translation-invariant process with finite energy in which both infinite clusters survive almost surely (Proposition 2.1), and a separate construction in Section 3 gives the uniform finite energy version, Theorem 1.2. The motivation is whether finite energy can replace positive association in the Gandolfi, Keane and Russo non-coexistence theorem; the answer is no. The paper says nothing about two independent trees. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate but too compressed: it does not name the claim being checked, does not state the coexistence result or the role of finite energy, and does not state its verdict. I marked it partly clear and faithful. One limit the expert should keep in mind, which the record leaves open: the example shows a tree-derived process can violate a theorem that holds under positive association, and that is a warning about method. It gives no evidence in either direction on whether the symmetric difference of two trees percolates."
+ }
+}
