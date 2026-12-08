@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-2-1",
+  "handle": "spartacus242",
+  "statement_sha256": "a04fb1b997e1c54725954be841f04ecb277b6ce6317df1b52d7cd57f61a11ffd",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 2145928,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A reader familiar with conditional probability and new to sandpile waves",
+    "text": "Consider avalanches whose last wave reaches beyond distance r. The question asks what fraction of those avalanches also have a penultimate wave reaching beyond r. Answering it requires the probability of the overlap in the same avalanche. The paper bounds the radius tail for each wave separately. Its proof also bounds the chance that at least one wave reaches that far in an avalanche with at most k waves. Even joint convergence as the box grows, conditional on a fixed wave count, leaves the frequency of that overlap at large r undetermined. The direction of the exponent matters: a tail that decays like r^(\u22122) satisfies an upper bound of order r^(\u22121), so the latter guarantees a minimum rate of decay."
+  },
+  "started": "2026-12-08T18:44:05Z",
+  "finished": "2026-12-08T18:45:05Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read the full text of Bhupatiraju, Hanson and J\u00e1rai, arXiv:1602.06475v2, at https://arxiv.org/pdf/1602.06475v2.",
+  "locus": "Introduction, p. 4 (quotation). Theorems 1.7(i),(iii) and 1.8(i),(ii), pp. 7\u20138. Proposition 5.5, inequality (5.7), p. 31, and proof of Theorem 1.8, p. 36.",
+  "quote": "we lack a convenient description of the joint distribution of all waves of the avalanche.",
+  "finding": "Partly",
+  "note": "In two dimensions Theorem 1.8(i) gives \u03c1_k(R_k > r) \u2264 C_k r^(\u2212\u03b1_k) for each wave counted backward from the end, using the limiting law obtained by conditioning on N \u2265 k. The upper bound is on the tail probability. If its positive decay exponent exists, \u03b1_k bounds that exponent from below. The authors also prove joint weak convergence given exactly k waves in Theorem 1.7(iii). Their observation about lacking a convenient joint description is consistent with that convergence. Neither result determines the proposed conditional ratio."
+}
