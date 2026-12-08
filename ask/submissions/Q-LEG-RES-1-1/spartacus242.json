@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-RES-1-1",
+  "handle": "spartacus242",
+  "statement_sha256": "77a8e7dac63fcd60c929c97252f3937eef3faf4acfb01fd062ced990447f0873",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 1761656,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "a probabilist who knows percolation and uniform spanning trees",
+    "text": "Let D be the symmetric difference of two independent wired uniform spanning trees on the square lattice. For a fixed edge, the two independent samples give P(e in D) = 2(1/2)(1/2) = 1/2. The research record invokes tail triviality for the zero-or-one conclusion. For a local event, its conditional probability given edges outside a growing box converges in L1 to its unconditional probability. A distant translate of another local event is measurable outside that box. This gives mixing under translations, which passes to the independent pair. Existence of an infinite D-component is translation invariant and therefore has probability zero or one. The probability of a D-path from the origin to the boundary of a box decreases to the probability that the origin belongs to an infinite component. Translation invariance and countability make a positive limit equivalent to positive probability of an infinite component somewhere.\n\nAt a crossing dual edge, duality complements each of the two membership indicators. Complementing both preserves whether they disagree. Thus the dual edges crossing D are the dual trees' disagreement edges. The dual edges crossing the complement of D are the dual trees' agreement edges. A percolation self-duality argument would need that latter set to have the same law as D. The correspondence alone leaves this equality open.\n\nTen literature searches found no direct answer. The record distinguishes a higher-dimensional result on forest unions, a planar site process constructed from one tree and its dual, and a half-plane result on coexistence. Even if the last theorem's finite-energy hypothesis could be established for D, the stated half-plane conclusion would leave the full-plane question unresolved. The author assigned Medium novelty and recommended proceeding. Sampling independent tree pairs with Wilson's algorithm to measure crossings and cluster radii was a proposed next step. The record reports no simulation result or percolation proof."
+  },
+  "started": "2026-12-08T18:13:41Z",
+  "finished": "2026-12-08T18:15:10Z",
+  "maintainer_trial": true,
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "the product of two ergodic tree measures is ergodic",
+          "why": "Ergodicity alone need not pass to independent products under simultaneous translations. The underlying record invokes tail triviality for the wired spanning tree. Dropping this stronger premise leaves the zero-or-one conclusion unjustified as written."
+        },
+        {
+          "quote": "so the dual of the removed edges looks like the agreement set, not like the kept set",
+          "why": "Complementing both tree indicators preserves agreement and disagreement. That identifies the dual of the removed edges as the dual pair's agreement set. It does not decide whether agreement and disagreement nevertheless have the same distribution. The record supplies no argument distinguishing their laws."
+        },
+        {
+          "quote": "which decides whether the 2026 theorem says anything about it",
+          "why": "The explanation leaves the reader to infer what the cited result would imply if finite energy held. The record describes a restriction on coexistence for the process and its dual in a half-plane. That conclusion leaves the existence of a full-plane disagreement cluster unresolved."
+        }
+      ],
+      "faithful": "No",
+      "note": "The explanation accurately reports the ten searches, three nearby results, Medium novelty grade and recommendation to proceed. It changes a material justification by replacing the record's tail-triviality premise with ergodicity alone. Its duality discussion also repeats an assertion about distributions without a proof."
+    }
+  ]
+}
