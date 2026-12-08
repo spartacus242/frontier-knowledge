@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-2-2",
+  "handle": "spartacus242",
+  "statement_sha256": "2d6edaee531c50c2a0269879720253ad0b4a882e3f01f84716cba17948ca868a",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 2291173,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A reader familiar with probability who is new to sandpile waves",
+    "text": "An avalanche can unfold in several waves. Figure 1 starts with a wave of a given size and asks how many sites topple in the next wave. The proposed question starts at the end of the avalanche and looks back one wave: among avalanches whose last wave reaches a given distance, how often does the preceding wave reach that distance too? The authors' separate check of the last-wave size distribution uses no measurement of its predecessor. The forward size data and that final-wave check therefore leave the requested conditional radius probability undetermined."
+  },
+  "started": "2026-12-08T19:13:33Z",
+  "finished": "2026-12-08T19:15:22Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read Paczuski and Boettcher's four-page arXiv v2 PDF, revised 22 July 1997, and inspected the four figures on pp. 2\u20133. https://arxiv.org/pdf/cond-mat/9705174v2",
+  "locus": "Page 2, wave definition, simulation paragraph preceding Figure 1, and the paragraph following Figure 1 (quotation). Page 3, equation (1) and Figures 2\u20134. Page 4, concluding paragraph.",
+  "quote": "the distribution of subsequent waves for a given size of the preceding wave",
+  "finding": "Supports",
+  "note": "Figure 1 groups consecutive pairs by the earlier wave's size without selecting pairs that end an avalanche. Size counts topplings, equivalently sites because each site topples once during a wave in which it participates. The authors simulated about ten million waves on squares up to side length 1024. They reproduced the last-wave size law proportional to s^(-11/8) as a numerical check and credit its derivation to Dhar and Manna. Equation (1) fits the forward data. The paper gives no backward conditional law for the radii of the final two waves with the infinite-volume limit taken first. Calling this the closest prior work and drawing a heuristic from its fit are judgments of the research record."
+}
