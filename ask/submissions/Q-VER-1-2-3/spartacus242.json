@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-2-3",
+  "handle": "spartacus242",
+  "statement_sha256": "79e19000c0aa4e4c2ff8a6182b684e6115f9b9d2c96a93f1d56fb713cde991d2",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex Desktop (fresh GPT-6.2 Astra review session)",
+  "fresh_context": true,
+  "tokens": 3238399,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A reader familiar with basic probability who has not read the sandpile paper",
+    "text": "A wave's size counts how many topplings occurred. Its radius measures how far it reached. De Menech and Stella put wave sizes from successive avalanches into one ordered list. In the two-dimensional Bak\u2013Tang\u2013Wiesenfeld simulations, neighboring entries tend to be large together or small together. The correlation persists over more wave steps on larger lattices. The Manna model in the inset of Figure 1 shows correlation near zero. To answer the proposed question, one would have to identify the last two waves of each avalanche and ask how often the penultimate wave reaches a given distance when the final wave reaches that distance. Other pairs can account for a positive average even when that event never occurs among final pairs. The paper's measurement therefore gives no positive lower bound on this conditional probability."
+  },
+  "started": "2026-12-08T19:43:54Z",
+  "finished": "2026-12-08T19:45:44Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read De Menech and Stella's five-page arXiv v1 PDF and inspected Figure 1 and its inset. https://arxiv.org/pdf/cond-mat/0002310",
+  "locus": "Page 1 defines wave size and describes the series across successive avalanches (quotation in the introductory summary). Page 2, equation (1) and the surrounding text, defines the autocorrelation and time averages. Page 4, Figure 1 and its inset, shows the correlations for the two models.",
+  "quote": "wave sizes show long range correlations and persistency in time.",
+  "finding": "Partly",
+  "note": "Figure 1 shows positive lag-one autocorrelation of wave sizes in the two-dimensional Bak\u2013Tang\u2013Wiesenfeld model at all five simulated lattice sizes. Equation (1) averages over positions in the wave sequence across successive avalanches. This includes pairs crossing an avalanche boundary. The authors interpret the persistence in terms of dynamics inside avalanches, but do not report a separate correlation computed only from pairs within the same avalanche. The research record accurately describes the use of sizes, the pooling of positions and the limits of the inference. Extending this evidence to the radii of the final pair is heuristic."
+}
