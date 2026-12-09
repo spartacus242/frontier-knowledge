@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-2-3",
+ "handle": "spartacus242",
+ "statement_sha256": "8b2f3b75f027a2af5c9168bf4bd77d84bd7a0ff050eaea1881748ae26a6b7dfe",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 45000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T06:18:00Z",
+ "finished": "2026-12-09T06:27:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "A wave's size counts how many topplings occurred.",
+     "why": "The reader has not read the sandpile paper and is not told what a toppling, an avalanche or a wave is, so the first two sentences define terms by other undefined terms. One sentence on the model and on how an avalanche splits into waves is missing."
+    },
+    {
+     "quote": "De Menech and Stella put wave sizes from successive avalanches into one ordered list.",
+     "why": "This is the point on which the verdict 'Partly' turns, and the text does not say so. The research record said wave sizes 'inside an avalanche' are positively correlated; the record's note says the measured average runs over the whole list, including neighbouring pairs that straddle two avalanches, and that no within-avalanche correlation is reported separately. The explanation never states the verdict or connects this sentence to it."
+    },
+    {
+     "quote": "Other pairs can account for a positive average even when that event never occurs among final pairs.",
+     "why": "'That event' refers back two sentences to both of the last two waves reaching a given distance, and 'other pairs' is not explained. The argument is sound, an average over all pairs says nothing about one special subset of pairs, but the reader has to reconstruct it."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the five-page paper and its Figure 1, quoted its statement that wave sizes show long range correlations and persistency in time, and found the research record's description 'Partly' right. Right: sizes not radii, pooling over all positions, and that an average correlation cannot bound the conditional probability from below. Qualified: the correlation is computed on one series across successive avalanches, so 'inside an avalanche' is the authors' interpretation and not a separately measured quantity. The explanation contains each of these points and adds the correct observations on lattice size and the Manna model. It does not name the verdict or the phrase it qualifies."
+  }
+ ],
+ "legibility": {
+  "reader": "A reader familiar with basic probability who has not read the sandpile paper",
+  "text": "This unit reviews how a source check explained itself. In the sandpile model each site of a square grid holds grains; a site with four or more topples, passing one grain to each neighbour, and one added grain can set off an avalanche of topplings. An avalanche splits into waves: the starting site topples once and the rest settles while it is held back, and if it is still unstable a new wave starts. A wave's size is the number of sites it topples and its radius is how far it reaches. The question under study: given that the last wave of an avalanche reaches distance r, how likely is it that the wave before also does, as r grows? The research record cited a 2000 simulation paper by De Menech and Stella (arXiv:cond-mat/0002310) and said it shows wave sizes inside an avalanche are positively correlated on average, which makes a yes plausible but proves nothing, because the paper averages over all positions, measures size and not radius, and an average correlation does not bound a conditional probability from below. The checker read the paper and returned 'Partly'. The paper strings the sizes of all waves, avalanche after avalanche, into one time series and computes its autocorrelation. For the standard model the correlation between neighbouring waves is positive at all five grid sizes simulated and lasts over more steps on larger grids; for a randomised variant, the Manna model, it is near zero. The qualification is this: the average includes neighbouring pairs where one wave ends an avalanche and the next begins another, and the paper reports no correlation restricted to pairs within one avalanche. That the persistence lives inside avalanches is the authors' reading, a reasonable one, but not a number they give. The research record's three caveats hold as written. In particular, a positive average over all neighbouring pairs is compatible with any behaviour of the final pair alone, so the paper cannot supply the lower bound the question asks for. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate and complete in substance, but it does not define its terms for the stated reader, state the verdict, or say which phrase of the research record it qualifies. I marked it partly clear and faithful."
+ }
+}
