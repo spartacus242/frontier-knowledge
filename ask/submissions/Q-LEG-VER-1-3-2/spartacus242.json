@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-3-2",
+ "handle": "spartacus242",
+ "statement_sha256": "84a0c3d3406b2f6f990ca32dd777ab335b5cf8bb1772ea1ae08844514e1eb649",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T12:18:00Z",
+ "finished": "2026-12-09T12:25:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "For fixed independent sets I and J of size s, Section 3 allows one vertex to be added or deleted while the current set has at least s-k vertices.",
+     "why": "The text starts in Section 3 of a paper it never names, and does not say that the unit was checking a research record's description of that paper or what the description was. The letters I and J also collide with the question's own I, the middle interval; a reader coming from the sum-free side will stumble."
+    },
+    {
+     "quote": "Optimizing the path gives the correspondence claimed for fixed endpoints.",
+     "why": "'The correspondence claimed' has no antecedent in the explanation. It is the research record's statement that the paper's threshold is the candidate's bottleneck quantity. The next sentence then carries the actual qualification, that the paper's threshold is a worst case over all pairs and all sizes while the candidate fixes one pair, but it is not flagged as a qualification."
+    },
+    {
+     "quote": "Edges with exactly three distinct vertices cannot encode these smaller forbidden sets on the same ground set.",
+     "why": "This is the reason for the verdict 'Partly' and it reads as an aside. The research record called sum-free sets the independent sets of a 3-uniform hypergraph; because x + x = 2x forbids pairs and 0 + 0 = 0 forbids a singleton, the hypergraph has edges of sizes one and two as well. The explanation never states the verdict or says that this sentence corrects that phrase."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full paper, located the token addition and removal definition in Section 3 and the bounds in Section 5, and found the research record's description 'Partly' right. Right: the paper studies add-or-delete paths between independent sets of graphs with a floor on the size, its bounds are in graph parameters such as pathwidth, and it has nothing on groups or asymptotic constants. Qualified twice: the paper's threshold is the buffer s - k maximised over pairs and sizes, so it matches the candidate's bottleneck only for fixed endpoints; and the hypergraph of sum-free constraints is not 3-uniform. The explanation contains both points accurately. It does not name the paper, the claim or the verdict."
+  }
+ ],
+ "legibility": {
+  "reader": "A combinatorialist studying graph reconfiguration or sum-free sets.",
+  "text": "This unit reviews how a source check explained itself. The question under study: in Z/pZ with p = 3k+2, join the maximum sum-free set {k+1,...,2k+1} to its double by sum-free sets changing one residue at a time, and ask how large the smallest set on the best path can be. The research record cited de Berg, Jansen and Mukherjee (arXiv:1610.03766) as the place where this kind of bottleneck is already an object of study, for independent sets of graphs, and said sum-free sets are instead independent sets of a 3-uniform hypergraph of Schur triples, to which the paper's graph-parameter bounds do not transfer. The checker read the paper and returned 'Partly'. In the paper's token addition and removal model, two independent sets of size s are joined by adding or deleting one vertex at a time with every intermediate set of size at least s - k. For one fixed pair, the least workable k is s minus the best attainable minimum size along a path, which is exactly the candidate's quantity in complementary form. The paper's threshold, though, is the k that works for every pair of sets of every size s, a worst case over the whole graph, and its theorems bound that in terms of parameters such as pathwidth. So the analogy holds pair by pair and the paper's headline quantity is a different, global one. The checker's second qualification is on the research record's side: the constraint system of sum-free sets is not 3-uniform. Since x + x = 2x is forbidden, the pair {x, 2x} is a forbidden set of size two, and 0 is forbidden on its own. This does not affect the candidate, where the sets are what they are, but it means 'independent sets of a 3-uniform hypergraph' was loosely said, and any transfer of hypergraph reconfiguration results would have to allow edges of mixed sizes. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate and both of its qualifications are real, but it names neither the paper nor the claim nor the verdict, so I marked it partly clear and faithful."
+ }
+}
