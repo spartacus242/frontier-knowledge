@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-5-3",
+  "handle": "spartacus242",
+  "statement_sha256": "d7d523fb9568485bd0a87b8b960ccbf5d668ce2898a6e76d0ac9edb0c541e153",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1508465,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist familiar with weak convergence of stochastic processes.",
+    "text": "The observation scale determines which two-time question the paper answers. At a fixed bulk site, one unit of local time spans order n swaps. Theorem 2.3 gives convergence of the whole local swap process. Part (iv) makes each prescribed time almost surely a continuity point, so evaluating that process at two fixed local times gives joint convergence. One can also move the window\u2019s origin as n grows, provided its distance from the end diverges in local time units. This gives the law at each admissible origin separately. The mixing statement concerns translations in space, and the time statement gives stationary increments. Neither establishes the joint law of two microscopic windows whose starting times differ by a fixed fraction of the roughly n\u00b2/2 swaps. The deterministic global empirical limit therefore supports the macroscopic part of the record, while its statement about local two-time information needs a time scale."
+  },
+  "started": "2026-12-09T21:12:23Z",
+  "finished": "2026-12-09T21:16:45Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full arXiv PDF, version 4, https://arxiv.org/pdf/1802.08934v4",
+  "locus": "Sections 1.1\u20131.2, Theorems 1\u20133 and 5, pp. 4\u20139 (global limits); Section 1.3, Theorem 7, p. 10 (speed); Section 2, Theorem 2.3(i), (ii), (iv) and its final assertion, pp. 15\u201316 (local process). Quote from Theorem 2.3(i), p. 16.",
+  "quote": "U is stationary and mixing of all orders with respect to the spatial shift",
+  "finding": "Partly",
+  "note": "The empirical distribution has a deterministic macroscopic limit, although the limiting trajectory of a uniformly sampled particle is random. Section 1.3 identifies the marginal law of a particle\u2019s asymptotic local speed. Theorem 2.3 also gives joint information at two fixed times in a single local window. Its moving-origin statement gives one window at a time. The paper does not establish independence for windows separated by a positive fraction of the sorting network\u2019s full duration."
+}
