@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-5-2",
+  "handle": "spartacus242",
+  "statement_sha256": "eb5be299935de63ae48e2fc113f017ba11dc05f196b0d5f495dcb17518cb2595",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2950873,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist studying local limits of random sorting networks.",
+    "text": "Gorin and Rahman give an explicit determinantal kernel for an auxiliary point process. Applying the local Edelman-Greene algorithm to that process gives the limiting swaps. The paper describes first-swap times at several bonds measured from one time origin. At one bond, equation (1.2) also relates the waiting times backward and forward from a fixed observation time. Their sum is the gap studied in Corollary 1.4. Although the observation time may lie in the bulk of the sorting network, both neighboring swaps are seen on the order-n time scale. This differs from choosing two window centers a positive fraction of the network duration apart. Remark 4.7 discusses mixing of the auxiliary process, while Remark 6.5 leaves even temporal ergodicity of the swap process conjectural. The paper therefore supports the recorded distinction between its local formulas and the proposed macroscopic two-window question."
+  },
+  "started": "2026-12-09T20:42:21Z",
+  "finished": "2026-12-09T20:44:48Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full arXiv PDF, version 4: https://arxiv.org/pdf/1702.07895v4",
+  "locus": "Section 1.2, p. 3 (window and Definition 1.1), Theorem 1.2, and pp. 5-7 (first-swap times, equation (1.2), and Corollary 1.4); Remarks 4.7 and 6.5.",
+  "quote": "finite height and order n width, so that the number of points in the window remains finite",
+  "finding": "Supports",
+  "note": "The paper gives explicit local laws. Its gap is the time between the swaps immediately before and after one observation time at a given bond, on the order-n scale. The paper provides joint information within that window. It leaves open independence of swap windows centered order n squared steps apart. Using its kernel to attack the latter question is the contributor's suggestion."
+}
