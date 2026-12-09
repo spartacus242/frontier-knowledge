@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-4-2",
+  "handle": "spartacus242",
+  "statement_sha256": "0003616dfed42f9c414a4fd9c6e8c6bf040f40325d809902cf07a5f623fc4ca8",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2256289,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A researcher in stochastic models of caching networks.",
+    "text": "I compared the single-cache result with the assumptions and evidence in the network sections. Knowing the frequency of each object among first-cache misses gives the marginal popularity at the second cache. Hypothesis (H) adds the requirement that successive requests there be independent. Proposition 5.1 uses (H) for random replacement along a line. Together with the single-cache formula it implies an effective random-cache capacity of (C1^alpha+C2^alpha)^(1/alpha) for two caches, where alpha is the Zipf exponent. Section 6 also studies two LRU caches: Figure 3 compares an approximation credited to earlier work with finite simulations, reporting good agreement in the case examined. The mixed-policy analysis and the LRU results in Figures 3 and 4 do not establish the limiting miss ratio for a dependent LRU tandem relative to one LRU cache of capacity C1+C2. This review checks what Gallo and colleagues report; the separate seed paper was outside its scope."
+  },
+  "started": "2026-12-09T17:12:17Z",
+  "finished": "2026-12-09T17:14:36Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full arXiv paper, https://arxiv.org/pdf/1202.4880",
+  "locus": "Section 3.3, Proposition 3.9; Section 5.1, hypothesis (H) and Proposition 5.1; Section 6, Figure 3 and accompanying text (PDF pp. 8-9); Section 7, Proposition 7.1 and Figure 4(c).",
+  "quote": "the approximation for the tandem LRU are taken from [6]",
+  "finding": "Partly",
+  "note": "The paper proves a single-cache large-capacity result for random replacement under independent Zipf requests. Its network formulas assume independence of successive missed-object identities. The full paper also compares an existing LRU-LRU tandem approximation with finite simulations. It gives no proof of a limiting miss ratio for the actual LRU tandem against a single LRU cache of combined capacity."
+}
