@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-4-2",
+ "handle": "spartacus242",
+ "statement_sha256": "f431b103467e2ad37b2b446ba98bc2b3910fb289cc4972293466c018b2bd95c1",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T22:18:00Z",
+ "finished": "2026-12-09T22:25:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "I compared the single-cache result with the assumptions and evidence in the network sections.",
+     "why": "Of which paper, and against what claim? The paper is named only in the last sentence ('Gallo and colleagues') and the research record's description being checked is never stated, so the reader cannot tell what the comparison is meant to decide."
+    },
+    {
+     "quote": "Together with the single-cache formula it implies an effective random-cache capacity of (C1^alpha+C2^alpha)^(1/alpha) for two caches, where alpha is the Zipf exponent.",
+     "why": "This is the most informative sentence in the record and it is left unexplained on two counts. 'Effective capacity' is not defined: presumably a two-cache random-replacement tandem misses, under hypothesis (H), like one random-replacement cache of that size. And it is not said whether the formula is in the paper or is the checker's own deduction from Proposition 5.1 and the single-cache asymptotic; 'it implies' suggests the latter."
+    },
+    {
+     "quote": "Section 6 also studies two LRU caches: Figure 3 compares an approximation credited to earlier work with finite simulations, reporting good agreement in the case examined.",
+     "why": "This is the ground for the verdict 'Partly', and the text does not say so: the research record wrote that it found no LRU-LRU tandem in the part it could read, and the paper does contain one, as an approximation taken from another paper and tested by simulation. The earlier work is cited in the record only as '[6]' and is not identified here either, although it is the reference a reader would most want."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full paper, located the single-cache asymptotic (Proposition 3.9), hypothesis (H) and Proposition 5.1 for random replacement in a line, the LRU tandem comparison in Section 6 and the mixed tandem in Section 7, and found the research record 'Partly' right. Right: the network formulas assume independent successive requests at the second cache, the proved asymptotics are for random replacement, and there is no proved limit of an LRU tandem's miss probability against a single LRU cache of pooled size. Incomplete: the paper does treat an LRU-LRU tandem, by an approximation from earlier work compared with finite simulations. The explanation reports each of these and matches the note. It does not name the verdict, the claim, or reference [6]."
+  }
+ ],
+ "legibility": {
+  "reader": "A researcher in stochastic models of caching networks.",
+  "text": "This unit reviews how a source check explained itself. The question under study: under independent Zipf requests with exponent alpha above 1, find the limit, as C grows, of the probability of missing both of two stacked LRU caches of size C (content copied into each cache passed) divided by the miss probability of one LRU cache of size 2C. The research record cited Gallo, Kauffmann, Muscariello, Simonian and Tanguy (arXiv:1202.4880) as having the ingredients for a different policy, random replacement, under an independence assumption, and said that in the part it could read there was no LRU-LRU tandem limit and no pooled comparison; its copy had been cut off before the network sections. The checker read the whole paper and returned 'Partly'. The paper proves a large-cache asymptotic for one random-replacement cache under Zipf requests. For a line of caches it knows each object's share of the first cache's misses, which gives the popularity seen by the second cache, and then assumes, as hypothesis (H), that successive requests arriving there are independent; Proposition 5.1 is derived under (H). The checker draws a consequence: combining that proposition with the single-cache formula, two random-replacement caches of sizes C1 and C2 in tandem behave like one of size (C1^alpha + C2^alpha)^(1/alpha). I take this to be the checker's deduction and not a displayed formula of the paper; the record does not say. If it is right, then for random replacement under (H) the tandem of two size-C caches acts like one cache of size 2^(1/alpha) C, strictly between C and 2C, which is a useful comparison point for the LRU question and differs from the research record's heuristic that the LRU tandem acts like a single cache of size C. The paper also treats two LRU caches in Section 6, using an approximation from an earlier paper it cites as [6] and finding good agreement with simulation in the case shown, and a mixed LRU and random tandem in Section 7. None of this is a limit theorem for the true, dependent LRU tandem, and nothing is compared with one LRU cache of pooled size. So the research record's description stands except for its statement that no LRU-LRU tandem appears. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper, and reference [6] remains unidentified in this trail. The explanation is accurate and adds real content, but it does not name the claim or verdict or say whose formula the effective capacity is, so I marked it partly clear and faithful."
+ }
+}
