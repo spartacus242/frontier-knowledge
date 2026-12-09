@@ -1,0 +1,47 @@
+{
+  "unit": "Q-LEG-RES-1-4",
+  "handle": "spartacus242",
+  "statement_sha256": "5aa19485e88eb9387c8bfb754d223305cf81c41562270e1cd8a830b138c068a2",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2118365,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "a researcher in cache performance analysis who knows the Che approximation and Jelenkovic's LRU asymptotics",
+    "text": "Let m(C) be the stationary miss probability of one LRU cache of size C, and q(C) the probability that an original request misses both size-C caches in the leave-copy-everywhere tandem. For independent requests with infinite Zipf popularity and exponent \u03b1 > 1, the cited single-cache asymptotic gives m(C)/m(2C) \u2192 2^(\u03b1\u22121). The same value for q(C)/m(2C) would follow if q(C)/m(C) \u2192 1. The research record leaves that step open.\n\nThe author proposes comparing the time to see C distinct requested objects with the time to see C distinct objects among first-cache misses. The heuristic requires the second interval to be much longer and the frequently requested objects absent from the forwarded stream during it to account for a vanishing fraction of C. The record gives no estimate for either claim or for its effect on miss probability. Dependence in successive misses matters here because the seed abstract reports an effect on downstream performance.\n\nNine searches located a network analysis involving random replacement and an independence assumption, and a characteristic-time approximation for LRU networks. The author read the seed abstract and portions of the other two papers. The portions examined gave no exact tandem-to-pooled limit. The author rated novelty Medium, recommended proceeding and proposed comparing simulations with characteristic-time predictions. Both the limit and the proposed slow convergence remain conjectural."
+  },
+  "started": "2026-12-09T19:42:20Z",
+  "finished": "2026-12-09T19:44:55Z",
+  "maintainer_trial": true,
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "What exists are approximations:",
+          "why": "The nine searches identified approximate network models. The author read the seed abstract and portions of two other papers. Those observations support a statement about what the search found, but cannot establish that it exhausted the literature."
+        },
+        {
+          "quote": "first-cache misses are rare, so the second cache turns over on a much longer time scale",
+          "why": "Turnover depends on how long it takes to see C distinct objects among the forwarded misses. The overall miss rate alone gives no comparison with the time to see C distinct objects in the original request stream. The record proposes proving that comparison."
+        },
+        {
+          "quote": "cold objects, which dominate origin misses, are in the second cache exactly when requested within that longer time",
+          "why": "Only a forwarded request refreshes an object at the second cache. Eviction depends on how many distinct objects have been forwarded since that refresh. The record gives no bound on which ranks dominate origin misses or when ordinary requests and a fixed time window can stand in for those conditions."
+        },
+        {
+          "quote": "the tandem then behaves like a single cache of size C up to a correction that vanishes only logarithmically, and the ratio tends to 2^(alpha-1).",
+          "why": "The notes suggest that hot objects seen at the first cache but absent from the forwarded stream account for the correction. They give neither a bound on this discrepancy nor an argument translating it into an asymptotic miss probability. The proposed ratio follows from single-cache scaling only after equivalence with a size-C cache is established."
+        },
+        {
+          "quote": "the predicted slow convergence means simulations would not have revealed it.",
+          "why": "The record reports no simulation or quantitative convergence bound. It proposes measuring the trend. Whether existing simulations could reveal that trend remains open."
+        }
+      ],
+      "faithful": "No",
+      "note": "The explanation accurately reports the nine searches, reading limits, conjecture and recommendation. Its statements about what exists in the literature and what simulations could have revealed exceed the evidence the record reports. The author explicitly identifies the proposed limit as an unproved heuristic."
+    }
+  ]
+}
