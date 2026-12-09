@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-4-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: A unified approach to the performance analysis of caching systems",
+  "statement": "Open arxiv:1307.6702 (Martina 2013, \"A unified approach to the performance analysis of caching systems\") and check whether it says what research unit Q-RES-1-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1307.6702",
+      "first_author": "Martina",
+      "year": 2013,
+      "title": "A unified approach to the performance analysis of caching systems"
+    },
+    "claim_in_record": "It gives a way to compute the tandem's miss probability approximately for given parameters, and so could produce numbers for the candidate's ratio. It is an approximation method, validated by simulation at finite sizes; in the part I read it states no limit theorem for a two-cache LRU tandem under Zipf and does not compare the tandem with a pooled cache.",
+    "research_unit": "Q-RES-1-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-4"
+  ],
+  "statement_sha256": "3b43fbcd5d70e0540c4d90cb1d0c584ec4178560c1d95939a54723e5d312e6af"
+}

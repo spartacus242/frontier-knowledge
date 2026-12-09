@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-4-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Characterizing the miss sequence of the LRU cache",
+  "statement": "Open doi:10.1145/1453175.1453203 (Jelenković 2008, \"Characterizing the miss sequence of the LRU cache\") and check whether it says what research unit Q-RES-1-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1145/1453175.1453203",
+      "first_author": "Jelenković",
+      "year": 2008,
+      "title": "Characterizing the miss sequence of the LRU cache"
+    },
+    "claim_in_record": "It is the first half of the candidate: the input to the second cache. It stops before the second cache; the abstract says the characterisation should enable a rigorous analysis of tandem performance and reports none. No origin miss probability for the tandem, no comparison with a pooled cache, no limit in C. I read the abstract of this three-page paper, not its body.",
+    "research_unit": "Q-RES-1-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-4"
+  ],
+  "statement_sha256": "d5027ad62992ddbbb01b1c8f7c9e63b7293c47ba7431d8aa377f6dbf3e8b3110"
+}
