@@ -1,0 +1,135 @@
+{
+ "unit": "Q-RES-1-3",
+ "handle": "spartacus242",
+ "statement_sha256": "70184f94868cc7f0d9dda92067af776ecd6cb68429a6ba7f399e669a9f901306",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 160000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T08:18:00Z",
+ "finished": "2026-12-09T08:20:00Z",
+ "gate0": {
+  "canonical": "For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limit?",
+  "presuppositions": [
+   "For a prime p = 3k+2 the set I = {k+1,...,2k+1} is sum-free in Z/pZ and has the maximum size k+1, and so does its dilate 2I.",
+   "The family of sum-free subsets is closed under deletion, so the graph whose moves add or delete one residue is connected through the empty set and the bottleneck value is defined for every such p.",
+   "I and 2I are far apart, so that the bottleneck is strictly below the maximum size and the question is not settled by a short path.",
+   "The bottleneck divided by p is not already pinned by a known theorem to 0 or to a single constant."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the sum-free subsets of the cyclic group of prime order p, namely how small a set must become on the way from one maximum sum-free set to another when residues are added or deleted one at a time.",
+   "deletion_test": "Yes. The graph on sum-free subsets and its bottleneck between I and 2I are determined by addition modulo p alone.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A constant c with proof that the bottleneck is c p + o(p): explicit paths from I to 2I never dropping below (c - o(1)) p, and a proof that every path contains a set of size at most (c + o(1)) p. Short of that, a proof that the limit exists without its value, or two sequences of primes with different limits. Improved constants on either side are partial progress.",
+  "presupposition_status": "All four established, the last two by my own argument and a small computation, which I label as such. (1) I + I = {2k+2,...,4k+2} avoids I modulo p, and k+1 is the maximum (Cauchy-Davenport; standard). (2) Immediate. (3) I and 2I are disjoint: 2I consists of the residues 2k+2,...,3k+1 and 0,...,k of one parity pattern, none in I; I confirmed |I ∩ 2I| = 0 for p = 1019, 5003, 20021. (4) OWN REASONING, upper bound: by Deshouillers and Lev, for large p a sum-free set of size n > 0.318p lies in a dilate d*[n, p-n]. Two sets on a path that differ in one residue share at least n-1 residues; two dilates of [n, p-n] by multipliers other than plus or minus each other share far fewer (I computed the maximum overlap as about 0.182p for p = 1019 and 5003, against 0.318p needed), so the multiplier cannot change while sizes stay above 0.318p. I has multiplier 1 and 2I has multiplier 2, so every path dips to 0.318p + O(1) or below. I have not written the overlap bound as a proof for all p. OWN REASONING, lower bound: the path I -> I ∩ 3I -> 3I -> 3I ∩ 2I -> 2I stays sum-free throughout and never drops below min(|I ∩ 3I|, |3I ∩ 2I|), which I computed as 0.1119p, 0.1111p and 0.1111p for the three primes, consistent with p/9. So the normalised bottleneck lies between about 1/9 and 0.318 for large p, and neither its value nor the existence of a limit follows from what I found. The proposer's motivation is accurate about the seed paper, with one sharpening: the theorem gives containment in a dilate of [n, p-n], which is stronger than containment in a dilate of I."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "reconfiguration of sum-free sets cyclic group prime order add or delete one element connectivity",
+    "returned": "structure papers on sum-free sets (Deshouillers-Lev, complete sum-free sets, Green-Ruzsa); nothing on moves between sum-free sets"
+   },
+   {
+    "query": "Deshouillers Lev \"Refined bound for sum-free sets in groups of prime order\" 0.318p contained in dilation",
+    "returned": "the seed paper, Lev's and Deshouillers-Freiman's earlier thresholds, small-sumset papers"
+   },
+   {
+    "query": "structure of large sum-free sets Z_p below 0.318p density threshold classification \"sum-free\" prime order Deshouillers Freiman",
+    "returned": "the same line of structure theorems; no classification below 0.318p and no connectivity statement"
+   },
+   {
+    "query": "\"Connectivity of the space of sum-free sets\" OR \"bottleneck paths between maximum sum-free sets\" Z_p",
+    "returned": "an obvious-title query; returned counting and structure papers on sum-free sets, none with this subject"
+   },
+   {
+    "query": "token addition removal reconfiguration independent sets Cayley graph OR hypergraph \"sum-free\" threshold TAR-reachability",
+    "returned": "independent set reconfiguration on graphs: de Berg-Jansen-Mukherjee thresholds, Curtis-Flagg-Hogben on TAR graphs; nothing for sum-free sets"
+   },
+   {
+    "query": "Glauber dynamics OR \"Markov chain\" sampling sum-free sets Z_p mixing bottleneck hard-core model \"sum-free\"",
+    "returned": "hard-core model mixing on lattices, trees and random graphs; no dynamics on sum-free sets"
+   },
+   {
+    "query": "\"sum-free\" subsets Z_p \"intersection\" of dilates middle third interval large sum-free set contained in two dilations size second largest maximal sum-free set modulo prime",
+    "returned": "the structure theorems again and complete sum-free sets; nothing on overlaps of dilates as a route between extremal sets"
+   },
+   {
+    "query": "\"The reconfiguration threshold of sum-free sets in groups of prime order\"",
+    "returned": "the obvious title; returned the seed paper and counting papers, no paper with this title or subject"
+   },
+   {
+    "query": "\"sum-free\" sets \"flip graph\" OR \"solution space\" OR \"energy landscape\" OR \"local moves\" connected components dense sum-free subsets cyclic group",
+    "returned": "sum-free surveys and unrelated flip-colouring papers"
+   },
+   {
+    "query": "hypergraph independent set reconfiguration token addition removal Schur triples OR \"sum-free\" OR \"Cayley\" threshold bottleneck minimum size along path",
+    "returned": "recent graph reconfiguration complexity papers; none on Schur triples or sum-free sets"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "arxiv:0705.4536",
+     "first_author": "Deshouillers",
+     "year": 2007,
+     "title": "Refined bound for sum-free sets in groups of prime order"
+    },
+    "unit_of_analysis": "a single sum-free subset A of Z/pZ of size n, p a large prime",
+    "endpoint": "containment of A in a dilate of the interval [n, p-n]",
+    "comparator": "earlier thresholds 0.33p (Lev) and 0.324p (Deshouillers and Freiman), and an example showing the constant cannot go below 0.2",
+    "estimand": "the density above which the containment must hold: n > 0.318p suffices (Theorem 1)",
+    "difference": "A static statement about one set. It says nothing about moving between sets, and its text (the first 100,000 characters, which I read) has no path, connectivity or transformation between sum-free sets. It bears on the candidate only through an extra step that is mine: sets above the threshold are locked to one multiplier, so the theorem's constant is an upper bound for the bottleneck. The candidate's quantity is a different constant, and the gap the authors call open, between 0.2 and 0.318, is about containment, not about paths."
+   },
+   {
+    "citation": {
+     "id": "arxiv:1610.03766",
+     "first_author": "de Berg",
+     "year": 2016,
+     "title": "Independent Set Reconfiguration Thresholds of Hereditary Graph Classes"
+    },
+    "unit_of_analysis": "pairs of independent sets in a graph from a hereditary class",
+    "endpoint": "how far intermediate sets must shrink when one set is turned into the other by adding or removing one vertex at a time",
+    "comparator": "structural graph parameters of the class",
+    "estimand": "the minimum k such that reconfiguration is possible with every intermediate set at most k smaller than the start, bounded in terms of those parameters",
+    "difference": "This is the candidate's quantity, the bottleneck of an add-or-delete path, defined and studied for independent sets of graphs. Sum-free sets are independent sets of a 3-uniform hypergraph of Schur triples on a group, not of a graph, and the paper (abstract read) mentions neither hypergraphs nor groups. Its bounds are in graph parameters that have no stated analogue here, and it does not ask for an exact asymptotic constant in a specific algebraic family."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1007/BF02773607",
+     "first_author": "Lev",
+     "year": 2006,
+     "title": "Large sum-free sets in ℤ/pℤ"
+    },
+    "unit_of_analysis": "a single sum-free subset A of Z/pZ of size n",
+    "endpoint": "containment of A in a dilation of the interval [n, p-n] modulo p",
+    "comparator": "none stated in the abstract",
+    "estimand": "the density above which containment holds: n > 0.33p",
+    "difference": "The earlier form of the same static theorem, and per Deshouillers and Lev the source that the interval [n, p-n] is best possible. I read its abstract only. Like the seed paper it classifies dense sets one at a time and does not connect distinct dilation classes; the candidate asks at what density the classes of I and 2I first become joined."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "A value for the constant would say at what density the rigid picture of dense sum-free sets, each locked inside one dilate of an interval, gives way to a connected landscape. If the constant equals the true containment threshold, connectivity and structure break at the same point; if it is smaller, there is a band of densities with unstructured sets that still cannot be reached from the extremal ones.",
+  "audience": "Additive combinatorialists working on the structure of large sum-free sets modulo a prime (the Lev, Deshouillers and Freiman line), and the combinatorial reconfiguration community, for which this would be a hypergraph instance with an exact answer.",
+  "fecundity": "The same bottleneck can be asked between I and any other dilate, for the diameter of the whole graph restricted to sets above a density, for primes p = 3k+1, and for (k,l)-sum-free sets; and any sum-free set not inside a dilate of an interval that overlaps two dilates heavily would raise the lower bound, tying the problem to the open 0.2 to 0.318 gap.",
+  "anchoring": "Anchored in three opened sources: the best static containment threshold and its open gap; the earlier threshold with the same conclusion; and the paper that defines reconfiguration thresholds for independent sets of graphs, where this kind of bottleneck is an established object of study."
+ },
+ "solving_method": {
+  "method": "For the upper bound, the line my sources point to is the stability theorem itself: Deshouillers and Lev's containment for n > 0.318p plus a bound on the overlap of two dilates of an interval, which locks the multiplier along a path. Any improvement of their constant improves the bound, as long as it stays above the largest overlap. For the lower bound my sources give no method; de Berg, Jansen and Mukherjee's thresholds are for graphs. The suggestion that follows is mine: search for sum-free sets X, not necessarily dilates of I, maximising min(|I ∩ X|, |X ∩ 2I|), and chains of several such sets; dilates alone give about p/9.",
+  "needs": "a proof; computation helps (small: exact bottlenecks by exhaustive search for primes up to about 40, heuristic search for larger p)",
+  "first_result": "Exact bottleneck values for the small primes p = 5, 11, 17, 23, 29, 41, and a written proof of the upper bound 0.318p + O(1). Exact small values well above p/9 would show dilate chains are not optimal; values near 0.318p would suggest the bottleneck sits at the containment threshold.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent with code can compute exact bottlenecks for small primes, search for good intermediate sets, and write out the overlap lemma. Closing the gap between the two constants looks as hard as improving the structure theorem."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "an additive combinatorialist who knows the structure theory of large sum-free sets modulo a prime",
+  "text": "I took the question as posted. In Z/pZ with p = 3k+2, the middle interval I and its double 2I are two maximum sum-free sets. Join them by a path of sum-free sets, each differing from the last by one residue, and ask how large the smallest set on the best path can be, as a fraction of p. I first checked the setup. I and 2I are sum-free of maximum size and disjoint, and paths exist because sum-free sets are closed under deletion. I then asked whether the answer is already forced. It is not, but it is boxed in, by two arguments that are mine and that I label as such. From above: Deshouillers and Lev show a sum-free set with more than 0.318p elements lies in a dilate of [n, p-n]; two sets one move apart share almost everything, and two different dilates of that interval overlap in only about 0.18p residues (computed for two primes, not proved in general), so the multiplier is frozen while the path stays above 0.318p. Since I and 2I have different multipliers, every path drops to about 0.318p. From below: passing through the dilate 3I, by shrinking I to I ∩ 3I, growing to 3I, shrinking to 3I ∩ 2I and growing to 2I, never goes below about p/9 (computed for three primes). So the constant lies between roughly 0.111 and 0.318 and nothing I found locates it or shows the limit exists. I ran ten searches, in the language of sum-free structure theory, of reconfiguration (token addition and removal), of Markov chains and of local moves, including two obvious titles. No source treats moves between sum-free sets. The three nearest are the seed paper, a static containment theorem; Lev's 2006 paper with the earlier 0.33 threshold, of which I read the abstract; and a 2016 paper defining reconfiguration thresholds for independent sets of graphs, which is the same kind of quantity on a different kind of object. I grade novelty High: two literatures each hold half of the question and I found no place where they meet. The caveats are that I read the seed paper's first 100,000 characters and two abstracts, and that my bounds rest on computations for a few primes. I recommend that it proceed."
+ }
+}
