@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-5-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The Archimedean limit of random sorting networks",
+  "statement": "Open arxiv:1802.08934 (Dauvergne 2018, \"The Archimedean limit of random sorting networks\") and check whether it says what research unit Q-RES-1-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1802.08934",
+      "first_author": "Dauvergne",
+      "year": 2018,
+      "title": "The Archimedean limit of random sorting networks"
+    },
+    "claim_in_record": "A global, law-of-large-numbers statement. It shows the macroscopic picture is deterministic, which removes one possible source of dependence between two distant windows, but in the parts I read (the introduction and the final fifth) it states nothing about local fluctuations at two times jointly. Section 1.3 on the local speed distribution, which I could not read, is the place a relevant remark would be.",
+    "research_unit": "Q-RES-1-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-5"
+  ],
+  "statement_sha256": "d7d523fb9568485bd0a87b8b960ccbf5d668ce2898a6e76d0ac9edb0c541e153"
+}

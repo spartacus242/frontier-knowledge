@@ -1,0 +1,24 @@
+{
+  "id": "Q-LEG-RES-1-5",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Research: In a uniformly random n-wire sorting network, do the local swap point processes ",
+  "statement": "Read the records of unit Q-RES-1-5 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middle-bond local limit?",
+  "inputs": {
+    "reviewed_unit": "Q-RES-1-5",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-RES-1-5/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-1"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-RES-1-5"
+  ],
+  "statement_sha256": "42dbe0ac7e2f79337679766930f8c256abef1640bdedc712ef908dd1972ea867"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-1-5",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In a uniformly random n-wire sorting network, do the local swap point processes ",
+  "statement": "In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middle-bond local limit?",
+  "inputs": {
+    "research_unit": "Q-RES-1-5"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1",
+    "Q-RES-1-5"
+  ],
+  "statement_sha256": "3ddd65f3f628568dcf99b1676a70550fdf69742a633940ee70aa01f9dfe82dfe"
+}

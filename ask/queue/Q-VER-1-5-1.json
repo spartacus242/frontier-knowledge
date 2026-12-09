@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-5-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The Local Limit of Random Sorting Networks",
+  "statement": "Open arxiv:1702.08368 (Angel 2017, \"The Local Limit of Random Sorting Networks\") and check whether it says what research unit Q-RES-1-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1702.08368",
+      "first_author": "Angel",
+      "year": 2017,
+      "title": "The Local Limit of Random Sorting Networks"
+    },
+    "claim_in_record": "One window at a time. The theorem fixes a single location, its independence statement is spatial mixing inside the limit object, and in the part I read (the first 100,000 characters) there is no joint limit for two windows of the finite network and no statement about windows a macroscopic time apart. The candidate asks for exactly that joint limit, at one bond and two times.",
+    "research_unit": "Q-RES-1-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-5"
+  ],
+  "statement_sha256": "2711aa5cac7ef8fcfa9aedb66c69cbd65e46a7f3b9a563ab2a01ee8a98c786ba"
+}

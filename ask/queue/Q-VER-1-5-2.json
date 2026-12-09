@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-5-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Random sorting networks: local statistics via random matrix laws",
+  "statement": "Open arxiv:1702.07895 (Gorin 2017, \"Random sorting networks: local statistics via random matrix laws\") and check whether it says what research unit Q-RES-1-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1702.07895",
+      "first_author": "Gorin",
+      "year": 2017,
+      "title": "Random sorting networks: local statistics via random matrix laws"
+    },
+    "claim_in_record": "It supplies explicit formulas for one window, and the determinantal structure is the most likely tool for a two-window computation. Its abstract, which is what I read, gives nothing on the joint law at two times or on independence; the gap result concerns successive swaps at one bond on the local time scale, not times of order n^2 apart.",
+    "research_unit": "Q-RES-1-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-5"
+  ],
+  "statement_sha256": "eb5be299935de63ae48e2fc113f017ba11dc05f196b0d5f495dcb17518cb2595"
+}
