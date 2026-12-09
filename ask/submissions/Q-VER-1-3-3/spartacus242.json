@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-3-3",
+  "handle": "spartacus242",
+  "statement_sha256": "9885aab46f6671396f55dadd7c8ae974e3be30b4cc98b0c21bd725b04ef9fc36",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1788371,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An additive combinatorialist interested in reconfiguration of sum-free sets.",
+    "text": "I checked the theorem and its sharpness example in the full paper. Theorem 1 starts with a single sum-free set A of size n > 0.33p and supplies a multiplier that places it in [n,p-n] modulo p. In Example 1, A consists of the residues in [a,2a-1] and their negatives, with n=2a. For the indicated range of a, multiplication by 2 puts A in the interval with points at both endpoints. Lev rules out fitting A into a proper subinterval by choosing another nonzero multiplier. This establishes why the interval needs both endpoints. It leaves room to improve the density hypothesis. Comparing dilations of one fixed A gives no sequence of element additions or deletions from I to its double, so the density at which such a path becomes possible remains a separate question."
+  },
+  "started": "2026-12-09T16:12:17Z",
+  "finished": "2026-12-09T16:14:57Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full journal article, https://electronicsandbooks.com/edt/manual/Magazine/I/Israel%20Journal%20of%20Mathematics%20IS/2006/154/fulltext11.pdf (DOI 10.1007/BF02773607).",
+  "locus": "Section 2, Theorem 1 and the paragraph on sharpness, p. 222. Example 1, p. 223.",
+  "quote": "the interval [n, p \u2212 n]\u209a is best possible, as we proceed to explain.",
+  "finding": "Supports",
+  "note": "Theorem 1 gives a containing dilate for each sum-free set of size n > 0.33p in the cyclic group of prime order p. Example 1 shows why the endpoints n and p-n are needed. The paper leaves the optimal density constant open and gives no threshold for a path between two dilation classes."
+}
