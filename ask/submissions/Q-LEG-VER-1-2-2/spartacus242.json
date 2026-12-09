@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-2-2",
+ "handle": "spartacus242",
+ "statement_sha256": "2ed0075a5cdbcf547626ec38d7f14f5309578f1e3a181ff7743ae39eeb7214a5",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 45000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T04:18:00Z",
+ "finished": "2026-12-09T04:27:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "An avalanche can unfold in several waves.",
+     "why": "For a reader new to sandpile waves this is the only definition offered, and it does not define anything. The record's note has what is needed: within a wave each site topples at most once, so the size of a wave is the number of sites it topples."
+    },
+    {
+     "quote": "Figure 1 starts with a wave of a given size and asks how many sites topple in the next wave.",
+     "why": "Figure 1 of what? The paper, Paczuski and Boettcher's simulation study, is never named, and neither is the fact that the unit was checking a research record's description of it. The reader also is not told that the data are simulations on finite squares, which is one of the four differences the research record listed."
+    },
+    {
+     "quote": "The authors' separate check of the last-wave size distribution uses no measurement of its predecessor.",
+     "why": "The reader does not know that the last wave has a size law of its own (proportional to s^(-11/8), due to Dhar and Manna per the note), so cannot see why a 'separate check' exists or why it matters that it is not paired with the wave before."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the four-page paper and its figures, quoted the description of Figure 1, and found that the paper supports the research record: it measures the next wave's size given the current one over all consecutive pairs, in simulations of about ten million waves on squares up to side 1024, fits the result by its equation (1), reproduces the last-wave law as a check, and gives nothing on the radii of the final pair or on the infinite-volume limit. The note adds that 'closest prior' and the heuristic reading of the fit are the research record's judgments, which a single source cannot confirm. The explanation matches the note on forward against backward and on the unpaired last-wave check. It leaves out the verdict, the finite-lattice and size-against-radius differences, and that caveat."
+  }
+ ],
+ "legibility": {
+  "reader": "A reader familiar with probability who is new to sandpile waves",
+  "text": "This unit reviews how a source check explained itself. In the sandpile model a site holding four or more grains topples, giving one grain to each neighbour, and one added grain can set off an avalanche. An avalanche can be cut into waves: the starting site topples once and everything else settles while it is held back; if it is still unstable, the next wave begins. Within a wave no site topples twice, so a wave has a size (sites toppled) and a radius (how far it reaches). The question under study looks at the end of an avalanche: given that the last wave reaches distance r, how likely is it that the wave before also does, as r grows? The research record cited a 1997 simulation paper by Paczuski and Boettcher (arXiv:cond-mat/9705174) as the closest earlier work and listed four ways it falls short: it conditions forward, giving the law of the next wave given the current one; it pools every consecutive pair instead of isolating the final pair; it measures size, not radius; and it is numerical on finite grids, while the question takes the infinite grid first. The checker read the paper and returned 'Supports'. Figure 1 there is the distribution of the next wave's size for a given size of the preceding wave, over about ten million simulated waves on squares up to 1024 on a side, fitted by the paper's equation (1). The last wave is known to follow its own size law, proportional to s^(-11/8); the authors reproduce it as a check on their data but never look at the wave preceding a last wave. So all four differences hold and the paper does not determine the conditional probability asked for. The checker noted that calling the paper the closest prior, and reading a heuristic answer from its fit, are the research record's judgments and cannot be confirmed from this paper alone. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate and its central contrast, forward against backward, is well put, but it does not define a wave, name the paper or state the verdict, and it covers two of the four differences. I marked it partly clear and faithful."
+ }
+}
