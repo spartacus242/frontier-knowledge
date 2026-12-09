@@ -1,0 +1,127 @@
+{
+ "unit": "Q-RES-1-5",
+ "handle": "spartacus242",
+ "statement_sha256": "3ddd65f3f628568dcf99b1676a70550fdf69742a633940ee70aa01f9dfe82dfe",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 150000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T18:18:00Z",
+ "finished": "2026-12-09T18:19:00Z",
+ "gate0": {
+  "canonical": "In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middle-bond local limit?",
+  "presuppositions": [
+   "A uniformly random sorting network on n wires is a uniform reduced word of adjacent transpositions for the reverse permutation, of length N = n(n-1)/2.",
+   "Around the middle bond, with time measured from the start of the network and divided by n, the swap process has a local limit (Angel, Dauvergne, Holroyd and Virag; Gorin and Rahman).",
+   "The same local limit holds in windows centred at swap number N/4 and 3N/4, not only at the start, so that 'the middle-bond local limit' is the marginal limit at each of the two centres.",
+   "The joint law of the two windows is not already determined, in either direction, by a known symmetry or theorem."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the uniform measure on reduced words of the reverse permutation: whether the patterns of swaps near the middle position at two times a macroscopic distance apart become independent as n grows.",
+   "deletion_test": "Yes. The uniform measure fixes every joint probability of swap patterns; nothing in the statement depends on a convention or on the literature.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A proof that for every fixed window size the pair of rescaled swap processes at the two centres converges in law to two independent copies of the local limit, or two bounded local observables whose covariance stays bounded away from zero along a sequence of n. Simulation of exact uniform networks (through the Edelman-Greene bijection) estimating covariances of local observables for growing n would be evidence and not an answer.",
+  "presupposition_status": "(1) Definition. (2) Established: Theorem 1 of Angel, Dauvergne, Holroyd and Virag, which I opened, gives the limit near position (1+u)n/2 with time from the start scaled by 1/n and a factor sqrt(1-u^2); Gorin and Rahman obtain the bulk limit independently. (3) FLAGGED as not verified from a source I opened. The local limit theorem is stated for time measured from the identity. Transferring it to centres N/4 and 3N/4 needs the stationarity of the finite network, namely that dropping the first swap and appending its mirror image gives another uniform sorting network. I recall this as a theorem of Angel, Holroyd, Romik and Virag (2007) but did not open that paper in this unit, and the part of the local-limit paper I read states stationarity of increments only for the limit. With it, each window by itself has the local limit, two-sided in time. (4) Open as far as I found. Two observations of my own: reversing the word is a symmetry that exchanges the two windows with time reversed, which constrains the joint law but does not force dependence; and the global limit proved by Dauvergne is deterministic (trajectories are sine curves), so there is no surviving global random quantity that both windows could see, and a particle at the middle at quarter time is, on its sine curve, far from the middle at three-quarter time. Both point toward independence; neither proves it. The proposer's motivation matches what the abstract says: the limit is mixing in space and has stationary increments in time, and neither gives decorrelation across macroscopic time in the finite network."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "random sorting networks local limit joint convergence different times asymptotically independent swap process macroscopically separated",
+    "returned": "the two seed papers, Dauvergne's Archimedean limit, Dauvergne-Virag on circular support; no joint or two-time statement"
+   },
+   {
+    "query": "Dauvergne \"The Archimedean limit of random sorting networks\" local limit at all space-time locations independence",
+    "returned": "the Archimedean limit paper and the local limit paper in several versions"
+   },
+   {
+    "query": "\"random sorting network\" swap process two-time correlation OR \"joint local limit\" OR \"asymptotic independence\" Dauvergne Virág \"Circular support\" local limit several points",
+    "returned": "the same five papers; none with a two-point local limit"
+   },
+   {
+    "query": "\"Decorrelation of local swap patterns in random sorting networks across macroscopic times\"",
+    "returned": "the obvious title; returned the seed papers and the 2007 founding paper, no paper with this subject"
+   },
+   {
+    "query": "Angel Holroyd Romik Virág \"Random sorting networks\" stationarity swap sequence translation invariant (s_2,...,s_N,n-s_1) same distribution",
+    "returned": "the 2007 paper and a talk by Holroyd; consistent with my recollection of the stationarity theorem, which I did not open"
+   },
+   {
+    "query": "random staircase Young tableau local limit two levels joint asymptotic independence Edelman-Greene \"sorting networks\" bulk local statistics separated regions",
+    "returned": "Gorin-Rahman in several versions and the local limit paper; nothing on joint limits in separated regions of the tableau"
+   },
+   {
+    "query": "Dauvergne Virág \"Circular support in random sorting networks\" local limit used at multiple times",
+    "returned": "the circular support paper and a news item on the proof of the sorting network conjectures"
+   },
+   {
+    "query": "random sorting networks recent results 2024 2025 local limit correlations time \"sorting network\" uniform reduced words long-range dependence",
+    "returned": "no recent paper on correlations across time; the same 2017 to 2018 cluster"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "arxiv:1702.08368",
+     "first_author": "Angel",
+     "year": 2017,
+     "title": "The Local Limit of Random Sorting Networks"
+    },
+    "unit_of_analysis": "the swap process of a uniform n-wire sorting network in a window of bounded width around one position (1+u)n/2, over times of order n from the start",
+    "endpoint": "the law of the space-time pattern of swaps in the window",
+    "comparator": "none; an existence and properties theorem",
+    "estimand": "a limiting swap process U, the same for every u up to a time change by sqrt(1-u^2), stationary and mixing under spatial shifts and with stationary increments in time (Theorem 1)",
+    "difference": "One window at a time. The theorem fixes a single location, its independence statement is spatial mixing inside the limit object, and in the part I read (the first 100,000 characters) there is no joint limit for two windows of the finite network and no statement about windows a macroscopic time apart. The candidate asks for exactly that joint limit, at one bond and two times."
+   },
+   {
+    "citation": {
+     "id": "arxiv:1702.07895",
+     "first_author": "Gorin",
+     "year": 2017,
+     "title": "Random sorting networks: local statistics via random matrix laws"
+    },
+    "unit_of_analysis": "the swap process of a uniform sorting network in the bulk, through the Edelman-Greene bijection with staircase Young tableaux",
+    "endpoint": "local statistics: the first time a given swap appears, and gaps between successive appearances of a given swap",
+    "comparator": "eigenvalue statistics of corners of the antisymmetric Gaussian unitary ensemble",
+    "estimand": "the bulk local limit as the image of an explicit determinantal point process; first-swap law equal to that of the eigenvalue nearest zero; gaps following the Gaudin-Mehta law",
+    "difference": "It supplies explicit formulas for one window, and the determinantal structure is the most likely tool for a two-window computation. Its abstract, which is what I read, gives nothing on the joint law at two times or on independence; the gap result concerns successive swaps at one bond on the local time scale, not times of order n^2 apart."
+   },
+   {
+    "citation": {
+     "id": "arxiv:1802.08934",
+     "first_author": "Dauvergne",
+     "year": 2018,
+     "title": "The Archimedean limit of random sorting networks"
+    },
+    "unit_of_analysis": "the whole trajectory of every particle in a uniform sorting network, and the permutation matrices at each macroscopic time",
+    "endpoint": "distance of trajectories from sine curves; weak limit of the time-t permutation matrices",
+    "comparator": "the conjectures of Angel, Holroyd, Romik and Virag",
+    "estimand": "with high probability all trajectories are close to sine curves, and the permutation matrices converge to the Archimedean measures (Theorems 1 and 2)",
+    "difference": "A global, law-of-large-numbers statement. It shows the macroscopic picture is deterministic, which removes one possible source of dependence between two distant windows, but in the parts I read (the introduction and the final fifth) it states nothing about local fluctuations at two times jointly. Section 1.3 on the local speed distribution, which I could not read, is the place a relevant remark would be."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "A product limit would show that the local structure of a random sorting network is asymptotically free of the global constraint that every pair of particles swaps exactly once, at least at the level of two windows, and would be the first multi-point local limit for this model. A nonzero limiting covariance would be more surprising: it would exhibit a microscopic memory carried across order n^2 swaps.",
+  "audience": "Probabilists working on random sorting networks and random Young tableaux (Angel, Dauvergne, Holroyd, Virag, Gorin, Rahman and their students).",
+  "fecundity": "The same question at two different bonds at one time, at general pairs of space-time points, for k windows, and for the rate at which covariances vanish; and, through Edelman-Greene, the corresponding joint local limits of uniform staircase tableaux in separated regions.",
+  "anchoring": "Anchored in three opened sources: the one-window local limit with its spatial mixing; the determinantal description of the bulk; and the deterministic global limit."
+ },
+ "solving_method": {
+  "method": "The line my sources point to is Gorin and Rahman's: describe the network through the Edelman-Greene bijection and a determinantal point process, and compute the joint correlation functions of two regions that are far apart, showing the cross terms of the kernel vanish in the limit. The alternative is the route of Angel, Dauvergne, Holroyd and Virag, who built the local limit from a local limit of staircase tableaux; a two-region version of that limit together with stationarity would give the result. Which is easier I cannot say.",
+  "needs": "a proof; computation helps (moderate: exact sampling of uniform sorting networks for n up to a few thousand by the hook walk and Edelman-Greene, many samples)",
+  "first_result": "Estimated covariances between simple local observables at the two centres, for example the number of swaps at the middle bond in a window of n swaps, for n = 100 to 3000. Covariances shrinking toward zero would support the product limit and indicate a rate; a stable nonzero value would be a counterexample candidate.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent with code can sample exact networks and estimate the covariances, and can check the stationarity presupposition against the 2007 paper. The asymptotic analysis of a two-region kernel is research-level work."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "a probabilist who knows random sorting networks and their local limit",
+  "text": "I took the question as posted. Take a uniform sorting network on n wires, look at the swaps near the middle bond in two time windows of length of order n, one centred a quarter of the way through the N swaps and one three quarters of the way, and ask whether the two rescaled swap patterns converge jointly to independent copies of the known local limit. I first checked what is needed for the question to make sense. The local limit theorem of Angel, Dauvergne, Holroyd and Virag, which I opened, is stated for one window with time counted from the start. To have the same limit at the two interior centres one needs the time stationarity of the finite network. I recall that as a 2007 theorem of Angel, Holroyd, Romik and Virag, but I did not open that paper here and the text I read states stationary increments only for the limit, so I flagged it. I then asked whether the joint law is already settled. I found nothing that settles it. Word reversal exchanges the two windows, which is a symmetry and not a dependence. Dauvergne's theorem that trajectories are sine curves makes the macroscopic picture deterministic and puts the particles seen at the middle at quarter time far from the middle at three-quarter time; this makes independence the natural guess. Those two remarks are mine. I ran eight searches, on joint and two-time local limits, on the tableau side through Edelman-Greene, on the follow-up papers by name, on recent work, and on an obvious title. Every search returned the same small cluster from 2017 and 2018 and no multi-point local limit. The three nearest sources are the local limit paper (one window; mixing only in space), Gorin and Rahman (explicit determinantal description of one bulk window; abstract read), and Dauvergne's Archimedean limit (global and deterministic; I read the introduction and the end, not the section on local speeds). I grade novelty Medium and not High: the literature is small and I may have missed a remark in a part I could not read, and the expected answer, independence, is what specialists would guess, so the content of the question is the proof. I recommend that it proceed."
+ }
+}
