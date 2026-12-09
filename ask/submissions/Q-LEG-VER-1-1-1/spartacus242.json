@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-1-1",
+ "handle": "spartacus242",
+ "statement_sha256": "b0eb158f50de40ab269932c414dcf8a5cceb058aa2ae6754fd8144ce72598a8c",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 60000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-08T20:18:00Z",
+ "finished": "2026-12-08T20:30:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Start with a path in either of two spanning trees on the square lattice.",
+     "why": "The explanation opens inside an argument without saying what the unit was: a check of one sentence a research record wrote about one paper. An expert reading only this text does not learn which claim was being tested or against which source until the fifth sentence, and the paper is never named."
+    },
+    {
+     "quote": "The dimension restriction applies to that theorem.",
+     "why": "This is the heart of the finding and it is stated too tersely to read as one. The record's verdict is 'Partly': the research record said the paper treats unions only for d >= 3, and the checker found the restriction holds for the main theorems but not for a remark on bounded-degree graphs or for Question 1.4. The explanation never states the verdict or says that this sentence is the qualification."
+    },
+    {
+     "quote": "Its independent thinning of a single forest is a different operation from deleting all edges common to two trees.",
+     "why": "No thinning has been introduced. The record's note shows this refers to Lemma 2.3, a stochastic domination statement for a thinned forest that includes d = 2; without that, the expert cannot tell what result is meant or why it is brought up."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened arXiv:2311.09183, located Corollary 1.2, Theorems 1.1 and 1.6, the paragraph after Conjecture 1.3, Question 1.4 and Lemma 2.3, quoted Corollary 1.2, and found the research record's description 'Partly' right: correct on what is proved and on the absence of the symmetric difference, overstated in saying the paper considers unions only for d >= 3. Every statement in the explanation matches the note and locus. What the explanation leaves out is the verdict itself and the name of the claim under test, so it is faithful but incomplete."
+  }
+ ],
+ "legibility": {
+  "reader": "A probabilist familiar with uniform spanning forests and lattice percolation",
+  "text": "This unit reviews how a source check explained itself. The check concerned one sentence in a research record on a new question: do the edges lying in exactly one of two independent uniform spanning trees of the square lattice contain an infinite component? That record cited Archer, Nachmias, Shalev and Tang (arXiv:2311.09183) as the nearest prior and said the paper combines independent forests by union, only for d >= 3, and never considers the symmetric difference. The checker opened the paper and returned 'Partly'. What holds: Corollary 1.2 proves that the union of two independent wired forests on Z^d, d >= 3, is connected and transient, and the main theorems carry the same restriction; nothing in the paper removes shared edges. What needed qualifying: the paper is not confined to d >= 3 throughout, since a remark after Conjecture 1.3 concerns unions of many forests on any bounded-degree graph, Question 1.4 sets no dimension, and Lemma 2.3, on a randomly thinned single forest, includes d = 2. The checker also noted that connectivity of the union in the plane is an inference (the union contains a spanning tree) and not a statement of the paper. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate sentence by sentence, but it omits the verdict, never names the claim or the paper, and mentions a thinning it has not introduced, so an expert could follow the mathematics and still not know what was decided. I marked it partly clear and faithful. For the question itself the upshot is unchanged: the paper does not settle or address the symmetric difference in the plane, and the research record's 'only for d >= 3' should be read as applying to its theorems."
+ }
+}

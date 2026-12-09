@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-4-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Performance Evaluation of the Random Replacement Policy for Networks of Caches",
+  "statement": "Open arxiv:1202.4880 (Gallo 2012, \"Performance Evaluation of the Random Replacement Policy for Networks of Caches\") and check whether it says what research unit Q-RES-1-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1202.4880",
+      "first_author": "Gallo",
+      "year": 2012,
+      "title": "Performance Evaluation of the Random Replacement Policy for Networks of Caches"
+    },
+    "claim_in_record": "It has the candidate's ingredients, tandems, Zipf with exponent above 1 and large-cache asymptotics, for a different policy, and its network results rest on an independence assumption for the miss stream, which is the assumption the seed paper says fails measurably for LRU. In the part I could read (the single-cache sections; the network sections were cut off) there is no LRU-LRU tandem limit and no comparison with a cache of pooled size.",
+    "research_unit": "Q-RES-1-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-4"
+  ],
+  "statement_sha256": "0003616dfed42f9c414a4fd9c6e8c6bf040f40325d809902cf07a5f623fc4ca8"
+}

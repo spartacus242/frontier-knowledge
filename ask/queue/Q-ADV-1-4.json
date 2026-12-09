@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-1-4",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha",
+  "statement": "For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one size-2C LRU cache as C tends to infinity?",
+  "inputs": {
+    "research_unit": "Q-RES-1-4"
+  },
+  "distinct_from_units": [
+    "Q-GEN-1",
+    "Q-RES-1-4"
+  ],
+  "statement_sha256": "8526ff7c738d07ca3638e5c70f396bf7bcaef39609c565defc7d9de8df294c0e"
+}

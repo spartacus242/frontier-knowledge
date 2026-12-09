@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-3-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Large sum-free sets in ℤ/pℤ",
+  "statement": "Open doi:10.1007/BF02773607 (Lev 2006, \"Large sum-free sets in ℤ/pℤ\") and check whether it says what research unit Q-RES-1-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1007/BF02773607",
+      "first_author": "Lev",
+      "year": 2006,
+      "title": "Large sum-free sets in ℤ/pℤ"
+    },
+    "claim_in_record": "The earlier form of the same static theorem, and per Deshouillers and Lev the source that the interval [n, p-n] is best possible. I read its abstract only. Like the seed paper it classifies dense sets one at a time and does not connect distinct dilation classes; the candidate asks at what density the classes of I and 2I first become joined.",
+    "research_unit": "Q-RES-1-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-3"
+  ],
+  "statement_sha256": "9885aab46f6671396f55dadd7c8ae974e3be30b4cc98b0c21bd725b04ef9fc36"
+}

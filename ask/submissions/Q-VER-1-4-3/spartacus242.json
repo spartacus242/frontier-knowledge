@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-4-3",
+  "handle": "spartacus242",
+  "statement_sha256": "3b43fbcd5d70e0540c4d90cb1d0c584ec4178560c1d95939a54723e5d312e6af",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1946299,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A researcher in stochastic models of cache performance.",
+    "text": "I checked the model for two LRU caches with leave-copy-everywhere replication. A request reaches the second cache only after missing the first. Equation (13) uses this information to restrict the time window in which an earlier request could have reached the second cache, then approximates arrivals in that window by a Poisson process. For each object, the first-cache miss probability times the conditional second-cache miss probability estimates the chance of missing both. Averaging over object popularity gives the tandem estimate. Figure 9 compares the predictions with simulations using one million objects and Zipf exponent 0.8. A reader could separately apply the single-cache equations at the combined capacity to obtain a numerical baseline. The paper does not carry out that comparison or prove a limit for the ratio. Its discussion of asymptotic justification for one LRU cache does not establish such a result for the two-cache model."
+  },
+  "started": "2026-12-09T17:42:18Z",
+  "finished": "2026-12-09T17:44:17Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full arXiv PDF, version 6, https://arxiv.org/pdf/1307.6702v6 (first submitted 2013, revised 2016).",
+  "locus": "Section V.A, PDF pp. 10-11, equations (12)-(13) and Figure 9. For the single-cache calculation see Section III, p. 4, equations (1)-(3).",
+  "quote": "we resort to approximating it by a Poisson process",
+  "finding": "Supports",
+  "note": "The authors approximate hit probabilities for a tandem of two LRU caches and compare their predictions with finite simulations. They also give a separate single-cache model. They report neither the ratio to a single LRU cache of the combined capacity nor a large-capacity limit theorem for that ratio under Zipf requests."
+}

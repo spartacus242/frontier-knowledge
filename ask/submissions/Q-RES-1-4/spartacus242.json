@@ -1,0 +1,131 @@
+{
+ "unit": "Q-RES-1-4",
+ "handle": "spartacus242",
+ "statement_sha256": "8526ff7c738d07ca3638e5c70f396bf7bcaef39609c565defc7d9de8df294c0e",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 170000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T14:18:00Z",
+ "finished": "2026-12-09T14:20:00Z",
+ "gate0": {
+  "canonical": "For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one size-2C LRU cache as C tends to infinity?",
+  "presuppositions": [
+   "Under independent requests from a Zipf law with exponent above 1 on infinitely many objects, a single LRU cache of size C has a stationary miss probability, and it decays like a constant times C^(1-alpha).",
+   "The two-cache system (first cache seen by every request, second only on a first-cache miss, content copied into every cache visited) has a stationary regime in which the probability of missing both caches is defined.",
+   "The ratio of the two probabilities has a limit as C grows, or at least the question of whether it does is meaningful.",
+   "The answer is not already in the literature on tandem and hierarchical LRU caches, in particular not in the seed paper."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about two exactly specified stochastic systems driven by the same request process, a tandem of two least-recently-used caches and one cache of the pooled size: the limiting ratio of their probabilities of fetching from the origin.",
+   "deletion_test": "Yes. The request law and the update rules determine both stationary probabilities; no measurement convention or literature enters.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A theorem giving the limit of the ratio as a function of alpha, with proof for the exact LRU dynamics (not under an independence or renewal approximation of the miss stream), or a proof that the ratio does not converge for some alpha. A derivation under the characteristic-time approximation together with simulations over several decades of C would be strong evidence and not an answer.",
+  "presupposition_status": "(1) Established: the single-cache asymptotic for Zipf with exponent above 1 is classical (Jelenkovic 1999, as used throughout the sources I opened; Gallo and coauthors restate a constant times C^(1-alpha)). So the pooled cache of size 2C misses with probability asymptotically 2^(1-alpha) times that of a cache of size C. (2) Established in substance: the pair of cache states is a function of the past of the request sequence, and since every object is requested infinitely often the state after warmup does not depend on the initial content; I did not find this written out for the tandem. (3) Open, and it is the question. (4) Not in the seed paper, whose abstract I read: Jelenkovic and Kang characterise the miss stream of one LRU cache as close to a superposition of asymptotically independent renewal processes, warn that the residual correlation changes the performance of a downstream cache measurably, and say the result should enable a rigorous tandem analysis; they do not give one. FLAGGED, own reasoning: a heuristic suggests the limit is 2^(alpha-1), that is, the tandem behaves like a single cache of size C and the second cache's capacity is asymptotically wasted. The argument: first-cache misses are rare, so the second cache needs a time T2 far longer than the first cache's characteristic time T1 to collect C distinct missed objects; objects that matter for origin misses are cold, nearly each of their requests misses the first cache, so such an object is in the second cache exactly when it was requested within T2; the system then acts like one LRU cache holding the objects requested within T2, which number C plus the objects hot enough never to miss the first cache during T2, and that surplus is of smaller order than C, by a factor that decays only like a power of log C. If this is right the convergence is very slow and simulations at practical C would show a ratio well below 2^(alpha-1). I have not proved it, and the correlation the seed paper warns about is exactly what a proof must control."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Jelenković Kang \"Characterizing the miss sequence of the LRU cache\" abstract hierarchical tandem second cache Zipf",
+    "returned": "the seed paper's record (SIGMETRICS Performance Evaluation Review 2008), Gallo et al. on networks of random-replacement caches, later LRU approximations"
+   },
+   {
+    "query": "two LRU caches in tandem leave copy everywhere Zipf asymptotic miss probability second-level cache ineffective same size",
+    "returned": "Gallo et al., Che's hierarchical caching paper, a resource pooling paper for LRU on separate flows; no asymptotic ratio for the tandem"
+   },
+   {
+    "query": "Laoutaris Che Stavrakakis \"The LCD interconnection of LRU caches and its analysis\" LCE tandem",
+    "returned": "the LCD paper and the approximate-model literature that cites it (Martina-Garetto-Leonardi, cascade models)"
+   },
+   {
+    "query": "Garetto Leonardi Martina \"A unified approach to the performance analysis of caching systems\" tandem LRU leave-copy-everywhere",
+    "returned": "the unified-approach paper in several versions"
+   },
+   {
+    "query": "\"Tandem LRU versus pooled LRU: origin miss asymptotics under Zipf demand\"",
+    "returned": "the obvious title; returned pooling-and-separation and network-of-caches papers, none with this comparison"
+   },
+   {
+    "query": "Jelenković \"LRU\" miss sequence \"hierarchical\" OR \"tandem\" caches heavy-tailed Zipf asymptotically \"second cache\" result \"ineffective\" OR \"equivalent to\" single cache",
+    "returned": "the seed paper and Gallo et al. again; no follow-up giving the rigorous tandem analysis the seed paper anticipates"
+   },
+   {
+    "query": "exact analysis two-level LRU cache hierarchy independent reference model \"filtering effect\" miss stream second level LRU effective capacity duplicates",
+    "returned": "Che et al., a cascade-of-caches model, shot-noise and fast exact single-cache analyses; no exact two-level asymptotics"
+   },
+   {
+    "query": "\"A General, Tractable and Accurate Model for a Cascade of Caches\" LRU cascade leave copy everywhere exact Markov chain Zipf",
+    "returned": "the cascade paper and the same approximate-model cluster"
+   },
+   {
+    "query": "LRU tandem cache asymptotic miss ratio \"2^{\\alpha-1}\" OR \"factor 2^(alpha-1)\" Zipf second cache adds no capacity leave-copy-everywhere characteristic time",
+    "returned": "nothing stating this constant for the tandem"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1145/1453175.1453203",
+     "first_author": "Jelenković",
+     "year": 2008,
+     "title": "Characterizing the miss sequence of the LRU cache"
+    },
+    "unit_of_analysis": "the sequence of misses leaving one LRU cache under independent requests",
+    "endpoint": "the statistical structure of that miss sequence as input to a next-level cache",
+    "comparator": "the independent reference model, under which the miss stream would be treated as independent requests",
+    "estimand": "an approximation of the miss stream by a superposition of asymptotically independent renewal processes, with the observation that the remaining correlation changes downstream cache performance measurably",
+    "difference": "It is the first half of the candidate: the input to the second cache. It stops before the second cache; the abstract says the characterisation should enable a rigorous analysis of tandem performance and reports none. No origin miss probability for the tandem, no comparison with a pooled cache, no limit in C. I read the abstract of this three-page paper, not its body."
+   },
+   {
+    "citation": {
+     "id": "arxiv:1202.4880",
+     "first_author": "Gallo",
+     "year": 2012,
+     "title": "Performance Evaluation of the Random Replacement Policy for Networks of Caches"
+    },
+    "unit_of_analysis": "single caches and line or tree networks of caches under random replacement, and a two-cache tandem mixing LRU and random replacement, with Zipf popularity",
+    "endpoint": "miss probability at each cache",
+    "comparator": "LRU caches and simulation",
+    "estimand": "exact and asymptotic single-cache miss probabilities (a constant times C^(1-alpha) for exponent above 1) and approximate network miss probabilities assuming misses at each node are independent in time",
+    "difference": "It has the candidate's ingredients, tandems, Zipf with exponent above 1 and large-cache asymptotics, for a different policy, and its network results rest on an independence assumption for the miss stream, which is the assumption the seed paper says fails measurably for LRU. In the part I could read (the single-cache sections; the network sections were cut off) there is no LRU-LRU tandem limit and no comparison with a cache of pooled size."
+   },
+   {
+    "citation": {
+     "id": "arxiv:1307.6702",
+     "first_author": "Martina",
+     "year": 2013,
+     "title": "A unified approach to the performance analysis of caching systems"
+    },
+    "unit_of_analysis": "single caches and networks of caches under LRU and variants, with several rules for copying content on the return path including leave-copy-everywhere",
+    "endpoint": "hit and miss probabilities per cache and per object",
+    "comparator": "simulation, and the Poisson approximation of miss streams used in earlier work",
+    "estimand": "approximate hit probabilities from a characteristic-time (Che) approximation extended to networks",
+    "difference": "It gives a way to compute the tandem's miss probability approximately for given parameters, and so could produce numbers for the candidate's ratio. It is an approximation method, validated by simulation at finite sizes; in the part I read it states no limit theorem for a two-cache LRU tandem under Zipf and does not compare the tandem with a pooled cache."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "An exact constant would say how much origin traffic is lost by splitting a given amount of storage into two stacked LRU caches that copy everything. If the heuristic value 2^(alpha-1) holds, the second cache is asymptotically worthless under this copying rule, however large, which is a sharper statement than the qualitative 'filtering effect' in the literature.",
+  "audience": "The cache performance analysis community (the Jelenkovic, Fricker-Robert-Roberts and Garetto-Leonardi-Martina lines) and designers of content delivery hierarchies.",
+  "fecundity": "The same limit can be asked for unequal sizes, for other copying rules such as leave-copy-down, for exponents at most 1 with a finite catalogue, for longer tandems, and for the rate of convergence, which the heuristic predicts to be logarithmic.",
+  "anchoring": "Anchored in three opened sources: the miss stream of one LRU cache is characterised and flagged as correlated; tandem asymptotics exist for random replacement under an independence assumption; and approximate methods cover LRU networks without limit theorems."
+ },
+ "solving_method": {
+  "method": "The line my sources point to is Jelenkovic and Kang's: describe the first cache's miss stream as nearly independent renewal processes, one per object, and feed it to the second cache, controlling the residual correlation. The nearest published work that carried a tandem asymptotic through is Gallo and coauthors, for random replacement under independence. The suggestion that follows is mine: prove a two-time-scale statement, that the second cache's characteristic time is of larger order than the first's, and deduce that the tandem is asymptotically a single LRU cache of size C(1+o(1)).",
+  "needs": "a proof; computation helps (moderate: exact simulation of both systems for C up to about a million and several alpha, to see the slow drift of the ratio)",
+  "first_result": "A simulation table of the ratio against C for alpha in {1.2, 1.5, 2, 3}, with the characteristic-time prediction alongside. A ratio creeping upward toward 2^(alpha-1) would support the heuristic; a plateau strictly between 1 and 2^(alpha-1) would refute it and point to a genuinely new constant.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent with code can run the simulations and work out the characteristic-time prediction including the logarithmic correction. The rigorous control of miss-stream correlation is the hard part."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "a researcher in cache performance analysis who knows the Che approximation and Jelenkovic's LRU asymptotics",
+  "text": "I took the question as posted: requests are independent draws from a Zipf law with exponent above 1 on infinitely many objects; compare the probability that a request misses both of two stacked LRU caches of size C, where content is copied into every cache it passes, with the miss probability of one LRU cache of size 2C, and ask for the limit of the ratio as C grows. The denominator is classical: a constant times (2C)^(1-alpha). The numerator is the issue. The seed paper, a three-page 2008 note by Jelenkovic and Kang whose abstract I read, characterises the miss stream of one LRU cache as nearly a superposition of independent renewal processes, warns that the leftover correlation matters downstream, and says a rigorous tandem analysis should follow. I searched for that analysis in nine ways, by the seed paper's title, by tandem and hierarchy vocabulary, by the names of the standard approximate models, by an obvious title and by the constant I expect, and did not find it. What exists are approximations: Gallo and coauthors treat networks of random-replacement caches, and a mixed tandem, assuming misses are independent in time; Martina, Garetto and Leonardi extend the characteristic-time approximation to networks with this copying rule. Neither, in the parts I read, states a limit for the LRU tandem or compares with a pooled cache; both pages were cut off before the end, which is one reason I grade novelty Medium and not High. The other is that a heuristic, which is mine and unproved, gives a candidate answer: first-cache misses are rare, so the second cache turns over on a much longer time scale; cold objects, which dominate origin misses, are in the second cache exactly when requested within that longer time; the tandem then behaves like a single cache of size C up to a correction that vanishes only logarithmically, and the ratio tends to 2^(alpha-1). An expert might consider this folklore. I found it stated nowhere, the seed paper suggests the correlation could change constants, and the predicted slow convergence means simulations would not have revealed it. I recommend that it proceed, with the heuristic recorded as a claim for the adversaries to attack."
+ }
+}
