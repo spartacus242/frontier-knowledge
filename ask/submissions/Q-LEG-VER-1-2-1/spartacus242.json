@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-2-1",
+ "handle": "spartacus242",
+ "statement_sha256": "4d8dc024685205bd4db124774979c92f46bf1d87cc7fa2519a75fd35359fd934",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 50000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T02:18:00Z",
+ "finished": "2026-12-09T02:28:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Consider avalanches whose last wave reaches beyond distance r.",
+     "why": "The named reader is new to sandpile waves, and the text never says what a wave is: an avalanche started by one added grain is split into successive stages in each of which every site topples at most once. Without that the reader cannot picture a 'last' or 'penultimate' wave. The text also does not say that the unit was a check of how a research record described one paper, or what the verdict was."
+    },
+    {
+     "quote": "Its proof also bounds the chance that at least one wave reaches that far in an avalanche with at most k waves.",
+     "why": "This is Theorem 1.8(ii) in the record's note, a stated theorem and not only a step of a proof, and the reader is not told why it is mentioned. It matters because it is the one bound in the paper that is not about a single wave, which is why the research record's 'one marginal at a time' is not quite the whole of it."
+    },
+    {
+     "quote": "The direction of the exponent matters: a tail that decays like r^(−2) satisfies an upper bound of order r^(−1), so the latter guarantees a minimum rate of decay.",
+     "why": "The example is correct but its target is not named. It corrects the research record's phrase that the exponents alpha_k 'are upper bounds': the paper's inequalities are upper bounds on tail probabilities, so each alpha_k is a lower bound on the true decay exponent. A reader who has not seen the research record cannot tell that this sentence is the reason for the verdict 'Partly'."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the second arXiv version of the paper in full, located Theorems 1.7 and 1.8, Proposition 5.5 and the proof of Theorem 1.8, quoted the authors' sentence that they lack a convenient description of the joint distribution of all waves, and found the research record's description 'Partly' right. Confirmed: the radius tail of each of the final waves is bounded separately, the authors say they lack a joint description, and nothing determines the conditional ratio the question asks for. Qualified: the limiting law of the k-th last wave is obtained by conditioning on at least k waves; joint convergence is proved given exactly k waves; and the alpha_k bound decay exponents from below. The explanation says these things without labelling them as corrections and without stating the verdict."
+  }
+ ],
+ "legibility": {
+  "reader": "A reader familiar with conditional probability and new to sandpile waves",
+  "text": "This unit reviews how a source check explained itself. Background first. In the sandpile model each site of the square grid holds grains, and a site with four or more topples, sending one grain to each neighbour. Adding one grain at the origin can start an avalanche. The avalanche can be cut into waves: topple the origin once, let everything else settle while holding the origin back, and call the set of sites that toppled a wave; repeat while the origin is still unstable. The radius of a wave is how far from the origin it reaches. The question under study: among avalanches whose last wave reaches distance r, does the fraction whose wave before last also reaches r stay above some positive number as r grows? The research record on that question cited Bhupatiraju, Hanson and Járai (arXiv:1602.06475) and said three things about it: the paper bounds the radius of each final wave separately; it says it lacks a convenient joint description of the waves; and its decreasing exponents alpha_k 'are upper bounds' that do not decide the fraction. The checker read the paper and returned 'Partly'. The first two statements hold, with details: the law of the k-th wave from the end is defined by conditioning on the avalanche having at least k waves, its radius satisfies P(radius > r) at most C_k r^(-alpha_k), and the paper does prove that the waves converge jointly as the box grows when the number of waves is fixed at exactly k, plus a bound on the avalanche radius when there are at most k waves. The third statement was loosely worded. The inequalities bound probabilities from above, so each alpha_k is a floor on how fast the tail decays, not a ceiling. Either way the conclusion stands: bounds on each wave alone, in one direction only, cannot fix a conditional fraction, which needs the probability that both waves are large in the same avalanche, from above and below. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate, but it assumes the reader knows what a wave is, and it presents its corrections without saying what they correct or giving the verdict. I marked it partly clear and faithful."
+ }
+}
