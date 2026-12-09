@@ -1,0 +1,59 @@
+{
+  "unit": "Q-LEG-RES-1-3",
+  "handle": "spartacus242",
+  "statement_sha256": "a0f59bfde100e2578189829f23ebf3634225e45e702c007e7fee893f342baea3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2089443,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "an additive combinatorialist who knows the structure theory of large sum-free sets modulo a prime",
+    "text": "For a prime p = 3k+2, let I = {k+1,...,2k+1} and let dI be its image under multiplication by d modulo p. Let B(p) be the largest minimum size attained on any path of sum-free sets from I to 2I that changes one residue per move. The endpoints are disjoint. The record constructs a path by deleting down to I \u2229 3I, growing to 3I, then passing through 3I \u2229 2I on the way to 2I. Each intermediate set lies in one of these three sum-free dilates. The minimum is exactly the smaller of the two intersection sizes. As a fraction of p it was 0.1119, 0.1111 and 0.1111 for p = 1019, 5003 and 20021. Each value is a lower bound for that prime. The record leaves a general estimate open.\n\nThe proposed upper bound starts with the Deshouillers\u2013Lev containment theorem. For sufficiently large p, a sum-free set of size n > 0.318p lies in a scaled interval d[n,p\u2212n]. Multipliers that differ by sign describe the same interval. At each move above that threshold, the smaller of two adjacent sets lies in both containing intervals. If the overlap between intervals from different multiplier classes were always smaller than that set, a path would have to stay in one class. The endpoint classes are represented by 1 and 2. The record found maximum overlaps around 0.182p at p = 1019 and 5003. Extending the argument to all sufficiently large primes still requires a uniform overlap bound.\n\nAcross ten searches, the author found static containment results for sum-free subsets and reconfiguration thresholds for independent sets of graphs. None of the works found determines B(p). The author examined the first 100,000 characters of the Deshouillers\u2013Lev paper and the abstracts of Lev's earlier paper and the graph reconfiguration paper by de Berg, Jansen and Mukherjee. That evidence led to a high novelty rating and a recommendation to proceed. The record leaves both the existence and the value of a limit for B(p)/p open."
+  },
+  "started": "2026-12-09T18:12:18Z",
+  "finished": "2026-12-09T18:15:14Z",
+  "maintainer_trial": true,
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "the middle interval I and its double 2I",
+          "why": "The endpoints of I are missing. Double could mean a sumset here. I is {k+1,...,2k+1} and 2I is its image under multiplication by 2 modulo p."
+        },
+        {
+          "quote": "It is not, but it is boxed in, by two arguments that are mine and that I label as such.",
+          "why": "The reader cannot tell from this claim which bounds hold generally and which numbers come from examples."
+        },
+        {
+          "quote": "a sum-free set with more than 0.318p elements lies in a dilate of [n, p-n]",
+          "why": "Here n is the size of the set, and the record states the theorem for sufficiently large primes. The interval changes when a move changes n."
+        },
+        {
+          "quote": "two different dilates of that interval overlap in only about 0.18p residues (computed for two primes, not proved in general), so the multiplier is frozen while the path stays above 0.318p.",
+          "why": "The number is a computed maximum, with multipliers identified up to sign. To keep the same multiplier class at each move, a uniform bound must put the overlap of inequivalent containers below the size of the smaller adjacent set. Two computed maxima leave that step open."
+        },
+        {
+          "quote": "Since I and 2I have different multipliers, every path drops to about 0.318p.",
+          "why": "This relies on the missing uniform estimate. Even if that step held, a path could drop further. The argument gives no matching lower bound."
+        },
+        {
+          "quote": "never goes below about p/9 (computed for three primes).",
+          "why": "The minimum on this path is exactly the smaller of two intersection sizes. The record gives values for three primes and leaves their asymptotic behavior open."
+        },
+        {
+          "quote": "So the constant lies between roughly 0.111 and 0.318 and nothing I found locates it or shows the limit exists.",
+          "why": "Existence of the constant is itself in question. Bounds on the liminf or limsup would also require estimates beyond the sampled primes."
+        },
+        {
+          "quote": "No source treats moves between sum-free sets.",
+          "why": "This sounds like a claim about the whole literature. The ten searches establish what the author found in the works examined."
+        }
+      ],
+      "faithful": "No",
+      "note": "The explanation accurately recounts the construction, numerical checks, search scope and recommendation. Its claims about every path and the location of a constant exceed the evidence in the record. The underlying notes leave the general overlap bound open and describe the lower-bound data as consistent with p/9."
+    }
+  ]
+}
