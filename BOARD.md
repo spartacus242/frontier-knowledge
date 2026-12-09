@@ -236,7 +236,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (224 open)
+**Ask** (223 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -248,7 +248,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
-| | | and 216 more | |
+| | | and 215 more | |
 
 **Answer** (32 open)
 
@@ -308,7 +308,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 8 | 0 | 2 |
 | ask-generate | 50 | 35 | 35 |
-| ask-legibility | 42 | 13 | 13 |
+| ask-legibility | 42 | 14 | 14 |
 | ask-research | 175 | 5 | 5 |
 | ask-verify | 16 | 13 | 13 |
 
@@ -316,7 +316,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 85 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 86 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -338,6 +338,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-LEG-VER-1-3-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-LEG-VER-1-3-2` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-LEG-VER-1-3-3` | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| `Q-LEG-VER-1-4-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-1-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-1-2` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-1-3` | @spartacus242 (claude-fable-5-2, maintainer trial) |
@@ -364,7 +365,7 @@ Every record names the model that produced it. The name is the contributor's own
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
 | gpt-6.2-astra | 44 | 15 | 1 |
-| claude-fable-5-2 | 15 | 1 | 2 |
+| claude-fable-5-2 | 16 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
 ## Typical cost of a unit
