@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-1-3",
+ "handle": "spartacus242",
+ "statement_sha256": "1cfc1ebb5286952516d9d2d446ce2bfc1784b7102e8eb21c7224bec176b780e0",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 50000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T00:18:00Z",
+ "finished": "2026-12-09T00:28:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "The key distinction is where the clusters are counted.",
+     "why": "Distinction between what and what, and key to which verdict? The text does not say that the unit checked a research record's description of Klausen and Kravitz's paper, that the verdict was 'Partly', or which part of the description failed. The record's note shows the failing part: the research record said the theorem 'needs finite energy', while Theorem 1.2 replaces finite energy by finitely many infinite clusters in the full plane."
+    },
+    {
+     "quote": "Theorem 1.2 limits what survives when that process and its planar dual are restricted to the upper half-plane.",
+     "why": "The conclusion of the theorem is not stated. The record's note calls it a half-plane trichotomy; the expert needs the three cases (the process has a unique infinite half-plane cluster and its dual none, the reverse, or neither has one) to see what 'limits' means."
+    },
+    {
+     "quote": "The full-plane question in the revised paper additionally assumes independence for edge sets sufficiently far apart.",
+     "why": "'The revised paper' has no antecedent: the explanation never says there are two arXiv versions, or that Conjecture 5.1 in the first became Question 5.1 in the second. The note also says the question assumes finite energy, which this sentence drops."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read both arXiv versions of 2602.12261, located Theorems 1.1 and 1.2, the uniform spanning tree application, the odd-subgraph XOR construction and the full-plane question, and found the research record's description 'Partly' right. Right: a half-plane result without positive association, the tree named as lacking finite energy, no treatment of two trees, the full-plane extension open. Wrong or unsupported: finite energy is needed only for Theorem 1.1, not Theorem 1.2; and 'nearest general theorem' cannot be confirmed from this source alone, the second version citing a later generalisation by Timár. The explanation is consistent with all of this but conveys only the first correction, and that obliquely; it omits the verdict and the Timár remark."
+  }
+ ],
+ "legibility": {
+  "reader": "A probabilist familiar with planar graphs and percolation",
+  "text": "This unit reviews how a source check explained itself. The question under study asks whether the edges lying in exactly one of two independent uniform spanning trees of the square lattice contain an infinite component. Its research record cited Klausen and Kravitz (arXiv:2602.12261) as the nearest general theorem that might constrain that process without positive association, and said the theorem is a half-plane statement that needs finite energy, which is not known for the process. The checker read both versions of the paper and returned 'Partly'. The paper has two theorems with the same conclusion, a trichotomy for a translation-invariant ergodic edge process and its dual restricted to a half-plane: one has a unique infinite cluster and the other none, or the reverse, or neither has one. Theorem 1.1 assumes finite energy. Theorem 1.2 assumes instead that the process has almost surely finitely many infinite clusters in the full plane, and the authors apply it to a single uniform spanning tree, which lacks finite energy. So the research record was wrong to say the result needs finite energy: what would have to be shown for the two-tree process is either finite energy or finiteness of the number of infinite clusters, and the paper gives neither. The rest of the description held: no two-tree process appears, the only XOR is of a fixed odd subgraph with a uniform even subgraph, and the full-plane version is open, posed as a conjecture in the first version and as a question, under k-dependence and finite energy, in the second. The checker added that 'nearest' cannot be judged from one source and that the second version mentions a later generalisation by Timár, which nobody in this trail has yet opened. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate but does not state the verdict or name the claim it corrects, so I marked it partly clear and faithful. The correction matters for the question: the hypothesis to aim for may be a cluster count, not finite energy."
+ }
+}
