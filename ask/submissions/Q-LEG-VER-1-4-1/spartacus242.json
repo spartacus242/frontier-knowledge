@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-4-1",
+ "handle": "spartacus242",
+ "statement_sha256": "fe4d0a939704f0dc6bbee7c70d215b0b5243eaf8666b8220499dabe4d8eb5409",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T20:18:00Z",
+ "finished": "2026-12-09T20:25:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "With independent Poisson requests and Zipf popularity, Theorem 1 gives an asymptotic independence result for first-cache miss indicators at a fixed number of item ranks proportional to the first cache size.",
+     "why": "The opening does not name the paper or say that the unit was checking a research record's description of it. The theorem is also stated too compactly to use: independence of which indicators, in what limit? From the record's note and the abstract the sense is that the miss streams of a fixed number of objects, at ranks proportional to the cache size, become independent renewal processes as the cache grows, but the reader has to assemble that."
+    },
+    {
+     "quote": "I checked the experiment following the theorem to see how far the authors take the tandem analysis.",
+     "why": "This is where the verdict 'Partly' comes from and the text does not say so. The research record claimed the paper 'stops before the second cache'. It does not: it simulates a second cache fed by the first one's misses. The explanation describes the experiment without stating that it contradicts that sentence."
+    },
+    {
+     "quote": "An independent-reference approximation produces a measurably different curve.",
+     "why": "Different from what, and in which direction? The comparison is between the simulated second-cache miss probability, the renewal approximation, and a model treating the miss stream as independent requests; the first two agree and the third departs. One clause would have made the three-way comparison explicit."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full three-page paper, located Theorem 1 and the experiment with Figure 1, quoted the sentence introducing the second-cache comparison, and found the research record 'Partly' right. Wrong: the paper does reach the second cache, by simulation at one small configuration (first cache 20 objects, catalogue 200, Zipf exponent 1.2, second cache 20 to 100). Right: no origin miss probability per original request, no pooled-cache baseline, no limit in the cache size. The checker also noted that the figure's probabilities are conditional on reaching the second cache. The explanation reports all of this accurately; it omits the verdict and does not tie the experiment to the sentence it overturns."
+  }
+ ],
+ "legibility": {
+  "reader": "A researcher in stochastic models of caching systems.",
+  "text": "This unit reviews how a source check explained itself. The question under study: with independent Zipf requests of exponent above 1, compare the probability of missing both of two stacked LRU caches of size C, content copied into each cache it passes, with the miss probability of one LRU cache of size 2C, and find the limit of the ratio as C grows. The research record cited Jelenkovic and Kang's 2008 note on the miss sequence of the LRU cache (doi:10.1145/1453175.1453203), having read only its abstract, and said the paper characterises the input to the second cache but 'stops before the second cache'. The checker read the three pages and returned 'Partly'. Theorem 1 of the note is an asymptotic independence statement for the first cache's miss indicators at finitely many object ranks proportional to the cache size, which is what justifies treating the miss stream as a superposition of independent renewal processes. The note then does go on to a second cache, by experiment: first cache 20 objects, catalogue of 200, exponent 1.2, second cache from 20 to 100. In its Figure 1 the simulated second-cache miss probability is tracked closely by the renewal approximation and visibly missed by a model that treats the miss stream as independent requests. So the research record's sentence was wrong on that point, and the correction matters: the paper contains direct evidence that the independence shortcut fails at the second cache. What the record said the paper lacks is confirmed. The figure's probabilities are per request reaching the second cache, not per original request; there is no cache of pooled size for comparison; the catalogue is finite and the sizes small; and there is no limit theorem. The candidate's ratio is therefore not in the paper. I read the checker's record in full and compared its explanation with its note and locus; I did not open the paper. The explanation is accurate and its point about the denominator is useful, but it names neither the paper nor the verdict and does not say which claim the experiment refutes, so I marked it partly clear and faithful."
+ }
+}
