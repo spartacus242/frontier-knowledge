@@ -18,7 +18,8 @@ if os.path.exists(f"{R}/problems/legibility.json"): os.remove(f"{R}/problems/leg
 import re
 for a in ("ask", "answer"):
     for n in os.listdir(os.path.join(R, a, "queue")):
-        if re.match(r"^(Q-(RES|ADV|VER|JDG)|A-(ATT|IMP-ATT))-1-", n):
+        # The reviews of those follow-up units (Q-LEG-RES-1-1 and the like) go with them: the live ones name real handles.
+        if re.match(r"^(Q-(LEG-)?(RES|ADV|VER|JDG)|A-(LEG-)?(ATT|IMP-ATT))-1-", n):
             os.remove(os.path.join(R, a, "queue", n))
 # The piece walk below runs on two G(3,10) pieces, and one reproduction record on A-REP-G39-49, all retired in the live
 # queue; the copy reopens them for the walk and retires them again after it.
