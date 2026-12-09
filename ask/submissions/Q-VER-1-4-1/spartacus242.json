@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-4-1",
+  "handle": "spartacus242",
+  "statement_sha256": "d5027ad62992ddbbb01b1c8f7c9e63b7293c47ba7431d8aa377f6dbf3e8b3110",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2180742,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A researcher in stochastic models of caching systems.",
+    "text": "With independent Poisson requests and Zipf popularity, Theorem 1 gives an asymptotic independence result for first-cache miss indicators at a fixed number of item ranks proportional to the first cache size. I checked the experiment following the theorem to see how far the authors take the tandem analysis. They hold the first cache at 20 items, use a catalogue of 200 with Zipf exponent 1.2, and vary the second cache from 20 to 100. The renewal approximation closely tracks the simulated first-cache miss stream in its effect on second-cache misses. An independent-reference approximation produces a measurably different curve. The denominator of each probability in Figure 1 is the requests arriving at the second cache. To obtain the probability per original request one also needs the first-cache miss probability. The experiment supplies neither a pooled-cache baseline nor a limit for that comparison."
+  },
+  "started": "2026-12-09T16:42:17Z",
+  "finished": "2026-12-09T16:44:47Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full three-page paper uploaded by the first author at https://www.researchgate.net/publication/220654323_Characterizing_the_miss_sequence_of_the_LRU_cache (DOI 10.1145/1453175.1453203).",
+  "locus": "Section 2, Theorem 1 and the Experiment paragraph with Figure 1, pp. 120-121.",
+  "quote": "Then, we compare the corresponding fault probabilities for the second cache in Figure 1",
+  "finding": "Partly",
+  "note": "The authors characterize the first cache's miss stream and go on to simulate the second cache. Figure 1 reports its miss probability among requests it receives. The paper gives no pooled-cache comparison or limiting tandem-to-pooled ratio, and the figure does not report origin misses as a fraction of all original requests."
+}
