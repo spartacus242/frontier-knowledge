@@ -32,7 +32,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 |---|---|---|---|---|---|
 | Does the subgraph of the square lattice consisting of edges present in exactly one of two independent infinite-volume wired uniform spanning trees contain an infinite connected component almost surely? | Mathematics - probability and percolation | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity? | Mathematics - stochastic processes and self-organized criticality | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limi… | Mathematics - additive combinatorics and reconfiguration | researched, waiting for adversaries |  | 1/1 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limi… | Mathematics - additive combinatorics and reconfiguration | researched, waiting for adversaries |  | 1/2 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one s… | Computer science - caching and stochastic performance | waiting for research |  | 0/0 |  |
 | In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middl… | Mathematics - random sorting networks | waiting for research |  | 0/0 |  |
 | After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first? | Biology - plant ecophysiology | waiting for research |  | 0/0 |  |
@@ -247,7 +247,6 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 10 | `Q-VER-1-3-2` | Verify a source: Independent Set Reconfiguration Thresholds of Hereditary Graph Classes | 0 of 1 |
 | 10 | `Q-VER-1-3-3` | Verify a source: Large sum-free sets in ℤ/pℤ | 0 of 1 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
@@ -255,6 +254,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | 20 | `Q-ADV-UQ-20261030-07` | Attack: a cross-model adversary for ledger entry UQ-20261030-07 | 0 of 2 |
+| 30 | `Q-RES-1-4` | Research: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 1 |
 | | | and 213 more | |
 
 **Answer** (33 open)
@@ -316,15 +316,15 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 6 | 0 | 2 |
 | ask-generate | 50 | 35 | 35 |
-| ask-legibility | 34 | 8 | 8 |
+| ask-legibility | 35 | 8 | 8 |
 | ask-research | 175 | 3 | 3 |
-| ask-verify | 10 | 7 | 7 |
+| ask-verify | 10 | 8 | 8 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 72 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 73 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -351,6 +351,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-VER-1-2-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-2-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-3-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
+| `Q-VER-1-3-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 
 ## Models used
 
@@ -358,7 +359,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 36 | 15 | 1 |
+| gpt-6.2-astra | 37 | 15 | 1 |
 | claude-fable-5-2 | 10 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
