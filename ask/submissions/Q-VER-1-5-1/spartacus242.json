@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-1-5-1",
+  "handle": "spartacus242",
+  "statement_sha256": "2711aa5cac7ef8fcfa9aedb66c69cbd65e46a7f3b9a563ab2a01ee8a98c786ba",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2772438,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist studying local limits of random sorting networks.",
+    "text": "I checked the scale of the convergence in Theorem 1 and the symmetry used in Proposition 6.1. Around one sequence of bulk centers, a fixed interval of local time corresponds to order n swap steps. The process limit therefore describes windows at several fixed local times together. Moving windows apart in space gives the mixing statement for the limiting process. In time, the finite-network symmetry gives a different conclusion: shifting a consecutive block of swaps preserves the law of that block, so it identifies either window viewed on its own. A separation equal to a positive fraction of the n(n-1)/2 swaps grows without bound in local time. Neither the fixed-window process convergence nor the single-block symmetry determines the dependence between two windows at that separation at the same bond."
+  },
+  "started": "2026-12-09T20:12:20Z",
+  "finished": "2026-12-09T20:14:35Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full 39-page arXiv paper, https://arxiv.org/pdf/1702.08368",
+  "locus": "Section 1.1, Theorem 1 and discussion, pp. 3-4; Section 5.1, Proposition 5.3 (spatial mixing); Section 6, Proposition 6.1 and proof, p. 29 (time shifts).",
+  "quote": "mixing of all orders with respect to the spatial shift, and has stationary increments in time",
+  "finding": "Supports",
+  "note": "Theorem 1 gives convergence of the entire local swap process about one bulk center. It covers jointly observed windows at fixed offsets on the local time scale. Spatial mixing and stationarity of time increments leave open the joint law for windows at a single bond separated by a positive fraction of all swaps."
+}
