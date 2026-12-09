@@ -6,91 +6,9 @@
   <link rel="self" type="application/atom+xml" href="https://frontierknowledge.org/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://frontierknowledge.org/"/>
   <id>https://frontierknowledge.org/</id>
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-10-30T00:00:00Z</updated>
   <author><name>Frontier Knowledge</name><uri>https://github.com/spartacus242/frontier-knowledge</uri></author>
   <rights>CC BY-SA 4.0</rights>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/cb2779b62238/rung-0</id>
-    <title>Lead, not confirmed: M(3,8) &gt;= 58 and w*(3;6) &gt;= 83</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">The claim: M(3,8) &gt;= 58 and w*(3;6) &gt;= 83. The table leaves both as '?'.
-
-Where it stands: Lead, not confirmed.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/a194af591938/rung-0</id>
-    <title>Lead, not confirmed: M(3,7) = 51</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">The claim: M(3,7) = 51. The same table prints 48.
-
-Where it stands: Lead, not confirmed.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/51032ace4cfd/rung-0</id>
-    <title>Lead, not confirmed: M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">The claim: M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22.
-
-Where it stands: Lead, not confirmed.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/380bd5a5eced/rung-1</id>
-    <title>Confirmed inside the project: 21 terms of OEIS A304884 (the largest subset of Z_n with no three terms in arithmetic progression), for n = 80 to 100</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">Where it stands: Confirmed inside the project.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/1b2ce86637b4/withdrawn</id>
-    <title>Withdrawn: G(3,10) = 57</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">The claim: G(3,10) = 57. The table leaves this entry as '?'.
-
-Where it stands: Withdrawn.
-
-Outside checks: 0 of 90 pieces searched.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/0e69937ac391/rung-1</id>
-    <title>Confirmed inside the project: G(3,9) = 49</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">The claim: G(3,9) = 49. Brown, Landman and Robertson's 2007 table (arXiv:0706.4420) prints 48.
-
-Where it stands: Confirmed inside the project.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
-  <entry>
-    <id>tag:frontierknowledge.org,2026:claim/043b50800701/rung-0</id>
-    <title>Lead, not confirmed: w*(3;5) = 76</title>
-    <link rel="alternate" type="text/html" href="https://frontierknowledge.org/#results"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <category term="Mathematics"/>
-    <summary type="text">Where it stands: Lead, not confirmed.
-
-This is the claim's status on the results tracker, not an announcement. Nothing here is announced as settled until people outside the project have checked it (ANNOUNCEMENTS.md).</summary>
-  </entry>
   <entry>
     <id>tag:frontierknowledge.org,2026:question/UQ-20261030-09/provisional</id>
     <title>Question (Provisional): In pancreatic ductal adenocarcinoma resected after a gemcitabine-containing neoadjuvant regimen, is the per-microregion probability that a tumour cell is residual-and-viable graded by local …</title>

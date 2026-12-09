@@ -21,6 +21,12 @@ for a in ("ask", "answer"):
         # The reviews of those follow-up units (Q-LEG-RES-1-1 and the like) go with them: the live ones name real handles.
         if re.match(r"^(Q-(LEG-)?(RES|ADV|VER|JDG)|A-(LEG-)?(ATT|IMP-ATT))-1-", n):
             os.remove(os.path.join(R, a, "queue", n))
+# The live results tracker is empty since the maintainer took the number-table claims off it (2026-12-08). The checks
+# below exercise the tracker's code paths (results page, feed, end-of-run report) on those claims, so the copy puts
+# them back as fixtures.
+_old = os.path.join(R, "answer", "results-retired.json")
+if os.path.exists(_old):
+    json.dump(json.load(open(_old))["results"], open(os.path.join(R, "answer", "results.json"), "w"), indent=2)
 # The piece walk below runs on two G(3,10) pieces, and one reproduction record on A-REP-G39-49, all retired in the live
 # queue; the copy reopens them for the walk and retires them again after it.
 WALKED = ("A-PIECE-G310-57-5-1", "A-PIECE-G310-57-5-2", "A-REP-G39-49")

@@ -12,5 +12,9 @@
     "record": "ledger/routed-open-problems.md",
     "how": "Work it as PROMPT.md describes. Open the source first and confirm the problem is still open. State exactly what you established and what you did not."
   },
-  "statement_sha256": "6db77d5229e040a53ae2e551518f414ee6fe193306e94fd42f680fba6cdcc792"
+  "statement_sha256": "6db77d5229e040a53ae2e551518f414ee6fe193306e94fd42f680fba6cdcc792",
+  "retired": {
+    "on": "2026-12-08",
+    "why": "Its computable part extends a number sequence (OEIS A198685), work the maintainer stopped as not worth the effort. Retired by the maintainer."
+  }
 }

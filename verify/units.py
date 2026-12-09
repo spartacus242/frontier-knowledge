@@ -96,8 +96,11 @@ STRONG_RELATIONS = ("would settle", "would bound", "special case", "method")
 def settled_families():
     """The families with at least SETTLED_AFTER claims on the results tracker."""
     path = os.path.join(ROOT, "answer", "results.json")
+    old = os.path.join(ROOT, "answer", "results-retired.json")     # claims taken off the tracker still settle a family
+    rows = (json.load(open(path)) if os.path.exists(path) else []) + \
+        (json.load(open(old)).get("results", []) if os.path.exists(old) else [])
     count = {}
-    for r in (json.load(open(path)) if os.path.exists(path) else []):
+    for r in rows:
         if r.get("family"):
             count[r["family"]] = count.get(r["family"], 0) + 1
     return {f for f, n in count.items() if n >= SETTLED_AFTER}

@@ -216,13 +216,6 @@ Nothing yet. A flag appears when a question linked to an open problem gets its f
 
 | Claim | Inside the project | Outside checks | Units |
 |---|---|---|---|
-| G(3,10) = 57. The table leaves this entry as '?'. | Lower bound only: a 56-element set (answer/witness/G_s10_56elements.txt); the proof that no 57-element set exists is about 90 CPU-hours and is split … | **Refuted**: a witness was found in 1 piece(s) | `A-PIECE-G310-57-*` |
-| G(3,9) = 49. Brown, Landman and Robertson's 2007 table (arXiv:0706.4420) prints 48. | Confirmed: 3 of 3 skeptics, three independent exhaustive searches; witness answer/witness/G_s9_48elements.txt | outside checks stopped by the maintainer |  |
-| 21 new terms of OEIS A304884 (the largest subset of Z_n with no three terms in arithmetic progression), for n = 80 to 100. The published terms stop a… | Confirmed: 3 of 3 skeptics with their own programs, and two search programs agree; one set per n in research/problems/cyclic-3ap/claims/2026-11-25-1/… | no outside unit open yet |  |
-| M(3,7) = 51. The same table prints 48. | Lead: two programs agree, but the skeptic gate went 0 of 3 because searches ran out of time; witness answer/witness/M_s7_50blocks.txt | outside checks stopped by the maintainer |  |
-| w*(3;5) = 76. The table prints only 'at least 75'; the lower bound is classical, the upper bound is new. | Lead: two skeptics on different models reproduced the full search; two gates each went 1 of 3 after restarts killed the other searches | outside checks stopped by the maintainer |  |
-| M(3,4) = 19, M(3,5) = 31, M(3,6) = 38 and G(3,6) = 23. The table prints 18, 29, 37 and 22. | Lead: 2 of 3 skeptics signed off; the third could not rule out an existing correction in the 2014 Landman-Robertson book | no outside unit open yet |  |
-| M(3,8) >= 58 and w*(3;6) >= 83. The table leaves both as '?'. | Lower bounds with machine-checked witnesses (answer/witness/M_s8_57blocks.txt, answer/witness/wstar_r6_n82.txt); exact values unknown | no outside unit open yet |  |
 
 ## Outside claims under check
 
@@ -257,7 +250,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 30 | `Q-RES-1-5` | Research: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 1 |
 | | | and 214 more | |
 
-**Answer** (33 open)
+**Answer** (32 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -269,7 +262,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 32 | `A-CHK-LOGRANK-6` | Check: Log-rank: Section 6 (Lemmas 6.1-6.2, Proposition 6.3) | 1 of 2 |
 | 33 | `A-CHK-FACTOR13-1` | Check: Is the L[1/3] factoring claim new, and are its classical inputs used as published? | 1 of 2 |
 | 33 | `A-CHK-FACTOR13-2` | Check: Factoring in L[1/3]: Section 3, the short-interval prime counts | 1 of 2 |
-| | | and 25 more | |
+| | | and 24 more | |
 
 ## Open problems to swarm on
 
@@ -291,7 +284,6 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **Species diversity** (`OP-BIO-DIVERSITY`): What determines how many species live in a place? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-DIVERSITY-2` |
 | **Peto's paradox** (`OP-MED-PETO`): Why does cancer risk not rise across species with body size and lifespan, although larger and longer-lived animals have more cell divisions in which to acquire… | Medicine | Caulin 2011, doi:10.1016/j.tree.2011.01.002 | 0 | 0 | `Q-GEN-MED-PETO-1` |
 | **An effective HIV vaccine** (`OP-MED-HIV-VACCINE`): Is a vaccine that reliably prevents HIV infection feasible? | Medicine | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-MED-HIV-VACCINE-1` |
-| Does the palindromic gap pdg(2;3,t) = w(2;3,t) − q(t) attain 0 infinitely often? Computable part: extend pdw(2;3,t) (OEIS A198685) past t = 20 and compare with w(2;3,t). (`OP-UQ-20261015-02`) | Combinatorics (van der Waerden numbers) | Ahmed, Kullmann & Snevily, arXiv:1102.5433 §5.4 open problem 2 | 0 | 0 | `A-OPEN-UQ-20261015-02` |
 | Does leaderboard-based LLM capability structure (inter-benchmark correlations, general-factor share, Jin et al. 2025 causal ordering) hold up under a lineage-structured (phylogenetic) covariance beyo… (`OP-UQ-20261015-08`) | AI evaluation methodology (meta-science… | Hardy et al. 2026, arXiv:2605.25272 (names hierarchical dependence, c… | 0 | 0 | `A-OPEN-UQ-20261015-08` |
 | Two residuals only, after the published work is subtracted. (a) Is the order in which individual laboratory rodents are caught out of a cage a REPEATABLE individual trait — an ICC or equivalent acros… (`OP-UQ-20261016-22`) | Biology — preclinical research methods … | ARRIVE 2.0 Item 4a asserts the hazard in the field's own words ("Sele… | 0 | 0 | `A-OPEN-UQ-20261016-22` |
 | Over a plasmid repository's sequenced catalogue, how many distinct citing publications are attached to plasmids whose repository sequence departs from the depositor-supplied map, by discrepancy class… (`OP-UQ-20261016-29`) | Biology — research-reagent integrity, m… | McGuffie MJ, Barrick JE, *PLOS ONE* 19(5):e0304164, 2024 — the Discus… | 0 | 0 | `A-OPEN-UQ-20261016-29` |
@@ -303,7 +295,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | Does a sequence model trained on a source of exactly known entropy rate reach that entropy rate as parameters and tokens grow, or settle above it, and is any excess a property of the architecture cla… (`OP-UQ-20261029-07`) | Computer science — learning theory and … | Makkuva, Bondaschi, Girish, Nagle, Jaggi, Kim & Gastpar, "Attention w… | 0 | 0 | `A-OPEN-UQ-20261029-07` |
 | Are non-warmup process executions on JIT-compiling virtual machines largely due to JIT compilation events - that is, to the virtual machine's own profile-guided recompilation - or to something outsid… (`OP-UQ-20261029-10`) | Computer science — programming-language… | Barrett, Bolz-Tereick, Killick, Mount & Tratt, "Virtual Machine Warmu… | 0 | 0 | `A-OPEN-UQ-20261029-10` |
 
-14 well-known problems from [problems/open.json](problems/open.json) and 11 of the 48 problems the ledger found posed in print and still open ([ledger/routed-open-problems.md](ledger/routed-open-problems.md)); the rest need a laboratory or data nobody outside can reach, or are already taken by the research run.
+14 well-known problems from [problems/open.json](problems/open.json) and 10 of the 47 problems the ledger found posed in print and still open ([ledger/routed-open-problems.md](ledger/routed-open-problems.md)); the rest need a laboratory or data nobody outside can reach, or are already taken by the research run.
 
 ## Open work
 

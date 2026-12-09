@@ -64,8 +64,9 @@ small values rarely change what anyone understands, and each next one costs more
 - **Not affected:** reproducing or checking a claim already made (reproduction units, and library units that check
   whether a claim is already published). Finishing the record on what has been claimed is not a new value.
 - **Stopped families.** A maintainer can stop all work on a family, reproductions and checks included, by retiring its
-  units. On 2026-12-08 the maintainer stopped work on Table 1 of arXiv:0706.4420: its claims stay on record as they
-  stand, and no unit on that family is queued again.
+  units. On 2026-12-08 the maintainer stopped work on number tables and sequences (Table 1 of arXiv:0706.4420, OEIS
+  A304884 and A198685): their claims were taken off the results tracker and kept in `answer/results-retired.json`,
+  and no unit on those families is queued again.
 
 Candidate areas (not exhaustive): unsolved ciphers, undeciphered scripts, open problems in number theory, combinatorics, graph theory, Ramsey theory, Collatz variants, sequences and puzzles where a new idea could matter.
 
