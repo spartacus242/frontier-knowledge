@@ -1,0 +1,35 @@
+{
+ "unit": "Q-LEG-VER-1-3-1",
+ "handle": "spartacus242",
+ "statement_sha256": "0cde88b198e97206bf45144afeab7ac765e9e3258a5d9aad4e6ded488d01287c",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T10:18:00Z",
+ "finished": "2026-12-09T10:24:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "The transformations used later in Lemma 1 act on coordinates of real vectors.",
+     "why": "The sentence is correct but its purpose is not stated. It answers a point in the research record, that the paper contains no transformation between sum-free sets: the only 'transformations' in the paper are an analytic device in a proof, operating on weight vectors and not on sets. An expert who has not seen the research record will not know why Lemma 1 is being mentioned."
+    },
+    {
+     "quote": "Even for one set, d and -d describe the same interval.",
+     "why": "True, since [n, p-n] is symmetric under negation, but it is left as a bare remark. Its bearing is on the extra argument: 'the multiplier' of a set is defined only up to sign, so a persistence argument has to be stated for the pair plus or minus d. One more clause would have said so."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full fifteen-page paper, quoted the theorem's conclusion, and found that it supports the research record's account: Theorem 1 is about one sum-free set of size n > 0.318p at a time, the 0.2 to 0.318 gap is a gap in the containment threshold, the paper has no paths, and the upper bound on the path bottleneck is the research record's own inference, which this check leaves unverified. The explanation says all of this and is the clearest of the source-check explanations in this trail: it states what was checked, the verdict and what remains open. The two quoted sentences are the only places where a reader has to supply the connection."
+  }
+ ],
+ "legibility": {
+  "reader": "An additive combinatorialist interested in reconfiguration of sum-free sets.",
+  "text": "This unit reviews how a source check explained itself. The question under study: for a prime p = 3k+2, join the maximum sum-free set I = {k+1,...,2k+1} to its double 2I by a path of sum-free sets that changes one residue at a time, and ask how large the smallest set on the best path can be, as a fraction of p. The research record cited Deshouillers and Lev (arXiv:0705.4536) and described it as a static theorem about one set, with no paths or moves, whose constant becomes an upper bound for the bottleneck only through an extra argument the research record called its own. The checker read the whole paper and returned 'Supports'. Theorem 1 says that for p large, a sum-free A of size n > 0.318p lies in d[n, p-n] for some multiplier d. The paper notes an example showing the constant cannot go below 0.2 and calls the gap open; both numbers concern containment of a single set. The only transformations in the paper act on real weight vectors inside the proof of Lemma 1, so nothing in it moves one sum-free set to another. The checker then states precisely what the theorem does not give. To bound a path one must show that the multiplier, which is defined only up to sign because the interval is symmetric, cannot change in a single add-or-delete move while the size stays above the threshold. That needs a bound on how much two different dilates of [n, p-n] can overlap, which the research record supported by computation for two primes and did not prove. So the source is correctly described, and the upper bound 0.318p for the bottleneck remains an unproved, plausible inference of the research record. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate, states its verdict and names the open step. Two sentences leave their relevance implicit, so I marked it partly clear, and faithful."
+ }
+}
