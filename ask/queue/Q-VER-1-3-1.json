@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-1-3-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Refined bound for sum-free sets in groups of prime order",
+  "statement": "Open arxiv:0705.4536 (Deshouillers 2007, \"Refined bound for sum-free sets in groups of prime order\") and check whether it says what research unit Q-RES-1-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:0705.4536",
+      "first_author": "Deshouillers",
+      "year": 2007,
+      "title": "Refined bound for sum-free sets in groups of prime order"
+    },
+    "claim_in_record": "A static statement about one set. It says nothing about moving between sets, and its text (the first 100,000 characters, which I read) has no path, connectivity or transformation between sum-free sets. It bears on the candidate only through an extra step that is mine: sets above the threshold are locked to one multiplier, so the theorem's constant is an upper bound for the bottleneck. The candidate's quantity is a different constant, and the gap the authors call open, between 0.2 and 0.318, is about containment, not about paths.",
+    "research_unit": "Q-RES-1-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-1-3"
+  ],
+  "statement_sha256": "e4cad891bf5d2f46ac2819e517ffff21924b973284ed4e7f4090359210000189"
+}
