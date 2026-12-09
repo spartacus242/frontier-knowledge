@@ -1,0 +1,35 @@
+{
+ "unit": "Q-LEG-VER-1-3-3",
+ "handle": "spartacus242",
+ "statement_sha256": "1b0ef213256e5d6a9ec66011b8210e82198cd48c349e451c41a75c3d4f16a78f",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-09T16:18:00Z",
+ "finished": "2026-12-09T16:25:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "For the indicated range of a, multiplication by 2 puts A in the interval with points at both endpoints.",
+     "why": "The range is 'indicated' in the paper, not in the explanation, so the expert cannot check the claim: A = [a, 2a-1] together with its negatives is sum-free and of size n = 2a only for a in some window relative to p, and the statement that 2A reaches both n and p-n depends on it. One inequality would have made the example self-contained."
+    },
+    {
+     "quote": "Lev rules out fitting A into a proper subinterval by choosing another nonzero multiplier.",
+     "why": "The sentence can be read two ways: that Lev chooses a multiplier to rule something out, or, as intended, that no other nonzero multiplier places A inside a proper subinterval of [n, p-n]. The second is what makes the interval best possible; the wording should say that every multiplier fails."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full journal article, located Theorem 1 and Example 1, quoted the sentence that the interval [n, p-n] is best possible, and found that the paper supports the research record: a static theorem for one sum-free set of size n > 0.33p, the source of the sharpness of the interval, an open density constant, and nothing about paths between dilation classes. It also made good the research record's admitted gap, which had read the abstract only. The explanation states what was checked and what remains a separate question, and matches the note. It does not use the word 'Supports', but its last sentence gives the verdict in substance."
+  }
+ ],
+ "legibility": {
+  "reader": "An additive combinatorialist interested in reconfiguration of sum-free sets.",
+  "text": "This unit reviews how a source check explained itself. The question under study: for a prime p = 3k+2, join the maximum sum-free set I = {k+1,...,2k+1} to 2I by sum-free sets that change one residue at a time, and ask how large the smallest set on the best path can be. The research record cited Lev's 2006 paper (doi:10.1007/BF02773607) as the earlier form of the containment theorem and, on the word of a later paper, as the source that the containing interval is best possible; it had read only the abstract. The checker read the article and returned 'Supports'. Theorem 1 there: a sum-free A in Z/pZ of size n > 0.33p lies in a dilate of [n, p-n]. Example 1 shows the interval cannot be shortened: take A to be the residues in [a, 2a-1] and their negatives, so n = 2a; for a in a suitable range A is sum-free, its double lies in [n, p-n] and meets both endpoints, and no nonzero multiplier puts A inside a proper subinterval. So 'best possible' refers to the interval, for sets of that size, and not to the density 0.33, which the paper leaves open and which the later paper lowered to 0.318. For the question this confirms two things. The theorem is about one set at a time; comparing dilates of a fixed A produces no sequence of single-residue moves from I to 2I. And the precise form of the conclusion, containment in [n, p-n] and not merely in a dilate of I, is the form the research record's upper-bound argument uses, since the bound on the overlap of two dilates was computed for that interval. The density at which the classes of I and 2I become connected is not addressed in the paper. I read the checker's record in full and compared its explanation with its note and locus; I did not open the paper. The explanation is accurate and says what was checked and what is left open. Two sentences about the example are not self-contained, one omitting the range of a and one ambiguously worded, so I marked it partly clear, and faithful."
+ }
+}
