@@ -34,7 +34,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In the stationary two-dimensional Abelian sandpile limit, is the penultimate wave's probability of reaching radius r conditional on the last wave reaching radius r bounded away from zero as r tends to infinity? | Mathematics - stochastic processes and self-organized criticality | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | For primes p=3k+2, does the largest minimum cardinality attainable along a single-element add-or-delete path through sum-free subsets from I={k+1,...,2k+1} to 2I, divided by p, converge to a limit, and what is that limi… | Mathematics - additive combinatorics and reconfiguration | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | For independent requests drawn from the infinite Zipf law with exponent α>1, what is the limiting ratio of stationary origin miss probability for two size-C LRU caches in a leave-copy-everywhere tandem to that for one s… | Computer science - caching and stochastic performance | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middl… | Mathematics - random sorting networks | researched, waiting for adversaries |  | 1/1 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middl… | Mathematics - random sorting networks | researched, waiting for adversaries |  | 2/2 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first? | Biology - plant ecophysiology | waiting for research |  | 0/0 |  |
 | In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted? | Biology - animal navigation | waiting for research |  | 0/0 |  |
 | During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within… | Medicine - stroke rehabilitation and sleep | waiting for research |  | 0/0 |  |
@@ -240,7 +240,6 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 10 | `Q-VER-1-5-2` | Verify a source: Random sorting networks: local statistics via random matrix laws | 0 of 1 |
 | 10 | `Q-VER-1-5-3` | Verify a source: The Archimedean limit of random sorting networks | 0 of 1 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
@@ -248,6 +247,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
+| 20 | `Q-ADV-UQ-20261030-04` | Attack: a cross-model adversary for ledger entry UQ-20261030-04 | 1 of 2 |
 | | | and 215 more | |
 
 **Answer** (32 open)
@@ -308,15 +308,15 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 8 | 0 | 2 |
 | ask-generate | 50 | 35 | 35 |
-| ask-legibility | 42 | 14 | 14 |
+| ask-legibility | 43 | 14 | 14 |
 | ask-research | 175 | 5 | 5 |
-| ask-verify | 16 | 13 | 13 |
+| ask-verify | 16 | 14 | 14 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 86 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 87 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -357,6 +357,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-VER-1-4-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-4-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-5-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
+| `Q-VER-1-5-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 
 ## Models used
 
@@ -364,7 +365,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 44 | 15 | 1 |
+| gpt-6.2-astra | 45 | 15 | 1 |
 | claude-fable-5-2 | 16 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
