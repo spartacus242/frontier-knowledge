@@ -1,0 +1,139 @@
+{
+ "unit": "Q-RES-10-1",
+ "handle": "spartacus242",
+ "statement_sha256": "b807f7a680ee5a5504d83a8ad31f89dc1f01821a51c4bda337b86bc7b1c39298",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 160000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T08:17:30Z",
+ "finished": "2026-12-10T08:21:46Z",
+ "gate0": {
+  "canonical": "After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first?",
+  "presuppositions": [
+   "Soil-grown Arabidopsis that has been through one dry-down and has recovered closes its stomata faster in a second dry-down than a plant of the same age that was never dried.",
+   "Recovery can be complete in the candidate's sense: predawn water potential and baseline stomatal conductance return to control values before the second dry-down, so that a faster closure is a change in response and not a carried-over partial closure.",
+   "Between the two dry-downs the rosette produces leaves that initiated after recovery and that reach a measurable, developmentally matched stage before the second dry-down.",
+   "Leaves of different age can be compared fairly, that is, stomatal responsiveness in control plants does not itself differ so much between cohorts that a treatment effect cannot be read."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about where in a growing Arabidopsis plant the altered stomatal response left by a past drought resides: in the leaves that lived through it, or in the whole plant including leaves made afterwards.",
+   "deletion_test": "Yes. Whether a leaf that never experienced the drought closes its stomata sooner is a property of the plant; it holds whatever instrument records the conductance.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A two-factor experiment on one accession: drought history (once dried and recovered, or never dried) by leaf cohort (expanded during the first dry-down, or initiated after rewatering and verified by tagging), with the time for conductance to fall to half its baseline during a second dry-down as the response, measured at matched leaf water potential trajectories, light and evaporative demand. The answer is the history effect in each cohort and their interaction, with the candidate's equivalence margin fixed in advance for the new cohort. A history effect in old leaves with equivalence in new leaves supports confinement; a reproducible effect in new leaves rules it out.",
+  "presupposition_status": "(1) FLAGGED, only partly established. The Arabidopsis evidence I opened (Virlouvet and Fromm, abstract through the University of Nebraska repository) is for a daily cycle of dehydration followed by an overnight watered recovery; a review I opened (Jacques and co-authors 2021, doi:10.3390/plants10091873, its Table 1) describes that protocol as repeated air drying with the second stress 22 hours after priming. That is not a soil dry-down and not a recovery long enough for new leaves to form. I found no study showing faster closure in a second soil dry-down in Arabidopsis after days to weeks of recovery; the same review states that the resetting of a primed state after a drought event had not been studied to the authors' knowledge. If the effect does not exist at this time scale the question has no object, so the old-leaf arm of the experiment is itself a first test. (2) FLAGGED. In Virlouvet and Fromm the memory is that stomata stay partly closed during the watered recovery, which lowers transpiration in the next stress. Under the candidate's requirement that baseline conductance has recovered, that published memory is excluded by design; what remains to be found is a change in closing speed from an equal starting conductance, which the source does not report. (3) Plausible, not checked against a source: an Arabidopsis rosette initiates leaves every day or two in vegetative growth, so a recovery of two to three weeks yields new expanded leaves, but short-day growth is needed to avoid bolting and the old cohort will be approaching senescence. (4) FLAGGED. The abstract of Pantin and co-authors (Current Biology 23:1805-1811, 2013), which I read on a university repository page and whose identifier I could not confirm, says young Arabidopsis leaves in the rosette centre do not close their stomata in response to abscisic acid and gain that sensitivity as they expand into drier air, and that water stress quickly restores sensitivity in young leaves. Leaf age therefore changes stomatal responsiveness on its own, and a drought could alter young leaves through this developmental route. The candidate's age-matched controls address the first point; the second means an effect in new leaves need not be a 'whole-plant signal'."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Arabidopsis drought stress memory stomatal closure second drought new leaves versus pre-existing leaves priming",
+    "returned": "reviews of drought memory, a thesis on the Arabidopsis methylome under drought, Pantin's developmental priming paper; no study separating leaf cohorts"
+   },
+   {
+    "query": "Virlouvet Fromm 2015 physiological and transcriptional memory in guard cells during repetitive dehydration stress",
+    "returned": "the paper (New Phytologist) in several repositories and the same group's 2018 follow-up; opened the repository abstract"
+   },
+   {
+    "query": "drought memory stomatal conductance leaves developed after recovery from drought \"new leaves\" OR \"newly developed leaves\" stress imprint persistence",
+    "returned": "Fleta-Soriano and Munne-Bosch 2016, a 2025 review of somatic drought memory, Herrera 2024 on grapevine, a sagebrush leaf-heteromorphy paper; opened four"
+   },
+   {
+    "query": "\"Leaf-cohort specificity of drought priming of stomatal closure in Arabidopsis\"",
+    "returned": "the obvious title; no paper with this subject, only Pantin 2013 and unrelated stomatal papers"
+   },
+   {
+    "query": "Arabidopsis soil drought recovery repeated drought stomatal conductance kinetics \"drought memory\" gas exchange rosette leaf age \"leaves that developed\" after rewatering",
+    "returned": "repeated-drought studies in trees and shrubs (Yan 2017, a Tree Physiology study on arid-zone species, a root-conductance study); none in Arabidopsis with leaf cohorts"
+   },
+   {
+    "query": "systemic signal from mature leaves drought history determines stomatal traits of developing leaves abscisic acid new leaves stomatal sensitivity after drought",
+    "returned": "Pantin 2013 again and Abdalla 2023 on tomato leaf age and abscisic acid; nothing on drought history of old leaves setting stomatal behaviour of new ones"
+   },
+   {
+    "query": "stomatal \"after-effect\" of drought rewatering leaves emerged after stress lower stomatal conductance new leaves grapevine OR poplar OR wheat drought legacy leaf cohort",
+    "returned": "Herrera 2024 and Hochberg 2017 on grapevine; both opened"
+   },
+   {
+    "query": "drought priming persistence chromatin H3K4me3 memory genes newly formed leaves \"not exposed\" somatic stress memory duration Arabidopsis days recovery lost",
+    "returned": "chromatin memory papers (a 2013 Genome Biology paper, cold-memory reviews); none tests leaves formed after the stress"
+   },
+   {
+    "query": "Arabidopsis recurrent drought \"stomatal\" memory soil-grown plants rewatering one week second drought faster closure thermal imaging leaf-level primed versus naive",
+    "returned": "the Jacques 2021 review and studies in tomato and a Brazilian shrub; no Arabidopsis soil experiment of this kind"
+   },
+   {
+    "query": "drought stress memory transmitted to leaves developed after stress systemic memory new leaf ABA sensitivity stomata \"developed after\" primed plants barley OR rice OR Arabidopsis",
+    "returned": "reviews (Liu 2022 in Planta, a 2025 Functional Plant Biology review, a 2025 Plant Gene review); they treat persistence as unknown and do not separate leaf cohorts"
+   },
+   {
+    "query": "Tombesi 2018 effect of water stress \"memory\" on plant behavior during subsequent drought stress grapevine stomatal conductance",
+    "returned": "the Tombesi paper's catalogue entries (not opened) and Hochberg 2017"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1111/nph.13080",
+     "first_author": "Virlouvet",
+     "year": 2015,
+     "title": "Physiological and transcriptional memory in guard cells during repetitive dehydration stress"
+    },
+    "unit_of_analysis": "Arabidopsis plants and their guard cells, wild type and abscisic-acid signalling mutants",
+    "endpoint": "stomatal aperture and transpiration during a watered recovery and the next dehydration; transcript levels in guard cells",
+    "comparator": "plants in their first dehydration against plants that had been through earlier daily cycles",
+    "estimand": "difference in stomatal aperture and water loss attributable to previous dehydration, and its dependence on SnRK2 kinases",
+    "difference": "The same leaves are stressed and re-stressed a day later, with no leaf formed in between, so the location of the memory in the plant is not tested. The stress is a daily dehydration cycle, not a soil dry-down, and the memory reported is partial closure carried through recovery, which the candidate excludes by requiring baseline conductance to recover. I read the abstract and a review's description of the protocol, not the full text."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1111/plb.13620",
+     "first_author": "Herrera",
+     "year": 2024,
+     "title": "The legacy of past droughts induces water-sparingly behaviour in Gruner Veltliner grapevines"
+    },
+    "unit_of_analysis": "potted grapevines over three seasons; leaves formed in the season after two years of deficit irrigation",
+    "endpoint": "steady-state stomatal conductance, transpiration and assimilation under full irrigation; stomatal size and density; vessel diameter",
+    "comparator": "vines previously well watered against vines given short (25 days) or long (70 days) deficits",
+    "estimand": "difference in gas exchange of new leaves between drought histories under non-limiting water",
+    "difference": "It shows a drought legacy in leaves that never experienced the drought, in a woody perennial across seasons, as lower steady conductance tied to smaller stomata and narrower vessels. It does not rechallenge with drought, does not measure closing speed, has no cohort of surviving old leaves to compare (grapevine sheds them), and is not Arabidopsis. It makes a legacy in new Arabidopsis leaves plausible but anatomical rather than a matter of signalling."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1007/s00425-017-2662-3",
+     "first_author": "Hochberg",
+     "year": 2017,
+     "title": "Grapevine acclimation to water deficit: the adjustment of stomatal and hydraulic conductance differs from petiole embolism vulnerability"
+    },
+    "unit_of_analysis": "potted Merlot grapevines; for anatomy and vulnerability curves, leaves that developed after the deficit treatments began",
+    "endpoint": "stomatal and leaf hydraulic conductance as functions of stem water potential during a later soil drying; turgor loss point; petiole embolism vulnerability",
+    "comparator": "well-watered vines against vines under sustained deficit or three dehydration and rehydration cycles, all rewatered before the test",
+    "estimand": "shift in the relation between conductance and water potential caused by previous deficit",
+    "difference": "A rechallenge after recovery exists here, and acclimated vines kept higher, not lower, conductance at a given water potential, so the direction of 'memory' is not universal. The response is conductance against water potential, not time to half closure; the leaf cohort used for gas exchange is not stated; treatment-by-cohort interaction is not estimated; the species is a woody vine."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "If the faster closure is confined to leaves that lived through the first drought, drought experience protects a shrinking share of a growing canopy and priming is a property of individual leaves, most simply of their guard cells or their abscisic acid pools. If leaves formed afterwards also close faster, something persistent in the plant (meristem, roots, vasculature or altered leaf development) carries the experience, and the grapevine results suggest looking at anatomy first.",
+  "audience": "Plant ecophysiologists and groups working on stress memory and guard-cell signalling; crop physiologists who use drought priming.",
+  "fecundity": "The same design for heat and cold priming; for abscisic acid applied to single leaves in place of drought; for the duration of memory as a function of how many leaves have been added; and for whether a legacy in new leaves is anatomical (stomatal size, vein and vessel traits) or a signalling state.",
+  "anchoring": "Anchored in three opened sources: stomatal memory in Arabidopsis over one day, a drought legacy in leaves formed after the drought in grapevine, and a rechallenge after recovery in grapevine with the opposite sign. Two reviews I opened state that the persistence of drought memory after stress release is unknown."
+ },
+ "solving_method": {
+  "method": "Combine the two designs the sources contain. From Hochberg and co-authors: impose a soil deficit, rewater, wait, then dry the soil again and follow conductance against water potential. From Herrera and co-authors: measure leaves formed after the deficit and check their anatomy (stomatal size and density, vessel diameter). Add what neither has: tagging of leaf cohorts on a rosette under short days, with gas exchange or thermal imaging of single leaves of both cohorts during the second dry-down, and never-dried plants as age-matched controls. Virlouvet and Fromm's mutants in SnRK2.2 and SnRK2.3, which they report as carrying guard-cell memory, give a genetic control for whichever cohort shows the effect.",
+  "needs": "a laboratory (controlled-environment growth space, pot weighing for soil water, a porometer or gas-exchange system or thermal camera, a pressure chamber or psychrometer for water potential)",
+  "first_result": "The old-leaf arm alone: whether, after a recovery long enough for conductance to return to control values, previously dried Arabidopsis closes faster in a second soil dry-down at all. A null there would dissolve the question at this time scale and show that the published one-day memory does not last; a positive result licenses the cohort comparison.",
+  "ai_progress": "no",
+  "ai_progress_note": "The answer needs new plants and measurements. An agent could search open gas-exchange or thermal-imaging data sets from repeated-drought experiments on Arabidopsis for leaf-level records, and could draft the design and the equivalence margin, but I found no such data set in this unit."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A plant ecophysiologist who works on stomatal responses to drought.",
+  "text": "The candidate asks whether the faster stomatal closure of a previously droughted Arabidopsis plant, in a second soil dry-down after full recovery, is found only in leaves that were already expanded in the first dry-down, or also in leaves initiated after rewatering. I ran eleven searches, including the title such a paper would carry, and opened fourteen pages, several of them only as abstracts. I found no study in Arabidopsis, or in any herbaceous plant, that separates leaf cohorts in a rechallenge. The three nearest are these. Virlouvet and Fromm (New Phytologist 2015) show stomatal memory in Arabidopsis, but over daily dehydration cycles with an overnight recovery, on the same leaves, and the memory is that stomata stay partly closed through recovery. Herrera and co-authors (Plant Biology 2024) show that grapevine leaves formed the season after a long deficit have lower conductance under full irrigation, with smaller stomata and narrower vessels: a legacy in leaves that never saw the drought, but with no rechallenge and no closing kinetics. Hochberg and co-authors (Planta 2017) rechallenge grapevines after recovery and find that acclimated vines hold higher conductance at a given water potential, the opposite direction. I rated novelty Medium, not High, because a drought legacy in later-formed leaves is already documented in another species; what is new is the cohort contrast and the closing-speed endpoint in Arabidopsis. I recommend Proceed with two flags the next reader should weigh. First, the effect the question presupposes is not established at its time scale: I found no evidence of faster closure in a second soil dry-down after days or weeks of recovery in Arabidopsis, and by demanding recovered baseline conductance the candidate rules out the one memory that is published. The old-leaf arm is therefore a first experiment, not a control. Second, leaf age changes stomatal sensitivity to abscisic acid by itself in Arabidopsis (Pantin and co-authors 2013, which I read only as an abstract and could not cite with a confirmed identifier), so age-matched controls are essential and an effect in new leaves could arise through development and not through a stored signal. Limits of this unit: for Virlouvet and Fromm I read the abstract and a review's protocol table, not the full paper; the Tombesi 2018 grapevine paper on water stress memory appeared in results and I did not open it; PubMed, HAL and the DOI resolver were not reachable from here."
+ }
+}
