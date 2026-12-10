@@ -1,0 +1,282 @@
+{
+  "unit": "Q-GEN-31",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 12857511,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A researcher assessing experimental comparisons and mathematical decision criteria across fields.",
+    "text": "We screened five candidate questions against the ledger index and the closest primary work. Each question specifies a comparison that the earlier work leaves open.\n\nIn chickadees, a hippocampal activity pattern associated with hiding food can return when the bird retrieves food from the same place. Following a seed that the bird moves from site A to site B separates the first hiding event from the place where retrieval occurs. The test looks for the A pattern at B before the seed is visible, after accounting for the B pattern and comparing other recent hiding events. In people with central vision loss, two habitual fixation locations offer a related way to separate location from history. Holding the retinal patch fixed while switching fixation tests whether the direction of strongest visual crowding follows the active fixation point. The comparison requires two distinguishable axes and measurable crowding in both states.\n\nFor a binary superfluid, previous work studied the reconnection of two vortex lines with atoms of the second component filling their cores. Giving the two fillings opposite phases at the same density could change what happens when the cores overlap. Tracing the four ends distinguishes a reconnection from a rebound, even if the closest separation or timing also changes.\n\nThe graph question concerns the spanning trees in random covers of a fixed graph. The base already contributes factors to the number of spanning trees. Dividing these out isolates whether an additional factor of a chosen prime appears. Different answers for two small bases illustrate why it matters to ask about the limit as the cover grows.\n\nFor the computing question, each bit goes randomly to one of two packets, preserving order within each packet. Both packets together contain all the symbols. What they omit is the interleaving. A lower bound for ordinary deletion traces, which show one packet, leaves room for information in the other. Enumerating eight-bit words and all their split masks gives a smallest one-observation total variation distance of 70/256. The question asks whether polynomially many independent splits suffice for every length, allowing unrestricted decoding time. The finite example and the literature screening leave that question and the other four candidates for independent investigation."
+  },
+  "started": "2026-12-10T21:36:48Z",
+  "finished": "2026-12-10T21:44:25Z",
+  "candidates": [
+    {
+      "question": "When a black-capped chickadee retrieves a seed it moved from one hiding place to another, does its hippocampus reinstate the neural pattern for the original hiding event before the bird sees the seed at its new site?",
+      "alternatives": [
+        "Can opening a seed's second cache bring back the hippocampal activity specific to hiding that seed in its first cache?",
+        "At retrieval from a second site, is the neural signature of the seed's first burial more active than the signatures of equally recent burials of other seeds?"
+      ],
+      "domain": "Biology - animal behavior and the hippocampal coding of cache memories",
+      "motivation": "Chickadees sometimes move the same seed several times. Chettih and colleagues found that a brief, sparse pattern of hippocampal activity, which they called a barcode, recurs when a bird retrieves a seed at the site where it hid it. Even two hiding events at the same site could be distinguished. Moving a seed separates the event needed to recover food now from a related event whose hiding place has become obsolete.",
+      "presuppositions": [
+        "Restrict the test to uninterrupted, video-confirmed transfers of a single seed from an emptied site A to a distinct, empty site B and the first subsequent retrieval at B. The bird must have performed both hiding events.",
+        "The recording can distinguish the two hiding patterns and can detect reinstatement during ordinary matched cache retrievals. A camera can identify when the flap first reveals the seed.",
+        "There must be enough independently sampled birds and eligible chains with comparable time gaps, movement and intervening events to distinguish an old hiding event from recent background activity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which earlier hiding events a chickadee's hippocampus reinstates when it recovers food.",
+        "deletion_test": "The bird's hippocampal activity would still fix the answer if the literature vanished.",
+        "terminal_estimand": "Excess reinstatement of the true first hiding event during retrieval at the second site.",
+        "clauses": "Each observation is a bird retrieving a moved seed. The target is neural activity during behavior.",
+        "result": "Pass"
+      },
+      "derivation": "The seed is the event-specific reactivation reported by Chettih and colleagues. The move is presupposition inversion. Following a seed across two sites breaks the usual coincidence of the object's past and current hiding place.",
+      "what_would_answer_it": "Record the patterns when seeds are hidden at A and B. At B, score the preregistered interval just before the flap reveals the seed. Estimate expression of the A pattern after accounting for the B pattern, position, approach movement and ordinary seed responses. Compare the true A pattern with patterns for other, subsequently emptied caches from the same bird and session, matched for distance, time since deposit and retrieval, and intervening actions. Include trials where the bird ate the seed at A and then hid a new seed at B to control for performing two similar actions in succession. Replicate the excess for true transfers across birds. If the confidence interval lies within 20% of the detectable ordinary same-cache retrieval effect on either side of zero, it bounds old-event reinstatement at that scale. Require reliable current-site reinstatement in the same time window and recovery of a known signal at the proposed bound.",
+      "why_it_matters": "A positive result would show that retrieving food reinstates part of the history of how it got there, even though the first hiding place is now empty. A precise null would constrain accounts in which the memory for a relocated item automatically retrieves its earlier hiding episodes.",
+      "limitations": "A positive result could reflect a learned sequence of places or actions. The neural readout alone cannot establish conscious recollection or recognition of an individual seed. A weak current-site signal or too few matched transfers leaves the question open.",
+      "nearest_prior_art": "Applegate and Aronov analyzed recaching behavior. Chettih and colleagues compared cache and retrieval patterns at the same site and discussed prospective recall during navigation. Fang and colleagues modeled recall of cache occupancy and location. These precedents leave a different comparison open: reinstatement of the earlier hiding event at another site when the bird is already retrieving a moved seed.",
+      "recommended_solving_method": "First test whether existing synchronized neural and behavioral observations contain enough unambiguous transfers. An agent can implement the matching, spike-pattern analysis and sensitivity checks. An animal-behavior laboratory would supply any missing observations.",
+      "sources": [
+        {
+          "id": "doi:10.7554/eLife.70600",
+          "first_author": "Applegate",
+          "year": 2022,
+          "title": "Flexible use of memory by food-caching birds",
+          "url": "https://elifesciences.org/articles/70600"
+        },
+        {
+          "id": "doi:10.1016/j.cell.2024.02.032",
+          "first_author": "Chettih",
+          "year": 2024,
+          "title": "Barcoding of episodic memories in the hippocampus of a food-caching bird",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11015962/"
+        },
+        {
+          "id": "doi:10.7554/eLife.103512",
+          "first_author": "Fang",
+          "year": 2026,
+          "title": "Barcode activity in a recurrent network model of the hippocampus enables efficient memory binding",
+          "url": "https://elifesciences.org/articles/103512"
+        }
+      ]
+    },
+    {
+      "question": "In people with central vision loss who use two habitual retinal locations for fixation, does switching between them within seconds rotate the direction of strongest visual crowding at a third, fixed retinal location toward the newly active fixation locus?",
+      "alternatives": [
+        "When a patient switches which retinal spot is used to look at an object, do the nearby letters that most interfere with identifying a target at a different retinal spot change direction?",
+        "At an intact retinal patch in macular disease, does the line of flankers requiring the widest spacing follow the patient's choice between two established fixation loci?"
+      ],
+      "domain": "Medicine - low-vision ophthalmology and adaptation to macular disease",
+      "motivation": "Some patients with central scotomas use two retinal regions during reading. Long-standing macular disease can alter the directional pattern of interference from neighboring letters at a preferred fixation locus. Nandy and Tjan predicted that, with a single established fixation locus, the long axes of crowding zones elsewhere would point toward it. Two established loci make it possible to distinguish a fixed pattern learned over time from a pattern that changes at a single intact spot whenever the patient switches fixation.",
+      "presuppositions": [
+        "Include eyes with stable bilateral macular disease, two repeatedly verified and voluntarily selectable monocular fixation loci, and a third retinal patch where the target and all flankers are visible. The two axes from the test patch to the fixation loci must have an acute separation of 60 to 90 degrees (axes are equivalent modulo 180 degrees), and the distances must be comparable.",
+        "At constant luminance the patient can perform the same identification task in both fixation states. Imaging can verify the active locus, register actual probe positions, and detect intervening eye movements.",
+        "The target is recognizable alone and becomes harder to identify with closer flankers. Enough clean trials at each locus must be available to put meaningful limits on a change in this interference."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the geometry of object recognition in the surviving visual field after macular damage.",
+        "deletion_test": "The patient's adapted visual system would still fix the answer if the literature vanished.",
+        "terminal_estimand": "The signed change in directional crowding when the active fixation locus switches.",
+        "clauses": "Each observation is an eye identifying a target in clutter. The target is sensory function.",
+        "result": "Pass"
+      },
+      "derivation": "The seed is the altered crowding geometry around a preferred retinal locus in macular disease. The move is pattern continuation from one habitual fixation locus to two. At a common intact patch the two loci predict different directions for the strongest interference.",
+      "what_would_answer_it": "Map the two loci and intact retina in advance. Interleave cues for each locus at identical luminance. Confirm stable fixation after each switch, then present the same brief target at the same retinal coordinates, with flankers at several angles and separations. Suppress the fixation marker during the probe, match gaze stability and actual retinal stimulus coordinates, and exclude saccades around presentation. For each state, calculate the log ratio of the letter spacings needed for 75% identification along the two candidate axes. A reversal favoring the active axis in both switch directions, with the measured major axes rotating accordingly, supports rapid reorientation. If the interval for the change in log ratio lies within plus or minus log(1.10) despite repeatable directional crowding, verified switches and stable isolated-target recognition, the experiment rules out a 10% change in this spacing ratio under the tested conditions. Report partial shifts separately.",
+      "why_it_matters": "The answer would tell low-vision researchers whether one patient's two ways of looking can recruit different rules for separating adjacent letters at the same functioning patch of retina. This distinction matters when predicting whether a spacing benefit learned with one fixation strategy can transfer to another.",
+      "limitations": "Patients who can select two loci on cue are a subset of people with macular disease. Shifts in spatial attention could mediate a positive result. Counterbalance the identity of the cue and match the required attentional task and fixation stability. If crowding is effectively circular in both states, there is no measurable preferred axis to compare.",
+      "nearest_prior_art": "D\u00e9ruaz and colleagues documented the use of several loci during reading. Nandy and Tjan proposed long-term reorientation around a single locus. Chung measured directional crowding at an established locus, and Chen and colleagues studied changes after training a single locus with simulated vision loss. None of those measurements distinguishes rapid reversible selection from a stable geometry in the same patch of a patient's retina.",
+      "recommended_solving_method": "A low-vision laboratory can combine fundus tracking with a within-eye psychophysical crossover. An agent can simulate patient-specific stimulus geometry and fit critical-spacing curves. Testing the proposed switch requires patient observations.",
+      "sources": [
+        {
+          "id": "doi:10.1016/S0042-6989(02)00354-1",
+          "first_author": "D\u00e9ruaz",
+          "year": 2002,
+          "title": "Reading with multiple preferred retinal loci: implications for training a more efficient reading strategy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12450504/"
+        },
+        {
+          "id": "doi:10.1038/nn.3021",
+          "first_author": "Nandy",
+          "year": 2012,
+          "title": "Saccade-confounded image statistics explain visual crowding",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3288353/"
+        },
+        {
+          "id": "doi:10.1523/JNEUROSCI.2764-13.2013",
+          "first_author": "Chung",
+          "year": 2013,
+          "title": "Cortical reorganization after long-term adaptation to retinal lesions in humans",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24227718/"
+        },
+        {
+          "id": "doi:10.1523/JNEUROSCI.2126-18.2019",
+          "first_author": "Chen",
+          "year": 2019,
+          "title": "Cortical Reorganization of Peripheral Vision Induced by Simulated Central Vision Loss",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30814310/"
+        }
+      ]
+    },
+    {
+      "question": "For two initially perpendicular, singly quantized vortex lines in an immiscible binary Bose\u2013Einstein condensate, can shifting the phase of the minority gas in one core by \u03c0 switch the first encounter from an exchange of vortex segments to a rebound at the same core filling?",
+      "alternatives": [
+        "Do in-phase and opposite-phase core fillings ever give different first-encounter topologies when the incoming majority-component vortices have the same shape and circulation?",
+        "Can the condensate inside two approaching vortex cores determine whether the surrounding superfluid's vortex lines exchange ends or retreat with their original ends paired?"
+      ],
+      "domain": "Physics - quantum fluids and vortex dynamics",
+      "motivation": "Luise's 2026 thesis followed two perpendicular filled vortices. Increasing the minority atom number brought reconnection forward, and all tested fillings reconnected. In chapter 5, equation 5.16 and the subsequent initialization give the same real, positive amplitude to both cores. A separate calculation by Bellettini and colleagues found coherent tunneling of atoms between two orbiting vortex cores. When filaments approach in three dimensions, this phase-sensitive coupling could change the density that the majority gas encounters between its vortex lines. A switch would make the phase of the core filling a physical variable for predicting which ends of a vortex tangle remain connected.",
+      "presuppositions": [
+        "Use the zero-temperature dilute-gas regime with equal masses, equal repulsive intraspecies couplings g and interspecies coupling 1.1g, without coherent conversion between the species. Let \u03be = \u210f/\u221a(mgn) for majority bulk density n. Start the straight, perpendicular lines eight \u03be apart, each with one quantum of circulation, with no imposed flow along either core.",
+        "Compare the same three minority line densities in each phase condition, 2.9, 5.8 and 8.7 in units of n\u03be\u00b2, based on the loadings in chapter 5 of Martina Luise's On quantum vortex reconnections (https://hdl.handle.net/11572/491551). Give each line the same loading. Initially split one coherent minority condensate between the cores so a phase difference is defined. Shift a whole filling by a constant phase while the two packets are separated, preserving their density profiles, the host wavefunction and the velocity field inside each packet.",
+        "Record the imposed phase at release and follow the relative phase near the point of approach, any population imbalance and any radiated density pulse. Compare small variations of the phase near 0 and \u03c0 and of the initial separation to distinguish a robust switch from one requiring exact symmetry. Repeat at increased distance from the walls and with the initial phase gradient between the packets confined to regions of negligible minority density to check boundary forcing and imprint transients."
+      ],
+      "what_counts_as_an_answer": "Trace the two majority-component phase singularities in three dimensions through the first encounter and report the outcome at both phases for each of the three fillings. Exchange requires an actual change in the pairing of the four distant arms. A rebound requires the lines to separate again with no intervening exchange. Resolve two rapid exchanges as two, and record persistent capture separately. An exchange/rebound pair at a single matched loading that persists under small perturbations establishes switching. Identical outcomes across the three pairs exclude it for those specified fillings, even if the times or closest distances differ.",
+      "derivation": "Seed: Luise found earlier reconnection with increased loading in two equally phased cores. Move: presupposition inversion, retaining the loading while releasing the equal-phase condition. Why the question follows: tunneling makes the phase between the fillings observable when the cores overlap, so the gas they contain might affect whether their host filaments exchange ends.",
+      "recommended_solving_method": "An agent could compare paired three-dimensional coupled Gross\u2013Pitaevskii evolutions, refine the space and time resolution until the nodal-line connectivity agrees, and test sensitivity to walls and phase preparation. A component-resolved trapped-gas experiment could test a predicted switch.",
+      "novelty_context": "Gautam et al. followed reconnections of filled rings and a line. Luise's chapter 5 studied the closest geometry and discussed changing domain size and line orientation after varying filling. Pola et al. compared in-phase and out-of-phase cores in a two-dimensional dipole, and Bellettini et al. studied coherent mass transfer in two-dimensional rotating vortices. Serafini et al. observed rebounds and double reconnections driven by trap inhomogeneity. These are distinct routes to phase-sensitive motion and rebound. The comparison here concerns whether the minority phase changes majority-filament connectivity in one matched three-dimensional encounter.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the phase of one superfluid influences the connectivity of vortices in another.",
+        "deletion_test": "Two colliding filled vortices would still exchange ends or separate if every record vanished.",
+        "terminal_estimand": "Whether the two phase preparations produce an exchange/rebound pair at any of three fixed fillings.",
+        "clauses": "Each row is a physical encounter between vortex filaments. The observable is the change in their connectivity.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1063/1.4865344",
+          "first_author": "Gautam",
+          "year": 2014,
+          "title": "Vortex reconnections between coreless vortices in binary condensates",
+          "url": "https://doi.org/10.1063/1.4865344"
+        },
+        {
+          "id": "doi:10.1103/PhysRevA.86.053601",
+          "first_author": "Pola",
+          "year": 2012,
+          "title": "Vortex\u2013bright-soliton dipoles: Bifurcations, symmetry breaking, and soliton tunneling in a vortex-induced double well",
+          "url": "https://doi.org/10.1103/PhysRevA.86.053601"
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.6.043197",
+          "first_author": "Bellettini",
+          "year": 2024,
+          "title": "Massive-vortex realization of a Bosonic Josephson Junction",
+          "url": "https://doi.org/10.1103/PhysRevResearch.6.043197"
+        },
+        {
+          "id": "doi:10.1103/PhysRevX.7.021031",
+          "first_author": "Serafini",
+          "year": 2017,
+          "title": "Vortex Reconnections and Rebounds in Trapped Atomic Bose-Einstein Condensates",
+          "url": "https://doi.org/10.1103/PhysRevX.7.021031"
+        },
+        {
+          "id": "url:https://hdl.handle.net/11572/491551",
+          "url": "https://hdl.handle.net/11572/491551",
+          "first_author": "Luise",
+          "title": "On quantum vortex reconnections",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "question": "For every fixed simple, 3-vertex-connected, nonbipartite cubic graph B and prime p > 3 coprime to its vertex count, does the probability that a connected random n-sheeted lift of B gains no additional factor of p in its spanning-tree count tend to the product over j \u2265 0 of (1 \u2212 p^(\u22122j\u22121)) as n tends to infinity through values coprime to p?",
+      "alternatives": [
+        "In these random covers, does the probability that the kernel of the pushforward from the lift's critical group to the base's critical group has trivial p-primary part converge to the probability of trivial p-primary part in the random cubic matching model?",
+        "Over the field with p elements, does the probability that the only harmonic function on such a lift summing to zero on every vertex fiber is the zero function converge to the stated product?"
+      ],
+      "domain": "Mathematics - algebraic graph theory and arithmetic statistics",
+      "motivation": "M\u00e9sz\u00e1ros's Theorem 1.2 gives the product in the question for the probability that p does not divide the spanning-tree count of a union of three independent uniform perfect matchings. A cover matches vertices only between fibers prescribed by B and carries all of the base's critical group as a quotient. Reiner and Tseng's Proposition 3.4 splits off the base's p-primary part when p does not divide the sheet number. This isolates the possible influence of the prescribed wiring on the additional p-torsion.",
+      "presuppositions": [
+        "For each base vertex take n labeled copies. For each undirected base edge independently choose a uniform bijection between its two fibers and join the matched vertices. Condition the resulting graph B_n on being connected.",
+        "Write \u03c4(G) for the number of spanning trees of G. The event is p not dividing the integer \u03c4(B_n)/\u03c4(B). It includes bases whose own tree count is divisible by p.",
+        "A harmonic function over the field with p elements satisfies 3f(v) = \u03a3 f(u), summing over the neighbors u of v. Since n is invertible in this field, fiber averaging decomposes functions into pullbacks and functions of fiber sum zero."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how covering a graph by random matchings changes the prime factors in its number of spanning trees.",
+        "deletion_test": "The random bijections, connectedness event and integer tree counts determine a sequence of rational probabilities for each base and prime. Their limits have mathematical truth values independently of any tables or papers.",
+        "result": "Pass"
+      },
+      "answer_test": "A proof of the limit for every stated B and p answers yes. A fixed admissible B and p with a subsequence of probabilities bounded away from the product answers no.",
+      "significance": "This tests whether removing inherited arithmetic information suffices to recover the same law for taking a prime divisor in two very different ensembles of cubic graphs. A persistent discrepancy would exhibit extra arithmetic information carried by the covering map.",
+      "derivation": "Seed: M\u00e9sz\u00e1ros's formula for the matching model. Move: presupposition inversion, restrict each perfect matching to prescribed fibers. Why the question follows: after removing the prime factors forced by the base, the same local degree need no longer yield the same divisibility probability.",
+      "finite_check": "At p = 5 and n = 2, all 7 connected sign assignments for K4 after fixing a spanning tree gain no factor of 5. Only 3 of 15 do so for the triangular prism, whose tree count is 75. The counts use reduced-Laplacian determinants with identity lifts on the spanning-tree edges and all nonzero sign patterns on the remaining edges. They establish finite base dependence only.",
+      "recommended_solving_method": "Count harmonic vectors of zero fiber sum by their empirical value distributions on the fibers, then study higher moments of their nullity. An AI agent can enumerate small covers exactly and test candidate moment identities before attempting asymptotic estimates.",
+      "sources": [
+        {
+          "id": "doi:10.1090/tran/8127",
+          "first_author": "M\u00e9sz\u00e1ros",
+          "year": 2020,
+          "title": "The distribution of sandpile groups of random regular graphs",
+          "url": "https://doi.org/10.1090/tran/8127"
+        },
+        {
+          "id": "arxiv:1301.2977",
+          "first_author": "Reiner",
+          "year": 2013,
+          "title": "Critical groups of covering, voltage, and signed graphs",
+          "url": "https://arxiv.org/abs/1301.2977"
+        }
+      ]
+    },
+    {
+      "question": "Can every unknown n-bit word be recovered exactly with probability at least 2/3 from polynomially many independent observations, each consisting of the two ordered subsequences obtained by assigning every position independently and uniformly to one of two labeled packets and hiding the assignment?",
+      "alternatives": [
+        "Does the minimum total variation distance between the one-observation joint packet laws of two distinct n-bit words admit an inverse-polynomial lower bound in n?",
+        "If fresh copies of a fixed unknown binary deck each undergo one inverse two-riffle shuffle and the cut between the two packets is revealed, do polynomially many observed decks suffice for worst-case recovery of the initial sequence with unrestricted decoding time?"
+      ],
+      "domain": "Computer science - information theory and trace reconstruction",
+      "motivation": "One packet alone is a deletion trace with retention probability 1/2, so the quasipolynomial upper bound of Burudgunte, Valiant and Wang transfers immediately. The second packet supplies the discarded bits in their original relative order. Together the packets reveal the exact input weight and leave the interleaving hidden. Conger and Viswanath obtained transition probabilities for shuffles of decks with repeated labels and analyzed mixing. Here each observation starts from the same unknown word and includes the packet boundary.",
+      "presuppositions": [
+        "The input is an arbitrary fixed word of known length n. Both packets, including empty packets and their lengths, are observed after each split. Position labels, timestamps and the mask are hidden. Splits in separate trials are independent.",
+        "A polynomial is required to work uniformly for all words and lengths. The decoder can use unlimited time and independent randomness. Its success probability includes the randomness of the splits and of the decoder.",
+        "With P_x the one-split law, an inverse-polynomial lower bound on min TV(P_x,P_y) gives polynomially many samples by pairwise testing, amplification and a union bound over the at most 2^n competitors. Conversely, TV for m trials is at most m times the one-trial distance."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information the surviving order within two complementary subsequences carries about the original binary word.",
+        "deletion_test": "Every packet pair has probability equal to its number of compatible position masks divided by 2^n. These counts determine optimal reconstruction from repeated samples independently of any implementation or published analysis.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a uniform polynomial sample bound or exhibit lengths and input pairs for which the one-split total variation distance is smaller than every inverse polynomial along a subsequence. An exponential-time decoder is admissible.",
+      "significance": "An affirmative answer would identify correlations between complementary packets that suffice for efficient use of samples despite loss of the interleaving. A negative answer would establish that loss of synchronization alone can make worst-case reconstruction require superpolynomially many observations even when every input symbol reaches the receiver.",
+      "derivation": "Seed: each marginal of the stable random partition is an ordinary deletion channel. Move: capability inversion, give the decoder the missing subsequence in its own order. Why the question follows: all bits now survive, but repetitions can hide which interleaving produced the two ordered packets.",
+      "reduction_check": "The September 2026 OpenAI preprint gives a superpolynomial lower bound for ordinary deletion traces. A blockwise deletion argument can hide whether a run contains k or k+1 copies of a nonempty word by overlapping the possible trace outputs. For complementary packets from an isolated run, the sum of packet lengths determines the run length exactly. That overlap step cannot be reused unchanged. Sending all bits to one packet does permit exact recovery, but that event has probability 2^(1\u2212n).",
+      "finite_check": "Enumerating every binary word and every split mask through n = 8 gave minimum one-observation total variation 70/256 at n = 8, attained by 00010000 and 00001000. Words of different Hamming weights have disjoint joint output supports. This finite minimum does not determine the worst-case asymptotic rate.",
+      "recommended_solving_method": "Use dynamic programming on the two packet prefixes to count their possible interleavings for a candidate input. An AI agent can use these joint likelihoods to search for hard pairs and test proposed distinguishers before attempting a uniform proof.",
+      "sources": [
+        {
+          "id": "arxiv:2607.04073",
+          "first_author": "Burudgunte",
+          "year": 2026,
+          "title": "Quasipolynomial Trace Reconstruction",
+          "url": "https://arxiv.org/abs/2607.04073"
+        },
+        {
+          "id": "doi:10.1214/009117905000000675",
+          "first_author": "Conger",
+          "year": 2006,
+          "title": "Riffle shuffles of decks with repeated cards",
+          "url": "https://doi.org/10.1214/009117905000000675"
+        },
+        {
+          "id": "doi:10.1214/aoap/1177005705",
+          "first_author": "Bayer",
+          "year": 1992,
+          "title": "Trailing the Dovetail Shuffle to its Lair",
+          "url": "https://doi.org/10.1214/aoap/1177005705"
+        },
+        {
+          "id": "url:https://github.com/openai/math/tree/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026",
+          "url": "https://github.com/openai/math/tree/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026",
+          "first_author": "OpenAI",
+          "title": "Quantitative lower bounds for trace reconstruction",
+          "year": 2026
+        }
+      ]
+    }
+  ]
+}
