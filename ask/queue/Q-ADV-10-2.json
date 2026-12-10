@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-10-2",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In desert ants trained on two homeward routes with a common junction, does the o",
+  "statement": "In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted?",
+  "inputs": {
+    "research_unit": "Q-RES-10-2"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10",
+    "Q-RES-10-2"
+  ],
+  "statement_sha256": "fbd5e8cd5ea7ee20ff46270017cbd01c50b86a7dea55ddebab29a8f1435a966a"
+}

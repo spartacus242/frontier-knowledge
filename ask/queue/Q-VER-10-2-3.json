@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-2-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Serial Position Learning in Honeybees",
+  "statement": "Open doi:10.1371/journal.pone.0004694 (Menzel 2009, \"Serial Position Learning in Honeybees\") and check whether it says what research unit Q-RES-10-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1371/journal.pone.0004694",
+      "first_author": "Menzel",
+      "year": 2009,
+      "title": "Serial Position Learning in Honeybees"
+    },
+    "claim_in_record": "It shows in another insect that signals met in series before a junction control the turn, with the positions nearest the junction weighing most and some evidence of configural learning. It is in flying bees with colour signals and reward at a feeder, and it does not use two sequences made of the same two elements in opposite order with a common final element, so it does not isolate order from identity and recency as the candidate does.",
+    "research_unit": "Q-RES-10-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-2"
+  ],
+  "statement_sha256": "92fa48e4bc2695f7b0b16312accff39ac372c55628c71b72fa6f9c643260e759"
+}

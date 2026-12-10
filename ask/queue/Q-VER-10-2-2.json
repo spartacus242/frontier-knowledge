@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-2-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Do wood ants learn sequences of visual stimuli?",
+  "statement": "Open doi:10.1242/jeb.058537 (Riabinina 2011, \"Do wood ants learn sequences of visual stimuli?\") and check whether it says what research unit Q-RES-10-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1242/jeb.058537",
+      "first_author": "Riabinina",
+      "year": 2011,
+      "title": "Do wood ants learn sequences of visual stimuli?"
+    },
+    "claim_in_record": "The nearest in logic: an earlier visual stimulus must determine a later choice. Ants usually failed when the stimuli were sequential, and the one clear success was attributed to chromatic adaptation. But the contingency is on the identity of a single earlier stimulus, not on the order of two stimuli that both occur on both routes; the ants were foraging for sucrose, not homing with a zero vector; the stimuli were lights and patterns, not panoramas; and the species is not a desert ant with idiosyncratic visual routes.",
+    "research_unit": "Q-RES-10-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-2"
+  ],
+  "statement_sha256": "f4ca5ebe0768ad62236ece9306689cf435a1dd4e63b139b06cfb3bee381e2736"
+}

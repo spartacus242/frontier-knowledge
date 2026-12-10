@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-2-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Route-following ants respond to alterations of the view sequence",
+  "statement": "Open doi:10.1242/jeb.218701 (Schwarz 2020, \"Route-following ants respond to alterations of the view sequence\") and check whether it says what research unit Q-RES-10-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1242/jeb.218701",
+      "first_author": "Schwarz",
+      "year": 2020,
+      "title": "Route-following ants respond to alterations of the view sequence"
+    },
+    "claim_in_record": "It asks whether ants notice a wrong order, and finds they scan more (17 of 22 against 3 of 22 in its second experiment), which its authors call transient and open to other explanations. It does not ask whether order can select between two learned responses: there is one route, no junction and no choice, and the views were not exchanged but one segment displaced. Different species.",
+    "research_unit": "Q-RES-10-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-2"
+  ],
+  "statement_sha256": "a2e70ecf4a807bf6b12007a180e8bed0630fad4e37cd3b0957ccf99b1717987a"
+}
