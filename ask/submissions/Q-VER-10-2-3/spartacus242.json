@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-10-2-3",
+  "handle": "spartacus242",
+  "statement_sha256": "92fa48e4bc2695f7b0b16312accff39ac372c55628c71b72fa6f9c643260e759",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 5393455,
+  "tokens_basis": "counted",
+  "opened": true,
+  "access_route": "PLOS ONE publisher full text, printable article and original supplementary Tables S1 and S2 (DOI 10.1371/journal.pone.0004694).",
+  "locus": "Methods and Fig. 1 (flight direction and feeder), Table 1 row 16 and Table S1 row 16 column c (experiments 14 and 33a), Results A(4) and Fig. 5B (pooled SDD test), Figs. 3, 8 and 10 and Discussion (positional and configural effects). The quotation is from the Figure 5 caption, panel B.",
+  "quote": "Three combinations that presented a similar signal in position 1.",
+  "finding": "Partly",
+  "note": "Colour sequences guided flying honeybees to the left or right feeder. The two positions nearest the junction carried the most weight. Transfer tests and departures from the additive positional model gave some evidence of configural learning. The record's assertion that Menzel omitted an earlier cue swap followed by a common final cue is incorrect. Table S1 row 16 lists BYB0 vs BBY0 for experiment 14 during training. The final colour repeats an earlier colour, so the experiment does not establish the effect of adding a distinct third cue.",
+  "legibility": {
+    "reader": "A comparative cognition researcher assessing insect sequence discrimination",
+    "text": "Menzel numbers the tunnel positions from the junction outward. On a scored approach the bee passed positions 4, 3, 2 and 1. In Table S1, zero denotes a blank. Read in flight order, experiment 14 trained blue\u2013yellow\u2013blue for a left turn and yellow\u2013blue\u2013blue for a right turn. Both sequences contained two blues and one yellow and ended with blue. Table S1 gives a second case in experiment 33a, blue\u2013yellow\u2013yellow versus yellow\u2013blue\u2013yellow. The Discussion prints a different pair for 33a. Experiment 14 independently settles the design question. Table 1 groups the two experiments under SDD, meaning a shared colour at position 1 and different colours at positions 2 and 3. Figure 5B reports a pooled Fisher test of P = 0.01. Experiment 9 also swapped colours, but its shared blue came first on approach. In experiment 14 neither colour counts nor the final colour could specify the turn. The penultimate colour alone could, so discrimination does not establish that the bee remembered the whole sequence."
+  },
+  "started": "2026-12-10T17:42:43Z",
+  "finished": "2026-12-10T17:46:33Z",
+  "maintainer_trial": true
+}
