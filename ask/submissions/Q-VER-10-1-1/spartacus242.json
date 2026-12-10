@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-10-1-1",
+  "handle": "spartacus242",
+  "statement_sha256": "071c59773b5523008216693f0fee930b0903de36230a49ed4262ed0cdfc226fd",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1914090,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant physiologist studying stomatal responses to repeated water stress.",
+    "text": "Virlouvet and Fromm removed three-week-old Arabidopsis plants from soil and air-dried them twice with 22 hours in water between treatments. They measured pore width by microscopy on fixed leaves and weighed whole plants during drying. Figure 1 shows that at the end of recovery, just before the second stress, the pores remained narrower than at the original watered baseline. Those observations do not establish a faster closing response after baseline stomatal conductance has recovered. The methods identify the age of the plants but do not track leaves from emergence or compare leaves that formed before and after the first stress. The authors did resolve a cellular difference. In Figure 4, transcripts of the ABA biosynthesis gene NCED3 remained elevated in isolated guard cells during recovery while returning to baseline in bulk leaf tissue. That localizes a transcriptional response to guard cells while leaving open whether an earlier episode changes how a newly formed leaf responds."
+  },
+  "started": "2026-12-10T08:42:34Z",
+  "finished": "2026-12-10T08:45:08Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Wiley / New Phytologist, publisher's full text at https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.13080",
+  "locus": "Materials and Methods, plant stress treatments and Stomatal aperture and water loss measurements. Results, The GC stomatal aperture memory response (Fig. 1), and ABA biosynthesis and degradation gene transcripts in GCs (Fig. 4). The quotation is from the opening sentence of the latter subsection, referring to Fig. 1.",
+  "quote": "stomatal apertures remained partially closed at the end of the 22-h R1 interval",
+  "finding": "Partly",
+  "note": "The same plants experienced two air-drying episodes with watered recovery between them. Figure 1 confirms residual closure. The authors give plant age and sample leaves at particular stages, but do not document individual leaf identity or whether new leaves emerged. They tested for a guard-cell-specific molecular response. Transfer of memory to a newly formed leaf remained untested."
+}
