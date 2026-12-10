@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-1-3",
+ "handle": "spartacus242",
+ "statement_sha256": "3750ecc7b2c710e1535db1dd046c8cd56dc93a8e722a39843eb68a553476e246",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T14:17:40Z",
+ "finished": "2026-12-10T14:18:30Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "They rewatered the vines and assessed separate sets of plants 6, 16 and 19 days after acclimation, under well-watered, moderate and severe conditions, respectively.",
+     "why": "It is not said how the moderate and severe conditions were produced (a new soil dry-down after rewatering, and to what soil water content), nor how long the vines were kept well watered before it. An expert deciding whether this counts as a rechallenge after recovery, which is what the research record claimed, needs that, and needs to know whether conductance had returned to control values first."
+    },
+    {
+     "quote": "The regressions in Figure 6 distinguish the sustained-deficit group from both other treatments at low stem water potential.",
+     "why": "This is where the verdict 'Partly' comes from, but the text does not say so or state the verdict. The research record said 'acclimated vines kept higher conductance'; the paper shows it only for sustained deficit, and the record reports no such shift for vines given repeated short deficits, the treatment closest to the candidate's dry-down, recovery and second dry-down; whether those vines differed from controls at all is not stated. That consequence for the question is the most useful finding of the check and the explanation leaves it implicit."
+    },
+    {
+     "quote": "The authors marked nodes to select leaves of similar age for pressure–volume and petiole vulnerability measurements, and give no corresponding emergence criterion for gas exchange.",
+     "why": "'Leaves of similar age' does not say whether those leaves emerged before or after the deficit began, which is the distinction the question turns on. The reader also has to infer that this sentence confirms the research record's statement that the leaf cohort used for gas exchange is not stated."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the publisher's full text, read the methods for treatments, gas exchange and leaf selection and the results around Figures 5 and 6, and quoted the sentence that the sustained-deficit treatment had higher values than the well-watered and transient-deficit treatments. It found 'Partly': a later drought after rewatering exists, conductance against water potential is the response, the gas-exchange leaf cohort is not identified, and there is no half-closure time or treatment-by-cohort interaction, all as the research record said; but higher conductance at a given water potential holds for the sustained-deficit vines only, not for acclimated vines in general. The explanation gives the numbers behind this (0.30 against 0.10 mol per square metre per second at about -0.79 MPa) and matches the note and locus. It omits the verdict and does not draw out what the transient-deficit vines showed."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant physiologist studying stomatal responses to repeated drought.",
+  "text": "This unit reviews how a source check explained itself. The question under study: after Arabidopsis recovers from a first soil dry-down, is faster stomatal closure in a second dry-down confined to leaves that were already expanded during the first? The research record cited Hochberg and co-authors (Planta 2017) as the nearest experiment with a drought after recovery from an earlier one. It claimed that acclimated grapevines kept higher, not lower, conductance at a given water potential, so the direction of 'memory' is not universal; that the response is conductance against water potential and not time to half closure; that the leaf cohort used for gas exchange is not stated; that no treatment-by-cohort interaction is estimated; and that the species is a woody vine. The checker opened the full text and returned 'Partly'. By its record, Merlot vines had 39 days of sustained deficit, repeated short deficits, or full watering, were rewatered, and separate sets of plants were then measured 6, 16 and 19 days later under well-watered, moderate and severe conditions. Under moderate stress, at a midday stem water potential near -0.79 MPa, stomatal conductance averaged 0.30 mol per square metre per second in the sustained-deficit vines against 0.10 in previously well-watered controls, and the regressions of Figure 6 separate the sustained-deficit vines from both other groups at low water potential. The qualification is that this holds for sustained deficit only: the vines given repeated short deficits are grouped with the controls as lower than the sustained-deficit vines, and the record does not say whether they differed from controls. The research record's 'acclimated vines' was too broad, and the treatment that most resembles the candidate's design, a dry-down followed by recovery, is not the one shown to shift. The other claims stand. The paper reports the level of conductance at a given water potential, which says nothing about how quickly stomata closed. Gas exchange was measured on fully expanded leaves with no criterion for when they emerged, although nodes were marked to choose leaves for pressure-volume and vulnerability curves; so old and new leaves cannot be compared from these data. I read the checker's record in full and compared its explanation with its note, locus and quote; I did not reopen the paper in this unit, so the numbers are taken from the record. The explanation is accurate to the record and unusually concrete, but it does not state the claim or the verdict, does not say how the later stress was imposed, and does not point out that the transient-deficit result is what bears most on the question, so I marked it partly clear and faithful."
+ }
+}
