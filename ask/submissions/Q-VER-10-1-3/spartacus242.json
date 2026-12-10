@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-10-1-3",
+  "handle": "spartacus242",
+  "statement_sha256": "845c606566baec5a70c5009c04839aa27ec68f678f74969af84f959f97793683",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2225249,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant physiologist studying stomatal responses to repeated drought.",
+    "text": "Hochberg and colleagues compared 39 days of sustained water deficit, repeated short deficits, and full watering. They rewatered the vines and assessed separate sets of plants 6, 16 and 19 days after acclimation, under well-watered, moderate and severe conditions, respectively. At a similar midday stem water potential of \u22120.79 MPa during moderate stress, stomatal conductance averaged 0.30 mol m\u207b\u00b2 s\u207b\u00b9 in the sustained-deficit group and 0.10 in the previously well-watered controls. The regressions in Figure 6 distinguish the sustained-deficit group from both other treatments at low stem water potential. This is evidence that a history of water deficit can preserve higher gas exchange during a later drought. The magnitude of conductance at a given water potential does not establish how quickly stomata closed. The gas-exchange measurements used fully expanded leaves. The authors marked nodes to select leaves of similar age for pressure\u2013volume and petiole vulnerability measurements, and give no corresponding emergence criterion for gas exchange. The data therefore leave open whether earlier drought changes closure speed differently in old and newly formed leaves."
+  },
+  "started": "2026-12-10T09:42:36Z",
+  "finished": "2026-12-10T09:45:06Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Springer Nature Link, publisher's full text: https://link.springer.com/article/10.1007/s00425-017-2662-3",
+  "locus": "Results, Hydraulic regulation of drought-acclimated grapevines, first sentence after Fig. 5 and regressions in Fig. 6a\u2013c. For leaf selection and timing, see Methods, Growth conditions and irrigation treatments, Gas exchange, water potential and hydraulic conductance, and Xylem vulnerability curves and pressure volume curves.",
+  "quote": "the SD treatment presented higher values for all of these parameters as compared with the WW and TD treatments",
+  "finding": "Partly",
+  "note": "The study rewatered Merlot grapevines and challenged them again. Higher conductance at comparable low stem water potential was documented specifically for vines acclimated to sustained deficit, compared with both controls and vines given transient deficits. The gas-exchange methods specify fully expanded leaves but do not identify their emergence cohort. The paper reports neither half-closure time nor a treatment-by-cohort interaction."
+}
