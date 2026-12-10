@@ -1,0 +1,35 @@
+{
+ "unit": "Q-LEG-VER-1-4-3",
+ "handle": "spartacus242",
+ "statement_sha256": "2c2381e695bbd3d9253f8b54c2f0b57785e34d446739ad59661feadaa1bda9ab",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T00:18:00Z",
+ "finished": "2026-12-10T00:25:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Equation (13) uses this information to restrict the time window in which an earlier request could have reached the second cache, then approximates arrivals in that window by a Poisson process.",
+     "why": "The idea is right but the window is not described, and it is the whole content of the approximation. The reader needs one more step, presumably (I infer this from the record, not from the paper): a request that now misses the first cache was not requested during the first cache's characteristic time, so an earlier request for the same object can have refreshed the second cache only before that, and the second cache still holds it only if that earlier arrival fell within its own characteristic time. Without the two times named, 'restrict the time window' cannot be reconstructed."
+    },
+    {
+     "quote": "Figure 9 compares the predictions with simulations using one million objects and Zipf exponent 0.8.",
+     "why": "The sentence does not say what the comparison showed, and it passes over a fact that matters for the question under study: the candidate concerns exponents above 1 on an infinite catalogue, and the paper's tandem experiment is at exponent 0.8 on a finite one. The explanation never names the paper, the claim being checked or the verdict, so the reader also cannot tell that this experiment is offered as the 'validated by simulation at finite sizes' part of the research record's description."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full sixth arXiv version, located the two-cache model with leave-copy-everywhere in Section V.A, its equations (12) and (13) and Figure 9, and the single-cache equations in Section III, quoted the sentence introducing the Poisson approximation, and found that the paper supports the research record: an approximate method that can compute the tandem's miss probability for given parameters, checked against finite simulations, with no limit theorem for the tandem and no comparison with a cache of pooled size. The explanation says the same, adds how the origin miss is assembled (first-cache miss probability times conditional second-cache miss probability, averaged over popularity) and notes correctly that the paper's asymptotic justification concerns one cache only."
+  }
+ ],
+ "legibility": {
+  "reader": "A researcher in stochastic models of cache performance.",
+  "text": "This unit reviews how a source check explained itself. The question under study: under independent Zipf requests with exponent above 1, find the limit of the probability of missing both of two stacked LRU caches of size C, content copied into each cache passed, divided by the miss probability of one LRU cache of size 2C. The research record cited Martina, Garetto and Leonardi (arXiv:1307.6702) as a method that could produce numbers for this ratio but is an approximation, validated at finite sizes, with no limit theorem for the tandem and no pooled comparison; it had read a truncated copy. The checker read the full paper and returned 'Supports'. Section V.A treats exactly the two-LRU tandem with this copying rule. The first cache is handled by the characteristic-time approximation of Section III. For the second, the paper conditions on the fact that the request has just missed the first cache, which limits when an earlier request for the same object can have reached the second cache, and then models arrivals there in the allowed window as a Poisson process; this is equation (13) and it is an approximation by the authors' own account. The probability of missing both caches for an object is the product of its first-cache miss probability and this conditional second-cache miss probability, and the overall figure is the popularity-weighted average. Figure 9 sets the predictions against simulation for a catalogue of a million objects with Zipf exponent 0.8. Three things follow for the question. The method could be evaluated at exponents above 1 and large C to estimate the candidate's ratio, with the single-cache formulas at capacity 2C as denominator, though nobody in the paper does so. The paper's own tandem evidence lies outside the candidate's regime, at exponent below 1 on a finite catalogue. And the Poisson step replaces the correlated miss stream that the seed paper warns about, so agreement with simulation at finite size does not certify the limit. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate and gives the structure of the calculation, but it leaves the time-window argument too compressed to follow, does not report the outcome or the regime of the simulation comparison, and names neither the paper nor the verdict, so I marked it partly clear and faithful."
+ }
+}
