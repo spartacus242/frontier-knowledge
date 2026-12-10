@@ -1,0 +1,209 @@
+{
+  "unit": "Q-GEN-28",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 9762692,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A scientist assessing whether proposed experiments and probabilistic models can distinguish competing explanations.",
+    "text": "We compared five proposed questions with the ledger index and nearby primary studies. For each we specified an observation or a theorem that would distinguish the possibilities.\n\nTwo questions concern the timing and direction of movement in living systems. For wheat, reversing a sequence of tilts would test whether growing tissue retains a twist six hours later. Following marks on the same tissue separates that twist from the apparent rotation of a bent shoot tip. For a ray spider, varying the time its silk needs to reach a crossing point would test whether release shifts by the same amount. Interpreting that comparison requires matching the cues that reach the spider in both web states.\n\nTwo questions concern physical systems whose structure is partly hidden by a bulk measurement. In a porous solid, the liquids can return to their earlier total volumes while occupying different pores. A single reproducible change in pore occupancy would refute the proposed return rule if both fluids stayed connected to their reservoirs throughout the pressure cycle. In a chain of touching beads, the deterministic and random mass orders have the same pair correlations. A difference in their long-time energy-spreading exponents would show that information beyond those correlations affects transport. A transient difference in pulse shape would leave that issue open.\n\nThe mathematics question asks how a critical random graph splits and merges over time. Redrawing all edges around a vertex refreshes each edge twice as often as giving the edge its own clock at the stated rate. Yet a path with d edges touches just d+1 vertices. The question asks which rate, if either, governs the histories of the largest components. A discrepancy between the limiting laws at two observation times would distinguish those histories even though each graph has the same distribution at a single time.\n\nThe comparisons establish what each candidate asks and why the nearest sources leave room for it. Independent literature searches are still needed to judge whether the exact questions have been posed elsewhere."
+  },
+  "started": "2026-12-10T18:42:45Z",
+  "finished": "2026-12-10T18:49:27Z",
+  "candidates": [
+    {
+      "question": "After growing wheat coleoptiles are tilted successively in four compass directions and returned upright, does reversing their clockwise order reverse a component of the axial twist retained in the same tissue six hours later?",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2306655120",
+          "title": "Plants sum and subtract stimuli over different timescales",
+          "first_author": "Mathieu Rivi\u00e8re",
+          "year": 2023,
+          "url": "https://doi.org/10.1073/pnas.2306655120"
+        },
+        {
+          "id": "doi:10.1111/j.1365-3040.2005.01444.x",
+          "title": "Circumnutation of rice coleoptiles: its relationships with gravitropism and absence in lazy mutants",
+          "first_author": "Takeshi Yoshihara",
+          "year": 2006,
+          "url": "https://doi.org/10.1111/j.1365-3040.2005.01444.x"
+        },
+        {
+          "id": "doi:10.1073/pnas.2016025117",
+          "title": "Multiscale integration of environmental stimuli in plant tropism produces complex behaviors",
+          "first_author": "D. E. Moulton",
+          "year": 2020,
+          "url": "https://doi.org/10.1073/pnas.2016025117"
+        }
+      ],
+      "alternatives": [
+        "Can a growing shoot record the handedness of a sequence of tilts as a lasting twist in its tissue?",
+        "Do two marked cross-sections of a wheat shoot rotate relative to one another in opposite senses after mirror-image tilt histories?"
+      ],
+      "domain": "Biology - plant gravitropism and growth mechanics",
+      "motivation": "Rivi\u00e8re and Meroz showed that wheat shoots integrate two short tilts in one plane (PNAS 2023, doi:10.1073/pnas.2306655120). Yoshihara and Iino tracked reversals of a rice shoot tip's orbit, and Moulton, Oliveri and Goriely simulated centerline torsion during continuous base rotation. Neither quantity measures how the tissue itself twists after a sequence ends. Tilt each whole seedling horizontally for six minutes in each direction, returning upright between tilts. Randomize starting azimuth and sequence handedness. Mark two cross-sections in the growing zone. At each observation, compare their material orientations using a frame transported without axial spin along that instant's centerline. Reconstruct this comparison afresh before stimulation and after recovery so that carrying a frame around the platform's motion cannot generate the effect. Half the difference between groups in mean change of twist gives the retained component attributable to tilt order, with an uncertainty interval. A reproducible effect would require models of orientation history to account for residual tissue twist as well as bending.",
+      "presuppositions": [
+        "Dark-grown wheat coleoptiles respond to brief horizontal tilts and continue elongating over the recovery interval.",
+        "Each tilt is retraced without spinning the base about its long axis. The free shoot remains clear of supports and directional light.",
+        "Marks follow the same tissue through growth. Tracking a row of marks along the shoot resolves rotations larger than half a turn. Upright controls establish drift and precision.",
+        "The tested duration and inclination define the scope of a null result. An order effect by itself would leave its cellular mechanism open."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the component of physical twist in growing shoot tissue that changes sign when the tilt sequence is reversed.",
+        "deletion_test": "The growing shoot tissue would still have its relative angular displacement if all protocols and papers vanished.",
+        "result": "Pass"
+      }
+    },
+    {
+      "question": "When a moving prey cue crosses a fixed point in a ray spider's strike path, does the spider advance or delay web release by the change in the time its capture silk takes to reach that point?",
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.249237",
+          "title": "Directional web strikes are performed by ray spiders in response to airborne prey vibrations",
+          "first_author": "Sarah I. Han",
+          "year": 2024,
+          "url": "https://doi.org/10.1242/jeb.249237"
+        },
+        {
+          "id": "doi:10.1007/s00359-021-01475-5",
+          "title": "Slingshot spiders build tensed, underdamped webs for ultrafast launches and speedy halts",
+          "first_author": "Elio J. Challita",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00359-021-01475-5"
+        }
+      ],
+      "alternatives": [
+        "Does a ray spider allow for the travel time of its own web when intercepting a moving insect?",
+        "How closely does a ray spider's launch lead track changes in silk travel time across the same moving target's path?"
+      ],
+      "domain": "Biology - sensory ecology and animal biomechanics",
+      "motivation": "Han and Blackledge found that Theridiosoma gemmosum launched at tethered mosquitoes before contact during approaches at about 1 cm/s (JEB 2024, doi:10.1242/jeb.249237). At that speed the mosquito barely moves during a strike. Challita and colleagues linked silk stiffness and drag to launch dynamics in slingshot spiders (2021, doi:10.1007/s00359-021-01475-5). With a target crossing laterally, a slower web may require earlier release. Use two calibrated web travel times with comparable resting geometry and reach, and let the spider experience both. Drive a mosquito-strength wingbeat cue past the same point in both directions at two speeds. Match vibration amplitude and phase at the leg contacts and airborne motion near the body between web states for each trajectory. Measure launch lead relative to crossing time, including missed launches, and report withheld launches separately. After accounting for any change in response latency to a stationary cue, divide the shift in lead by the independently measured difference in silk travel time. A ratio near one indicates full compensation, zero indicates absent compensation, and intermediate values measure partial compensation. Greater lead distance at higher crossing speed is an independent prediction.",
+      "presuppositions": [
+        "The spider can respond to a laterally moving, mosquito-strength cue at speeds where both capture and escape are possible.",
+        "Two web states can differ in travel time while overlapping in resting geometry, final reach and prey-induced signals at the spider. A stationary cue provides a check for a general delay change.",
+        "The target follows a known trajectory, enabling calculation of its crossing time after interception or a miss. Web travel time is calibrated independently of the spider's decision to release.",
+        "A compensatory shift establishes a behavioral rule and leaves the internal sensory mechanism open."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a foraging spider times web release when the silk travels at different speeds to the prey crossing point.",
+        "deletion_test": "The spider and moving silk would still determine when release and interception occur without any records.",
+        "result": "Pass"
+      }
+    },
+    {
+      "question": "In a rigid three-dimensional pore network drained monotonically from wetting saturation to capillary pressure P1, must every pore center recover its original fluid after a quasistatic excursion down to P2 and back to P1 if P2 lies inside the preceding pressure range and every fluid region stays hydraulically connected to its own reservoir throughout?",
+      "alternatives": [
+        "Can a porous solid forget which liquid occupied a pore during a nested pressure cycle even when neither liquid was ever trapped?",
+        "Does uninterrupted access to both pressure reservoirs guarantee microscopic return-point memory when the interface can branch around solid obstacles?"
+      ],
+      "domain": "Physics - capillarity and flow in porous media",
+      "sources": [
+        {
+          "id": "doi:10.1038/s42005-020-00492-1",
+          "title": "The origin of hysteresis and memory of two-phase flow in disordered media",
+          "first_author": "Holtzman",
+          "year": 2020,
+          "url": "https://www.nature.com/articles/s42005-020-00492-1"
+        },
+        {
+          "id": "doi:10.1038/s41598-017-05204-4",
+          "title": "Dynamics of snap-off and pore-filling events during two-phase fluid flow in permeable media",
+          "first_author": "Singh",
+          "year": 2017,
+          "url": "https://www.nature.com/articles/s41598-017-05204-4"
+        }
+      ],
+      "motivation": "Holtzman et al. (2020, doi:10.1038/s42005-020-00492-1) found exact return of a modeled interface described by a single height at each lateral position. Singh et al. (2017, doi:10.1038/s41598-017-05204-4) resolved snap-off and pressure changes in isolated liquid clusters. A branched front in a three-dimensional network can have several menisci while both fluids still communicate with their reservoirs. A reproducibly different fluid at one pore center at the second P1, with connectivity verified even during jumps and the effect persisting as the drive slows, would establish a way to lose capillary memory without trapping. A comparison principle covering these connected configurations would identify when pore-by-pore memory survives beyond a single front.",
+      "presuppositions": [
+        "Two immiscible, effectively incompressible liquids displace one another in a rigid, uniformly wetting solid with stable surface properties and negligible contact-angle hysteresis, gravity, inertia and mass transfer.",
+        "Capillary pressure is the nonwetting reservoir pressure minus the wetting reservoir pressure. It first rises from P0 to P1 on primary drainage from full wetting saturation, then falls to P2 and rises to P1, with P0 < P2 < P1. The fluids relax at each pressure and the endpoints lie away from instability thresholds.",
+        "Every component of each phase present has a hydraulic path to its reservoir during preparation and both legs of the excursion, including rapid rearrangements. Film connections count if they transmit pressure on the equilibration timescale. A loop with unresolved connectivity cannot supply a counterexample.",
+        "The pressure range includes pore-invasion events. The identity of the liquid occupying each pore center can be resolved at both visits to P1, with the centers chosen geometrically before cycling."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the return of the fluid occupying each pore when the applied capillary pressure returns to a previous maximum.",
+        "deletion_test": "The liquids and pore walls would still determine which phase occupies each pore after the excursion.",
+        "result": "Pass"
+      }
+    },
+    {
+      "question": "In an uncompressed chain of beads with identical Hertzian contacts and masses m and 2m, does ordering the masses by the binary Rudin\u2013Shapiro sequence change the long-time growth exponent of the mean-square distance traveled by impact energy relative to independent, equally probable masses?",
+      "alternatives": [
+        "Can two granular chains with identical mass correlations at every separation spread an impact with different exponents?",
+        "Does the apparent universality of strongly nonlinear energy spreading extend to a deterministic mass sequence with the same two-point statistics as random disorder?"
+      ],
+      "domain": "Physics - granular matter and nonlinear wave transport",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevE.93.022902",
+          "title": "Superdiffusive transport and energy localization in disordered granular crystals",
+          "first_author": "Mart\u00ednez",
+          "year": 2016,
+          "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.93.022902"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.79.020203",
+          "title": "Kinematic diffraction is insufficient to distinguish order from disorder",
+          "first_author": "Baake",
+          "year": 2009,
+          "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.79.020203"
+        }
+      ],
+      "motivation": "Mart\u00ednez et al. (2016, doi:10.1103/PhysRevE.93.022902) found similar energy-spreading exponents in uncompressed chains with independent disorder and two random-dimer arrangements. Baake and Grimm (2009, doi:10.1103/PhysRevB.79.020203) showed that the binary Rudin\u2013Shapiro sequence has the same autocorrelation as independent fair signs despite its deterministic order. Their combination isolates order beyond pairs in a medium with no linear restoring force at zero compression. Distinct limiting exponents would show that higher-order mass correlations can change the transport law. A common exponent, even with different early pulse shapes, would extend the observed scaling to this deterministic hierarchy.",
+      "presuppositions": [
+        "At rest the equal-diameter beads just touch. Their common elastic force is proportional to overlap to the three-halves power and vanishes when contacts open. Mass is varied independently of the contact surfaces and stiffness. There is no foundation, static load, friction or bulk damping in the target limit.",
+        "Starting with the other beads at rest, a single interior bead receives the same kinetic energy and direction of impulse in each trial. The response is averaged over origins in the deterministic sequence and over independent random arrangements in the comparison chain.",
+        "For each trial the observable is the second spatial moment about the launch site, weighting each bead by its fraction of the total energy and assigning half of each contact energy to each neighboring bead. Distances are in initial bead spacings. Average this moment before taking its logarithmic growth exponent.",
+        "Take increasing chain length before long time. A difference in prefactors, an early crossover or an end reflection cannot establish distinct exponents. If the logarithmic slope has no limiting exponent, that is a separate answer about the proposed scaling law."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how nonlinear contacts carry energy through two mass arrangements with identical two-point statistics.",
+        "deletion_test": "The masses and contact forces would still fix the spreading of mechanical energy after an impact.",
+        "result": "Pass"
+      }
+    },
+    {
+      "domain": "Mathematics - probability and critical random graphs",
+      "headline": "Does refreshing a whole vertex change the clock of a critical random graph?",
+      "question": "In the stationary critical Erd\u0151s\u2013R\u00e9nyi graph G(n,1/n), do the ranked component sizes divided by n^(2/3) converge to the same process on the same time scale when each vertex independently refreshes all its incident edges at rate n^(-1/3) as when each possible edge independently refreshes at that rate?",
+      "alternatives": [
+        "Can the history of the largest critical clusters distinguish a graph in which each vertex redraws its neighborhood from one in which each possible edge has its own clock, when all clocks run at the same rate?",
+        "Does vertex updating at rate n^(-1/3) yield the ranked-mass projection of Rossignol's fragmentation and coalescence process at time t itself for every finite time horizon?"
+      ],
+      "motivation": "A single edge has two endpoints, so its refresh rate doubles under vertex updating. But a simple path of d edges has only d+1 different vertex clocks that can touch it. The exact first-touch rates of that path are (d+1)n^(-1/3) and d n^(-1/3), respectively. They approach the same value for paths of rescaled length one. These counts give competing predictions about the clock seen by a large component, whose size also changes when formerly separate pieces join.",
+      "presuppositions": [
+        "Both processes start with the product law of Bernoulli(1/n) edges on the complete simple graph. All clocks in a given process are independent Poisson clocks. Every refresh draws fresh independent Bernoulli(1/n) states for all possible edges it updates, including absent edges.",
+        "At each time sort all component vertex counts in decreasing order, divide by n^(2/3), and append zeros. Compare the laws of these paths on D([0,T], ell\u00b2_down) with the Skorokhod J1 topology, where ell\u00b2_down consists of square-summable decreasing nonnegative sequences. Hold every T>0 fixed as n tends to infinity."
+      ],
+      "answer_test": "Prove convergence of the vertex-update path to the ranked component masses of the edge-update limit at identical times. A persistent difference in a bounded continuous two-time statistic, such as the product of the two truncated largest masses at a fixed positive lag, would refute it. A proof that the vertex paths fail J1 tightness would also suffice. Both graph processes have exactly the same law at each single time.",
+      "significance": "The answer decides whether the way incident edges change together remains visible in the splitting and merging of the largest clusters at the mean-field percolation transition.",
+      "nearest_prior": "Rossignol's Theorem 3.7 proves convergence of the full components when each possible edge has its own clock. Dort and Jacob's Theorem 7.2 gives a local weak limit for vertex updates as seen from a typical root. A uniformly sampled root lands in a given component of order n^(2/3) with probability of order n^(-1/3), so this local theorem supplies no law for the ranked masses over time.",
+      "derivation": "Presupposition inversion. Rossignol's theorem starts with independent edge clocks. Replace that hypothesis with vertex clocks while retaining its initial law and clock rate. Counting the clocks on a long path gives a reason the same limit might survive even though an individual edge refreshes twice as fast.",
+      "recommended_method": "Start by computing two-time correlations. A centered product of edge-state variables on a fixed edge set F is erased in conditional expectation by the first refresh that touches F. Its decay rate in units of n^(-1/3) is the number of distinct endpoints under vertex updates and the number of edges under edge updates. An AI agent can use these exact multipliers to test mass observables on small graphs. A proof needs control of macroscopic mergers, cuts and path tightness.",
+      "depth": {
+        "object_test": "The answer would be a fact about the component-size trajectories generated by two precisely specified random graph dynamics.",
+        "deletion_test": "The graph transition rules determine the path laws even if all papers, code and simulations disappear.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "arxiv:1710.09101",
+          "title": "Scaling limit of dynamical percolation on critical Erd\u00f6s-R\u00e9nyi random graphs",
+          "first_author": "Rossignol",
+          "year": 2017,
+          "url": "https://arxiv.org/pdf/1710.09101"
+        },
+        {
+          "id": "arxiv:2303.17437",
+          "title": "Local weak limit of dynamical inhomogeneous random graphs",
+          "first_author": "Dort",
+          "year": 2023,
+          "url": "https://arxiv.org/pdf/2303.17437"
+        }
+      ]
+    }
+  ]
+}
