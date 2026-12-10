@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-1-2",
+ "handle": "spartacus242",
+ "statement_sha256": "7ee3e3dc046a65f313b0b046c95a0e2208d57762e3cb46493bd34bb817c56cca",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T12:17:34Z",
+ "finished": "2026-12-10T12:18:23Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Newly grown leaves on vines with prolonged prior deficits had lower stomatal conductance than leaves in either comparison group.",
+     "why": "No magnitude is given, and the deficit itself is not described (how severe, how long, at what stage of the season). An expert judging whether this is a physiologically meaningful legacy needs at least the size of the conductance difference and the length of the prolonged deficit, and would want it said plainly that the short deficit left no detectable legacy."
+    },
+    {
+     "quote": "The experiment did not isolate their causal contribution or rule out signalling.",
+     "why": "This is the sentence on which the verdict 'Partly' turns, but the text does not say so. It corrects the research record, which read the paper as making a legacy in new leaves 'anatomical rather than a matter of signalling'. Without the claim being stated, the reader cannot see that this is a disagreement with the record and not a general caveat; the verdict itself is also never given."
+    },
+    {
+     "quote": "It offers a precedent for carryover to new leaves of a perennial.",
+     "why": "The route of carryover is left implicit. The record says leaves were measured after winter pruning, so the new leaves grew from buds on wood that went through the deficits; whether those buds were formed during the deficit seasons matters for how far the precedent reaches a rosette annual whose new leaves come from one continuously active meristem. The explanation should say what tissue persisted between drought and new leaf."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the full-text PDF from the University of Turin repository, read the methods for the hardening and legacy periods, the gas-exchange measurements, Figure 2 and Tables 1 and 2, and quoted the authors' own hedge that differences in leaf structure might, at least partially, explain the physiology. It found 'Partly': a legacy in new leaves across seasons, no rechallenge and no old-leaf comparison in year three, and conductance and anatomy measured are all as the research record said; but the data do not separate anatomy from signalling, so the research record's 'anatomical rather than signalling' goes beyond the paper. The explanation matches the note and locus. It omits the verdict, the size of the effect, and which claim it qualifies. Neither the note nor the explanation addresses the research record's remark that grapevine sheds its old leaves."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant physiologist studying stomatal responses to drought and recovery.",
+  "text": "This unit reviews how a source check explained itself. The question under study: after Arabidopsis recovers from a first soil dry-down, is faster stomatal closure in a second dry-down confined to leaves that were already expanded during the first? The research record cited Herrera and co-authors (Plant Biology 2024) as the nearest evidence that drought can leave a mark on leaves formed afterwards. It claimed that the paper shows a legacy in leaves that never experienced the drought, in a woody perennial across seasons, as lower steady conductance tied to smaller stomata and narrower vessels; that there is no drought rechallenge, no measure of closing speed, no surviving old leaves to compare, and a different species; and that the paper makes a legacy in new Arabidopsis leaves plausible but anatomical and not a matter of signalling. The checker opened the full text and returned 'Partly'. Confirmed, by its record: potted Gruner Veltliner vines had full irrigation, a short deficit or a prolonged deficit in each of two seasons; after winter pruning all were irrigated daily in the third; leaves grown that year on vines with the prolonged history had lower stomatal conductance than both other groups, sampled every four to seven days, and had shorter stomata and narrower midrib vessels. There was no new drought, so nothing on how fast stomata close, and no old-leaf cohort in year three. The correction: the authors themselves say only that leaf structure might at least partially explain the physiology. The experiment does not apportion the lower conductance between anatomy and any persisting signal, so the research record's phrase 'anatomical rather than a matter of signalling' is stronger than the source; the supported statement is that anatomy changed and may contribute. The paper is therefore a precedent for carryover into new leaves of a perennial and silent on the mechanism and on the candidate's endpoint. I read the checker's record in full and compared its explanation with its note, locus and quote; I did not reopen the paper in this unit, so its contents are taken from the record. The explanation is accurate to the record, but it gives no effect size or deficit duration, does not state the claim or the verdict, and does not mark the sentence on signalling as the correction it is, so I marked it partly clear and faithful."
+ }
+}
