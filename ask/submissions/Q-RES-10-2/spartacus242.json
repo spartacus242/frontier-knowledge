@@ -1,0 +1,131 @@
+{
+ "unit": "Q-RES-10-2",
+ "handle": "spartacus242",
+ "statement_sha256": "fbd5e8cd5ea7ee20ff46270017cbd01c50b86a7dea55ddebab29a8f1435a966a",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 130000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T16:17:26Z",
+ "finished": "2026-12-10T16:20:04Z",
+ "gate0": {
+  "canonical": "In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted?",
+  "presuppositions": [
+   "Individual desert ants (the candidate names Melophorus bagoti) can learn and keep two homeward routes at once and can be tested as zero-vector ants, so that only learned visual route memory guides them.",
+   "Two panoramic views A and B can be presented in either order on the approach to one junction, with an identical final approach X, so that nothing visible at the junction says which route the ant is on.",
+   "The two sequences ABX and BAX can be made equal in everything but order: path shape, distance, number and direction of turns, time, and what the ant last looked at.",
+   "It is not already known whether ants link visual stimuli across time in a way that can select between two responses."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about route memory in ants: whether what a homing ant does at a place depends only on the view it has there, or also on the order of the views it has just passed.",
+   "deletion_test": "Yes. Which exit an ant takes after one order of views or the other is a property of the animal's memory, whatever apparatus presents the views.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Individually marked ants trained to criterion on both sequences, then unrewarded zero-vector tests in which the same ant meets ABX and BAX, with the exit assigned to each order and the identities of A and B counterbalanced across ants. The answer is the within-ant difference in the proportion of trained-exit choices between the two orders. A reliable reversal of preference shows that order is retrieved; choice at chance on both, after each route has been shown to be learned when a distinguishing cue is visible at the junction, bounds the contribution of order.",
+  "presupposition_status": "(1) Established for the species. Sommer, von Beeren and Wehner (PNAS 2008, doi:10.1073/pnas.0710157104), which I opened, trained Melophorus bagoti on two or three inbound routes in succession and tested zero-vector ants; about three quarters of ants with constant paths still retraced earlier routes. Those routes were learned one after another in different channel arrangements, not as two interleaved routes sharing a junction, which is untested. (2) FLAGGED. A and B are called panoramic views. In the field a panorama cannot be moved or swapped; Schwarz and co-authors altered the sequence only by displacing a familiar channel, and they write that definitive proof would need virtual reality. The design as stated therefore needs either artificial visual surrounds inside channels or an arena with controllable panoramas, and the question should be read with 'views' meaning controllable visual surrounds. (3) FLAGGED. Riabinina and co-authors found that an apparent sequence effect in wood ants was chromatic adaptation left by the first stimulus. An ABX and BAX design has the same exposure: whichever of A or B was seen last may leave a sensory after-effect that makes X look different, so the final approach must be long enough, or X different enough in kind from A and B, to exclude it. Even then a reversal shows that recency-weighted traces of A and B persist to the junction; it does not separate an ordered memory from two decaying traces of unequal strength. That is a limit on what the answer means, not a reason against asking. (4) Open, with a prior leaning to 'hard for ants': the one direct test of sequence-contingent choice in ants that I found (Riabinina 2011) mostly failed, while Schwarz 2020 found a behavioural response to altered order in route-following desert ants."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "desert ants route memory sequence of views order learning Melophorus bagoti visual sequence context",
+    "returned": "Schwarz, Mangan, Webb and Wystrach 2020 on altered view sequences, Sommer 2008 on multiroute memories, Wystrach 2020 on trace learning, reviews"
+   },
+   {
+    "query": "\"Order of views\" OR \"view sequence\" determines turn choice at junction homing ants zero-vector route memory",
+    "returned": "Schwarz 2020 in several repositories; nothing with a turn choice as the endpoint"
+   },
+   {
+    "query": "ants sequence learning visual patterns maze Collett \"sequence\" wood ants OR Cataglyphis contextual cue priming route segments",
+    "returned": "Riabinina, Hempel de Ibarra, Howard and Collett 2011 on wood ants; Harris 2005 on priming by feeding state; Buehlmann papers"
+   },
+   {
+    "query": "Schwarz Wystrach Cheng ants route \"temporal\" OR \"sequence\" memory step counter recently travelled route segment Melophorus bagoti \"sequential\" memory",
+    "returned": "the same papers plus a study of repeated route runs; no order-contingent choice experiment"
+   },
+   {
+    "query": "\"Order of views determines exit choice in homing desert ants\" OR \"sequence-dependent route choice in desert ants\"",
+    "returned": "the obvious titles; no such paper, only Schwarz 2020 and reviews"
+   },
+   {
+    "query": "honeybee sequence of visual stimuli determines maze turn choice \"sequence learning\" Zhang Srinivasan Collett bees order of patterns context",
+    "returned": "Menzel 2009 on serial position learning in honeybees, Zhang 2006 on time and task context, the wood-ant paper"
+   },
+   {
+    "query": "Melophorus bagoti two routes junction conditional choice context inbound ants learn two different homeward routes same nest \"two routes\" visual context selection",
+    "returned": "Sommer 2008, Wehner's one-way routes review, Harris 2005; no shared-junction design"
+   },
+   {
+    "query": "insect navigation model mushroom body familiarity no sequence memory \"sequence\" views route following temporal order model prediction Ardin Webb Baddeley",
+    "returned": "mushroom-body familiarity models of route following and Schwarz 2020; not opened beyond titles"
+   },
+   {
+    "query": "virtual reality desert ants trackball panoramic visual scene manipulation route following Cataglyphis OR Melophorus open-loop closed-loop LED arena",
+    "returned": "a 2020 paper describing a reconstructed visual reality device for ants (the Antarium), seen in results and not opened"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1242/jeb.218701",
+     "first_author": "Schwarz",
+     "year": 2020,
+     "title": "Route-following ants respond to alterations of the view sequence"
+    },
+    "unit_of_analysis": "zero-vector Cataglyphis velox foragers on a familiar homeward route in the field",
+    "endpoint": "whether the ant scans (stops and rotates) in a small area after leaving a familiar channel",
+    "comparator": "the familiar channel at its usual place near the feeder against the same channel moved to mid-route, with controls for displacement and for a novel channel",
+    "estimand": "difference in the proportion of ants scanning when familiar views follow one another in an unfamiliar order",
+    "difference": "It asks whether ants notice a wrong order, and finds they scan more (17 of 22 against 3 of 22 in its second experiment), which its authors call transient and open to other explanations. It does not ask whether order can select between two learned responses: there is one route, no junction and no choice, and the views were not exchanged but one segment displaced. Different species."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1242/jeb.058537",
+     "first_author": "Riabinina",
+     "year": 2011,
+     "title": "Do wood ants learn sequences of visual stimuli?"
+    },
+    "unit_of_analysis": "individual wood ants (Formica rufa) walking two-stage routes in T- and Y-mazes in the laboratory",
+    "endpoint": "first choice between two visual stimuli in the second stage",
+    "comparator": "which of two priming stimuli was shown in the first stage",
+    "estimand": "proportion of correct second-stage choices contingent on the first-stage stimulus",
+    "difference": "The nearest in logic: an earlier visual stimulus must determine a later choice. Ants usually failed when the stimuli were sequential, and the one clear success was attributed to chromatic adaptation. But the contingency is on the identity of a single earlier stimulus, not on the order of two stimuli that both occur on both routes; the ants were foraging for sucrose, not homing with a zero vector; the stimuli were lights and patterns, not panoramas; and the species is not a desert ant with idiosyncratic visual routes."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1371/journal.pone.0004694",
+     "first_author": "Menzel",
+     "year": 2009,
+     "title": "Serial Position Learning in Honeybees"
+    },
+    "unit_of_analysis": "free-flying honeybees in a continuous T-maze",
+    "endpoint": "left or right turn at the T-junction",
+    "comparator": "patterns of blue and yellow stripes at four serial positions in the entrance tunnel",
+    "estimand": "contribution of each serial position to the turn choice, fitted with an additive salience model",
+    "difference": "It shows in another insect that signals met in series before a junction control the turn, with the positions nearest the junction weighing most and some evidence of configural learning. It is in flying bees with colour signals and reward at a feeder, and it does not use two sequences made of the same two elements in opposite order with a common final element, so it does not isolate order from identity and recency as the candidate does."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "Current accounts of ant route following treat each view as setting a heading by its familiarity, with no memory of what came before. A replicated reversal of exit choice with order would show that route memory in ants carries temporal context that can gate a decision; a tight null after verified learning would support the view-by-view account and make the scanning response of Schwarz and co-authors a detection of mismatch that does not reach action selection.",
+  "audience": "Insect navigation groups (ant and bee route memory), modellers of mushroom-body and central-complex navigation circuits, and builders of route-following robots that copy them.",
+  "fecundity": "How long before the junction order still matters; whether three-element orders work; whether motor sequence (turns) can substitute for views; whether the effect differs between desert ants with visual routes and trail-following species; and what circuit could hold a trace across seconds of walking.",
+  "anchoring": "Anchored in four opened sources: multiroute memory in the named species, a response to altered view order in a related desert ant, mostly failed sequence-contingent choice in wood ants, and serial-position control of turns in honeybees."
+ },
+ "solving_method": {
+  "method": "Adapt the two-stage maze of Riabinina and co-authors (itself adapted from honeybee work) to homing desert ants: enclosed channels with exchangeable artificial visual surrounds for A, B and X leading to a Y-junction, with the zero-vector test procedure of Sommer and co-authors and of Schwarz and co-authors (capture at the nest, release at the channel start). Keep geometry identical for both orders so that only the surrounds differ, make X long or dissimilar enough to rule out the adaptation artefact Riabinina found, and score first exit choice per ant. Schwarz and co-authors point to virtual reality as the definitive tool; I saw a device of that kind in search results and did not open it.",
+  "needs": "fieldwork (a desert ant nest and season) or a laboratory colony, with channel apparatus",
+  "first_result": "Whether ants can be trained to criterion on the two interleaved routes at all when a distinguishing cue is left at the junction, and then their choice when it is removed. Chance performance at that stage, with learning verified, already bounds the effect; above-chance choice calls for the adaptation and geometry controls.",
+  "ai_progress": "partly",
+  "ai_progress_note": "The experiment needs animals. An agent could run existing view-familiarity models on the ABX and BAX design to confirm that they predict chance, and could check whether tracking data published with the cited papers contain usable cases; I did not look for such data in this unit."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A researcher in insect navigation who works on visual route memory in ants.",
+  "text": "The candidate asks whether a homing desert ant with no path-integration vector left, arriving at a junction by a final approach that is identical on two learned routes, chooses its exit according to the order in which it passed two views, A then B or B then A, that occur on both routes. I ran nine searches, including two obvious titles, and opened seven sources. Nobody appears to have run this design. The three nearest are these. Schwarz, Mangan, Webb and Wystrach (Journal of Experimental Biology 2020) moved a familiar channel to mid-route so that zero-vector Cataglyphis velox met familiar views in a new order; scanning rose sharply, which they read as a sequence component in route memory while listing alternative explanations. That is detection of a wrong order on one route, with no choice between responses. Riabinina, Hempel de Ibarra, Howard and Collett (same journal, 2011) asked wood ants in two-stage mazes to choose a second stimulus according to a first; the ants usually failed, and the one success was traced to chromatic adaptation. That is the closest in logic, but the contingency is on which single stimulus came first, in foraging wood ants with lights and patterns. Menzel (PLoS ONE 2009) showed in honeybees that colour signals at serial positions before a T-junction control the turn, those nearest the junction most. I rated novelty Medium: sequence memory in walking and flying insects has been asked about directly, but the order of two shared views selecting an exit in homing desert ants has not. I recommend Proceed, with three flags. A panorama cannot be exchanged in the field, so 'panoramic views' has to mean controllable surrounds in channels or an arena. The adaptation artefact found in wood ants applies here, since the last-seen of A and B may alter how X appears. And a positive result shows that traces of A and B reach the junction with unequal weight; it cannot by itself distinguish an ordered memory from recency-weighted decay. The named species is known to keep several routes (Sommer, von Beeren and Wehner 2008), though learned one after another and not interleaved with a shared junction. Limits: for the 2020 and 2011 papers I read repository copies through a summarising fetch tool, not line by line; mushroom-body model papers and the virtual-reality device paper appeared in results and were not opened; the statement in gate 3 about current models being memoryless is my understanding of the field, supported here only by how Schwarz and co-authors frame their finding."
+ }
+}
