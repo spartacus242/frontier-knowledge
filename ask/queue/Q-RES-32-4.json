@@ -1,0 +1,68 @@
+{
+  "id": "Q-RES-32-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During recovery from an attack of primary Raynaud phenomenon, does blood flow re",
+  "statement": "During recovery from an attack of primary Raynaud phenomenon, does blood flow return closer together in time on the facing sides of neighboring fingers supplied by the same common digital artery than on equally close finger sites supplied by different arteries?",
+  "inputs": {
+    "candidate": {
+      "question": "During recovery from an attack of primary Raynaud phenomenon, does blood flow return closer together in time on the facing sides of neighboring fingers supplied by the same common digital artery than on equally close finger sites supplied by different arteries?",
+      "alternatives": [
+        "In primary Raynaud phenomenon, does the boundary between independently recovering patches of finger skin follow the branching of the palmar arteries, even when one artery supplies parts of two fingers?",
+        "After the hand-wide component of reperfusion is accounted for, does the recovery time on one side of a finger predict recovery on a neighboring finger better when the two sites share an immediate arterial parent?"
+      ],
+      "domain": "Medicine - vascular medicine and digital microcirculation",
+      "motivation": "Proper digital arteries can lose detectable flow during a primary Raynaud attack. A common palmar digital artery typically divides between two neighboring fingers, sending one branch to each facing side. This makes a different prediction from local temperature or a hand-wide sympathetic response. If upstream recovery organizes the attack, the two territories can recover together across a finger boundary. The result would locate the scale at which a visibly patchy attack resolves.",
+      "presuppositions": [
+        "The patient has primary Raynaud phenomenon, with normal perfusion between attacks and no fixed arterial obstruction on vascular assessment.",
+        "Each patient's arterial branching and collateral supply can be mapped. Some skin sites have a sufficiently distinct dominant supply for a shared-parent comparison.",
+        "There are attacks with measurable loss and return of skin perfusion and enough shared- and different-parent site pairs with overlapping physical separations."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how finger blood flow returns after a human vasospastic attack.",
+        "deletion_test": "Reperfusing fingers and arteries would still fix the answer if the literature vanished.",
+        "terminal_estimand": "The within-attack difference in absolute reperfusion-time lag between site pairs with shared and separate arterial parents.",
+        "clauses": "A row is a pair of ischemic skin territories in one attack. The outcome is blood returning to tissue.",
+        "result": "Pass"
+      },
+      "test": "Map the palmar branches with duplex ultrasound before observing recovery from repeat attacks. Record finger-surface perfusion simultaneously with laser speckle imaging. Use distinct palmar sites with verified dominant supply, away from the fingertip arcades. On repeat visits vary supported finger spacing to overlap physical distances across pair types. Record local skin temperature, hand position and contralateral perfusion, and compare pairs within the same attack at matched baseline flow, nadir, surface orientation and distance. Define recovery as a sustained crossing of half of the deficit between pre-attack flow and nadir. Retain censored sites and avoid treating two unrecovered sites as synchronous. Score separated, nonoverlapping regions without spatial smoothing between them and confirm the time order in a subset with independent Doppler recordings at the bifurcation. Estimate the excess synchrony with participants as the independent replicates. A confidence interval entirely within a prespecified equivalence margin of ±15 seconds would bound any contribution to the timing at that scale. A shared-parent advantage that follows anatomy across hand positions would support coordination by arterial territory. Concurrent enlargement of the parent lumen would strengthen an upstream interpretation, while synchrony alone cannot identify the site of vasospasm.",
+      "derivation": "The seed is the absent Doppler flow that Rogers and Hughes observed in proper digital arteries during an attack. The symmetry-breaking move compares two sides of different fingers that share a feeder with nearby sides whose supply diverges one branch earlier. The topology separates anatomical proximity in the arterial tree from physical proximity on the hand.",
+      "preliminary_novelty": "Rogers and Hughes compared an affected digit with its contralateral counterpart. Toprak et al. measured return of flow in digital, radial and ulnar arteries. Pauling et al. evaluated regional skin perfusion and repeatability, including the timing of reperfusion, at selected sites. Searches for paired digital-artery branches, facing finger sides, perfusion synchrony, arteriographic levels and temporal order found no direct test of shared-parent recovery across fingers. This was a preliminary search.",
+      "sources": [
+        {
+          "id": "doi:10.5152/eurjrheum.2020.19211",
+          "first_author": "Rogers",
+          "year": 2020,
+          "title": "Digital artery vasospasm in primary Raynaud’s phenomenon",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7574767/"
+        },
+        {
+          "id": "doi:10.1007/s10067-009-1131-1",
+          "first_author": "Toprak",
+          "year": 2009,
+          "title": "Dynamic Doppler evaluation of the hand arteries of the patients with Raynaud’s disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19238503/"
+        },
+        {
+          "id": "doi:10.3899/jrheum.141437",
+          "first_author": "Pauling",
+          "year": 2015,
+          "title": "Use of Laser Speckle Contrast Imaging to Assess Digital Microvascular Function in Primary Raynaud Phenomenon and Systemic Sclerosis: A Comparison Using the Raynaud Condition Score Diary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26034146/"
+        },
+        {
+          "id": "url:https://pubmed.ncbi.nlm.nih.gov/18634148/",
+          "first_author": "Schmidt",
+          "year": 2008,
+          "title": "Color Doppler ultrasonography of hand and finger arteries to differentiate primary from secondary forms of Raynaud's phenomenon",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18634148/"
+        }
+      ]
+    },
+    "area": "Medicine - vascular medicine and digital microcirculation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-32"
+  ],
+  "statement_sha256": "f53ab4ce416c058e71b1ce6f7eb9ccac7c047996f086692e061d110132c83d78"
+}

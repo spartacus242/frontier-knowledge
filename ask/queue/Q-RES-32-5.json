@@ -1,0 +1,81 @@
+{
+  "id": "Q-RES-32-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the lutidine-rich phase of water–2,6-lutidine at coexistence, can three ident",
+  "statement": "In the lutidine-rich phase of water–2,6-lutidine at coexistence, can three identical water-wet silica spheres held at the vertices of an equilateral triangle switch at equilibrium between separate wetting films and a single water-rich bridge linking all three at a radius for which bridging changes continuously in each isolated pair as its gap is varied?",
+  "inputs": {
+    "candidate": {
+      "question": "In the lutidine-rich phase of water–2,6-lutidine at coexistence, can three identical water-wet silica spheres held at the vertices of an equilateral triangle switch at equilibrium between separate wetting films and a single water-rich bridge linking all three at a radius for which bridging changes continuously in each isolated pair as its gap is varied?",
+      "alternatives": [
+        "Can adding a third water-wet sphere make a gap switch between bridged and unbridged states when no separation of the same two spheres on their own produces that switch?",
+        "Is the smallest sphere radius that supports two distinct equilibrium capillary morphologies smaller for a triangle of three spheres than for an isolated pair in the same solvent?"
+      ],
+      "domain": "Physics - interfacial thermodynamics and colloidal soft matter",
+      "motivation": "Density-functional calculations predict a minimum sphere radius for two distinct pair-bridging states, and simulations of confined pairs also find smooth filling for small spheres. A third wetting surface could stabilize a common water-rich interface even when curvature allows each pair of films to merge smoothly. Establishing a radius interval with this property would identify the three-particle cluster as the smallest unit capable of switching the solvent morphology and, with it, the capillary cohesion.",
+      "presuppositions": [
+        "Choose one temperature on the demixed side, for example 0.010 K above the measured lower consolute temperature, and equilibrate the lutidine-rich phase with a distant flat interface. Measure the bulk correlation length ξ there and verify preferential wetting on the actual silica. Keep the sample boundaries and bulk interface far beyond the cluster.",
+        "Compare the triangle and each of its three isolated pairs at fixed sphere positions, with the same surface preparation, bath chemical potentials and local temperature. Vary the surface gap h through the full filling crossover, with both fully separated films and a connected bridge as endpoints. Check for local optical heating and track actual gaps so collective bead motion cannot imitate a switch.",
+        "Distinct equilibrium states must interconvert in stationary measurements. Identify their morphologies in three dimensions, including possible partially bridged or asymmetric states. A finite observation window that cannot resolve the stationary probabilities gives only a bound."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum number of curved wetting surfaces required for collective capillary bistability at a given radius.",
+        "deletion_test": "The spheres and solvent would still determine whether a common bridge and separate wetting films are distinct equilibrium states.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: the pair-bridging crossover becomes smooth below a size scale set by interfacial fluctuations and curvature. Move: presupposition inversion, dropping the assumption that a pair is the smallest unit whose state determines capillary cohesion. A third surface can reduce the area cost of a common interface while preserving every pair gap.",
+      "answer_test": "At several radii bracketing the onset of pair bistability, record the water concentration averaged in the same gap volume in both configurations (the region between the facing surfaces within a cylinder of radius R/2 about the line of centers). At fixed geometry infer F(q) = -kBT log P(q) from that continuous concentration. Adjust h to equal integrated basin weights where possible. Count a resolved switch when the barrier from each minimum exceeds 2 kBT and the conditional three-dimensional concentration fields show separate films in one basin and a single connected water-rich domain in the other. The affirmative result is a radius interval with this switch in the triangle while each isolated pair remains single-basin through its filling crossover, using the same resolution. A negative result bounds the width of such an interval in R/ξ, with uncertainty and the sampled radius range. A pair that already switches at another gap, or switching only among partially bridged permutations, does not qualify.",
+      "nearest_prior": "Malijevský explicitly proposed explaining the pair's critical radius, relating the pair bridging distance to a Kelvin construction, and varying the molecular forces (conclusion, arXiv:1503.03262). Malijevský and Parry compared two spheres with two cylinders. Vasilyev et al. varied the confinement of a pair by slit walls. Semprebon et al. found bistability between two and three coalesced pre-existing pendular bridges, including bead contacts. Cheng and Wang compared filled pores and menisci in densely packed two-dimensional assemblies at fixed total composition. None of these papers reports an unbridged/collectively bridged equilibrium switch below the size where an isolated pair loses bistability.",
+      "recommended_solving_method": "A three-dimensional fluctuating Ising-fluid simulation with water-preferring sphere surfaces can first locate candidate radii and gaps using umbrella sampling without imposed triangle symmetry. Test them with trapped silica spheres and calibrated composition imaging, alternating pairs and triangle in the same bath. Larger pairs with known switching establish sensitivity to two basins.",
+      "sources": [
+        {
+          "id": "arxiv:1503.03262",
+          "first_author": "Malijevský",
+          "year": 2015,
+          "title": "Effective interactions between a pair of nanoparticles",
+          "url": "https://arxiv.org/abs/1503.03262"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.92.022407",
+          "first_author": "Malijevský",
+          "year": 2015,
+          "title": "Bridging transitions for spheres and cylinders",
+          "url": "https://doi.org/10.1103/PhysRevE.92.022407"
+        },
+        {
+          "id": "doi:10.1063/5.0005419",
+          "first_author": "Vasilyev",
+          "year": 2020,
+          "title": "Bridging transitions and capillary forces for colloids in a slit",
+          "url": "https://doi.org/10.1063/5.0005419"
+        },
+        {
+          "id": "doi:10.1021/la103062s",
+          "first_author": "Gögelein",
+          "year": 2010,
+          "title": "Controlling the Formation of Capillary Bridges in Binary Liquid Mixtures",
+          "url": "https://doi.org/10.1021/la103062s"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.94.012907",
+          "first_author": "Semprebon",
+          "year": 2016,
+          "title": "Liquid morphologies and capillary forces between three spherical beads",
+          "url": "https://doi.org/10.1103/PhysRevE.94.012907"
+        },
+        {
+          "id": "arxiv:1111.3942",
+          "first_author": "Cheng",
+          "year": 2011,
+          "title": "Spontaneous Formation of Stable Capillary Bridges for Firming Compact Colloidal Microstructures in Phase Separating Liquids: A Computational Study",
+          "url": "https://arxiv.org/abs/1111.3942"
+        }
+      ]
+    },
+    "area": "Physics - interfacial thermodynamics and colloidal soft matter"
+  },
+  "distinct_from_units": [
+    "Q-GEN-32"
+  ],
+  "statement_sha256": "c781775c37933556851899fcd6e35ae9956443e81b074c98d663246567a39cb9"
+}

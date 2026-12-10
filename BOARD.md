@@ -155,6 +155,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | For two initially perpendicular, singly quantized vortex lines in an immiscible binary Bose–Einstein condensate, can shifting the phase of the minority gas in one core by π switch the first encounter from an exchange of… | Physics - quantum fluids and vortex dynamics | waiting for research |  | 0/0 |  |
 | For every fixed simple, 3-vertex-connected, nonbipartite cubic graph B and prime p > 3 coprime to its vertex count, does the probability that a connected random n-sheeted lift of B gains no additional factor of p in its… | Mathematics - algebraic graph theory and arithmetic statistics | waiting for research |  | 0/0 |  |
 | Can every unknown n-bit word be recovered exactly with probability at least 2/3 from polynomially many independent observations, each consisting of the two ordered subsequences obtained by assigning every position indep… | Computer science - information theory and trace reconstruction | waiting for research |  | 0/0 |  |
+| When two expanding rings of the Mediterranean seagrass Posidonia oceanica meet and both growing edges die back, is an arriving seed more likely to establish before an old clone returns than it is behind a single passing… | Biology - seagrass population ecology and clonal demography | waiting for research |  | 0/0 |  |
+| After a Wilson’s phalarope leaves a feeding patch, does a second bird catch more prey in its first few seconds there when the residual water circulation matches the vortex it normally generates than when the circulation… | Biology - behavioral ecology and animal biomechanics | waiting for research |  | 0/0 |  |
+| In adults with adductor laryngeal dystonia, does the probability of a new voice break on the same voiced syllable briefly fall or rise after a previous break has ended, once speaking rhythm and local symptom severity ar… | Medicine - neurolaryngology and motor speech disorders | waiting for research |  | 0/0 |  |
+| During recovery from an attack of primary Raynaud phenomenon, does blood flow return closer together in time on the facing sides of neighboring fingers supplied by the same common digital artery than on equally close fi… | Medicine - vascular medicine and digital microcirculation | waiting for research |  | 0/0 |  |
+| In the lutidine-rich phase of water–2,6-lutidine at coexistence, can three identical water-wet silica spheres held at the vertices of an equilateral triangle switch at equilibrium between separate wetting films and a si… | Physics - interfacial thermodynamics and colloidal soft matter | waiting for research |  | 0/0 |  |
 | For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
 | In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
@@ -256,7 +261,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (242 open)
+**Ask** (248 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -268,7 +273,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
-| | | and 234 more | |
+| | | and 240 more | |
 
 **Answer** (32 open)
 
@@ -327,16 +332,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 10 | 0 | 2 |
-| ask-generate | 54 | 39 | 39 |
-| ask-legibility | 56 | 27 | 27 |
-| ask-research | 195 | 7 | 7 |
+| ask-generate | 55 | 40 | 40 |
+| ask-legibility | 57 | 27 | 27 |
+| ask-research | 200 | 7 | 7 |
 | ask-verify | 22 | 21 | 21 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 113 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 114 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -407,7 +412,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 59 | 15 | 1 |
+| gpt-6.2-astra | 60 | 15 | 1 |
 | claude-fable-5-2 | 28 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

@@ -1,0 +1,67 @@
+{
+  "id": "Q-RES-32-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When two expanding rings of the Mediterranean seagrass Posidonia oceanica meet a",
+  "statement": "When two expanding rings of the Mediterranean seagrass Posidonia oceanica meet and both growing edges die back, is an arriving seed more likely to establish before an old clone returns than it is behind a single passing edge?",
+  "inputs": {
+    "candidate": {
+      "question": "When two expanding rings of the Mediterranean seagrass Posidonia oceanica meet and both growing edges die back, is an arriving seed more likely to establish before an old clone returns than it is behind a single passing edge?",
+      "alternatives": [
+        "At an equal supply of viable seeds, does the loss of two opposing Posidonia growth fronts give seedlings a longer opportunity to found persistent patches than passage of one front?",
+        "Does a collision between Posidonia rings change which generation first reoccupies the seabed by raising the chance that an incoming seed survives two winters before an established clone arrives?"
+      ],
+      "domain": "Biology - seagrass population ecology and clonal demography",
+      "motivation": "Ruiz-Reynés and colleagues documented the disappearance of two colliding fronts in Pollença Bay. They suggested that old ring interiors could refill from clones or new recruits. A collision removes the nearest growing tips on both sides, but the sediment where two fronts were lost may also remain inhospitable for longer. Those processes make opposing predictions about a seed landing at the former line of contact.",
+      "presuppositions": [
+        "Several independent, dated front collisions and comparable single-front sites can be identified, with sufficiently overlapping depths, sediment types and ages since shoot loss.",
+        "Locally produced viable seeds are available and their seedlings can be distinguished from immigrant vegetative fragments and regrowth of mapped adult clones.",
+        "Establishment means that a marked seedling remains rooted and alive through two winters. An adult clone's return means a living shoot of an established genet occupies the same marked quadrat."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether mortality at colliding seagrass fronts gives seed-born plants a demographic advantage over returning clones.",
+        "deletion_test": "Seeds, rhizomes and sediment would still determine which plant takes root first and survives.",
+        "terminal_estimand": "The collision-minus-single-front difference in the probability per arriving seed of two-winter establishment before clonal return.",
+        "clauses": "Each row is an arriving seed with an observed fate in the meadow.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: observed Posidonia front collisions eliminate both advancing fringes (Ruiz-Reynés et al. 2023). Move: pattern continuation from the death of the fringes to succession at their meeting line. Loss of the local growing tips creates a race between arriving seeds and clonal regrowth whose winner is unknown.",
+      "test": "Pair dated collision sites with ground vacated at the same time by an unopposed segment of the same rings. In plots spanning a range of times since dieback, allocate marked viable local seeds from the same families at equal density during the same fruiting season. Record establishment of each seed and genotype shoots entering each plot. Estimate the cumulative probability per seed of surviving two winters with no return of a mapped clone before that endpoint, counting unoccupied plots and lost seeds. Estimate uncertainty across independent collisions. A greater probability per seed of two-winter establishment before clonal return at collision sites supports the hypothesis. Report the difference and its uncertainty alongside the timing of clonal return and seed loss so that these competing events can be distinguished.",
+      "controls": [
+        "Block on pre-event depth, substrate firmness, exposure, vegetation and site. Measure present sulfide, pioneer cover, freely arriving seeds and distance to living rhizomes as potential mechanisms.",
+        "Track naturally arriving seeds and separate vegetative fragments in parallel plots. Use dated imagery and adult genotypes to distinguish a passing edge from erosion or anchor damage."
+      ],
+      "why_it_matters": "A positive effect would identify a way that an old clonal meadow creates sites for a new sexual generation through its own growth and mortality. A negative difference would identify a disadvantage for seed establishment before clonal return. The fate records distinguish faster clonal occupation from poorer seedling survival.",
+      "novelty_check": "The 2023 pulse paper discusses possible new recruits in aging ring interiors. Pereda-Briones et al. tested seedling survival across substrates and wave exposures, and Zenone et al. followed seedlings in anchorage scars. Searches for ring collision, pulse annihilation, gap recruitment, collision-line succession and new genets located no collision-versus-single-front test of demographic replacement.",
+      "recommended_solving_method": "Historical aerial imagery can identify candidate collision sites and reconstruct timing. Tagging, seed-fate observations and genet identification require field work across independent events.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2216024120",
+          "first_author": "Ruiz-Reynés",
+          "year": 2023,
+          "title": "Self-organized sulfide-driven traveling pulses shape seagrass meadows",
+          "url": "https://doi.org/10.1073/pnas.2216024120"
+        },
+        {
+          "id": "doi:10.1016/j.marenvres.2020.105076",
+          "first_author": "Pereda-Briones",
+          "year": 2020,
+          "title": "Influence of biotic and abiotic factors of seagrass Posidonia oceanica recruitment: Identifying suitable microsites",
+          "url": "https://doi.org/10.1016/j.marenvres.2020.105076"
+        },
+        {
+          "id": "doi:10.1016/j.biocon.2025.111032",
+          "first_author": "Zenone",
+          "year": 2025,
+          "title": "Stitching up Posidonia oceanica (L.) Delile anchorage scars using beach-cast seeds: Results of a six-year study",
+          "url": "https://doi.org/10.1016/j.biocon.2025.111032"
+        }
+      ]
+    },
+    "area": "Biology - seagrass population ecology and clonal demography"
+  },
+  "distinct_from_units": [
+    "Q-GEN-32"
+  ],
+  "statement_sha256": "280c5a3b218f88eb4a9d7589f0d01b8abd650d9fc82ff6e95aa639c689970258"
+}

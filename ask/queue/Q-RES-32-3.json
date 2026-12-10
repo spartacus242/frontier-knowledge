@@ -1,0 +1,68 @@
+{
+  "id": "Q-RES-32-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adults with adductor laryngeal dystonia, does the probability of a new voice ",
+  "statement": "In adults with adductor laryngeal dystonia, does the probability of a new voice break on the same voiced syllable briefly fall or rise after a previous break has ended, once speaking rhythm and local symptom severity are matched?",
+  "inputs": {
+    "candidate": {
+      "question": "In adults with adductor laryngeal dystonia, does the probability of a new voice break on the same voiced syllable briefly fall or rise after a previous break has ended, once speaking rhythm and local symptom severity are matched?",
+      "alternatives": [
+        "When a speaker with adductor laryngeal dystonia reaches the same vowel twice, is the next vowel more or less vulnerable in the first second after a resolved break than after fluent voicing?",
+        "Does knowing when a previous adductor voice break ended improve the prediction of the next break beyond the sound being made, its timing in the breath, and the severity of the surrounding speech?"
+      ],
+      "domain": "Medicine - neurolaryngology and motor speech disorders",
+      "motivation": "Frankford and colleagues found that vulnerability differs among voiced sounds. Nash and Ludlow found excess thyroarytenoid muscle activity on words with breaks compared with the same words spoken fluently. Ludlow and colleagues also found reduced inhibition in patients given paired sensory stimuli. Speech therefore supplies a natural distinction that the evoked reflex cannot settle. The larynx can approach the very same vowel after either a resolved spasm or fluent voicing. A short-lived difference in risk would identify a timescale that an account based on the vowel and overall severity misses.",
+      "presuppositions": [
+        "Adults with predominantly adductor breaks can produce the same target both fluently and with a discrete interruption. Coexisting rhythmic voice tremor is assessed separately.",
+        "Two distinct breaks can be recognized after normal voicing resumes. A sustained contraction spanning two targets counts as one episode.",
+        "Speech samples contain enough short and long intervals following both a break and fluent voicing to compare like with like."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the moment-to-moment susceptibility of the human larynx to a dystonic interruption of voicing.",
+        "deletion_test": "A speaker's successive contractions would still fix the answer if the literature vanished.",
+        "terminal_estimand": "The short-minus-long change in next-syllable break risk after a break compared with after fluent voicing.",
+        "clauses": "Each observation is a spoken syllable and the outcome is an involuntary interruption in speech.",
+        "result": "Pass"
+      },
+      "test": "Across repeat visits, record repeated phrases with an identical preceding syllable and target vowel. Randomly vary the cued gap and measure the actual interval from recovered voicing, or the corresponding fluent landmark, to the target. Compare the difference in target-break probability after a broken versus fluent preceding syllable at short (0.25–1 s) and long (2–4 s) intervals. Require restored voicing between events, score each target blind to the earlier audio, and audit skipped targets. Match speaker, phrase, stress, pitch, intensity, respiratory phase, speaking rate and treatment phase. Estimate slow severity from surrounding speech outside the pair in short blocks. Confirm the signed contrast on a second day and in matched continuous speech. A reproducible dip supports a brief period of lower susceptibility, a rise supports clustering, and a confidence interval entirely within a prespecified five-percentage-point band around zero bounds the size of either effect. Wider intervals are inconclusive. Break occurrence itself is observational, so residual motor-state variation can explain an association.",
+      "derivation": "The seed is the excess thyroarytenoid activity Nash and Ludlow recorded during a break on an otherwise identical word. Presupposition inversion replaces independent vulnerability on successive vowels with the possibility that vulnerability changes briefly following the first break.",
+      "preliminary_novelty": "Frankford et al. estimated segment-specific symptom probabilities. Cimino-Knight and Sapienza compared total break counts across repeated passages. Ludlow et al. tested the response to paired nerve stimuli. Searches for interspasm intervals, refractory periods, previous breaks, break clustering and phonetic context did not turn up a study asking about this within-speaker conditional risk after a resolved spontaneous break. This was a preliminary search.",
+      "sources": [
+        {
+          "id": "doi:10.1097/00005537-199604000-00017",
+          "first_author": "Nash",
+          "year": 1996,
+          "title": "Laryngeal muscle activity during speech breaks in adductor spasmodic dysphonia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8614226/"
+        },
+        {
+          "id": "doi:10.1016/j.jvoice.2022.10.002",
+          "first_author": "Frankford",
+          "year": 2025,
+          "title": "Symptom Expression Across Voiced Speech Sounds in Adductor Laryngeal Dystonia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10199961/"
+        },
+        {
+          "id": "doi:10.1177/000348949510401203",
+          "first_author": "Ludlow",
+          "year": 1995,
+          "title": "Abnormalities in Long Latency Responses to Superior Laryngeal Nerve Stimulation in Adductor Spasmodic Dysphonia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7492063/"
+        },
+        {
+          "id": "doi:10.1044/1092-4388(2001/062)",
+          "first_author": "Cimino-Knight",
+          "year": 2001,
+          "title": "Consistency of Voice Produced by Patients With Adductor Spasmodic Dysphonia: A Preliminary Investigation",
+          "url": "https://pubs.asha.org/doi/10.1044/1092-4388%282001/062%29"
+        }
+      ]
+    },
+    "area": "Medicine - neurolaryngology and motor speech disorders"
+  },
+  "distinct_from_units": [
+    "Q-GEN-32"
+  ],
+  "statement_sha256": "551b3a2ffb82edbe4f9f57b5500f7bed92decbcde93d1ec7d7b040df82ede159"
+}

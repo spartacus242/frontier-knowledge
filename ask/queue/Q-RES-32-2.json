@@ -1,0 +1,74 @@
+{
+  "id": "Q-RES-32-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a Wilson’s phalarope leaves a feeding patch, does a second bird catch more",
+  "statement": "After a Wilson’s phalarope leaves a feeding patch, does a second bird catch more prey in its first few seconds there when the residual water circulation matches the vortex it normally generates than when the circulation is reversed, at the same initial prey distribution?",
+  "inputs": {
+    "candidate": {
+      "question": "After a Wilson’s phalarope leaves a feeding patch, does a second bird catch more prey in its first few seconds there when the residual water circulation matches the vortex it normally generates than when the circulation is reversed, at the same initial prey distribution?",
+      "alternatives": [
+        "Can the handedness of a departed Wilson’s phalarope’s feeding vortex determine which later visitor can profit from it, even when no other bird is present?",
+        "For left- and right-spinning Wilson’s phalaropes, does reversing an otherwise identical residual wake reverse which birds gain an early feeding advantage over still water?"
+      ],
+      "domain": "Biology - behavioral ecology and animal biomechanics",
+      "motivation": "Phalaropes lift prey by spinning, and nearby birds with the same spinning preference interfere less often. A departing bird leaves two potentially separable things behind: prey already lifted and moving water. If the latter outlasts the bird, a successor may reinforce a compatible flow and begin capturing additional food sooner.",
+      "presuppositions": [
+        "Individuals have repeatable, measurable spin preferences, and their preferred strokes generate distinguishable signs of water circulation.",
+        "Measurable residual circulation must overlap the observed interval between departure and occupation by a different bird in the field. If it consistently vanishes sooner, this mechanism cannot contribute at those sites.",
+        "Successful prey captures, the three-dimensional prey distribution at entry, and water motion can be measured separately."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the rotation left by one foraging bird affects the next bird’s prey intake.",
+        "deletion_test": "Birds, water and prey still determine capture success after a bird departs.",
+        "terminal_estimand": "The within-bird capture-rate advantage of a matching over a reversed residual vortex during patch entry.",
+        "clauses": "Each row is one bird entering a foraging patch, with actual ingestion as the outcome.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: individuals favor a spin direction and same-direction neighbors interfere less (Gutiérrez and Soriano-Redondo 2020). Move: presupposition inversion, removing simultaneous presence. Once a predecessor leaves, a benefit specific to its circulation can persist only through the altered patch.",
+      "test": "First measure the velocity field after single birds leave, the distribution of natural return intervals for a second bird, and whether real handoffs occur before circulation decays. Measure each recipient’s normal wake in separate solitary bouts. Replay field-strength wakes to a single bird in randomized crossover trials with matched and mirror-reversed rotation, plus a still-water condition. Match the elapsed time and initial prey locations vertically and horizontally across treatments. Count prey swallowed in the first five seconds after entry, including zero catches. The directional claim predicts higher intake in a matching wake than in a mirror-reversed wake, with the favored absolute rotation reversed between left- and right-spinning birds. An additional advantage over still water would establish a net feeding benefit at that prey distribution. An equal benefit in both moving conditions would support direction-independent facilitation.",
+      "controls": [
+        "Verify matched absolute circulation, vertical flow, prey identity and depth distribution at entry in mirrored conditions. Remove visual access to a predecessor and counterbalance patch position, trial order and observer scoring.",
+        "Repeat after measured wake decay and compare naturally observed handoffs to the experimental effect. The sign of an animal’s normal wake is measured directly, independently of the direction it turns its body."
+      ],
+      "why_it_matters": "A directional benefit would give behavioral handedness an ecological consequence that extends beyond a bird’s presence. Flock members could leave feeding opportunities of unequal value to left- and right-spinning successors even without interacting face to face.",
+      "novelty_check": "A 1998 Tweeters exchange speculated about birds spinning together and about prevailing currents. Gutiérrez and Soriano-Redondo studied simultaneous neighbors and, separately, prey stirred up by feeding flamingos. Searches for successor use of vacated vortices, temporal handoffs, handedness and prey availability did not locate a signed predecessor-wake effect at matched prey distributions.",
+      "recommended_solving_method": "Field video and flow measurements can establish whether the handoff exists. A within-bird experiment with measured mirror-image wakes can isolate the contribution of rotation.",
+      "sources": [
+        {
+          "id": "doi:10.1038/384121a0",
+          "first_author": "Obst",
+          "year": 1996,
+          "title": "Kinematics of phalarope spinning",
+          "url": "https://doi.org/10.1038/384121a0"
+        },
+        {
+          "id": "doi:10.1093/beheco/araa101",
+          "first_author": "Gutiérrez",
+          "year": 2020,
+          "title": "Laterality in foraging phalaropes promotes phenotypically assorted groups",
+          "url": "https://doi.org/10.1093/beheco/araa101"
+        },
+        {
+          "id": "doi:10.5253/arde.v106i2.a5",
+          "first_author": "Gutiérrez",
+          "year": 2018,
+          "title": "Wilson's Phalaropes can double their feeding rate by associating with Chilean Flamingos",
+          "url": "https://doi.org/10.5253/arde.v106i2.a5"
+        },
+        {
+          "id": "url:https://tweetersarchives.org/1998/February/19012121Re%20Gray%20Phalarope%20in%20S.A..html",
+          "first_author": "Bowling",
+          "year": 1998,
+          "title": "Re: Gray Phalarope in S.A.",
+          "url": "https://tweetersarchives.org/1998/February/19012121Re%20Gray%20Phalarope%20in%20S.A..html"
+        }
+      ]
+    },
+    "area": "Biology - behavioral ecology and animal biomechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-32"
+  ],
+  "statement_sha256": "98a8b7ef85b046781a240fbe913c6964cd0c6ea8342b84c930fe302a9801abe7"
+}
