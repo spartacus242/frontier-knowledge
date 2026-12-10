@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-2-3",
+ "handle": "spartacus242",
+ "statement_sha256": "e73aef406efb899e784cf93c6e439f5957db1e3d9517f963845881ec1ff59ecb",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 45000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T22:17:38Z",
+ "finished": "2026-12-10T22:18:31Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Menzel numbers the tunnel positions from the junction outward.",
+     "why": "The explanation opens on a notational detail without saying what is being checked or what was found. The verdict 'Partly' and the finding that matters, that the research record was wrong to say the paper has no pair of sequences made of the same elements in swapped order with a common last element, appear only in the note. A reader of this field alone would not learn that a correction is being made, nor which parts of the research record's claim were confirmed."
+    },
+    {
+     "quote": "The Discussion prints a different pair for 33a. Experiment 14 independently settles the design question.",
+     "why": "The discrepancy is asserted but not shown: the reader is not told what pair the Discussion prints, which of the two the checker believes, or whether the pooled test below depends on it. 'The design question' is also undefined at this point, since the claim under check has not been stated."
+    },
+    {
+     "quote": "Figure 5B reports a pooled Fisher test of P = 0.01.",
+     "why": "The sentence does not say what was tested against what, how many bees or choices were pooled, or how well the bees discriminated. An expert cannot tell from it whether bees reliably told the two swapped sequences apart, which is the result on which the comparison with the candidate depends."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the publisher's full text with both supplementary tables and went to the level of single table rows. It confirmed that colour sequences guided flying honeybees to a left or right feeder, that the two positions nearest the junction weighed most, and that there was some evidence of configural learning. It found one statement of the research record incorrect: Table S1 row 16 lists, for experiment 14, a training pair that in flight order is blue, yellow, blue against yellow, blue, blue, that is, an earlier swap followed by a common final colour. Hence 'Partly'. The explanation sets out that pair carefully and adds a second case and the pooled test. Nothing in the explanation misstates what the record did, so I marked it faithful, with two gaps between explanation and note worth recording. The explanation never says that the research record's claim is contradicted, which is the note's main statement. And the two give different caveats: the note says the final colour repeats an earlier one, so the effect of a distinct third cue is not established; the explanation says instead that the penultimate colour alone could specify the turn. Both are sound, but neither field contains both."
+  }
+ ],
+ "legibility": {
+  "reader": "A comparative cognition researcher assessing insect sequence discrimination",
+  "text": "This unit reviews how a source check explained itself. The question under study: in desert ants trained on two homeward routes that share a junction, does the order of the last two views before the junction (A then B, or B then A, each followed by the same final approach X) determine which exit a zero-vector ant takes? The research record cited Menzel (PLoS ONE 2009) and claimed that it shows, in another insect, that signals met in series before a junction control the turn, with the positions nearest the junction weighing most and some evidence of configural learning; that it concerns flying bees with colour signals and a feeder reward; and that it does not use two sequences made of the same two elements in opposite order with a common final element, so it does not isolate order from identity and recency. The checker read the full text and supplementary tables and returned 'Partly'. The first two parts stand. The third is wrong, and the error was mine as the author of the research record, which had read the paper through a summary. Menzel numbers tunnel positions outward from the junction, so a bee passes position 3, then 2, then 1. Experiment 14 trained blue, yellow, blue for a left turn and yellow, blue, blue for a right turn: the same counts of each colour, the first two swapped, and the same last colour. That is the candidate's ABX against BAX with X equal to one of the two elements. The checker reports a second such pair in experiment 33a, with a discrepancy between the table and the Discussion that it does not resolve, and a pooled Fisher test with P = 0.01 for this class of pairs in Figure 5B; its record does not give the proportion of correct choices. Two caveats follow from the record. The final colour repeats an earlier colour, so this is not a test with a distinct third cue. And the colour at position 2, the last but one, by itself predicts the turn, so success shows that a signal one step back controls the choice, not that the whole order is remembered. The second caveat applies equally to the candidate's design, where the view just before X also differs between the routes. The consequence for the question, in my judgment and not the checker's: the design is not new for insects in general, since honeybees have been shown a pair of this form, and what remains unasked is whether walking, homing ants with route views do the same, given that wood ants mostly failed a simpler version. I read the checker's record in full and did not reopen the paper or its tables in this unit. The explanation is exact about the sequences and worth having, but it never states the claim, the verdict or the correction, and leaves a discrepancy and a test result unexplained, so I marked it partly clear; it is faithful, in that nothing it says departs from what the record did."
+ }
+}
