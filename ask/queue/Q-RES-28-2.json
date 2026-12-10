@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-28-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a moving prey cue crosses a fixed point in a ray spider's strike path, does",
+  "statement": "When a moving prey cue crosses a fixed point in a ray spider's strike path, does the spider advance or delay web release by the change in the time its capture silk takes to reach that point?",
+  "inputs": {
+    "candidate": {
+      "question": "When a moving prey cue crosses a fixed point in a ray spider's strike path, does the spider advance or delay web release by the change in the time its capture silk takes to reach that point?",
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.249237",
+          "title": "Directional web strikes are performed by ray spiders in response to airborne prey vibrations",
+          "first_author": "Sarah I. Han",
+          "year": 2024,
+          "url": "https://doi.org/10.1242/jeb.249237"
+        },
+        {
+          "id": "doi:10.1007/s00359-021-01475-5",
+          "title": "Slingshot spiders build tensed, underdamped webs for ultrafast launches and speedy halts",
+          "first_author": "Elio J. Challita",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00359-021-01475-5"
+        }
+      ],
+      "alternatives": [
+        "Does a ray spider allow for the travel time of its own web when intercepting a moving insect?",
+        "How closely does a ray spider's launch lead track changes in silk travel time across the same moving target's path?"
+      ],
+      "domain": "Biology - sensory ecology and animal biomechanics",
+      "motivation": "Han and Blackledge found that Theridiosoma gemmosum launched at tethered mosquitoes before contact during approaches at about 1 cm/s (JEB 2024, doi:10.1242/jeb.249237). At that speed the mosquito barely moves during a strike. Challita and colleagues linked silk stiffness and drag to launch dynamics in slingshot spiders (2021, doi:10.1007/s00359-021-01475-5). With a target crossing laterally, a slower web may require earlier release. Use two calibrated web travel times with comparable resting geometry and reach, and let the spider experience both. Drive a mosquito-strength wingbeat cue past the same point in both directions at two speeds. Match vibration amplitude and phase at the leg contacts and airborne motion near the body between web states for each trajectory. Measure launch lead relative to crossing time, including missed launches, and report withheld launches separately. After accounting for any change in response latency to a stationary cue, divide the shift in lead by the independently measured difference in silk travel time. A ratio near one indicates full compensation, zero indicates absent compensation, and intermediate values measure partial compensation. Greater lead distance at higher crossing speed is an independent prediction.",
+      "presuppositions": [
+        "The spider can respond to a laterally moving, mosquito-strength cue at speeds where both capture and escape are possible.",
+        "Two web states can differ in travel time while overlapping in resting geometry, final reach and prey-induced signals at the spider. A stationary cue provides a check for a general delay change.",
+        "The target follows a known trajectory, enabling calculation of its crossing time after interception or a miss. Web travel time is calibrated independently of the spider's decision to release.",
+        "A compensatory shift establishes a behavioral rule and leaves the internal sensory mechanism open."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a foraging spider times web release when the silk travels at different speeds to the prey crossing point.",
+        "deletion_test": "The spider and moving silk would still determine when release and interception occur without any records.",
+        "result": "Pass"
+      }
+    },
+    "area": "Biology - sensory ecology and animal biomechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-28"
+  ],
+  "statement_sha256": "c206edb4d82a3a1db2639be4a7ad3f663e07b9c8b50def633642a91bb5df2cb9"
+}

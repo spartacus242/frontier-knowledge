@@ -130,6 +130,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | At matched initial leaflet state and matched subsequent main-lumen flow and pressure histories, does circulation left in a bicuspid leg-vein valve sinus by the preceding pulse shift the onset of leaflet closure? | Medicine - venous valve hemodynamics | waiting for research |  | 0/0 |  |
 | At the same resting glottal gap and surface-fluid load, does a mucus bridge spanning the vocal folds after a pause raise the pressure for sustained phonation, or only the brief pressure required to first separate the fo… | Medicine - laryngeal physiology | waiting for research |  | 0/0 |  |
 | After a two-stage drive makes a colloidal bead recoil first toward one side and later past its release point toward the other, can increasing the distance to two symmetric targets reverse which target is more likely to … | Physics - experimental nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
+| After growing wheat coleoptiles are tilted successively in four compass directions and returned upright, does reversing their clockwise order reverse a component of the axial twist retained in the same tissue six hours … | Biology - plant gravitropism and growth mechanics | waiting for research |  | 0/0 |  |
+| When a moving prey cue crosses a fixed point in a ray spider's strike path, does the spider advance or delay web release by the change in the time its capture silk takes to reach that point? | Biology - sensory ecology and animal biomechanics | waiting for research |  | 0/0 |  |
+| In a rigid three-dimensional pore network drained monotonically from wetting saturation to capillary pressure P1, must every pore center recover its original fluid after a quasistatic excursion down to P2 and back to P1… | Physics - capillarity and flow in porous media | waiting for research |  | 0/0 |  |
+| In an uncompressed chain of beads with identical Hertzian contacts and masses m and 2m, does ordering the masses by the binary Rudin–Shapiro sequence change the long-time growth exponent of the mean-square distance trav… | Physics - granular matter and nonlinear wave transport | waiting for research |  | 0/0 |  |
+| In the stationary critical Erdős–Rényi graph G(n,1/n), do the ranked component sizes divided by n^(2/3) converge to the same process on the same time scale when each vertex independently refreshes all its incident edges… | Mathematics - probability and critical random graphs | waiting for research |  | 0/0 |  |
 | For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled positi… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge j… | Mathematics - probabilistic coding theory | waiting for research |  | 0/0 |  |
 | In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
@@ -236,7 +241,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (219 open)
+**Ask** (225 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -248,7 +253,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
-| | | and 211 more | |
+| | | and 217 more | |
 
 **Answer** (32 open)
 
@@ -307,16 +312,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 10 | 0 | 2 |
-| ask-generate | 50 | 35 | 35 |
-| ask-legibility | 52 | 26 | 26 |
-| ask-research | 175 | 7 | 7 |
+| ask-generate | 51 | 36 | 36 |
+| ask-legibility | 53 | 26 | 26 |
+| ask-research | 180 | 7 | 7 |
 | ask-verify | 22 | 21 | 21 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 108 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 109 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -386,7 +391,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 55 | 15 | 1 |
+| gpt-6.2-astra | 56 | 15 | 1 |
 | claude-fable-5-2 | 27 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

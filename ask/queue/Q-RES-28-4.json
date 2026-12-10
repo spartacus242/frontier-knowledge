@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-28-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an uncompressed chain of beads with identical Hertzian contacts and masses m ",
+  "statement": "In an uncompressed chain of beads with identical Hertzian contacts and masses m and 2m, does ordering the masses by the binary Rudin–Shapiro sequence change the long-time growth exponent of the mean-square distance traveled by impact energy relative to independent, equally probable masses?",
+  "inputs": {
+    "candidate": {
+      "question": "In an uncompressed chain of beads with identical Hertzian contacts and masses m and 2m, does ordering the masses by the binary Rudin–Shapiro sequence change the long-time growth exponent of the mean-square distance traveled by impact energy relative to independent, equally probable masses?",
+      "alternatives": [
+        "Can two granular chains with identical mass correlations at every separation spread an impact with different exponents?",
+        "Does the apparent universality of strongly nonlinear energy spreading extend to a deterministic mass sequence with the same two-point statistics as random disorder?"
+      ],
+      "domain": "Physics - granular matter and nonlinear wave transport",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevE.93.022902",
+          "title": "Superdiffusive transport and energy localization in disordered granular crystals",
+          "first_author": "Martínez",
+          "year": 2016,
+          "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.93.022902"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.79.020203",
+          "title": "Kinematic diffraction is insufficient to distinguish order from disorder",
+          "first_author": "Baake",
+          "year": 2009,
+          "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.79.020203"
+        }
+      ],
+      "motivation": "Martínez et al. (2016, doi:10.1103/PhysRevE.93.022902) found similar energy-spreading exponents in uncompressed chains with independent disorder and two random-dimer arrangements. Baake and Grimm (2009, doi:10.1103/PhysRevB.79.020203) showed that the binary Rudin–Shapiro sequence has the same autocorrelation as independent fair signs despite its deterministic order. Their combination isolates order beyond pairs in a medium with no linear restoring force at zero compression. Distinct limiting exponents would show that higher-order mass correlations can change the transport law. A common exponent, even with different early pulse shapes, would extend the observed scaling to this deterministic hierarchy.",
+      "presuppositions": [
+        "At rest the equal-diameter beads just touch. Their common elastic force is proportional to overlap to the three-halves power and vanishes when contacts open. Mass is varied independently of the contact surfaces and stiffness. There is no foundation, static load, friction or bulk damping in the target limit.",
+        "Starting with the other beads at rest, a single interior bead receives the same kinetic energy and direction of impulse in each trial. The response is averaged over origins in the deterministic sequence and over independent random arrangements in the comparison chain.",
+        "For each trial the observable is the second spatial moment about the launch site, weighting each bead by its fraction of the total energy and assigning half of each contact energy to each neighboring bead. Distances are in initial bead spacings. Average this moment before taking its logarithmic growth exponent.",
+        "Take increasing chain length before long time. A difference in prefactors, an early crossover or an end reflection cannot establish distinct exponents. If the logarithmic slope has no limiting exponent, that is a separate answer about the proposed scaling law."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how nonlinear contacts carry energy through two mass arrangements with identical two-point statistics.",
+        "deletion_test": "The masses and contact forces would still fix the spreading of mechanical energy after an impact.",
+        "result": "Pass"
+      }
+    },
+    "area": "Physics - granular matter and nonlinear wave transport"
+  },
+  "distinct_from_units": [
+    "Q-GEN-28"
+  ],
+  "statement_sha256": "72f99f58c6299287acff3d1a129a53a5ede26affbd34cc3e327a4ae1851ff2e0"
+}

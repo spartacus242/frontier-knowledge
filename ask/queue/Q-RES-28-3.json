@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-28-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a rigid three-dimensional pore network drained monotonically from wetting sat",
+  "statement": "In a rigid three-dimensional pore network drained monotonically from wetting saturation to capillary pressure P1, must every pore center recover its original fluid after a quasistatic excursion down to P2 and back to P1 if P2 lies inside the preceding pressure range and every fluid region stays hydraulically connected to its own reservoir throughout?",
+  "inputs": {
+    "candidate": {
+      "question": "In a rigid three-dimensional pore network drained monotonically from wetting saturation to capillary pressure P1, must every pore center recover its original fluid after a quasistatic excursion down to P2 and back to P1 if P2 lies inside the preceding pressure range and every fluid region stays hydraulically connected to its own reservoir throughout?",
+      "alternatives": [
+        "Can a porous solid forget which liquid occupied a pore during a nested pressure cycle even when neither liquid was ever trapped?",
+        "Does uninterrupted access to both pressure reservoirs guarantee microscopic return-point memory when the interface can branch around solid obstacles?"
+      ],
+      "domain": "Physics - capillarity and flow in porous media",
+      "sources": [
+        {
+          "id": "doi:10.1038/s42005-020-00492-1",
+          "title": "The origin of hysteresis and memory of two-phase flow in disordered media",
+          "first_author": "Holtzman",
+          "year": 2020,
+          "url": "https://www.nature.com/articles/s42005-020-00492-1"
+        },
+        {
+          "id": "doi:10.1038/s41598-017-05204-4",
+          "title": "Dynamics of snap-off and pore-filling events during two-phase fluid flow in permeable media",
+          "first_author": "Singh",
+          "year": 2017,
+          "url": "https://www.nature.com/articles/s41598-017-05204-4"
+        }
+      ],
+      "motivation": "Holtzman et al. (2020, doi:10.1038/s42005-020-00492-1) found exact return of a modeled interface described by a single height at each lateral position. Singh et al. (2017, doi:10.1038/s41598-017-05204-4) resolved snap-off and pressure changes in isolated liquid clusters. A branched front in a three-dimensional network can have several menisci while both fluids still communicate with their reservoirs. A reproducibly different fluid at one pore center at the second P1, with connectivity verified even during jumps and the effect persisting as the drive slows, would establish a way to lose capillary memory without trapping. A comparison principle covering these connected configurations would identify when pore-by-pore memory survives beyond a single front.",
+      "presuppositions": [
+        "Two immiscible, effectively incompressible liquids displace one another in a rigid, uniformly wetting solid with stable surface properties and negligible contact-angle hysteresis, gravity, inertia and mass transfer.",
+        "Capillary pressure is the nonwetting reservoir pressure minus the wetting reservoir pressure. It first rises from P0 to P1 on primary drainage from full wetting saturation, then falls to P2 and rises to P1, with P0 < P2 < P1. The fluids relax at each pressure and the endpoints lie away from instability thresholds.",
+        "Every component of each phase present has a hydraulic path to its reservoir during preparation and both legs of the excursion, including rapid rearrangements. Film connections count if they transmit pressure on the equilibration timescale. A loop with unresolved connectivity cannot supply a counterexample.",
+        "The pressure range includes pore-invasion events. The identity of the liquid occupying each pore center can be resolved at both visits to P1, with the centers chosen geometrically before cycling."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the return of the fluid occupying each pore when the applied capillary pressure returns to a previous maximum.",
+        "deletion_test": "The liquids and pore walls would still determine which phase occupies each pore after the excursion.",
+        "result": "Pass"
+      }
+    },
+    "area": "Physics - capillarity and flow in porous media"
+  },
+  "distinct_from_units": [
+    "Q-GEN-28"
+  ],
+  "statement_sha256": "f1e9a48f0d87b3e748ce5668c19ac12261f09ae47a7838ee37f33e807177426a"
+}
