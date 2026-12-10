@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-5-1",
+ "handle": "spartacus242",
+ "statement_sha256": "99bc6de025640b77a478495ce9f53249a3a98706e91cc1ed0f8f6176bce38e7a",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T02:18:00Z",
+ "finished": "2026-12-10T02:25:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "I checked the scale of the convergence in Theorem 1 and the symmetry used in Proposition 6.1.",
+     "why": "The paper is not named, the claim under check is not stated, and Proposition 6.1 is referred to without saying what it asserts. From the rest of the text and the record's locus it is the time-shift symmetry of the finite network; an expert would want it stated, since it is the fact that makes the question's two interior windows each have the known limit."
+    },
+    {
+     "quote": "The process limit therefore describes windows at several fixed local times together.",
+     "why": "This is a refinement of the research record's phrase 'one window at a time' and it is not marked as one. The theorem is a process-level limit, so it does give joint laws of several windows, provided their offsets are fixed on the local time scale of order n swaps. The explanation states the fact but not that it sharpens what the research record said, nor that the verdict is nonetheless 'Supports'."
+    },
+    {
+     "quote": "In time, the finite-network symmetry gives a different conclusion: shifting a consecutive block of swaps preserves the law of that block, so it identifies either window viewed on its own.",
+     "why": "'A different conclusion' from what, and 'identifies' as what? The intended meaning is that spatial separation yields asymptotic independence inside the limit, whereas the time symmetry only shows that each interior window, taken alone, has the same law as a window at the start, and says nothing about the pair. The sentence needs that contrast spelled out."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the full 39-page paper, located Theorem 1, the spatial mixing proposition and Proposition 6.1 on time shifts, quoted the statement of mixing and stationary increments, and found that the paper supports the research record: convergence about one bulk centre, independence only as spatial mixing of the limit, and no joint law for two windows at one bond separated by a positive fraction of all swaps. It adds two things the research record lacked: the theorem covers several windows at fixed local-time offsets, and the paper itself contains the time-shift symmetry of the finite network. The explanation conveys all of this and matches the note; it does not name the paper or the verdict."
+  }
+ ],
+ "legibility": {
+  "reader": "A probabilist studying local limits of random sorting networks.",
+  "text": "This unit reviews how a source check explained itself. The question under study: in a uniform n-wire sorting network with N = n(n-1)/2 swaps, do the local swap processes at the middle bond in windows centred at swaps N/4 and 3N/4 converge jointly to two independent copies of the local limit? The research record cited Angel, Dauvergne, Holroyd and Virag (arXiv:1702.08368), of which it had read the first part, and said the theorem treats one window at a time, has independence only as spatial mixing of the limit, and gives no joint limit for windows a macroscopic time apart. It also flagged that it had not verified, from a source it opened, the stationarity needed to move the theorem from the start of the network to interior times. The checker read the whole paper and returned 'Supports'. Theorem 1 is a process-level limit around one sequence of bulk centres, with time scaled so that a fixed local interval is of order n swaps. Because it is a limit of the whole local process, it does give the joint law of several windows whose time offsets are fixed on that local scale; 'one window' should be read as 'one bounded neighbourhood in local space and time'. The spatial mixing proposition gives asymptotic independence of far-apart spatial translates within the limit. Proposition 6.1 uses a symmetry of the finite network: a consecutive block of swaps, shifted in time, has the same law. This closes the research record's flag, since it shows each of the two interior windows alone has the same limit as a window at the start. What it does not do is say anything about the two blocks together. The separation N/2 is of order n^2 swaps, which is infinite on the local time scale of order n, so the pair lies outside the process convergence, and stationary increments of the limit do not imply decorrelation at such distances. The candidate's joint limit is therefore not in the paper. I read the checker's record in full and compared its explanation with its note and locus; I did not reopen the paper. The explanation is accurate and makes the right distinction between local and macroscopic time, but it does not name the paper, state what Proposition 6.1 says, or flag its refinement of 'one window at a time', so I marked it partly clear and faithful."
+ }
+}
