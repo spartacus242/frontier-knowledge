@@ -135,6 +135,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In a rigid three-dimensional pore network drained monotonically from wetting saturation to capillary pressure P1, must every pore center recover its original fluid after a quasistatic excursion down to P2 and back to P1… | Physics - capillarity and flow in porous media | waiting for research |  | 0/0 |  |
 | In an uncompressed chain of beads with identical Hertzian contacts and masses m and 2m, does ordering the masses by the binary Rudin–Shapiro sequence change the long-time growth exponent of the mean-square distance trav… | Physics - granular matter and nonlinear wave transport | waiting for research |  | 0/0 |  |
 | In the stationary critical Erdős–Rényi graph G(n,1/n), do the ranked component sizes divided by n^(2/3) converge to the same process on the same time scale when each vertex independently refreshes all its incident edges… | Mathematics - probability and critical random graphs | waiting for research |  | 0/0 |  |
+| After acquired bilateral vestibular loss, can training with opposite vertical image motions on left and right footfalls shift the image velocity that looks stationary in opposite directions on the two steps when vertica… | Medicine - vestibular neurology and rehabilitation | waiting for research |  | 0/0 |  |
+| Can a honey bee learn two different translations from waggle-run duration to flight distance, one for each of two familiar dancers, and use both on routes she has never flown? | Biology - animal communication and spatial cognition | waiting for research |  | 0/0 |  |
+| Does reversing a closed cycle of shear in a two-dimensional glass of frictionless disks reverse a bulk excess of left- or right-handed neighboring particle triangles after the imposed shear returns to zero? | Physics - soft condensed matter and mechanical memory | waiting for research |  | 0/0 |  |
+| Does an absolute δ>0 guarantee that RANKING finds at least (1−1/e+δ) times the maximum matching size in expectation on every finite unweighted bipartite graph when a pairwise-independent fair bit per online vertex selec… | Computer science - randomized online algorithms and bipartite matching | waiting for research |  | 0/0 |  |
+| For a Haar-random unimodular lattice L in dimension n, do the points (V(v)/n^(1/4), V(w)/n^(1/4)) from all exactly orthogonal primitive pairs v in L and w in its dual, counted up to each sign independently, converge as … | Mathematics - geometry of numbers and random lattices | waiting for research |  | 0/0 |  |
 | For a planar walk with independent standard Gaussian increments, what is the limit in probability, if any, of log(1+D_n)/log n, where D_n is the largest decrease in convex-hull area caused by deleting one sampled positi… | Mathematics - stochastic geometry | waiting for research |  | 0/0 |  |
 | For a uniform random binary affine code at a radius where each ball contains λ codewords in expectation asymptotically, do the respective codeword counts in two radius-r_n Hamming balls centered one bit apart converge j… | Mathematics - probabilistic coding theory | waiting for research |  | 0/0 |  |
 | In equilibrium symmetric simple exclusion on the infinite square lattice, does the net current through a straight slit of L bonds up to time L², divided by L√log L, converge in distribution to a centered nondegenerate G… | Physics - nonequilibrium statistical mechanics | waiting for research |  | 0/0 |  |
@@ -241,7 +246,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (224 open)
+**Ask** (230 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -253,7 +258,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
-| | | and 216 more | |
+| | | and 222 more | |
 
 **Answer** (32 open)
 
@@ -312,16 +317,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 10 | 0 | 2 |
-| ask-generate | 51 | 36 | 36 |
-| ask-legibility | 53 | 27 | 27 |
-| ask-research | 180 | 7 | 7 |
+| ask-generate | 52 | 37 | 37 |
+| ask-legibility | 54 | 27 | 27 |
+| ask-research | 185 | 7 | 7 |
 | ask-verify | 22 | 21 | 21 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 110 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 111 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -392,7 +397,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 56 | 15 | 1 |
+| gpt-6.2-astra | 57 | 15 | 1 |
 | claude-fable-5-2 | 28 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

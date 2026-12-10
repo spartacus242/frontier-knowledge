@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-29-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does reversing a closed cycle of shear in a two-dimensional glass of frictionles",
+  "statement": "Does reversing a closed cycle of shear in a two-dimensional glass of frictionless disks reverse a bulk excess of left- or right-handed neighboring particle triangles after the imposed shear returns to zero?",
+  "inputs": {
+    "candidate": {
+      "question": "Does reversing a closed cycle of shear in a two-dimensional glass of frictionless disks reverse a bulk excess of left- or right-handed neighboring particle triangles after the imposed shear returns to zero?",
+      "alternatives": [
+        "Does a closed circle in the two independent shear components imprint its sense of rotation on the geometry of nearest-neighbor triples after the box returns to its original shape?",
+        "Can two disk glasses with the same composition, density and final strain retain mirror-opposite local structures solely because they traversed the same strain loop in opposite orders?"
+      ],
+      "domain": "Physics - soft condensed matter and mechanical memory",
+      "motivation": "Lindeman found that the order of two shear deformations changes how a small granular packing responds to subsequent deformation. Engel and colleagues recovered deformation amplitude from static order in models of bistable elements. Neither result establishes whether an unloaded glass of achiral particles acquires a preferred handedness in the plane. Such a bias survives averaging over arbitrarily rotated samples, whereas a preferred shear axis does not.",
+      "presuppositions": [
+        "The test system is a two-dimensional, equimolar disordered mixture of repulsive, frictionless harmonic disks with diameter ratio 1.4, at area fraction 0.90. Training starts from isotropically quenched states without imposed handedness.",
+        "Specify the box by F = exp(E), where E is symmetric and traceless with components E11 = -E22 and E12 = E21. A circle in (E11,E12) at fixed radius rotates the principal axes without imposing rigid-body rotation. Each run begins and ends at F = I.",
+        "'Handedness' refers to the planar signed orientation of scalene neighbor triples, not the three-dimensional chirality of a disk. A random packing can contain both signs without a macroscopic excess.",
+        "Returning the cell to its original shape removes the imposed shear strain. The packing remains at fixed area fraction and may carry residual pressure or shear stress."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the geometry retained by an unloaded disordered solid after deformation.",
+        "deletion_test": "The disk configurations would still fix the answer.",
+        "terminal_estimand": "The bulk excess of one triangle orientation induced by the sense of shear rotation.",
+        "clauses": "One row is a packing. Particle arrangements carry the effect.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Lindeman observed that multidimensional shear memories depend on the order of deformation. Move: symmetry and its breaking. Reflect the entire loading trajectory while preserving all strain amplitudes and the final box. Why the question follows: reflection permits a sign-changing memory without supplying particles of either handedness.",
+      "answer_test": "Split initially identical periodic packings into copies. Ramp radially to a circle of log-strain radius 0.02, 0.04 or 0.06, cycle clockwise or counterclockwise until stroboscopic statistics stabilize, then return on the same radial segment and minimize energy. Average over random starting phases. For each Delaunay triangle order the vertices A,B,C by increasing length of the opposite side and take the sign of (B-A) cross (C-A), excluding ties by the same rule in all arms. This scalar is unchanged by rotations and changes sign in a mirror. For each packing average that sign, then take half the contrast between the two training senses. Estimate its large-size limit over independent packings and progressively smaller strain steps. A nonzero limit at any declared radius, with opposite signs in the two arms, supports a bulk imprint. If simultaneous 95% intervals confine all three limits to +/-0.01, they exclude a one-percentage-point excess in mean sign at those radii. That null concerns this three-particle order; higher-order correlations remain open.",
+      "controls": "Use periodic boundaries, identical ramps and relaxation, independent quenches, a randomly rotated training frame, an undeformed arm and a one-axis retraced cycle. Check the sign statistic on a configuration and its exact mirror and verify ordinary amplitude memory in the same material. Test convergence with waiting cycles, system size and strain-step refinement. Independent preparations are the statistical replicates.",
+      "importance": "A positive result would identify a rotationally invariant structural memory written into an isotropic amorphous solid using only a sequence of strains. A tight null alongside ordinary path memory would constrain theories that describe this memory through the handed geometry of nearest-neighbor triangles.",
+      "recommended_solving_method": "An AI agent could implement the athermal quasistatic disk dynamics, mirror checks and size extrapolation. Independent simulations or observations in low-friction packings could test the mechanism.",
+      "prior_art": "The closest packing experiment used mixed and alternating cycles and read the stored amplitude by deforming the sample again. The closest static calculation concerns the amplitude of past deformation in bistable networks. Neither reported a bulk signed excess of neighbor triangles following reversal of a closed strain path.",
+      "sources": [
+        {
+          "first_author": "Chloe W. Lindeman",
+          "year": 2025,
+          "title": "Multi-dimensional memory in low-friction granular materials",
+          "url": "https://doi.org/10.1039/D5SM00470E",
+          "id": "doi:10.1039/D5SM00470E"
+        },
+        {
+          "first_author": "Ori Engel",
+          "year": 2026,
+          "title": "Structural signatures of memory in amorphous solids",
+          "url": "https://doi.org/10.1088/1367-2630/ae861f",
+          "id": "doi:10.1088/1367-2630/ae861f"
+        }
+      ]
+    },
+    "area": "Physics - soft condensed matter and mechanical memory"
+  },
+  "distinct_from_units": [
+    "Q-GEN-29"
+  ],
+  "statement_sha256": "1bea301095cf2236581fe89234b9e36f2ecf1d1e996d5cbf7eba4e4cb8300faf"
+}

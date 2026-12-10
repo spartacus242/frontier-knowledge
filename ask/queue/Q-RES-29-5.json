@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-29-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a Haar-random unimodular lattice L in dimension n, do the points (V(v)/n^(1/",
+  "statement": "For a Haar-random unimodular lattice L in dimension n, do the points (V(v)/n^(1/4), V(w)/n^(1/4)) from all exactly orthogonal primitive pairs v in L and w in its dual, counted up to each sign independently, converge as n grows to a homogeneous Poisson point process of intensity e√(2π)/4, where V(x) is the volume of the ball of radius ‖x‖?",
+  "inputs": {
+    "candidate": {
+      "question": "For a Haar-random unimodular lattice L in dimension n, do the points (V(v)/n^(1/4), V(w)/n^(1/4)) from all exactly orthogonal primitive pairs v in L and w in its dual, counted up to each sign independently, converge as n grows to a homogeneous Poisson point process of intensity e√(2π)/4, where V(x) is the volume of the ball of radius ‖x‖?",
+      "alternatives": [
+        "When the two ball volumes range up to order n^(1/4), do counts of short perpendicular primal and dual vector pairs in disjoint volume rectangles become independent Poisson variables with means proportional to area?",
+        "Do the shortest incidences between primitive lattice lines and primitive lattice hyperplanes have a planar Poisson limit when both their determinant cutoffs are expressed in ball-volume coordinates?"
+      ],
+      "domain": "Mathematics - geometry of numbers and random lattices",
+      "motivation": "Short vector lengths in a high-dimensional lattice and its dual have independent Poisson limits in fixed volume windows, although all their mutual inner products are integers. A zero inner product records a primitive lattice line lying inside a primitive lattice hyperplane. Kim's flag mean formula gives an expected count tending to ab·e√(2π)/4 when the two ball-volume bounds are a n^(1/4) and b n^(1/4). The distribution would tell us whether the first exact incidences appear independently or concentrate in lattices carrying many related short vectors.",
+      "presuppositions": [
+        "L has the normalized Haar law on SL_n(R)/SL_n(Z), and L* consists of vectors w with w·x integral for every x in L.",
+        "A primitive vector is nonzero and is not a positive integer multiple, by a factor ≥2, of a vector in the same lattice. The four sign choices (±v,±w) form one incidence. Primal and dual coordinates keep their order.",
+        "Writing κ_j for the Euclidean unit j-ball volume, V(x)=κ_n‖x‖^n. Counts use separate cutoffs on the two coordinates. A pair contributes one point even when another incidence shares its primal or dual vector."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about when the shortest vectors of a random lattice and its dual satisfy their first exact orthogonality relations, and how those relations cluster.",
+        "deletion_test": "Sampling a unimodular lattice determines all of its short vectors, their inner products, and the law of the resulting incidences without any record of previous samples.",
+        "result": "Pass"
+      },
+      "answer_test": "For each finite family of disjoint bounded half-open rectangles in [0,∞)^2, prove joint convergence of their counts to independent Poisson variables of means e√(2π)/4 times their areas, or exhibit a family and a joint count event for which this convergence fails.",
+      "derivation": "Seed: Kim's Theorem 5 counts primitive flags of ranks (1,n−1) in expectation. Move: pattern continuation from individual rare incidences to the distribution of all incidences at the first scale with finite positive intensity. Why the question follows: several flags can share a short line or hyperplane, so the one-flag mean leaves open whether typical lattice samples realize the predicted Poisson law.",
+      "recommended_solving_method": "Expand mixed factorial moments using the lattice-and-dual mean formula. Separate pairs sharing vertices from distinct pairs before estimating the contribution of integer inner-product matrices with prescribed zeros. An agent can check the lower moments symbolically.",
+      "sources": [
+        {
+          "first_author": "Seungki Kim",
+          "year": 2022,
+          "title": "Mean value formulas on sublattices and flags of the random lattice",
+          "url": "https://doi.org/10.1016/j.jnt.2022.03.013",
+          "id": "doi:10.1016/j.jnt.2022.03.013"
+        },
+        {
+          "first_author": "Andreas Strömbergsson",
+          "year": 2022,
+          "title": "On a mean value formula for multiple sums over a lattice and its dual",
+          "url": "https://arxiv.org/abs/2211.05454",
+          "id": "arxiv:2211.05454"
+        }
+      ]
+    },
+    "area": "Mathematics - geometry of numbers and random lattices"
+  },
+  "distinct_from_units": [
+    "Q-GEN-29"
+  ],
+  "statement_sha256": "7437880735f5b683ae7a4be9c1b865eeada61a3eecbc50bd57d53eaafa4f8f1f"
+}

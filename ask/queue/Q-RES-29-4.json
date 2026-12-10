@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-29-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does an absolute δ>0 guarantee that RANKING finds at least (1−1/e+δ) times the m",
+  "statement": "Does an absolute δ>0 guarantee that RANKING finds at least (1−1/e+δ) times the maximum matching size in expectation on every finite unweighted bipartite graph when a pairwise-independent fair bit per online vertex selects its early or late arrival phase and each phase follows a fixed adversarial order?",
+  "inputs": {
+    "candidate": {
+      "question": "Does an absolute δ>0 guarantee that RANKING finds at least (1−1/e+δ) times the maximum matching size in expectation on every finite unweighted bipartite graph when a pairwise-independent fair bit per online vertex selects its early or late arrival phase and each phase follows a fixed adversarial order?",
+      "alternatives": [
+        "Can higher-order dependence among fair, pairwise-independent early/late assignments drive RANKING's worst-case expected matching ratio down to the adversarial-order bound 1−1/e?",
+        "Is randomizing the phase of every pair of requests independently enough, on its own, to give RANKING a uniform advantage over its guarantee for unrestricted arrival orders?"
+      ],
+      "domain": "Computer science - randomized online algorithms and bipartite matching",
+      "motivation": "Peng and Tang prove a 0.6656 guarantee with mutually independent early/late assignments. Their proof fixes the arrival times of the other vertices before averaging over one arrival. Pairwise independence allows those times together to determine that vertex's bit. Fair pairwise-independent bits for n vertices can be generated using O(log n) random bits. A positive answer would thus give an explicit inexpensive source of arrival randomness that improves irrevocable online allocation, while a negative answer would locate a failure invisible in every two-request marginal. Peng and Tang also ask how little arrival randomness can suffice. Here the guarantee must hold for every fair pairwise-independent phase law, including adversarial choices among such laws.",
+      "presuppositions": [
+        "The graph, one total order of the online vertices for each phase, and the joint law of all phase bits are fixed before sampling. All bit-zero vertices arrive first in their prescribed order, followed by all bit-one vertices in theirs.",
+        "Each bit is fair, and every pair takes the four outcomes with probability 1/4 each. Higher-order dependence is unrestricted. The phase vector is independent of RANKING's private random permutation of the offline vertices.",
+        "Each online vertex reveals its neighbors on arrival. RANKING irrevocably matches it to its highest-priority unmatched neighbor when one exists. The benchmark is a maximum-cardinality offline matching, and the expectation includes both sources of randomness."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the competitive ratio of irrevocable matching when arrival times have a specified degree of independence.",
+        "deletion_test": "Every finite graph, phase law, pair of within-phase orders and offline priority permutation determine a matching. Their probability law and its worst-case ratio exist independently of publications or benchmarks.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a graph- and distribution-independent positive gap above 1−1/e, or give a sequence of nonempty instances and pairwise-independent phase laws with expected ratios tending to 1−1/e. The classical fixed-order guarantee supplies that lower endpoint by conditioning on the phase vector.",
+      "derivation": "Seed: Peng and Tang's two-stage theorem gives 0.6656 with mutually independent phase bits. Move: presupposition inversion weakens that single hypothesis to pairwise independence. Why the question follows: the resulting phase law keeps all two-request arrival statistics while allowing the rest of the arrivals to reveal a request's phase exactly.",
+      "recommended_solving_method": "For fixed small graphs, minimize expected matching size by linear programming over phase laws with prescribed two-bit marginals, integrating over offline priorities. Use extremal distributions to seek growing hard instances or to identify a charging argument using only pairwise marginals.",
+      "sources": [
+        {
+          "first_author": "Bo Peng",
+          "year": 2025,
+          "title": "Revisiting Ranking for Online Bipartite Matching with Random Arrivals: the Primal-Dual Analysis",
+          "url": "https://doi.org/10.1145/3736252.3742631",
+          "id": "doi:10.1145/3736252.3742631"
+        },
+        {
+          "first_author": "Richard M. Karp",
+          "year": 1990,
+          "title": "An optimal algorithm for on-line bipartite matching",
+          "url": "https://doi.org/10.1145/100216.100262",
+          "id": "doi:10.1145/100216.100262"
+        },
+        {
+          "first_author": "Thomas Kesselheim",
+          "year": 2015,
+          "title": "Secretary Problems with Non-Uniform Arrival Order",
+          "url": "https://doi.org/10.1145/2746539.2746602",
+          "id": "doi:10.1145/2746539.2746602"
+        }
+      ]
+    },
+    "area": "Computer science - randomized online algorithms and bipartite matching"
+  },
+  "distinct_from_units": [
+    "Q-GEN-29"
+  ],
+  "statement_sha256": "a98eafbd0dfa9a3aeb475e2f15ea337b32afc1899022123655ca1d45138e6b5f"
+}

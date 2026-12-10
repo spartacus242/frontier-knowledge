@@ -1,0 +1,72 @@
+{
+  "id": "Q-RES-29-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After acquired bilateral vestibular loss, can training with opposite vertical im",
+  "statement": "After acquired bilateral vestibular loss, can training with opposite vertical image motions on left and right footfalls shift the image velocity that looks stationary in opposite directions on the two steps when vertical head and eye motion are matched?",
+  "inputs": {
+    "candidate": {
+      "question": "After acquired bilateral vestibular loss, can training with opposite vertical image motions on left and right footfalls shift the image velocity that looks stationary in opposite directions on the two steps when vertical head and eye motion are matched?",
+      "alternatives": [
+        "Can a walker with severe bilateral vestibular hypofunction learn distinct visual corrections for left and right steps after the same landmark has repeatedly slipped in opposite directions on those steps?",
+        "If upward image slip accompanies left steps and downward slip accompanies right steps, does reversing that pairing reverse the change in perceived stationarity on each footfall?"
+      ],
+      "domain": "Medicine - vestibular neurology and rehabilitation",
+      "motivation": "Eight people with severe bilateral vestibular hypofunction retained nearly ideal timing of vertical compensatory eye movements below 3 Hz during walking, although their eyes moved too slowly to stabilize the image fully. Another patient study associated greater tolerance of retinal slip with less disability from oscillopsia, the sensation that the world bounces. Lost motion sensitivity could explain tolerance. A step-specific prediction makes a different claim: the same retinal motion can look upward on one step and downward on the other. This would give rehabilitation researchers a reason to study asymmetric gait and each step's visual consequences when trying to restore stable vision.",
+      "presuppositions": [
+        "The target population is ambulatory adults with stable, acquired, severe bilateral peripheral vestibular hypofunction, adequate corrected vision and no central ocular motor disorder.",
+        "The retinal motion imposed during training is visible in both directions. At test, head and eye tracking can distinguish a perceptual change of the specified size from a change in actual retinal slip or a corrective saccade.",
+        "Left and right footfalls can carry opposite visual histories, and test trials from different exposure conditions have overlapping head and gaze kinematics. Whether those histories alter perception is the unknown."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the perceived stability of objects during walking after bilateral vestibular loss.",
+        "deletion_test": "The walking patient's visual system would still determine whether the two footfalls support opposite corrections.",
+        "terminal_estimand": "The smaller of the two foot-specific shifts in perceived stationarity after reversing the learned pairing.",
+        "clauses": "One row is one patient. The endpoint is the patient's perception of movement in the world.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Anson et al. found preserved compensatory eye timing at walking frequencies despite impaired gain after bilateral vestibular hypofunction. Move: symmetry and its breaking. At the same vertical head motion after either foot lands, arrange for the residual visual error to have opposite signs. Why the question follows: a shared loss of motion sensitivity can blur both directions, whereas separate signed predictions can make opposite motions look still.",
+      "operational_test": "During supported treadmill walking, add a brief upward image velocity of magnitude A after left contact and an equal downward velocity after right contact. Reverse the mapping in a counterbalanced session after washout. Use separate matched control exposures with the same directions, amplitudes and counts assigned independently of foot. On randomly timed probes, remove the adapting scene and show a new landmark at several velocities measured on the retina. Vary cadence, insert a brief pause and randomize the restarting foot to separate foot identity from the last image or a timed alternation. Compare only overlapping head and eye trajectories at the same footfall across exposure conditions and match vertical kinematics across feet. Exclude saccades and verify tracking precision independently. Randomized pairs of presentations ask which landmark appeared to move less, locating the velocity that looks stationary without asking for a direction label.",
+      "decision_criterion": "For each foot, subtract the mean null velocity after downward training on that foot from its null after upward training and divide by 2A. Correct each foot's contrast by the equivalent contrast from sham sessions with the pairing scrambled. Define G per patient as the smaller of the two corrected gains. A group median G above 0.20 means both feet retain more than one fifth of the imposed shift in the predicted directions in the typical patient. A 95% interval wholly above 0.20 supports that prespecified claim. An interval wholly below 0.20 rules it out at that magnitude. An interval crossing 0.20 or a calibration error large enough to account for the shift leaves it unresolved.",
+      "limitations": "The 0.20 criterion defines an experimentally appreciable fraction of the imposed slip. Its relationship to symptom relief requires separate evidence. An age-matched group with intact vestibular function can determine whether the effect also occurs in ordinary walking. A positive result would establish footfall-dependent visual recalibration in these patients. Lateral body cues or proprioception could signal the footfall, and the result alone would establish neither the specific neural pathway nor its contribution to long-term spontaneous recovery.",
+      "novelty_boundary": "Anson et al. studied eye movement timing. Grunfeld et al. examined visual comfort during seated oscillation. Wallach and Bacon changed the relationship between head tilt and environmental tilt. Durgin et al. demonstrated leg-specific adaptation of blindfolded hopping and running. The distinction here is whether the perceived motion of the same object changes in opposite directions on alternating footfalls at matched vertical gaze kinematics. A visual null shared across feet and leg-specific changes in locomotor output both remain compatible with the earlier findings. No indexed ledger question asks this.",
+      "solving_method": "A vestibular clinic and a visual psychophysics laboratory could perform the within-patient crossover. Modeling can test identifiability and uncertainty from measured eye and head trajectories. The main interpretive threats are step-correlated tracking error and a visual aftereffect timed to the previous stimulus.",
+      "sources": [
+        {
+          "first_author": "Anson",
+          "year": 2017,
+          "title": "Eye Movements Are Correctly Timed During Walking Despite Bilateral Vestibular Hypofunction",
+          "url": "https://doi.org/10.1007/s10162-017-0626-8",
+          "id": "doi:10.1007/s10162-017-0626-8"
+        },
+        {
+          "first_author": "Grunfeld",
+          "year": 2000,
+          "title": "Adaptation to oscillopsia: A psychophysical and questionnaire investigation",
+          "url": "https://doi.org/10.1093/brain/123.2.277",
+          "id": "doi:10.1093/brain/123.2.277"
+        },
+        {
+          "first_author": "Wallach",
+          "year": 1976,
+          "title": "The constancy of the orientation of the visual field",
+          "url": "https://doi.org/10.3758/BF03211217",
+          "id": "doi:10.3758/BF03211217"
+        },
+        {
+          "first_author": "Durgin",
+          "year": 2003,
+          "title": "Not Letting the Left Leg Know What the Right Leg is Doing",
+          "url": "https://doi.org/10.1046/j.0956-7976.2003.psci_1466.x",
+          "id": "doi:10.1046/j.0956-7976.2003.psci_1466.x",
+          "subtitle": "Limb-Specific Locomotor Adaptation to Sensory-Cue Conflict"
+        }
+      ]
+    },
+    "area": "Medicine - vestibular neurology and rehabilitation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-29"
+  ],
+  "statement_sha256": "23b06b97f981c450990cbfc5e9274c8fc7ee106adcbf7d530e66b633352347bd"
+}

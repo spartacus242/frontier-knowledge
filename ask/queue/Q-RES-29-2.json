@@ -1,0 +1,71 @@
+{
+  "id": "Q-RES-29-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a honey bee learn two different translations from waggle-run duration to fli",
+  "statement": "Can a honey bee learn two different translations from waggle-run duration to flight distance, one for each of two familiar dancers, and use both on routes she has never flown?",
+  "inputs": {
+    "candidate": {
+      "question": "Can a honey bee learn two different translations from waggle-run duration to flight distance, one for each of two familiar dancers, and use both on routes she has never flown?",
+      "alternatives": [
+        "After repeated foraging with two nestmates whose dances indicate distance on different scales, does a follower use the identity of the dancer to set the distance of her search on a new bearing?",
+        "Can experience with particular messengers give the same waggle duration two different distance meanings for one receiver?"
+      ],
+      "domain": "Biology - animal communication and spatial cognition",
+      "motivation": "Individual foragers differ in the duration of waggle runs they produce for a given distance. McHenry and colleagues found that the direction of the discrepancy between dancer and follower calibrations predicted which pairs recruited successfully. Those observations leave open whether the receiver learns how to translate a particular partner's signal. Such learning would change what counts as the message passed between nestmates.",
+      "presuppositions": [
+        "A dancer's waggle-run duration varies with outbound optic flow, and recruits can be tracked as they search; both premises have direct experimental support.",
+        "The hypothesis requires bees to discriminate stable natural cues of their partners and to receive repeated distance feedback. Success at either alone does not establish sender-specific decoding.",
+        "A gain is the change in the radial distance of the first sustained search per unit change in waggle duration over the tested interval. A constant preference for a particular site or distance is insufficient."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how an individual honey bee interprets a familiar nestmate’s spatial signal.",
+        "deletion_test": "The bees’ learned behavior would still fix the answer.",
+        "terminal_estimand": "The dancer-specific change in a follower’s search-distance gain on new bearings.",
+        "clauses": "One row is a follower’s foraging flight. The effect is navigation in the field.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: individual honey bees encode the same distance with measurably different waggle durations. Move: presupposition inversion. Drop the assumption that a receiver uses a single translation for every sender. Why the question follows: repeated encounters could let a bee correct a persistent sender-specific distance error.",
+      "answer_test": "Give marked followers experience with the same two live dancers at multiple actual distances and bearings. Change the outbound optic flow for dancers alone, so the durations rewarded at a given distance are longer for dancer A than B in one cohort and shorter for A than B in a second cohort. Alternate access to the two cohorts across matched training sessions. Both cohorts then observe the same test dances from A and B for at least three overlapping waggle durations. Track the radial center of each follower's first sustained search on unvisited bearings, with no feeder present. For each cohort estimate the difference between the two dancers' search-distance-versus-duration slopes, accounting for repeated observations of each bee. The slope difference should reverse between cohorts and give the steeper search slope to the sender previously producing shorter runs per meter. A 95% equivalence interval within +/-10% of the imposed gain contrast, with successful ordinary decoding and sender discrimination, excludes a correction of that size. A fixed offset independent of duration does not meet the prediction.",
+      "controls": "Independently counterbalance dancer, sites, distance distributions, compass headings, testing schedule and reward. Use identical unscented feeders, give both senders the same food and alternate equipment and exits. Keep observers' ID marks or tracking tags inaccessible as differential cues to followers. Test both histories on the same live dance bouts to hold every current signal feature fixed. Include a cohort with sender and gain unpaired, an unfamiliar dancer and a separate discrimination test using the same naturally available sender cues. Counterbalance trial order and repeat with multiple live dancer pairs and colonies.",
+      "importance": "Learning an individual sender's scale would make the communicated distance depend on the shared history of a pair and explain how a colony can tolerate variation in signaling. A tight null with intact sender recognition would constrain this explanation and favor accounts in which search behavior absorbs the cost of different calibrations.",
+      "recommended_solving_method": "A behavioral field experiment with individual tracking and harmonic radar is needed. An AI agent could design the counterbalancing and fit the within-follower gain contrasts.",
+      "prior_art": "Schürch et al. measured sender-specific calibration. McHenry et al. related calibration mismatches to recruitment success, and Wang et al. tracked recruits' search locations and examined prior dance-following. The crossed-history prediction concerns the same follower learning two opposite sender-specific corrections that transfer to new bearings.",
+      "sources": [
+        {
+          "first_author": "Roger Schürch",
+          "year": 2016,
+          "title": "Dancing to her own beat: honey bee foragers communicate via individually calibrated waggle dances",
+          "url": "https://doi.org/10.1242/jeb.134874",
+          "id": "doi:10.1242/jeb.134874"
+        },
+        {
+          "first_author": "Laura C. McHenry",
+          "year": 2025,
+          "title": "Individuality impacts communication success in honey bees",
+          "url": "https://doi.org/10.1016/j.cub.2024.12.047",
+          "id": "doi:10.1016/j.cub.2024.12.047"
+        },
+        {
+          "first_author": "Zhengwei Wang",
+          "year": 2025,
+          "title": "Encoding and decoding of the information in the honeybee waggle dance",
+          "url": "https://doi.org/10.1007/s00265-025-03593-5",
+          "id": "doi:10.1007/s00265-025-03593-5"
+        },
+        {
+          "first_author": "H. E. Esch",
+          "year": 2001,
+          "title": "Honeybee dances communicate distances measured by optic flow",
+          "url": "https://doi.org/10.1038/35079072",
+          "id": "doi:10.1038/35079072"
+        }
+      ]
+    },
+    "area": "Biology - animal communication and spatial cognition"
+  },
+  "distinct_from_units": [
+    "Q-GEN-29"
+  ],
+  "statement_sha256": "840b63acb7078f7eb75286e73532a5d62ee254ac35ededa5ccfe3880309be424"
+}
