@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-10-1",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur",
+  "statement": "After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first?",
+  "inputs": {
+    "research_unit": "Q-RES-10-1"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10",
+    "Q-RES-10-1"
+  ],
+  "statement_sha256": "b807f7a680ee5a5504d83a8ad31f89dc1f01821a51c4bda337b86bc7b1c39298"
+}

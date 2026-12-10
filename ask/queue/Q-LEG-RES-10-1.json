@@ -1,0 +1,24 @@
+{
+  "id": "Q-LEG-RES-10-1",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Research: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur",
+  "statement": "Read the records of unit Q-RES-10-1 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first?",
+  "inputs": {
+    "reviewed_unit": "Q-RES-10-1",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-RES-10-1/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-10"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-RES-10-1"
+  ],
+  "statement_sha256": "89735d4c9f7934a08b8e51b0a4208a0a8e59da9b9be356dd7f569ca512c1729b"
+}

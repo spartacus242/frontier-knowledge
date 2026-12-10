@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-1-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Physiological and transcriptional memory in guard cells during repetitive dehydr",
+  "statement": "Open doi:10.1111/nph.13080 (Virlouvet 2015, \"Physiological and transcriptional memory in guard cells during repetitive dehydration stress\") and check whether it says what research unit Q-RES-10-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1111/nph.13080",
+      "first_author": "Virlouvet",
+      "year": 2015,
+      "title": "Physiological and transcriptional memory in guard cells during repetitive dehydration stress"
+    },
+    "claim_in_record": "The same leaves are stressed and re-stressed a day later, with no leaf formed in between, so the location of the memory in the plant is not tested. The stress is a daily dehydration cycle, not a soil dry-down, and the memory reported is partial closure carried through recovery, which the candidate excludes by requiring baseline conductance to recover. I read the abstract and a review's description of the protocol, not the full text.",
+    "research_unit": "Q-RES-10-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-1"
+  ],
+  "statement_sha256": "071c59773b5523008216693f0fee930b0903de36230a49ed4262ed0cdfc226fd"
+}

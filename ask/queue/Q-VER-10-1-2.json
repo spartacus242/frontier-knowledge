@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-1-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The legacy of past droughts induces water-sparingly behaviour in Gruner Veltline",
+  "statement": "Open doi:10.1111/plb.13620 (Herrera 2024, \"The legacy of past droughts induces water-sparingly behaviour in Gruner Veltliner grapevines\") and check whether it says what research unit Q-RES-10-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1111/plb.13620",
+      "first_author": "Herrera",
+      "year": 2024,
+      "title": "The legacy of past droughts induces water-sparingly behaviour in Gruner Veltliner grapevines"
+    },
+    "claim_in_record": "It shows a drought legacy in leaves that never experienced the drought, in a woody perennial across seasons, as lower steady conductance tied to smaller stomata and narrower vessels. It does not rechallenge with drought, does not measure closing speed, has no cohort of surviving old leaves to compare (grapevine sheds them), and is not Arabidopsis. It makes a legacy in new Arabidopsis leaves plausible but anatomical rather than a matter of signalling.",
+    "research_unit": "Q-RES-10-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-1"
+  ],
+  "statement_sha256": "d1fda3c7f0f8ccf4765d6e39cd1379ecf76f012163f2cd7ece1ab74d5945978d"
+}
