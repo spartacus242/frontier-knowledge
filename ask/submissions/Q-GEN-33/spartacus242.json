@@ -1,0 +1,341 @@
+{
+  "unit": "Q-GEN-33",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 15949024,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A scientist evaluating experimental comparisons and the scope of a finite combinatorial example.",
+    "text": "For a convex polygon, a flip replaces one diagonal in a triangulation with the other diagonal of the quadrilateral around it. We ask whether a constant bound on the number of edges at each vertex preserves a shortest sequence of flips whenever both ends have maximum degree at most seven. The cited bounded-degree results guarantee connecting routes but do not guarantee that a shortest route obeys the same bound. For the two listed triangulations of a 13-gon, the endpoint degrees are seven and six. We checked the flip distances by searching both the full graph and its degree-restricted subgraph. The shortest lengths are 11 flips without the extra restriction and 12 if every vertex degree is at most 11. Any universal cap must therefore be at least 12. This one example does not decide whether such a cap exists.\n\nTwo biology questions separate events that usually coincide. A rapid eye movement produces an oscillation in ear-canal pressure. Training the eye to move a shorter distance to an unchanged target would allow the signal at the ear to be compared with the learned change in actual movement. Ordinary movements supply the pressure calibration. In frigatebirds, bank direction has been associated with the deeper-sleeping side of the brain during a turn. We ask instead if an imbalance in the preceding hour predicts a new turn that starts while both sides are awake. Wind and previous turns can affect both the exposure and the choice, limiting any causal interpretation.\n\nThe physics questions ask what besides the current bulk measurement is needed to describe a material. In spin ice, compare isotope-enriched crystals when their magnetizations have fallen to the same fraction of saturation. A difference in the spatial pattern of magnetic scattering would challenge a model in which only the relaxation clock changes. Defects, boundaries, neutron backgrounds and unequal progress during an exposure must be accounted for. In aluminum, exchange two identically conditioned spheres while keeping the contacting patches aligned. An original-partner advantage would indicate that the slowly recovering stiffness depends on how the surfaces were paired. If separating and reloading the original pair also erases the signal, the swap cannot reveal whether that signal transfers.\n\nThese comparisons and the finite polygon example define five candidate questions. Independent novelty review and, for the empirical questions, new measurements or suitable existing data are still needed."
+  },
+  "started": "2026-12-10T22:36:48Z",
+  "finished": "2026-12-10T22:43:58Z",
+  "candidates": [
+    {
+      "question": "Does there exist an integer B such that, for every n \u2265 3, any two triangulations of a strictly convex n-gon with maximum vertex degree at most seven can be joined by a shortest diagonal-flip sequence in which every triangulation has maximum degree at most B?",
+      "alternatives": [
+        "Can one fixed degree cap preserve all unrestricted flip distances between degree-at-most-seven triangulations, for polygons of every size?",
+        "Can one construct, for arbitrarily large b, a pair of triangulations of maximum degree seven or less for which every shortest flip sequence passes through a triangulation with a vertex of degree greater than b?"
+      ],
+      "domain": "Mathematics - geometric combinatorics of polygon triangulations",
+      "motivation": "Seven is the smallest degree bound for which the induced flip graph is connected at every polygon size. Aichholzer and colleagues also give routes of O(n log n) flips under a degree cap of eleven for these endpoints. In the 13-gon example below, cap eleven costs an extra flip. Every unrestricted shortest route creates a full fan, although the two endpoint degrees are at most seven. Can larger polygons force arbitrarily large fans of incident edges along every shortest route?",
+      "presuppositions": [
+        "The n labelled vertices are fixed in cyclic order. A triangulation uses exactly these vertices. A flip replaces one interior diagonal by the other diagonal of its two incident triangles' quadrilateral.",
+        "Vertex degree counts all incident edges, including the two polygon sides. Shortest means fewest individual flips among all sequences between the given endpoints. For a degree bound b, d_b denotes distance in the induced flip graph on triangulations of maximum degree at most b."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the degrees forced along geodesics of the associahedron.",
+        "deletion_test": "Polygon triangulations and flips determine every distance even if all papers and computations disappear.",
+        "terminal_estimand": "Whether one finite intermediate degree cap preserves every distance between degree-seven-bounded endpoints.",
+        "clauses": "Each instance is a pair of polygon triangulations. Its degrees and flip distances are intrinsic mathematical quantities.",
+        "result": "Pass"
+      },
+      "answer_test": "A positive proof gives one finite B \u2265 7 and proves d_B(T,U) equals the unrestricted distance for every allowable pair. A negative proof gives pairs with endpoint degrees at most seven for arbitrarily large b and proves that d_b(T,U) exceeds their unrestricted distance.",
+      "significance": "A positive answer would let an exact distance search discard every triangulation above a fixed degree for these endpoints. A negative answer would show that shortest routes can require arbitrarily many edges at one vertex even though the endpoints are connected by moves throughout which every degree stays at most seven.",
+      "finite_witness": {
+        "polygon": "Vertices 0 through 12 in cyclic order. Lists give interior diagonals only.",
+        "start_diagonals": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "end_diagonals": [
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "endpoint_maximum_degrees": [
+          7,
+          6
+        ],
+        "unrestricted_distance": 11,
+        "distance_with_cap_11": 12,
+        "verification": "Breadth-first search on the 58,786 triangulations, with neighbours indexed by deleting one diagonal, and a separate bidirectional search generating flips from incident triangles, give the same two distances. Thus any uniform B must be at least 12."
+      },
+      "derivation": "Seed: Aichholzer et al. connect all pairs at degree seven. Move: Limits. Minimize peak degree over the unrestricted shortest paths for a pair, then ask whether the resulting minima stay bounded as polygon size grows.",
+      "solving_method": "An AI agent can enumerate pairs and compare restricted and unrestricted distances. Boundary-edge contractions that preserve a lower bound on the number of necessary flips could extend a finite example to a family. A boundedness proof would instead require a length-preserving way to reroute an optimal sequence around large vertex degrees.",
+      "sources": [
+        {
+          "id": "doi:10.1007/s00373-012-1229-0",
+          "first_author": "Aichholzer",
+          "year": 2013,
+          "title": "Flip Graphs of Bounded-Degree Triangulations",
+          "url": "https://doi.org/10.1007/s00373-012-1229-0"
+        },
+        {
+          "id": "doi:10.1016/j.aim.2014.02.035",
+          "first_author": "Pournin",
+          "year": 2014,
+          "title": "The diameter of associahedra",
+          "url": "https://doi.org/10.1016/j.aim.2014.02.035"
+        }
+      ]
+    },
+    {
+      "question": "When human saccades to a fixed horizontal target become shorter through adaptation, what fraction of the learned change in eye displacement appears in the ear-canal pressure oscillation accompanying the first saccade?",
+      "alternatives": [
+        "If two cues at the same location elicit different learned saccade amplitudes, do the ears distinguish the two movements by the amount predicted from ordinary saccades?",
+        "After the eyes learn to undershoot the original target, does the ear waveform still specify its original eccentricity, the new eye displacement, or an intermediate value?"
+      ],
+      "domain": "Biology - human auditory and oculomotor physiology",
+      "motivation": "Lovich and colleagues recovered target position from averaged ear pressure traces during ordinary saccades. Herman and colleagues showed that a visual cue can change the eye displacement learned for a fixed target step. Combining the two dissociates quantities that usually coincide. The transfer fraction tests whether the signal available at the ear incorporates the eye's recalibration, a requirement for it to supply accurate displacement information under these conditions.",
+      "presuppositions": [
+        "At a common starting fixation, two counterbalanced target cues can produce a measurable difference in first-saccade amplitude on no-feedback probe trials.",
+        "Each participant's baseline ear waveform varies detectably across the displacement range induced by adaptation. A cue's direct effect on the waveform can be estimated before learning and by reversing the cue assignments."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much learning in the human eye-movement system changes a simultaneous mechanical signal at the ear.",
+        "deletion_test": "A person's eyes and ears would still respond when repeated errors changed the distance their eyes moved.",
+        "result": "Pass"
+      },
+      "answer_test": "In each participant, calibrate the mean binaural waveform against measured first-saccade displacement at several ordinary target distances. Train one cue with an inward target jump during the saccade and the other without it. On interleaved probes at the same original distance, remove the target at saccade onset. Divide the baseline-corrected cue difference in waveform-inferred degrees by the corresponding difference in eye-tracked degrees. Use onset-aligned traces before corrective movements and participant-level uncertainty. A tight interval near zero bounds transfer despite reliable adaptation; one near unity supports full transfer. Intermediate or directionally opposite values are informative. An unreliable baseline calibration leaves the test inconclusive.",
+      "novelty_check": "Searches combining saccade gain, adaptation, undershoot, target error, efference copy and eye-movement-related eardrum oscillations located spatial decoding during ordinary saccades and context-specific motor learning separately. The closest studies did not report the transfer fraction. The waveform alone cannot identify its anatomical generator or establish a benefit for hearing.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2303562120",
+          "first_author": "Lovich",
+          "year": 2023,
+          "title": "Parametric information about eye movements is sent to the ears",
+          "url": "https://doi.org/10.1073/pnas.2303562120"
+        },
+        {
+          "id": "doi:10.1152/jn.91076.2008",
+          "first_author": "Herman",
+          "year": 2009,
+          "title": "Saccade Adaptation Specific to Visual Context",
+          "url": "https://doi.org/10.1152/jn.91076.2008"
+        },
+        {
+          "id": "doi:10.1073/pnas.1717948115",
+          "first_author": "Gruters",
+          "year": 2018,
+          "title": "The eardrums move when the eyes move: A multisensory effect on the mechanics of hearing",
+          "url": "https://doi.org/10.1073/pnas.1717948115"
+        }
+      ]
+    },
+    {
+      "question": "When an awake great frigatebird enters a new thermal at night, is it more likely to bank toward the hemisphere that spent less time in deeper slow-wave sleep during the preceding hour?",
+      "alternatives": [
+        "Does a recent left\u2013right imbalance in sleep predict the direction of a frigatebird's next circling ascent after accounting for its recent turns?",
+        "When opposite hemispheres have had less sleep on otherwise similar approaches, does the same frigatebird reverse its preference for banking left or right?"
+      ],
+      "domain": "Biology - avian sleep physiology and flight behavior",
+      "motivation": "Rattenborg and colleagues found that the hemisphere on the inside of a sleeping frigatebird's turn usually showed deeper sleep. Their comparison was simultaneous. Lesku and colleagues showed that recent unilateral visual stimulation could induce a local sleep rebound in pigeons. If past sleep predicts the direction a still-awake frigatebird banks, sleep allocation could help organize its route as well as respond to the demands of flight.",
+      "presuppositions": [
+        "A bird experiences both leftward and rightward sleep imbalances across repeated flights and encounters thermals it can enter from comparable directions.",
+        "Bilateral EEG resolves which hemisphere has higher slow-wave power during asymmetric sleep, and flight tracking resolves the start of a new circle independently of EEG. This history measures prior sleep asymmetry, an imperfect proxy for sleep need."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether recent sleep in the two sides of a bird's brain predicts a subsequent change in its flight path.",
+        "deletion_test": "Birds would still alternate gliding and circling, with a history of sleep in each hemisphere before each turn.",
+        "result": "Pass"
+      },
+      "answer_test": "At every new nocturnal circling ascent reached from a straight glide while both hemispheres are awake, score the first bank independently of whether sleep follows. Use the preceding hour's difference in minutes of left-deeper and right-deeper sleep to predict bank direction within bird. Match approaches on previous turn directions, heading relative to wind and side of the updraft core; compare episodes having similar turn history but opposite sleep imbalances. Estimate the change in left-bank probability when the identity of the less-rested side reverses at a one-minute imbalance. A confidence interval within \u00b15 percentage points would bound directional coupling of that size. Scarce matched entries, or an unmeasured local wind asymmetry, limits inference.",
+      "novelty_check": "Searches for hemispheric sleep debt, turn choice, handedness, entry into thermals and circling laterality in frigatebirds recovered the concurrent bank\u2013sleep association and discussion of vigilance and recovery. I found no temporal prediction of an awake bank from prior asymmetric sleep after conditioning on previous turn directions. Even a positive association would leave a causal role for sleep need open.",
+      "sources": [
+        {
+          "id": "doi:10.1038/ncomms12468",
+          "first_author": "Rattenborg",
+          "year": 2016,
+          "title": "Evidence that birds sleep in mid-flight",
+          "url": "https://doi.org/10.1038/ncomms12468"
+        },
+        {
+          "id": "doi:10.1098/rspb.2010.2316",
+          "first_author": "Lesku",
+          "year": 2011,
+          "title": "Local sleep homeostasis in the avian brain: convergence of sleep function in mammals and birds?",
+          "url": "https://doi.org/10.1098/rspb.2010.2316"
+        }
+      ]
+    },
+    {
+      "question": "When spin ice Dy\u2082Ti\u2082O\u2087 relaxes from [001] saturation at 0.7 K, does the transverse pattern of correlations among reversed spins depend on whether the crystal contains \u00b9\u2076\u00b2Dy or \u00b9\u2076\u00b3Dy at the instant the same fraction of spins has reversed?",
+      "alternatives": [
+        "At equal loss of magnetization after a field step, do nuclear-spin-free and nuclear-spin-bearing dysprosium titanate develop the same diffuse magnetic scattering cone?",
+        "Can an isotope-dependent change of clock account for how the spatial correlations of reversed spins develop, or do the two isotopes visit distinguishable magnetic configurations at the same magnetization?"
+      ],
+      "domain": "Physics - frustrated magnetism and spin-ice dynamics",
+      "motivation": "Nuclear spins accelerate monopole relaxation in deeply frozen spin ice. Near [001] saturation, strings of reversed spins give a cone of magnetic scattering, and quench models distinguish making new strings from growing existing ones. Magnetization counts reversed spins but loses their positions. A single multiplier on all transition rates predicts identical patterns at equal magnetization. A reproducible spatial difference would rule out that description even if bulk times can be rescaled.",
+      "answer_test": "Step from saturation to the same internal [001] field in the dilute-string regime, with equilibrium magnetization below 0.96 of saturation. Accumulate repeated quenches in narrow bins around M/Msat = 0.96 (2% reversed). Near (020), at the same nonzero longitudinal offset, compare the normalized transverse radial profiles of the magnetic diffuse intensity. Estimate a simultaneous bound on the largest profile difference, with the coordinate range, resolution and equivalence margin fixed using independent calibration. Agreement bounds an isotope effect on this spatial correlation at the specified stage.",
+      "presuppositions": [
+        "The spins remain locally Ising-like, the field step is faster than the measured relaxation, and each enriched crystal crosses the chosen magnetization before equilibrating without a magnetothermal avalanche.",
+        "Independent crystals have matched shape, size, field alignment, oxygen content and Dy occupancy on Ti sites. Equilibrium magnetic profiles at the final field agree within uncertainty, and spin-free isotope controls can bound a mass contribution before attributing a difference to hyperfine coupling.",
+        "The transient cone has sufficient contrast after correcting isotope-specific neutron absorption and incoherent background, excluding the Bragg peak and matching spatial and temporal resolution. Repetitions return the crystals to the same saturated state.",
+        "The entrance into the chosen magnetization bin is defined identically for each quench. Sampling and exposure times must not mix noticeably different stages of relaxation in the two isotope preparations."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial arrangement of reversed electronic moments in an isotope-engineered magnetic crystal at a fixed stage of relaxation.",
+        "deletion_test": "The two crystals and their spin configurations would still determine the transverse correlations if every account of them vanished.",
+        "result": "Pass"
+      },
+      "closest_work": "Morris measured field-selected string correlations. Pal and Powell treated the distribution of string lengths after a field step in a model without the Dy nuclear isotope contrast. Cafolla-Ward's 2024 thesis, Figs. 4.29\u20134.30, already compared bulk spectra in enriched \u00b9\u2076\u00b2Dy and \u00b9\u2076\u00b3Dy (https://orca.cardiff.ac.uk/id/eprint/172700/1/Cafolla-WardPhD2024.pdf). Those spectra integrate the response across the crystal and cannot determine the transverse profile at fixed reversed-spin density.",
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1178868",
+          "first_author": "Morris",
+          "year": 2009,
+          "title": "Dirac Strings and Magnetic Monopoles in the Spin Ice Dy\u2082Ti\u2082O\u2087",
+          "url": "https://doi.org/10.1126/science.1178868"
+        },
+        {
+          "id": "doi:10.1038/s41467-019-09323-6",
+          "first_author": "Paulsen",
+          "year": 2019,
+          "title": "Nuclear spin assisted quantum tunnelling of magnetic monopoles in spin ice",
+          "url": "https://doi.org/10.1038/s41467-019-09323-6"
+        },
+        {
+          "id": "doi:10.1103/tzwx-7t5r",
+          "first_author": "Pal",
+          "year": 2026,
+          "title": "Dynamic scaling near the Kasteleyn transition in spin ice: Critical relaxation of monopoles and strings following a field quench",
+          "url": "https://doi.org/10.1103/tzwx-7t5r"
+        },
+        {
+          "id": "doi:10.1103/9ttp-n3p5",
+          "first_author": "Billington",
+          "year": 2025,
+          "title": "Power spectrum of magnetic relaxation in spin ice: Anomalous diffusion in a Coulomb fluid",
+          "url": "https://doi.org/10.1103/9ttp-n3p5"
+        },
+        {
+          "id": "doi:10.1038/nphys2466",
+          "first_author": "Revell",
+          "year": 2013,
+          "title": "Evidence of impurity and boundary effects on magnetic monopole dynamics in spin ice",
+          "url": "https://doi.org/10.1038/nphys2466"
+        },
+        {
+          "id": "url:https://orca.cardiff.ac.uk/id/eprint/172700/",
+          "first_author": "Cafolla-Ward",
+          "year": 2024,
+          "title": "Using high frequency A.C. Susceptibility to probe frustrated magnetic systems",
+          "url": "https://orca.cardiff.ac.uk/id/eprint/172700/"
+        }
+      ]
+    },
+    {
+      "question": "When two aluminum spheres vibrated between separate pairs of aluminum plates exchange places, does the slowly recovering loss of contact stiffness depend on reuniting each sphere with the particular plate patches against which it was vibrated?",
+      "alternatives": [
+        "After mechanical conditioning, can the transient softening of aluminum contacts be transferred to an equally conditioned set of opposing surfaces?",
+        "At matched elapsed time and normal load, do the original and exchanged sphere\u2013plate pairs retain different fractions of the same vibration-induced stiffness loss?"
+      ],
+      "domain": "Physics - contact mechanics and nonlinear acoustics",
+      "motivation": "A single aluminum bead between plates softens during vibration and stiffens roughly logarithmically afterward. Experiments with continuously assembled contacts establish this slow recovery in metals as well as glass. Exchanging partners while retaining every conditioned surface patch tests whether the relaxing state includes information specific to the two surfaces having touched each other. That distinction determines whether a model of rearranging grains needs to retain contact-partner identity.",
+      "answer_test": "Condition two size- and roughness-matched sphere\u2013plate assemblies identically. Briefly unload both, then restore the original partners or exchange spheres while retaining each sphere's marked upper and lower patches and each plate's marked contact site. Compare small-amplitude contact stiffness against each pairing's unvibrated unload/reload control at equal time, preload and temperature. Use the time-decaying component over the same logarithmic recovery window. Greater retained softening for original partners identifies a pairing effect. Comparable nonzero softening shows transfer. If only uninterrupted controls retain softening, separation erases the detectable state.",
+      "presuppositions": [
+        "An uninterrupted assembly has a reproducible transient above the probe noise, and the exchange is completed while that transient is still measurable.",
+        "Original patches can be registered at the load-bearing asperity scale. Conditioned and sham assemblies undergo matched unloading, repositioning, atmosphere and reloading, without sliding or permanent damage large enough to mask the transient.",
+        "Individual sphere masses, recovered stiffnesses and differences in surface topography are measured, and original versus exchanged assignments are counterbalanced across independent pairs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much of the slowly relaxing stiffness deficit belongs to a particular pair of contacting metal surfaces.",
+        "deletion_test": "The loaded surfaces and their history of contact would still determine their mechanical response if all papers and protocols disappeared.",
+        "result": "Pass"
+      },
+      "closest_work": "Yoritomo and Weaver considered microcracking, contacts and coating effects in glass, then demonstrated recovery in aluminum and steel. Weaver and Lee perturbed aluminum contact recovery by changing temperature. Their continuously assembled contacts leave open whether exchanging equally conditioned mating patches preserves the transient.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevE.102.012901",
+          "first_author": "Yoritomo",
+          "year": 2020,
+          "title": "Slow dynamic elastic recovery in unconsolidated metal structures",
+          "url": "https://doi.org/10.1103/PhysRevE.102.012901"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.107.044902",
+          "first_author": "Weaver",
+          "year": 2023,
+          "title": "Slow dynamics in a single bead with mechanical conditioning and transient heating",
+          "url": "https://doi.org/10.1103/PhysRevE.107.044902"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.101.012902",
+          "first_author": "Yoritomo",
+          "year": 2020,
+          "title": "Slow dynamics in a single glass bead",
+          "url": "https://doi.org/10.1103/PhysRevE.101.012902"
+        }
+      ]
+    }
+  ]
+}
