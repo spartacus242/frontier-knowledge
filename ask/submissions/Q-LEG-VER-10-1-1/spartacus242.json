@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-1-1",
+ "handle": "spartacus242",
+ "statement_sha256": "a6ad0faf821e038ec84d1a7b5e50ca7bbe10ab95ce7a2c2a4143c59b0dc70121",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T10:17:43Z",
+ "finished": "2026-12-10T10:18:36Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Those observations do not establish a faster closing response after baseline stomatal conductance has recovered.",
+     "why": "The claim being checked is never stated, so the reader cannot tell whether this sentence confirms or corrects the research record. It confirms it: the record said the published memory is residual closure through recovery, which the candidate question excludes by requiring baseline to recover. The verdict 'Partly' is also absent from the text, as is which part of the record's claim fell short."
+    },
+    {
+     "quote": "The methods identify the age of the plants but do not track leaves from emergence or compare leaves that formed before and after the first stress.",
+     "why": "An expert needs to know what this does to the research record's wording. The record said 'the same leaves are stressed and re-stressed'. The sentence implies that the paper does not document leaf identity, so 'the same leaves' is an inference from the 22-hour interval and not something the paper reports; the explanation leaves that step to the reader."
+    },
+    {
+     "quote": "That localizes a transcriptional response to guard cells while leaving open whether an earlier episode changes how a newly formed leaf responds.",
+     "why": "This appears to be the correction behind 'Partly': the research record said the location of the memory in the plant is not tested, whereas the paper does test location at the level of cell type (guard cells against bulk leaf). The sentence states the fact without saying that it qualifies the record, and 'transcriptional response' does not make clear whether the aperture memory itself, or only NCED3 expression, was shown to be specific to guard cells."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the publisher's full text, read the stress protocol, the aperture and water-loss methods, Figure 1 and Figure 4, and quoted the sentence on apertures staying partly closed at the end of the 22-hour recovery. It found 'Partly': the two air-drying episodes, the 22-hour watered recovery and the residual closure are as the research record said; the paper does not track individual leaves, so 'the same leaves' is not documented; and the authors did test for a guard-cell-specific molecular response, which the research record's 'location not tested' passes over. Transfer to a newly formed leaf is untested. The explanation contains each of these points and matches the note and locus; it omits the verdict and does not tie the points to the wording they confirm or correct."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant physiologist studying stomatal responses to repeated water stress.",
+  "text": "This unit reviews how a source check explained itself. The question under study: after Arabidopsis recovers from a first soil dry-down, is faster stomatal closure in a second dry-down confined to leaves that were already expanded during the first? The research record cited Virlouvet and Fromm (New Phytologist 2015), which it had read only as an abstract plus a review's protocol table. It claimed three things: the same leaves are stressed and re-stressed a day later with no leaf formed in between, so the location of the memory in the plant is not tested; the stress is a daily dehydration cycle and not a soil dry-down; and the memory reported is partial closure carried through recovery, which the question excludes by requiring baseline conductance to recover. The checker opened the full text and returned 'Partly'. Confirmed: three-week-old plants were taken out of soil and air-dried twice with 22 hours in water between; pore width was measured by microscopy on fixed leaves and whole plants were weighed while drying; Figure 1 shows pores still narrower at the end of recovery than at the watered baseline. So the published memory is a carried-over partial closure, and the paper does not show a faster closing response from a recovered baseline, as the research record said. Two qualifications. The paper gives plant age but does not follow individual leaves or compare leaves formed before and after the first stress; that the same leaves were measured twice is a reasonable inference from the 22-hour interval, not a reported fact. And the authors did address where the memory sits at the scale of cell type: in Figure 4, transcripts of the abscisic acid biosynthesis gene NCED3 stayed elevated in isolated guard cells during recovery while returning to baseline in bulk leaf tissue. The research record's phrase 'location not tested' is right for location among leaves and wrong for location among cell types. Whether a leaf formed after the stress inherits anything is untested in the paper, which is what the question needs. I read the checker's record in full and compared its explanation with its note, locus and quote; I did not open the paper, so the figures' content is taken from the record. The explanation is accurate to the record and gives the methods an expert would ask for, but it never states the claim or the verdict, and it leaves the reader to work out which sentences confirm the research record and which correct it, so I marked it partly clear and faithful."
+ }
+}
