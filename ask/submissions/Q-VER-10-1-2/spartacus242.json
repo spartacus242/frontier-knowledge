@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-10-1-2",
+  "handle": "spartacus242",
+  "statement_sha256": "d1fda3c7f0f8ccf4765d6e39cd1379ecf76f012163f2cd7ece1ab74d5945978d",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1798185,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant physiologist studying stomatal responses to drought and recovery.",
+    "text": "Herrera and colleagues compared potted Gr\u00fcner Veltliner grapevines with three irrigation histories: full irrigation, a short deficit or a prolonged deficit in each of two growing seasons. After winter pruning, all groups received daily irrigation in year three. Newly grown leaves on vines with prolonged prior deficits had lower stomatal conductance than leaves in either comparison group. Gas exchange was sampled every four to seven days. This records a persistent difference under common watering conditions, but supplies no time course of closure after a new drought. The new leaves also had shorter stomata and narrower midrib vessels. These traits could contribute to lower conductance, as the authors suggest. The experiment did not isolate their causal contribution or rule out signalling. It offers a precedent for carryover to new leaves of a perennial. It leaves open how newly formed Arabidopsis leaves respond to another soil dry-down."
+  },
+  "started": "2026-12-10T09:12:35Z",
+  "finished": "2026-12-10T09:15:11Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "University of Turin repository, full-text PDF of the published article: https://iris.unito.it/retrieve/5ace3c1d-1c1d-48e2-9374-83f6aa3507df/19_Herrera_2024_PlantBiology.pdf",
+  "locus": "Methods, Hardening period and Drought legacy under WW conditions; gas-exchange measurements; Figure 2; Tables 1\u20132. Quote from the Discussion after Table 2, PDF page 6.",
+  "quote": "Second, differences in leaf structure might, at least partially, explain the contrasting physiology previously described.",
+  "finding": "Partly",
+  "note": "The grapevine study supports a drought legacy in new leaves across growing seasons. Deficit irrigation was imposed in both of the first two seasons. The new leaves assessed in year three grew under full irrigation, with no drought rechallenge or surviving old-leaf comparison in that season. The authors measured conductance and leaf anatomy. Their data leave the speed of closure, a contribution from signalling, and applicability to Arabidopsis unresolved."
+}
