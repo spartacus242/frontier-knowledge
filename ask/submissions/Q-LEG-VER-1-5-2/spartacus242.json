@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-1-5-2",
+ "handle": "spartacus242",
+ "statement_sha256": "ff88838293e6abdaae0a6bbd4c372a8dc4f0830a9dd03662e1e2f46befe49f64",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T04:18:00Z",
+ "finished": "2026-12-10T04:26:00Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "At one bond, equation (1.2) also relates the waiting times backward and forward from a fixed observation time.",
+     "why": "The sentence says a relation exists but not what it is: a joint density, an identity in law, or only a definition of the two waiting times. An expert cannot tell from it how much joint information about the swap before and the swap after the observation time the paper actually gives, which is the point the verdict rests on."
+    },
+    {
+     "quote": "Remark 4.7 discusses mixing of the auxiliary process, while Remark 6.5 leaves even temporal ergodicity of the swap process conjectural.",
+     "why": "'Discusses mixing' does not say in which direction (space or time) or whether mixing is proved, and the sentence does not say why mixing of the auxiliary determinantal process fails to transfer to the swap process obtained from it by the local Edelman-Greene algorithm. That gap is the reason the remark matters for the two-window question, and it is left for the reader to reconstruct."
+    },
+    {
+     "quote": "The paper therefore supports the recorded distinction between its local formulas and the proposed macroscopic two-window question.",
+     "why": "'The recorded distinction' is never stated. The reader is not told what the research record claimed (explicit one-window formulas, nothing on the joint law at two times order n^2 apart, the gap result being local in time), nor that the research record had read only the abstract while this check read the full paper, which is what makes the confirmation worth something."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the full arXiv PDF (version 4), located the window definition, Theorem 1.2, the first-swap-time formulas, equation (1.2), Corollary 1.4 and Remarks 4.7 and 6.5, and found 'Supports': the paper's laws are local, its gap is the time between the swaps just before and just after one observation time at one bond on the order-n scale, and independence of windows centred order n^2 steps apart is left open. The explanation says the same things as the note and locus and adds the detail of which remarks bear on mixing. It does not state the claim being checked or that the research record had read only the abstract."
+  }
+ ],
+ "legibility": {
+  "reader": "A probabilist studying local limits of random sorting networks.",
+  "text": "This unit reviews how a source check explained itself. The question under study: in a uniform n-wire sorting network with N = n(n-1)/2 swaps, do the local swap processes at the middle bond in windows centred at swaps N/4 and 3N/4 converge jointly to two independent copies of the local limit? The research record cited Gorin and Rahman (arXiv:1702.07895) from its abstract only, and said three things: the paper supplies explicit formulas for one window; it gives nothing on the joint law at two times or on independence; and its gap result concerns successive swaps at one bond on the local time scale, not times of order n^2 apart. It added, as its own suggestion, that the determinantal structure is the likely tool for a two-window computation. The checker read the full paper and returned 'Supports'. According to its record, the paper works in a window of finite height and order-n width in time, so that the number of swaps seen stays finite; it gives an explicit determinantal kernel for an auxiliary point process, and the limiting swaps are obtained by running the local Edelman-Greene algorithm on that process. The explicit laws are first-swap times at several bonds from one time origin, and, at one bond, the waiting times backward and forward from a fixed observation time, whose sum is the gap of Corollary 1.4. The observation time may be in the interior of the network, but both neighbouring swaps lie within order n steps of it, so this is joint information inside one local window. Two windows a positive fraction of N apart are order n^2 steps apart, which is infinite on that scale. The record cites Remark 4.7 on mixing of the auxiliary process and Remark 6.5 as leaving temporal ergodicity of the swap process conjectural, so the paper does not claim the independence the question asks about. I read the checker's record in full and compared its explanation with its note, locus and quote; I did not reopen the paper, so what the equation and the two remarks say is taken from the record. The explanation is accurate to the record and draws the right line between local and macroscopic time. It leaves three things unstated: what relation equation (1.2) gives, what kind of mixing Remark 4.7 concerns and why it does not carry over to swaps, and what claim was being checked. I marked it partly clear and faithful."
+ }
+}
