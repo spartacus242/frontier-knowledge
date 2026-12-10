@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-10-2-1",
+  "handle": "spartacus242",
+  "statement_sha256": "a2e70ecf4a807bf6b12007a180e8bed0630fad4e37cd3b0957ccf99b1717987a",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 3105076,
+  "tokens_basis": "counted",
+  "opened": true,
+  "access_route": "White Rose Research Online, full accepted manuscript for DOI 10.1242/jeb.218701, https://eprints.whiterose.ac.uk/id/eprint/162698/1/SQ_MS_JEB_REVIII.pdf",
+  "locus": "Accepted manuscript, Methods lines 119-121 and 205-242, Results lines 288-296 and Fig. 2A-C, Discussion lines 319-325 and 360-370, Conclusion lines 441-449.",
+  "quote": "few ants (14%, 3/22) scanned in comparison to 77% (17/22) of ants in the Mid-Route Test condition",
+  "finding": "Supports",
+  "note": "The counts are ants that scanned at least once in paired tests. Each ant learned one homeward route. The authors changed the transition from channel to landscape by placing a familiar-looking test channel farther along that route. They measured scanning and offered no junction choice. The tested species was Cataglyphis velox. The frozen claim leaves the species of comparison unnamed.",
+  "legibility": {
+    "reader": "A behavioural ecologist studying visual navigation in insects",
+    "text": "In experiment 2, the same 22 Cataglyphis velox foragers traversed a familiar-looking channel at the usual feeder location and partway along their homeward route. Three ants stopped and scanned at the feeder exit, and 17 did so at the mid-route exit. Only two scanned when released beside the mid-route channel. After a scan the ants resumed homing. This tests sensitivity to an unexpected transition on one route. The experiment trained no alternative turns and scored no branch choices. The authors also found that changing the rearward view at the expected feeder exit produced similar scanning, leaving open whether a briefly unfamiliar panorama could account for the response."
+  },
+  "started": "2026-12-10T16:42:43Z",
+  "finished": "2026-12-10T16:45:34Z",
+  "maintainer_trial": true
+}
