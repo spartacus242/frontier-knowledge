@@ -1,0 +1,238 @@
+{
+  "unit": "Q-GEN-30",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 13228318,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A scientist evaluating experimental contrasts and combinatorial claims across a multidisciplinary research program.",
+    "text": "We used the ledger index and nearby primary studies to formulate five questions with distinct answer criteria. In eastern white pine, water can move across a graft between a stump and a living tree. Measuring that flow alone cannot tell whether the water came from the stump's reserves or entered its roots in the same hour. The proposed balance subtracts concurrent uptake from net export, checks the result against tissue water loss and compares it with the neighbor's transpiration during a dry-air pulse.\n\nThe two physics questions concern what can cross an interface or penetrate an interior. For ice, rapid freezing over a graphene-covered seed says little about crystal orientation. Rotating the seed relative to the carbon lattice and measuring the first crystal on the far side tests whether it aligns with the buried ice. An ice bridge through a defect could mimic the effect. For lunar basalt, ordinary thermal cycling and shadow-induced surface cracks have both been studied. The question specifies a deeper outcome: a single eclipse that breaks a small block into two pieces through its center. The comparison holds the rest of the lunar day fixed and tests three diameters. A null bounds the effect only for the block sizes, initial flaws and thermal conditions tested.\n\nIn mathematics, distinct partitions can have the same list of hook lengths even after transposes are counted together. We ask how rapidly the proportion of such ambiguous shapes falls, if it falls at all. Enumeration reproduced four ambiguous shapes among 135 partitions of 14, and 76 among 37,338 partitions of 40. Those counts do not establish an asymptotic rate.\n\nIn computer science, a string attractor marks positions so that every distinct substring has an occurrence crossing a mark. The proposal asks how many marks must move after one bit changes when the optimum number of marks stays fixed. Exhaustive enumeration for a pair of 12-bit strings found one optimal triple for the first and four for the second. All four are disjoint from the first triple. This demonstrates forced relocation, while the proposed square-root bound concerns strings of arbitrary length. All five candidates still need an independent search for prior formulations."
+  },
+  "started": "2026-12-10T20:23:46Z",
+  "finished": "2026-12-10T20:32:32Z",
+  "candidates": [
+    {
+      "question": "After overnight rehydration, does net discharge of stored water from a living eastern white pine stump through a root graft average at least 5% of its neighbor's first-hour transpiration when the air around that crown turns dry?",
+      "alternatives": [
+        "During the first hour of a rise in atmospheric demand, how much water does a leafless eastern white pine deliver through a root graft beyond what its roots take up during that hour, relative to its neighbor's transpiration?",
+        "In rehydrated eastern white pine pairs, does the net discharge of the stump's water reserves across a root graft reach five liters per hundred liters transpired by the surviving crown during a one-hour dry-air pulse?"
+      ],
+      "domain": "Biology - tree ecophysiology and forest water relations",
+      "motivation": "Tracers have crossed from old living white pine stumps into intact trees. A leafless kauri stump also showed rapid pressure responses to atmospheric changes at neighboring crowns. Separately, measurements in two conifers showed that roots release stored water during transpiration. If a surviving pine can draw on a stump's reserves, removing a crown from a stand can leave some of its short-term water storage available to another tree.",
+      "presuppositions": [
+        "The leafless stump remains alive, and the two eastern white pines have a verified conducting root graft with no other tree attached.",
+        "The two root systems can be supplied independently, with stump water uptake, bark evaporation, signed graft flow and crown transpiration measurable over one hour.",
+        "Five percent is a declared effect size. The target is mean net delivery across independent pairs under the specified pulse.",
+        "The ratio measures water delivered across the graft relative to the volume transpired. It does not require the same water molecules to reach a leaf within that hour."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much stored water one tree can draw from a leafless neighbor during a sudden increase in evaporative demand.",
+        "deletion_test": "A living stump can lose stored water through its root graft while its neighbor transpires even if all records and measuring instruments disappear.",
+        "result": "Pass"
+      },
+      "derivation": "Pattern continuation. McCarthy and colleagues established that conifer roots can supply their own crowns from storage. A living stump with an intact root graft presents the limiting case of a root system with no crown of its own.",
+      "answer_test": "Use independent, established stump-tree pairs with separate, metered root-water supplies. After overnight rehydration, raise crown vapor-pressure deficit from 0.5 to 1.5 kPa at fixed light and temperature. Over 60 minutes subtract net water uptake by stump roots from net export across the graft, then divide by crown transpiration. A separate measurement of stump-plus-root water loss, corrected for bark evaporation, checks the balance. Repeat at constant humidity on a matched day. A lower 95% confidence bound above 0.05 for the mean pair ratio supports the proposed magnitude, an upper bound below 0.05 rules it out, and an interval spanning 0.05 leaves it unresolved.",
+      "novelty_uncertainty": "Searches for living-stump water reservoirs, root-graft water transfers and root capacitance found direct observations of transfer, pressure coupling and storage within individual trees. None of the sources checked partitioned net stump export into concurrent uptake and discharge from tissue storage. Older forestry literature may contain an equivalent water balance.",
+      "solving_method": "A field or greenhouse ecophysiology team would need new paired flux measurements. An AI agent could fit the water balance and propagate uncertainty once measurements exist.",
+      "sources": [
+        {
+          "id": "doi:10.2307/1929820",
+          "year": 1959,
+          "title": "The Occurrence of Natural Root Grafting in Eastern White Pine, Pinus Strobus L., and Its Ecological Implications",
+          "first_author": "Bormann",
+          "url": "https://doi.org/10.2307/1929820"
+        },
+        {
+          "id": "doi:10.1016/j.isci.2019.05.009",
+          "year": 2019,
+          "title": "Hydraulic Coupling of a Leafless Kauri Tree Remnant to Conspecific Hosts",
+          "first_author": "Bader",
+          "url": "https://doi.org/10.1016/j.isci.2019.05.009"
+        },
+        {
+          "id": "doi:10.1093/plphys/kiaf116",
+          "year": 2025,
+          "title": "Substantial capacitance found in the roots of 2 contrasting conifer species",
+          "first_author": "McCarthy",
+          "url": "https://doi.org/10.1093/plphys/kiaf116"
+        }
+      ]
+    },
+    {
+      "question": "When a buried ice seed and a graphene monolayer have different lattice orientations, are new ice crystals across the intact sheet more likely than chance to share both the seed's basal plane and its in-plane orientation?",
+      "alternatives": [
+        "If the ice beneath graphene is rotated while the carbon lattice stays fixed, do newly nucleated ice grains rotate with the buried seed?",
+        "Can hexagonal ice transmit crystallographic registry through one layer of carbon without an ice bridge?"
+      ],
+      "domain": "Physics - ice nucleation and interfacial crystallization",
+      "motivation": "Belyaeva et al. observed rapid freezing of water deposited on graphene-covered ice and measured wetting after suppressing freezing. Fickl et al. found similar droplet freezing temperatures on bare and graphene-covered copper. Neither observable identifies the direction of the new ice lattice. Chang et al. demonstrated registry through intact graphene in an oxide. Ordinary ice has disordered protons and a mobile water interface, so the result for the oxide does not fix the answer for ice. Angular inheritance would show that a buried ice surface can select a new crystal without a shared hydrogen-bond network.",
+      "presuppositions": [
+        "The buried single-crystal basal plane and the graphene orientation can be indexed independently and held at several twists within a 60-degree symmetry interval under matched temperature and strain.",
+        "The first crystallite and its orientation can be located before a freezing front from elsewhere reaches it. Sealed edges, leak testing and local imaging of the entire initial contact area can bound growth through pinholes and around the membrane."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about orientational coupling between two ice lattices separated by one carbon sheet.",
+        "deletion_test": "The ice and carbon sheet would still fix the new crystal's orientation distribution if every paper and measurement disappeared.",
+        "terminal_estimand": "Excess probability of full lattice registry with the buried seed.",
+        "clauses": "None of (a)-(e) applies. Each observation is one nascent crystal.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "At fixed supercooling, randomize seed azimuth uniformly relative to graphene and measure the first crystallite by diffraction. Count registry within 5 degrees of the seed in three dimensions, modulo ice symmetry. Subtract the fraction after permuting seed azimuths within matched graphene and thermal conditions. A reproducible positive excess that follows the seed across twists supports inheritance if its lower confidence bound exceeds the maximum fraction attributable to bridges. An upper 95% bound below 0.10 excludes a ten-percentage-point excess under these conditions only if direct-contact ice gives registry, crystal orientations are resolved, and enough independent interface events survive the integrity checks.",
+      "derivation": "Presupposition inversion. Rapid freezing over ice-backed graphene can occur with no measured angular information. Rotate the seed independently of the carbon lattice to ask whether a water deposit inherits a direction as well as a propensity to freeze.",
+      "solving_method": "Controlled freezing with time-resolved diffraction supplies the decisive observation. An agent could test orientation statistics and simulate a defect-free twist series to estimate the attainable contrast.",
+      "sources": [
+        {
+          "id": "doi:10.1002/adma.201703274",
+          "year": 2018,
+          "title": "Hydrophilicity of Graphene in Water through Transparency to Polar and Dispersive Interactions",
+          "first_author": "Belyaeva",
+          "url": "https://doi.org/10.1002/adma.201703274"
+        },
+        {
+          "id": "arxiv:2403.15629",
+          "year": 2024,
+          "title": "Controllable Freezing Transparency for Water Ice on Scalable Graphene Films on Copper",
+          "first_author": "Fickl",
+          "url": "https://arxiv.org/abs/2403.15629"
+        },
+        {
+          "id": "doi:10.1126/sciadv.adj5379",
+          "year": 2023,
+          "title": "Remote epitaxial interaction through graphene",
+          "first_author": "Chang",
+          "url": "https://doi.org/10.1126/sciadv.adj5379"
+        }
+      ]
+    },
+    {
+      "question": "Among exposed lunar basalt blocks 10, 20 or 30 cm across, is there a diameter at which adding a single total eclipse to an ordinary lunation raises the probability of a center-crossing split by at least ten percentage points while splits remain rare without the eclipse?",
+      "alternatives": [
+        "Among small exposed blocks of lunar mare basalt, is there a size range in which one passage through Earth's shadow can turn millimeter-scale flaws into a fracture separating the whole rock?",
+        "At what block diameters, if any, does eclipse cooling drive a crack through the interior of lunar basalt during a single cooling and reheating pulse?"
+      ],
+      "domain": "Physics - planetary thermomechanics and fracture",
+      "motivation": "Molaro et al. found weak bulk stresses from the ordinary lunar day in modeled boulders 30 cm across or smaller. Lucchetti et al. predicted that eclipses could shorten fatigue lifetimes on Dimorphos, studying meter-scale boulders and calculating breakup in a regime where diameter greatly exceeds the thermal skin depth. Kitazato et al. considered microcrack initiation during asteroid shadow passages. In a decimeter lunar block the eclipse cooling front can reach an appreciable part of the radius while the slower diurnal temperature change produces little bulk stress. Whether a crack then traverses the interior or arrests in the cooling surface layer decides whether eclipses can directly produce smaller blocks. Todd and colleagues had also considered cracking from near-surface lunar temperature gradients. Here the outcome is complete separation across the core during one eclipse and its thermal recovery.",
+      "presuppositions": [
+        "The target is low-porosity mare basalt exposed near the sub-Earth point, resting on regolith, with no preexisting macroscopic fracture. Independent blocks can be matched for mineralogy, grain size, geometry, initial millimeter-scale flaws, and contact with the ground.",
+        "Absorbed sunlight, radiative losses and soil contact during the 16 May 2022 eclipse can be reproduced for the specified geometry. Vacuum fracture toughness and thermal diffusivity can be measured on matching basalt."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how far a crack in a finite basalt block can propagate during an eclipse.",
+        "deletion_test": "Sunlight, shadow and basalt would still determine the fracture if the literature vanished.",
+        "terminal_estimand": "Excess probability of a center-crossing split in one eclipse as a function of block diameter.",
+        "clauses": "None of (a)-(e) applies. Each observation is a rock and its evolving fracture.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "Expose CT-screened basalt blocks of 10, 20 and 30 cm diameter, plus smaller and larger controls, to a full equatorial lunation in vacuum with or without the 2022 eclipse at local noon. Randomize matched blocks across arms. Track fractures during ingress, egress and thermal recovery. Count a split only if a new connected surface crosses the central tenth of the block and separates it into two pieces. Estimate the eclipse-induced excess probability by diameter. A susceptible diameter has a simultaneous lower 95% bound above 0.10 on that excess and an upper bound below 0.05 on the ordinary-lunation split probability. Upper bounds below 0.10 in all three groups exclude that scale of effect for the tested blocks only after matching rock temperature profiles, resolving millimeter flaws and recovering known through-cracks. Surface flaking alone does not count.",
+      "derivation": "Theory collision. Lunar day-night models predict that small rocks develop little bulk stress. Shadow passages stress a shallower layer over hours. Where that layer approaches the block radius, finite-body fracture mechanics determines whether a crack can escape the stressed layer.",
+      "solving_method": "An agent can calculate coupled heat flow and crack-driving force in finite blocks using measured vacuum properties, then identify the diameter bins where the fracture tip can reach the center. Vacuum eclipse experiments or directly imaged lunar splits would determine the prevalence.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.icarus.2017.03.008",
+          "year": 2017,
+          "title": "Thermally induced stresses in boulders on airless body surfaces, and implications for rock breakdown",
+          "first_author": "Molaro",
+          "url": "https://doi.org/10.1016/j.icarus.2017.03.008"
+        },
+        {
+          "id": "doi:10.1038/s41467-024-50145-y",
+          "year": 2024,
+          "title": "Fast boulder fracturing by thermal fatigue detected on stony asteroids",
+          "first_author": "Lucchetti",
+          "url": "https://doi.org/10.1038/s41467-024-50145-y"
+        },
+        {
+          "id": "doi:10.1038/s41561-025-01907-w",
+          "year": 2026,
+          "title": "Surface rejuvenation of stony near-Earth asteroids triggered by planetary shadows",
+          "first_author": "Kitazato",
+          "url": "https://doi.org/10.1038/s41561-025-01907-w"
+        },
+        {
+          "id": "url:https://adsabs.harvard.edu/pdf/1973LPSC....4.2639T",
+          "first_author": "Todd",
+          "year": 1973,
+          "title": "Unique characterization of lunar samples by physical properties",
+          "url": "https://adsabs.harvard.edu/pdf/1973LPSC....4.2639T"
+        }
+      ]
+    },
+    {
+      "question": "For a uniformly chosen partition of n, is the probability that its multiset of hook lengths is shared by a partition other than itself or its transpose at most exp(\u2212c\u221an) for some constant c > 0 and every sufficiently large n?",
+      "alternatives": [
+        "If A(n) counts the partitions of n sharing a full hook multiset with a nonconjugate partition and p(n) counts all partitions of n, is limsup log(A(n)/p(n))/\u221an strictly negative as n grows?",
+        "Do Young diagrams that cannot be recovered up to transposition from all their hook lengths have a strictly smaller exponential growth constant on the \u221an scale than unrestricted Young diagrams?"
+      ],
+      "domain": "Mathematics - enumerative combinatorics and integer partitions",
+      "motivation": "Craven constructed arbitrarily large families with identical hook multisets. His later enumeration gives a family of at least four at every n \u2265 22. Both statements allow a uniform partition to be exceptionally unlikely to belong to such a family. The proposed rate tests whether these ambiguities cost a fixed share of the leading growth exponent for all shapes. Such a bound would quantify how often the entire collection of hook factors in the symmetric-group dimension formula identifies its diagram up to transposition.",
+      "presuppositions": [
+        "Each integer partition has weight 1. A cell's hook length counts itself, the cells to its right in its row and the cells below it in its column. Multiplicities are retained.",
+        "A partition contributes once to A(n) if any partner lies outside its own transpose pair. The logarithm is natural, with log(0) = \u2212\u221e."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the frequency of indistinguishable shapes among integer partitions.",
+        "deletion_test": "Integer partitions and their hooks determine the frequency at each n independently of any tables or papers.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove the uniform exponential bound, or exhibit n tending to infinity along which log(p(n)/A(n))/\u221an tends to zero.",
+      "small_case_check": "Direct enumeration by full hook histogram gives A(14) = 4 out of 135, A(28) = 12 out of 3718 and A(40) = 76 out of 37338. Each number counts shapes, including both transposes.",
+      "recommended_solving_method": "Group partitions by their hook histograms to identify recurring collisions. Encode each boundary by its first-column hook set and seek a structural constraint on pairs with the same histogram that can be counted asymptotically.",
+      "sources": [
+        {
+          "id": "doi:10.1112/plms/pdm028",
+          "year": 2008,
+          "title": "Symmetric group character degrees and hook numbers",
+          "first_author": "David A. Craven",
+          "url": "https://doi.org/10.1112/plms/pdm028"
+        },
+        {
+          "id": "doi:10.1080/10586458.2025.2505519",
+          "year": 2025,
+          "title": "On the Irreducible Character Degrees of Symmetric Groups and their Multiplicities",
+          "first_author": "David A. Craven",
+          "url": "https://doi.org/10.1080/10586458.2025.2505519"
+        }
+      ]
+    },
+    {
+      "question": "If two length-n binary strings differ at one bit and their minimum string attractors have the same size, can one always choose a minimum attractor for each string so that at most C\u221an marked positions must move, for an absolute constant C?",
+      "alternatives": [
+        "Among equal-optimum strings one bit apart, is the worst-case distance between the closest pair of minimum string attractors O(\u221an), counting one deletion and one insertion as one move?",
+        "Whenever a bit flip preserves the minimum number k of marked positions needed to witness every substring, can optimal choices before and after the flip share at least k \u2212 C\u221an positions for a universal C?"
+      ],
+      "domain": "Computer science - algorithms on strings and dictionary compression",
+      "motivation": "String attractors give a common model for dictionary compression. Fujie and coauthors showed that one edit permits repair of an old attractor by adding O(\u221an) marks. The repaired set can exceed the new optimum. Requiring equal optimum sizes isolates the positional changes forced by exact optimality. A super-square-root lower bound would apply even to an updater that knew the edit before choosing its first optimum.",
+      "presuppositions": [
+        "An attractor is a subset of the positions 1 through n such that every distinct nonempty contiguous substring has some occurrence containing a selected position. Minimum means minimum cardinality.",
+        "Positions are aligned across the substitution. For minimum attractors A and B of equal size, the number moved is |A minus B|. Both optima may be chosen after seeing both strings."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of optimal substring witnesses under one bit flip.",
+        "deletion_test": "The strings and their substrings determine every feasible set of positions and hence the closest pair of optima.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a single C works for all such pairs, or construct a sequence for which the minimum number moved divided by \u221an tends to infinity.",
+      "small_case_check": "Exhausting all subsets of positions for 000100111010 and 001100111010 gives minimum size three for each. The first has the unique optimum {3,6,9}. Every optimum of the second uses position 5, one of {7,8}, and one of {10,11}, so all three marks must move.",
+      "recommended_solving_method": "Encode substrings as hitting constraints and maximize the overlap of two minimum solutions. A computational search can supply candidate families for a lower bound. For an upper bound, seek exchanges that reduce a repaired attractor to minimum size while keeping its old marks.",
+      "sources": [
+        {
+          "id": "doi:10.1007/978-3-032-05228-5_10",
+          "year": 2026,
+          "title": "Tight Additive Sensitivity on LZ-Style Compressors and String Attractors",
+          "first_author": "Yuto Fujie",
+          "url": "https://doi.org/10.1007/978-3-032-05228-5_10"
+        },
+        {
+          "id": "doi:10.1145/3188745.3188814",
+          "year": 2018,
+          "title": "At the Roots of Dictionary Compression: String Attractors",
+          "first_author": "Dominik Kempa",
+          "url": "https://doi.org/10.1145/3188745.3188814"
+        }
+      ]
+    }
+  ]
+}
