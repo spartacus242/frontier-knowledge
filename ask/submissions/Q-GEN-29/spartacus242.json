@@ -1,0 +1,260 @@
+{
+  "unit": "Q-GEN-29",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 8996848,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A scientist assessing the experimental contrasts and mathematical claims in a multidisciplinary research programme.",
+    "text": "Each question specifies two outcomes that the closest published result leaves open. We read the ledger index and compared the proposed contrasts with primary studies. The five questions address different fields.\n\nPeople with severe bilateral vestibular loss can retain the timing of compensatory eye movements while walking. We ask whether opposite histories of visual slip can also shift the image velocity that looks stationary in opposite directions on left and right steps. Reversing the training assignments and comparing trials with matched head and eye motion would help separate a perceptual shift from a change in gaze. In honey bees, individual dancers differ in how their waggle duration encodes distance. Two groups would learn opposite distance assignments for the same two dancers, then watch the same dances. A reversal between groups in how search distance scales with duration on unfamiliar routes would support a learned correction tied to the sender.\n\nFor a two-dimensional disk glass, the proposed experiment reverses a loop of applied shears and returns the box to its starting shape. Ordering the vertices of each neighboring triangle by opposite-side length assigns a sign that flips in a mirror and stays fixed when the sample is rotated. An excess of one sign that reverses with the loop direction and persists as the sample grows would reveal a structural memory. A small value would bound this particular kind of memory.\n\nFor online matching, the known advantage of early and late arrival phases assumes that requests receive their phase assignments independently. We ask whether some fixed advantage over adversarial arrival still holds under every phase law for which each pair of assignments is independent. A guarantee uniform over graphs and phase laws or a sequence attaining the adversarial bound would decide it. For a random lattice and its dual, a known mean formula counts incidences between short perpendicular directions. Several incidences can share a vector. We therefore ask whether their counts in disjoint length ranges become independent, beyond what the known mean describes.\n\nThese comparisons define five candidate questions and their answer criteria. They leave novelty for independent research and give no experimental or theoretical verdict on the questions themselves."
+  },
+  "started": "2026-12-10T19:12:45Z",
+  "finished": "2026-12-10T19:18:58Z",
+  "candidates": [
+    {
+      "question": "After acquired bilateral vestibular loss, can training with opposite vertical image motions on left and right footfalls shift the image velocity that looks stationary in opposite directions on the two steps when vertical head and eye motion are matched?",
+      "alternatives": [
+        "Can a walker with severe bilateral vestibular hypofunction learn distinct visual corrections for left and right steps after the same landmark has repeatedly slipped in opposite directions on those steps?",
+        "If upward image slip accompanies left steps and downward slip accompanies right steps, does reversing that pairing reverse the change in perceived stationarity on each footfall?"
+      ],
+      "domain": "Medicine - vestibular neurology and rehabilitation",
+      "motivation": "Eight people with severe bilateral vestibular hypofunction retained nearly ideal timing of vertical compensatory eye movements below 3 Hz during walking, although their eyes moved too slowly to stabilize the image fully. Another patient study associated greater tolerance of retinal slip with less disability from oscillopsia, the sensation that the world bounces. Lost motion sensitivity could explain tolerance. A step-specific prediction makes a different claim: the same retinal motion can look upward on one step and downward on the other. This would give rehabilitation researchers a reason to study asymmetric gait and each step's visual consequences when trying to restore stable vision.",
+      "presuppositions": [
+        "The target population is ambulatory adults with stable, acquired, severe bilateral peripheral vestibular hypofunction, adequate corrected vision and no central ocular motor disorder.",
+        "The retinal motion imposed during training is visible in both directions. At test, head and eye tracking can distinguish a perceptual change of the specified size from a change in actual retinal slip or a corrective saccade.",
+        "Left and right footfalls can carry opposite visual histories, and test trials from different exposure conditions have overlapping head and gaze kinematics. Whether those histories alter perception is the unknown."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the perceived stability of objects during walking after bilateral vestibular loss.",
+        "deletion_test": "The walking patient's visual system would still determine whether the two footfalls support opposite corrections.",
+        "terminal_estimand": "The smaller of the two foot-specific shifts in perceived stationarity after reversing the learned pairing.",
+        "clauses": "One row is one patient. The endpoint is the patient's perception of movement in the world.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Anson et al. found preserved compensatory eye timing at walking frequencies despite impaired gain after bilateral vestibular hypofunction. Move: symmetry and its breaking. At the same vertical head motion after either foot lands, arrange for the residual visual error to have opposite signs. Why the question follows: a shared loss of motion sensitivity can blur both directions, whereas separate signed predictions can make opposite motions look still.",
+      "operational_test": "During supported treadmill walking, add a brief upward image velocity of magnitude A after left contact and an equal downward velocity after right contact. Reverse the mapping in a counterbalanced session after washout. Use separate matched control exposures with the same directions, amplitudes and counts assigned independently of foot. On randomly timed probes, remove the adapting scene and show a new landmark at several velocities measured on the retina. Vary cadence, insert a brief pause and randomize the restarting foot to separate foot identity from the last image or a timed alternation. Compare only overlapping head and eye trajectories at the same footfall across exposure conditions and match vertical kinematics across feet. Exclude saccades and verify tracking precision independently. Randomized pairs of presentations ask which landmark appeared to move less, locating the velocity that looks stationary without asking for a direction label.",
+      "decision_criterion": "For each foot, subtract the mean null velocity after downward training on that foot from its null after upward training and divide by 2A. Correct each foot's contrast by the equivalent contrast from sham sessions with the pairing scrambled. Define G per patient as the smaller of the two corrected gains. A group median G above 0.20 means both feet retain more than one fifth of the imposed shift in the predicted directions in the typical patient. A 95% interval wholly above 0.20 supports that prespecified claim. An interval wholly below 0.20 rules it out at that magnitude. An interval crossing 0.20 or a calibration error large enough to account for the shift leaves it unresolved.",
+      "limitations": "The 0.20 criterion defines an experimentally appreciable fraction of the imposed slip. Its relationship to symptom relief requires separate evidence. An age-matched group with intact vestibular function can determine whether the effect also occurs in ordinary walking. A positive result would establish footfall-dependent visual recalibration in these patients. Lateral body cues or proprioception could signal the footfall, and the result alone would establish neither the specific neural pathway nor its contribution to long-term spontaneous recovery.",
+      "novelty_boundary": "Anson et al. studied eye movement timing. Grunfeld et al. examined visual comfort during seated oscillation. Wallach and Bacon changed the relationship between head tilt and environmental tilt. Durgin et al. demonstrated leg-specific adaptation of blindfolded hopping and running. The distinction here is whether the perceived motion of the same object changes in opposite directions on alternating footfalls at matched vertical gaze kinematics. A visual null shared across feet and leg-specific changes in locomotor output both remain compatible with the earlier findings. No indexed ledger question asks this.",
+      "solving_method": "A vestibular clinic and a visual psychophysics laboratory could perform the within-patient crossover. Modeling can test identifiability and uncertainty from measured eye and head trajectories. The main interpretive threats are step-correlated tracking error and a visual aftereffect timed to the previous stimulus.",
+      "sources": [
+        {
+          "first_author": "Anson",
+          "year": 2017,
+          "title": "Eye Movements Are Correctly Timed During Walking Despite Bilateral Vestibular Hypofunction",
+          "url": "https://doi.org/10.1007/s10162-017-0626-8",
+          "id": "doi:10.1007/s10162-017-0626-8"
+        },
+        {
+          "first_author": "Grunfeld",
+          "year": 2000,
+          "title": "Adaptation to oscillopsia: A psychophysical and questionnaire investigation",
+          "url": "https://doi.org/10.1093/brain/123.2.277",
+          "id": "doi:10.1093/brain/123.2.277"
+        },
+        {
+          "first_author": "Wallach",
+          "year": 1976,
+          "title": "The constancy of the orientation of the visual field",
+          "url": "https://doi.org/10.3758/BF03211217",
+          "id": "doi:10.3758/BF03211217"
+        },
+        {
+          "first_author": "Durgin",
+          "year": 2003,
+          "title": "Not Letting the Left Leg Know What the Right Leg is Doing",
+          "url": "https://doi.org/10.1046/j.0956-7976.2003.psci_1466.x",
+          "id": "doi:10.1046/j.0956-7976.2003.psci_1466.x",
+          "subtitle": "Limb-Specific Locomotor Adaptation to Sensory-Cue Conflict"
+        }
+      ]
+    },
+    {
+      "question": "Can a honey bee learn two different translations from waggle-run duration to flight distance, one for each of two familiar dancers, and use both on routes she has never flown?",
+      "alternatives": [
+        "After repeated foraging with two nestmates whose dances indicate distance on different scales, does a follower use the identity of the dancer to set the distance of her search on a new bearing?",
+        "Can experience with particular messengers give the same waggle duration two different distance meanings for one receiver?"
+      ],
+      "domain": "Biology - animal communication and spatial cognition",
+      "motivation": "Individual foragers differ in the duration of waggle runs they produce for a given distance. McHenry and colleagues found that the direction of the discrepancy between dancer and follower calibrations predicted which pairs recruited successfully. Those observations leave open whether the receiver learns how to translate a particular partner's signal. Such learning would change what counts as the message passed between nestmates.",
+      "presuppositions": [
+        "A dancer's waggle-run duration varies with outbound optic flow, and recruits can be tracked as they search; both premises have direct experimental support.",
+        "The hypothesis requires bees to discriminate stable natural cues of their partners and to receive repeated distance feedback. Success at either alone does not establish sender-specific decoding.",
+        "A gain is the change in the radial distance of the first sustained search per unit change in waggle duration over the tested interval. A constant preference for a particular site or distance is insufficient."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how an individual honey bee interprets a familiar nestmate\u2019s spatial signal.",
+        "deletion_test": "The bees\u2019 learned behavior would still fix the answer.",
+        "terminal_estimand": "The dancer-specific change in a follower\u2019s search-distance gain on new bearings.",
+        "clauses": "One row is a follower\u2019s foraging flight. The effect is navigation in the field.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: individual honey bees encode the same distance with measurably different waggle durations. Move: presupposition inversion. Drop the assumption that a receiver uses a single translation for every sender. Why the question follows: repeated encounters could let a bee correct a persistent sender-specific distance error.",
+      "answer_test": "Give marked followers experience with the same two live dancers at multiple actual distances and bearings. Change the outbound optic flow for dancers alone, so the durations rewarded at a given distance are longer for dancer A than B in one cohort and shorter for A than B in a second cohort. Alternate access to the two cohorts across matched training sessions. Both cohorts then observe the same test dances from A and B for at least three overlapping waggle durations. Track the radial center of each follower's first sustained search on unvisited bearings, with no feeder present. For each cohort estimate the difference between the two dancers' search-distance-versus-duration slopes, accounting for repeated observations of each bee. The slope difference should reverse between cohorts and give the steeper search slope to the sender previously producing shorter runs per meter. A 95% equivalence interval within +/-10% of the imposed gain contrast, with successful ordinary decoding and sender discrimination, excludes a correction of that size. A fixed offset independent of duration does not meet the prediction.",
+      "controls": "Independently counterbalance dancer, sites, distance distributions, compass headings, testing schedule and reward. Use identical unscented feeders, give both senders the same food and alternate equipment and exits. Keep observers' ID marks or tracking tags inaccessible as differential cues to followers. Test both histories on the same live dance bouts to hold every current signal feature fixed. Include a cohort with sender and gain unpaired, an unfamiliar dancer and a separate discrimination test using the same naturally available sender cues. Counterbalance trial order and repeat with multiple live dancer pairs and colonies.",
+      "importance": "Learning an individual sender's scale would make the communicated distance depend on the shared history of a pair and explain how a colony can tolerate variation in signaling. A tight null with intact sender recognition would constrain this explanation and favor accounts in which search behavior absorbs the cost of different calibrations.",
+      "recommended_solving_method": "A behavioral field experiment with individual tracking and harmonic radar is needed. An AI agent could design the counterbalancing and fit the within-follower gain contrasts.",
+      "prior_art": "Sch\u00fcrch et al. measured sender-specific calibration. McHenry et al. related calibration mismatches to recruitment success, and Wang et al. tracked recruits' search locations and examined prior dance-following. The crossed-history prediction concerns the same follower learning two opposite sender-specific corrections that transfer to new bearings.",
+      "sources": [
+        {
+          "first_author": "Roger Sch\u00fcrch",
+          "year": 2016,
+          "title": "Dancing to her own beat: honey bee foragers communicate via individually calibrated waggle dances",
+          "url": "https://doi.org/10.1242/jeb.134874",
+          "id": "doi:10.1242/jeb.134874"
+        },
+        {
+          "first_author": "Laura C. McHenry",
+          "year": 2025,
+          "title": "Individuality impacts communication success in honey bees",
+          "url": "https://doi.org/10.1016/j.cub.2024.12.047",
+          "id": "doi:10.1016/j.cub.2024.12.047"
+        },
+        {
+          "first_author": "Zhengwei Wang",
+          "year": 2025,
+          "title": "Encoding and decoding of the information in the honeybee waggle dance",
+          "url": "https://doi.org/10.1007/s00265-025-03593-5",
+          "id": "doi:10.1007/s00265-025-03593-5"
+        },
+        {
+          "first_author": "H. E. Esch",
+          "year": 2001,
+          "title": "Honeybee dances communicate distances measured by optic flow",
+          "url": "https://doi.org/10.1038/35079072",
+          "id": "doi:10.1038/35079072"
+        }
+      ]
+    },
+    {
+      "question": "Does reversing a closed cycle of shear in a two-dimensional glass of frictionless disks reverse a bulk excess of left- or right-handed neighboring particle triangles after the imposed shear returns to zero?",
+      "alternatives": [
+        "Does a closed circle in the two independent shear components imprint its sense of rotation on the geometry of nearest-neighbor triples after the box returns to its original shape?",
+        "Can two disk glasses with the same composition, density and final strain retain mirror-opposite local structures solely because they traversed the same strain loop in opposite orders?"
+      ],
+      "domain": "Physics - soft condensed matter and mechanical memory",
+      "motivation": "Lindeman found that the order of two shear deformations changes how a small granular packing responds to subsequent deformation. Engel and colleagues recovered deformation amplitude from static order in models of bistable elements. Neither result establishes whether an unloaded glass of achiral particles acquires a preferred handedness in the plane. Such a bias survives averaging over arbitrarily rotated samples, whereas a preferred shear axis does not.",
+      "presuppositions": [
+        "The test system is a two-dimensional, equimolar disordered mixture of repulsive, frictionless harmonic disks with diameter ratio 1.4, at area fraction 0.90. Training starts from isotropically quenched states without imposed handedness.",
+        "Specify the box by F = exp(E), where E is symmetric and traceless with components E11 = -E22 and E12 = E21. A circle in (E11,E12) at fixed radius rotates the principal axes without imposing rigid-body rotation. Each run begins and ends at F = I.",
+        "'Handedness' refers to the planar signed orientation of scalene neighbor triples, not the three-dimensional chirality of a disk. A random packing can contain both signs without a macroscopic excess.",
+        "Returning the cell to its original shape removes the imposed shear strain. The packing remains at fixed area fraction and may carry residual pressure or shear stress."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the geometry retained by an unloaded disordered solid after deformation.",
+        "deletion_test": "The disk configurations would still fix the answer.",
+        "terminal_estimand": "The bulk excess of one triangle orientation induced by the sense of shear rotation.",
+        "clauses": "One row is a packing. Particle arrangements carry the effect.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Lindeman observed that multidimensional shear memories depend on the order of deformation. Move: symmetry and its breaking. Reflect the entire loading trajectory while preserving all strain amplitudes and the final box. Why the question follows: reflection permits a sign-changing memory without supplying particles of either handedness.",
+      "answer_test": "Split initially identical periodic packings into copies. Ramp radially to a circle of log-strain radius 0.02, 0.04 or 0.06, cycle clockwise or counterclockwise until stroboscopic statistics stabilize, then return on the same radial segment and minimize energy. Average over random starting phases. For each Delaunay triangle order the vertices A,B,C by increasing length of the opposite side and take the sign of (B-A) cross (C-A), excluding ties by the same rule in all arms. This scalar is unchanged by rotations and changes sign in a mirror. For each packing average that sign, then take half the contrast between the two training senses. Estimate its large-size limit over independent packings and progressively smaller strain steps. A nonzero limit at any declared radius, with opposite signs in the two arms, supports a bulk imprint. If simultaneous 95% intervals confine all three limits to +/-0.01, they exclude a one-percentage-point excess in mean sign at those radii. That null concerns this three-particle order; higher-order correlations remain open.",
+      "controls": "Use periodic boundaries, identical ramps and relaxation, independent quenches, a randomly rotated training frame, an undeformed arm and a one-axis retraced cycle. Check the sign statistic on a configuration and its exact mirror and verify ordinary amplitude memory in the same material. Test convergence with waiting cycles, system size and strain-step refinement. Independent preparations are the statistical replicates.",
+      "importance": "A positive result would identify a rotationally invariant structural memory written into an isotropic amorphous solid using only a sequence of strains. A tight null alongside ordinary path memory would constrain theories that describe this memory through the handed geometry of nearest-neighbor triangles.",
+      "recommended_solving_method": "An AI agent could implement the athermal quasistatic disk dynamics, mirror checks and size extrapolation. Independent simulations or observations in low-friction packings could test the mechanism.",
+      "prior_art": "The closest packing experiment used mixed and alternating cycles and read the stored amplitude by deforming the sample again. The closest static calculation concerns the amplitude of past deformation in bistable networks. Neither reported a bulk signed excess of neighbor triangles following reversal of a closed strain path.",
+      "sources": [
+        {
+          "first_author": "Chloe W. Lindeman",
+          "year": 2025,
+          "title": "Multi-dimensional memory in low-friction granular materials",
+          "url": "https://doi.org/10.1039/D5SM00470E",
+          "id": "doi:10.1039/D5SM00470E"
+        },
+        {
+          "first_author": "Ori Engel",
+          "year": 2026,
+          "title": "Structural signatures of memory in amorphous solids",
+          "url": "https://doi.org/10.1088/1367-2630/ae861f",
+          "id": "doi:10.1088/1367-2630/ae861f"
+        }
+      ]
+    },
+    {
+      "question": "Does an absolute \u03b4>0 guarantee that RANKING finds at least (1\u22121/e+\u03b4) times the maximum matching size in expectation on every finite unweighted bipartite graph when a pairwise-independent fair bit per online vertex selects its early or late arrival phase and each phase follows a fixed adversarial order?",
+      "alternatives": [
+        "Can higher-order dependence among fair, pairwise-independent early/late assignments drive RANKING's worst-case expected matching ratio down to the adversarial-order bound 1\u22121/e?",
+        "Is randomizing the phase of every pair of requests independently enough, on its own, to give RANKING a uniform advantage over its guarantee for unrestricted arrival orders?"
+      ],
+      "domain": "Computer science - randomized online algorithms and bipartite matching",
+      "motivation": "Peng and Tang prove a 0.6656 guarantee with mutually independent early/late assignments. Their proof fixes the arrival times of the other vertices before averaging over one arrival. Pairwise independence allows those times together to determine that vertex's bit. Fair pairwise-independent bits for n vertices can be generated using O(log n) random bits. A positive answer would thus give an explicit inexpensive source of arrival randomness that improves irrevocable online allocation, while a negative answer would locate a failure invisible in every two-request marginal. Peng and Tang also ask how little arrival randomness can suffice. Here the guarantee must hold for every fair pairwise-independent phase law, including adversarial choices among such laws.",
+      "presuppositions": [
+        "The graph, one total order of the online vertices for each phase, and the joint law of all phase bits are fixed before sampling. All bit-zero vertices arrive first in their prescribed order, followed by all bit-one vertices in theirs.",
+        "Each bit is fair, and every pair takes the four outcomes with probability 1/4 each. Higher-order dependence is unrestricted. The phase vector is independent of RANKING's private random permutation of the offline vertices.",
+        "Each online vertex reveals its neighbors on arrival. RANKING irrevocably matches it to its highest-priority unmatched neighbor when one exists. The benchmark is a maximum-cardinality offline matching, and the expectation includes both sources of randomness."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the competitive ratio of irrevocable matching when arrival times have a specified degree of independence.",
+        "deletion_test": "Every finite graph, phase law, pair of within-phase orders and offline priority permutation determine a matching. Their probability law and its worst-case ratio exist independently of publications or benchmarks.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a graph- and distribution-independent positive gap above 1\u22121/e, or give a sequence of nonempty instances and pairwise-independent phase laws with expected ratios tending to 1\u22121/e. The classical fixed-order guarantee supplies that lower endpoint by conditioning on the phase vector.",
+      "derivation": "Seed: Peng and Tang's two-stage theorem gives 0.6656 with mutually independent phase bits. Move: presupposition inversion weakens that single hypothesis to pairwise independence. Why the question follows: the resulting phase law keeps all two-request arrival statistics while allowing the rest of the arrivals to reveal a request's phase exactly.",
+      "recommended_solving_method": "For fixed small graphs, minimize expected matching size by linear programming over phase laws with prescribed two-bit marginals, integrating over offline priorities. Use extremal distributions to seek growing hard instances or to identify a charging argument using only pairwise marginals.",
+      "sources": [
+        {
+          "first_author": "Bo Peng",
+          "year": 2025,
+          "title": "Revisiting Ranking for Online Bipartite Matching with Random Arrivals: the Primal-Dual Analysis",
+          "url": "https://doi.org/10.1145/3736252.3742631",
+          "id": "doi:10.1145/3736252.3742631"
+        },
+        {
+          "first_author": "Richard M. Karp",
+          "year": 1990,
+          "title": "An optimal algorithm for on-line bipartite matching",
+          "url": "https://doi.org/10.1145/100216.100262",
+          "id": "doi:10.1145/100216.100262"
+        },
+        {
+          "first_author": "Thomas Kesselheim",
+          "year": 2015,
+          "title": "Secretary Problems with Non-Uniform Arrival Order",
+          "url": "https://doi.org/10.1145/2746539.2746602",
+          "id": "doi:10.1145/2746539.2746602"
+        }
+      ]
+    },
+    {
+      "question": "For a Haar-random unimodular lattice L in dimension n, do the points (V(v)/n^(1/4), V(w)/n^(1/4)) from all exactly orthogonal primitive pairs v in L and w in its dual, counted up to each sign independently, converge as n grows to a homogeneous Poisson point process of intensity e\u221a(2\u03c0)/4, where V(x) is the volume of the ball of radius \u2016x\u2016?",
+      "alternatives": [
+        "When the two ball volumes range up to order n^(1/4), do counts of short perpendicular primal and dual vector pairs in disjoint volume rectangles become independent Poisson variables with means proportional to area?",
+        "Do the shortest incidences between primitive lattice lines and primitive lattice hyperplanes have a planar Poisson limit when both their determinant cutoffs are expressed in ball-volume coordinates?"
+      ],
+      "domain": "Mathematics - geometry of numbers and random lattices",
+      "motivation": "Short vector lengths in a high-dimensional lattice and its dual have independent Poisson limits in fixed volume windows, although all their mutual inner products are integers. A zero inner product records a primitive lattice line lying inside a primitive lattice hyperplane. Kim's flag mean formula gives an expected count tending to ab\u00b7e\u221a(2\u03c0)/4 when the two ball-volume bounds are a n^(1/4) and b n^(1/4). The distribution would tell us whether the first exact incidences appear independently or concentrate in lattices carrying many related short vectors.",
+      "presuppositions": [
+        "L has the normalized Haar law on SL_n(R)/SL_n(Z), and L* consists of vectors w with w\u00b7x integral for every x in L.",
+        "A primitive vector is nonzero and is not a positive integer multiple, by a factor \u22652, of a vector in the same lattice. The four sign choices (\u00b1v,\u00b1w) form one incidence. Primal and dual coordinates keep their order.",
+        "Writing \u03ba_j for the Euclidean unit j-ball volume, V(x)=\u03ba_n\u2016x\u2016^n. Counts use separate cutoffs on the two coordinates. A pair contributes one point even when another incidence shares its primal or dual vector."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about when the shortest vectors of a random lattice and its dual satisfy their first exact orthogonality relations, and how those relations cluster.",
+        "deletion_test": "Sampling a unimodular lattice determines all of its short vectors, their inner products, and the law of the resulting incidences without any record of previous samples.",
+        "result": "Pass"
+      },
+      "answer_test": "For each finite family of disjoint bounded half-open rectangles in [0,\u221e)^2, prove joint convergence of their counts to independent Poisson variables of means e\u221a(2\u03c0)/4 times their areas, or exhibit a family and a joint count event for which this convergence fails.",
+      "derivation": "Seed: Kim's Theorem 5 counts primitive flags of ranks (1,n\u22121) in expectation. Move: pattern continuation from individual rare incidences to the distribution of all incidences at the first scale with finite positive intensity. Why the question follows: several flags can share a short line or hyperplane, so the one-flag mean leaves open whether typical lattice samples realize the predicted Poisson law.",
+      "recommended_solving_method": "Expand mixed factorial moments using the lattice-and-dual mean formula. Separate pairs sharing vertices from distinct pairs before estimating the contribution of integer inner-product matrices with prescribed zeros. An agent can check the lower moments symbolically.",
+      "sources": [
+        {
+          "first_author": "Seungki Kim",
+          "year": 2022,
+          "title": "Mean value formulas on sublattices and flags of the random lattice",
+          "url": "https://doi.org/10.1016/j.jnt.2022.03.013",
+          "id": "doi:10.1016/j.jnt.2022.03.013"
+        },
+        {
+          "first_author": "Andreas Str\u00f6mbergsson",
+          "year": 2022,
+          "title": "On a mean value formula for multiple sums over a lattice and its dual",
+          "url": "https://arxiv.org/abs/2211.05454",
+          "id": "arxiv:2211.05454"
+        }
+      ]
+    }
+  ]
+}
