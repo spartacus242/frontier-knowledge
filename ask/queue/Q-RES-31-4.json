@@ -1,0 +1,54 @@
+{
+  "id": "Q-RES-31-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For every fixed simple, 3-vertex-connected, nonbipartite cubic graph B and prime",
+  "statement": "For every fixed simple, 3-vertex-connected, nonbipartite cubic graph B and prime p > 3 coprime to its vertex count, does the probability that a connected random n-sheeted lift of B gains no additional factor of p in its spanning-tree count tend to the product over j ≥ 0 of (1 − p^(−2j−1)) as n tends to infinity through values coprime to p?",
+  "inputs": {
+    "candidate": {
+      "question": "For every fixed simple, 3-vertex-connected, nonbipartite cubic graph B and prime p > 3 coprime to its vertex count, does the probability that a connected random n-sheeted lift of B gains no additional factor of p in its spanning-tree count tend to the product over j ≥ 0 of (1 − p^(−2j−1)) as n tends to infinity through values coprime to p?",
+      "alternatives": [
+        "In these random covers, does the probability that the kernel of the pushforward from the lift's critical group to the base's critical group has trivial p-primary part converge to the probability of trivial p-primary part in the random cubic matching model?",
+        "Over the field with p elements, does the probability that the only harmonic function on such a lift summing to zero on every vertex fiber is the zero function converge to the stated product?"
+      ],
+      "domain": "Mathematics - algebraic graph theory and arithmetic statistics",
+      "motivation": "Mészáros's Theorem 1.2 gives the product in the question for the probability that p does not divide the spanning-tree count of a union of three independent uniform perfect matchings. A cover matches vertices only between fibers prescribed by B and carries all of the base's critical group as a quotient. Reiner and Tseng's Proposition 3.4 splits off the base's p-primary part when p does not divide the sheet number. This isolates the possible influence of the prescribed wiring on the additional p-torsion.",
+      "presuppositions": [
+        "For each base vertex take n labeled copies. For each undirected base edge independently choose a uniform bijection between its two fibers and join the matched vertices. Condition the resulting graph B_n on being connected.",
+        "Write τ(G) for the number of spanning trees of G. The event is p not dividing the integer τ(B_n)/τ(B). It includes bases whose own tree count is divisible by p.",
+        "A harmonic function over the field with p elements satisfies 3f(v) = Σ f(u), summing over the neighbors u of v. Since n is invertible in this field, fiber averaging decomposes functions into pullbacks and functions of fiber sum zero."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how covering a graph by random matchings changes the prime factors in its number of spanning trees.",
+        "deletion_test": "The random bijections, connectedness event and integer tree counts determine a sequence of rational probabilities for each base and prime. Their limits have mathematical truth values independently of any tables or papers.",
+        "result": "Pass"
+      },
+      "answer_test": "A proof of the limit for every stated B and p answers yes. A fixed admissible B and p with a subsequence of probabilities bounded away from the product answers no.",
+      "significance": "This tests whether removing inherited arithmetic information suffices to recover the same law for taking a prime divisor in two very different ensembles of cubic graphs. A persistent discrepancy would exhibit extra arithmetic information carried by the covering map.",
+      "derivation": "Seed: Mészáros's formula for the matching model. Move: presupposition inversion, restrict each perfect matching to prescribed fibers. Why the question follows: after removing the prime factors forced by the base, the same local degree need no longer yield the same divisibility probability.",
+      "finite_check": "At p = 5 and n = 2, all 7 connected sign assignments for K4 after fixing a spanning tree gain no factor of 5. Only 3 of 15 do so for the triangular prism, whose tree count is 75. The counts use reduced-Laplacian determinants with identity lifts on the spanning-tree edges and all nonzero sign patterns on the remaining edges. They establish finite base dependence only.",
+      "recommended_solving_method": "Count harmonic vectors of zero fiber sum by their empirical value distributions on the fibers, then study higher moments of their nullity. An AI agent can enumerate small covers exactly and test candidate moment identities before attempting asymptotic estimates.",
+      "sources": [
+        {
+          "id": "doi:10.1090/tran/8127",
+          "first_author": "Mészáros",
+          "year": 2020,
+          "title": "The distribution of sandpile groups of random regular graphs",
+          "url": "https://doi.org/10.1090/tran/8127"
+        },
+        {
+          "id": "arxiv:1301.2977",
+          "first_author": "Reiner",
+          "year": 2013,
+          "title": "Critical groups of covering, voltage, and signed graphs",
+          "url": "https://arxiv.org/abs/1301.2977"
+        }
+      ]
+    },
+    "area": "Mathematics - algebraic graph theory and arithmetic statistics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-31"
+  ],
+  "statement_sha256": "3c6c12d6448590a531b5f91e9ee40754470a1d583078852999967aa7bd90ddcb"
+}

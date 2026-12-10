@@ -1,0 +1,76 @@
+{
+  "id": "Q-RES-31-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For two initially perpendicular, singly quantized vortex lines in an immiscible ",
+  "statement": "For two initially perpendicular, singly quantized vortex lines in an immiscible binary Bose–Einstein condensate, can shifting the phase of the minority gas in one core by π switch the first encounter from an exchange of vortex segments to a rebound at the same core filling?",
+  "inputs": {
+    "candidate": {
+      "question": "For two initially perpendicular, singly quantized vortex lines in an immiscible binary Bose–Einstein condensate, can shifting the phase of the minority gas in one core by π switch the first encounter from an exchange of vortex segments to a rebound at the same core filling?",
+      "alternatives": [
+        "Do in-phase and opposite-phase core fillings ever give different first-encounter topologies when the incoming majority-component vortices have the same shape and circulation?",
+        "Can the condensate inside two approaching vortex cores determine whether the surrounding superfluid's vortex lines exchange ends or retreat with their original ends paired?"
+      ],
+      "domain": "Physics - quantum fluids and vortex dynamics",
+      "motivation": "Luise's 2026 thesis followed two perpendicular filled vortices. Increasing the minority atom number brought reconnection forward, and all tested fillings reconnected. In chapter 5, equation 5.16 and the subsequent initialization give the same real, positive amplitude to both cores. A separate calculation by Bellettini and colleagues found coherent tunneling of atoms between two orbiting vortex cores. When filaments approach in three dimensions, this phase-sensitive coupling could change the density that the majority gas encounters between its vortex lines. A switch would make the phase of the core filling a physical variable for predicting which ends of a vortex tangle remain connected.",
+      "presuppositions": [
+        "Use the zero-temperature dilute-gas regime with equal masses, equal repulsive intraspecies couplings g and interspecies coupling 1.1g, without coherent conversion between the species. Let ξ = ℏ/√(mgn) for majority bulk density n. Start the straight, perpendicular lines eight ξ apart, each with one quantum of circulation, with no imposed flow along either core.",
+        "Compare the same three minority line densities in each phase condition, 2.9, 5.8 and 8.7 in units of nξ², based on the loadings in chapter 5 of Martina Luise's On quantum vortex reconnections (https://hdl.handle.net/11572/491551). Give each line the same loading. Initially split one coherent minority condensate between the cores so a phase difference is defined. Shift a whole filling by a constant phase while the two packets are separated, preserving their density profiles, the host wavefunction and the velocity field inside each packet.",
+        "Record the imposed phase at release and follow the relative phase near the point of approach, any population imbalance and any radiated density pulse. Compare small variations of the phase near 0 and π and of the initial separation to distinguish a robust switch from one requiring exact symmetry. Repeat at increased distance from the walls and with the initial phase gradient between the packets confined to regions of negligible minority density to check boundary forcing and imprint transients."
+      ],
+      "what_counts_as_an_answer": "Trace the two majority-component phase singularities in three dimensions through the first encounter and report the outcome at both phases for each of the three fillings. Exchange requires an actual change in the pairing of the four distant arms. A rebound requires the lines to separate again with no intervening exchange. Resolve two rapid exchanges as two, and record persistent capture separately. An exchange/rebound pair at a single matched loading that persists under small perturbations establishes switching. Identical outcomes across the three pairs exclude it for those specified fillings, even if the times or closest distances differ.",
+      "derivation": "Seed: Luise found earlier reconnection with increased loading in two equally phased cores. Move: presupposition inversion, retaining the loading while releasing the equal-phase condition. Why the question follows: tunneling makes the phase between the fillings observable when the cores overlap, so the gas they contain might affect whether their host filaments exchange ends.",
+      "recommended_solving_method": "An agent could compare paired three-dimensional coupled Gross–Pitaevskii evolutions, refine the space and time resolution until the nodal-line connectivity agrees, and test sensitivity to walls and phase preparation. A component-resolved trapped-gas experiment could test a predicted switch.",
+      "novelty_context": "Gautam et al. followed reconnections of filled rings and a line. Luise's chapter 5 studied the closest geometry and discussed changing domain size and line orientation after varying filling. Pola et al. compared in-phase and out-of-phase cores in a two-dimensional dipole, and Bellettini et al. studied coherent mass transfer in two-dimensional rotating vortices. Serafini et al. observed rebounds and double reconnections driven by trap inhomogeneity. These are distinct routes to phase-sensitive motion and rebound. The comparison here concerns whether the minority phase changes majority-filament connectivity in one matched three-dimensional encounter.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the phase of one superfluid influences the connectivity of vortices in another.",
+        "deletion_test": "Two colliding filled vortices would still exchange ends or separate if every record vanished.",
+        "terminal_estimand": "Whether the two phase preparations produce an exchange/rebound pair at any of three fixed fillings.",
+        "clauses": "Each row is a physical encounter between vortex filaments. The observable is the change in their connectivity.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1063/1.4865344",
+          "first_author": "Gautam",
+          "year": 2014,
+          "title": "Vortex reconnections between coreless vortices in binary condensates",
+          "url": "https://doi.org/10.1063/1.4865344"
+        },
+        {
+          "id": "doi:10.1103/PhysRevA.86.053601",
+          "first_author": "Pola",
+          "year": 2012,
+          "title": "Vortex–bright-soliton dipoles: Bifurcations, symmetry breaking, and soliton tunneling in a vortex-induced double well",
+          "url": "https://doi.org/10.1103/PhysRevA.86.053601"
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.6.043197",
+          "first_author": "Bellettini",
+          "year": 2024,
+          "title": "Massive-vortex realization of a Bosonic Josephson Junction",
+          "url": "https://doi.org/10.1103/PhysRevResearch.6.043197"
+        },
+        {
+          "id": "doi:10.1103/PhysRevX.7.021031",
+          "first_author": "Serafini",
+          "year": 2017,
+          "title": "Vortex Reconnections and Rebounds in Trapped Atomic Bose-Einstein Condensates",
+          "url": "https://doi.org/10.1103/PhysRevX.7.021031"
+        },
+        {
+          "id": "url:https://hdl.handle.net/11572/491551",
+          "url": "https://hdl.handle.net/11572/491551",
+          "first_author": "Luise",
+          "title": "On quantum vortex reconnections",
+          "year": 2026
+        }
+      ]
+    },
+    "area": "Physics - quantum fluids and vortex dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-31"
+  ],
+  "statement_sha256": "004db22c3ae0c0a3d49cf391773789cc11cc84be773e221f5e7d9b87b7800c2f"
+}

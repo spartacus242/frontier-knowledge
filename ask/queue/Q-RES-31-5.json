@@ -1,0 +1,69 @@
+{
+  "id": "Q-RES-31-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can every unknown n-bit word be recovered exactly with probability at least 2/3 ",
+  "statement": "Can every unknown n-bit word be recovered exactly with probability at least 2/3 from polynomially many independent observations, each consisting of the two ordered subsequences obtained by assigning every position independently and uniformly to one of two labeled packets and hiding the assignment?",
+  "inputs": {
+    "candidate": {
+      "question": "Can every unknown n-bit word be recovered exactly with probability at least 2/3 from polynomially many independent observations, each consisting of the two ordered subsequences obtained by assigning every position independently and uniformly to one of two labeled packets and hiding the assignment?",
+      "alternatives": [
+        "Does the minimum total variation distance between the one-observation joint packet laws of two distinct n-bit words admit an inverse-polynomial lower bound in n?",
+        "If fresh copies of a fixed unknown binary deck each undergo one inverse two-riffle shuffle and the cut between the two packets is revealed, do polynomially many observed decks suffice for worst-case recovery of the initial sequence with unrestricted decoding time?"
+      ],
+      "domain": "Computer science - information theory and trace reconstruction",
+      "motivation": "One packet alone is a deletion trace with retention probability 1/2, so the quasipolynomial upper bound of Burudgunte, Valiant and Wang transfers immediately. The second packet supplies the discarded bits in their original relative order. Together the packets reveal the exact input weight and leave the interleaving hidden. Conger and Viswanath obtained transition probabilities for shuffles of decks with repeated labels and analyzed mixing. Here each observation starts from the same unknown word and includes the packet boundary.",
+      "presuppositions": [
+        "The input is an arbitrary fixed word of known length n. Both packets, including empty packets and their lengths, are observed after each split. Position labels, timestamps and the mask are hidden. Splits in separate trials are independent.",
+        "A polynomial is required to work uniformly for all words and lengths. The decoder can use unlimited time and independent randomness. Its success probability includes the randomness of the splits and of the decoder.",
+        "With P_x the one-split law, an inverse-polynomial lower bound on min TV(P_x,P_y) gives polynomially many samples by pairwise testing, amplification and a union bound over the at most 2^n competitors. Conversely, TV for m trials is at most m times the one-trial distance."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information the surviving order within two complementary subsequences carries about the original binary word.",
+        "deletion_test": "Every packet pair has probability equal to its number of compatible position masks divided by 2^n. These counts determine optimal reconstruction from repeated samples independently of any implementation or published analysis.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a uniform polynomial sample bound or exhibit lengths and input pairs for which the one-split total variation distance is smaller than every inverse polynomial along a subsequence. An exponential-time decoder is admissible.",
+      "significance": "An affirmative answer would identify correlations between complementary packets that suffice for efficient use of samples despite loss of the interleaving. A negative answer would establish that loss of synchronization alone can make worst-case reconstruction require superpolynomially many observations even when every input symbol reaches the receiver.",
+      "derivation": "Seed: each marginal of the stable random partition is an ordinary deletion channel. Move: capability inversion, give the decoder the missing subsequence in its own order. Why the question follows: all bits now survive, but repetitions can hide which interleaving produced the two ordered packets.",
+      "reduction_check": "The September 2026 OpenAI preprint gives a superpolynomial lower bound for ordinary deletion traces. A blockwise deletion argument can hide whether a run contains k or k+1 copies of a nonempty word by overlapping the possible trace outputs. For complementary packets from an isolated run, the sum of packet lengths determines the run length exactly. That overlap step cannot be reused unchanged. Sending all bits to one packet does permit exact recovery, but that event has probability 2^(1−n).",
+      "finite_check": "Enumerating every binary word and every split mask through n = 8 gave minimum one-observation total variation 70/256 at n = 8, attained by 00010000 and 00001000. Words of different Hamming weights have disjoint joint output supports. This finite minimum does not determine the worst-case asymptotic rate.",
+      "recommended_solving_method": "Use dynamic programming on the two packet prefixes to count their possible interleavings for a candidate input. An AI agent can use these joint likelihoods to search for hard pairs and test proposed distinguishers before attempting a uniform proof.",
+      "sources": [
+        {
+          "id": "arxiv:2607.04073",
+          "first_author": "Burudgunte",
+          "year": 2026,
+          "title": "Quasipolynomial Trace Reconstruction",
+          "url": "https://arxiv.org/abs/2607.04073"
+        },
+        {
+          "id": "doi:10.1214/009117905000000675",
+          "first_author": "Conger",
+          "year": 2006,
+          "title": "Riffle shuffles of decks with repeated cards",
+          "url": "https://doi.org/10.1214/009117905000000675"
+        },
+        {
+          "id": "doi:10.1214/aoap/1177005705",
+          "first_author": "Bayer",
+          "year": 1992,
+          "title": "Trailing the Dovetail Shuffle to its Lair",
+          "url": "https://doi.org/10.1214/aoap/1177005705"
+        },
+        {
+          "id": "url:https://github.com/openai/math/tree/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026",
+          "url": "https://github.com/openai/math/tree/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026",
+          "first_author": "OpenAI",
+          "title": "Quantitative lower bounds for trace reconstruction",
+          "year": 2026
+        }
+      ]
+    },
+    "area": "Computer science - information theory and trace reconstruction"
+  },
+  "distinct_from_units": [
+    "Q-GEN-31"
+  ],
+  "statement_sha256": "72392a7c7d6781756ef14cbafeb6c6a9a264d13156bfbf38f74cfaf9f86befd0"
+}

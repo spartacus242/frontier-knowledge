@@ -150,6 +150,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Among exposed lunar basalt blocks 10, 20 or 30 cm across, is there a diameter at which adding a single total eclipse to an ordinary lunation raises the probability of a center-crossing split by at least ten percentage p… | Physics - planetary thermomechanics and fracture | waiting for research |  | 0/0 |  |
 | For a uniformly chosen partition of n, is the probability that its multiset of hook lengths is shared by a partition other than itself or its transpose at most exp(−c√n) for some constant c > 0 and every sufficiently la… | Mathematics - enumerative combinatorics and integer partitions | waiting for research |  | 0/0 |  |
 | If two length-n binary strings differ at one bit and their minimum string attractors have the same size, can one always choose a minimum attractor for each string so that at most C√n marked positions must move, for an a… | Computer science - algorithms on strings and dictionary compression | waiting for research |  | 0/0 |  |
+| When a black-capped chickadee retrieves a seed it moved from one hiding place to another, does its hippocampus reinstate the neural pattern for the original hiding event before the bird sees the seed at its new site? | Biology - animal behavior and the hippocampal coding of cache memories | waiting for research |  | 0/0 |  |
+| In people with central vision loss who use two habitual retinal locations for fixation, does switching between them within seconds rotate the direction of strongest visual crowding at a third, fixed retinal location tow… | Medicine - low-vision ophthalmology and adaptation to macular disease | waiting for research |  | 0/0 |  |
+| For two initially perpendicular, singly quantized vortex lines in an immiscible binary Bose–Einstein condensate, can shifting the phase of the minority gas in one core by π switch the first encounter from an exchange of… | Physics - quantum fluids and vortex dynamics | waiting for research |  | 0/0 |  |
+| For every fixed simple, 3-vertex-connected, nonbipartite cubic graph B and prime p > 3 coprime to its vertex count, does the probability that a connected random n-sheeted lift of B gains no additional factor of p in its… | Mathematics - algebraic graph theory and arithmetic statistics | waiting for research |  | 0/0 |  |
+| Can every unknown n-bit word be recovered exactly with probability at least 2/3 from polynomially many independent observations, each consisting of the two ordered subsequences obtained by assigning every position indep… | Computer science - information theory and trace reconstruction | waiting for research |  | 0/0 |  |
 | For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
 | In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
@@ -251,7 +256,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (236 open)
+**Ask** (242 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -263,7 +268,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-UQ-20261029-08` | Attack: a cross-model adversary for ledger entry UQ-20261029-08 | 1 of 2 |
-| | | and 228 more | |
+| | | and 234 more | |
 
 **Answer** (32 open)
 
@@ -322,16 +327,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 10 | 0 | 2 |
-| ask-generate | 53 | 38 | 38 |
-| ask-legibility | 55 | 27 | 27 |
-| ask-research | 190 | 7 | 7 |
+| ask-generate | 54 | 39 | 39 |
+| ask-legibility | 56 | 27 | 27 |
+| ask-research | 195 | 7 | 7 |
 | ask-verify | 22 | 21 | 21 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 112 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 113 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -402,7 +407,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 58 | 15 | 1 |
+| gpt-6.2-astra | 59 | 15 | 1 |
 | claude-fable-5-2 | 28 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

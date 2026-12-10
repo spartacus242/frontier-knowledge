@@ -1,0 +1,64 @@
+{
+  "id": "Q-RES-31-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a black-capped chickadee retrieves a seed it moved from one hiding place to",
+  "statement": "When a black-capped chickadee retrieves a seed it moved from one hiding place to another, does its hippocampus reinstate the neural pattern for the original hiding event before the bird sees the seed at its new site?",
+  "inputs": {
+    "candidate": {
+      "question": "When a black-capped chickadee retrieves a seed it moved from one hiding place to another, does its hippocampus reinstate the neural pattern for the original hiding event before the bird sees the seed at its new site?",
+      "alternatives": [
+        "Can opening a seed's second cache bring back the hippocampal activity specific to hiding that seed in its first cache?",
+        "At retrieval from a second site, is the neural signature of the seed's first burial more active than the signatures of equally recent burials of other seeds?"
+      ],
+      "domain": "Biology - animal behavior and the hippocampal coding of cache memories",
+      "motivation": "Chickadees sometimes move the same seed several times. Chettih and colleagues found that a brief, sparse pattern of hippocampal activity, which they called a barcode, recurs when a bird retrieves a seed at the site where it hid it. Even two hiding events at the same site could be distinguished. Moving a seed separates the event needed to recover food now from a related event whose hiding place has become obsolete.",
+      "presuppositions": [
+        "Restrict the test to uninterrupted, video-confirmed transfers of a single seed from an emptied site A to a distinct, empty site B and the first subsequent retrieval at B. The bird must have performed both hiding events.",
+        "The recording can distinguish the two hiding patterns and can detect reinstatement during ordinary matched cache retrievals. A camera can identify when the flap first reveals the seed.",
+        "There must be enough independently sampled birds and eligible chains with comparable time gaps, movement and intervening events to distinguish an old hiding event from recent background activity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which earlier hiding events a chickadee's hippocampus reinstates when it recovers food.",
+        "deletion_test": "The bird's hippocampal activity would still fix the answer if the literature vanished.",
+        "terminal_estimand": "Excess reinstatement of the true first hiding event during retrieval at the second site.",
+        "clauses": "Each observation is a bird retrieving a moved seed. The target is neural activity during behavior.",
+        "result": "Pass"
+      },
+      "derivation": "The seed is the event-specific reactivation reported by Chettih and colleagues. The move is presupposition inversion. Following a seed across two sites breaks the usual coincidence of the object's past and current hiding place.",
+      "what_would_answer_it": "Record the patterns when seeds are hidden at A and B. At B, score the preregistered interval just before the flap reveals the seed. Estimate expression of the A pattern after accounting for the B pattern, position, approach movement and ordinary seed responses. Compare the true A pattern with patterns for other, subsequently emptied caches from the same bird and session, matched for distance, time since deposit and retrieval, and intervening actions. Include trials where the bird ate the seed at A and then hid a new seed at B to control for performing two similar actions in succession. Replicate the excess for true transfers across birds. If the confidence interval lies within 20% of the detectable ordinary same-cache retrieval effect on either side of zero, it bounds old-event reinstatement at that scale. Require reliable current-site reinstatement in the same time window and recovery of a known signal at the proposed bound.",
+      "why_it_matters": "A positive result would show that retrieving food reinstates part of the history of how it got there, even though the first hiding place is now empty. A precise null would constrain accounts in which the memory for a relocated item automatically retrieves its earlier hiding episodes.",
+      "limitations": "A positive result could reflect a learned sequence of places or actions. The neural readout alone cannot establish conscious recollection or recognition of an individual seed. A weak current-site signal or too few matched transfers leaves the question open.",
+      "nearest_prior_art": "Applegate and Aronov analyzed recaching behavior. Chettih and colleagues compared cache and retrieval patterns at the same site and discussed prospective recall during navigation. Fang and colleagues modeled recall of cache occupancy and location. These precedents leave a different comparison open: reinstatement of the earlier hiding event at another site when the bird is already retrieving a moved seed.",
+      "recommended_solving_method": "First test whether existing synchronized neural and behavioral observations contain enough unambiguous transfers. An agent can implement the matching, spike-pattern analysis and sensitivity checks. An animal-behavior laboratory would supply any missing observations.",
+      "sources": [
+        {
+          "id": "doi:10.7554/eLife.70600",
+          "first_author": "Applegate",
+          "year": 2022,
+          "title": "Flexible use of memory by food-caching birds",
+          "url": "https://elifesciences.org/articles/70600"
+        },
+        {
+          "id": "doi:10.1016/j.cell.2024.02.032",
+          "first_author": "Chettih",
+          "year": 2024,
+          "title": "Barcoding of episodic memories in the hippocampus of a food-caching bird",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11015962/"
+        },
+        {
+          "id": "doi:10.7554/eLife.103512",
+          "first_author": "Fang",
+          "year": 2026,
+          "title": "Barcode activity in a recurrent network model of the hippocampus enables efficient memory binding",
+          "url": "https://elifesciences.org/articles/103512"
+        }
+      ]
+    },
+    "area": "Biology - animal behavior and the hippocampal coding of cache memories"
+  },
+  "distinct_from_units": [
+    "Q-GEN-31"
+  ],
+  "statement_sha256": "acc7bfc9f03e2512b9ff65b5196e2d1f99cb4e7699b7f2265068f79c7392ec35"
+}
