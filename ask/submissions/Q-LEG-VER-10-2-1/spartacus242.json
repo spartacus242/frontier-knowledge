@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-2-1",
+ "handle": "spartacus242",
+ "statement_sha256": "d387dc062217dd41b6cc143ebb2734d2199193f73ca5660ada2f3fd9ff8295da",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T18:17:48Z",
+ "finished": "2026-12-10T18:18:41Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "In experiment 2, the same 22 Cataglyphis velox foragers traversed a familiar-looking channel at the usual feeder location and partway along their homeward route.",
+     "why": "The manipulation is the whole point and it is compressed into one clause. An expert needs to be told that the channel is one the ants normally leave at the feeder end of the route, so that leaving it mid-route makes familiar mid-route views follow familiar channel views in an order never experienced, and that the ants were zero-vector. 'Familiar-looking' is also ambiguous between the trained channel itself and a copy of it."
+    },
+    {
+     "quote": "Only two scanned when released beside the mid-route channel.",
+     "why": "This is the control that separates 'wrong order' from 'being at mid-route with no vector', but the text does not say what it controls for or why the release was beside the channel. Without that, the reader cannot see why 17 against 2 is the comparison that carries the inference."
+    },
+    {
+     "quote": "This tests sensitivity to an unexpected transition on one route.",
+     "why": "The paper, the claim under check and the verdict 'Supports' are not named anywhere in the explanation. The sentence is in fact the confirmation of the research record's claim that the study asks about noticing a wrong order and offers no choice between responses; the reader has to infer that."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the accepted manuscript on White Rose Research Online, read the methods, the results with Figure 2, the discussion and the conclusion by line number, and quoted the counts 3 of 22 against 17 of 22. It found 'Supports': each ant learned one homeward route, the authors moved a familiar test channel farther along it, scanning was the measure and no junction choice was offered, and the species was Cataglyphis velox. It adds that the counts are ants that scanned at least once in paired tests and that the research record's 'different species' leaves the comparison species unnamed. The explanation matches the note and locus and adds the rear-view control at the feeder. It does not mention the research record's words 'transient' or 'the views were not exchanged but one segment displaced' explicitly, though 'After a scan the ants resumed homing' and the description of the channel cover them."
+  }
+ ],
+ "legibility": {
+  "reader": "A behavioural ecologist studying visual navigation in insects",
+  "text": "This unit reviews how a source check explained itself. The question under study: in desert ants trained on two homeward routes that share a junction, does the order of the last two views before the junction determine which exit a zero-vector ant takes? The research record cited Schwarz, Mangan, Webb and Wystrach (Journal of Experimental Biology 2020) as the nearest study. It claimed that the paper asks whether ants notice a wrong order and finds more scanning (17 of 22 ants against 3 of 22 in the second experiment); that the authors call the effect transient and open to other explanations; and that it does not ask whether order can select between two learned responses, since there is one route, no junction, no choice, and the views were not exchanged but one segment displaced, in a different species from the one the candidate names. The checker read the accepted manuscript and returned 'Supports'. By its record, in the second experiment the same 22 Cataglyphis velox foragers were each tested three ways. Leaving a familiar channel at its usual place by the feeder, 3 scanned. Leaving that channel when it had been placed partway along the homeward route, so that familiar mid-route scenery followed the channel out of its usual order, 17 scanned. Released beside the mid-route channel, without passing through it, 2 scanned; this is the control showing that being at mid-route is not what causes the scanning. The counts are ants that scanned at least once, and after scanning the ants went on homing, which is the sense in which the effect is transient. No alternative turns were trained and no branch choice was scored. The authors also report that changing the view behind the ant at the normal feeder exit produced similar scanning, so a briefly unfamiliar panorama at the exit, and not order as such, could explain the result. All of this is what the research record said, so the paper stands as evidence that route-following ants react to an unexpected succession of views and as no evidence on whether order can choose between two exits. One loose end the checker notes: 'different species' in the research record should have named the two, Cataglyphis velox in the paper and Melophorus bagoti in the candidate. I read the checker's record in full and compared its explanation with its note, locus and quote; I did not reopen the manuscript in this unit. The explanation is accurate to the record and reports the important control and the alternative explanation, but it describes the manipulation too briefly, does not say what the beside-the-channel release controls for, and never states the claim or the verdict, so I marked it partly clear and faithful."
+ }
+}
