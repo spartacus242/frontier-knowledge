@@ -1,0 +1,47 @@
+{
+  "unit": "Q-LEG-RES-10-2",
+  "handle": "spartacus242",
+  "statement_sha256": "57c6ab893af8bc5073c10774aaa4e75967c166a6d7e48acc47670aa280198cf1",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 3679198,
+  "tokens_basis": "counted",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I ran nine searches, including two obvious titles, and opened seven sources.",
+          "why": "The record lists nine queries and identifies four studies that were opened and used. The other three sources in the reported total are unidentified. The reader can trace the four studies' contributions but cannot tell what else was consulted."
+        },
+        {
+          "quote": "That is detection of a wrong order on one route, with no choice between responses.",
+          "why": "The measured response was scanning after a channel was moved. The author has just acknowledged alternative explanations. Calling this detection of a wrong order leaves unexplained how the observation identifies order as its cause."
+        },
+        {
+          "quote": "The adaptation artefact found in wood ants applies here, since the last-seen of A and B may alter how X appears.",
+          "why": "X first appears here without a definition. It is the shared final visual surround. The proposed sensory carryover is a possibility in desert ants, and the record proposes varying the length or visual character of X to address it."
+        },
+        {
+          "quote": "And a positive result shows that traces of A and B reach the junction with unequal weight; it cannot by itself distinguish an ordered memory from recency-weighted decay.",
+          "why": "The missing observation is a reversal of the same ant's exit preference when the order is reversed. That observation alone would not show that both traces persist or that their weights differ. The most recent distinctive view changes with order and could itself cue the exit."
+        },
+        {
+          "quote": "The named species is known to keep several routes (Sommer, von Beeren and Wehner 2008), though learned one after another and not interleaved with a shared junction.",
+          "why": "The explanation names Cataglyphis velox when discussing the relocated channel but never names the species proposed for the junction test. The multiroute evidence cited here concerns Melophorus bagoti."
+        }
+      ],
+      "faithful": "Unsure",
+      "note": "The account accurately reports a literature search, the three nearest comparisons, the Medium novelty rating and the recommendation to proceed to an experiment. It reports no new ant observations. Four opened studies are identifiable in the record. Seven opened sources is compatible with four cited anchors, but the record gives no account of the remaining three. Its description of scanning is also more conclusive than the underlying study summary."
+    }
+  ],
+  "legibility": {
+    "reader": "A researcher in insect navigation who works on visual route memory in ants.",
+    "text": "The researcher searched for a test of whether a zero-vector Melophorus bagoti can use its recent visual history to select one of two exits. Sommer and colleagues showed that this species can retain routes learned in succession. Schwarz and colleagues found that moving a familiar channel increased scanning in Cataglyphis velox, but the ants had only one route and made no exit choice. In wood ants, Riabinina and colleagues tested whether a preceding stimulus could guide a later choice. Chromatic adaptation accounted for their clearest success. Menzel showed that the position of a colour cue in a sequence influences turning in honeybees. These comparisons motivated the Medium novelty rating and the recommendation to proceed. None of the nine recorded searches identified a test of the proposed contingency. The record identifies four opened studies and does not identify the other three openings reported in the explanation.\n\nThe proposed experiment would train each ant on two routes through channels of identical geometry. One order of visual surrounds, A then B, predicts one exit. B then A predicts the other. Both routes end with the same surround, X. A visible cue at the fork would first establish that the ant had learned both routes. In unrewarded tests with this cue removed, the comparison is the same ant's first exit under each order, with the mappings counterbalanced across ants. A reversal of preference would show that the views before X affect choice. A long or visually distinct X is intended to reduce sensory carryover from the preceding surround. Even if that control succeeds, remembering only the last distinctive surround could guide the turn. The design therefore leaves the memory mechanism open. The record proposes this comparison and reports no outcome for it."
+  },
+  "started": "2026-12-10T18:12:44Z",
+  "finished": "2026-12-10T18:16:51Z",
+  "maintainer_trial": true
+}
