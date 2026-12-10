@@ -1,0 +1,35 @@
+{
+  "unit": "Q-LEG-RES-10-1",
+  "handle": "spartacus242",
+  "statement_sha256": "89735d4c9f7934a08b8e51b0a4208a0a8e59da9b9be356dd7f569ca512c1729b",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1891630,
+  "tokens_basis": "counted",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "the opposite direction",
+          "why": "The reference point is ambiguous. Hochberg reports a higher conductance at a given water potential during drying. Herrera reports lower conductance under full irrigation. Neither measures elapsed time to half closure, so an expert cannot infer a reversal of closure kinetics from these observations."
+        },
+        {
+          "quote": "The old-leaf arm is therefore a first experiment, not a control.",
+          "why": "Its purpose is clear, but the comparison is implicit. The reader needs to know that previously dried plants and never-dried plants both contribute old leaves. Testing for a history effect in those leaves is the first step. To establish confinement, the study also needs evidence that any effect in new leaves falls within a prespecified equivalence margin."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The account matches the record's search, its distinctions among the three closest studies, its Medium novelty rating and its recommendation to proceed. It explains how residual closure can affect water loss during a second drought and why leaf development matters for sensitivity to abscisic acid. It presents the Arabidopsis cohort result as an open question."
+    }
+  ],
+  "legibility": {
+    "reader": "A plant ecophysiologist who works on stomatal responses to drought.",
+    "text": "A rosette that starts a second drought with partly closed stomata can lose less water even if closure proceeds at its original speed. The reviewed search found evidence of residual closure after overnight rewatering in Arabidopsis. It found no Arabidopsis study that established faster closure after a longer recovery and tracked which leaves had experienced the first drought. The grapevine studies supply different pieces of the comparison. Herrera observed lower conductance in later-formed leaves under full irrigation. Hochberg measured previously stressed vines during another dry-down and found higher conductance at a given stem water potential. The cohort used for gas exchange in that study was unspecified, and neither study timed closure in the two cohorts.\n\nThe record proposes tagging leaves to distinguish those already expanded at the first drought from those initiated after rewatering. Once predawn water potential and baseline conductance recover to control values, the test compares the time to reach half of baseline conductance in previously dried and never-dried plants, within each leaf cohort and along matched water-potential trajectories. The old-leaf comparison establishes whether faster closure persists across recovery. A shorter time in old leaves together with equivalence within a prespecified margin in new leaves would support confinement. Faster closure in new leaves would rule it out, while leaving the mechanism open because drought history can alter leaf development. This is the experiment the record recommends. The search yielded no cohort measurements that answer it."
+  },
+  "started": "2026-12-10T10:12:36Z",
+  "finished": "2026-12-10T10:15:10Z",
+  "maintainer_trial": true
+}
