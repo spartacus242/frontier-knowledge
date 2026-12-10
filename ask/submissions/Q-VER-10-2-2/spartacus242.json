@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-10-2-2",
+  "handle": "spartacus242",
+  "statement_sha256": "f4ca5ebe0768ad62236ece9306689cf435a1dd4e63b139b06cfb3bee381e2736",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2692940,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental biologist studying visual navigation in ants",
+    "text": "In the colour-first maze, all 11 ants learned which arm to take after viewing UV or yellow light. When the experimenters skipped the prime and illuminated the choice chamber, the ants reversed their colour-pattern pairing as a negative afterimage predicted. Chromatic adaptation therefore explains the group result, although a concurrent learned association remains possible. With stripes first, three of ten extensively trained ants passed the individual learning criterion and one survived correction for multiple comparisons. Turn direction also predicted the reward. Removing the turn gave eight correct choices in ten tests across two ants (P = 0.054), leaving the evidence for a remembered stripe cue tentative."
+  },
+  "opened": true,
+  "access_route": "Author-uploaded full journal article on ResearchGate, https://www.researchgate.net/publication/51527130_Do_wood_ants_learn_sequences_of_visual_stimuli",
+  "locus": "Summary, p. 2739. Maze training and Stimuli, p. 2740. Fig. 2 and Afterimage test, pp. 2741-2742. Figs. 7-9 and Discussion, pp. 2745-2747.",
+  "quote": "Along each two-stage route, the ants first encountered one of two priming stimuli.",
+  "finding": "Supports",
+  "note": "The experiment supports the stated distinction. Formica rufa foragers sought sucrose in mazes where one light or pattern cued a later choice. Reversing the order of identical route views and homing with a zero vector were outside this design. The clear success was at group level. Comparing proximity across papers is a judgment beyond this source.",
+  "started": "2026-12-10T17:12:43Z",
+  "finished": "2026-12-10T17:15:08Z",
+  "maintainer_trial": true
+}
