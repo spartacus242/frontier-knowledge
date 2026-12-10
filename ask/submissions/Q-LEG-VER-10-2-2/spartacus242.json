@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-2-2",
+ "handle": "spartacus242",
+ "statement_sha256": "257bdb95ecac25900ba17e792b593e9bf83d740f238ab4fdca9cc30339beb788",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-10T20:17:35Z",
+ "finished": "2026-12-10T20:18:26Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "In the colour-first maze, all 11 ants learned which arm to take after viewing UV or yellow light.",
+     "why": "The explanation starts inside the experiment. It does not name the paper, the species, the reward or the two-stage layout (a priming stimulus in a first chamber, then a choice between two stimuli in a second), and it does not state the claim under check or the verdict 'Supports'. 'Which arm to take' also hides that the ants were choosing between two black-and-white patterns, which is what makes the afterimage account work."
+    },
+    {
+     "quote": "When the experimenters skipped the prime and illuminated the choice chamber, the ants reversed their colour-pattern pairing as a negative afterimage predicted.",
+     "why": "The logic of this test is not recoverable from the sentence. The reader needs to know what light the choice chamber was lit with and why a reversal under those conditions indicates adaptation of the eye and not a learned link between prime and pattern."
+    },
+    {
+     "quote": "Turn direction also predicted the reward. Removing the turn gave eight correct choices in ten tests across two ants (P = 0.054), leaving the evidence for a remembered stripe cue tentative.",
+     "why": "It is not said that the turn was a deliberate aid added to the stripes-first training, so 'also predicted' reads as a confound discovered afterwards. And the explanation never draws the conclusion that the check exists for: that every contingency here is on which single stimulus came first, so the paper is silent on the order of two shared stimuli."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened an author-uploaded copy of the journal article, read the summary, the maze and stimulus methods, the afterimage test with Figure 2, Figures 7 to 9 and the discussion, and quoted the sentence that ants first met one of two priming stimuli. It found 'Supports': wood ants foraging for sucrose, one light or pattern cueing a later choice, no reversal of order of shared views and no zero-vector homing. It adds two refinements: the clear success was at group level, and saying this is the 'nearest in logic' is a judgment across papers that this source cannot settle. The explanation is consistent with the note and locus and gives the counts, but it spends itself on the results and leaves out the design comparison on which the verdict rests. Its remark that a concurrent learned association remains possible slightly softens the research record's 'attributed to chromatic adaptation'; that nuance is in the explanation but not in the note."
+  }
+ ],
+ "legibility": {
+  "reader": "An experimental biologist studying visual navigation in ants",
+  "text": "This unit reviews how a source check explained itself. The question under study: in desert ants trained on two homeward routes that share a junction, does the order of the last two views before the junction determine which exit a zero-vector ant takes? The research record cited Riabinina, Hempel de Ibarra, Howard and Collett (Journal of Experimental Biology 2011) as the nearest study in logic. It claimed that in the paper an earlier visual stimulus must determine a later choice; that ants usually failed when stimuli were sequential and the one clear success was attributed to chromatic adaptation; and that the paper differs from the candidate in four ways: the contingency is on the identity of one earlier stimulus and not on the order of two stimuli present on both routes, the ants foraged for sucrose instead of homing with a zero vector, the stimuli were lights and patterns instead of panoramas, and the species is a wood ant. The checker opened the article and returned 'Supports'. By its record, wood ants (Formica rufa) walked two-stage routes in which one of two priming stimuli came first and a choice followed. With a colour first (ultraviolet or yellow light), all 11 ants learned the choice; but when the prime was omitted and the choice chamber itself was illuminated, the ants' pairing of colour and pattern reversed in the way a negative afterimage predicts, so adaptation explains the group result, though a learned association alongside it is not excluded. With stripes first, three of ten heavily trained ants met the individual criterion and one remained after correction for multiple comparisons; in that training the turn direction also predicted the reward, and with the turn removed two ants made eight correct choices in ten tests (P = 0.054). So the evidence that an ant remembers a striped prime and uses it later is tentative. Nothing in the design reverses the order of two stimuli shared by both routes, and nothing involves homing without a vector, which is the research record's distinction. The checker adds that the clear success was at the level of the group, and that calling this the nearest study is a comparison no single source can confirm. I read the checker's record in full and compared its explanation with its note, locus and quote; I did not reopen the article in this unit, so I cannot say what light was used in the afterimage test beyond what the record states. The explanation is accurate to the record and precise on the numbers, but it does not introduce the paper or the two-stage design, does not make the afterimage logic followable, and leaves out the design comparison that justifies the verdict, so I marked it partly clear and faithful."
+ }
+}
