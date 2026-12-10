@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-30-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After overnight rehydration, does net discharge of stored water from a living ea",
+  "statement": "After overnight rehydration, does net discharge of stored water from a living eastern white pine stump through a root graft average at least 5% of its neighbor's first-hour transpiration when the air around that crown turns dry?",
+  "inputs": {
+    "candidate": {
+      "question": "After overnight rehydration, does net discharge of stored water from a living eastern white pine stump through a root graft average at least 5% of its neighbor's first-hour transpiration when the air around that crown turns dry?",
+      "alternatives": [
+        "During the first hour of a rise in atmospheric demand, how much water does a leafless eastern white pine deliver through a root graft beyond what its roots take up during that hour, relative to its neighbor's transpiration?",
+        "In rehydrated eastern white pine pairs, does the net discharge of the stump's water reserves across a root graft reach five liters per hundred liters transpired by the surviving crown during a one-hour dry-air pulse?"
+      ],
+      "domain": "Biology - tree ecophysiology and forest water relations",
+      "motivation": "Tracers have crossed from old living white pine stumps into intact trees. A leafless kauri stump also showed rapid pressure responses to atmospheric changes at neighboring crowns. Separately, measurements in two conifers showed that roots release stored water during transpiration. If a surviving pine can draw on a stump's reserves, removing a crown from a stand can leave some of its short-term water storage available to another tree.",
+      "presuppositions": [
+        "The leafless stump remains alive, and the two eastern white pines have a verified conducting root graft with no other tree attached.",
+        "The two root systems can be supplied independently, with stump water uptake, bark evaporation, signed graft flow and crown transpiration measurable over one hour.",
+        "Five percent is a declared effect size. The target is mean net delivery across independent pairs under the specified pulse.",
+        "The ratio measures water delivered across the graft relative to the volume transpired. It does not require the same water molecules to reach a leaf within that hour."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much stored water one tree can draw from a leafless neighbor during a sudden increase in evaporative demand.",
+        "deletion_test": "A living stump can lose stored water through its root graft while its neighbor transpires even if all records and measuring instruments disappear.",
+        "result": "Pass"
+      },
+      "derivation": "Pattern continuation. McCarthy and colleagues established that conifer roots can supply their own crowns from storage. A living stump with an intact root graft presents the limiting case of a root system with no crown of its own.",
+      "answer_test": "Use independent, established stump-tree pairs with separate, metered root-water supplies. After overnight rehydration, raise crown vapor-pressure deficit from 0.5 to 1.5 kPa at fixed light and temperature. Over 60 minutes subtract net water uptake by stump roots from net export across the graft, then divide by crown transpiration. A separate measurement of stump-plus-root water loss, corrected for bark evaporation, checks the balance. Repeat at constant humidity on a matched day. A lower 95% confidence bound above 0.05 for the mean pair ratio supports the proposed magnitude, an upper bound below 0.05 rules it out, and an interval spanning 0.05 leaves it unresolved.",
+      "novelty_uncertainty": "Searches for living-stump water reservoirs, root-graft water transfers and root capacitance found direct observations of transfer, pressure coupling and storage within individual trees. None of the sources checked partitioned net stump export into concurrent uptake and discharge from tissue storage. Older forestry literature may contain an equivalent water balance.",
+      "solving_method": "A field or greenhouse ecophysiology team would need new paired flux measurements. An AI agent could fit the water balance and propagate uncertainty once measurements exist.",
+      "sources": [
+        {
+          "id": "doi:10.2307/1929820",
+          "year": 1959,
+          "title": "The Occurrence of Natural Root Grafting in Eastern White Pine, Pinus Strobus L., and Its Ecological Implications",
+          "first_author": "Bormann",
+          "url": "https://doi.org/10.2307/1929820"
+        },
+        {
+          "id": "doi:10.1016/j.isci.2019.05.009",
+          "year": 2019,
+          "title": "Hydraulic Coupling of a Leafless Kauri Tree Remnant to Conspecific Hosts",
+          "first_author": "Bader",
+          "url": "https://doi.org/10.1016/j.isci.2019.05.009"
+        },
+        {
+          "id": "doi:10.1093/plphys/kiaf116",
+          "year": 2025,
+          "title": "Substantial capacitance found in the roots of 2 contrasting conifer species",
+          "first_author": "McCarthy",
+          "url": "https://doi.org/10.1093/plphys/kiaf116"
+        }
+      ]
+    },
+    "area": "Biology - tree ecophysiology and forest water relations"
+  },
+  "distinct_from_units": [
+    "Q-GEN-30"
+  ],
+  "statement_sha256": "d947e44f0a5a9dfe4ef50ac7ef9216db5e98c4387ce769894446d85b7c1b3769"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-30-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a uniformly chosen partition of n, is the probability that its multiset of h",
+  "statement": "For a uniformly chosen partition of n, is the probability that its multiset of hook lengths is shared by a partition other than itself or its transpose at most exp(−c√n) for some constant c > 0 and every sufficiently large n?",
+  "inputs": {
+    "candidate": {
+      "question": "For a uniformly chosen partition of n, is the probability that its multiset of hook lengths is shared by a partition other than itself or its transpose at most exp(−c√n) for some constant c > 0 and every sufficiently large n?",
+      "alternatives": [
+        "If A(n) counts the partitions of n sharing a full hook multiset with a nonconjugate partition and p(n) counts all partitions of n, is limsup log(A(n)/p(n))/√n strictly negative as n grows?",
+        "Do Young diagrams that cannot be recovered up to transposition from all their hook lengths have a strictly smaller exponential growth constant on the √n scale than unrestricted Young diagrams?"
+      ],
+      "domain": "Mathematics - enumerative combinatorics and integer partitions",
+      "motivation": "Craven constructed arbitrarily large families with identical hook multisets. His later enumeration gives a family of at least four at every n ≥ 22. Both statements allow a uniform partition to be exceptionally unlikely to belong to such a family. The proposed rate tests whether these ambiguities cost a fixed share of the leading growth exponent for all shapes. Such a bound would quantify how often the entire collection of hook factors in the symmetric-group dimension formula identifies its diagram up to transposition.",
+      "presuppositions": [
+        "Each integer partition has weight 1. A cell's hook length counts itself, the cells to its right in its row and the cells below it in its column. Multiplicities are retained.",
+        "A partition contributes once to A(n) if any partner lies outside its own transpose pair. The logarithm is natural, with log(0) = −∞."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the frequency of indistinguishable shapes among integer partitions.",
+        "deletion_test": "Integer partitions and their hooks determine the frequency at each n independently of any tables or papers.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove the uniform exponential bound, or exhibit n tending to infinity along which log(p(n)/A(n))/√n tends to zero.",
+      "small_case_check": "Direct enumeration by full hook histogram gives A(14) = 4 out of 135, A(28) = 12 out of 3718 and A(40) = 76 out of 37338. Each number counts shapes, including both transposes.",
+      "recommended_solving_method": "Group partitions by their hook histograms to identify recurring collisions. Encode each boundary by its first-column hook set and seek a structural constraint on pairs with the same histogram that can be counted asymptotically.",
+      "sources": [
+        {
+          "id": "doi:10.1112/plms/pdm028",
+          "year": 2008,
+          "title": "Symmetric group character degrees and hook numbers",
+          "first_author": "David A. Craven",
+          "url": "https://doi.org/10.1112/plms/pdm028"
+        },
+        {
+          "id": "doi:10.1080/10586458.2025.2505519",
+          "year": 2025,
+          "title": "On the Irreducible Character Degrees of Symmetric Groups and their Multiplicities",
+          "first_author": "David A. Craven",
+          "url": "https://doi.org/10.1080/10586458.2025.2505519"
+        }
+      ]
+    },
+    "area": "Mathematics - enumerative combinatorics and integer partitions"
+  },
+  "distinct_from_units": [
+    "Q-GEN-30"
+  ],
+  "statement_sha256": "7cfcb7f96d0e020e666c08fbf504074d95377bbe9def9cd421f53f2191f5675c"
+}

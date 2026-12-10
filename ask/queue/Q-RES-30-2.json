@@ -1,0 +1,60 @@
+{
+  "id": "Q-RES-30-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a buried ice seed and a graphene monolayer have different lattice orientati",
+  "statement": "When a buried ice seed and a graphene monolayer have different lattice orientations, are new ice crystals across the intact sheet more likely than chance to share both the seed's basal plane and its in-plane orientation?",
+  "inputs": {
+    "candidate": {
+      "question": "When a buried ice seed and a graphene monolayer have different lattice orientations, are new ice crystals across the intact sheet more likely than chance to share both the seed's basal plane and its in-plane orientation?",
+      "alternatives": [
+        "If the ice beneath graphene is rotated while the carbon lattice stays fixed, do newly nucleated ice grains rotate with the buried seed?",
+        "Can hexagonal ice transmit crystallographic registry through one layer of carbon without an ice bridge?"
+      ],
+      "domain": "Physics - ice nucleation and interfacial crystallization",
+      "motivation": "Belyaeva et al. observed rapid freezing of water deposited on graphene-covered ice and measured wetting after suppressing freezing. Fickl et al. found similar droplet freezing temperatures on bare and graphene-covered copper. Neither observable identifies the direction of the new ice lattice. Chang et al. demonstrated registry through intact graphene in an oxide. Ordinary ice has disordered protons and a mobile water interface, so the result for the oxide does not fix the answer for ice. Angular inheritance would show that a buried ice surface can select a new crystal without a shared hydrogen-bond network.",
+      "presuppositions": [
+        "The buried single-crystal basal plane and the graphene orientation can be indexed independently and held at several twists within a 60-degree symmetry interval under matched temperature and strain.",
+        "The first crystallite and its orientation can be located before a freezing front from elsewhere reaches it. Sealed edges, leak testing and local imaging of the entire initial contact area can bound growth through pinholes and around the membrane."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about orientational coupling between two ice lattices separated by one carbon sheet.",
+        "deletion_test": "The ice and carbon sheet would still fix the new crystal's orientation distribution if every paper and measurement disappeared.",
+        "terminal_estimand": "Excess probability of full lattice registry with the buried seed.",
+        "clauses": "None of (a)-(e) applies. Each observation is one nascent crystal.",
+        "result": "Pass"
+      },
+      "what_counts_as_an_answer": "At fixed supercooling, randomize seed azimuth uniformly relative to graphene and measure the first crystallite by diffraction. Count registry within 5 degrees of the seed in three dimensions, modulo ice symmetry. Subtract the fraction after permuting seed azimuths within matched graphene and thermal conditions. A reproducible positive excess that follows the seed across twists supports inheritance if its lower confidence bound exceeds the maximum fraction attributable to bridges. An upper 95% bound below 0.10 excludes a ten-percentage-point excess under these conditions only if direct-contact ice gives registry, crystal orientations are resolved, and enough independent interface events survive the integrity checks.",
+      "derivation": "Presupposition inversion. Rapid freezing over ice-backed graphene can occur with no measured angular information. Rotate the seed independently of the carbon lattice to ask whether a water deposit inherits a direction as well as a propensity to freeze.",
+      "solving_method": "Controlled freezing with time-resolved diffraction supplies the decisive observation. An agent could test orientation statistics and simulate a defect-free twist series to estimate the attainable contrast.",
+      "sources": [
+        {
+          "id": "doi:10.1002/adma.201703274",
+          "year": 2018,
+          "title": "Hydrophilicity of Graphene in Water through Transparency to Polar and Dispersive Interactions",
+          "first_author": "Belyaeva",
+          "url": "https://doi.org/10.1002/adma.201703274"
+        },
+        {
+          "id": "arxiv:2403.15629",
+          "year": 2024,
+          "title": "Controllable Freezing Transparency for Water Ice on Scalable Graphene Films on Copper",
+          "first_author": "Fickl",
+          "url": "https://arxiv.org/abs/2403.15629"
+        },
+        {
+          "id": "doi:10.1126/sciadv.adj5379",
+          "year": 2023,
+          "title": "Remote epitaxial interaction through graphene",
+          "first_author": "Chang",
+          "url": "https://doi.org/10.1126/sciadv.adj5379"
+        }
+      ]
+    },
+    "area": "Physics - ice nucleation and interfacial crystallization"
+  },
+  "distinct_from_units": [
+    "Q-GEN-30"
+  ],
+  "statement_sha256": "95d7851c633e49643c6f4a4fed8ff3770788e3a4641f96ad8106bcdba4730904"
+}

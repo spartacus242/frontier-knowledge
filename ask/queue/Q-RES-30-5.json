@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-30-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: If two length-n binary strings differ at one bit and their minimum string attrac",
+  "statement": "If two length-n binary strings differ at one bit and their minimum string attractors have the same size, can one always choose a minimum attractor for each string so that at most C√n marked positions must move, for an absolute constant C?",
+  "inputs": {
+    "candidate": {
+      "question": "If two length-n binary strings differ at one bit and their minimum string attractors have the same size, can one always choose a minimum attractor for each string so that at most C√n marked positions must move, for an absolute constant C?",
+      "alternatives": [
+        "Among equal-optimum strings one bit apart, is the worst-case distance between the closest pair of minimum string attractors O(√n), counting one deletion and one insertion as one move?",
+        "Whenever a bit flip preserves the minimum number k of marked positions needed to witness every substring, can optimal choices before and after the flip share at least k − C√n positions for a universal C?"
+      ],
+      "domain": "Computer science - algorithms on strings and dictionary compression",
+      "motivation": "String attractors give a common model for dictionary compression. Fujie and coauthors showed that one edit permits repair of an old attractor by adding O(√n) marks. The repaired set can exceed the new optimum. Requiring equal optimum sizes isolates the positional changes forced by exact optimality. A super-square-root lower bound would apply even to an updater that knew the edit before choosing its first optimum.",
+      "presuppositions": [
+        "An attractor is a subset of the positions 1 through n such that every distinct nonempty contiguous substring has some occurrence containing a selected position. Minimum means minimum cardinality.",
+        "Positions are aligned across the substitution. For minimum attractors A and B of equal size, the number moved is |A minus B|. Both optima may be chosen after seeing both strings."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability of optimal substring witnesses under one bit flip.",
+        "deletion_test": "The strings and their substrings determine every feasible set of positions and hence the closest pair of optima.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a single C works for all such pairs, or construct a sequence for which the minimum number moved divided by √n tends to infinity.",
+      "small_case_check": "Exhausting all subsets of positions for 000100111010 and 001100111010 gives minimum size three for each. The first has the unique optimum {3,6,9}. Every optimum of the second uses position 5, one of {7,8}, and one of {10,11}, so all three marks must move.",
+      "recommended_solving_method": "Encode substrings as hitting constraints and maximize the overlap of two minimum solutions. A computational search can supply candidate families for a lower bound. For an upper bound, seek exchanges that reduce a repaired attractor to minimum size while keeping its old marks.",
+      "sources": [
+        {
+          "id": "doi:10.1007/978-3-032-05228-5_10",
+          "year": 2026,
+          "title": "Tight Additive Sensitivity on LZ-Style Compressors and String Attractors",
+          "first_author": "Yuto Fujie",
+          "url": "https://doi.org/10.1007/978-3-032-05228-5_10"
+        },
+        {
+          "id": "doi:10.1145/3188745.3188814",
+          "year": 2018,
+          "title": "At the Roots of Dictionary Compression: String Attractors",
+          "first_author": "Dominik Kempa",
+          "url": "https://doi.org/10.1145/3188745.3188814"
+        }
+      ]
+    },
+    "area": "Computer science - algorithms on strings and dictionary compression"
+  },
+  "distinct_from_units": [
+    "Q-GEN-30"
+  ],
+  "statement_sha256": "6a462b66314282d8374dcc288b2cfdb5caece365a63f959c3bf80ac9d3c914c5"
+}
