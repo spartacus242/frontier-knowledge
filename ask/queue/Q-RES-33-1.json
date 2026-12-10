@@ -1,0 +1,148 @@
+{
+  "id": "Q-RES-33-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does there exist an integer B such that, for every n ≥ 3, any two triangulations",
+  "statement": "Does there exist an integer B such that, for every n ≥ 3, any two triangulations of a strictly convex n-gon with maximum vertex degree at most seven can be joined by a shortest diagonal-flip sequence in which every triangulation has maximum degree at most B?",
+  "inputs": {
+    "candidate": {
+      "question": "Does there exist an integer B such that, for every n ≥ 3, any two triangulations of a strictly convex n-gon with maximum vertex degree at most seven can be joined by a shortest diagonal-flip sequence in which every triangulation has maximum degree at most B?",
+      "alternatives": [
+        "Can one fixed degree cap preserve all unrestricted flip distances between degree-at-most-seven triangulations, for polygons of every size?",
+        "Can one construct, for arbitrarily large b, a pair of triangulations of maximum degree seven or less for which every shortest flip sequence passes through a triangulation with a vertex of degree greater than b?"
+      ],
+      "domain": "Mathematics - geometric combinatorics of polygon triangulations",
+      "motivation": "Seven is the smallest degree bound for which the induced flip graph is connected at every polygon size. Aichholzer and colleagues also give routes of O(n log n) flips under a degree cap of eleven for these endpoints. In the 13-gon example below, cap eleven costs an extra flip. Every unrestricted shortest route creates a full fan, although the two endpoint degrees are at most seven. Can larger polygons force arbitrarily large fans of incident edges along every shortest route?",
+      "presuppositions": [
+        "The n labelled vertices are fixed in cyclic order. A triangulation uses exactly these vertices. A flip replaces one interior diagonal by the other diagonal of its two incident triangles' quadrilateral.",
+        "Vertex degree counts all incident edges, including the two polygon sides. Shortest means fewest individual flips among all sequences between the given endpoints. For a degree bound b, d_b denotes distance in the induced flip graph on triangulations of maximum degree at most b."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the degrees forced along geodesics of the associahedron.",
+        "deletion_test": "Polygon triangulations and flips determine every distance even if all papers and computations disappear.",
+        "terminal_estimand": "Whether one finite intermediate degree cap preserves every distance between degree-seven-bounded endpoints.",
+        "clauses": "Each instance is a pair of polygon triangulations. Its degrees and flip distances are intrinsic mathematical quantities.",
+        "result": "Pass"
+      },
+      "answer_test": "A positive proof gives one finite B ≥ 7 and proves d_B(T,U) equals the unrestricted distance for every allowable pair. A negative proof gives pairs with endpoint degrees at most seven for arbitrarily large b and proves that d_b(T,U) exceeds their unrestricted distance.",
+      "significance": "A positive answer would let an exact distance search discard every triangulation above a fixed degree for these endpoints. A negative answer would show that shortest routes can require arbitrarily many edges at one vertex even though the endpoints are connected by moves throughout which every degree stays at most seven.",
+      "finite_witness": {
+        "polygon": "Vertices 0 through 12 in cyclic order. Lists give interior diagonals only.",
+        "start_diagonals": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "end_diagonals": [
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "endpoint_maximum_degrees": [
+          7,
+          6
+        ],
+        "unrestricted_distance": 11,
+        "distance_with_cap_11": 12,
+        "verification": "Breadth-first search on the 58,786 triangulations, with neighbours indexed by deleting one diagonal, and a separate bidirectional search generating flips from incident triangles, give the same two distances. Thus any uniform B must be at least 12."
+      },
+      "derivation": "Seed: Aichholzer et al. connect all pairs at degree seven. Move: Limits. Minimize peak degree over the unrestricted shortest paths for a pair, then ask whether the resulting minima stay bounded as polygon size grows.",
+      "solving_method": "An AI agent can enumerate pairs and compare restricted and unrestricted distances. Boundary-edge contractions that preserve a lower bound on the number of necessary flips could extend a finite example to a family. A boundedness proof would instead require a length-preserving way to reroute an optimal sequence around large vertex degrees.",
+      "sources": [
+        {
+          "id": "doi:10.1007/s00373-012-1229-0",
+          "first_author": "Aichholzer",
+          "year": 2013,
+          "title": "Flip Graphs of Bounded-Degree Triangulations",
+          "url": "https://doi.org/10.1007/s00373-012-1229-0"
+        },
+        {
+          "id": "doi:10.1016/j.aim.2014.02.035",
+          "first_author": "Pournin",
+          "year": 2014,
+          "title": "The diameter of associahedra",
+          "url": "https://doi.org/10.1016/j.aim.2014.02.035"
+        }
+      ]
+    },
+    "area": "Mathematics - geometric combinatorics of polygon triangulations"
+  },
+  "distinct_from_units": [
+    "Q-GEN-33"
+  ],
+  "statement_sha256": "fd29b73ed8f4b7f1c031271eada59547d73829f3aae6a86b96a05ff54b70579f"
+}

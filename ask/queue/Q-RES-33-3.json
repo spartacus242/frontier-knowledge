@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-33-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When an awake great frigatebird enters a new thermal at night, is it more likely",
+  "statement": "When an awake great frigatebird enters a new thermal at night, is it more likely to bank toward the hemisphere that spent less time in deeper slow-wave sleep during the preceding hour?",
+  "inputs": {
+    "candidate": {
+      "question": "When an awake great frigatebird enters a new thermal at night, is it more likely to bank toward the hemisphere that spent less time in deeper slow-wave sleep during the preceding hour?",
+      "alternatives": [
+        "Does a recent left–right imbalance in sleep predict the direction of a frigatebird's next circling ascent after accounting for its recent turns?",
+        "When opposite hemispheres have had less sleep on otherwise similar approaches, does the same frigatebird reverse its preference for banking left or right?"
+      ],
+      "domain": "Biology - avian sleep physiology and flight behavior",
+      "motivation": "Rattenborg and colleagues found that the hemisphere on the inside of a sleeping frigatebird's turn usually showed deeper sleep. Their comparison was simultaneous. Lesku and colleagues showed that recent unilateral visual stimulation could induce a local sleep rebound in pigeons. If past sleep predicts the direction a still-awake frigatebird banks, sleep allocation could help organize its route as well as respond to the demands of flight.",
+      "presuppositions": [
+        "A bird experiences both leftward and rightward sleep imbalances across repeated flights and encounters thermals it can enter from comparable directions.",
+        "Bilateral EEG resolves which hemisphere has higher slow-wave power during asymmetric sleep, and flight tracking resolves the start of a new circle independently of EEG. This history measures prior sleep asymmetry, an imperfect proxy for sleep need."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether recent sleep in the two sides of a bird's brain predicts a subsequent change in its flight path.",
+        "deletion_test": "Birds would still alternate gliding and circling, with a history of sleep in each hemisphere before each turn.",
+        "result": "Pass"
+      },
+      "answer_test": "At every new nocturnal circling ascent reached from a straight glide while both hemispheres are awake, score the first bank independently of whether sleep follows. Use the preceding hour's difference in minutes of left-deeper and right-deeper sleep to predict bank direction within bird. Match approaches on previous turn directions, heading relative to wind and side of the updraft core; compare episodes having similar turn history but opposite sleep imbalances. Estimate the change in left-bank probability when the identity of the less-rested side reverses at a one-minute imbalance. A confidence interval within ±5 percentage points would bound directional coupling of that size. Scarce matched entries, or an unmeasured local wind asymmetry, limits inference.",
+      "novelty_check": "Searches for hemispheric sleep debt, turn choice, handedness, entry into thermals and circling laterality in frigatebirds recovered the concurrent bank–sleep association and discussion of vigilance and recovery. I found no temporal prediction of an awake bank from prior asymmetric sleep after conditioning on previous turn directions. Even a positive association would leave a causal role for sleep need open.",
+      "sources": [
+        {
+          "id": "doi:10.1038/ncomms12468",
+          "first_author": "Rattenborg",
+          "year": 2016,
+          "title": "Evidence that birds sleep in mid-flight",
+          "url": "https://doi.org/10.1038/ncomms12468"
+        },
+        {
+          "id": "doi:10.1098/rspb.2010.2316",
+          "first_author": "Lesku",
+          "year": 2011,
+          "title": "Local sleep homeostasis in the avian brain: convergence of sleep function in mammals and birds?",
+          "url": "https://doi.org/10.1098/rspb.2010.2316"
+        }
+      ]
+    },
+    "area": "Biology - avian sleep physiology and flight behavior"
+  },
+  "distinct_from_units": [
+    "Q-GEN-33"
+  ],
+  "statement_sha256": "651606aabf2e5c63380e47db1bfe6ff99f44f64b9affb7b4eb2dc388ad4bf169"
+}

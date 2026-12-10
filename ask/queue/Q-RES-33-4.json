@@ -1,0 +1,80 @@
+{
+  "id": "Q-RES-33-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When spin ice Dy₂Ti₂O₇ relaxes from [001] saturation at 0.7 K, does the transver",
+  "statement": "When spin ice Dy₂Ti₂O₇ relaxes from [001] saturation at 0.7 K, does the transverse pattern of correlations among reversed spins depend on whether the crystal contains ¹⁶²Dy or ¹⁶³Dy at the instant the same fraction of spins has reversed?",
+  "inputs": {
+    "candidate": {
+      "question": "When spin ice Dy₂Ti₂O₇ relaxes from [001] saturation at 0.7 K, does the transverse pattern of correlations among reversed spins depend on whether the crystal contains ¹⁶²Dy or ¹⁶³Dy at the instant the same fraction of spins has reversed?",
+      "alternatives": [
+        "At equal loss of magnetization after a field step, do nuclear-spin-free and nuclear-spin-bearing dysprosium titanate develop the same diffuse magnetic scattering cone?",
+        "Can an isotope-dependent change of clock account for how the spatial correlations of reversed spins develop, or do the two isotopes visit distinguishable magnetic configurations at the same magnetization?"
+      ],
+      "domain": "Physics - frustrated magnetism and spin-ice dynamics",
+      "motivation": "Nuclear spins accelerate monopole relaxation in deeply frozen spin ice. Near [001] saturation, strings of reversed spins give a cone of magnetic scattering, and quench models distinguish making new strings from growing existing ones. Magnetization counts reversed spins but loses their positions. A single multiplier on all transition rates predicts identical patterns at equal magnetization. A reproducible spatial difference would rule out that description even if bulk times can be rescaled.",
+      "answer_test": "Step from saturation to the same internal [001] field in the dilute-string regime, with equilibrium magnetization below 0.96 of saturation. Accumulate repeated quenches in narrow bins around M/Msat = 0.96 (2% reversed). Near (020), at the same nonzero longitudinal offset, compare the normalized transverse radial profiles of the magnetic diffuse intensity. Estimate a simultaneous bound on the largest profile difference, with the coordinate range, resolution and equivalence margin fixed using independent calibration. Agreement bounds an isotope effect on this spatial correlation at the specified stage.",
+      "presuppositions": [
+        "The spins remain locally Ising-like, the field step is faster than the measured relaxation, and each enriched crystal crosses the chosen magnetization before equilibrating without a magnetothermal avalanche.",
+        "Independent crystals have matched shape, size, field alignment, oxygen content and Dy occupancy on Ti sites. Equilibrium magnetic profiles at the final field agree within uncertainty, and spin-free isotope controls can bound a mass contribution before attributing a difference to hyperfine coupling.",
+        "The transient cone has sufficient contrast after correcting isotope-specific neutron absorption and incoherent background, excluding the Bragg peak and matching spatial and temporal resolution. Repetitions return the crystals to the same saturated state.",
+        "The entrance into the chosen magnetization bin is defined identically for each quench. Sampling and exposure times must not mix noticeably different stages of relaxation in the two isotope preparations."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial arrangement of reversed electronic moments in an isotope-engineered magnetic crystal at a fixed stage of relaxation.",
+        "deletion_test": "The two crystals and their spin configurations would still determine the transverse correlations if every account of them vanished.",
+        "result": "Pass"
+      },
+      "closest_work": "Morris measured field-selected string correlations. Pal and Powell treated the distribution of string lengths after a field step in a model without the Dy nuclear isotope contrast. Cafolla-Ward's 2024 thesis, Figs. 4.29–4.30, already compared bulk spectra in enriched ¹⁶²Dy and ¹⁶³Dy (https://orca.cardiff.ac.uk/id/eprint/172700/1/Cafolla-WardPhD2024.pdf). Those spectra integrate the response across the crystal and cannot determine the transverse profile at fixed reversed-spin density.",
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1178868",
+          "first_author": "Morris",
+          "year": 2009,
+          "title": "Dirac Strings and Magnetic Monopoles in the Spin Ice Dy₂Ti₂O₇",
+          "url": "https://doi.org/10.1126/science.1178868"
+        },
+        {
+          "id": "doi:10.1038/s41467-019-09323-6",
+          "first_author": "Paulsen",
+          "year": 2019,
+          "title": "Nuclear spin assisted quantum tunnelling of magnetic monopoles in spin ice",
+          "url": "https://doi.org/10.1038/s41467-019-09323-6"
+        },
+        {
+          "id": "doi:10.1103/tzwx-7t5r",
+          "first_author": "Pal",
+          "year": 2026,
+          "title": "Dynamic scaling near the Kasteleyn transition in spin ice: Critical relaxation of monopoles and strings following a field quench",
+          "url": "https://doi.org/10.1103/tzwx-7t5r"
+        },
+        {
+          "id": "doi:10.1103/9ttp-n3p5",
+          "first_author": "Billington",
+          "year": 2025,
+          "title": "Power spectrum of magnetic relaxation in spin ice: Anomalous diffusion in a Coulomb fluid",
+          "url": "https://doi.org/10.1103/9ttp-n3p5"
+        },
+        {
+          "id": "doi:10.1038/nphys2466",
+          "first_author": "Revell",
+          "year": 2013,
+          "title": "Evidence of impurity and boundary effects on magnetic monopole dynamics in spin ice",
+          "url": "https://doi.org/10.1038/nphys2466"
+        },
+        {
+          "id": "url:https://orca.cardiff.ac.uk/id/eprint/172700/",
+          "first_author": "Cafolla-Ward",
+          "year": 2024,
+          "title": "Using high frequency A.C. Susceptibility to probe frustrated magnetic systems",
+          "url": "https://orca.cardiff.ac.uk/id/eprint/172700/"
+        }
+      ]
+    },
+    "area": "Physics - frustrated magnetism and spin-ice dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-33"
+  ],
+  "statement_sha256": "62d15f81b82f137a59f34948364134beb5cf36611311d25d9775901c9dbbff1c"
+}

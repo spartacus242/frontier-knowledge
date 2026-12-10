@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-33-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When human saccades to a fixed horizontal target become shorter through adaptati",
+  "statement": "When human saccades to a fixed horizontal target become shorter through adaptation, what fraction of the learned change in eye displacement appears in the ear-canal pressure oscillation accompanying the first saccade?",
+  "inputs": {
+    "candidate": {
+      "question": "When human saccades to a fixed horizontal target become shorter through adaptation, what fraction of the learned change in eye displacement appears in the ear-canal pressure oscillation accompanying the first saccade?",
+      "alternatives": [
+        "If two cues at the same location elicit different learned saccade amplitudes, do the ears distinguish the two movements by the amount predicted from ordinary saccades?",
+        "After the eyes learn to undershoot the original target, does the ear waveform still specify its original eccentricity, the new eye displacement, or an intermediate value?"
+      ],
+      "domain": "Biology - human auditory and oculomotor physiology",
+      "motivation": "Lovich and colleagues recovered target position from averaged ear pressure traces during ordinary saccades. Herman and colleagues showed that a visual cue can change the eye displacement learned for a fixed target step. Combining the two dissociates quantities that usually coincide. The transfer fraction tests whether the signal available at the ear incorporates the eye's recalibration, a requirement for it to supply accurate displacement information under these conditions.",
+      "presuppositions": [
+        "At a common starting fixation, two counterbalanced target cues can produce a measurable difference in first-saccade amplitude on no-feedback probe trials.",
+        "Each participant's baseline ear waveform varies detectably across the displacement range induced by adaptation. A cue's direct effect on the waveform can be estimated before learning and by reversing the cue assignments."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much learning in the human eye-movement system changes a simultaneous mechanical signal at the ear.",
+        "deletion_test": "A person's eyes and ears would still respond when repeated errors changed the distance their eyes moved.",
+        "result": "Pass"
+      },
+      "answer_test": "In each participant, calibrate the mean binaural waveform against measured first-saccade displacement at several ordinary target distances. Train one cue with an inward target jump during the saccade and the other without it. On interleaved probes at the same original distance, remove the target at saccade onset. Divide the baseline-corrected cue difference in waveform-inferred degrees by the corresponding difference in eye-tracked degrees. Use onset-aligned traces before corrective movements and participant-level uncertainty. A tight interval near zero bounds transfer despite reliable adaptation; one near unity supports full transfer. Intermediate or directionally opposite values are informative. An unreliable baseline calibration leaves the test inconclusive.",
+      "novelty_check": "Searches combining saccade gain, adaptation, undershoot, target error, efference copy and eye-movement-related eardrum oscillations located spatial decoding during ordinary saccades and context-specific motor learning separately. The closest studies did not report the transfer fraction. The waveform alone cannot identify its anatomical generator or establish a benefit for hearing.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2303562120",
+          "first_author": "Lovich",
+          "year": 2023,
+          "title": "Parametric information about eye movements is sent to the ears",
+          "url": "https://doi.org/10.1073/pnas.2303562120"
+        },
+        {
+          "id": "doi:10.1152/jn.91076.2008",
+          "first_author": "Herman",
+          "year": 2009,
+          "title": "Saccade Adaptation Specific to Visual Context",
+          "url": "https://doi.org/10.1152/jn.91076.2008"
+        },
+        {
+          "id": "doi:10.1073/pnas.1717948115",
+          "first_author": "Gruters",
+          "year": 2018,
+          "title": "The eardrums move when the eyes move: A multisensory effect on the mechanics of hearing",
+          "url": "https://doi.org/10.1073/pnas.1717948115"
+        }
+      ]
+    },
+    "area": "Biology - human auditory and oculomotor physiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-33"
+  ],
+  "statement_sha256": "e24e4bd364c6024994122d1607906e7d674e07ded4b5dc0cd81e9eaaaeebc350"
+}

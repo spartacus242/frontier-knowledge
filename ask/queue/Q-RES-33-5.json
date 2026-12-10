@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-33-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When two aluminum spheres vibrated between separate pairs of aluminum plates exc",
+  "statement": "When two aluminum spheres vibrated between separate pairs of aluminum plates exchange places, does the slowly recovering loss of contact stiffness depend on reuniting each sphere with the particular plate patches against which it was vibrated?",
+  "inputs": {
+    "candidate": {
+      "question": "When two aluminum spheres vibrated between separate pairs of aluminum plates exchange places, does the slowly recovering loss of contact stiffness depend on reuniting each sphere with the particular plate patches against which it was vibrated?",
+      "alternatives": [
+        "After mechanical conditioning, can the transient softening of aluminum contacts be transferred to an equally conditioned set of opposing surfaces?",
+        "At matched elapsed time and normal load, do the original and exchanged sphere–plate pairs retain different fractions of the same vibration-induced stiffness loss?"
+      ],
+      "domain": "Physics - contact mechanics and nonlinear acoustics",
+      "motivation": "A single aluminum bead between plates softens during vibration and stiffens roughly logarithmically afterward. Experiments with continuously assembled contacts establish this slow recovery in metals as well as glass. Exchanging partners while retaining every conditioned surface patch tests whether the relaxing state includes information specific to the two surfaces having touched each other. That distinction determines whether a model of rearranging grains needs to retain contact-partner identity.",
+      "answer_test": "Condition two size- and roughness-matched sphere–plate assemblies identically. Briefly unload both, then restore the original partners or exchange spheres while retaining each sphere's marked upper and lower patches and each plate's marked contact site. Compare small-amplitude contact stiffness against each pairing's unvibrated unload/reload control at equal time, preload and temperature. Use the time-decaying component over the same logarithmic recovery window. Greater retained softening for original partners identifies a pairing effect. Comparable nonzero softening shows transfer. If only uninterrupted controls retain softening, separation erases the detectable state.",
+      "presuppositions": [
+        "An uninterrupted assembly has a reproducible transient above the probe noise, and the exchange is completed while that transient is still measurable.",
+        "Original patches can be registered at the load-bearing asperity scale. Conditioned and sham assemblies undergo matched unloading, repositioning, atmosphere and reloading, without sliding or permanent damage large enough to mask the transient.",
+        "Individual sphere masses, recovered stiffnesses and differences in surface topography are measured, and original versus exchanged assignments are counterbalanced across independent pairs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much of the slowly relaxing stiffness deficit belongs to a particular pair of contacting metal surfaces.",
+        "deletion_test": "The loaded surfaces and their history of contact would still determine their mechanical response if all papers and protocols disappeared.",
+        "result": "Pass"
+      },
+      "closest_work": "Yoritomo and Weaver considered microcracking, contacts and coating effects in glass, then demonstrated recovery in aluminum and steel. Weaver and Lee perturbed aluminum contact recovery by changing temperature. Their continuously assembled contacts leave open whether exchanging equally conditioned mating patches preserves the transient.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevE.102.012901",
+          "first_author": "Yoritomo",
+          "year": 2020,
+          "title": "Slow dynamic elastic recovery in unconsolidated metal structures",
+          "url": "https://doi.org/10.1103/PhysRevE.102.012901"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.107.044902",
+          "first_author": "Weaver",
+          "year": 2023,
+          "title": "Slow dynamics in a single bead with mechanical conditioning and transient heating",
+          "url": "https://doi.org/10.1103/PhysRevE.107.044902"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.101.012902",
+          "first_author": "Yoritomo",
+          "year": 2020,
+          "title": "Slow dynamics in a single glass bead",
+          "url": "https://doi.org/10.1103/PhysRevE.101.012902"
+        }
+      ]
+    },
+    "area": "Physics - contact mechanics and nonlinear acoustics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-33"
+  ],
+  "statement_sha256": "59c21958217eecefb9ad3cafbd1d6346d649bc8b7cfdd08675e63da17a6891a6"
+}
