@@ -1,0 +1,25 @@
+{
+  "id": "Q-LEG-VER-10-1-3",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Verify a source: Grapevine acclimation to water deficit: the adjustment of stomatal and hydraulic",
+  "statement": "Read the records of unit Q-VER-10-1-3 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Open doi:10.1007/s00425-017-2662-3 (Hochberg 2017, \"Grapevine acclimation to water deficit: the adjustment of stomatal and hydraulic conductance differs from petiole embolism vulnerability\") and check whether it says what research unit Q-RES-10-1 says it says.",
+  "inputs": {
+    "reviewed_unit": "Q-VER-10-1-3",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-VER-10-1-3/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-10",
+      "Q-RES-10-1"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-VER-10-1-3"
+  ],
+  "statement_sha256": "3750ecc7b2c710e1535db1dd046c8cd56dc93a8e722a39843eb68a553476e246"
+}
