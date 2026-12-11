@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-4-3",
+  "handle": "spartacus242",
+  "statement_sha256": "6a2dbf794f54402beb43bc64edd638a41522020c074091d2b3e564c6e9e08095",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2729161,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A musculoskeletal radiologist or osteoarthritis epidemiologist",
+    "text": "Figure 1 confirms that participants stood for the loaded scan. Tables 1 and 2 compare the groups separately in each posture. Table 3 compares how much extrusion changed on standing. The study found no clear difference in that change (p = 0.51). The retrospective comparison was cross-sectional, and controls were much younger. Repeat readings assessed measurement reliability. The authors specifically tied the imaging limitation to visualizing ligaments, while reporting extrusion measurements in both postures."
+  },
+  "started": "2026-12-11T09:44:55Z",
+  "finished": "2026-12-11T09:47:49Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Open full text in PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC10463466/.",
+  "locus": "Materials and methods, Participants and MRI, Figures 1 and 2. Results, Tables 1–3 and the paragraph preceding Table 1. Discussion, final imaging limitation (quoted).",
+  "quote": "Therefore, an accurate evaluation of ligaments, such as the meniscotibial ligament, was impossible.",
+  "finding": "Supports",
+  "note": "The researchers compared 12 patients with symptomatic early knee osteoarthritis and 18 healthy volunteers. Mean medial meniscal extrusion in patients versus controls was 2.6 versus 0.7 mm supine and 3.7 versus 1.8 mm standing (both p < 0.01). Six patients had a medial meniscus posterior root tear. The 0.4 T scans yielded linear distances from the tibial margin to the meniscus. The paper reports neither cartilage outcomes nor meniscal coverage area.",
+  "citation": {
+    "id": "doi:10.1186/s12891-023-06807-x",
+    "first_author": "Shimozaki",
+    "year": 2023,
+    "title": "Extrusion of the medial meniscus under a weight-loading condition in early knee osteoarthritis: an investigation using special upright magnetic resonance imaging"
+  }
+}
