@@ -1,0 +1,64 @@
+{
+  "id": "Q-RES-36-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Above the same terrain on Io’s Jupiter-facing hemisphere, does gaseous SO₂ have ",
+  "statement": "Above the same terrain on Io’s Jupiter-facing hemisphere, does gaseous SO₂ have a different ³⁴S/³²S ratio at the same total SO₂ abundance on the falling and rising branches of a Jupiter eclipse?",
+  "inputs": {
+    "candidate": {
+      "question": "Above the same terrain on Io’s Jupiter-facing hemisphere, does gaseous SO₂ have a different ³⁴S/³²S ratio at the same total SO₂ abundance on the falling and rising branches of a Jupiter eclipse?",
+      "alternatives": [
+        "When the same number of SO₂ molecules is present above a fixed region of Io on the falling and rising branches of an eclipse, what is the signed difference in their sulfur isotope composition?",
+        "Does the sulfur isotope ratio of Io’s gaseous SO₂ retrace its path as a Jupiter eclipse removes and restores the atmosphere above the same surface region?"
+      ],
+      "domain": "Physics — planetary atmospheres and sulfur isotope geochemistry",
+      "motivation": "De Pater et al. found that Io’s SO₂ emission faded on entry into Jupiter’s shadow and briefly overshot its later value on emergence. Their fits attributed much of the eclipse loss to a shrinking gas-covered area, with similar local columns where gas remained. De Kleer et al. measured ³⁴S/³²S = 0.0595 ± 0.0038 in SO₂ across two observations and used the enrichment to constrain long-term sulfur loss. A reproducible difference between the two branches would show that part of the atmospheric isotope signal depends on eclipse history even at fixed gas abundance.",
+      "presuppositions": [
+        "Define the footprint before observing, for example within 30° latitude and 40° longitude of the sub-Jovian point. The same terrain must remain measurable on both branches, and its SO₂ burden must traverse a common interval resolvable at the observing cadence.",
+        "Abundance is the total number of gaseous SO₂ molecules per unit footprint area, including terrain with negligible gas. The isotope ratio is the ratio of the two integrated isotopologue columns over that same footprint. Rare oxygen and sulfur isotopologues must be accounted for or bounded in estimating total SO₂.",
+        "Multiple transitions can separate changing excitation, opacity, emitting area and plume velocities from isotope abundance to the accuracy claimed. A varying altitude profile or unresolved heterogeneity large enough to imitate a branch difference makes the result inconclusive."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about Io’s gas-phase sulfur isotope composition as SO₂ condenses and sublimates.",
+        "deletion_test": "Io’s cycling atmosphere would still fix the answer if the literature vanished.",
+        "terminal_estimand": "The mean within-eclipse difference in isotope ratio between recovery and collapse at matched SO₂ abundance.",
+        "clauses": "Each row is a state of the gas over one region during an eclipse. Its physical composition determines the contrast.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Estimate R_out(N) − R_in(N) within each eclipse, where N is the area-averaged total column and R is ³⁴SO₂/³²SO₂. Predefine column bins from ordinary-SO₂ pilot data, retain only bins traversed and resolved on both branches, and propagate their joint uncertainty with R. A replicated signed difference with a simultaneous 95% band excluding zero in a bin establishes a phase dependence. A band for the mean within-eclipse difference wholly inside ±0.0077 across the supported bins would exclude a systematic branch offset as large as half the nominal published excess above the VCDT reference (0.0595 − 0.04416). An unresolved contrast, or lack of overlapping burdens, leaves the question open. Even a precise null permits common offsets on both branches and smaller kinetic effects. A difference alone cannot distinguish isotope exchange with frost from changing proportions of volcanic and sublimated gas.",
+      "derivation": "Seed: de Pater et al. (2020) measured asymmetric collapse and recovery in ordinary SO₂. Move: test symmetry under reversal by comparing isotope composition on the two paths through the same abundance. Why the question follows: temperature changes alone can alter the brightness of a fixed mixture, whereas a true isotope difference at matched abundance requires a change in the gas mixture or in how isotopes partition.",
+      "recommended_solving_method": {
+        "method": "Combine the mapped eclipse spectroscopy of de Pater et al. with the multiple isotope transitions of de Kleer et al. Fit a common surface footprint and matched altitude sensitivities while allowing temperature and emitting area to change.",
+        "needs": "Obtain repeated, minute-resolved isotopologue spectra throughout individual eclipses from a viewing geometry clear of Jupiter, for example from a Jovian spacecraft. Ground-based ingress and egress on different dates only give a cross-visit contrast when epoch is confounded with phase.",
+        "first_result": "An isotope contrast in one common column bin would test whether gas burden alone predicts composition there.",
+        "ai_progress": "Partly. An agent can use published line lists and maps to simulate sensitivity, geometry and false branch signals."
+      },
+      "sources": [
+        {
+          "id": "doi:10.3847/PSJ/abb93d",
+          "first_author": "Imke de Pater",
+          "year": 2020,
+          "title": "ALMA Observations of Io Going into and Coming out of Eclipse"
+        },
+        {
+          "id": "doi:10.1126/science.adj0625",
+          "first_author": "Katherine de Kleer",
+          "year": 2024,
+          "title": "Isotopic evidence of long-lived volcanism on Io"
+        },
+        {
+          "id": "doi:10.1029/2023JE008086",
+          "first_author": "Hughes",
+          "year": 2024,
+          "title": "Using Io's Sulfur Isotope Cycle to Understand the History of Tidal Heating"
+        }
+      ],
+      "nearest_prior": "De Kleer et al. (2024) derived one sulfur isotope ratio per observing date and a combined value. De Pater et al. (2020) followed ordinary SO₂ through eclipse transitions on different dates. Hughes et al. (2024, doi:10.1029/2023JE008086, section 2) modeled exchange with frost while holding atmospheric size constant over 0.1-million-year time steps. None of these measurements or calculations determines the two isotope ratios in the same eclipse at a matched SO₂ burden."
+    },
+    "area": "Physics — planetary atmospheres and sulfur isotope geochemistry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-36"
+  ],
+  "statement_sha256": "91f4fafdce12d60ea4b4a6c074d3a359f6b2e3e92440a032c95879f00456773b"
+}

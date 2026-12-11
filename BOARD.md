@@ -175,6 +175,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In wild-derived eastern monarchs from autumn broods, does a six-hour difference in larval dawn shift the mean bearing on the first adult flight under a common sun by at least half the shift produced by a six-hour adult … | Biology - insect migration and developmental chronobiology | waiting for research |  | 0/0 |  |
 | In adults with stable homonymous hemianopia after occipital stroke, does recall of an object's orientation at its original location fall selectively when two eye movements briefly place that now-empty location in the bl… | Medicine - neuro-ophthalmology and visual function after stroke | waiting for research |  | 0/0 |  |
 | In a sealed, water-wet pore network undergoing Ostwald ripening, can the sudden passage of one nitrogen bubble through a pore throat cause a second, gas-disconnected bubble to cross a throat through a pressure transient… | Physics - capillary dynamics and multiphase flow in porous media | waiting for research |  | 0/0 |  |
+| What is the least integer k, if one exists, for which the joint law of the labeled pairwise Euclidean distances of k independent uniform points determines every unit-area planar convex body up to Euclidean isometry? | Mathematics - convex and metric geometry | waiting for research |  | 0/0 |  |
+| What is the smallest universal constant C such that, for every n, one shared-randomness sampler can output an exactly uniform point of each input integer interval I in {1,…,n} while keeping the disagreement probability … | Computer science - randomized algorithms and correlated sampling | waiting for research |  | 0/0 |  |
+| When two Arabidopsis plants have the same total rosette starch at dusk and the same starch in a focal mature leaf, does that leaf mobilize more of its reserve overnight if the starch-poor donor leaf supplies the same gr… | Biology - plant physiology, phloem transport and carbon allocation | waiting for research |  | 0/0 |  |
+| In people with Parkinson’s disease and doorway-triggered freezing, does briefly learning to walk with a wider body shift the doorway widths that trigger freezing on the first unencumbered approach after the added width … | Medicine - movement disorders, Parkinson’s disease and locomotor control | waiting for research |  | 0/0 |  |
+| Above the same terrain on Io’s Jupiter-facing hemisphere, does gaseous SO₂ have a different ³⁴S/³²S ratio at the same total SO₂ abundance on the falling and rising branches of a Jupiter eclipse? | Physics — planetary atmospheres and sulfur isotope geochemistry | waiting for research |  | 0/0 |  |
 | For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
 | In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
@@ -276,7 +281,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (268 open)
+**Ask** (274 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -288,7 +293,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 260 more | |
+| | | and 266 more | |
 
 **Answer** (32 open)
 
@@ -347,16 +352,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 11 | 0 | 2 |
-| ask-generate | 58 | 43 | 43 |
-| ask-legibility | 64 | 29 | 29 |
-| ask-research | 215 | 8 | 8 |
+| ask-generate | 59 | 44 | 44 |
+| ask-legibility | 65 | 29 | 29 |
+| ask-research | 220 | 8 | 8 |
 | ask-verify | 25 | 24 | 24 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 123 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 124 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -433,7 +438,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 66 | 15 | 1 |
+| gpt-6.2-astra | 67 | 15 | 1 |
 | claude-fable-5-2 | 31 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

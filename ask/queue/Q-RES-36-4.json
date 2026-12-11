@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-36-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In people with Parkinson’s disease and doorway-triggered freezing, does briefly ",
+  "statement": "In people with Parkinson’s disease and doorway-triggered freezing, does briefly learning to walk with a wider body shift the doorway widths that trigger freezing on the first unencumbered approach after the added width is removed?",
+  "inputs": {
+    "candidate": {
+      "question": "In people with Parkinson’s disease and doorway-triggered freezing, does briefly learning to walk with a wider body shift the doorway widths that trigger freezing on the first unencumbered approach after the added width is removed?",
+      "alternatives": [
+        "Can two approaches to the same doorway, at the same actual body width, have different freezing risk because the person has just learned a different amount of lateral clearance?",
+        "After a person who freezes at doorways adapts to a removable lateral extension, is there a transient shift in the relationship between doorway width and observable freezing of stepping?"
+      ],
+      "domain": "Medicine - movement disorders, Parkinson’s disease and locomotor control",
+      "motivation": "Cohen and colleagues found similar doorway passability judgments in Parkinson’s groups with and without freezing, although people who froze showed a marked discrepancy between imagined and actual walking times in narrow openings. Hackney and colleagues found that adults adjust when to rotate their shoulders to account for a carried object's width. If a recently learned width persists long enough to change freezing after the object is gone, two physically identical approaches can trigger different motor blocks. That would identify recent experience of body clearance as a component of the disorder.",
+      "presuppositions": [
+        "A participant can show reproducible doorway-related freezing, and training can safely change how much lateral clearance the participant allows in preparation for crossing.",
+        "An observed transient failure to advance the feet despite intending to walk can be distinguished from deliberate stopping, ordinary slowing and protective shoulder rotation.",
+        "Separate sessions allow walking with equal-mass wide and narrow extensions under comparable exertion, contact history and turning demands. A support harness and yielding doorway edges can be identical across conditions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether short-term learning of body clearance changes the probability of an involuntary gait block in people with Parkinson’s disease.",
+        "deletion_test": "The same walker would still have a history of moving through openings and could still freeze on approaching the next one if every gait study and rating protocol disappeared.",
+        "rows_test": "One patient's first unencumbered doorway approach after one adaptation block, with repeated blocks clustered by patient.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Randomize wide and narrow training in a within-person crossover, remove the extension and compare blinded video-confirmed pre-crossing freezing at the same passable doorway widths. Use the first unencumbered approach in each block, independent blocks at different test widths, and wide-open passage as a control for general hesitation. Check adaptation separately by the doorway width at which the person begins to turn their shoulders. A shift in the freezing-versus-width curve near marginal clearance, followed by decay on repeated unencumbered approaches, supports a carryover effect. A precise equivalence bound with demonstrable clearance adaptation and enough baseline freezing supports dissociation.",
+      "derivation": "Seed: Hackney et al. showed that walkers rescale aperture-crossing movements to the width of a carried object. Move: pattern continuation. Test for persistence of that recalibration when the additional width returns to zero in a disorder where passage through doorways can block stepping. Why the question follows: an aftereffect can expose a history-dependent trigger on a trial with identical current body and doorway geometry.",
+      "recommended_solving_method": "Method: Combine Hackney et al.’s width-adaptation task with actual doorway walking as in Cohen et al., using counterbalanced sessions, yielding barriers and fall protection. Needs: a clinical gait laboratory, repeated first-approach trials and independent video ratings. First result: an adaptation-dependent change in freezing at identical test widths with preserved open-passage gait. AI progress: partly, by simulating the crossover and estimating how many informative episodes discriminate a shift from ordinary variability.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.neuropsychologia.2011.10.014",
+          "first_author": "Cohen",
+          "year": 2011,
+          "title": "Freezing of gait is associated with a mismatch between motor imagery and motor execution in narrow doorways, not with failure to judge doorway passability"
+        },
+        {
+          "id": "doi:10.1080/00222895.2014.913002",
+          "first_author": "Hackney",
+          "year": 2014,
+          "title": "Is the Critical Point for Aperture Crossing Adapted to the Person-Plus-Object System?"
+        }
+      ]
+    },
+    "area": "Medicine - movement disorders, Parkinson’s disease and locomotor control"
+  },
+  "distinct_from_units": [
+    "Q-GEN-36"
+  ],
+  "statement_sha256": "73c308fcc3a7b48ea1c6be073481def7ca163828cfb30a436f4c40be996a1e37"
+}

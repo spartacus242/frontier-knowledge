@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-36-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When two Arabidopsis plants have the same total rosette starch at dusk and the s",
+  "statement": "When two Arabidopsis plants have the same total rosette starch at dusk and the same starch in a focal mature leaf, does that leaf mobilize more of its reserve overnight if the starch-poor donor leaf supplies the same growing leaf as the focal leaf?",
+  "inputs": {
+    "candidate": {
+      "question": "When two Arabidopsis plants have the same total rosette starch at dusk and the same starch in a focal mature leaf, does that leaf mobilize more of its reserve overnight if the starch-poor donor leaf supplies the same growing leaf as the focal leaf?",
+      "alternatives": [
+        "Does moving a fixed carbon deficit from one mature leaf to another change how quickly a third leaf spends its starch, depending on which growing leaves they feed?",
+        "Can the pattern of connections between source and sink leaves predict overnight starch loss in a source leaf after its own reserve, the rosette reserve and the length of the night are fixed?"
+      ],
+      "domain": "Biology - plant physiology, phloem transport and carbon allocation",
+      "motivation": "Pilkington and colleagues found that whole-plant starch breakdown responds to demand when Arabidopsis has more carbon than it can use for growth. Kölling and colleagues traced newly fixed carbon from one mature leaf to particular growing leaves. A rosette can therefore start a night with plenty of carbon in total while the sources supplying one growing leaf are relatively poor. Whether another source on that route compensates would establish the spatial scale at which a plant budgets carbon.",
+      "presuppositions": [
+        "In vegetative rosettes with surplus starch at dawn, a focal mature leaf and one other mature leaf can be shown by tracer transfer to supply the same expanding leaf more strongly than a third donor does.",
+        "The locations of a donor surplus and deficit can be exchanged while preserving night length, leaf temperatures, focal leaf age, focal dusk starch and the rosette total within specified tolerances.",
+        "There is enough overlap in dusk soluble sugar and in the size and growth history of the receiving leaf to distinguish reserve location from a pre-existing difference in sink demand. The shared route must still carry carbon at night."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether vascular connections coordinate how separate leaves in one plant release stored carbon to support growth at night.",
+        "deletion_test": "A mature leaf would still export carbon through its own phloem connections and lose a measurable amount of starch before dawn if all published work and records disappeared.",
+        "rows_test": "One focal mature leaf in an intact rosette assigned to one of the two donor-reserve arrangements.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Estimate the difference in the fraction of the focal leaf's dusk starch lost by the middle of the night, with the poor donor on the shared route versus the other route. Use replicate harvests through dawn and trace focal-leaf carbon reaching the shared sink. Match donor reserve contrasts, verify both dusk balances in independent plants and include a sham manipulation. A larger loss with increased delivery to the shared sink supports compensation. An interval wholly within a prespecified equivalence band around zero, with an intact tracer contrast and evidence that focal starch use can respond to demand, bounds this effect under the tested conditions.",
+      "derivation": "Seed: Pilkington et al. found that demand can alter overnight starch use when the plant has a surplus. Move: presupposition inversion. Keep the rosette total and the focal reserve fixed but exchange which other donor holds the deficit. Why the question follows: demand could feed back through shared vascular routes even when a whole-rosette measure predicts identical mobilization.",
+      "recommended_solving_method": "Method: Map overlapping source-to-sink routes with single-leaf carbon labeling as in Kölling et al., then exchange the daytime carbon supply to the two other donors under the same light schedule. Needs: intact rosettes, leaf chambers, carbon tracing and starch assays. First result: a route-dependent difference in focal starch loss and labeled carbon reaching the shared sink on the first night. AI progress: partly, by estimating power and testing whether the contrasts distinguish local from plant-wide control.",
+      "sources": [
+        {
+          "id": "doi:10.1111/pce.12381",
+          "first_author": "Pilkington",
+          "year": 2015,
+          "title": "Relationship between starch degradation and carbon demand for maintenance and growth in Arabidopsis thaliana in different irradiance and temperature regimes"
+        },
+        {
+          "id": "doi:10.1186/1746-4811-9-45",
+          "first_author": "Kölling",
+          "year": 2013,
+          "title": "A device for single leaf labelling with CO2 isotopes to study carbon allocation and partitioning in Arabidopsis thaliana"
+        }
+      ]
+    },
+    "area": "Biology - plant physiology, phloem transport and carbon allocation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-36"
+  ],
+  "statement_sha256": "b2ed48b9ed3f8b80b20a421f919727cef1d5e9c17b7075b07b4b83d5358cf6d8"
+}

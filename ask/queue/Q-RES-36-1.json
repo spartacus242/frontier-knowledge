@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-36-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: What is the least integer k, if one exists, for which the joint law of the label",
+  "statement": "What is the least integer k, if one exists, for which the joint law of the labeled pairwise Euclidean distances of k independent uniform points determines every unit-area planar convex body up to Euclidean isometry?",
+  "inputs": {
+    "candidate": {
+      "question": "What is the least integer k, if one exists, for which the joint law of the labeled pairwise Euclidean distances of k independent uniform points determines every unit-area planar convex body up to Euclidean isometry?",
+      "alternatives": [
+        "Can a fixed number of points per draw identify every planar convex body from the exact distribution of their distance matrix, and what is the smallest such number?",
+        "At which order, if any, does equality of the full interpoint distance law force congruence for all unit-area convex bodies in the plane?"
+      ],
+      "domain": "Mathematics - convex and metric geometry",
+      "motivation": "Two points identify generic polygons under separation conditions on critical lengths. Symmetric arrangements can conceal information even from three points. At the other extreme Gromov recovers a metric measure space from the laws at every order. A sharp order would determine how much information a single distance configuration can carry about an entire convex region.",
+      "presuppositions": [
+        "A body is compact and convex with nonempty interior. It carries normalized planar Lebesgue measure. Both bodies have area one, and reflections as well as translations and rotations count as isometries.",
+        "The observable at order k is the exact probability measure of the vector (|Xi−Xj|) for all 1≤i<j≤k from the same draw. Point indices are retained. A histogram pooled across pairs loses their dependence.",
+        "The integer must work uniformly over all bodies, including bodies with repeated lengths, flat sides or symmetries. A higher order determines every smaller order by marginalization."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the Euclidean geometry of convex bodies and the amount of their shape encoded by finite distance configurations.",
+        "deletion_test": "Normalized area, congruence, and the joint distance law are defined from the body itself. They can be reconstructed from the definitions after any records disappear.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Give a universal sufficiency theorem at order k and a noncongruent pair with equal laws at order k−1, or prove that for every finite k there is such a pair at that order. Equality of laws means equality on every Borel set of distance vectors.",
+      "derivation": "Seed: Gromov's metric-measure reconstruction theorem (§3½.5) identifies a space from the distance-matrix laws at all finite orders. Move: presupposition inversion, dropping the availability of arbitrarily high orders while restricting the objects to convex uniform regions of the plane. Why the question follows: convexity restricts every point configuration, but surviving finite-order ambiguities show that low dimension alone does not identify the requisite order.",
+      "nearest_prior": "Gromov uses all orders. Pebody, Radcliffe and Scott's 18-point theorem counts congruent configurations of finite point sets under orientation-preserving motions. Its finite-set hypotheses and exact multiplicities cannot be obtained by replacing a uniform area measure with any one finite cloud. Their theorem for infinite compact sets with finite automorphism group allows an order depending on the set. O'Hara's 2026 preprint treats pair distances for generic polygons, where critical lengths can be resolved. The present target includes the exceptional shapes and asks for one order for all of them.",
+      "small_test": "Clip identical, disjoint shallow caps from the unit disk at normals with angles 2πj/18. Use S={0,1,2,3,4,6,8,14,15} for one body and T={0,1,2,3,5,6,7,9,13} for the other, then rescale both by the same factor to unit area. Check the 36 transformations j↦±j+t, and for each of the 84 triples a<b<c count the sorted cyclic gaps (b−a,c−b,18+a−c). No transformation matches the marks, but both histograms are equal. The circular boundary arcs identify the original disk, so the bodies are noncongruent. In the product of three indicators, expand each body indicator as disk minus cap indicators. Every term involves at most three marked positions. Summing all ordered choices, including repetitions, gives equal integrals against any bounded function of the three distances by the dihedral symmetry of the disk. Thus k≥4. Four consecutive positions occur twice in S and once in T, a finite check on where the construction stops using equal configuration counts. For sufficiently shallow caps, the six-distance vectors for four distinct caps at consecutive marks lie in a neighborhood separated from every other four-mark congruence type. Sum over all sample labelings. The four-point expansion cancels every term with at most three distinct caps, leaving different masses in that neighborhood from the two versus one consecutive quadruples.",
+      "recommended_solving_method": "Method: adapt Pebody, Radcliffe and Scott's recovery of orientation from small configurations to distance laws with area measure. For lower bounds, search exact orbit counts of marked regular polygons and lift collisions by clipping a disk. Needs: combinatorial enumeration and a proof connecting distance laws to convex geometry. First result: a cap construction with identical four-point laws would exclude order four. AI progress: partly, by enumerating marks and checking every orbit multiplicity exactly.",
+      "sources": [
+        {
+          "id": "doi:10.1007/978-0-8176-4583-0",
+          "first_author": "Gromov",
+          "year": 2007,
+          "title": "Metric Structures for Riemannian and Non-Riemannian Spaces"
+        },
+        {
+          "id": "doi:10.1137/S0895480101391648",
+          "first_author": "Pebody",
+          "year": 2003,
+          "title": "Finite Subsets of the Plane are 18-Reconstructible"
+        },
+        {
+          "id": "arxiv:2608.02288",
+          "first_author": "O'Hara",
+          "year": 2026,
+          "title": "Identification of generic polygonal domains by integral-geometric invariants"
+        }
+      ]
+    },
+    "area": "Mathematics - convex and metric geometry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-36"
+  ],
+  "statement_sha256": "ee4f9a99711d632d6a09c46d6d82df7b313817a2b467b3ca621eba42fd22a9de"
+}
