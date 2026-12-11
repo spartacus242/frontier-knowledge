@@ -1,0 +1,64 @@
+{
+  "id": "Q-RES-44-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In isolated human parathyroid adenoma tissue, can a brief rise in extracellular ",
+  "statement": "In isolated human parathyroid adenoma tissue, can a brief rise in extracellular ionized calcium during an otherwise spontaneous burst rhythm shift the timing of later parathyroid hormone bursts for several cycles after calcium and burst amplitude recover?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a brief rise in calcium reset the rhythm of hormone release inside a benign parathyroid tumor?",
+      "question": "In isolated human parathyroid adenoma tissue, can a brief rise in extracellular ionized calcium during an otherwise spontaneous burst rhythm shift the timing of later parathyroid hormone bursts for several cycles after calcium and burst amplitude recover?",
+      "alternatives": [
+        "Does a human parathyroid adenoma maintain a minute-scale secretory rhythm whose timing can be advanced or delayed by a transient calcium signal?",
+        "After calcium briefly rises and returns to baseline around isolated adenoma tissue, do subsequent hormone bursts follow a new schedule or resume on their previous one?"
+      ],
+      "domain": "Medicine - endocrine physiology and primary hyperparathyroidism",
+      "motivation": "Women with primary hyperparathyroidism and controls in Harms et al. released about five parathyroid hormone bursts per hour despite large differences in burst size. During a sustained calcium elevation, healthy people reduce both burst mass and frequency. A persistent timing change after a single calcium transient in isolated tumor tissue would locate a calcium-sensitive timing mechanism within the lesion itself. Its absence in tissue that still pulses and responds acutely would constrain how systemic feedback can account for the clinical rhythm.",
+      "presuppositions": [
+        "Resected sporadic adenoma tissue can retain architecture, viability, secretion and calcium responsiveness during observation. The size and direction of the acute response can differ between lesions.",
+        "It is unverified whether these preparations sustain a predictable spontaneous minute-scale rhythm under constant calcium. Test this prospectively in consecutive specimens using held-out unstimulated intervals and report the frequency of qualifying preparations.",
+        "Collection cadence, local calcium washout and hormone transport time must resolve individual bursts. Matched sham trajectories must remain predictable for the post-pulse comparison, and scoring must allow for an acutely suppressed or missed burst."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a benign parathyroid tumor contains a local timing mechanism that retains the effect of a brief calcium signal after secretion recovers.",
+        "deletion_test": "Yes. Viable tumor tissue has a pattern of hormone release and a physical response to a transient calcium signal independently of any paper, database or assay protocol.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Harms et al. (1994) found similar minute-scale burst frequencies in primary hyperparathyroidism and controls despite a marked difference in hormone release per burst. Move: anomaly mining asks how timing could remain regular when secretion and calcium feedback are altered. Why the question follows: a local burst generator whose timing can be reset predicts a persistent phase displacement after a brief calcium signal, distinguishable from suppression of a single burst.",
+      "nearest_work": "Harms et al. measured circulating hormone, leaving contributions from separate glands and systemic feedback unresolved. Schmitt et al. studied healthy volunteers during a sustained 105-minute calcium clamp and quantified burst mass and frequency. Koh et al. measured secretion by intact adenoma pieces at different calcium concentrations in 15-minute collection windows. None of these three measured late burst timing after a brief, phase-timed calcium exposure in isolated tumor tissue. Orwoll et al. (1986) measured how rapidly dispersed cells from human adenomas change their secretion when calcium changes. Measuring this acute rate and amplitude does not establish that a transient resets the timing of later bursts after secretion recovers.",
+      "answer_criterion": "In rhythmically secreting specimens, compare a short calcium pulse at early and late phases with phase-matched sham pulses. Reference each trajectory to its preceding rhythm, accounting for whole missed cycles. A reproducible displacement of at least one fifth of a cycle at the second and third fully recovered bursts, with intervals between bursts back at baseline and uncertainty excluding zero, supports resetting. Confidence intervals wholly within ±0.1 cycle at both phases bound a lasting reset under the tested conditions. If viable specimens fail to pulse predictably, bound the fraction that can express a testable local rhythm instead of treating them as negative phase observations.",
+      "recommended_solving_method": "Method: adapt the intact-tissue assay of Koh et al. to continuous flow with one-minute intact-hormone collections and simultaneous effluent calcium measurements. Needs: viable resected adenomas, replicate tissue pieces, and stable sham time series. First result: establish whether burst timing under constant calcium predicts held-out bursts more accurately than a randomized interval sequence. AI progress: partial. An agent can validate phase and missed-burst recovery on simulations, then analyze the experimental series.",
+      "sources": [
+        {
+          "id": "doi:10.1210/jcem.78.1.8288713",
+          "year": 1994,
+          "first_author": "Harms",
+          "title": "Pulse amplitude and frequency modulation of parathyroid hormone in primary hyperparathyroidism"
+        },
+        {
+          "id": "doi:10.1210/jcem.81.12.8954021",
+          "year": 1996,
+          "first_author": "Schmitt",
+          "title": "Control of pulsatile and tonic parathyroid hormone secretion by ionized calcium"
+        },
+        {
+          "id": "doi:10.1210/clinem/dgab524",
+          "year": 2021,
+          "first_author": "Koh",
+          "title": "Ex Vivo Intact Tissue Analysis Reveals Alternative Calcium-sensing Behaviors in Parathyroid Adenomas"
+        },
+        {
+          "id": "doi:10.1210/jcem-62-5-950",
+          "year": 1986,
+          "first_author": "Orwoll",
+          "title": "Acute parathyroid hormone secretory dynamics: hormone secretion from normal primate and adenomatous human tissue in response to changes in extracellular calcium concentration"
+        }
+      ]
+    },
+    "area": "Medicine - endocrine physiology and primary hyperparathyroidism"
+  },
+  "distinct_from_units": [
+    "Q-GEN-44"
+  ],
+  "statement_sha256": "a05a67346413fc0d46071038b5567bfc42b8923652b1a4c6e4bb6183919ebb4c"
+}

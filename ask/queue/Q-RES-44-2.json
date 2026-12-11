@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-44-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: How many bits per entry are necessary and sufficient to encode, in the worst cas",
+  "statement": "How many bits per entry are necessary and sufficient to encode, in the worst case as n grows, the position of every interval minimum of an n-element permutation after any one query-specified adjacent swap or no swap?",
+  "inputs": {
+    "candidate": {
+      "headline": "How much information must an array retain to answer range-minimum queries after any one adjacent swap?",
+      "question": "How many bits per entry are necessary and sufficient to encode, in the worst case as n grows, the position of every interval minimum of an n-element permutation after any one query-specified adjacent swap or no swap?",
+      "alternatives": [
+        "What is the exponential growth rate of the number of distinct indexed tuples consisting of a permutation’s Cartesian tree and the Cartesian tree after swapping each adjacent pair in turn?",
+        "When the original permutation is discarded and each query starts from the original order, what is the sharp leading space constant for recovering any interval minimum after one local transposition?"
+      ],
+      "domain": "Computer science - succinct data structures and the effective entropy of range queries",
+      "motivation": "Ordinary range minima require two bits per entry to leading order. Allowing any one adjacent transposition reveals comparisons hidden by a small value at the edge of an interval. Storing the two smallest positions in every interval suffices, since a swap across an endpoint removes just one element from the interval enlarged to include the incoming position. Those top-two answers cost log2(27/4) bits per entry to leading order. The permutations (2,4,1,5,3) and (3,4,1,5,2) agree on all allowed queries, yet have different second-minimum positions on [1,5]. The question determines the information cost of protecting a static range index against a local reorder.",
+      "presuppositions": [
+        "A is a permutation of 1 through n. A query supplies 1 ≤ i ≤ j ≤ n and t in {0,...,n−1}. When t>0, exchange entries at positions t and t+1, then return the position of the minimum in [i,j] in the resulting array. For t=0 use A. Queries never accumulate edits.",
+        "Count worst-case bits in a fixed-length, lossless encoding with no access to A at query time and no bound on decoding time. If N_n counts distinct complete answer tables, the optimum is ceil(log2 N_n).",
+        "Direct sums of permutations retain both component tables by restricting queries to the two component intervals. Thus N_(m+n) ≥ N_m N_n. The top-two encoding bounds the growth exponentially, so the rate lim (log2 N_n)/n exists."
+      ],
+      "derivation": "Seed: Auvray et al. describe the changes to a Cartesian tree caused by a swap of adjacent entries. Move: Limits. Keep the swap position as a query parameter and require one representation of the original array to answer for every such position. Why the question follows: possible neighbors of one tree shape and the indexed tuple realized by one particular permutation carry different information.",
+      "depth": {
+        "object_test": "The answer would be a fact about the information content shared by all interval minima of a permutation and of its single-swap variants.",
+        "deletion_test": "Yes. Permutations, adjacent swaps and interval order determine every entry in every answer table independently of how algorithms or publications describe them.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Identify c by an explicit value or an independently evaluable mathematical characterization and prove log2 N_n = cn + o(n). A lossless encoding and a lower bound with the same leading constant suffice. Finite table counts can falsify an exact counting conjecture, while a claimed rate needs an asymptotic proof.",
+      "recommended_solving_method": {
+        "method": "Use Auvray et al.’s swap analysis to identify which comparisons between the inward spines of the two Cartesian subtrees can affect the indexed answer tuple. Count the realizable choices recursively.",
+        "needs": "Exact enumeration and a proof giving matching exponential bounds.",
+        "first_result": "Prove a recurrence for the number of profiles at a fixed tree shape and verify it against exhaustive permutations through n=8. A discrepancy would identify an overlooked dependency.",
+        "ai_progress": "Yes. An agent can implement both counts and search for the smallest conflicting tree shape."
+      },
+      "nearest_work": "Fischer gives the sharp leading constant for queries on the original array. Auvray et al. characterize one-swap neighbors and use them for approximate pattern matching. Their graph combines all representatives of a tree shape. The present tuple retains the indexed result for each swap on a single representative. Gawrychowski and Nicholson determine the effective entropy for top-two range queries, which supplies the upper bound here.",
+      "sources": [
+        {
+          "id": "arxiv:0812.2775",
+          "title": "Optimal Succinctness for Range Minimum Queries",
+          "first_author": "Fischer",
+          "year": 2008
+        },
+        {
+          "id": "arxiv:2306.16065",
+          "title": "Approximate Cartesian Tree Matching: an Approach Using Swaps",
+          "first_author": "Auvray",
+          "year": 2023
+        },
+        {
+          "id": "arxiv:1411.6581",
+          "title": "Optimal Encodings for Range Top-k, Selection, and Min-Max",
+          "first_author": "Gawrychowski",
+          "year": 2014
+        }
+      ],
+      "finite_check": "Enumerating indexed interval-answer tables over all permutations gives N_n = 2, 6, 22, 90, 394, 1808, 8584 for n=2 through 8. An independent direct enumeration of interval answers reproduced the counts through n=7. A separate enumeration formed a tuple of Cartesian-tree shapes for each of the 40,320 length-eight permutations, retaining the identity of each swap, and likewise obtained 8,584 distinct tables.",
+      "queue_check": "A search of public queue statements and the ledger index found no matching question about range minima or Cartesian-tree swap profiles."
+    },
+    "area": "Computer science - succinct data structures and the effective entropy of range queries"
+  },
+  "distinct_from_units": [
+    "Q-GEN-44"
+  ],
+  "statement_sha256": "d8c4b4093b609dc42a668e6b580385b228a72af9999b5d0dc3e59a753e9c8c5d"
+}

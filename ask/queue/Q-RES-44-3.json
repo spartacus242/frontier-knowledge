@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-44-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In Indian stick insects walking upside down on a uniformly microrough surface to",
+  "statement": "In Indian stick insects walking upside down on a uniformly microrough surface too finely textured for the claws to grip, how much does fluid deposited by a middle foot change the probability that the next hind foot on that side loses its grip?",
+  "inputs": {
+    "candidate": {
+      "headline": "Do climbing stick insects prepare a foothold for the next leg with fluid left by the preceding one?",
+      "question": "In Indian stick insects walking upside down on a uniformly microrough surface too finely textured for the claws to grip, how much does fluid deposited by a middle foot change the probability that the next hind foot on that side loses its grip?",
+      "alternatives": [
+        "When a stick insect reaches back to a foothold already touched by its middle foot, does the fluid that foot left help the hind foot hold on?",
+        "Across all eligible middle- and hind-leg steps in inverted Carausius morosus, how much does removing the first foot's natural deposit change the rate of slips by the following foot?"
+      ],
+      "domain": "Biology - insect locomotion and adhesion",
+      "motivation": "Stick insects guide a hind foot toward the position of the middle foot. A previous footfall can identify a solid support and can also physically change it. Single-pad studies show that fluid improves attachment to some rough surfaces, but freely walking insects leave far less fluid than a pad placed by hand. A mechanical benefit carried from leg to leg would give foot placement a role beyond finding support. A tight upper bound would show how little this mechanism contributes even where wet adhesion should help.",
+      "presuppositions": [
+        "Carausius morosus can walk inverted on a repeatable microtexture whose asperities the claws cannot hook. Verify by imaging contact, since claws could otherwise supply the grip.",
+        "Middle-foot liftoff and hind-foot touchdown can be localized at pad scale. The frequency of footprint overlap and the amount of secretion transferred in free movement are open quantities, including zero.",
+        "Surface exchange can preserve the position, chemistry, texture, temperature and motion cues of the foothold. Sham exchange and an unvisited patch control for disturbance, and debris-free contacts allow a change to be attributed to secretion."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a climbing insect's middle and hind legs share a foothold and whether the first can physically alter the second leg's grip.",
+        "deletion_test": "Yes. Each middle-leg contact leaves a particular surface for the hind leg, and that surface has a physical effect on whether the animal slips even if all records vanish.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Wosnitza, Engelen and Gruhn (2013) showed that hind-foot placement tracks the middle leg's position. Move: silence mapping shifts the question from how the hind leg locates a support to what the middle foot does to that support before the hind foot arrives. Why the question follows: on a microrough surface, even a correctly located foothold could perform differently after another leg wets it.",
+      "nearest_work": "Wosnitza et al. measured targeting on a slippery surface. Drechsler and Federle showed that depleting secretion weakens single-pad pull-off on rough surfaces, and tested repeated sliding at one spot. Dirks and Federle found detectable secretion in just 7 of 117 free stick-insect steps on glass, all during inverted walking. These results make abundance and spatial overlap decisive unknowns. None of the three measured an effect of a naturally deposited middle-foot footprint on the next hind foot.",
+      "answer_criterion": "Randomly retain or replace the footprint after middle-foot liftoff, with identical sham movements. The primary effect is the difference in the probability of an unplanned pad displacement exceeding one pad width from load onset to intended liftoff, averaged over all eligible steps, including missed or undetectable footprints. Verify any effect follows the deposit by shifting it sideways and mapping overlap. A 95% interval wholly inside ±2 percentage points bounds the contribution to fewer than two slips per hundred steps in that regime. A signed interval outside that band establishes the direction of a consequential effect.",
+      "recommended_solving_method": "Method: combine Wosnitza's footfall tracking with Dirks and Federle's footprint imaging on a transparent microtextured walkway with exchangeable identical tiles. Needs: freely walking insects, synchronized pad-scale videos and sham exchanges. First result: measure how often a hind pad actually crosses its middle foot's deposit and give an upper bound on effects confined to those contacts. AI progress: partial. An agent can model registration error and score archived or newly collected video once available.",
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.092106",
+          "year": 2013,
+          "first_author": "Wosnitza",
+          "title": "Segment-specific and state-dependent targeting accuracy of the stick insect"
+        },
+        {
+          "id": "doi:10.1007/s00359-006-0150-5",
+          "year": 2006,
+          "first_author": "Drechsler",
+          "title": "Biomechanics of smooth adhesive pads in insects: influence of tarsal secretion on attachment performance"
+        },
+        {
+          "id": "doi:10.1098/rsif.2010.0575",
+          "year": 2011,
+          "first_author": "Dirks",
+          "title": "Mechanisms of fluid production in smooth adhesive pads of insects"
+        }
+      ]
+    },
+    "area": "Biology - insect locomotion and adhesion"
+  },
+  "distinct_from_units": [
+    "Q-GEN-44"
+  ],
+  "statement_sha256": "8a45041ebc00d8e6d4eaa36e0b262b9becb1a7db528526f4b839caf98fb3e60d"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-44-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For every n ≥ 4, do the multisets of Conway–Coxeter frieze entries at each fixed",
+  "statement": "For every n ≥ 4, do the multisets of Conway–Coxeter frieze entries at each fixed cyclic chord span determine a triangulation of a convex n-gon up to rotation and reflection?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a polygon triangulation be reconstructed after the entries within each row of its Conway–Coxeter frieze lose their order?",
+      "question": "For every n ≥ 4, do the multisets of Conway–Coxeter frieze entries at each fixed cyclic chord span determine a triangulation of a convex n-gon up to rotation and reflection?",
+      "alternatives": [
+        "Can two triangulations of the same polygon, unrelated by a dihedral symmetry, have the same integer frieze entries with the same multiplicities at every boundary span?",
+        "If each nonconstant row of a positive integral Conway–Coxeter frieze is independently shuffled within one polygon period, can one recover the cyclic sequence of triangle counts up to reversal and rotation?"
+      ],
+      "domain": "Mathematics - polygon triangulations, integral friezes and combinatorial reconstruction",
+      "motivation": "The ordered counts of triangles at consecutive vertices determine a triangulation by ear removal. If their order is lost, the smaller triangulation cannot immediately be recovered, because the two neighbors of an ear must be decremented. Longer rows record interactions among consecutive counts and may recover these missing adjacencies. Exact enumeration finds distinct profiles for all 24,834 dihedral classes at n=15. A general answer would decide whether unordered matching numbers grouped by boundary span form a complete invariant of polygon triangulations.",
+      "presuppositions": [
+        "The vertices are numbered cyclically modulo n, and q_i counts the triangles incident with vertex i. The labels are used to compute the invariant. Two triangulations are equivalent if some rotation or reflection carries one diagonal set onto the other.",
+        "For i modulo n set F(i,0)=0, F(i,1)=1 and F(i,d+1)=q_(i+d) F(i,d)−F(i,d−1). The input consists of the multiset {F(i,d) : i modulo n}, with multiplicities, separately for each d=2,...,floor(n/2). For even n each diameter contributes twice. The symmetric complementary spans carry the same multiset.",
+        "Every polygon dissection under consideration is a complete triangulation by noncrossing diagonals. The positive integral frieze has boundary edges and the chosen triangulation diagonals specialized to 1."
+      ],
+      "derivation": "Seed: Conway and Coxeter show that the ordered quiddity, the cyclic counts of incident triangles, determines the triangulation. Move: Presupposition inversion. Remove the cyclic ordering information separately in every row and retain each entry’s chord span. Why the question follows: the longer continuants encode interactions that the disordered first row has lost.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the matching numbers of a polygon triangulation, grouped by cyclic span, determine its combinatorial type.",
+        "deletion_test": "Yes. Each triangulation generates these integers by the displayed recurrence. Equality of the resulting multisets and dihedral equivalence are intrinsic finite relations.",
+        "result": "Pass"
+      },
+      "answer_criterion": "A positive answer requires a proof for every n that equal profiles force dihedrally equivalent quiddities or diagonal sets. A negative answer requires two explicit valid triangulations, exact equality of all row multisets, and a check that every rotation and reflection fails to identify the triangulations.",
+      "recommended_solving_method": {
+        "method": "Use the Conway–Coxeter ear-removal recursion, tracking which assignments of neighboring quiddity entries are compatible with the multisets of longer continuants.",
+        "needs": "Exact integer arithmetic to enumerate dihedral classes, followed by a reconstruction proof or a certified collision.",
+        "first_result": "Prove reconstruction for the infinite family whose triangle adjacency graph is a path, or exhibit a collision within it. This determines whether branching is necessary for ambiguity.",
+        "ai_progress": "Yes. An agent can generate quiddities by ear insertion, test the path family and derive constraints on neighbor assignments."
+      },
+      "nearest_work": "Conway and Coxeter retain the cyclic order of the quiddity. Bessenrodt, Holm and Jørgensen compute the determinant and Smith normal form of the frieze matrix, both independent of the chosen triangulation at fixed n. Acharya et al. reconstruct words from substring composition multisets. Their invariants are additive in letter counts, whereas a continuant depends on the order of its internal entries and the cyclic word must be a valid quiddity.",
+      "sources": [
+        {
+          "id": "doi:10.2307/3615561",
+          "title": "Triangulated polygons and frieze patterns",
+          "first_author": "Conway",
+          "year": 1973
+        },
+        {
+          "id": "doi:10.1016/j.jcta.2013.11.003",
+          "title": "Generalized frieze pattern determinants and higher angulations of polygons",
+          "first_author": "Bessenrodt",
+          "year": 2014
+        },
+        {
+          "id": "arxiv:1403.2439",
+          "title": "String Reconstruction from Substring Compositions",
+          "first_author": "Acharya",
+          "year": 2014
+        }
+      ],
+      "finite_check": "Starting at (1,1,1), insert a 1 in each cyclic gap and increment its two neighbors, reducing by dihedral symmetry after each step. The 733, 2282, 7528 and 24834 dihedral classes for n=12, 13, 14 and 15 each have distinct profiles at their respective sizes. An independent enumeration recursively chose the triangle incident to a fixed boundary edge and combined the triangulations on its two sides. It reproduced all 733 distinct profiles from 16,796 labeled triangulations at n=12, and 2,282 from 58,786 at n=13, after identifying rotations and reflections.",
+      "queue_check": "The public queue question Q-RES-33-1 concerns a uniform degree bound along shortest diagonal-flip paths. Its target is the geometry of the flip graph. It does not ask about frieze entries or reconstruction. The ledger index contains no matching entry."
+    },
+    "area": "Mathematics - polygon triangulations, integral friezes and combinatorial reconstruction"
+  },
+  "distinct_from_units": [
+    "Q-GEN-44"
+  ],
+  "statement_sha256": "868068fad8c7b5352883f6741fb19b22da977af00483b80bac060259365355a6"
+}

@@ -220,6 +220,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In clonal Coscinodiscus granii, do newly formed valves reproduce the angular positions of a founder valve's five–seven pore defects in descendants born a full division after the founder valve left their branch, beyond t… | Biology - diatom morphogenesis and structural inheritance | waiting for research |  | 0/0 |  |
 | In vital posterior teeth with incomplete dentinal cracks, can changing dentinal fluid flow shift sharp pain from biting to release at the same crack-face motion, as predicted by independently measured thresholds for inw… | Medicine - endodontics and orofacial pain | waiting for research |  | 0/0 |  |
 | When two columns of aqueous alumina form successive ice lenses at slightly different rates in separate steady temperature gradients, can a shared resistance to water inflow make new lenses appear at a stable phase diffe… | Physics - directional solidification and porous-media flow | waiting for research |  | 0/0 |  |
+| For every n ≥ 4, do the multisets of Conway–Coxeter frieze entries at each fixed cyclic chord span determine a triangulation of a convex n-gon up to rotation and reflection? | Mathematics - polygon triangulations, integral friezes and combinatorial reconstruction | waiting for research |  | 0/0 |  |
+| How many bits per entry are necessary and sufficient to encode, in the worst case as n grows, the position of every interval minimum of an n-element permutation after any one query-specified adjacent swap or no swap? | Computer science - succinct data structures and the effective entropy of range queries | waiting for research |  | 0/0 |  |
+| In Indian stick insects walking upside down on a uniformly microrough surface too finely textured for the claws to grip, how much does fluid deposited by a middle foot change the probability that the next hind foot on t… | Biology - insect locomotion and adhesion | waiting for research |  | 0/0 |  |
+| In isolated human parathyroid adenoma tissue, can a brief rise in extracellular ionized calcium during an otherwise spontaneous burst rhythm shift the timing of later parathyroid hormone bursts for several cycles after … | Medicine - endocrine physiology and primary hyperparathyroidism | waiting for research |  | 0/0 |  |
+| When two spherical oil droplets of the same current radius in identically cross-linked silicone are allowed to exchange dissolved oil, does the droplet that once reached twice that radius gain oil from its partner after… | Physics - soft condensed matter, phase separation and elasticity | waiting for research |  | 0/0 |  |
 | For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic consta… | Mathematics - probabilistic combinatorics | waiting for research |  | 0/0 |  |
 | For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with … | Physics - random sequential adsorption | waiting for research |  | 0/0 |  |
 | In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed… | Mathematics - interacting particle systems | waiting for research |  | 0/0 |  |
@@ -316,7 +321,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (314 open)
+**Ask** (320 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -328,7 +333,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 306 more | |
+| | | and 312 more | |
 
 **Answer** (32 open)
 
@@ -387,16 +392,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 11 | 0 | 2 |
-| ask-generate | 66 | 51 | 51 |
-| ask-legibility | 72 | 31 | 31 |
-| ask-research | 255 | 8 | 8 |
+| ask-generate | 67 | 52 | 52 |
+| ask-legibility | 73 | 31 | 31 |
+| ask-research | 260 | 8 | 8 |
 | ask-verify | 25 | 24 | 24 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 133 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 134 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -475,7 +480,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 74 | 15 | 1 |
+| gpt-6.2-astra | 75 | 15 | 1 |
 | claude-fable-5-2 | 33 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

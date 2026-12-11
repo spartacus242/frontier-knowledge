@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-44-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When two spherical oil droplets of the same current radius in identically cross-",
+  "statement": "When two spherical oil droplets of the same current radius in identically cross-linked silicone are allowed to exchange dissolved oil, does the droplet that once reached twice that radius gain oil from its partner after both have rested at the same temperature and load?",
+  "inputs": {
+    "candidate": {
+      "domain": "Physics - soft condensed matter, phase separation and elasticity",
+      "headline": "Can a gel remember how large a droplet once grew strongly enough to draw oil from another droplet of the same size?",
+      "question": "When two spherical oil droplets of the same current radius in identically cross-linked silicone are allowed to exchange dissolved oil, does the droplet that once reached twice that radius gain oil from its partner after both have rested at the same temperature and load?",
+      "alternatives": [
+        "Can giving one of two matched oil-filled cavities a larger past expansion select which droplet subsequently grows?",
+        "After two droplets return to the same curvature in silicone from the same batch, does reversing which cavity experienced the larger expansion reverse the direction of oil transfer?"
+      ],
+      "motivation": "Kim and colleagues observed that the shape of an oil-filled cavity in stretched silicone retained information about its largest expansion. Rosowski and colleagues found that a spatial difference in gel stiffness can drive oil between droplets, even against the ordinary curvature-driven direction. Shape memory alone does not establish a pressure difference between two spherical droplets. The missing quantity is the oil transfer attributable to their past expansions at the same present radius and far-field stiffness.",
+      "derivation": "Seed: Kim et al. (2020) found that growth and unloading in silicone retain information about a cavity's previous maximum expansion. Move: pattern continuation. Follow that mechanical memory from a single cavity into a pair of droplets that can exchange oil. Why the question follows: if previous expansion leaves a pressure difference at matched current radii, dissolved oil can move toward one droplet even in gel of uniform initial stiffness.",
+      "presuppositions": [
+        "Oil can diffuse through the connecting gel while its two droplets remain distinct, approximately spherical and fully enclosed by the network. Cracks, detached interfaces, secondary droplets and leaks can be detected.",
+        "Sealed, separately conditioned chambers from one silicone cure can attain the same present droplet radius and temperature after different expansions. Their far-field modulus, swelling, oil composition and applied stresses can be matched independently of the local changes caused by expansion.",
+        "The dissolved oil inventory and each droplet volume can be followed separately, with enough precision to distinguish droplet-to-droplet transfer from equilibration of an initial concentration gradient. Relaxation over the observation window can be measured."
+      ],
+      "significance": "A persistent preference would require an internal variable for cavity history in models of droplet competition in permanently cross-linked solids. It would also give a means of directing material through a gel of uniform initial stiffness by changing the history of its inclusions. A tight null would separate visible mechanical damage from its ability to redistribute a condensed phase and would bound the error of ignoring that history under these conditions.",
+      "nearest_work": "Kim et al. (2020), Fig. 3, followed the shape of a single cavity during shrinkage and regrowth in prestretched silicone. Rosowski et al. (2020) demonstrated oil transfer across an imposed matrix contrast and distinguished its direction from the prediction based on curvature. Curk and Luijten (2023) allowed the stress-free cavity radius to evolve by viscoelastic relaxation and predicted ensemble coarsening regimes. Their model supplies a physical reason for a waiting-time-dependent signal. The proposed experiment exchanges peak-radius assignments in one permanently cross-linked formulation, measures the sign of transfer between matched spheres, and tests whether it survives a tenfold increase in rest time. The targeted literature search located no direct experiment with that comparison.",
+      "recommended_solving_method": "Method: Combine the cavity-cycling microscopy of Kim et al. (2020) with the diffusive exchange experiment of Rosowski et al. (2020). Needs: Matched silicone microchambers, thermal control, an oil-permeable bridge, three-dimensional imaging, concentration mapping and a pressure measurement on sister specimens. First result: An exchange signal that follows the larger past radius when the physical sides are swapped would rule out a fixed spatial bias. AI progress: Partly. A diffusion calculation with a relaxing cavity as in Curk and Luijten (2023) can establish the concentration transient and the resolution needed to distinguish it from a persistent pressure difference.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the mechanical history of an oil-filled cavity can determine the direction of material transfer between equal-sized droplets in a cross-linked solid.",
+        "deletion_test": "Even if every paper, instrument record and laboratory protocol vanished, two connected droplets prepared with those expansion histories would still exchange oil according to their chemical potentials. The sign and magnitude of the transfer would still have a physical answer.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/sciadv.aaz0418",
+          "first_author": "Kim",
+          "year": 2020,
+          "title": "Extreme cavity expansion in soft solids: Damage without fracture"
+        },
+        {
+          "id": "doi:10.1039/D0SM00628A",
+          "first_author": "Rosowski",
+          "year": 2020,
+          "title": "Elastic stresses reverse Ostwald ripening"
+        },
+        {
+          "id": "doi:10.1073/pnas.2304655120",
+          "first_author": "Curk",
+          "year": 2023,
+          "title": "Phase separation and ripening in a viscoelastic gel"
+        }
+      ],
+      "answer_criterion": "Use a sealed pair of single-droplet gel chambers joined by a closable diffusion bridge. Randomly assign the two sides peak radii of 2R and 1.1R, then approach R = 10 micrometres from above on both sides. Match radii to 1 percent, record residual asymmetry and reverse which side receives the larger excursion across independent pairs. Equilibrate each chamber separately until its internal dissolved-oil profile is stationary. Hold separate sets of pairs for 10 and 100 times the independently measured chamber diffusion time before opening the bridge. Set the post-opening observation time in advance using separate unequal-stiffness reference pairs that exchange 10 percent of one droplet's initial volume. Measure the signed transfer into the previously larger cavity, in units of one initial droplet volume, using three-dimensional droplet volumes and a dissolved-oil mass balance on both sides. Equal-peak pairs and closed-bridge pairs establish the baseline for spontaneous size divergence, secular drift and preparation effects. Measure cavity pressure on matched sister specimens and correct for the measured Laplace-pressure mismatch. A positive finding requires simultaneous 95 percent intervals for the mean signed transfer above +0.05 at both waiting times, reversal in laboratory coordinates on swapping sides, and a lower corrected pressure in the recipient. Simultaneous intervals within [-0.05,+0.05] bound directed transfer below 5 percent on those timescales. Consistently negative transfer establishes an effect in the opposite direction. A signal confined to short waits identifies a transient. Imprecision or failed mass balance leaves the test inconclusive."
+    },
+    "area": "Physics - soft condensed matter, phase separation and elasticity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-44"
+  ],
+  "statement_sha256": "2b5a841d6b4f4cc520261c6bdafd693980b389a490db04621a6264bcc4d74e28"
+}
