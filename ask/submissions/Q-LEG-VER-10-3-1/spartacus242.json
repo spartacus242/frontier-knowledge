@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-3-1",
+ "handle": "spartacus242",
+ "statement_sha256": "b203dfad4aaba64a9861eb30c792e486cbf54fe56b21b5e839bae1bb6be8030c",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T02:17:55Z",
+ "finished": "2026-12-11T02:18:46Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "I checked the ratios against Figure 3C, the medication and severity details against Table 1, and the behavioral claim against the outcomes and limitations.",
+     "why": "The paper is not named, the ratios are not given (1.65 and 1.05 appear only in the note), and 'the behavioral claim' is not stated. An expert reading this field alone does not learn what the research record asserted or what numbers were confirmed."
+    },
+    {
+     "quote": "In the separate electrode-level model the spindle-density side effect was nonsignificant, and the primarily subcortical case had more spindles on the opposite side.",
+     "why": "These are the two most consequential findings of the check and they are passed over in one sentence. The first qualifies the research record's phrase 'finds it disturbed' for spindles specifically; the second concerns the only patient resembling the candidate's subcortical population. The explanation does not say whether either is a reason for the verdict, and gives no size for the opposite-side excess."
+    },
+    {
+     "quote": "The drug exposure and night-count details warrant the partial finding.",
+     "why": "Which details, and wrong in what way? The note has them: propofol in one patient, levetiracetam in two, neither in two, so 'on sedative or antiepileptic drugs' holds for three of five; and 'one or two nights each' could not be verified. The explanation should state these instead of pointing at them."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the publisher's full text, the article XML and the supplementary tables, and checked the laterality ratios against Figure 3C, drugs and severity against Table 1, and the absence of behaviour against the outcomes and limitations, quoting the authors' sentence that the study lacks a link between sleep architecture and motor status. It found 'Partly': ratios 1.65 and 1.05, recordings two to three days after stroke, four of five predominantly cortical and no motor or memory measure are as the research record said; three of five patients, not all, received propofol or levetiracetam; and one or two nights per person could not be verified, the paper giving an average of 5.98 hours of analysed non-REM sleep per patient. The explanation is consistent with this and adds what the note lacks: how the ratio is defined in patients and controls, that the ratios are descriptive means, the non-significant spindle effect in the electrode-level model, and the reversed direction in the mainly subcortical patient."
+  }
+ ],
+ "legibility": {
+  "reader": "A clinical neurophysiologist or stroke rehabilitation researcher",
+  "text": "This unit reviews how a source check explained itself. The question under study: in subacute stroke, does overnight retention of a skill practised with the paretic hand depend more on sleep spindle activity over the injured hemisphere than over the opposite one, within patients? The research record cited Simpson and co-authors (Frontiers in Neurology 2023) as the nearest description of the predictor. It claimed that the paper measures hemispheric laterality of sleep oscillations including spindles and finds it disturbed, with a spindle index of about 1.65 against about 1.05 in healthy subjects; that it has no motor or memory measure, which the authors state as a limitation; and that the patients were acute, mostly cortical, on sedative or antiepileptic drugs, with one or two nights each. The checker read the full text and supplementary tables and returned 'Partly'. Confirmed: mean spindle-density ratios of 1.65 in five patients and 1.05 in three controls; recordings two to three days after stroke; four of five cases predominantly cortical; no motor learning task, delayed test or association with retention, and the authors' own statement of that limitation. Corrected or unverified: one patient received propofol and two levetiracetam, while two received neither, so the drug statement holds for three of five; and the paper reports overnight EEG with about six hours of analysed non-REM sleep per patient, which does not establish 'one or two nights each'. The checker's explanation adds three things that matter for the question. The patient ratio is spindle density at electrodes near the lesion divided by density over the opposite hemisphere, whereas the control ratio is left over right, so the two are not the same construct. The ratios are descriptive group means; in the electrode-level model the side effect for spindle density was not significant, so 'disturbed' is secure for slower oscillations and only suggestive for spindles in five patients. And the one mainly subcortical patient, the case nearest to the candidate's population, had more spindles on the opposite side, the reverse of the group mean. A baseline severity score is present for some patients but says nothing about overnight retention. The paper therefore supports the statement that laterality can be measured and may be altered soon after stroke, and leaves the direction of a spindle asymmetry in subcortical stroke open. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and contains its best observations, but it does not name the paper or the claim, gives none of the numbers, and refers to the grounds for the verdict without stating them, so I marked it partly clear and faithful."
+ }
+}
