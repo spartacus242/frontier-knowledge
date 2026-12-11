@@ -185,6 +185,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | When a spreading visual migraine aura reaches a permanent blind patch caused by a small primary visual cortex infarct, does the extra distance around the infarct predict when the shimmering edge appears in the seeing fi… | Medicine - headache neurology and neuro-ophthalmology | waiting for research |  | 0/0 |  |
 | After jammed disks with direction-independent friction are trained around a closed path in two shear strains and brought to rest, does reversing the training path reverse a bulk difference between clockwise and counterc… | Physics - granular matter and the mechanics of frictional solids | waiting for research |  | 0/0 |  |
 | In a pre-existing salt-density staircase, can the residual oscillation left by one internal-wave packet predict, from its phase and decay, the threshold at which a later, nonoverlapping packet irreversibly mixes adjacen… | Physics - geophysical fluid dynamics and stratified turbulence | waiting for research |  | 0/0 |  |
+| For the stationary jammed occupation field X of nearest-neighbor random sequential adsorption on the square lattice, does every finite block B have a conditional law given X outside B that admits a continuous version on… | Mathematics - probability, lattice random fields and random sequential adsorption | waiting for research |  | 0/0 |  |
+| Does a deterministic online algorithm exist that, for every sequence of T rational entitlement vectors over any finite number of recipients, maintains a supported assignment of all slots satisfying every historical pref… | Computer science - online algorithms, dependent rounding and scheduling | waiting for research |  | 0/0 |  |
+| In musk stork's-bill (Erodium moschatum), does a humidity front travelling across level ground bias the horizontal displacement of awned seeds, such that reversing the front reverses the population's drift while each po… | Biology - plant dispersal ecology and biomechanics | waiting for research |  | 0/0 |  |
+| In adults with chronic bilateral vestibulopathy, can a learned cue for how far a given neck effort will turn the head switch the size of the first compensatory saccade on a single trial, even when the effort produces no… | Medicine - neuro-otology and compensation for bilateral vestibular loss | waiting for research |  | 0/0 |  |
+| When hydrostatic pressure brings insulating oxygen-18-enriched SrTiO₃ into the paraelectric phase and matches its lowest zone-center polar phonon energy to that of oxygen-16 SrTiO₃ at the same temperature, how much of t… | Physics — condensed matter, phonon transport and quantum paraelectricity | waiting for research |  | 0/0 |  |
 | For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
 | In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
@@ -286,7 +291,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (280 open)
+**Ask** (286 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -298,7 +303,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 272 more | |
+| | | and 278 more | |
 
 **Answer** (32 open)
 
@@ -357,16 +362,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 11 | 0 | 2 |
-| ask-generate | 60 | 45 | 45 |
-| ask-legibility | 66 | 29 | 29 |
-| ask-research | 225 | 8 | 8 |
+| ask-generate | 61 | 46 | 46 |
+| ask-legibility | 67 | 29 | 29 |
+| ask-research | 230 | 8 | 8 |
 | ask-verify | 25 | 24 | 24 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 125 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 126 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -443,7 +448,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 68 | 15 | 1 |
+| gpt-6.2-astra | 69 | 15 | 1 |
 | claude-fable-5-2 | 31 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

@@ -1,0 +1,91 @@
+{
+  "id": "Q-RES-38-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When hydrostatic pressure brings insulating oxygen-18-enriched SrTiO₃ into the p",
+  "statement": "When hydrostatic pressure brings insulating oxygen-18-enriched SrTiO₃ into the paraelectric phase and matches its lowest zone-center polar phonon energy to that of oxygen-16 SrTiO₃ at the same temperature, how much of the difference in their signed phonon thermal Hall angles survives?",
+  "inputs": {
+    "candidate": {
+      "question": "When hydrostatic pressure brings insulating oxygen-18-enriched SrTiO₃ into the paraelectric phase and matches its lowest zone-center polar phonon energy to that of oxygen-16 SrTiO₃ at the same temperature, how much of the difference in their signed phonon thermal Hall angles survives?",
+      "alternatives": [
+        "Can two electrically insulating strontium titanate crystals with different oxygen masses deflect phonon heat currents by different angles at equal temperature, magnetic field and polar-mode energy?",
+        "How much of the low-temperature isotope contrast in transverse heat deflection can be reversed in one oxygen-18 crystal by driving it through the ferroelectric boundary to the soft-mode energy of the oxygen-16 reference?"
+      ],
+      "domain": "Physics — condensed matter, phonon transport and quantum paraelectricity",
+      "motivation": "Sim and colleagues found that oxygen-18 enrichment suppresses the peak transverse thermal conductivity of insulating strontium titanate by up to roughly two orders of magnitude and that its thermal Hall angle falls on cooling below the ferroelectric transition. Isotope exchange changes the mass and entails prolonged annealing. Venturini and colleagues showed that about 0.7 kbar suppresses ferroelectric order in a highly enriched crystal. This permits a reversible test of how much of the transport contrast follows the energy of the polar vibration at fixed isotope composition. A residual would constrain models that use that energy as the only state variable for transverse heat deflection.",
+      "presuppositions": [
+        "The compared crystals are insulating throughout the run. A mobile-carrier contribution, including phonon drag from oxygen-vacancy donors, would confound an inference about phonons in an insulator.",
+        "The lowest infrared-active transverse optical branch can be followed in the same polarization geometry in both crystals. A range of its energies must overlap at the same temperature in the paraelectric phases. This overlap and the loss of ferroelectric order require measurements in the specimens used.",
+        "The isotope contrast and pressure response can be resolved above contact and cell backgrounds. Strain gradients, ferroelastic twin populations and nonpolar pressure effects can also influence transport."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about transverse heat flow carried by lattice vibrations in insulating strontium titanate.",
+        "deletion_test": "The pressured isotope crystals would still set the field-odd heat current if the literature and measurement protocols vanished.",
+        "terminal_estimand": "The remaining signed difference in phonon thermal Hall angle at matched temperature, field and polar-mode energy.",
+        "clauses": "The row is a crystal at a physical state. The experiment measures its heat flow under independently tunable pressure.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Sim et al. observed a large ambient-pressure isotope contrast in transverse heat conduction. Move: presupposition inversion. Compare the isotope compositions after changing the soft-mode energy reversibly with pressure in the enriched specimen. Why the question follows: an independently matched energy in the two paraelectrics gives a direct test of how much of the isotope contrast survives.",
+      "recommended_solving_method": "Measure longitudinal and field-odd transverse thermal conductivities on matched-cut crystals from the same boule, one enriched above 97% oxygen-18 and one sham-annealed in oxygen-16. In the same indexed geometry define h=κxy(odd)/κxx(even) at a common field, e.g. 9 T, and report both tensor components separately. At fixed temperatures such as 18, 20 and 22 K, sweep hydrostatic pressure in both crystals. Independently map the lowest transverse optical mode by polarized far-infrared spectroscopy and confirm loss of ferroelectric order dielectrically. Choose the heavy-crystal pressure p*(T) from the measured overlap with the light crystal at ambient pressure before inspecting h. Repeat on pressure release and on independent pairs. Monitor hydrostaticity with a manometer and strain or twin redistribution by diffraction. Verify insulation, use matched contacts, reverse field and heat current, and record the pressure dependence of sound speed, mode width and κxx to identify accompanying changes. AI can size the measurement from published curves and propagate interpolation and matching error. The experimental determination requires new measurements.",
+      "answer_criterion": "For each temperature report R=[h18(p*)−h16(0)]/[h18(0)−h16(0)] with a confidence interval including crystal-pair variation and uncertainty in the matching pressure. R=0 is full recovery and R=1 retains the entire ambient contrast. For example, aim for a 95% half-width of 0.2 in R, bracket the target mode energy within 5%, and tighten the bracket until its uncertainty contributes less than 0.1 in R. Intermediate values and sign reversals are answers. An unresolved ambient denominator, missed energy overlap or pressure-path irreversibility prevents that comparison. A recovered angle supports the single-scale description over the measured range, but a direct pressure effect could compensate another isotope dependence. A residual rejects sufficiency of this one gap, while leaving other polar fluctuations, mode damping and pressure-sensitive scattering open.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.126.015901",
+          "first_author": "Sim",
+          "year": 2021,
+          "title": "Sizable Suppression of Thermal Hall Effect upon Isotopic Substitution in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mrow>\n                          <mml:mi>SrTiO</mml:mi>\n                        </mml:mrow>\n                        <mml:mrow>\n                          <mml:mn>3</mml:mn>\n                        </mml:mrow>\n                      </mml:msub>\n                    </mml:math>",
+          "url": "https://doi.org/10.1103/PhysRevLett.126.015901",
+          "relevance": "Ambient-pressure isotope comparison and separate measurements of κxx, κxy and Hall angle. Figures 3–4 distinguish the conductivity peak ratio from the Hall-angle downturn.",
+          "display_title": "Sizable Suppression of Thermal Hall Effect upon Isotopic Substitution in SrTiO₃"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.69.184105",
+          "first_author": "Venturini",
+          "year": 2004,
+          "title": "Pressure as a probe of the physics of<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msup><mml:mrow/><mml:mrow><mml:mn>18</mml:mn></mml:mrow></mml:msup></mml:mrow><mml:mi mathvariant=\"normal\">O</mml:mi></mml:math>-substituted<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant=\"normal\">SrTiO</mml:mi></mml:mrow><mml:mrow><mml:mn>3</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math>",
+          "url": "https://doi.org/10.1103/PhysRevB.69.184105",
+          "relevance": "Dielectric measurements locate suppression of the ferroelectric state at about 0.7 kbar and above in a sample with >97% oxygen-18.",
+          "display_title": "Pressure as a probe of the physics of ¹⁸O-substituted SrTiO₃"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.100.214111",
+          "first_author": "Coak",
+          "year": 2019,
+          "title": "Pressure dependence of ferroelectric quantum critical fluctuations",
+          "url": "https://doi.org/10.1103/PhysRevB.100.214111",
+          "relevance": "Maps the temperature and pressure dependence of the zone-center polar-mode energy in strontium titanate through its dielectric response."
+        },
+        {
+          "id": "doi:10.1038/s41535-026-00876-6",
+          "first_author": "Xiang",
+          "year": 2026,
+          "title": "Phonon thermal Hall effect: the roles of disorder, annealing, and metallic contacts",
+          "url": "https://doi.org/10.1038/s41535-026-00876-6",
+          "relevance": "Sample, annealing and contact comparisons establish sensitivity to disorder and strain, important alternate explanations for an isotope contrast."
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.124.167601",
+          "first_author": "Chen",
+          "year": 2020,
+          "title": "Enhanced Thermal Hall Effect in Nearly Ferroelectric Insulators",
+          "url": "https://doi.org/10.1103/PhysRevLett.124.167601",
+          "relevance": "The theory's polar enhancement also depends on flexoelectric coupling and, in the extrinsic channel, the phonon mean free path."
+        },
+        {
+          "id": "arxiv:2610.32224",
+          "first_author": "Jain",
+          "year": 2026,
+          "title": "Intrinsic Paramagnetism of Optical Phonons and Thermal Hall Effect in Quantum Paraelectrics",
+          "url": "https://arxiv.org/abs/2610.32224",
+          "relevance": "This preprint predicts gap-dependent thermal Hall conductivity from chiral polar modes and examines broadening and coupling. The normalized angle at matched energies in different real isotopic lattices is an additional empirical condition."
+        }
+      ],
+      "prior_art_check": "The targeted search found the ambient isotope Hall experiment, pressure-dependent dielectric studies, disorder and annealing tests, and models predicting polar-mode enhancement of κxy. None of the inspected sources compares the signed Hall angles of the two isotopic crystals at equal measured polar-mode energy and temperature. The generation search leaves independent novelty review open."
+    },
+    "area": "Physics — condensed matter, phonon transport and quantum paraelectricity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-38"
+  ],
+  "statement_sha256": "55e00180e48d42fd71e12101b21d6348257a05622187cfc9b749b443dd509230"
+}

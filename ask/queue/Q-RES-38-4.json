@@ -1,0 +1,94 @@
+{
+  "id": "Q-RES-38-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adults with chronic bilateral vestibulopathy, can a learned cue for how far a",
+  "statement": "In adults with chronic bilateral vestibulopathy, can a learned cue for how far a given neck effort will turn the head switch the size of the first compensatory saccade on a single trial, even when the effort produces no actual turn?",
+  "inputs": {
+    "candidate": {
+      "domain": "Medicine - neuro-otology and compensation for bilateral vestibular loss",
+      "question": "In adults with chronic bilateral vestibulopathy, can a learned cue for how far a given neck effort will turn the head switch the size of the first compensatory saccade on a single trial, even when the effort produces no actual turn?",
+      "alternatives": [
+        "After learning two head loads, do patients with bilateral vestibular loss retrieve distinct gaze corrections for the same attempted turn according to the load they expect?",
+        "When actual head displacement and visual error are both zero, does the first corrective eye movement reflect the currently signalled neck-effort-to-angle relationship after accounting for the load on the previous trial?"
+      ],
+      "motivation": "People with bilateral vestibulopathy can produce early corrective saccades, and predictable head turns shorten saccade latency. People with complete vestibular loss also have difficulty optimizing large gaze shifts after an increase in head inertia. These findings leave open whether two previously learned relationships between neck effort and head motion can coexist and be recalled when maintaining gaze on a fixed point.",
+      "presuppositions": [
+        "Patients can make comfortable reproducible horizontal neck efforts, maintain central fixation and generate compensatory saccades on ordinary free-turn trials.",
+        "Two loads yield measurably different head angles for the same brief torque pulse within a safe comfortable range. Participants distinguish the cues and can report the expected displacement for each after training.",
+        "Initial head orientation, torque trajectory, neck-muscle coactivation and residual head motion can be matched across physically identical catch trials. The probe is insensitive to the visual error that would normally follow the turn."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the human gaze-control system uses learned movement predictions after bilateral vestibular loss.",
+        "deletion_test": "The same cue and neck effort could still elicit different or equal eye movements in a patient if the research records vanished.",
+        "terminal_estimand": "Within-person difference in early signed saccadic displacement elicited by two learned load cues during matched, unsuccessful turns.",
+        "clauses": "The observation unit is a patient's attempted turn. The outcome is a gaze-stabilizing motor command expressed as eye motion.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Lagadec et al. (2025) found earlier covert corrective saccades during active head turns in bilateral vestibulopathy.",
+        "method": "Presupposition inversion",
+        "move": "Remove the usual fixed relation between a person's neck effort and the head rotation it predicts. Train two reliable, interleaved relations and give identical mechanical input at recall.",
+        "why": "A single recent calibration and two cue-selectable calibrations predict different responses when the current cue changes but the previous load and actual motion are identical."
+      },
+      "closest_precedent": "Kasai and Zee (1978) studied anticipatory eye–head coordination in patients. Sadeghi et al. (2012) braked planned head turns in monkeys and identified a motor signal in vestibular neurons. Sağlam et al. (2014) tested learning after increasing head inertia in patients, and Lagadec et al. (2025) tested predictability and voluntary turns. The unresolved contrast is the immediately retrieved correction after two interleaved cue–load pairings on identical probes. Finding any response to a blocked turn, or showing history-dependent adaptation to a single load, cannot settle it. Izawa and Koda (2026) also assessed slow compensatory movements in healthy subjects during voluntary head movement. The proposed cue reversal and matched blocked trials test learned selection between corrections.",
+      "significance": "Immediate recall would show that patients can call up different gaze corrections as the mechanics of voluntary head motion change. A tight bound despite successful cue learning would constrain the predictive strategies available to rehabilitation when a fixed exercise must generalize to unfamiliar loads.",
+      "recommended_solving_method": "Use trial-balanced cue–load training and occasional motionless probes, with force, eye and head recordings. An AI agent can compare a recent-trial model with a cue-specific model and simulate the precision needed to separate them. New patient recordings are needed for the decisive comparison.",
+      "sources": [
+        {
+          "title": "Oculomotor compensatory strategies in bilateral vestibulopathy: Predictive and active conditions of head movements",
+          "authors": "Vincent Lagadec et al.",
+          "year": 2025,
+          "url": "https://doi.org/10.1177/09574271251355180",
+          "access": "Publisher abstract",
+          "finding": "Measured first corrective saccades and vestibulo-ocular reflex gain under passive random, cued and active turns.",
+          "id": "doi:10.1177/09574271251355180",
+          "first_author": "Lagadec"
+        },
+        {
+          "title": "Vestibular and cerebellar contribution to gaze optimality",
+          "authors": "Murat Sağlam, Stefan Glasauer and Nadine Lehnen",
+          "year": 2014,
+          "url": "https://doi.org/10.1093/brain/awu006",
+          "access": "Institutional abstract and full-article methods and results",
+          "finding": "Investigated learning after increasing head inertia during large gaze shifts, including five people with chronic complete bilateral vestibular loss.",
+          "id": "doi:10.1093/brain/awu006",
+          "first_author": "Sağlam"
+        },
+        {
+          "title": "Neural correlates of sensory substitution in vestibular pathways following complete vestibular loss",
+          "authors": "Soroush G. Sadeghi, Lloyd B. Minor and Kathleen E. Cullen",
+          "year": 2012,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3503523/",
+          "access": "Full text",
+          "finding": "Braking attempted head turns in macaques exposed vestibular premotor signals related to motor commands after bilateral loss.",
+          "id": "doi:10.1523/JNEUROSCI.2493-12.2012",
+          "first_author": "Sadeghi"
+        },
+        {
+          "title": "Eye-head coordination in labyrinthine-defective human beings",
+          "authors": "T. Kasai and D. S. Zee",
+          "year": 1978,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/638756/",
+          "access": "Indexed abstract",
+          "finding": "Studied compensatory eye–head coordination in three people without labyrinthine function.",
+          "id": "doi:10.1016/0006-8993(78)90439-0",
+          "first_author": "Kasai"
+        },
+        {
+          "id": "doi:10.3389/fneur.2026.1922717",
+          "first_author": "Izawa",
+          "year": 2026,
+          "title": "Compensatory eye movements during voluntary head and neck movements",
+          "relevance": "Passive and active head rotation in healthy adults assessed compensatory slow eye movements; the clinical candidate instead tests rapid cue-dependent selection after training on two loads."
+        }
+      ],
+      "answer_criterion": "During seated fixation of a stationary target, train participants to produce a standardized brief leftward or rightward neck torque in a supported rotary rig. Interleave two signalled resistances that yield different small turns at the same effort. On rare probes the head support is locked before effort onset, and the central target is blanked before the go cue. Use a head sensor, torque transducer, neck EMG and binocular eye tracking. Balance current cue by previous load and turn direction. On probes, score the signed amplitude of the first saccade beginning within 150 ms of torque onset, counting absent saccades as zero. Compare high- versus low-displacement cues within participants on the common torque and EMG range. Include cue-only no-effort trials, pretraining baselines and a counterbalanced reversal of cue–load identity. Require demonstrable recognition of both cue–load associations, early saccades on uncaught turns and adequate matching of probe kinematics and effort. Predeclare an equivalence margin of 20% of the between-load difference in free head displacement. An interval inside both bounds would rule out recall larger than that margin under these probe conditions. Failed cue learning or too few early responses would leave the mechanism unresolved."
+    },
+    "area": "Medicine - neuro-otology and compensation for bilateral vestibular loss"
+  },
+  "distinct_from_units": [
+    "Q-GEN-38"
+  ],
+  "statement_sha256": "d1e2b5c255dc3b3af7cd59bd47d87827aae9bc295bc29714da662e3380b8f987"
+}

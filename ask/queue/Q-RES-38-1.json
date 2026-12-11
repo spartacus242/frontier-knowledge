@@ -1,0 +1,87 @@
+{
+  "id": "Q-RES-38-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the stationary jammed occupation field X of nearest-neighbor random sequenti",
+  "statement": "For the stationary jammed occupation field X of nearest-neighbor random sequential adsorption on the square lattice, does every finite block B have a conditional law given X outside B that admits a continuous version on the support of the exterior law in the product topology?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can distant frozen patterns change local probabilities in a jammed lattice even when particle correlations decay faster than exponentially?",
+      "question": "For the stationary jammed occupation field X of nearest-neighbor random sequential adsorption on the square lattice, does every finite block B have a conditional law given X outside B that admits a continuous version on the support of the exterior law in the product topology?",
+      "alternatives": [
+        "If two possible exteriors agree on an increasingly thick collar around a fixed block of the jammed lattice, must the block's conditional filling probabilities converge uniformly to one another?",
+        "Can two sequences of positive-probability exterior observations in the square-lattice parking process converge to the same exterior while keeping a fixed gap in the conditional probability of a filling?"
+      ],
+      "domain": "Mathematics - probability, lattice random fields and random sequential adsorption",
+      "motivation": "Ritchie constructed the jammed state from independent arrival times using almost surely finite descending paths and proved superexponential decay of pair correlations. Observing a large jammed pattern conditions the hidden arrival times that produced it. A local change can therefore reveal how strongly those times are coupled after conditioning. The distinction matters to the prospect of describing irreversible deposition by local conditional equilibrium laws.",
+      "presuppositions": [
+        "At each site of Z² an independent uniform time in (0,1) determines one arrival. A site is retained if it has no previously retained nearest neighbor. The infinite-volume field is the stationary thermodynamic limit constructed by Ritchie.",
+        "Continuity is relative to the support of the law of X on B's complement. Hard constraints and zero-probability fillings are permitted. Regularity is required for all finite blocks: a singleton is already forced by its neighbors in a maximal independent set.",
+        "Write B_R for the sites at graph distance at most R from B. For each R ≥ r take two positive-probability complete specifications of X on B_R outside B that agree on B_r outside B. No probability is assigned by fiat to an individual infinite exterior."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the law of the terminal state of an irreversible stochastic process and whether final configurations can transmit conditional influence to arbitrary distances.",
+        "deletion_test": "An array of independent real numbers and the nearest-neighbor exclusion rule define a probability measure whose conditional continuity has a truth value independently of any report or experiment.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Ritchie's descending-path construction gives a stationary parking field with superexponentially decaying pair correlations. Move: symmetry and its breaking, reversing the direction from local input clocks determining typical outputs to observed outputs conditioning the possible histories. Why the question follows: a rare exterior may sustain competing local histories even when the unconditional process rapidly forgets distant clocks.",
+      "why_it_matters": "A positive result would justify approximating local conditional probabilities from a sufficiently thick observed collar uniformly even in rare saturated packings. A negative result would exhibit an obstruction to such a static local description in a canonical irreversible system despite its exceptionally weak ordinary correlations.",
+      "closest_prior": "Ritchie (2006) controls the unconditioned two-point law. Coletti et al. (2024) also study mixing and the dynamics with frozen initial boundaries. A boundary fixed before arrivals has a different clock law from an exterior observed after jamming. Jahnel and Külske (2023) find discontinuities after removing isolated Bernoulli sites at high density, using a distinct deterministic thinning rule and tunable occupation parameter.",
+      "finite_check": "Exact free 4-by-4 grid, numbered 0 through 15 row by row. Hide the adjacent sites {5,6}. If the occupied exterior sites are {0,3,8,11,13} or {0,3,8,11,14} (all others vacant), the exterior nearest neighbors of the hidden bond are the same. Both exteriors admit exactly two fillings, one hidden site occupied. The respective probabilities that site 5 is occupied are 92800/193033 and 100233/193033. For the first exterior, 300972672000 arrival orders accept site 5 and 325079674920 accept site 6. Reflection exchanges the counts for the second exterior. Counts come from conditioning on the first available site v, deleting its closed neighborhood and summing over v; the full distribution sums to 16!. The finite difference tests the formulation, while quasilocality concerns arbitrarily large collars in the infinite lattice. An independent enumeration obtained the same filling counts by appending one arrival at a time, admitting each rejected site only once at least one of its retained neighbors had arrived.",
+      "recommended_solving_method": {
+        "method": "Following the two-layer approach of Jahnel and Külske, condition the arrival clocks on the occupied set. On a finite graph, integrate over retained times t_i: each vacant site v contributes 1 − min_{i retained adjacent to v} t_i.",
+        "needs": "A uniform comparison estimate on these constrained integrals, or a proof of a persistent conditional jump.",
+        "first_result": "Prove uniform decay of exterior influence on a strip of fixed width, or isolate a family of exterior patterns supporting distinct conditioned limits.",
+        "ai_progress": "Partly. Exact enumeration and transfer operators can test candidate bad exteriors and produce finite-width bounds."
+      },
+      "sources": [
+        {
+          "id": "arxiv:math/0412343",
+          "first_author": "Ritchie",
+          "authors": [
+            "Thomas Logan Ritchie"
+          ],
+          "year": 2006,
+          "title": "Construction of the Thermodynamic Jamming Limit for the Parking Process and Other Exclusion Schemes on Z^d",
+          "publisher": "Journal of Statistical Physics",
+          "url": "https://arxiv.org/pdf/math/0412343",
+          "relevance": "Stationary construction and superexponential two-point decay for the parking process."
+        },
+        {
+          "id": "doi:10.1007/s10955-024-03336-2",
+          "first_author": "Coletti",
+          "authors": [
+            "Cristian F. Coletti",
+            "Sandro Gallo",
+            "Alejandro Roldán-Correa",
+            "León A. Valencia"
+          ],
+          "year": 2024,
+          "title": "Fluctuations of the Occupation Density for a Parking Process",
+          "publisher": "Journal of Statistical Physics",
+          "url": "https://link.springer.com/article/10.1007/s10955-024-03336-2",
+          "relevance": "Definition 2.1 distinguishes initially frozen boundary conditions; Section 2.2 spells out the decreasing-path clock construction."
+        },
+        {
+          "id": "doi:10.3150/22-BEJ1572",
+          "first_author": "Jahnel",
+          "authors": [
+            "Benedikt Jahnel",
+            "Christof Külske"
+          ],
+          "year": 2023,
+          "title": "Gibbsianness and non-Gibbsianness for Bernoulli lattice fields under removal of isolated sites",
+          "publisher": "Bernoulli",
+          "url": "https://arxiv.org/pdf/2109.13997",
+          "relevance": "A distinct image of independent lattice variables loses conditional continuity under a local thinning at high density."
+        }
+      ],
+      "answer_criterion": "For each fixed B, take the supremum of the total-variation distance between the two conditional laws on B over all R ≥ r and all positive-probability exteriors specified above. Show it tends to zero as r grows for every B, or exhibit one B, an ε > 0 and a sequence of collars of diverging radius with a gap at least ε. These finite-cylinder criteria avoid arbitrary choices of conditional versions on null events."
+    },
+    "area": "Mathematics - probability, lattice random fields and random sequential adsorption"
+  },
+  "distinct_from_units": [
+    "Q-GEN-38"
+  ],
+  "statement_sha256": "4fa4ab286f68e670f18edd76c05cfbd8da7d0b7856b0df853e4950172c8dca12"
+}

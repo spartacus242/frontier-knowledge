@@ -1,0 +1,77 @@
+{
+  "id": "Q-RES-38-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In musk stork's-bill (Erodium moschatum), does a humidity front travelling acros",
+  "statement": "In musk stork's-bill (Erodium moschatum), does a humidity front travelling across level ground bias the horizontal displacement of awned seeds, such that reversing the front reverses the population's drift while each point experiences the same humidity cycle?",
+  "inputs": {
+    "candidate": {
+      "domain": "Biology - plant dispersal ecology and biomechanics",
+      "question": "In musk stork's-bill (Erodium moschatum), does a humidity front travelling across level ground bias the horizontal displacement of awned seeds, such that reversing the front reverses the population's drift while each point experiences the same humidity cycle?",
+      "alternatives": [
+        "Can the order in which a moisture front reaches neighbouring patches determine which way detached musk stork's-bill seeds travel?",
+        "On level ground with initially random seed orientations, how much net displacement per wet–dry cycle follows the direction in which a humidity front travels?"
+      ],
+      "motivation": "Stamp measured an average of 7 cm of secondary movement by E. moschatum seeds but found no consistent radial movement away from the parent. A detached awn uncoils as it absorbs moisture and recoils as it dries. A progressing humidity boundary can therefore reach different parts of an awn at different times. If that timing sets which end grips the ground during the stroke, a moving microclimate could determine the direction of dispersal before burial.",
+      "presuppositions": [
+        "Intact E. moschatum dispersal units retain their capacity for humidity-driven motion before germination.",
+        "A humidity change of field-relevant amplitude can be made to advance across an awn on a timescale comparable to that of its movement. Measure whether this combination actually occurs at occupied field sites.",
+        "The surface can provide traction without runoff, wind transport, a systematic slope or a preferred substrate direction. Starting orientations and positions within the humidity wave can be balanced."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the direction in which a moving moisture front disperses detached plant seeds.",
+        "deletion_test": "The seeds would still grip the substrate and move as humidity changes, irrespective of whether anyone has measured the movement.",
+        "terminal_estimand": "Mean front-reversing horizontal displacement per seed per cycle.",
+        "clauses": "The observation unit is a seed trajectory. The outcome is physical dispersal across the ground.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Stamp (1989) tracked secondary movement driven by the hygroscopic awn in E. moschatum.",
+        "method": "Symmetry and its breaking",
+        "move": "A randomly oriented seed population on level ground has no preferred horizontal axis under uniform humidity cycles. Shift the start time of an otherwise identical cycle across space and reverse that shift.",
+        "why": "If the environment sets the direction of the seed's stroke, reversing the front must reverse the corresponding component of drift."
+      },
+      "closest_precedent": "Stamp (1989) measured distance from the release site, burial and recruitment in this species. Abraham et al. established a mechanism of coiling in E. gruinum. Neither source assigns a direction to a travelling humidity front or tests reversal of population drift. An awn that consistently advances towards its own tip still predicts zero mean drift from randomized orientations under spatially uniform cycles.",
+      "significance": "A directional effect would give dispersal ecologists a mechanism by which a plant's detached, non-growing tissue can direct seeds across neighbouring microsites. A tight bound would constrain that mechanism while preserving the known benefits of humidity-driven exploration and burial.",
+      "recommended_solving_method": "Combine field microclimate measurements with mirrored laboratory wave replays and video tracking. An AI agent can model awn response times, front widths and tracking precision. Field measurements and real seed trajectories are needed to establish drift.",
+      "sources": [
+        {
+          "title": "Efficacy of explosive vs. hygroscopic seed dispersal by an annual grassland species",
+          "authors": "Nancy E. Stamp",
+          "year": 1989,
+          "url": "https://doi.org/10.1002/j.1537-2197.1989.tb11347.x",
+          "access": "Publisher abstract",
+          "finding": "Measured surface movement and burial by intact E. moschatum diaspores and greater survivorship for seedlings from buried seeds.",
+          "id": "doi:10.1002/j.1537-2197.1989.tb11347.x",
+          "first_author": "Stamp"
+        },
+        {
+          "title": "Tilted cellulose arrangement as a novel mechanism for hygroscopic coiling in the stork's bill awn",
+          "authors": "Yael Abraham et al.",
+          "year": 2012,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3284132/",
+          "access": "Full text",
+          "finding": "Microscopy of E. gruinum and a physical model identify how the orientation of cellulose drives coiling.",
+          "id": "doi:10.1098/rsif.2011.0395",
+          "first_author": "Abraham"
+        },
+        {
+          "title": "Awn Morphology Influences Dispersal, Microsite Selection and Burial of Australian Native Grass Diaspores",
+          "authors": "Annette M. Cavanagh, John W. Morgan and Robert C. Godfree",
+          "year": 2020,
+          "url": "https://doi.org/10.3389/fevo.2020.581967",
+          "access": "Full text",
+          "finding": "Laboratory and simulated grassland experiments link awn morphology to surface dispersal and burial in grasses.",
+          "id": "doi:10.3389/fevo.2020.581967",
+          "first_author": "Cavanagh"
+        }
+      ],
+      "answer_criterion": "Measure humidity traces at awn height across litter edges in occupied grassland and determine a representative front speed, width and amplitude before testing seeds. In replicated, level rough-bed trays, use a segmented vapour-permeable cover to replay that profile moving left, moving right or synchronously. Balance starting headings and wave phases. Verify negligible horizontal airflow, liquid transfer and substrate motion. Film seed and awn-tip trajectories for ten full cycles. Retain all seeds at their final positions if they lodge or bury. Estimate half the difference in mean signed horizontal displacement between the two wave directions, divided by ten. Compare with synchronous trials and inert controls matched for geometry and mass. Predeclare a consequential drift of one seed-body length in ten cycles. If awns cycle, intact seeds travel on synchronous controls, the mirrored humidity profiles are verified and the 95% interval lies inside the two equivalence bounds, field-scale fronts of the tested kind contribute less drift than that threshold. Failure to find coherent fronts in the field undercuts the ecological premise even if an artificial wave drives seeds."
+    },
+    "area": "Biology - plant dispersal ecology and biomechanics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-38"
+  ],
+  "statement_sha256": "d6aab56c3a2ee07cae20631fff3120608b18eef35af92ce3d102b14cfefbeba8"
+}
