@@ -1,0 +1,273 @@
+{
+  "unit": "Q-GEN-37",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 7248298,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in algebraic graph theory, pollination ecology, clinical neuro-ophthalmology, granular mechanics and stratified fluid dynamics",
+    "text": "The graph question asks whether the arithmetic of a random network and its missing edges can be modeled jointly by one random symmetric matrix and its complement. The identity for the sum of the two reduced Laplacians constrains the two groups modulo a prime. Passing to the square of that prime tests dependence beyond the rank constraint. At six vertices we enumerated all 32,768 labeled graphs. Among the 2,280 for which both graphs are connected and each group has 3-rank one, neither group ever contained an element of order nine. Under that rank condition the matrix model assigns probability 1/12 to both groups containing one. The six-vertex discrepancy provides a check on any proposed theory. Deciding whether it persists requires an argument about increasing graph size.\n\nTwo questions concern events whose critical stage is invisible to an observer. After a bee visits one flower, measuring the field at another still-full flower and restoring its previsit field can distinguish a response to that electrical cue from a response to scent. In patients who already experience visual migraine aura, a chronic blind patch conceals the progress of the shimmering edge. Comparing arrival times in intact vision beyond it with the predicted detour around damaged cortex makes the routes distinguishable for some lesion geometries. Those timings would remain indirect evidence of the underlying neural path.\n\nThe granular experiment reads a memory of clockwise or counterclockwise training from the work needed for a first test cycle after motion stops. Reversing both the training and the test isolates a signed work difference whose behavior as the test cycle shrinks is decisive. The fluid experiment uses a first wave packet to leave an independently measured oscillation in a stack of water layers. A second packet is timed to meet it at different phases. The outcome is lasting transfer of salt across a chosen interface after the waves have passed. For both experiments the record specifies controls for ordinary energy loss or reversible motion. These five proposals still need independent literature review."
+  },
+  "started": "2026-12-11T02:59:53Z",
+  "finished": "2026-12-11T03:06:36Z",
+  "candidates": [
+    {
+      "question": "For each fixed odd prime p and edge probability 0<q<1, as n grows through integers divisible by p exactly once, does the joint law of the sandpile groups of G(n,q) and its complement, each taken modulo p², approach in total variation the law of the cokernels of a uniform symmetric matrix M over Z/p²Z and its translate nI−J−M?",
+      "alternatives": [
+        "If every potential edge is given an independent uniform weight in Z/p²Z and its complement is given one minus that weight, does this substitution preserve the asymptotic joint distribution of the two reduced Laplacian cokernels when p divides n exactly once?",
+        "For a dense random graph and its edge complement, can one predict every joint probability for the numbers of cyclic factors of order p and p² in their sandpile quotients by replacing one reduced Laplacian with a uniform symmetric matrix while keeping their sum fixed?"
+      ],
+      "domain": "Mathematics — algebraic graph theory and random finite abelian groups",
+      "motivation": "Wood's theorem determines each graph's marginal sandpile distribution. The reduced Laplacians of a graph and its complement add to nI−J, where J is the all-ones matrix. Modulo p this is rank one when p divides n, so the two p-ranks differ by at most one. Modulo p² the scalar term returns when p² does not divide n. This is the first level at which the rank-one reduction alone cannot describe the coupling. The moving matrix model retains the actual value of n modulo p².",
+      "presuppositions": [
+        "G(n,q) is a labeled simple undirected Erdős–Rényi graph. Condition on both G and its complement being connected. For fixed q in (0,1) that event has probability tending to one.",
+        "For a connected graph H, write K(H) for the integer cokernel of its reduced Laplacian (delete the row and column of the same fixed vertex). Its quotient modulo p² is K(H)/p²K(H), which distinguishes elements of order p from cyclic factors reaching order p².",
+        "Set m=n−1 and R=Z/p²Z. The comparison draws M uniformly from the symmetric m×m matrices over R. Each cokernel is R^m modulo the image of its matrix. I and J have size m, with J all ones. Both comparison cokernels use the very same draw of M.",
+        "The laws concern ordered pairs of abstract group isomorphism classes. Both are taken at the same n, and no convergence of the comparator across distinct residues of n/p is assumed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about two finite abelian groups attached to complementary edge sets and the arithmetic information those groups share.",
+        "deletion_test": "The question survives deletion of the literature. Each finite probability can be recovered from graphs, matrix arithmetic and the specified product measures, and their asymptotic comparison is then a mathematical statement.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Wood's single-graph theorem determines the limiting distribution of sandpile groups at one prime. Move: limits. Examine the first lift, from p to p², at sizes divisible by p exactly once, where the scalar term in the Laplacian sum reappears. Why the question follows: rank-one dependence of the pair at p gives a starting point for asking whether the underlying edge distribution still matters when the groups are lifted.",
+      "why_it_matters": "A positive answer would compute joint torsion statistics of complementary chip-firing systems from a finite-ring matrix ensemble. A persistent discrepancy would exhibit information about the binary edge constraint that both single-group universal laws discard.",
+      "checked_example": "Original finite calculation. Among all 32,768 labeled six-vertex graphs, 20,640 have connected complements and are themselves connected. Exactly 2,280 of those have 3-rank one on both sides. In that class neither group ever contains an element of order 9. Two exact computations agreed: reduced determinants with elimination over F₃, and spanning-tree counts by subset summation with direct enumeration of modular kernel lines.",
+      "benchmark_check": "For the same n=6 and p=3, the matrix model gives conditional probability 1/12 that both cokernels contain an element of order 9 given both 3-ranks equal one. The rank-one update forces the common kernel to be a line spanned by x in the hyperplane sum(x)=0 in F₃⁵. Congruences preserving this linear functional act transitively on its 40 lines, of which 10 satisfy x·x=0 by direct count. In a uniform lift the obstruction xᵀMx/3 is uniform modulo 3 (use an integer lift of x). The two lift obstructions sum to (6/3)x·x modulo 3. Both therefore vanish with probability (10/40)/3. This finite discrepancy leaves the asymptotic question open.",
+      "recommended_solving_method": "Method: adapt Wood's surjection moments (arXiv:1402.5149) to two maps whose source matrices add to nI−J. Needs: finite-ring linear algebra, a joint moment-determination argument and estimates for sums of independent edge indicators. First result: compute the limiting probability of order-p² elements on both sides conditional on both p-ranks being one, and compare with the uniform matrix prediction. AI progress: partial. Exact finite counts, enumeration of isotropic kernel lines, and symbolic low-rank moments are feasible.",
+      "novelty_screen": "Checked the ledger index and searched under sandpile group, critical group, graph Jacobian, generalized coinvariant graphs, complement Laplacian, and joint cokernels of shifted random matrices. UQ-20261028-02 concerns reflection-linked quadratic class groups, a different object and coupling. The closest sources found did not state this graph-complement universality question.",
+      "answer_criterion": "A positive answer proves that the total variation distance tends to zero for every stated p and q, using the actual nI−J at each size. A negative answer gives a fixed p,q, an admissible subsequence and events of ordered pairs whose probability gap stays bounded away from zero.",
+      "sources": [
+        {
+          "id": "doi:10.1090/jams/866",
+          "first_author": "Wood",
+          "year": 2017,
+          "title": "The distribution of sandpile groups of random graphs"
+        },
+        {
+          "id": "arxiv:2311.07078",
+          "first_author": "Hodges",
+          "year": 2023,
+          "title": "The Distribution of Sandpile Groups of Random Graphs with their Pairings"
+        },
+        {
+          "id": "doi:10.1515/forum-2023-0131",
+          "first_author": "Jung",
+          "year": 2024,
+          "title": "Joint distribution of the cokernels of random p-adic matrices II"
+        },
+        {
+          "id": "doi:10.1016/j.amc.2024.129198",
+          "first_author": "Abiad",
+          "year": 2025,
+          "title": "Distinguishing graphs by their spectra, Smith normal forms and complements"
+        }
+      ],
+      "nearest_prior": "Melanie Matchett Wood: Theorem 1.1 gives the law for one graph at one prime. Its cross-prime result also concerns one graph. Eliot Hodges: The extra object is the canonical bilinear pairing on a single sandpile group. The present observable consists of two groups obtained from complementary Laplacians. Jiwan Jung and Jungin Lee: Their random matrices are Haar on the full matrix space with shifts p x_i I. The complement couples symmetric Laplacians by a shift whose reduction modulo p has rank one. Aida Abiad: They use the two Smith forms together to distinguish graph isomorphism classes and enumerate generalized coinvariant graphs through ten vertices. The observable here is an asymptotic probability law at a fixed prime."
+    },
+    {
+      "question": "After a bumblebee leaves one flower, does the electric field at a still-full, untouched flower on the same plant make the next bumblebee less likely to land there?",
+      "alternatives": [
+        "Can a bee visit make nectar at another flower on the same plant temporarily harder for a second bee to find through electric cues alone?",
+        "Does restoring an untouched flower's previsit electric field reverse the change in landing probability caused by a visit to its neighbour?"
+      ],
+      "domain": "Biology - sensory ecology and pollinator foraging",
+      "motivation": "A bumblebee changes a flower's electrical potential and can learn electric cues associated with rewards. A plant can carry a pollinator-like electrical disturbance away from its source. If a second bee avoids an untouched flower in response, even plentiful nectar could look locally depleted. That would change how we explain competition between foragers on a flowering plant.",
+      "presuppositions": [
+        "Bombus terrestris workers forage on the focal flowering plants in the arena. Petunia integrifolia offers an experimentally studied pairing, with no assumption that this bumblebee is its principal wild pollinator.",
+        "An untouched receiver flower and an equally rewarding reference can be presented after the first bee departs. The second bee has no visual access to the first visit or prior experience of the test pair.",
+        "The electric field in the approach path can be independently measured and restored with negligible changes to scent, motion, sound and field at the reference. Electrical transmission to the receiver, perceptibility and avoidance are hypotheses."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a visit changes the next bee's choice of an untouched flower.",
+        "deletion_test": "Bees and flowering plants would still determine the answer if the literature vanished.",
+        "terminal_estimand": "The change in landing probability at the untouched flower attributable to its postvisit electric field.",
+        "clauses": "Each row is a foraging choice. The outcome is a bee's behaviour.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Clarke and colleagues showed that bee visits alter floral potential and that workers learn floral electric patterns. Move: presupposition inversion. Drop the assumption that the flower carrying a visitation cue is the one whose reward was taken. Why the question follows: a cue spreading through the plant could induce avoidance where food is still available.",
+      "closest_prior": "Clarke et al. studied visitation and single-flower reward discrimination. Woodburn et al. and Woodburn's dissertation measured transmission of imposed pollinator-like fields to stems of neighbouring plants. Montgomery et al. explicitly suggested that scent from a visited flower might attract bees to the same plant's other flowers. The proposed endpoint is avoidance at the untouched corolla causally attributable to its own external electric field after an actual visit. A stem voltage, a scent response or reduced return to the visited flower would not establish that claim.",
+      "recommended_solving_method": "Use a blinded first-choice experiment and map the field in air at each receiver. Start by establishing the size and lifetime of any change after the donor departs. AI could analyse field traces and estimate the choice contrast, but new bee and flower observations are needed.",
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1230883",
+          "first_author": "Clarke",
+          "year": 2013,
+          "title": "Detection and Learning of Floral Electric Fields by Bumblebees"
+        },
+        {
+          "id": "doi:10.1088/1742-6596/2702/1/012012",
+          "first_author": "Woodburn",
+          "year": 2024,
+          "title": "Electrostatic detection and electric signalling in plants: do flowers act as antennas?"
+        },
+        {
+          "id": "url:https://research-information.bris.ac.uk/en/studentTheses/electrostatic-detection-and-electrical-signalling-in-plants/",
+          "first_author": "Woodburn",
+          "year": 2026,
+          "title": "Electrostatic detection and electrical signalling in plants: Are flowers antennas"
+        },
+        {
+          "id": "doi:10.1007/s00114-021-01740-2",
+          "first_author": "Montgomery",
+          "year": 2021,
+          "title": "Bumblebee electric charge stimulates floral volatile emissions in Petunia integrifolia but not in Antirrhinum majus"
+        }
+      ],
+      "answer_criterion": "Randomly arrange a visited donor, its untouched receiver and an untouched reference on a separate plant. Conceal and separately ventilate the donor. Give a new bee one first landing choice after the donor bee leaves. Cross a donor visit or sham with local restoration of the receiver's previsit field or sham restoration, holding its nectar and apparatus fixed. Map the field outside the receiver throughout the approach window. The headline estimate is how much restoring the field rescues receiver choices after a visit, minus the same contrast after a sham visit. A replicated positive rescue together with reduced choices after an uncorrected visit supports avoidance. A consistently opposite sign means attraction. A 95% interval inside ±5 percentage points rules out a choice effect of that size under the tested conditions if restoration worked and positive-control bees discriminated a known electric cue. Absence of a measurable receiver field would locate the failure earlier in the proposed mechanism."
+    },
+    {
+      "question": "When a spreading visual migraine aura reaches a permanent blind patch caused by a small primary visual cortex infarct, does the extra distance around the infarct predict when the shimmering edge appears in the seeing field beyond it?",
+      "alternatives": [
+        "Does a small gap in primary visual cortex leave a timing delay on the far side of the corresponding blind patch during a migraine aura?",
+        "At a location where sight is preserved beyond an old occipital infarct, does the aura arrive on its usual schedule or after the time needed to travel around the missing tissue?"
+      ],
+      "domain": "Medicine - headache neurology and neuro-ophthalmology",
+      "motivation": "A patient with an old occipital stroke reported migraine zigzags outside a permanent blind patch and none inside it. That observation leaves open whether the disturbance continued on schedule elsewhere or had to travel around the damaged cortex. Its time of arrival in the functioning visual field is observable under either account and could explain why patients experience interruptions in the course of an aura after stroke.",
+      "presuppositions": [
+        "Recruit adults with a stable, bounded homonymous scotoma, an MRI-localized chronic V1 infarct and recurrent, independently diagnosed visual migraine aura. Some attacks must approach the mapped blind patch with a seeing region beyond it.",
+        "Map retinotopy in surviving cortex, reconstruct infarct boundaries and estimate the former surface across the gap with uncertainty small relative to the predicted detour. An infarct in V1 can spare representations elsewhere in visual cortex.",
+        "Pre-infarct attack histories, baseline perimetry, fixation monitoring, unimpeded sectors of the same wavefront and comparison patients with a matched scotoma from an isolated optic-radiation lesion help to identify attacks and control for perceptual omissions. Some attacks can end before a far-side arrival."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the course of visual migraine aura in a brain with a focal infarct.",
+        "deletion_test": "Damaged cortex and migraine attacks would still determine the answer if records vanished.",
+        "terminal_estimand": "The excess time to far-side scintillation per minute of predicted cortical detour.",
+        "clauses": "Each row is an attack. The neural event causes a symptom in surviving vision.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Lepore's patient 6 saw fortification patterns outside a stable homonymous scotoma after an occipital stroke. Move: anomaly mining. If the damaged cortex obstructs a spreading disturbance, the missing segment may leave a timing signature in cortex that still supports sight. Why the question follows: the silent patch cannot distinguish an interrupted path from an invisible passage, but the intact territory on its far side can.",
+      "closest_prior": "Lepore compared altered aura phenotypes after visual pathway lesions and documented absence of zigzags within a scotoma, without timing arrivals beyond the lesion. Dahlem et al. compared the simulated path of aura on an individual folded cortex to a geodesic and described scintillations disappearing and reappearing. Their obstacle was cortical shape, with no chronic infarct supplying a competing path prediction. Hadjikhani et al. measured the speed and retinotopy of an aura-associated fMRI signal. The proposed comparison uses the same incoming edge and two patient-specific predictions at an intact far-side location. Even a positive timing result would support a route constraint, not establish the precise neural route without an attack-time recording.",
+      "recommended_solving_method": "Combine Lepore's baseline field localization with attack drawings and the cortical surface reconstruction used by Dahlem et al. A pilot could determine whether the two arrival forecasts are distinguishable given mapping uncertainty. AI could compute those forecasts on reconstructed surfaces. Adjudicated attacks and observed far-side times require patients and clinicians.",
+      "sources": [
+        {
+          "id": "doi:10.1111/j.1468-2982.2008.01751.x",
+          "first_author": "Lepore",
+          "year": 2009,
+          "title": "Effects of Visual Pathway Lesions on the Visual Aura of Migraine"
+        },
+        {
+          "id": "doi:10.3389/fncom.2015.00029",
+          "first_author": "Dahlem",
+          "year": 2015,
+          "title": "Cortical hot spots and labyrinths: why cortical neuromodulation for episodic migraine with aura should be personalized"
+        },
+        {
+          "id": "doi:10.1073/pnas.071582498",
+          "first_author": "Hadjikhani",
+          "year": 2001,
+          "title": "Mechanisms of migraine aura revealed by functional MRI in human visual cortex"
+        }
+      ],
+      "answer_criterion": "Before observing far-side symptoms, map the initial aura edge onto the cortical surface. For each predeclared seeing location beyond the patch, predict two arrival times from the entire incoming edge, one allowing passage across the reconstructed former V1 surface and one excluding the infarct. Estimate speed on intact sectors of the same attack. Time the first scintillation at that location with fixation-monitored serial drawings. Score non-arrivals separately through attack end and compare like locations in cortex-sparing optic-radiation lesions using a virtual obstacle of the corresponding shape. Test geometries for which the forecasts differ by at least four minutes. Reproducible excess delays increasing with the predicted detour and absent in controls support a local obstacle. Arrival within one minute of the free-passage prediction, with an uncertainty interval excluding half the predicted delay, rules out the simple V1 detour for those geometries. Arrests alone or agreement of both predictions are inconclusive about the timing law."
+    },
+    {
+      "question": "After jammed disks with direction-independent friction are trained around a closed path in two shear strains and brought to rest, does reversing the training path reverse a bulk difference between clockwise and counterclockwise probe work that remains proportional to loop area as the probe shrinks?",
+      "alternatives": [
+        "Can the sense in which two shear strains were cycled be read from the work done on a resting packing of circular grains by an arbitrarily small loop in the same two strains?",
+        "In a stopped, stress-matched packing of rough disks, does the part of the first quasistatic probe work that changes sign with both training and probe direction have a finite nonzero small-loop coefficient?"
+      ],
+      "domain": "Physics - granular matter and the mechanics of frictional solids",
+      "motivation": "A packing can remember the order of two shears. A stronger memory would persist in its incremental mechanics after the drive ends, even when the last loading direction and the conventional measures of stress and contact orientation agree. This would give constitutive models a reason to retain the handedness of loading history. A signal confined to finite excursions would instead place that memory in the onset of rearrangements.",
+      "presuppositions": [
+        "Use initially isotropic, bidisperse circular disks with the same friction law in either sliding direction, at a packing fraction that remains jammed throughout the cycle.",
+        "The shear coordinates are the two independent area-preserving distortions of a plane. The prescribed cell shape traces a closed loop with no accumulated rotation of the boundaries.",
+        "Opposite training loops can finish with an identical short, straight return to the reference shape. Compare ensembles at matched packing fraction, measured stress tensor and second-rank contact-orientation tensor after motion has decayed.",
+        "Use independent repackings for each first probe. The bulk small-loop limit means extrapolating in sample size at fixed probe radius before reducing the radius, after checking the quasistatic limit."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the mechanical state of a jammed packing of rough disks.",
+        "deletion_test": "A physical packing would still require measurable work to traverse a loop of deformations after training even if all existing records vanished.",
+        "terminal_estimand": "The small-loop limit of the component of work density per strain-space area odd in both training and probe sense.",
+        "clauses": "Each observation concerns a physical packing and its work under deformation. The estimand is a material response.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Lindeman measured memory of the order of two shear deformations in a granular layer (2025). Move: symmetry and its breaking. Reverse only the sense of a closed training path, then reverse the sense of a fresh mechanical probe. Why the question follows: a signed memory could enter the first incremental response even when the two histories share their strain range and final loading direction.",
+      "answer_criterion": "Let W(t,p;a) be first-cycle boundary work per sample volume, with training sense t and probe sense p each ±1, for a circular probe of radius a. Estimate K(a) = [W(+,+;a) − W(+,−;a) − W(−,+;a) + W(−,−;a)]/(4πa²). An answer determines its bulk quasistatic small-a scaling, with uncertainty and a stated range of radii and sizes. A resolved plateau supports an area term. Decay toward zero with a bound on the intercept, or evidence of a different power law, distinguishes finite-amplitude memory. The contrast concerns one first probe and permits release of energy stored during preparation.",
+      "closest_work": "Lindeman read a displacement cusp at the training amplitude. La Ragione found unequal incremental stiffness components following uniaxial loading of an anisotropic aggregate. Huang and colleagues simulated an odd response while oscillatory shear powered a solid with ratchet friction. Bandi and Ecke measured return-point memory under uniaxial compression. The proposed observable concerns the part of first probe work selected by two independent reversals in resting, stress-matched packings with ordinary friction. McNamara and colleagues identified spurious closed-path work in common numerical contact models, making experimental confirmation particularly important.",
+      "sources": [
+        {
+          "id": "doi:10.1039/D5SM00470E",
+          "first_author": "Lindeman",
+          "year": 2025,
+          "title": "Multi-dimensional memory in low-friction granular materials"
+        },
+        {
+          "id": "doi:10.1016/j.jmps.2016.05.031",
+          "first_author": "La Ragione",
+          "year": 2016,
+          "title": "The incremental response of a stressed, anisotropic granular material: loading and unloading"
+        },
+        {
+          "id": "arxiv:2311.18720",
+          "first_author": "Huang",
+          "year": 2023,
+          "title": "Odd elasticity in driven granular matter"
+        },
+        {
+          "id": "doi:10.1088/1367-2630/aea4e5",
+          "first_author": "Bandi",
+          "year": 2026,
+          "title": "Memory and hysteresis in frictional granular matter"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.77.031304",
+          "first_author": "McNamara",
+          "year": 2008,
+          "title": "Microscopic origin of granular ratcheting"
+        }
+      ],
+      "recommended_solving_method": "Use a two-axis shear cell and independent preparations of photoelastic disks. Rotate the common terminal segment and probe starting azimuth across runs. Include zero-enclosed-area training, untrained packings and a reciprocal elastic calibration sample. Record boundary work and track slips and rearrangements. An AI agent could test the four-way work contrast in discrete-element simulations, including an energy-consistent sticking-contact control. A physical packing is needed to establish that the effect survives real contact mechanics."
+    },
+    {
+      "question": "In a pre-existing salt-density staircase, can the residual oscillation left by one internal-wave packet predict, from its phase and decay, the threshold at which a later, nonoverlapping packet irreversibly mixes adjacent layers?",
+      "alternatives": [
+        "Once an internal-wave packet has passed a density staircase, how does the minimum amplitude of a second packet needed for cross-interface mixing vary with the phase and remaining amplitude of the trapped wave?",
+        "Can two internal-wave packets that each leave a staircase intact on their own cause interlayer mixing at equal incident energy in one phase relation and leave it intact in the opposite phase relation, over a delay window set by the staircase mode’s decay?"
+      ],
+      "domain": "Physics - geophysical fluid dynamics and stratified turbulence",
+      "motivation": "A density staircase can keep oscillating long after a single incident packet has left. Existing packet calculations quantify the gradual radiation of that energy. If the surviving phase sets when the next packet can mix water between layers, the spacing and relative phase of wave arrivals would carry information about vertical transport that an energy budget averaged over the arrivals omits.",
+      "presuppositions": [
+        "A finite staircase of uniform-salinity layers separated by thin stable density jumps can be prepared between regions of continuous stable stratification. Fix the initial profile, incident horizontal wavenumber and packet envelope.",
+        "Choose a mode whose measured decay is longer than the incident envelope and whose shear is resolved. Incoming packets have disjoint arrival windows at the staircase, before spurious wall reflections return or with absorbing boundaries.",
+        "The first packet is independently verified to cause no excess mixing above a declared threshold on its own. Incident energy flux and envelope are matched across changes of the second packet’s carrier phase.",
+        "A finite onset must be defined because molecular diffusion always mixes salt. Use the same post-wave observation window, no-wave diffusion baseline and minimum irreversible change for every comparison.",
+        "A new staircase is prepared for each pair. The interface and thresholds are selected before examining the phase contrast. Changes to mixing elsewhere and uncertainty in the background profile enter the error budget."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about wave-driven irreversible transport across density interfaces.",
+        "deletion_test": "Salt redistributed between water layers by wave-driven mixing would remain redistributed if all instruments and published accounts vanished.",
+        "terminal_estimand": "The second-packet mixing threshold as a function of phase and delay relative to the independently measured decaying mode.",
+        "clauses": "Each trial concerns a physical fluid and the redistribution of its density. The threshold is a physical response.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Bracamontes-Ramirez and Sutherland found that one packet excites a leaky staircase mode with a measurable decay time (2024). Move: pattern continuation from one transient arrival to two separated arrivals. Why the question follows: a second packet can encounter the stored oscillation after the original packet has gone, allowing a linear prediction about the phase to be tested against the nonlinear onset of mixing.",
+      "answer_criterion": "Fix the first packet below its isolated mixing threshold. For each delay and second-packet phase, estimate the incident amplitude at which half of replicate staircases exceed a fixed excess increase in sorted background potential energy, with persistent redistribution of salinity across a prespecified interior interface. Predict the threshold surface independently by adding the measured single-packet shear waveforms with their phases and delay and applying a peak-shear criterion calibrated on isolated packets. Test the predicted phase of greatest threshold reduction and its decay on held-out delays. A tightly bounded phase-independent threshold despite a resolved mode, or a different phase or decay law, also answers the question.",
+      "closest_work": "Bracamontes-Ramirez and Sutherland tracked energy stored and reradiated following one packet. Ghaemsaidi and colleagues measured transmission through layered stratification. Dossmann and colleagues measured irreversible mixing and staircase formation under sustained forcing of initially smooth stratification. The proposed test asks whether a free oscillation left by the first packet predicts irreversible tracer exchange under a second isolated arrival. Measuring a phase-dependent interfacial displacement alone would establish only reversible interference.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevFluids.9.064801",
+          "first_author": "Bracamontes-Ramirez",
+          "year": 2024,
+          "title": "Transient internal wave excitation of resonant modes in a density staircase"
+        },
+        {
+          "id": "doi:10.1017/jfm.2015.682",
+          "first_author": "Ghaemsaidi",
+          "year": 2016,
+          "title": "The impact of multiple layering on internal wave transmission"
+        },
+        {
+          "id": "doi:10.1002/2017JC013309",
+          "first_author": "Dossmann",
+          "year": 2017,
+          "title": "Mixing and Formation of Layers by Internal Wave Forcing"
+        }
+      ],
+      "recommended_solving_method": "Prepare salinity staircases in a wave tank and measure velocity and calibrated density before and after each packet pair. Compare opposite carrier phases and delays longer than the mode lifetime, verify incident flux upstream, and rule out reflected waves and direct packet overlap. First use a finite-amplitude Boussinesq simulation to test whether a phase-reversing shift in the mixing threshold survives diffusion and shear instability. An AI agent could produce that calculation and predict guide values for a tank experiment."
+    }
+  ]
+}
