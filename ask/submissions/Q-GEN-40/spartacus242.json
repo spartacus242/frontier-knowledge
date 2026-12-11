@@ -1,0 +1,262 @@
+{
+  "unit": "Q-GEN-40",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 13561351,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in inverse additive combinatorics, online algorithms, animal navigation, audiology and condensed-matter physics evaluating proposed questions",
+    "text": "Can a distance list specify two different rulers when very few distances repeat? In a seven-mark example, I checked all 21 distances. Five distances occur twice and the remaining eleven occur once, with exactly the same counts for both rulers. Direct sums provide one broad way to construct ambiguous rulers. Counting pairs that vary in only one summand shows that this construction with two nontrivial factors already costs at least n^(3/2)/4 excess distance entries for n marks. The question asks for a weaker, linear bound that would hold for every ambiguous ruler. For the scheduling question, jobs of duration one or two must be assigned immediately to a fixed set of machines, and revising an old assignment has a cost. The unit-duration theorem gives logarithmic average changes with polynomial dependence on peak overlap. A two-unit job can intersect three disjoint shorter jobs, a pattern impossible at one duration. The dependence on peak overlap is essential to the proposed extension.\n\nThe pigeon question tests whether a familiar companion can select a learned route even after the companion is removed. The solo test is interpretable if a bird has learned two distinguishable paths to the same home and can recognize both partners. The tinnitus question asks whether a sound that ends before suppressed tinnitus returns can influence its pitch. Comparing the same sounds while tinnitus is continuously audible and on fixed external reference tones helps separate a change in the returning percept from ordinary pitch aftereffects and response bias.\n\nThe physics question concerns a boundary between mirror-related charge patterns in a layered crystal. As the high-temperature phase becomes competitive, a real strip of that phase could form between the patterns. A single moving boundary can produce a broad time-averaged image too. The proposed test resolves two fronts and the structure between them in individual frames, then examines how their separation changes with temperature and specimen size. A finite-width observation alone cannot establish that the fronts separate without bound. All five proposals are open to independent research and novelty review."
+  },
+  "started": "2026-12-11T04:29:55Z",
+  "finished": "2026-12-11T04:36:34Z",
+  "candidates": [
+    {
+      "question": "Is there an absolute c > 0 such that every sufficiently large n-point integer set A with a noncongruent partner having exactly the same multiset of pairwise distances satisfies binom(n,2) − |{a′ − a : a,a′ in A, a < a′}| ≥ cn?",
+      "alternatives": [
+        "Can noncongruent pairs of n-mark integer rulers, for unbounded n, share a distance multiset from which deleting o(n) entries leaves no repeated value?",
+        "Must ambiguity in reconstructing a large integer point set on a line from its unlabeled distances cost at least a constant number of duplicate distance entries per point?"
+      ],
+      "domain": "Mathematics - inverse additive combinatorics and discrete geometry",
+      "motivation": "Bekir and Golomb classified the collision-free exceptions to reconstruction up to translation and reflection. They all have six marks. For seven marks, {0,1,3,6,13,14,18} and {0,1,5,12,13,15,18} already have the same distance multiset with just five excess entries. A linear lower bound would give a deterministic uniqueness guarantee for all large rulers below an observable threshold. A sublinear family would show that ambiguity can persist while excess entries per mark vanish.",
+      "presuppositions": [
+        "A and its partner B are finite sets of distinct integers with no prescribed diameter. Congruence allows translation and reflection of the line.",
+        "Compare the multisets over all unordered pairs of different marks, with multiplicities. A distance of multiplicity m contributes m−1 to the excess. The quantifiers are uniform in the diameter."
+      ],
+      "derivation": {
+        "seed": "For a collision-free multiset of positive distances, the only noncongruent integer rulers realizing it belong to a six-mark family classified by Bekir and Golomb.",
+        "move": "Limits. Let the number of marks grow and ask how cheaply ambiguity can survive when repeated distances are allowed.",
+        "why_it_follows": "The classification determines what happens at zero excess. A bound on excess per point asks whether that rigidity persists when the number of violations grows with the ruler."
+      },
+      "finite_check": "Direct enumeration of unordered pairs in the displayed seven-mark sets gives 21 distances with 16 distinct values. Exactly 1, 3, 5, 12 and 13 occur twice. The sets agree after neither translation nor reflection. In a separate exhaustive search over seven-mark integer rulers of span at most 24, normalized to start at zero with reflections identified, five was the smallest excess among noncongruent pairs sharing a distance multiset. This finite cap on diameter does not bound the unrestricted problem.",
+      "answer_criterion": "Prove an absolute positive linear lower bound for all sufficiently large ambiguous rulers, or produce and verify a sequence of noncongruent homometric pairs with n tending to infinity and excess divided by n tending to zero.",
+      "depth": {
+        "object_test": "The answer would be a fact about the number of repeated differences that identical distance data force in two genuinely different configurations of points on a line.",
+        "deletion_test": "Two finite integer sets would still have their distances, multiplicities and congruence classes if all papers and tables disappeared. The proposed bound is a statement about those sets.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1109/TIT.2007.899468",
+          "first_author": "Bekir",
+          "year": 2007,
+          "title": "There Are No Further Counterexamples to S. Piccard's Theorem"
+        },
+        {
+          "id": "doi:10.1137/0603035",
+          "first_author": "Rosenblatt",
+          "year": 1982,
+          "title": "The Structure of Homometric Sets"
+        }
+      ],
+      "recommended_solving_method": "Use the polynomial identity P_A(x)P_A(x⁻¹)=P_B(x)P_B(x⁻¹) for the two sets after translation. The direct-sum bound handles ordinary nonnegative factor switches. Use the Rosenblatt–Seymour factor-reflection description to analyze signed factors: what cancellations let two switched products stay binary while their autocorrelation has few duplicate entries? An AI agent can enumerate signed factors, certify finite examples and test candidate bounds.",
+      "partial_result": "Suppose A is the direct sum X+Y of p and q distinct marks, p,q≥2, so n=pq and every sum is unique. Pairs differing only in their X coordinate yield q copies of each of the binom(p,2) distances from X, counting multiplicity. These pairs alone have at least (q−1)binom(p,2) excess entries. The disjoint class of pairs differing only in their Y coordinate contributes at least (p−1)binom(q,2) more. Pooling classes can only increase excess. Thus the total is at least (p−1)(q−1)(p+q)/2 ≥ n^(3/2)/4. This settles the positive direct-sum subclass and leaves arbitrary binary supports arising from signed factorizations open."
+    },
+    {
+      "question": "Do absolute constants C and K and a deterministic online algorithm exist such that, for every k and every sequence of n half-open intervals of lengths 1 or 2 with overlap depth at most k, the algorithm maintains a proper coloring from {1,…,k} using at most K k^C n log(n+1) changes to previously assigned colors?",
+      "alternatives": [
+        "For jobs of two known durations, one and two, can an online allocator keep k machines sufficient at peak demand k while reassigning only polynomially many old jobs in k times log(n+1) per arrival on average?",
+        "Does allowing a second interval length, twice the first, preserve a logarithmic amortized recoloring bound whose constant grows at most polynomially with the allowed overlap depth?"
+      ],
+      "domain": "Computer science - online algorithms and dynamic graph coloring",
+      "motivation": "For unit intervals, Bosek and Zych-Pawlewicz maintain k colors with O(k⁷ log n) amortized recolorings under insertion. The published result for general intervals gives O(k·k!·√n) per insertion on average. The two-duration class already contains graphs with no unit-interval representation. A polynomial dependence on k would make the logarithmic reassignment guarantee meaningful as the number of resources grows. A lower bound ruling it out would locate that cost even when job durations differ by only a factor of two.",
+      "presuppositions": [
+        "Here k≥1 is an integer. Each input is an interval [s,s+ℓ) with real s and ℓ in {1,2}. The algorithm sees both endpoints on arrival, knows k and the two lengths, and has no advance information about later arrivals. At every point at most k intervals overlap, and arrivals can depend on earlier outputs.",
+        "Colors are fixed labels. Each prefix must have a proper coloring from {1,…,k}. Each old interval whose label differs between successive outputs costs one, including changes caused by permuting labels. The new interval's initial color is free. There are no deletions or running-time restrictions. The constants and exponent are independent of k and n."
+      ],
+      "derivation": {
+        "seed": "Bosek and Zych-Pawlewicz proved an O(k⁷ log n) amortized recoloring bound for maintaining k colors under insertion of represented unit intervals of depth at most k.",
+        "move": "Presupposition inversion. Keep the same online model, palette bound and requirement of polynomial dependence on depth, and admit a second fixed duration twice the first.",
+        "why_it_follows": "The unit proof uses their common order by start and finish times. A contained unit interval can reverse that order, even when the overlap depth is bounded."
+      },
+      "finite_check": "The interval [0,2) meets each of [−3/4,1/4), [1/2,3/2) and [7/4,11/4). The latter three are pairwise disjoint. Their intersection graph is a claw, impossible for unit intervals since the three starts would have to be at least one unit apart inside an open interval of length two. Splitting a two-unit job into halves would require their colors to agree. This obstruction occurs already at depth two. It checks the distinction between the graph classes and gives no asymptotic lower bound.",
+      "answer_criterion": "Give one online strategy and absolute constants C and K attaining the stated bound uniformly in k and n, or prove that no such strategy and constants exist. A logarithmic bound with an arbitrary depth-dependent constant leaves the question open.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the minimum reassignment cost of an online interval coloring scales simultaneously with the number of arrivals and the available resources.",
+        "deletion_test": "The allowed interval sequences, proper colorings and costs between successive colorings are mathematically defined and can be reconstructed after every publication, benchmark and implementation disappears.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.4230/LIPIcs.ESA.2022.25",
+          "first_author": "Bosek",
+          "year": 2022,
+          "title": "Dynamic Coloring of Unit Interval Graphs with Limited Recourse Budget"
+        },
+        {
+          "id": "doi:10.4230/LIPIcs.SWAT.2020.17",
+          "first_author": "Bosek",
+          "year": 2020,
+          "title": "Recoloring Interval Graphs with Limited Recourse Budget"
+        },
+        {
+          "id": "arxiv:2412.17193",
+          "first_author": "Curbelo",
+          "year": 2024,
+          "title": "Online coloring of short interval graphs and two-count interval graphs"
+        }
+      ],
+      "recommended_solving_method": "At a spatial cut the intervals crossing it form a clique. Across a region with two cuts, its left and right boundary colorings can encode up to k! relative permutations. Seek a compressed description that bounds how often insertions force a change in the chosen permutation, polynomially in k. For a lower bound, construct two-duration gadgets that force a long succession of different boundary assignments. AI-assisted enumeration of small k can expose which relative permutations are realizable.",
+      "fixed_depth_observation": "With bounded job lengths one can divide space into unit cells and maintain finite boundary-color tables on a dyadic hierarchy. Color choices on a cut must be injective because its crossing jobs form a clique. Feasibility for a fixed assignment of the left, middle and right boundary jobs can only be lost under insertion while membership is fixed, but the number of such assignments can grow factorially with k. Treating every assignment separately would not give the required polynomial dependence."
+    },
+    {
+      "question": "When a homing pigeon has learned two routes from the same place with different companions, does seeing one companion before departure make the bird follow that companion’s route when it flies home alone?",
+      "alternatives": [
+        "Can the identity of a bird that stays behind select which of two familiar landmark routes a lone pigeon takes home?",
+        "Does an individual homing pigeon remember where it flew with whom strongly enough for a brief encounter to switch its subsequent solo route?"
+      ],
+      "domain": "Biology - animal navigation and social memory",
+      "motivation": "Pettit and colleagues found that observers learned routes while flying with experienced pigeons, although the pairs’ paths could shift during training. Morford and colleagues found that after a delay, a route learned together was better retained in pairs than on solo tests. Both findings are compatible with birds pooling directions in flight. They leave open whether an individual can carry two competing traditions and use the identity of an absent companion to select one. That would give the social composition of a group a way to influence navigation even after the group splits.",
+      "presuppositions": [
+        "Experienced demonstrators can establish distinct landmark corridors from a common release site to one loft, and an observer can learn both. Eligibility requires separation of the observer’s own paired tracks before testing and successful solo continuation on each route from an independent mid-route release.",
+        "The bird can distinguish the two equally familiar companions. Brief exposure gives no information about a departure bearing and neither companion can be seen or heard at release.",
+        "Routes can be classified at preselected landmark gates beyond the initial flight segment. A third route, indecision, or a flight with no classifiable route remains an outcome."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a pigeon retrieves conflicting spatial memories.",
+        "deletion_test": "A pigeon and its companions would still determine its route if every paper and GPS track vanished.",
+        "terminal_estimand": "Change in signed solo corridor choice when the preflight companion changes.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: pairs can retain their shared homing route after individual route fidelity has declined (Morford et al., 2026). Move: presupposition inversion. Remove the companion before any steering can occur and give the focal bird two learned routes with equal destinations. A route-specific effect that survives separation would locate one part of collective navigation in an individual bird’s memory.",
+      "recommended_solving_method": "Extend paired-training and solo GPS tests with randomized, direction-free preflight encounters. Existing open tracks can help select gate spacing and simulate power. Testing the causal contrast requires new flights.",
+      "precedent_search": "Searched 'homing pigeon jointly learned route partner identity solo release', 'pigeon different partners two routes same release site', and analogous searches for social-context route retrieval in birds and fish. Pettit et al. tested solo navigation after paired learning. Flack et al. separated routes by release site. Morford et al. compared joint and individual retention with one learned route per site. None of those designs asked whether a companion left behind selects between two routes from one site. This is a candidate for a full novelty search.",
+      "sources": [
+        {
+          "id": "doi:10.1098/rspb.2012.2160",
+          "first_author": "Pettit",
+          "year": 2013,
+          "title": "Not just passengers: pigeons, Columba livia, can learn homing routes while flying with a more experienced conspecific"
+        },
+        {
+          "id": "doi:10.1098/rsbl.2014.0119",
+          "first_author": "Flack",
+          "year": 2014,
+          "title": "Learning multiple routes in homing pigeons"
+        },
+        {
+          "id": "doi:10.1038/s41598-026-39898-2",
+          "first_author": "Morford",
+          "year": 2026,
+          "title": "Collective route memories emerge through differential forgetting of navigational information in homing pigeons"
+        }
+      ],
+      "answer_criterion": "Alternate training with two demonstrators from one release point. Choose routes that share an initial bearing and diverge later. Give no reward for taking either branch. Before solo tests, randomly show a stationary companion out of view of the landscape, then remove it. Include no-companion trials and counterbalance training recency, side and release order. Score +1 for route A, −1 for B and 0 for another route, using two successive landmark gates. Estimate the within-bird difference between A-cue and B-cue means with uncertainty across birds. A replicated switch supports socially cued retrieval. A confidence interval contained within ±0.20 score units would exclude a substantial switch on this scale if the route-retention and recognition controls pass. Failure to learn or distinguish the routes makes that test inconclusive."
+    },
+    {
+      "question": "After unilateral tonal tinnitus has briefly disappeared, does a tone heard in the other ear during that silence pull the returning tinnitus toward its pitch more strongly than the same tone changes tinnitus that has remained audible?",
+      "alternatives": [
+        "Does temporarily silencing a phantom tone open a window in which a higher or lower sound in the opposite ear can alter the pitch at which the phantom returns?",
+        "With the suppressing sound held constant, can sounds that end before tinnitus reappears determine whether its pitch returns higher or lower than usual?"
+      ],
+      "domain": "Medicine - otology and auditory perception",
+      "motivation": "Residual inhibition lets clinicians observe the same person lose and regain a persistent tinnitus percept. Hu and colleagues elicited suppression repeatedly. Fournier and colleagues observed pitch changes during acoustic stimulation in two participants that ended at stimulus offset. Sedley and colleagues found evidence of altered auditory intensity predictions in tinnitus. These results leave distinct possibilities for pitch: the phantom may return at a frequency set by a stable source, or its frequency may briefly be open to influence from what the patient heard while it was absent. Demonstrating a recovery-specific shift would identify when the pitch of an established symptom can change.",
+      "presuppositions": [
+        "There is a definable subgroup with stable unilateral tonal tinnitus, measurable baseline pitch, usable contralateral hearing, and repeatable complete post-masker suppression long enough for a brief test sound to end before the tinnitus returns.",
+        "The higher and lower sounds are equally audible and loud, and neither alone evokes a second tone or materially changes tinnitus loudness, return latency, or the probability that pitch can be matched. These assumptions are tested rather than used to discard unfavorable randomized trials.",
+        "The patient's pitch matches are repeatable at a specified recovery loudness. Catch trials with known tones can quantify response anchoring and ordinary auditory pitch aftereffects at the same loudness and delay.",
+        "The primary contrast concerns the pitch of the reported percept in this subgroup. Even if response anchoring is bounded, the result alone would not localize a central or peripheral neural generator."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the pitch at which a patient's auditory phantom returns.",
+        "deletion_test": "A patient's returning tinnitus would still have a pitch if every audiogram, paper and protocol vanished.",
+        "terminal_estimand": "Excess high-versus-low context effect on log tinnitus pitch during recovery relative to ongoing tinnitus.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: a sound can repeatedly suppress an individual's tinnitus for a short period after that sound stops (Hu et al., 2021). Move: empty cell. Cross the presence or absence of the phantom with the pitch of a subsequent sound. The silent interval allows the sound that suppresses the tinnitus, the sound that might influence its pitch, and the returning percept to occur at distinct times.",
+      "recommended_solving_method": "Recruit repeatable complete responders, use randomized within-person pitch contexts, and compare recovery with ongoing tinnitus and a matched external tone. An AI agent could design power and missing-data simulations. New audiology sessions are needed for the first biological result.",
+      "precedent_search": "Searched tinnitus 'during residual inhibition' with contralateral tone, pitch upon re-emergence, frequency priming, temporary pitch change after masking, and acute acoustic coordinated reset. Hu et al. measured repeatability of suppression. Fournier et al. reported transient pitch changes during stimulation. Sedley et al. varied intensity in evoked-response experiments. Acute neuromodulation studies also vary the suppressing stimulus itself. The preliminary search found no study holding the suppressor fixed, changing an independent post-masker pitch cue that ends before recovery, and testing for an excess directional shift over ongoing tinnitus.",
+      "sources": [
+        {
+          "id": "doi:10.1177/2331216520986303",
+          "first_author": "Hu",
+          "year": 2021,
+          "title": "Susceptibility to Residual Inhibition Is Associated With Hearing Loss and Tinnitus Chronicity"
+        },
+        {
+          "id": "doi:10.1177/2331216518769996",
+          "first_author": "Fournier",
+          "year": 2018,
+          "title": "A New Method for Assessing Masking and Residual Inhibition of Tinnitus"
+        },
+        {
+          "id": "doi:10.1523/JNEUROSCI.1308-19.2019",
+          "first_author": "Sedley",
+          "year": 2019,
+          "title": "Exposing Pathological Sensory Predictions in Tinnitus Using Auditory Intensity Deviant Evoked Responses"
+        }
+      ],
+      "answer_criterion": "In a crossover study, fix the initial suppressor and randomize a brief contralateral tone a quarter octave above or below baseline pitch, or silence, within the calibrated period of complete suppression. Use the same contexts during established tinnitus at yoked delays. Compare blinded, randomly started pitch matches at matched loudness once all sounds have stopped. Interleave fixed-pitch external targets that fade in at matched loudness and delay to detect response anchoring or ordinary pitch aftereffects. Record early, absent and unmatchable returns in every arm. Define D as the high-minus-low log2 pitch contrast after suppression minus that during ongoing tinnitus. Reproducibly positive D beyond external-target bias supports attraction, negative D supports repulsion, and an interval within ±1/12 octave bounds a recovery-specific effect below one semitone. Context-dependent missingness or a comparable shift on fixed targets leaves the mechanism unresolved."
+    },
+    {
+      "question": "As a relaxed, undoped 1T-TaS₂ flake approaches nearly commensurate–incommensurate charge-density-wave coexistence from below, does the equilibrium width of the incommensurate strip between opposite mirror variants grow without bound at a straight basal-plane twin boundary parallel to a primitive lattice vector?",
+      "alternatives": [
+        "Does the high-temperature charge-density wave completely wet a lateral mirror-twin boundary in the nearly commensurate phase of 1T-TaS₂?",
+        "At coexistence, do the two fronts on either side of an incommensurate strip at a mirror twin in 1T-TaS₂ bind at finite separation or unbind as the available lateral area increases?"
+      ],
+      "domain": "Physics - condensed matter, charge-density waves and interfacial thermodynamics",
+      "motivation": "Near 350 K, 1T-TaS₂ changes from a nearly commensurate (NC) charge-density wave with two mirror-related orientations, α and β, to an incommensurate (IC) wave. Zhao et al. produced lateral α/β boundaries. Domröse et al. resolved NC/IC fronts and showed that basal dislocations can nucleate IC order. If a mirror twin splits before bulk conversion, the crystal gains a line of equilibrium IC material whose width it can tune with temperature. A bound wall instead assigns a finite energy cost to separating the two fronts. The distinction sets the interfacial free energies entering theories of chiral-domain erasure.",
+      "presuppositions": [
+        "The flake has a first-order NC/IC boundary and distinguishable α, β and IC diffraction signatures. Calibrate their patterns and the coexistence temperature in each flake.",
+        "The target is a lateral electronic twin in a single, constant-thickness crystal. Fix thickness at nominally 50 nm, ambient pressure, zero applied current and vanishing applied strain. Opposite variants may be selected at distant edges to keep the wall in the specimen. Its mean in-plane direction is fixed.",
+        "The wall can equilibrate locally before the far-field variants disappear. A wall pinned throughout the measurement or a specimen that transforms irreversibly before equilibration supplies bounds only."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether two phase fronts bind in a mirror-twinned charge-density wave at thermal coexistence.",
+        "deletion_test": "The equilibrium free energy and separation of these fronts are properties of a crystal with opposing variants on its edges. They remain defined if every publication, instrument and database disappears.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Zhao et al. produced a boundary separating mirror orientations of the NC wave. Move: cross-field transplant of the bound-versus-unbound interface test used for grain-boundary premelting by Fensin et al. Why the question follows: the IC phase is available between the two variants at coexistence, but symmetry alone does not fix the energetic cost of separating its two fronts.",
+      "discriminating_observable": "Measure the instantaneous transverse separation w between α/IC and IC/β fronts across a straight wall segment, assigning w=0 to a direct twin with no resolved IC interior and recording its resolution bound. Identify IC by its own aligned satellite peaks, wavevector magnitude and harmonic pattern against a same-flake IC reference. A vanishing mean orientation between α and β can also result from unresolved twins. Take the large in-plane size limit at fixed thickness before approaching the equilibrium coexistence temperature from the NC side.",
+      "answer_criterion": "Reconstruct the effective free energy per unit wall length for a strip of width w from equilibrated width distributions at several undercoolings and lateral sizes, with the bulk cost w(f_IC−f_NC) per unit length separated out (f is free energy per flake area). At coexistence a minimum at finite w below the widely separated-front limit establishes binding. An unbound minimum at infinite separation, supported by growing IC plateaus and size-dependent cutoff of w, establishes complete wetting. Report confidence bounds on the binding depth and widths. Finite images that cannot discriminate weak binding from unbinding give only a bound over their temperature and size range.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-023-37927-6",
+          "first_author": "Zhao",
+          "year": 2023,
+          "title": "Spectroscopic visualization and phase manipulation of chiral charge density waves in 1T-TaS2",
+          "relevance": "Created in-plane boundaries by interlayer chirality locking and measured thermal switching. Their overlap edge imposes a thickness step, which the proposed interior measurement excludes."
+        },
+        {
+          "id": "doi:10.1021/acs.nanolett.4c03324",
+          "first_author": "Domröse",
+          "year": 2024,
+          "title": "Nanoscale Operando Imaging of Electrically Driven Charge-Density Wave Phase Transitions",
+          "relevance": "Imaged individual NC/IC fronts and enhanced nucleation at basal dislocations under bias. The proposed measurement concerns binding between two fronts at a mirror twin under uniform temperature."
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.64.1150",
+          "first_author": "Wu",
+          "year": 1990,
+          "title": "Direct observation of growth and melting of the hexagonal-domain charge-density-wave phase in 1<i>T</i>-<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant=\"normal\">TaS</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math>by scanning tunneling microscopy",
+          "relevance": "Measured the temperature-dependent size of commensurate domains and diffuse walls inside the NC phase. These ordinary discommensurations supply a same-handed control.",
+          "display_title": "Direct observation of growth and melting of the hexagonal-domain charge-density-wave phase in 1T-TaS2 by scanning tunneling microscopy"
+        },
+        {
+          "id": "arxiv:2601.03379",
+          "first_author": "Verhage",
+          "year": 2026,
+          "title": "The interplay between topology, defects and chiral order in the nearly-commensurate charge density wave of 1T-TaS2",
+          "relevance": "Preprint mapping defects and discussing localized loss of order in field-driven chiral switching at room temperature. Loss of an order-parameter amplitude alone does not identify the separate IC phase."
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.81.031601",
+          "first_author": "Fensin",
+          "year": 2010,
+          "title": "Structural disjoining potential for grain-boundary premelting and grain coalescence from molecular-dynamics simulations",
+          "relevance": "Two nickel grain boundaries showed distinct bound and unbound width behavior in simulations, providing the thermodynamic comparison. Its short-range force law is specific to that model."
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Use variable-temperature, low-dose scanning nanodiffraction with fast registered snapshots near a lateral twin and a separate nearly planar NC/IC interface. Bracket coexistence by the reversal of that mobile reference front’s drift under uniform stage heating. Map the twin at the same undercoolings from both temperature directions, with dwell-time checks. Fit the two interfaces in individual frames and along local normals to remove wall wandering. Require a plateau of resolved IC order across several modulation periods. Repeat for different distances to boundaries and endpoints, use tilt-resolved diffraction or surface-sensitive imaging to rule out through-thickness overlap, and compare with same-handed NC discommensurations. Map basal strain and defects, then repeat after relocating the twin relative to the same region to distinguish a locally shifted transition or a pinned IC nucleus. Vary probe dose to check heating.",
+        "needs": "A temperature-controlled diffraction microscope, uniform-thickness 1T-TaS₂ flakes, and calibrated single-phase and mobile-interface reference regions.",
+        "first_result": "A reproducible IC plateau at a twin below far-field coexistence, bounded on both sides in a single frame, would separate a true interfacial phase from apparent broadening caused by a wandering twin. It would establish a lower bound on w before deciding whether the fronts unbind.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An AI can fit competing interface models, simulate finite-size rounding and analyze diffraction maps. Equilibrium width and binding require new measurements."
+      }
+    }
+  ]
+}
