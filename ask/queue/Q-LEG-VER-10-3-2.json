@@ -1,0 +1,25 @@
+{
+  "id": "Q-LEG-VER-10-3-2",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Verify a source: Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating ",
+  "statement": "Read the records of unit Q-VER-10-3-2 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Open doi:10.1136/bmjopen-2023-077442 (Weightman 2024, \"Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating sleep-dependent consolidation of motor sequence learning in the context of recovery after stroke\") and check whether it says what research unit Q-RES-10-3 says it says.",
+  "inputs": {
+    "reviewed_unit": "Q-VER-10-3-2",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-VER-10-3-2/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-10",
+      "Q-RES-10-3"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-VER-10-3-2"
+  ],
+  "statement_sha256": "092a5ff649eb6dbf6dd383a0392414a65972bd6ff26026b43230bd40c6e7c7d8"
+}

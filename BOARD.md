@@ -37,7 +37,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In a uniformly random n-wire sorting network, do the local swap point processes centered on the middle bond near one quarter and three quarters of the total swap count converge jointly to independent copies of the middl… | Mathematics - random sorting networks | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first? | Biology - plant ecophysiology | researched, waiting for adversaries |  | 0/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted? | Biology - animal navigation | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within… | Medicine - stroke rehabilitation and sleep | researched, waiting for adversaries |  | 0/1 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within… | Medicine - stroke rehabilitation and sleep | researched, waiting for adversaries |  | 0/2 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded… | Medicine - knee osteoarthritis | waiting for research |  | 0/0 |  |
 | Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | waiting for research |  | 0/0 |  |
 | When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve? | Biology - plant chronobiology and carbon metabolism | waiting for research |  | 0/0 |  |
@@ -275,7 +275,6 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 10 | `Q-VER-10-3-2` | Verify a source: Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating | 0 of 1 |
 | 10 | `Q-VER-10-3-3` | Verify a source: Daytime Naps, Motor Memory Consolidation and Regionally Specific Sleep Spindles | 0 of 1 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
@@ -283,6 +282,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
+| 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | | | and 255 more | |
 
 **Answer** (32 open)
@@ -343,15 +343,15 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 11 | 0 | 2 |
 | ask-generate | 57 | 42 | 42 |
-| ask-legibility | 61 | 28 | 28 |
+| ask-legibility | 62 | 28 | 28 |
 | ask-research | 210 | 8 | 8 |
-| ask-verify | 25 | 22 | 22 |
+| ask-verify | 25 | 23 | 23 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 119 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 120 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -418,6 +418,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-VER-10-2-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-10-2-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-10-3-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
+| `Q-VER-10-3-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 
 ## Models used
 
@@ -425,7 +426,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 63 | 15 | 1 |
+| gpt-6.2-astra | 64 | 15 | 1 |
 | claude-fable-5-2 | 30 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
