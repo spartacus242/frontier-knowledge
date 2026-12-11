@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-4-2",
+ "handle": "spartacus242",
+ "statement_sha256": "417ccd1db6dc8811e527317293e2367b9154a56769f5c65fbd32306ac41fc5c2",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T12:17:54Z",
+ "finished": "2026-12-11T12:18:45Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "The same knee was scanned twice during one session, first at rest and then after ten minutes of axial loading at half body weight.",
+     "why": "The explanation gives the design but never the result: the rise in medial extrusion from 1.0 to 1.8 mm in 143 participants, which is the number the research record cited and the check confirmed, is only in the note. Nor does it name the paper, the claim or the verdict 'Supports'."
+    },
+    {
+     "quote": "Cartilage thus supplied a landmark. The cartilage-loss evidence in the discussion came from other cohorts.",
+     "why": "These two sentences are answering an unstated question, namely whether the paper has any cartilage outcome of its own. Without the claim ('no cartilage outcome reported') in front of them, the reader cannot tell why it matters that cartilage was a landmark, and 'landmark' for what measurement is clear only from the sentence before."
+    },
+    {
+     "quote": "Table 2 establishes the within-grade results, while the separate comparison across grades (p = 0.38) leaves open whether the loading response varies with disease severity.",
+     "why": "The within-grade results are not stated (significant at grades 0, 1 and 3 per the note), and the reader is not told what was compared across grades to give p = 0.38. The point is a real refinement of the research record, whose list of grades could be read as a pattern across severity; the explanation should say that the paper does not show the loading effect to differ by grade."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the published article as an open PDF, read the loading and measurement methods with Figure 2, Table 2 and the results by grade, and the discussion, and quoted the sentence that the loaded against unloaded difference stayed significant at grades 0, 1 and 3. It found 'Supports': medial extrusion 1.0 mm unloaded and 1.8 mm loaded in 143 participants, significance within grades 0, 1 and 3, and no coverage map, measured cartilage outcome or follow-up, all as the research record said. The explanation is consistent with the note and adds three things: how the distance was measured (on a mid-plateau coronal image, from the cartilage margin to the edge of the meniscal body), that cartilage loss is discussed only by reference to other cohorts, and that a comparison across grades was not significant. It leaves out the headline numbers."
+  }
+ ],
+ "legibility": {
+  "reader": "A musculoskeletal radiologist or osteoarthritis epidemiologist",
+  "text": "This unit reviews how a source check explained itself. The question under study: in early medial knee osteoarthritis, does tibial cartilage that is uncovered by the meniscus only under weight bearing thin faster over two years than neighbouring cartilage covered in both conditions? The research record cited Patel and co-authors (European Journal of Radiology Open 2016) for the phenomenon the question builds on. It claimed that medial extrusion increases under load, from 1.0 to 1.8 mm overall and significantly at radiographic grades 0, 1 and 3; and that the study is cross-sectional, reports a single distance at the outer margin with no coverage map, and has no cartilage outcome and no follow-up. The checker read the article and returned 'Supports'. By its record, each knee was scanned twice in one session, at rest and then after ten minutes under an axial load of half body weight. On one coronal image at the middle of the tibial plateau a reader measured the distance from the margin of the tibial cartilage to the outer edge of the meniscal body. Mean medial extrusion was 1.0 mm unloaded and 1.8 mm loaded in 143 participants (p < 0.0001), and the difference was significant within Kellgren-Lawrence grades 0, 1 and 3. So the measurement is a single distance on a single slice; cartilage enters only as the landmark from which the distance is taken; and where the paper speaks of cartilage loss it is citing other cohorts. There is no map of coverage over the tibial surface, no cartilage measurement and no later scan. The checker adds one refinement: a separate comparison across grades gave p = 0.38, so the paper does not show that the response to loading differs with disease severity, and the research record's list of grades should not be read as a pattern. For the question, this confirms that about 0.8 mm more of the meniscus lies beyond the margin under load on average, and that nothing published here says what happens to the inner edge or to the cartilage beneath it. I read the checker's record in full and did not reopen the article in this unit. The explanation is accurate to the record and is good on method, but it omits the result, the claim and the verdict, and its sentences on cartilage and on grades do not say what they are answering, so I marked it partly clear and faithful."
+ }
+}
