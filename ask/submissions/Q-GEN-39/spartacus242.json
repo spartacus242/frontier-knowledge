@@ -1,0 +1,291 @@
+{
+  "unit": "Q-GEN-39",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 12663468,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in symbolic dynamics, paging algorithms, developmental biology, clinical nephrolithiasis and pulsar radio astronomy",
+    "text": "For the word question, removing every new repetition of a given length has two measurable costs. One counts the shortest strings removed. The other measures the reduction in growth of arbitrarily long strings. I independently reproduced the finite counts for root lengths 18 through 21. They show why an asymptotic comparison needs to account for continuations and overlap. For the paging question, every epoch requests each page once. With room for k out of n pages, optimal mandatory admission costs one miss above n−k exactly when the first request of a warm epoch misses. I enumerated every next permutation for small cache sizes. With room for half the pages, the excess probabilities for n=4, 6 and 8 were about 17.2%, 3.22% and 0.176%. These checks establish the finite examples. The large-size rate remains to be determined.\n\nThe flatworm question asks whether old division boundaries stay attached to surviving tissue or shift during regrowth. Mapping one longitudinal half before shortening the other can distinguish the two predictions only if equivalent boundaries can be registered more accurately than their predicted displacement. The kidney-stone question compares a previously empty pit with a similarly sized flat patch bearing comparable visible plaque on the same papilla. A new attached stone at a repeat examination establishes occupancy at that time. The comparison cannot separate formation from retention or reveal a stone shed between observations.\n\nThe pulsar question exploits a measured delay between two components of its radio signal. For an isolated change in the first component, delaying or spreading out a fixed linear response in the second preserves the integrated response per unit input. A reproducible loss of area for very short episodes would distinguish suppression from a simple lag. This requires independent evidence that the brief episodes are real and an observation window long enough to capture the response. All five proposals have testable outcomes and identified prior work for independent review."
+  },
+  "started": "2026-12-11T03:59:54Z",
+  "finished": "2026-12-11T04:08:00Z",
+  "candidates": [
+    {
+      "question": "For ternary words, does forbidding squares of root length p lower the entropy by the same exponential order as the fraction of length-2p words that this single new prohibition removes, as p tends to infinity?",
+      "alternatives": [
+        "Write h_p for the entropy after excluding all factors uu with 1 ≤ |u| ≤ p and f_p for the fraction of length-2p words allowed at level p−1 that are excluded at level p; does ((h_{p−1}−h_p)/f_p)^(1/p) tend to 1?",
+        "When a square first becomes forbidden at period p, can the number of ways to extend it to either side change its effect on long-word growth by a factor exponential in p, relative to its frequency among isolated legal blocks?"
+      ],
+      "domain": "Mathematics - combinatorics on words and symbolic dynamics",
+      "motivation": "A long square can pass every shorter-period test. Counting such blocks gives a local measure of the cost of forbidding them. The entropy decrement measures that cost in arbitrarily long words, where distinct squares may overlap and some blocks may have few continuations. At six small periods both costs vanish together. Agreement on the exponential scale beyond those exceptional lengths would connect an enumeration of circular words to the information lost when an additional range of repetitions is excluded.",
+      "presuppositions": [
+        "Words are linear strings on three labeled letters. Write A_p(n) for the number of length-n words with no contiguous square uu for 1 ≤ |u| ≤ p. Set h_p = lim_{n→∞} log A_p(n)/n with natural logarithms. The limit exists by submultiplicativity.",
+        "Let S_n count fully square-free length-n words, and let C_p count labeled, rooted strings u of length p for which uu contains no shorter square. At length 2p the new prohibition removes exactly those C_p words, so f_p = C_p/(S_{2p}+C_p). Every allowed finite word counts even if it has few long extensions.",
+        "Shur's Proposition 1 identifies those roots with rooted square-free circular words. The six exceptional positive lengths are 5, 7, 9, 10, 14 and 17. Thus f_p>0 for p≥18. The limit is taken over all such p. No positivity of h_{p−1}−h_p is assumed; a zero numerator contributes a zero pth root."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the multiplicities and overlaps of repetitions determine the exponential growth of a language.",
+        "deletion_test": "The language, its finite counts and its entropies are specified by equality of letters. All can be defined anew from the alphabet and the avoidance rule.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Richard and Grimm tabulated the entropies of successive bounded-period languages. Their plateaus occur at precisely the missing circular square-free lengths classified by Currie and Shur.",
+        "move": "Unification and coincidence. Replace the observed agreement of the zero sets by a comparison of the magnitudes at all sufficiently large periods.",
+        "why_the_question_follows": "Shur’s correspondence explains which words are removed at the shortest affected length. It leaves open how much those words contribute to the growth of arbitrarily long strings."
+      },
+      "finite_checks": "Independent depth-first enumeration gives (C_p, S_{2p}) = (252,168546), (228,285750), (300,484446), (42,821154) for p=18,19,20,21, respectively. Combining these with the rounded radii in Richard–Grimm Table 1 gives (h_{p−1}−h_p)/f_p of about 0.35, 0.34, 0.28, 0.24. These are finite comparisons. At each exceptional p there is no new forbidden factor, so equality of the two consecutive languages, and hence a plateau, is exact.",
+      "nearest_prior_boundary": "Richard and Grimm calculate individual bounded-period entropies through p=24. Shur bounds the limiting growth rate using regular approximations and proves the circular-root characterization. Cheriyath and Agarwal relate entropy loss in finite-type shifts to correlation polynomials; their comparisons under alphabet-size or zero-cross-correlation hypotheses do not control this sequence of changing hosts and overlapping squares. None of these comparisons supplies an asymptotic estimate relative to f_p.",
+      "answer_criterion": "Prove the displayed pth-root limit is 1, or give an ε>0 and infinitely many p at which the pth root differs from 1 by at least ε. A fixed number of zero or atypical decrements cannot settle an asymptotic claim.",
+      "sources": [
+        {
+          "id": "doi:10.37236/1767",
+          "first_author": "Richard",
+          "year": 2004,
+          "title": "On the Entropy and Letter Frequencies of Ternary Square-Free Words",
+          "url": "https://doi.org/10.37236/1767",
+          "location": "Section 2, Table 1"
+        },
+        {
+          "id": "doi:10.37236/412",
+          "first_author": "Shur",
+          "year": 2010,
+          "title": "On Ternary Square-Free Circular Words",
+          "url": "https://doi.org/10.37236/412",
+          "location": "Proposition 1 and classification of admissible lengths"
+        },
+        {
+          "id": "arxiv:1009.4415",
+          "first_author": "Shur",
+          "year": 2010,
+          "title": "Numerical values of the growth rates of power-free languages",
+          "url": "https://arxiv.org/abs/1009.4415",
+          "location": "Introduction and Table 2"
+        },
+        {
+          "id": "doi:10.1017/S1446788722000052",
+          "first_author": "Cheriyath",
+          "year": 2023,
+          "title": "Subshifts of finite type with a hole",
+          "url": "https://doi.org/10.1017/S1446788722000052",
+          "location": "Sections 2, 4–6"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Combine Shur’s circular-word characterization with Richard and Grimm’s finite automata. Compare the perturbed spectral radius with the counts of newly forbidden words, controlling extensions and overlaps.",
+        "needs": "A proof with estimates uniform in p. Finite enumeration and interval bounds on spectral radii can test candidate estimates.",
+        "first_result": "Bound one side of the ratio on the pth-root scale, or exhibit an infinite family of periods where newly forbidden squares miss every maximal-entropy component.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An agent can enumerate the roots, certify finite bounds and search for a uniform comparison lemma."
+      }
+    },
+    {
+      "question": "For optimal demand paging on independent uniform permutations of n pages, with k=⌊αn⌋ cache slots and fixed 0<α<1, does the long-run expected number of misses per epoch above n−k decay as exp(−I(α)n²+o(n²)) with 0<I(α)<∞, and what is I(α) or the correct leading decay law?",
+      "alternatives": [
+        "If each epoch requests every page exactly once in a fresh random order, how rare is an epoch in which farthest-in-future eviction incurs one additional miss beyond the n−k unavoidable misses, at a fixed cache fraction?",
+        "With mandatory admission and full knowledge of future reshuffles, what is the leading logarithmic asymptotic of the excess misses per epoch over the optimum attained when bypass is allowed?"
+      ],
+      "domain": "Computer science - paging algorithms and stochastic analysis",
+      "motivation": "A fixed cache that can bypass an arriving page attains exactly k hits every epoch after warm-up. Mandatory admission forces an eviction even when the new page has the latest next use. On shuffled scans this costs at most one extra read per epoch, making the usual limiting miss fraction 1−α insensitive to the difference. The excess determines the run length over which perfect advance information can be expected to match bypassing and gives a sharp performance target for the classical replacement model under shuffling.",
+      "presuppositions": [
+        "Each epoch is an independent uniform permutation of the same n labeled unit-size pages. There is one cache of k slots. Each miss loads the requested page and evicts an existing page if full. The requested page must be resident after service. There is no prefetching or bypass.",
+        "Let M_T be the minimum total misses from an empty cache on T epochs with the whole trace known. Define δ_{n,k} = lim_{T→∞} E[M_T]/T − (n−k). The limit exists by subadditivity of expected optimal miss counts on concatenated independent epoch blocks. Use the T limit first and then n→∞ at fixed α.",
+        "Farthest-in-future eviction realizes the offline optimum. Ties beyond the finite horizon do not affect its cost. In the continuing process, evictions within an epoch need at most the current and next permutations. Only the initial fill contributes a transient to the average."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the frequency with which mandatory admission forces excess page transfers even for an optimal replacement algorithm with complete foresight.",
+        "deletion_test": "Independent permutations, a finite memory and the requirement that each requested page enter memory determine the optimum for every finite trace and its limiting expected cost.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Mohan et al. exploit one visit per item per shuffled epoch by retaining a fixed subset and bypassing misses. After the first epoch they obtain one hit per retained item.",
+        "move": "Presupposition inversion. Replace optional admission by classical demand paging while giving the replacement policy the entire future sequence.",
+        "why_the_question_follows": "The capacity bound survives the change, but mandatory admission can cost a hit even under full foresight. Its frequency measures the remaining cost of that single change."
+      },
+      "finite_checks": "For a full cache, the farthest-in-future rule incurs n−k misses if the first request hits and n−k+1 if it misses. After servicing one request there is always a previously served resident available to evict, since its next use is later than every unserved resident’s. Only the first request can force eviction of an unserved resident. Exact enumeration of the epoch-boundary chain (states are the k cached ranks in the current permutation, transitions average all n! next permutations) gives δ_{3,2}=1/9, δ_{4,2}=27/157 and δ_{4,3}=1/66. On the half-capacity diagonal δ_{6,3}=0.0322398646625 to the displayed precision. An elementary bound is δ_{n,k}≥2^(−nk)/(k+1): if the earliest absent rank is r>1, a fresh shuffle placing the r−1 pages already served in its first r−1 positions forces the earliest absent rank in the next epoch down by at least one. This event has probability 1/binom(n,r−1)≥2^(−n), and r≤k+1. The bound permits quadratic logarithmic decay but gives no matching positive rate. An independent enumeration over all possible next permutations gives a stationary excess of about 0.00176057405152 at n=8,k=4. Another transition check for k≥2 uses the two earliest cached ranks a1<a2. Put b=a2 when a1=1, otherwise b=a1. Given the current ranks, the next epoch starts with a miss with probability (b−2)/n: before rank b, the requests 1 through b−2 each leave a sole already-served resident that is discarded at the following miss. After rank b is served there are at least two already-served residents, so the page ranked first in the next permutation survives any later eviction. That page's position in this epoch is uniform.",
+      "nearest_prior_boundary": "Bélády identifies an optimal policy on each trace. Mohan et al. derive the exact k-hit benchmark with optional admission. Dryden et al. exploit a known shuffle seed for distributed caching and prefetching. The first gives an algorithm, the second gives the relaxed-model optimum, and the third studies multi-level I/O performance. None provides the decay law of excess strict-admission misses in independent full shuffles.",
+      "answer_criterion": "For every fixed α in (0,1), prove a quadratic logarithmic rate and identify it by a formula or evaluable variational problem. If that speed fails, give matching leading logarithmic asymptotics in the regimes of failure or prove that a single leading rate fails to exist. Finite transition tables and the limit of misses per request alone do not determine this quantity.",
+      "sources": [
+        {
+          "id": "doi:10.1147/sj.52.0078",
+          "first_author": "Belady",
+          "year": 1966,
+          "title": "A study of replacement algorithms for a virtual-storage computer",
+          "url": "https://doi.org/10.1147/sj.52.0078",
+          "location": "Optimal replacement on a given reference sequence"
+        },
+        {
+          "id": "doi:10.14778/3446095.3446100",
+          "first_author": "Mohan",
+          "year": 2021,
+          "title": "Analyzing and Mitigating Data Stalls in DNN Training",
+          "url": "https://doi.org/10.14778/3446095.3446100",
+          "location": "MinIO cache description and Figure 12"
+        },
+        {
+          "id": "doi:10.1145/3458817.3476181",
+          "first_author": "Dryden",
+          "year": 2021,
+          "title": "Clairvoyant Prefetching for Distributed Machine Learning I/O",
+          "url": "https://doi.org/10.1145/3458817.3476181",
+          "location": "Section 3, I/O access patterns"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Express Bélády’s rule as a Markov chain on the ranks resident at epoch boundaries. Identify which sequences of independent permutations can force the earliest missing rank to drift from order n to 1.",
+        "needs": "Exact small chains and a uniform probability bound or large-deviation proof.",
+        "first_result": "At half capacity, bound the probability of the first request missing from above by exp(−c n²) for some c>0, or exhibit more probable paths with a smaller exponent.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An agent can enumerate rank chains and test candidate estimates or entropy-minimizing paths."
+      }
+    },
+    {
+      "question": "After a tail cut between two prospective fission planes in an adult Schmidtea mediterranea, do the surviving trunk planes stay with their original tissue as the tail regenerates, or do they shift to the positions characteristic of the new body proportions?",
+      "alternatives": [
+        "Can shifting a flatworm’s tail tip move the boundaries at which its surviving trunk will later divide, even when the tissue that contained an old boundary is still present?",
+        "When the old and new body maps predict different sites of asexual fission, which map does a regenerating planarian follow?"
+      ],
+      "domain": "Biology - developmental patterning and planarian asexual reproduction",
+      "motivation": "Arnold and colleagues found mechanically weak transverse planes in adult flatworms. Their number changes with growth, starvation and regeneration. Normal spacing can be restored both when old boundaries survive and when the body positions a fresh series. These alternatives give different accounts of how an adult allocates its own tissue to future offspring.",
+      "presuppositions": [
+        "The target is the asexual strain of S. mediterranea in which compression planes have been shown to correspond to sites of transverse division.",
+        "A destructive map of one longitudinal half must predict the positions of its partner’s transverse planes. Test this by mapping both halves immediately in a calibration cohort.",
+        "Retained tissue must be recognizable across regeneration. Predictions from old tissue and current geometry must separate by more than the measured registration uncertainty.",
+        "A longitudinal-split-only control, an intact-width tail-cut control, equal feeding and random assignment of the surviving side are needed to distinguish realignment from effects specific to preparing a half-worm."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether future divisions of an adult flatworm are tied to old tissue or repositioned as its body axis changes.",
+        "deletion_test": "A surviving piece of trunk would retain or change its propensity to split at a given location during regeneration even if no map of the animal existed.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Arnold et al. found size-dependent distributions of fission planes. Move: presupposition inversion, dropping the assumption that restoration of the usual spacing identifies what happened to each old boundary. Why the question follows: a cut placed between boundaries shifts the body axis while marked trunk tissue survives.",
+      "nearest_prior_art": "Arnold et al. (2019) measured plane counts and distributions in growing, starving and amputated animals. Herath and Lobo (2020) modeled the location of a fission event from interacting morphogen patterns, including after anterior amputation. Neither followed individual mechanical boundaries in surviving tissue after a deliberately off-plane posterior cut. Their model predicts individual fission events, so test it against the actual next division only where its predicted position is distinct from tissue retention. Forsthoefel et al. (2011) tracked pre-existing gut tissue during remodeling.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-019-1478-7",
+          "first_author": "Arnold",
+          "year": 2019,
+          "title": "Wnt and TGFβ coordinate growth and patterning to regulate size-dependent behaviour"
+        },
+        {
+          "id": "doi:10.1016/j.jtbi.2019.110042",
+          "first_author": "Herath",
+          "year": 2020,
+          "title": "Cross-inhibition of Turing patterns explains the self-organized regulatory mechanism of planarian fission"
+        },
+        {
+          "id": "doi:10.1016/j.ydbio.2011.05.669",
+          "first_author": "Forsthoefel",
+          "year": 2011,
+          "title": "Stem cell-based growth, regeneration, and remodeling of the planarian intestine"
+        }
+      ],
+      "recommended_solving_method": "Map one longitudinal half immediately. Shorten its partner between planes and register old gut branches and adjacent body-wall landmarks independently of fission sites throughout recovery. Compress separate cohorts at successive times and film actual divisions in a parallel cohort. AI could use pilot body outlines to simulate the published reaction–diffusion model over the proposed cut positions and determine where its next-division prediction would differ measurably from retention.",
+      "answer_criterion": "For a pre-injury plane, predict its current site by tracking local tissue. Estimate the alternative site independently from animals with matching regenerated length and pharynx position. Select cases where these sites differ by at least four registration errors. Express the observed displacement from the tissue prediction as a fraction of the separation. An interval confined to the first quarter supports retention and bounds realignment. An interval in the last quarter supports resetting. Record intermediate positions, lost planes and new planes separately. Overlapping predictions cannot discriminate the mechanisms."
+    },
+    {
+      "question": "In idiopathic calcium oxalate stone disease, does a previously empty pit on a renal papilla preferentially harbor a new plaque-attached stone at follow-up compared with an equally large, initially stone-free patch of the same papilla with the same visible Randall’s plaque coverage?",
+      "alternatives": [
+        "Once a papillary pit is empty, is that patch more likely, less likely or equally likely to bear a subsequent attached calcium oxalate stone as comparable unpitted surface on the same papilla?",
+        "Do later attached calcium oxalate stones concentrate at the footprints left by earlier stones once local plaque coverage and position on the papilla are taken into account?"
+      ],
+      "domain": "Medicine - nephrolithiasis and renal papillary pathology",
+      "motivation": "An attached calcium oxalate stone can carry a piece of interstitial mineral plaque away when it detaches, leaving a shallow pit. The injury could expose a durable anchoring surface, or the departing stone could exhaust the local substrate. The sign of the association would show whether sites of previous injury tend to keep bearing attached stones or whether stones appear elsewhere on the same kidney tissue.",
+      "presuppositions": [
+        "The population is idiopathic calcium oxalate stone formers returning for clinically indicated same-kidney endoscopy. The endpoint counts stones remaining attached at reinspection and therefore depends on both formation and retention.",
+        "Use pits seen before manipulation in previously uninstrumented kidneys. Exclude dilated ducts, plugs, uncertain scars and patches subsequently contacted by a basket, biopsy or laser. Analyze pits created at documented stone removal separately.",
+        "Baseline visible plaque area, distance from the papillary tip, patch area and registration precision must overlap between pitted and unpitted sites. Visible plaque is an imperfect measure of mineral depth or epithelial integrity, so spatial enrichment alone would not establish causation."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the sites of earlier papillary injury concentrate subsequent attached calcium oxalate stones within the human kidney.",
+        "deletion_test": "A stone can grow and remain attached at an old pit or elsewhere on the papilla irrespective of whether either event is recorded.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: stones shed from interstitial plaque can leave pits that persist. Move: symmetry and its breaking, reversing the established temporal association from stone-to-pit to pit-to-subsequent-stone. Why the question follows: detachment could expose fresh substrate or deplete it, giving opposite spatial predictions for recurrence.",
+      "nearest_prior_art": "Borofsky et al. observed pit formation after stone detachment and matched 32 papillae from one patient across 330 days to show pit stability. Cohen et al. related plaque and pitting at papilla level and historical recurrence at patient level. Adamsky et al. proposed that repeated insult can change papillary contour. None compared the density of subsequent attachments in previously empty pits with that on flat plaque-bearing tissue.",
+      "sources": [
+        {
+          "id": "doi:10.1089/end.2018.0589",
+          "year": 2019,
+          "first_author": "Borofsky",
+          "title": "Association Between Randall’s Plaque Stone Anchors and Renal Papillary Pits"
+        },
+        {
+          "id": "doi:10.1089/end.2016.0537",
+          "year": 2017,
+          "first_author": "Cohen",
+          "title": "Endoscopic Evidence That Randall's Plaque is Associated with Surface Erosion of the Renal Papilla"
+        },
+        {
+          "id": "doi:10.1016/j.juro.2018.02.272",
+          "year": 2018,
+          "first_author": "Adamsky",
+          "title": "PD03-06 PLAQUE, PITTING, CONTOUR LOSS - A PATHOGENETIC SEQUENCE IN RENAL PAPILLAE OF IDIOPATHIC CALCIUM STONE FORMERS"
+        }
+      ],
+      "recommended_solving_method": "Use serial video from clinically indicated procedures. Register surfaces from independent papillary landmarks with pits and stones masked. Check registration error against pit diameter before including a matched pair. Require sufficient visibility at both procedures and stone-free surfaces at baseline. Image analysis can assess registration and the attainable number of informative pairs if a cohort shares paired images.",
+      "answer_criterion": "Freeze baseline pit footprints and equal-area flat patches before viewing follow-up stones. At reinspection locate the center of each new attachment and corroborate attachment to plaque from the removed stone when feasible. Estimate a paired risk ratio within papillae with uncertainty clustered by patient and follow-up interval reported. An interval wholly within 0.8–1.25 would rule out a large spatial preference among reinspected patients. Enrichment and depletion have opposite implications. Stones formed and shed between observations fall outside this endpoint."
+    },
+    {
+      "question": "In PSR B1957+20, does a brief excursion of the interpulse from its Low to its High radio state and back produce the same time-integrated main-pulse change per unit interpulse change as a long excursion, or does this response fall when the excursion ends within the measured 25 ms lag between the two pulse components?",
+      "alternatives": [
+        "Can an interpulse episode that lasts fewer than fifteen rotations leave the full signature of a mode change in the main pulse after the interpulse has already returned to its Low state?",
+        "Does the main-pulse response to a short High-state episode lose integrated amplitude, or simply arrive later and spread over more rotations?"
+      ],
+      "domain": "Physics - neutron-star magnetospheres and pulsar radio emission",
+      "motivation": "Mahajan and colleagues found that changes in the interpulse of this 1.6 ms pulsar lead changes in its main pulse by about 25 ms. They determined the lag by pooling the time series. Their transition rule omitted excursions that turn back before reaching the other established state. A delayed copy and a response that requires a sustained change can both give this average lag. Short excursions separate their predictions even when the main pulse is too faint to classify on a single rotation.",
+      "presuppositions": [
+        "The High and Low states refer to the two observed radio profiles. An excursion must resemble the sustained High state in interpulse shape and polarization after allowing for overall brightness fluctuations. Its occurrence at short durations needs to be established independently of the main pulse.",
+        "Both phase windows have a reproducible, nonzero profile contrast between long High and Low intervals. Observations can resolve individual rotations outside eclipse and estimate how frequently short excursions are confused with pulse-to-pulse variations.",
+        "The comparison concerns the emergent radio patterns. A duration dependence could arise from locally varying radio emissivity or from a common driver with different responses in the two regions. Inferring a causal propagation path would require additional evidence."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the coupling of the two pulse components of a neutron star during a change of magnetospheric state, specifically whether brief state excursions lose their main-pulse counterpart.",
+        "deletion_test": "The pulsar would continue to switch radio states and emit radiation at each rotational longitude if every observation, telescope and analysis protocol disappeared. The relative changes could be measured anew.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Mahajan et al. measured a roughly fifteen-rotation lag between the main-pulse and interpulse state changes in PSR B1957+20. They also found that the state durations span a wide range.",
+        "move": "Pattern continuation. Follow a change of state down to episodes whose duration is shorter than the lag between components.",
+        "why_the_question_follows": "A delayed signal can arrive after its apparent source has returned to baseline. If short events instead fail to change the second component, integrating across the full delayed response can distinguish suppression from pulse broadening."
+      },
+      "significance": "The mean lag is consistent with both faithful transmission and a delayed global response that accompanies only sustained local changes. A strong deficit would rule out every fixed linear delay-and-smoothing model of these two state coordinates at the tested amplitudes. Preserved area would constrain activation models that discard short episodes, even if their detailed waveforms are too weak to recover individually.",
+      "null_prediction": "For a fixed linear response m[n] = sum_k h[k] i[n-k], summing a baseline-subtracted isolated episode and its entire tail gives sum_n m[n] = (sum_k h[k]) (sum_n i[n]). Delay and temporal smoothing change the shape while preserving this ratio. This yields R = 1 for matched episode amplitudes when the same response applies at both durations.",
+      "novelty_search": "Searched the source name with interpulse excursions, failed transitions, main-pulse lag, mode duration and response amplitude, and searched other interpulsars for short mixed modes, partial nulls and communication across emission regions. The nearest results address time-averaged lags, component coexistence or short versus long nulls. None of the located studies formulated a duration test of the preserved response area.",
+      "recommended_solving_method": {
+        "method": "Use rotation-resolved radio observations away from the binary eclipse. Learn High and Low pulse-shape and circular-polarization templates on long, separate training intervals. Select excursion boundaries using only the interpulse in one set of interleaved frequency channels. Use the other channels to measure the interpulse area and confirm the High-state morphology, and keep the main-pulse measurements blinded to selection. Fit and test the full response tail on long events, require isolated excursions with flanking Low intervals, and repeat at longer integration windows to bound missed area. Match observing conditions and event amplitude across lengths. Calibrate duration errors and false-short-event contamination with injected fixed-gain excursions, unaltered Low segments and off-pulse noise. Repeat in independent observing sessions.",
+        "needs": "High-time-resolution polarimetric records with sufficient sensitivity and exposure to distinguish brief High-like interpulses from single-pulse fluctuations. A new off-eclipse observing campaign may be needed.",
+        "first_result": "Demonstrate reproducible 5–15-rotation excursions in withheld interpulse channels and recover their expected integrated gain in blind, known-delay signal injections before unblinding the main pulse.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An agent can implement the event-selection, noise and injection analyses on available calibrated recordings. Additional telescope observations depend on the number of usable short excursions."
+      },
+      "answer_criterion": "Define a signed state coordinate in each pulse component by projecting its radio profile onto the difference between its long High and Low templates. Normalize each to zero in Low and one in High. For isolated Low–High–Low excursions of a given duration, let G be the sum of baseline-subtracted main-pulse coordinates across all events and their response tails, divided by the corresponding interpulse sum. Compare R = G(5–15 rotations) / G(60–150 rotations), matching the interpulse amplitude and profile shape. A reproducible upper 95% confidence bound below 0.5 would establish at least a twofold loss. An interval contained in [0.8, 1.2] would exclude a loss above 20% over these durations. Intermediate estimates quantify partial suppression. If the short excursions cannot be established above the false-event background, report their rate limit and leave R unresolved. Measure false detections arising from broadband pulse variations in addition to receiver noise, since even interleaved channels can share astrophysical intensity fluctuations.",
+      "sources": [
+        {
+          "id": "doi:10.3847/2041-8213/aae713",
+          "first_author": "Mahajan",
+          "year": 2018,
+          "title": "Mode Changing and Giant Pulses in the Millisecond Pulsar PSR B1957+20",
+          "distinction": "Measures the aggregate lag, the duration distribution and giant-pulse properties. Section 3.1 and its footnote describe a transition rule excluding turnbacks. Section 3.3 estimates the lag across the full time series. Neither gives the duration-dependent integrated counterpart of a brief excursion."
+        },
+        {
+          "id": "doi:10.1111/j.1365-2966.2012.21985.x",
+          "first_author": "Latham",
+          "year": 2012,
+          "title": "Modal sequencing and dynamic emission properties of an 8-h Giant Metrewave Radio Telescope observation of pulsar B1822−09",
+          "distinction": "Identifies simultaneous precursor and interpulse emission during and outside switches in B1822−09, establishing a nearby precedent for briefly mixed modes. It tests component coexistence and modulation, without measuring whether delayed response area is preserved across short and long episodes."
+        },
+        {
+          "id": "doi:10.1111/j.1365-2966.2010.17114.x",
+          "first_author": "Kloumann",
+          "year": 2010,
+          "title": "On the long and short nulls, modes and interpulse emission of radio pulsar B1944+17",
+          "distinction": "Distinguishes short gaps in the observed beam from longer cessations of emission. The proposed contrast uses two emitting states, matches the excursion morphology, and integrates the second component after the first returns to baseline."
+        }
+      ]
+    }
+  ]
+}
