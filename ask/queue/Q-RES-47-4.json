@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-47-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In people with persistent negative dysphotopsia after cataract surgery, does the",
+  "statement": "In people with persistent negative dysphotopsia after cataract surgery, does the darkness of the shadow in the part of the visual field seen only by the operated eye change when the two eyes exchange perceptual dominance in central vision?",
+  "inputs": {
+    "candidate": {
+      "question": "In people with persistent negative dysphotopsia after cataract surgery, does the darkness of the shadow in the part of the visual field seen only by the operated eye change when the two eyes exchange perceptual dominance in central vision?",
+      "alternatives": [
+        "With light entering both eyes held steady, can a switch in which eye's central image is perceived alter a postoperative shadow beyond the fellow eye's field?",
+        "Does the far-temporal component of unilateral negative dysphotopsia wax and wane with spontaneous central binocular rivalry?"
+      ],
+      "domain": "Medicine - ophthalmology and binocular vision",
+      "motivation": "Covering the periphery of the fellow eye can reduce a shadow seen after lens implantation. A separate study found that interference produced by a translucent patch spared the far-temporal region seen by one eye alone. A change in the postoperative shadow during spontaneous switches of central dominance would distinguish perceptual state from the physical change in illumination introduced by an occluder.",
+      "presuppositions": [
+        "The participants have unilateral persistent negative dysphotopsia and can repeatedly locate part of their shadow beyond their individually mapped binocular overlap. Ocular examination excludes a separate cause for that defect.",
+        "Each eye can sustain central fixation and perceive its assigned image during rivalry. The apparent darkness of the shadow can be matched reliably during dominance periods.",
+        "Central images can be exchanged between the eyes across blocks while holding their luminance and the peripheral scene constant and monitoring gaze and pupil diameter."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether eye-specific perceptual dominance modulates a postoperative visual symptom outside binocular overlap.",
+        "deletion_test": "The patient's optics and visual pathways would still determine the darkness of the shadow as dominance switches.",
+        "result": "Pass"
+      },
+      "answer_test": "Map the shadow and each eye's field separately. Present different stationary images centrally, one to each eye. At unpredictable prompts obtain a darkness match for the shadow and identify the dominant central image. Swap image identities between eyes across blocks and match gaze and pupil diameter. Estimate the within-person change in matched darkness between dominance states. A shift that follows eye identity across swaps supports modulation. A matched real shadow at a clear location of the operated eye distinguishes a general change in contrast perception from an additional change specific to the symptom. An interval for the symptom shift contained within one independently measured contrast-discrimination threshold in either direction excludes a perceptible average shift in this subgroup.",
+      "significance": "The comparison tests whether a state of binocular vision can change a persistent consequence of lens implantation at a location receiving input from only one eye. A precise null would limit this explanation even in patients whose peripheral shadow is readily visible.",
+      "closest_work": [
+        {
+          "id": "doi:10.1097/j.jcrs.0000000000000001",
+          "first_author": "Masket",
+          "year": 2020,
+          "title": "Binocular Goldmann visual field testing of negative dysphotopsia",
+          "distinction": "The authors compared visual fields with both eyes open and with a peripherally occluding lens on the fellow eye. Occlusion changes the input. Spontaneous dominance switches allow the retinal images to remain constant."
+        },
+        {
+          "id": "doi:10.1038/eye.1993.182",
+          "first_author": "Ellingham",
+          "year": 1993,
+          "title": "Visual disturbance of the uncovered eye in patients wearing an eye patch",
+          "distinction": "Interference from a translucent colored occluder spared the monocular crescent. The study concerned patch-induced interference, without a pre-existing postoperative shadow or central dominance switches at fixed input."
+        }
+      ]
+    },
+    "area": "Medicine - ophthalmology and binocular vision"
+  },
+  "distinct_from_units": [
+    "Q-GEN-47"
+  ],
+  "statement_sha256": "e0efba74a6e7bd5012fb31f5ec6df12ee7443a805c3752778bceb656e15f6611"
+}

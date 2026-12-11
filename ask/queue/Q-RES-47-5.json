@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-47-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In freely suspended smectic-A films of 8CB two to eight molecular layers thick, ",
+  "statement": "In freely suspended smectic-A films of 8CB two to eight molecular layers thick, are two touching islands that each add one layer more likely to remain unfused for one second on every odd-layer film than on either neighboring even-layer thickness?",
+  "inputs": {
+    "candidate": {
+      "question": "In freely suspended smectic-A films of 8CB two to eight molecular layers thick, are two touching islands that each add one layer more likely to remain unfused for one second on every odd-layer film than on either neighboring even-layer thickness?",
+      "alternatives": [
+        "For a pair of single-extra-layer islands in 8CB, does the probability of a one-second stall before fusion peak at film thicknesses of three, five and seven layers relative to the even thicknesses on either side?",
+        "When two equally sized one-layer islands touch in a free-standing 8CB film, does adding a background layer alternately raise and lower the probability that the islands stay distinct for the next second, with higher probabilities at odd thicknesses from two through eight?"
+      ],
+      "domain": "Physics - soft condensed matter and liquid-crystal defects",
+      "motivation": "Two smectic islands can touch for seconds before merging. Their terminating layers may have to align across the contact. An island one layer taller than an even-layer film has one central layer. An island one layer taller than an odd-layer film has two central layers related by reflection. If independent islands favor those central positions and retain their choices through contact, only the latter geometry can put the two favored terminations at different depths. Rapid rearrangement would erase the proposed alternation.",
+      "presuppositions": [
+        "8CB is in its ordinary smectic-A phase at 22 °C, with the same gas at both free surfaces and no applied field.",
+        "Pairs of separate, approximately equal-radius islands can be prepared or selected with exactly one excess layer each on each specified background and held together for at least one second. Their layer counts and initial contact can be resolved before drainage removes either island.",
+        "The two central positions in an even-layer island are geometrically related by reflection. Localization at those depths, the lifetime of that localization and the resulting sign of the fusion contrasts are hypotheses."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the number of molecular layers controls fusion between two defects in a liquid-crystal film. One observation is a pair of islands meeting.",
+        "deletion_test": "The touching smectic islands and their molecular layers would still determine when fusion begins if every paper, database and protocol disappeared.",
+        "result": "Pass"
+      },
+      "answer_test": "At 22 °C use reflectivity to count layers, then bring independent pairs of roughly 20-micrometre-radius islands together under the same weak calibrated lateral force, with consistent approach speed and film age. Mark contact from the first optically resolved meeting of the two boundaries under sustained approach, with the same resolution and timing criteria at every thickness, and mark fusion from growth of the connecting bridge. Include prompt mergers. For each background N from 2 through 8, estimate p(N), the probability of no fusion by one second, across independent films. The prediction is p(N)>p(N−1) and p(N)>p(N+1) for N=3,5,7. Report simultaneous uncertainty for all six differences. A resolved failure of any inequality refutes the stated pattern. An unresolved contrast leaves it open.",
+      "significance": "An alternation would establish a thickness-parity effect and motivate checking directly where the terminating layers sit. Its absence to a tight bound would limit explanations of the waiting time based on slow alignment of centrally localized single-layer defects.",
+      "closest_work": [
+        {
+          "id": "doi:10.1002/cphc.202400166",
+          "first_author": "Christoph Klopp",
+          "year": 2024,
+          "title": "Coarsening of Quasi Two-Dimensional Emulsions Formed by Islands in Free-Standing Smectic Films",
+          "distinction": "The authors observed prolonged contact and proposed that edge dislocations at different depths must rearrange before fusion. They suggested thicker islands might take longer. They did not predict or test alternating collision outcomes for islands with one excess layer as the background gains successive layers."
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.3.033143",
+          "first_author": "Z. H. Nguyen",
+          "year": 2021,
+          "title": "Coalescence of islands in freely suspended smectic films",
+          "distinction": "The authors brought 8CB islands together optically on two- to eight-layer films, noted delayed fusion and measured bridge growth after fusion began. They did not compare contact-to-fusion probabilities across odd and even background layer counts."
+        }
+      ]
+    },
+    "area": "Physics - soft condensed matter and liquid-crystal defects"
+  },
+  "distinct_from_units": [
+    "Q-GEN-47"
+  ],
+  "statement_sha256": "b62af722bb9cc97d9f0354b7efb5ff1ae1e01b684d8fedbd257eb9add6515e78"
+}

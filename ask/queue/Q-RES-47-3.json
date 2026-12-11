@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-47-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a drying sorus of the golden polypody fern, can the recoil of one spore capsu",
+  "statement": "In a drying sorus of the golden polypody fern, can the recoil of one spore capsule trigger cavitation in a neighboring, noncontacting capsule through the tissue supporting their stalks?",
+  "inputs": {
+    "candidate": {
+      "question": "In a drying sorus of the golden polypody fern, can the recoil of one spore capsule trigger cavitation in a neighboring, noncontacting capsule through the tissue supporting their stalks?",
+      "alternatives": [
+        "Does a mechanical pulse transmitted through the leaf advance the moment a second spore capsule fires in Phlebodium aureum?",
+        "At the same degree of drying, is a fern capsule more likely to cavitate immediately after its neighbor recoils if their stalks still transmit the mechanical impulse?"
+      ],
+      "domain": "Biology - plant biomechanics and fern reproduction",
+      "motivation": "Several water-filled cells in a single capsule can cavitate almost together and release its bent annulus, the ring of cells that opens the capsule. Each capsule sits on a stalk in a cluster called a sorus. The support shared by those stalks provides a possible route for one capsule to set off another even when their walls do not touch.",
+      "presuppositions": [
+        "The target is mature Phlebodium aureum, also published as Polypodium aureum. Distinct loaded capsules in a sorus can be identified before either fires.",
+        "Annulus curvature and drying history give an estimate of each capsule's loading. The first bubble in a recipient can be distinguished from passive movement of its stalk.",
+        "Mechanical transmission between stalk bases can be measured and attenuated while retaining comparable donor recoil, recipient loading and exposure to air."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether an impulse passing through fern tissue can couple the timing of cavitation in separate reproductive organs.",
+        "deletion_test": "The attached fern capsules and their support would still determine when water in each annulus cavitates.",
+        "result": "Pass"
+      },
+      "answer_test": "For pairs of separated capsules on the same sorus, record the donor's recoil, the impulse reaching the recipient stalk, and the first bubble in the recipient. Estimate the excess probability of recipient cavitation within 5 milliseconds of recoil over matched times at the same annulus curvature and drying rate. Compare a damped mechanical path with a sham, verifying attenuation at the recipient and excluding direct impacts. A reproducible excess that disappears with attenuation supports triggering through tissue. An upper confidence bound below one extra firing per 100 donor events would exclude frequent triggering in this regime.",
+      "significance": "A positive result would make the sorus a mechanically coupled reproductive structure. A tight upper bound would support treating its capsules as independent threshold elements under common drying conditions at this timescale.",
+      "closest_work": [
+        {
+          "id": "doi:10.1098/rsif.2015.0930",
+          "first_author": "Llorens",
+          "year": 2016,
+          "title": "The fern cavitation catapult: mechanism and design principles",
+          "distinction": "The authors quantified the dynamics of a single capsule in this species and discussed how cavitation might propagate among cells of its own annulus. The proposed event begins in one capsule and ends in another."
+        },
+        {
+          "id": "doi:10.1371/journal.pone.0138495",
+          "first_author": "Poppinga",
+          "year": 2015,
+          "title": "Sporangium Exposure and Spore Release in the Peruvian Maidenhair Fern (Adiantum peruvianum, Pteridaceae)",
+          "distinction": "In another fern, the authors filmed attached capsules bouncing after recoil and suggested nearby structures might alter that bounce. Their outcome was motion of an already discharged capsule. Here the outcome is the first cavitation in a still-loaded neighbor."
+        }
+      ]
+    },
+    "area": "Biology - plant biomechanics and fern reproduction"
+  },
+  "distinct_from_units": [
+    "Q-GEN-47"
+  ],
+  "statement_sha256": "cdeae85ff04dbb9001cb42a3f4ef52d73cdca07b6a987f326ed700c49db2fc23"
+}

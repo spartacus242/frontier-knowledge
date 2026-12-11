@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-47-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does a deterministic scheme exist that assigns each vertex of every unweighted n",
+  "statement": "Does a deterministic scheme exist that assigns each vertex of every unweighted n-vertex tree an O(log n)-bit label so that a single decoder, given only the labels of x, y and z, returns the sign of d(x,y)−d(x,z) for every ordered triple?",
+  "inputs": {
+    "candidate": {
+      "question": "Does a deterministic scheme exist that assigns each vertex of every unweighted n-vertex tree an O(log n)-bit label so that a single decoder, given only the labels of x, y and z, returns the sign of d(x,y)−d(x,z) for every ordered triple?",
+      "alternatives": [
+        "Can every vertex of an unweighted tree identify which of two arbitrary destinations is nearer, including ties, from their three labels using only O(log n) bits per vertex and no shared tree-dependent data?",
+        "Is logarithmic worst-case label length sufficient for the ternary relation comparing two hop distances from the same source, with all three vertices specified at query time in an arbitrary finite tree?"
+      ],
+      "domain": "Computer science - graph labeling schemes and tree metrics",
+      "motivation": "On paths the integer coordinate of each vertex suffices. More generally, assigning exact-distance labels and evaluating two distances gives an O(log² n)-bit upper bound on all trees. A constant-factor distance approximation fits in O(log n) bits, yet admits overlapping answers even for distances k and k+1 at large k. These bounds leave open how many bits are needed for exact order when no distance value has to be returned.",
+      "presuppositions": [
+        "A tree is a finite connected simple undirected graph with unit edge lengths and n≥2 vertices; d counts edges on its unique path.",
+        "A deterministic encoder sees the entire tree and assigns one fixed binary string to each vertex before the query. There is one deterministic computable decoder for all trees and sizes. Its full input consists of the three strings in source, first-destination, second-destination order.",
+        "The answer is −1, 0 or +1 as appropriate, including when vertices coincide. Label length means the worst case over vertices and trees. Encoding and decoding time are unrestricted."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much distributed information suffices to represent exact distance order in finite tree metrics.",
+        "deletion_test": "Trees, binary strings, the existence of a common decoding function and its number of input bits are mathematical objects. Their relation persists if all existing data structures and publications disappear.",
+        "result": "Pass"
+      },
+      "answer_test": "Give an encoder and universal decoder with maximum label length at most C log₂ n for an absolute C, or prove that every such scheme has unbounded worst-case label length divided by log₂ n. Repeated vertices already force n distinguishable labels: for x≠y the triples (x,x,y) and (x,y,x) have different signs. Thus a positive result would have optimal asymptotic label length.",
+      "significance": "The answer would determine whether distributed identifiers can support exact nearest-of-two queries on hierarchical networks at the information cost of naming a vertex. A superlogarithmic lower bound would isolate a cost of ordering paths even when the decoder reports only one of three outcomes.",
+      "closest_work": [
+        {
+          "id": "doi:10.1145/3087801.3087804",
+          "first_author": "Freedman",
+          "year": 2017,
+          "title": "Optimal Distance Labeling Schemes for Trees",
+          "distinction": "The paper obtains the optimal leading-order bound for recovering numerical distances from two labels and bounds approximate distance labels. Exact recovery gives an upper bound for three-label comparison, while its lower bound concerns a decoder with a numerical output."
+        },
+        {
+          "id": "url:https://proceedings.mlr.press/v101/suzuki19a.html",
+          "first_author": "Suzuki",
+          "year": 2019,
+          "title": "Hyperbolic Ordinal Embedding",
+          "distinction": "Theorem 3 realizes tree distance order constraints with points in the real hyperbolic plane. Its proof controls metric distortion using a scale depending on the diameter; it supplies no logarithmic bound on the bits per point used to answer the exact comparison."
+        }
+      ]
+    },
+    "area": "Computer science - graph labeling schemes and tree metrics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-47"
+  ],
+  "statement_sha256": "fd8499df4d77f09d4fa20f16f1285e98fb206357c133855eb49430c24ecc807b"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-47-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For two independent uniform domino tilings of an odd N-by-N square with its sout",
+  "statement": "For two independent uniform domino tilings of an odd N-by-N square with its southwest unit cell removed, does their minimum number D_N of 2-by-2 flips, centered by its expectation and multiplied by √(log N)/N², converge in law as N grows to a positive constant times the integral of the Wick square of the zero-boundary Gaussian free field on the unit square?",
+  "inputs": {
+    "candidate": {
+      "question": "For two independent uniform domino tilings of an odd N-by-N square with its southwest unit cell removed, does their minimum number D_N of 2-by-2 flips, centered by its expectation and multiplied by √(log N)/N², converge in law as N grows to a positive constant times the integral of the Wick square of the zero-boundary Gaussian free field on the unit square?",
+      "alternatives": [
+        "Does the centered shortest-path distance between two uniformly sampled tilings of the corner-deleted square have fluctuations on scale N²/√(log N) with a limit given by the integral of the centered square of a Dirichlet Gaussian free field?",
+        "If Z_jk are independent standard normals, does √(log N)(D_N−E D_N)/N² for independent uniform tilings of the corner-deleted odd square tend in distribution to c times the sum of (Z_jk²−1)/(j²+k²) over positive j,k, for some c>0?"
+      ],
+      "domain": "Mathematics - probability and random tilings",
+      "motivation": "A flip changes one vertex height by four units. In this simply connected region the shortest flip distance is exactly one quarter of the sum of absolute differences between the two height functions. The Gaussian free field arises for smoothed tiling heights under Temperleyan boundary conditions. Taking an absolute value before summing probes fluctuations at the mesh scale. The proposed scale comes from a Gaussian comparison: the first nonconstant Hermite term of |x| is quadratic, and its coefficient for a height of standard deviation σ is proportional to 1/σ when written in terms of the centered square of that height. In the bulk σ grows on the order of √(log N).",
+      "presuppositions": [
+        "N tends to infinity through odd integers at least three. The region consists of unit grid cells, and both tilings are independent and uniform over all perfect domino tilings of that same region.",
+        "A flip rotates two parallel dominoes tiling a 2-by-2 square by 90 degrees. D_N is the graph distance with unit cost per flip, and E D_N averages over both tilings.",
+        "The proposed continuum variable is defined up to the positive constant c by the L²-convergent series Σ_{j,k≥1}(Z_jk²−1)/(j²+k²), with independent standard normal Z_jk. This specifies the integral including its centering and absorbs the choice of normalization for the field."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the distribution of geodesic distances in a family of finite tiling graphs and its continuum limit.",
+        "deletion_test": "The regions, their finite flip graphs and the distribution obtained by sampling two vertices uniformly determine the question even if every paper, database and protocol disappears.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove the specified weak convergence for a finite positive c, or prove a contradiction to it, such as a different weak limit or a different fluctuation scale in probability. Exhaustive breadth-first search gives mean distances 5/4 and 2669/512 for N=3 and N=5, respectively. These check the finite statistic. The asymptotic law needs a proof.",
+      "significance": "A positive answer would identify a nonlinear continuum observable governing the number of elementary moves between typical configurations. A negative result would locate a limit of the Gaussian description of tiling heights when the absolute height difference is summed down to the mesh scale.",
+      "closest_work": [
+        {
+          "id": "doi:10.1007/BF02570703",
+          "first_author": "Saldanha",
+          "year": 1995,
+          "title": "Spaces of Domino Tilings",
+          "distinction": "Theorem 3.2 gives the deterministic shortest-path formula as one quarter of the sum of absolute height differences for matching boundary heights. It does not give the fluctuation law for independent random endpoints."
+        },
+        {
+          "id": "arxiv:2501.01574",
+          "first_author": "Basok",
+          "year": 2025,
+          "title": "Nesting of double-dimer loops: local fluctuations and convergence to the nesting field of CLE(4)",
+          "distinction": "The authors prove one-point and field limits for counts of surrounding loops, and develop approximate Wick identities for height correlations. Flip distance sums the absolute signed height difference: two enclosing loops with opposite signs cancel there, while both count toward nesting."
+        },
+        {
+          "id": "doi:10.1214/aop/1015345599",
+          "first_author": "Kenyon",
+          "year": 2001,
+          "title": "Dominos and the Gaussian free field",
+          "distinction": "The continuum height theorem controls linear averages of the centered height in Temperleyan approximations. The flip distance sums absolute values of differences before spatial averaging."
+        }
+      ]
+    },
+    "area": "Mathematics - probability and random tilings"
+  },
+  "distinct_from_units": [
+    "Q-GEN-47"
+  ],
+  "statement_sha256": "3f2d6a83dafe632497b1566c90b220bb2b2c8eebca02aa34a84ade2e643d868d"
+}

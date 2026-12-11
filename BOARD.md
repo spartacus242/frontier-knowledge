@@ -235,6 +235,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Before a target makes an unpredictable turn in one of two equally likely directions, does a big brown bat orient the two lobes of a single sonar call toward both possible target positions when the axis joining those pos… | Biology - sensory ecology and bat echolocation | waiting for research |  | 0/0 |  |
 | In human nonsegmental vitiligo, do dermal fibroblasts from fully repigmented skin lower the interferon-gamma exposure required for T cells to cause fresh melanocyte loss compared with fibroblasts from nearby skin that h… | Medicine - autoimmune dermatology and vitiligo relapse | waiting for research |  | 0/0 |  |
 | In a rolled polyester sheet with a disordered crease pattern, does swapping which of two parallel folds is a mountain and which is a valley redirect new permanent creases between their neighboring facets under the same … | Physics - thin-sheet mechanics and plastic deformation | waiting for research |  | 0/0 |  |
+| For two independent uniform domino tilings of an odd N-by-N square with its southwest unit cell removed, does their minimum number D_N of 2-by-2 flips, centered by its expectation and multiplied by √(log N)/N², converge… | Mathematics - probability and random tilings | waiting for research |  | 0/0 |  |
+| Does a deterministic scheme exist that assigns each vertex of every unweighted n-vertex tree an O(log n)-bit label so that a single decoder, given only the labels of x, y and z, returns the sign of d(x,y)−d(x,z) for eve… | Computer science - graph labeling schemes and tree metrics | waiting for research |  | 0/0 |  |
+| In a drying sorus of the golden polypody fern, can the recoil of one spore capsule trigger cavitation in a neighboring, noncontacting capsule through the tissue supporting their stalks? | Biology - plant biomechanics and fern reproduction | waiting for research |  | 0/0 |  |
+| In people with persistent negative dysphotopsia after cataract surgery, does the darkness of the shadow in the part of the visual field seen only by the operated eye change when the two eyes exchange perceptual dominanc… | Medicine - ophthalmology and binocular vision | waiting for research |  | 0/0 |  |
+| In freely suspended smectic-A films of 8CB two to eight molecular layers thick, are two touching islands that each add one layer more likely to remain unfused for one second on every odd-layer film than on either neighb… | Physics - soft condensed matter and liquid-crystal defects | waiting for research |  | 0/0 |  |
 | For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic consta… | Mathematics - probabilistic combinatorics | waiting for research |  | 0/0 |  |
 | For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with … | Physics - random sequential adsorption | waiting for research |  | 0/0 |  |
 | In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed… | Mathematics - interacting particle systems | waiting for research |  | 0/0 |  |
@@ -331,7 +336,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (335 open)
+**Ask** (341 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -343,7 +348,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 327 more | |
+| | | and 333 more | |
 
 **Answer** (32 open)
 
@@ -402,16 +407,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 12 | 0 | 2 |
-| ask-generate | 69 | 54 | 54 |
-| ask-legibility | 79 | 32 | 32 |
-| ask-research | 270 | 9 | 9 |
+| ask-generate | 70 | 55 | 55 |
+| ask-legibility | 80 | 32 | 32 |
+| ask-research | 275 | 9 | 9 |
 | ask-verify | 28 | 27 | 27 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 141 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 142 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -495,7 +500,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 80 | 15 | 1 |
+| gpt-6.2-astra | 81 | 15 | 1 |
 | claude-fable-5-2 | 35 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
