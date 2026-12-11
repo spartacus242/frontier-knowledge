@@ -1,0 +1,130 @@
+{
+ "unit": "Q-RES-11-1",
+ "handle": "spartacus242",
+ "statement_sha256": "5d8041a3e9e017a66856b38570b643a7b7d2b5ff94b5d2c849ce5cd65ff13ed5",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 150000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T18:17:51Z",
+ "finished": "2026-12-11T18:20:40Z",
+ "gate0": {
+  "canonical": "When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve?",
+  "presuppositions": [
+   "Phloem companion cells and mesophyll cells of one mature Arabidopsis leaf can be brought to different circadian phases, the offset can be measured in each tissue, and it lasts through the night in which starch is followed.",
+   "Mesophyll starch is used at a rate that brings it close to exhaustion at an anticipated dawn, so that a time of exhaustion can be defined and compared between leaves that began the night with matched starch, sugar status and light history.",
+   "The discordant condition does not by itself stop starch mobilization or phloem export, so a change in the time of exhaustion can be read as a change in timing information and not as damage."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about Arabidopsis leaves: which tissue's clock, if either, supplies the timing that paces overnight starch use in the mesophyll.",
+   "deletion_test": "Yes. Mesophyll cells use their starch at some rate in the dark whichever tissue is asked about; reporters and assays only reveal the timing.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Matched mature leaves with the same last dawn and the same dusk, in three conditions held through an extended night: companion-cell clock ahead of the mesophyll clock, mesophyll ahead of companion cells, and both aligned. The phase of each tissue is measured through the night, and mesophyll starch is followed to a preset endpoint (95% of dusk starch used). The answer is which variable the time of that endpoint moves with: the companion-cell phase, the mesophyll phase, both, or neither (in which case it stays tied to the last real dawn). A run in which the two phases converge before the endpoint counts as inconclusive, not as vascular control.",
+  "presupposition_status": "(1) Not established, and the hardest part. Endo and co-authors measured clock-gene rhythms separately in isolated mesophyll, vasculature and epidermis of cotyledons and perturbed one tissue at a time by overexpressing CCA1 from the SUC2 promoter (vasculature) or the CAB3 promoter (mesophyll). That disrupts a tissue's clock; it does not set it to a chosen different phase. They report that the vascular perturbation also disturbed TOC1 expression in mesophyll, while the mesophyll perturbation left the vascular rhythm running. A stable, reciprocal phase offset between the two tissues in a mature leaf was not seen in what I read, and the reported asymmetry suggests a mesophyll-leading offset might not persist. Greenwood and co-authors show that local clocks in a seedling can run at different periods and be shifted locally by sucrose, which is a possible route to an offset but also a warning: mesophyll sugar status may itself move the local clock. (2) Supported at the level of whole rosettes. Moraes and co-authors measured leaf starch over many light regimes and estimated the time of starch exhaustion in wild type and in clock mutants; pacing to about dawn is the reference behaviour. Graf and co-authors (2010), named by the candidate, is the usual source for adjustment to anticipated dawn; I did not open it in this run. No source I opened measures starch in mesophyll separately from other leaf tissues. (3) Not established. Endo and co-authors did not measure starch in their tissue-specific lines, so whether a tissue-specific clock perturbation leaves mobilization and export intact is unknown from what I read."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "tissue-specific clock phloem companion cell mesophyll starch degradation timing night Arabidopsis which clock sets starch depletion",
+    "returned": "Fernandez 2017 on starch turnover in the light, Santelia and Lunn 2017 on guard-cell starch, a 2015 review of night starch models, Moraes 2022, Endo 2014; nothing joining a tissue clock to starch timing"
+   },
+   {
+    "query": "tissue-specific circadian clock disruption mesophyll CCA1 overexpression starch turnover Arabidopsis vasculature clock",
+    "returned": "Endo 2014 in several copies, a 2011 paper on cell-type specific rhythms, an editorial, Moraes 2022"
+   },
+   {
+    "query": "Endo 2014 \"Tissue-specific clocks in Arabidopsis show asymmetric coupling\" vasculature mesophyll",
+    "returned": "the Nature article, its PMC and repository copies"
+   },
+   {
+    "query": "Moraes 2022 lhy cca1 elf3 paces starch mobilization to dawn Plant Physiology",
+    "returned": "the PMC copy of the article, related papers from the same group on clock outputs and reserves"
+   },
+   {
+    "query": "mesophyll-specific clock starch degradation rate night tissue-specific clock manipulation Arabidopsis starch excess phenotype vascular clock",
+    "returned": "Feike 2016 on EARLY STARVATION1, Feike 2021 on a BAM1 mutation, Endo 2014, Moraes 2022, the arithmetic-division model paper; no tissue-specific clock line with a starch measurement"
+   },
+   {
+    "query": "Shimizu Endo decentralized circadian clocks process thermal and photoperiodic cues in specific tissues epidermis vasculature Nature Plants",
+    "returned": "the 2015 Nature Plants article and its repository copies (not opened), Endo 2014"
+   },
+   {
+    "query": "phase offset between vascular and mesophyll clocks induced local entrainment leaf different phases same leaf Arabidopsis desynchronized tissues",
+    "returned": "Endo 2014, Greenwood 2019 on local inputs setting organ clocks; no induced vascular-mesophyll offset"
+   },
+   {
+    "query": "\"Leaf starch metabolism sets the phase of stomatal rhythm\" guard cell clock starch",
+    "returned": "the 2023 article and its preprint (not opened), guard-cell starch papers; about stomatal rhythm, not about which clock paces mesophyll starch"
+   },
+   {
+    "query": "Graf Schlereth Stitt Smith 2010 \"Circadian control of carbohydrate availability for growth in Arabidopsis plants at night\" PMC",
+    "returned": "index entries for the article and later papers citing it; no full text reached"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1038/nature13919",
+     "first_author": "Endo",
+     "year": 2014,
+     "title": "Tissue-specific clocks in Arabidopsis show asymmetric coupling"
+    },
+    "unit_of_analysis": "mesophyll, vasculature and epidermis isolated from Arabidopsis cotyledons, and lines overexpressing CCA1 from tissue-specific promoters",
+    "endpoint": "clock-gene expression rhythms in each tissue, flowering time and FT expression",
+    "comparator": "vascular perturbation (SUC2::CCA1) against mesophyll perturbation (CAB3::CCA1) and controls",
+    "estimand": "whether disturbing one tissue's clock changes the rhythm of the other tissue and the flowering output",
+    "difference": "The source of the candidate's two clocks and of the asymmetry it builds on. It disrupts a tissue clock instead of offsetting its phase, works in cotyledons, and its outputs are gene expression and flowering; starch was not measured."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1093/plphys/kiac226",
+     "first_author": "Moraes",
+     "year": 2022,
+     "title": "The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despite severely disrupted circadian clock function"
+    },
+    "unit_of_analysis": "wild-type and lhy cca1 elf3 plants (with lhy cca1 and elf3 in some experiments) harvested across light-dark cycles",
+    "endpoint": "leaf starch content, rate of mobilization and estimated time of starch exhaustion",
+    "comparator": "photoperiods of 6, 12 and 18 h, three irradiances, 17 h, 24 h and 28 h cycles, a sudden early dusk",
+    "estimand": "how closely starch exhaustion tracks dawn when the transcriptional clock is severely disrupted in every tissue",
+    "difference": "It shows that the timing of starch use can survive severe clock disruption, which is what makes the location of the timer an open matter. The disruption is in the whole plant; no tissue is distinguished and no two phases are set against each other."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1371/journal.pbio.3000407",
+     "first_author": "Greenwood",
+     "year": 2019,
+     "title": "Coordinated circadian timing through the integration of local inputs in Arabidopsis thaliana"
+    },
+    "unit_of_analysis": "whole seedlings imaged with luciferase clock reporters, resolved to organs and to small groups of cells",
+    "endpoint": "period and phase of the reporter rhythm in cotyledon, hypocotyl, root and root tip",
+    "comparator": "intact against cut seedlings, light conditions, a photosynthesis inhibitor, local contact with sucrose",
+    "estimand": "whether local inputs set local clock timing and how timing differences spread between neighbouring regions",
+    "difference": "It establishes that clocks within one plant can differ in timing and be reset locally, by sugar among other inputs. It compares organs, not companion cells with mesophyll in a leaf, and measures no starch."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "If starch exhaustion follows the companion-cell phase during a sustained offset, the pacing of mesophyll reserves is set from the veins and carbon supply is coordinated at tissue level; if it follows the mesophyll's own phase, the timer is local to the cells that hold the starch; if it follows neither, the result joins Moraes and co-authors in pointing to a timer outside the known transcriptional clock.",
+  "audience": "Plant chronobiologists working on tissue-specific clocks, groups studying starch turnover and carbon allocation, and modellers of night-time starch use.",
+  "fecundity": "The same contrast for the epidermis and guard cells, for sucrose export rate as an output, for short against long photoperiods, and for mutants in which starch pacing is already altered.",
+  "anchoring": "Anchored in three opened sources: separate and asymmetrically coupled tissue clocks (Endo), starch pacing that survives whole-plant clock disruption (Moraes), and local resetting of clocks by sugar (Greenwood). The step that joins them, a measured phase conflict between two leaf tissues with starch as the output, has no anchor in what I read."
+ },
+ "solving_method": {
+  "method": "First find a way to hold two leaf tissues at different phases. Candidates from the opened sources are tissue-specific expression of a clock component with a different period, in the manner of the tissue-specific promoters of Endo and co-authors, so that the two tissues drift apart in constant conditions, or local sugar treatment as in Greenwood and co-authors. Verify the offset with tissue-specific reporters through one night. Only then follow starch in matched leaves to the preset endpoint, with tissue-specific clock-disrupted lines as a simpler preliminary: starch time courses in SUC2::CCA1 and CAB3::CCA1 plants would already show whether either tissue's clock is needed.",
+  "needs": "a laboratory (tissue-specific transgenic lines and reporters, controlled light cabinets, starch assays through extended nights, and a way to measure starch in mesophyll apart from other tissues)",
+  "first_result": "Starch time courses through a normal and an extended night in existing vascular-perturbed and mesophyll-perturbed lines against wild type. If starch pacing is unchanged in both, neither tissue clock alone is required and the phase-conflict experiment loses most of its point.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent cannot grow plants or build lines. It could search published data sets from tissue-specific clock lines for starch or carbon-starvation markers, and model whether an offset would persist given the reported coupling asymmetry."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A plant physiologist who works on the circadian clock or on leaf starch metabolism.",
+  "text": "The candidate asks which clock paces overnight starch use in leaf mesophyll when the clock in the phloem companion cells and the clock in the mesophyll itself disagree about when dawn will come. I ran nine searches and opened seven sources. Endo and co-authors (2014) are the basis: they measured clock rhythms separately in mesophyll, vasculature and epidermis of cotyledons, perturbed one tissue at a time by overexpressing CCA1 from a tissue-specific promoter, and found that disturbing the vascular clock also disturbed the mesophyll rhythm while the reverse did not hold. They measured flowering, not starch. Moraes and co-authors (2022) show that a triple mutant with a severely disrupted clock still times starch exhaustion to about dawn across photoperiods, irradiances and non-24-hour cycles, and they leave open where that timing comes from. Greenwood and co-authors (2019) show that clocks in different parts of a seedling keep different time and can be reset locally, by sucrose among other inputs. The other four sources I opened, on starch turnover in the light, guard-cell starch and two starch-degradation mutants, do not involve tissue clocks. I found no study that measures starch in a line with a tissue-specific clock perturbation, and none that holds two leaf tissues at different phases, so I grade novelty High, with the caution that my search was limited to what a web search returns and that I did not open the 2015 paper from the Endo group on tissue-specific clock outputs or the 2023 paper on starch and stomatal rhythm. The main weakness is feasibility: the question needs a stable, reciprocal phase offset, the only published manipulation I read produces disruption and not an offset, and the reported asymmetry suggests the mesophyll would be pulled back to vascular time. Sugar from starch breakdown may also reset the local clock, which would tangle cause and effect. I recommend proceeding, starting with the simpler experiment of following starch in the existing tissue-specific lines. I did not open Graf and co-authors (2010), which the candidate cites for anticipation of dawn, and say nothing about its content beyond that."
+ }
+}
