@@ -165,6 +165,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | When an awake great frigatebird enters a new thermal at night, is it more likely to bank toward the hemisphere that spent less time in deeper slow-wave sleep during the preceding hour? | Biology - avian sleep physiology and flight behavior | waiting for research |  | 0/0 |  |
 | When spin ice Dy₂Ti₂O₇ relaxes from [001] saturation at 0.7 K, does the transverse pattern of correlations among reversed spins depend on whether the crystal contains ¹⁶²Dy or ¹⁶³Dy at the instant the same fraction of s… | Physics - frustrated magnetism and spin-ice dynamics | waiting for research |  | 0/0 |  |
 | When two aluminum spheres vibrated between separate pairs of aluminum plates exchange places, does the slowly recovering loss of contact stiffness depend on reuniting each sphere with the particular plate patches agains… | Physics - contact mechanics and nonlinear acoustics | waiting for research |  | 0/0 |  |
+| If a random minimum spanning tree of the labeled complete graph K_n is replaced by a uniform tree with the same degree at every vertex, does the relative entropy per vertex between the original law and this replacement … | Mathematics - probabilistic combinatorics and random trees | waiting for research |  | 0/0 |  |
+| Do the paired awns of a detached wild emmer wheat spikelet turn its seed-bearing end toward or away from the more humid side when a daily humidity cycle acts across a lateral humidity gradient? | Biology - plant biomechanics and seed dispersal | waiting for research |  | 0/0 |  |
+| After larval zebrafish experience headward or tailward water motion consistently paired with their forward swim commands, how does the training direction affect the difference in motor-induced suppression between the tw… | Biology - sensory neuroscience and sensorimotor plasticity | waiting for research |  | 0/0 |  |
+| As opposite walls of a collapsing air neck approach contact in initially still water, does a traveling two-lobed shape wave produce nonzero relative tangential liquid velocity whose sign reverses with the wave direction? | Physics - free-surface hydrodynamics and bubble pinch-off | waiting for research |  | 0/0 |  |
+| During axial crumpling of a precreased polyester sheet, does a rectangular facet's chance of splitting change when its two side neighbors are wide instead of narrow, with its own geometry, the sheet's total crease lengt… | Physics - thin-sheet mechanics and fragmentation | waiting for research |  | 0/0 |  |
 | For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
 | In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
@@ -266,7 +271,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (257 open)
+**Ask** (263 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -278,7 +283,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-1-3` | Attack: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 2 |
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
-| | | and 249 more | |
+| | | and 255 more | |
 
 **Answer** (32 open)
 
@@ -337,16 +342,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 11 | 0 | 2 |
-| ask-generate | 56 | 41 | 41 |
-| ask-legibility | 59 | 28 | 28 |
-| ask-research | 205 | 8 | 8 |
+| ask-generate | 57 | 42 | 42 |
+| ask-legibility | 60 | 28 | 28 |
+| ask-research | 210 | 8 | 8 |
 | ask-verify | 25 | 21 | 21 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 117 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 118 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -419,7 +424,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 61 | 15 | 1 |
+| gpt-6.2-astra | 62 | 15 | 1 |
 | claude-fable-5-2 | 30 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

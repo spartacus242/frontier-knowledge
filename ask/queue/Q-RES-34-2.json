@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-34-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do the paired awns of a detached wild emmer wheat spikelet turn its seed-bearing",
+  "statement": "Do the paired awns of a detached wild emmer wheat spikelet turn its seed-bearing end toward or away from the more humid side when a daily humidity cycle acts across a lateral humidity gradient?",
+  "inputs": {
+    "candidate": {
+      "question": "Do the paired awns of a detached wild emmer wheat spikelet turn its seed-bearing end toward or away from the more humid side when a daily humidity cycle acts across a lateral humidity gradient?",
+      "alternatives": [
+        "At equal mean humidity, does reversing the humidity difference between the two awns reverse the heading change of a creeping wild emmer spikelet over one wet–dry cycle?",
+        "Can unequal bending of the two awns give a wild emmer dispersal unit a preferred heading relative to a moisture boundary before it germinates?"
+      ],
+      "domain": "Biology - plant biomechanics and seed dispersal",
+      "motivation": "Wild emmer spikelets advance seed-end first as their awns bend and straighten. Forward travel along an existing heading can bring a spikelet to a crack by chance. A repeatable turn toward or away from a moist patch would give the ungerminated dispersal unit a means of changing which patch it encounters. The closest work explains propulsion, directional friction and bending of individual awns. It leaves open whether the two awns can turn the whole spikelet according to an external moisture difference.",
+      "answer_criterion": "Start detached spikelets with their initial long axes perpendicular to a lateral vapour gradient on a level, uniformly rough surface. Randomize the humid side and include a uniform-humidity group with the same mean daily waveform. Measure the local humidity and bending of each awn, then record the seed-bearing end's signed horizontal change of heading after one complete cycle. In fixed laboratory coordinates, take half the difference in mean turn between humid-left and humid-right treatments. Rule out air currents, condensation and a side difference in surface drag. A sign-reversing turn with resolved uncertainty gives its direction and magnitude. An interval inside a prespecified small angular margin bounds steering on that surface and gradient even when the spikelet advances.",
+      "presuppositions": [
+        "Mature wild emmer spikelets retain two intact awns that undergo reversible hygroscopic bending.",
+        "A vapour gradient can span the active regions of the paired awns while both encounter comparable mechanical resistance. The contrast and the motions of the individual awns can be checked independently.",
+        "The spikelet has an identifiable seed-bearing end and can rotate in the horizontal plane. The field frequency of such gradients and any benefit to establishment are separate empirical questions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the motion of an intact wheat dispersal unit.",
+        "deletion_test": "Spikelets in a humidity gradient would still turn or continue on their original headings.",
+        "terminal_estimand": "Mean signed heading change per humidity cycle attributable to the lateral humidity difference.",
+        "clauses": "Matches none of (a)–(e). Each row is a spikelet undergoing a physical wet–dry cycle.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1140097",
+          "first_author": "Rivka Elbaum",
+          "year": 2007,
+          "title": "The Role of Wheat Awns in the Seed Dispersal Unit"
+        },
+        {
+          "id": "doi:10.1016/j.jsb.2008.06.008",
+          "first_author": "Rivka Elbaum",
+          "year": 2008,
+          "title": "Structures in the cell wall that enable hygroscopic movement of wheat awns"
+        },
+        {
+          "id": "doi:10.1098/rspb.2008.1685",
+          "first_author": "I. M. Kulić",
+          "year": 2009,
+          "title": "Botanical ratchets"
+        }
+      ]
+    },
+    "area": "Biology - plant biomechanics and seed dispersal"
+  },
+  "distinct_from_units": [
+    "Q-GEN-34"
+  ],
+  "statement_sha256": "b544f6479c23edfdefa3ea33090175e669e085b6744178427c52eb658bb9dd03"
+}

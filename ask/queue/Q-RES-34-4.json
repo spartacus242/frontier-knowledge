@@ -1,0 +1,54 @@
+{
+  "id": "Q-RES-34-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: As opposite walls of a collapsing air neck approach contact in initially still w",
+  "statement": "As opposite walls of a collapsing air neck approach contact in initially still water, does a traveling two-lobed shape wave produce nonzero relative tangential liquid velocity whose sign reverses with the wave direction?",
+  "inputs": {
+    "candidate": {
+      "question": "As opposite walls of a collapsing air neck approach contact in initially still water, does a traveling two-lobed shape wave produce nonzero relative tangential liquid velocity whose sign reverses with the wave direction?",
+      "alternatives": [
+        "Can a traveling quadrupole make the walls of an air cavity slide past each other as they close, even when the surrounding water has negligible mean circulation?",
+        "Near the first self-contact of a collapsing air neck, how does the signed ratio of tangential slip to normal closing speed depend on whether its two-lobed shape wave travels clockwise, travels counterclockwise, or stands still?"
+      ],
+      "domain": "Physics - free-surface hydrodynamics and bubble pinch-off",
+      "motivation": "Fixed-axis distortions survive inertial collapse and can bring opposite sides of an air neck into smooth contact. Turitsyn, Lai and Zhang calculated the contact speed for a standing quadrupole. Enriquez and colleagues measured a nearly fixed azimuthal phase in impact cavities. A quadrupole can also travel: its two spatial components then oscillate a quarter-cycle apart. A rotating outline can arise from a changing shape even when the liquid at the two facing surfaces has no relative tangential motion. A signed velocity difference would identify a way for a wave to supply interfacial shear at a change of topology without an imposed bulk vortex.",
+      "presuppositions": [
+        "A pair of independently driven quadrupolar pressure perturbations, with spatial axes 45 degrees apart, can launch mirror-image traveling modes. Their amplitudes, mean collapse trajectories and background circulation can be checked independently before the neck becomes strongly distorted.",
+        "The liquid-side velocities on both sides of the thinning gap, in the plane perpendicular to the neck axis, can be resolved using material tracers as well as interface images. Tracking the rotating outline alone cannot recover tangential material velocities.",
+        "An inertial interval with a single pair of facing walls exists before gas-film drainage dominates. Its breakup frequency must be reported separately in each preparation if other modes of closure also occur."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relative material velocity of the liquid at opposing surfaces of a collapsing air neck.",
+        "deletion_test": "The two material velocities and their difference exist for a collapsing air cavity even if every published record and instrument description disappears.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Match the two mirror-image waves in amplitude and include a standing wave of matched modal energy. For the closest pair of opposing walls measure Q, their signed relative velocity along the common tangent divided by their normal closing speed. Orient the tangent by the neck axis crossed with the normal pointing from the first wall to the second, so Q is independent of how the walls are numbered. Plot half the clockwise-minus-counterclockwise difference in Q against gap width divided by area-equivalent neck radius. A reproducible signed signal down to the smallest resolved inertial gaps, with negligible circulation and a standing-wave value consistent with zero, identifies wave-induced shear. A narrow interval around zero constrains the shear over the measured gap range. Measurements at finite gaps alone cannot determine the velocity at contact. Different closure topologies are reported separately.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.103.124501",
+          "first_author": "Konstantin S. Turitsyn",
+          "year": 2009,
+          "title": "Asymmetric Disconnection of an Underwater Air Bubble: Persistent Neck Vibrations Evolve into a Smooth Contact"
+        },
+        {
+          "id": "doi:10.1017/jfm.2012.130",
+          "first_author": "Oscar R. Enriquez",
+          "year": 2012,
+          "title": "Collapse and pinch-off of a non-axisymmetric impact-created air cavity in water"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.83.056325",
+          "first_author": "Nathan C. Keim",
+          "year": 2011,
+          "title": "Perturbed breakup of gas bubbles in water: Memory, gas flow, and coalescence"
+        }
+      ]
+    },
+    "area": "Physics - free-surface hydrodynamics and bubble pinch-off"
+  },
+  "distinct_from_units": [
+    "Q-GEN-34"
+  ],
+  "statement_sha256": "f5713990b54d87502142a76515bd2132aa86e29ac0fc3cc6398a251028aba543"
+}

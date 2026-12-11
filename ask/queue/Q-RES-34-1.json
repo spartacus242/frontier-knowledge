@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-34-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: If a random minimum spanning tree of the labeled complete graph K_n is replaced ",
+  "statement": "If a random minimum spanning tree of the labeled complete graph K_n is replaced by a uniform tree with the same degree at every vertex, does the relative entropy per vertex between the original law and this replacement law converge, and what is its limit?",
+  "inputs": {
+    "candidate": {
+      "question": "If a random minimum spanning tree of the labeled complete graph K_n is replaced by a uniform tree with the same degree at every vertex, does the relative entropy per vertex between the original law and this replacement law converge, and what is its limit?",
+      "alternatives": [
+        "After every vertex degree of the random minimum spanning tree of K_n is supplied, how many nats per vertex can its branch structure still save in an optimal description compared with a uniform tree having those same degrees?",
+        "If one uniformly shuffles the positions of the Prüfer code of the random minimum spanning tree of K_n, does the increase in Shannon entropy divided by n have a limit, and is its value zero or positive?"
+      ],
+      "domain": "Mathematics - probabilistic combinatorics and random trees",
+      "motivation": "Eric Babson et al. give finite tree probabilities and prove that the star is the most probable labeled tree of K_n in Models of random spanning trees (2026, DOI 10.1002/rsa.70063). Their finite formula exposes a difference even within one degree vector. Label the vertices of K_6 from 0 to 5. The trees with edge sets {01,02,03,14,25} and {01,12,23,04,05} both have degrees (3,2,2,1,1,1), yet their probabilities are 3671/4633200 and 12469/16216200. These can be checked by summing over the 120 orders of each tree's five edges, multiplying at each step by the reciprocal of the number of edges joining different current components. An independent enumeration of all 1,296 labeled trees on six vertices gives six trees of each probability with that degree vector. David Aldous identifies the limiting degree frequencies in A random tree model associated with random graphs (1990, DOI 10.1002/rsa.3240010402). Louigi Addario-Berry describes the distribution around a typical vertex in The local weak limit of the minimum spanning tree of the complete graph (2013, arXiv:1301.1667). The question is whether the bias in how vertices of specified degrees are joined accumulates at a constant rate throughout the tree. A positive value would give the smallest asymptotic excess expected description length per vertex among models that assign equal probabilities within each degree class. A zero value puts this loss below linear order despite the exact finite bias.",
+      "presuppositions": [
+        "P_n is the unrooted minimum spanning tree law on distinguishable vertices under independent uniform [0,1] edge weights. Any common atomless weight law gives the same law on trees because all edge orders are equiprobable. Only the tree is retained.",
+        "Q_n samples the labeled degree vector d from P_n and then a uniform labeled tree with that vector. By the Prüfer bijection the number of such trees is (n−2)!/∏_i(d_i−1)!.",
+        "The quantity of interest is D(P_n∥Q_n)/n. Define D(P∥Q)=Σ_t P(t) log(P(t)/Q(t)) with natural logarithms. Equivalently it is E[log((n−2)!/∏_i(d_i−1)!)]−H(T|d) here. Because P_n and Q_n have identical degree laws, this is the average conditional loss, and the chain rule makes Q_n optimal among all laws constant on each degree class.",
+        "The scale n is justified independently. If U_n is uniform on the n^(n−2) labeled trees, the chain rule gives D(P_n∥Q_n)≤D(P_n∥U_n)≤log(n^(n−2) max_t P_n(t)). The star extremum and its probability 2^(n−1)(n−1)!/(2n−2)! bound the last expression by (1−log 2)n+o(n). The six-vertex example gives no asymptotic lower bound.",
+        "An answer proves convergence and identifies the limiting constant (a formula with arbitrarily accurate provable bounds suffices), or proves nonconvergence. A possible first step is to find a bounded branch configuration with different limiting frequencies under the two laws and prove an exponential deviation bound under degree-preserving randomization. This could certify a positive lower bound while leaving the value to be determined."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information the branching pattern of a random minimum spanning tree retains beyond its labeled vertex degrees.",
+        "deletion_test": "The two laws and their relative entropy are determined by finite edge orders and the combinatorics of labeled trees. Erasing papers, software and observations preserves the sequence and the question of its limiting value.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/rsa.70063",
+          "first_author": "Eric Babson",
+          "year": 2026,
+          "title": "Models of Random Spanning Trees"
+        },
+        {
+          "id": "doi:10.1002/rsa.3240010402",
+          "first_author": "David Aldous",
+          "year": 1990,
+          "title": "A random tree model associated with random graphs"
+        },
+        {
+          "id": "arxiv:1301.1667",
+          "first_author": "Louigi Addario-Berry",
+          "year": 2013,
+          "title": "The local weak limit of the minimum spanning tree of the complete graph"
+        }
+      ]
+    },
+    "area": "Mathematics - probabilistic combinatorics and random trees"
+  },
+  "distinct_from_units": [
+    "Q-GEN-34"
+  ],
+  "statement_sha256": "6735be777582f13bed1d344f2e119e07b6ca7cbf3d7825845635f1dec30ba2f1"
+}

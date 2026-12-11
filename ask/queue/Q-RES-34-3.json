@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-34-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After larval zebrafish experience headward or tailward water motion consistently",
+  "statement": "After larval zebrafish experience headward or tailward water motion consistently paired with their forward swim commands, how does the training direction affect the difference in motor-induced suppression between the two hair-cell polarities of a posterior neuromast?",
+  "inputs": {
+    "candidate": {
+      "question": "After larval zebrafish experience headward or tailward water motion consistently paired with their forward swim commands, how does the training direction affect the difference in motor-induced suppression between the two hair-cell polarities of a posterior neuromast?",
+      "alternatives": [
+        "Is the directional bias in swim-induced inhibition at posterior neuromast hair-cell synapses recalibrated by the direction of water motion that repeatedly follows the larva's own motor commands?",
+        "After opposite directions of local flow have been made contingent on otherwise comparable forward swims, how does the difference in motor suppression between the two hair-cell orientations change on a common test?"
+      ],
+      "domain": "Biology - sensory neuroscience and sensorimotor plasticity",
+      "motivation": "In a posterior neuromast, a swim command normally suppresses transmitter release more strongly from hair cells excited by tailward deflection. In little skate, neurons downstream in the hindbrain learn to cancel movement-associated signals. These two results leave a distinct question. Can experience with the mechanical consequences of a swim recalibrate the directional bias already expressed at the receptor synapse? An answer would locate a learned component at the first stage of sensory output or put a quantitative limit on plasticity there.",
+      "answer_criterion": "In immobilized larvae with recorded forward swim commands, pair each command for a fixed training block with headward or tailward deflection of the same posterior neuromast. Give separate yoked larvae identical pulses timed independently of their own commands. Before and after training, probe both directions at matched deflection during and between swims, after adaptation to the last training pulse has decayed. For each polarity measure fractional suppression of evoked glutamate release relative to its own resting response. Estimate the change in tailward-minus-headward suppression across training directions after subtracting the corresponding yoked changes and matching motor-burst strength. Report its interval and whether either bias crossed zero. An interval wholly inside a prespecified equivalence margin bounds recalibration over the tested training and retention window.",
+      "presuppositions": [
+        "The two hair-cell populations can be classified by their preferred deflection at rest and tracked across training, with test stimuli in their dynamic range.",
+        "Recorded forward swim commands can be paired with controlled local deflections without actual body movement, and conditioning groups can be tested with the same distribution of motor-burst strengths.",
+        "Resting sensitivity and the time course of sensory adaptation can be measured for each polarity. The question concerns where a change is expressed and leaves its cellular storage site open."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about experience-dependent modulation of zebrafish hair-cell synaptic output.",
+        "deletion_test": "Swimming fish and sensory synapses would still determine the answer.",
+        "terminal_estimand": "The training-direction effect on the motor-suppression difference between hair-cell polarities after adjustment for unpaired flow.",
+        "clauses": "Matches none of (a)–(e). Each independent row is a larva experiencing a motor–flow contingency.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.cub.2019.11.020",
+          "first_author": "Paul Pichler",
+          "year": 2020,
+          "title": "Motor Behavior Selectively Inhibits Hair Cells Activated by Forward Motion in the Lateral Line of Zebrafish"
+        },
+        {
+          "id": "doi:10.1242/jeb.204438",
+          "first_author": "Krista E. Perks",
+          "year": 2020,
+          "title": "A cerebellum-like circuit in the lateral line system of fish cancels mechanosensory input associated with its own movements"
+        },
+        {
+          "id": "doi:10.1016/j.cub.2021.11.007",
+          "first_author": "Iris Odstrcil",
+          "year": 2022,
+          "title": "Functional and ultrastructural analysis of reafferent mechanosensation in larval zebrafish"
+        }
+      ]
+    },
+    "area": "Biology - sensory neuroscience and sensorimotor plasticity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-34"
+  ],
+  "statement_sha256": "b01d4fb82802c573480ea5827b244cfd50f2d0e60831ede5fd86e829731ff610"
+}

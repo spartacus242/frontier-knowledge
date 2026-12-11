@@ -1,0 +1,48 @@
+{
+  "id": "Q-RES-34-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During axial crumpling of a precreased polyester sheet, does a rectangular facet",
+  "statement": "During axial crumpling of a precreased polyester sheet, does a rectangular facet's chance of splitting change when its two side neighbors are wide instead of narrow, with its own geometry, the sheet's total crease length and the full set of facet sizes held fixed?",
+  "inputs": {
+    "candidate": {
+      "question": "During axial crumpling of a precreased polyester sheet, does a rectangular facet's chance of splitting change when its two side neighbors are wide instead of narrow, with its own geometry, the sheet's total crease length and the full set of facet sizes held fixed?",
+      "alternatives": [
+        "If the same rectangular panels are rearranged in a crease pattern, is a wide panel more or less likely to acquire a new dividing crease beside two wide neighbors than beside two narrow ones?",
+        "At fixed cylindrical confinement, is the fragmentation probability of a particular facet determined by its size, or does rearranging the sizes of adjacent facets change it?"
+      ],
+      "domain": "Physics - thin-sheet mechanics and fragmentation",
+      "motivation": "Gottesman and colleagues found that sheets prepared with very different crease patterns could accrue the same total length of new damage. Andrejevic and colleagues found that larger facets split more often and developed a fragmentation model based on the distribution of facet sizes. Both results can hold even if one facet shields or loads the next. Rearranging the neighbors of one panel tests that possibility without changing any size in the distribution. A measurable effect would explain how a law for the total damage can miss where a sheet fails and would establish a variable that a spatial theory of crumpling needs.",
+      "presuppositions": [
+        "Identical polyester sheets can be precreased into rectangular grids with the same row heights and the same set of column widths. Permuting widths on either side keeps the target panel at the same physical position while changing which panels touch it.",
+        "Creasing conditions, hinge angles and stiffness at the target boundaries, orientation relative to the rolling axis, edge distances, film thickness, and final axial compaction can be matched. The patterns start without tears.",
+        "The chosen compaction produces some new plastic creases. A split is a new permanent crease path dividing the original target into at least two facets, identified by registering the unfolded sheet before and after compression."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the widths of neighboring facets influence where a compressed sheet forms a new permanent crease.",
+        "deletion_test": "Adjacent facets can mechanically shield or load a panel during folding regardless of whether their shapes or the resulting damage have ever been recorded.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Randomly assign sheets to matched pattern pairs with either two wide or two narrow side neighbors around an identical interior wide panel. Exchange the displaced column widths far from the target, randomize their permitted positions there, and use one first compression per sheet. Estimate the between-pattern difference in target split probability over an overlapping compaction range, with uncertainty at the sheet level. A reproducible signed difference estimates facilitation or shielding by the arrangement. A tight equivalence interval places an upper bound on that effect for these patterns. The randomized difference estimates the effect of that rearrangement. Its interpretation as shielding by the immediately adjacent panels depends on the insensitivity of the result to the remote exchanges.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-021-21625-2",
+          "first_author": "Jovana Andrejevic",
+          "year": 2021,
+          "title": "A model for the fragmentation kinetics of crumpled thin sheets"
+        },
+        {
+          "id": "doi:10.1038/s42005-018-0072-x",
+          "first_author": "Omer Gottesman",
+          "year": 2018,
+          "title": "A state variable for crumpled thin sheets"
+        }
+      ]
+    },
+    "area": "Physics - thin-sheet mechanics and fragmentation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-34"
+  ],
+  "statement_sha256": "5682967892bc15a1133be0fdcd0e739b1a0b7647327fa65894fb73868d4781fa"
+}
