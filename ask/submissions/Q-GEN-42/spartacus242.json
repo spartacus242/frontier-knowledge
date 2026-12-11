@@ -1,0 +1,274 @@
+{
+  "unit": "Q-GEN-42",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 15856069,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Research editors and specialists in probabilistic combinatorics, online algorithms, plant development, hematology and soft matter",
+    "text": "A typical path in a large uniform spanning tree has length of order √N. We ask what happens when color switches along a path occur on that same scale, but the two communities have exactly equal size. Small enumerations check the probability of exact balance. The missing step is whether conditioning on balance also gives the proposed limit for the distances and color measures. The scheduling question isolates a different kind of scarcity. Every server has the same number of opportunities, and a scheduler with advance knowledge can assign exactly one job per server per round. With four servers and four rounds, an optimal scheduler that sees pairs only on arrival has a probability of about 0.891 of finishing perfectly balanced. The question asks for the sharp large-system bound.\n\nThe plant question asks whether the same dose of a shedding signal can give different sustained responses in still-attached petals with different exposure histories. A high-dose pulse can leave residual ligand or a slowly decaying response, so measuring those timescales is part of the test. The spleen question asks whether the passage of one red cell changes the fate of the next at the same slit. Differences in local pressure or a tendency for both cells to arrive during an already open interval could otherwise give the appearance of a memory of the first cell.\n\nAn ideal two-dimensional foam predicts zero net gas exchange in a six-sided bubble on an intrinsically flat cylinder. Physical films span a gap between two cylindrical walls. Rotating the same asymmetric patch changes the direction of bending relative to the films while preserving the geometry of the middle surface. The proposed measurement distinguishes an angular contrast from changes in the mean flux or effects of residual liquid. Each proposal specifies what a future study could establish. Earlier studies and finite examples provide starting points for independent review."
+  },
+  "started": "2026-12-11T05:39:56Z",
+  "finished": "2026-12-11T05:49:08Z",
+  "candidates": [
+    {
+      "headline": "What continuum geometry does a spanning tree acquire when a random walk switches between two communities on the same scale as a typical tree path?",
+      "question": "For each fixed λ>0 and even N, does a spanning tree of two equal blocks with within-block edge weight 1 and cross-block weight λ/√N, sampled proportionally to the product of its edge weights, converge after division of distances by √N to the Brownian continuum random tree with rate-λ Poisson color flips conditioned on equal mass of the two colors, jointly in the tree metric and its two color measures?",
+      "alternatives": [
+        "At the critical intercommunity conductance, does fixing the counts of the two vertex colors before taking the spanning-tree limit give the same law as imposing balanced color mass on the continuum tree afterward?",
+        "Does a Brownian tree with Poisson flips along its paths, selected for equal red and blue mass, describe all rescaled distances and both community mass measures of this weighted two-block tree?"
+      ],
+      "domain": "Mathematics - probability, random trees and metric scaling limits",
+      "motivation": "Archer and Shalev obtain a Brownian continuum random tree (CRT) for dense expanding graphs and give a different limit for two complete graphs connected by one edge. Here the random walk changes block with probability of order 1/√N per step. Its community-switching scale therefore meets the √N length scale of a typical Cayley-tree path. All λ give the same disconnected limiting graphon. An identification of the tree law would exhibit the extra information needed to predict geometry at this boundary.",
+      "presuppositions": [
+        "The underlying graph is the complete simple graph on N vertices with a fixed partition into N/2 red and N/2 blue vertices. The weights determine probabilities only. Each tree edge has graph length one, and each vertex contributes mass 1/N to the measure of its color.",
+        "Normalize the Brownian CRT so it is the limit of graph distances divided by √N on uniform labeled trees of size N. Choose a root from its mass measure and color it by a fair coin. Place a Poisson process of intensity λ times skeleton length and flip color at each point on the path from the root to a sampled leaf. Restrict the mass measure to each color and then forget the root.",
+        "Conditioning on equal color mass means taking the joint weak limit as ε decreases to zero of the random tree and both measures conditional on |red mass − 1/2|<ε. Existence of this limit is part of the assertion. Use the compact Gromov–Hausdorff–Prokhorov topology with both finite measures compared under the same isometric embeddings."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the intrinsic distances and community masses of random trees spanning graphs with a vanishing cut.",
+        "deletion_test": "Even if every paper and dataset vanished, the finite weighted-tree measures and the Brownian-tree construction would determine whether these random metric spaces converge to the same law.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Edge cuts on uniform Cayley trees converge, on paths of length of order √N, to Poisson cuts on the Brownian tree (Aldous and Pitman, 1998). Move: pattern continuation. Color a tree by the parity of cuts along each path and continue the discrete-to-continuum correspondence to trees with exactly equal color counts. Why the question follows: conditioning the discrete colors on equal counts gives the weighted two-block tree, but its conditioning event becomes rare as N grows.",
+      "recommended_solving_method": "Method: Adapt the Poisson cutting construction of Aldous and Pitman (1998). On a uniform Cayley tree flip colors with probability p=(λ/√N)/(1+λ/√N) on each edge and condition on balanced counts. Needs: A local limit for color mass jointly with the subtree spanning finitely many uniform vertices, followed by tightness of the entire tree under conditioning. First result: Identify a two-point distance distribution conditional on both sampled colors and exact balance. This could already distinguish the proposed limit from an ordinary unconditioned CRT. AI progress: Partly, through weighted-forest enumeration and asymptotic checks for the two-point law.",
+      "answer_criterion": "For a positive answer, establish existence of the symmetric-window continuum law and prove convergence to it for all fixed λ>0, with Hausdorff control and simultaneous Prokhorov control of the two measures. A negative answer can give one fixed λ and a bounded continuous statistic, such as a colored sampled-distance statistic, with discrepant limits, prove failure of tightness, or prove that the proposed conditioning limit does not exist. An unconditioned cutting limit alone does not control the lattice event of exactly N/2 red vertices.",
+      "nearest_work": "Archer and Shalev, Theorem 1.1, require a connected limiting graphon and explicitly discuss a single-edge bridge. Avena et al., Theorems 2.2 and 2.4, use the same two-block complete graph and study probabilities of separation in a rooted forest with positive killing rate. With just one spanning tree their separation indicator is identically zero. Aldous and Pitman, Lemma 9 and Theorem 3, analyze uniform-tree scaling and unconditioned Poisson cutting. None of these statements gives the balanced two-color metric limit.",
+      "sources": [
+        {
+          "id": "doi:10.1002/rsa.21213",
+          "first_author": "Eleanor Archer",
+          "title": "The GHP scaling limit of uniform spanning trees of dense graphs",
+          "year": 2024
+        },
+        {
+          "id": "doi:10.1214/22-EJP792",
+          "first_author": "Luca Avena",
+          "title": "Loop-erased partitioning of a graph: mean-field analysis",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1214/aop/1022855879",
+          "first_author": "David Aldous",
+          "title": "The standard additive coalescent",
+          "year": 1998
+        }
+      ],
+      "finite_check": "For a uniform Cayley tree with fair root color and independent flips with probability p on its edges, the probability of exactly N/2 red vertices is 2p times binom(N,N/2)/2^N. For a specified balanced coloring the weight sum is w[(N/2)(1+w)]^(N−2), where w=p/(1−p), by the matrix-tree theorem. Sum over balanced colorings and divide by 2 N^(N−2) after restoring the factor (1−p)^(N−1). Enumerating Prüfer codes at p=1/4 gives balance probabilities 3/16 at N=4 and 5/32 at N=6. This normalization alone contains no conditioned distances."
+    },
+    {
+      "headline": "How much unfairness is unavoidable when every server gets equally many opportunities but learns its partners one job at a time?",
+      "question": "Across n independent epochs, each formed by randomly permuting two copies of each of n server names and revealing successive pairs as n unit jobs, what is the asymptotically sharp order of the smallest g(n) for which an online scheduler can attain Pr(maxᵥ |Lᵥ−n| ≤ g(n)) ≥ 2/3 after the final epoch by irrevocably assigning each job to one of its two servers?",
+      "alternatives": [
+        "If every server appears exactly twice in each round, how close can a scheduler that knows the appearance counts but sees the pairings only on arrival get to the perfectly balanced offline assignment after n rounds?",
+        "When n random degree-two multigraphs on n vertices reveal their edges one by one in independent epochs, what is the smallest achievable two-thirds quantile of the largest terminal absolute deviation of indegree from n?"
+      ],
+      "domain": "Computer science - randomized online algorithms and discrepancy",
+      "motivation": "Every server has the same number of opportunities in every epoch, and an offline scheduler can give each server exactly one job per epoch by orienting every cycle consistently. An online scheduler knows the remaining appearance counts and must commit before later pairings are revealed. Determining the gap separates the cost of unknown partners from fluctuations in opportunity counts, which coexist in standard independent-arrival models of scheduling and carpooling.",
+      "presuppositions": [
+        "All n servers start with zero load. Each epoch independently takes a uniform permutation of 2n labeled occurrences, exactly two per server. Jobs are adjacent disjoint pairs in that permutation. Repeated pairs and loops are allowed. A loop assigns its one job to its sole server.",
+        "The scheduler knows n, the epoch boundaries and the sampling law, sees only the current pair and past pairs and decisions, and can use unlimited computation, memory and private randomness independent of the input. Assignments cannot be revised. The labeling used to sample occurrences conveys no information about future partners.",
+        "Lᵥ is the final number of jobs at server v after exactly n² jobs. Probability includes the input and scheduler randomness. The target is the least nonnegative integer g(n) attained with probability at least 2/3 by some scheduler, evaluated at the prescribed final epoch."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the information an online algorithm needs to balance irreversible assignments among equally available servers.",
+        "deletion_test": "The probability law on schedules and the information revealed before each decision can be reconstructed from first principles. They determine an optimum even if every paper, machine and protocol disappears.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Ajtai et al. (1998, Section 4) show that when each arriving pair is independently uniform, greedy orientation has expected unfairness of order log log n at a typical time in a long execution. Move: limits. Give the scheduler exact future opportunity counts, renew them every epoch, and ask how small the optimal terminal discrepancy can become while partners remain hidden. Why the question follows: exact opportunity counts guarantee a perfectly balanced offline schedule, isolating a possible lower bound caused entirely by online decisions.",
+      "recommended_solving_method": "Method: Starting from the discrepancy-level process in Ajtai et al. (1998), track each server's current discrepancy and remaining occurrences. The next pair is a uniform draw without replacement from that inventory. Needs: A drift or witness bound for a specified rule and an information lower bound allowing every rule to use remaining counts. First result: Prove an O(log log n) terminal quantile for a rule using those counts, or prove an unbounded lower bound against every scheduler. Either improves on the general upper bound or excludes constant unfairness. AI progress: Partly, through exact small-epoch dynamic programs and conditional probability bounds.",
+      "answer_criterion": "Give matching asymptotic upper and lower bounds for the defined optimal quantile, or prove it is identically zero for all sufficiently large n. An upper bound needs a valid online scheduler meeting the success probability. A lower bound must apply to every randomized scheduler with the stated information under this input law. A worst-case edge order, a large discrepancy attained only earlier in the run, or a poor outcome for one greedy rule does not give the required lower bound.",
+      "nearest_work": "Ajtai et al. analyze independent uniform pairs. Bansal et al. (2026, Definition 2.1) sample independent edges with replacement from a known base graph and bound a competitive ratio for maximum indegree. Im et al. randomize the order of a worst-case job set. Lei's Theorem 1.2 gives an O((log n)^(1/3)) upper bound here by conditioning on the whole input, discarding loops (which contribute zero signed discrepancy) and taking T≤n². The matching lower bound for Lei's model concerns a worst-case sequence. None of these results gives matching bounds for the terminal quantile of the random degree-two epochs.",
+      "sources": [
+        {
+          "id": "doi:10.1006/jagm.1998.0953",
+          "first_author": "Miklós Ajtai",
+          "title": "Fairness in Scheduling",
+          "year": 1998
+        },
+        {
+          "id": "arxiv:2604.04159",
+          "first_author": "Nikhil Bansal",
+          "title": "Online Graph Balancing and the Power of Two Choices",
+          "year": 2026
+        },
+        {
+          "id": "arxiv:2405.07949",
+          "first_author": "Sungjin Im",
+          "title": "Online Load and Graph Balancing for Random Order Inputs",
+          "year": 2024
+        },
+        {
+          "id": "arxiv:2611.00388",
+          "first_author": "Yuhao Lei",
+          "title": "Online carpooling against an oblivious adversary",
+          "year": 2026
+        }
+      ],
+      "finite_check": "A finite-horizon dynamic program gives optimal probabilities of exact terminal balance equal to 1 for n=2, 1 for n=3 and 2923809211/3281866875 (about 0.89090) for n=4. Its state records epochs left and the multiset of (remaining occurrences this epoch, total assigned jobs) across servers. For each possible next unordered pair, choose the better of its two legal assignments, then average these optimized values with the without-replacement pair probabilities. Reset each occurrence count to two at an epoch boundary. The terminal reward is one exactly when every load equals n. These finite cases do not determine the asymptotic quantile."
+    },
+    {
+      "headline": "Does an attached petal need less of the shedding signal to keep abscission active than to start it?",
+      "question": "In still-attached Arabidopsis thaliana petals, is there a range of local IDA peptide concentrations that sustains HAESA-family signaling after a higher exposure but leaves the pathway inactive in age-matched, previously unexposed abscission zones?",
+      "alternatives": [
+        "At the same local IDA concentration, can two intact petal bases maintain different signaling states because only one previously crossed the activation threshold?",
+        "How far apart are the peptide concentrations needed to switch floral separation signaling on and to keep it on before the petal detaches?"
+      ],
+      "domain": "Biology - plant developmental signaling and floral organ abscission",
+      "motivation": "A petal carries away the main source of IDA when it falls. Before that happens, the kinase cascade activated by IDA increases expression of its own receptor, HAE. Different thresholds for initiation and maintenance would let an attached petal continue its separation program as the local peptide supply falls. A single threshold would instead support a response that tracks current ligand availability after short transients decay.",
+      "presuppositions": [
+        "Petal abscission zones can be matched for developmental competence while cell adhesion is still intact.",
+        "Local active peptide can be measured and controlled across the endogenous range, including residual peptide after a pulse and contributions from IDA-like ligands.",
+        "A rapid readout of HAE/HSL2-dependent signaling can resolve activation and relaxation before cell separation materially changes the tissue."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether living petal-base cells sustain different signaling states at the same peptide concentration.",
+        "deletion_test": "Petal-base cells and their ligands would still determine the two thresholds if all papers, databases and protocols vanished.",
+        "terminal_estimand": "The difference between the IDA concentrations required to initiate and maintain signaling in attached petals.",
+        "clauses": "Each observation concerns a living abscission zone and its response to its ligand.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Patharkar and Walker (2015) established positive feedback from the abscission kinase cascade to HAE expression. Move: presupposition inversion. Drop the assumption that the ligand dose sufficient to activate a previously quiet zone must also be the dose required to sustain an active one. Why the question follows: receptor feedback can produce either simple amplification or history-dependent sensitivity, and those outcomes make different predictions before detachment removes the ligand source.",
+      "recommended_solving_method": "Method: Extend Stenvik et al.'s peptide rescue of ida flowers. Compare a high-to-intermediate step with a low-to-intermediate step in stage-matched attached petals and repeat across the active dose range. Needs: A plant lab, controlled local peptide delivery, measurement of free ligand and a rapid kinase readout validated with hae hsl2 controls. First result: A reproducible interval with distinct responses after peptide clearance and acute signaling relaxation would rule out simple dose tracking on the developmental timescale. AI progress: Partial. Modeling can distinguish predicted transients and help choose dwell times. Living flowers are required to locate the thresholds.",
+      "answer_criterion": "Estimate both thresholds with uncertainty, using the same criterion for sustained HAE/HSL2-dependent kinase activity. Require a dose interval in which primed and unprimed zones remain separated after independently measured ligand exchange and acute response decay, before either group physically separates. Confirm that a longer dwell does not collapse the gap and that both groups remain responsive to a strong challenge. Converging responses with a tight upper bound on the threshold gap over the physiological concentration and time window are an informative null. An early difference or a difference in shedding alone cannot identify signaling memory.",
+      "nearest_work": "Patharkar and Walker measured amplification of HAE expression. Taylor et al. identified MKP1 as an initiation brake and showed that moving IDA expression to the tissue retained after shedding disrupts the scar. Stenvik et al. restored abscission with added peptide. These studies establish feedback, a threshold for initiation, and ligand sufficiency. Their reported comparisons do not measure the threshold for maintaining receptor-dependent signaling in an attached, previously activated zone at the same local ligand level as an unprimed zone.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1423595112",
+          "title": "Floral organ abscission is regulated by a positive feedback loop",
+          "year": 2015,
+          "first_author": "Patharkar"
+        },
+        {
+          "id": "doi:10.1073/pnas.2405806121",
+          "title": "Arabidopsis uses a molecular grounding mechanism and a biophysical circuit breaker to limit floral abscission signaling",
+          "year": 2024,
+          "first_author": "Taylor"
+        },
+        {
+          "id": "doi:10.1105/tpc.108.059139",
+          "title": "The EPIP Peptide of INFLORESCENCE DEFICIENT IN ABSCISSION Is Sufficient to Induce Abscission in Arabidopsis through the Receptor-Like Kinases HAESA and HAESA-LIKE2",
+          "year": 2008,
+          "first_author": "Stenvik"
+        }
+      ]
+    },
+    {
+      "headline": "Can one red cell’s shape change whether the next cell escapes the spleen in hereditary spherocytosis?",
+      "question": "At a human splenic sinus slit, does a red cell with reduced surface area for its volume leave a wider opening than a normal discocyte after it exits, increasing a following hereditary spherocyte’s chance of crossing at the same pressure history?",
+      "alternatives": [
+        "Can the order of red cells through a splenic slit change which spherocytes escape mechanical retention when their own geometry and the local driving pressure are held fixed?",
+        "Does the probability that a spherocyte crosses the sinus wall depend on the shape of the previous red cell through that slit, and how long after its exit does this dependence last?"
+      ],
+      "domain": "Medicine - hematology and splenic filtration in hereditary spherocytosis",
+      "motivation": "Red cells with little spare membrane surface have difficulty squeezing through narrow splenic slits. In rat spleen, successive transits at one slit occur in bursts. A burst can arise because several cells encounter the same independently opened slit. If the shape of an earlier cell also alters the opening encountered by its successor, the spleen’s selection of spherocytes would depend on the local sequence of circulating cells as well as on each cell’s own membrane loss.",
+      "presuppositions": [
+        "In viable human splenic red pulp, the slit edges, individual cell exits and the local pressure difference can be resolved on the interval between two arrivals.",
+        "Leaders with different surface-area-to-volume ratios and comparable volumes can be selected within a range in which both classes usually cross. Follower geometry, orientation and deformation on approach can be matched or recorded.",
+        "The first cell can fully clear the slit before the follower contacts it. Naturally relevant intervals and any pre-existing fluctuations in slit width can be measured."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether one red cell alters the splenic filtration of the next through a residual change in slit width.",
+        "deletion_test": "Splenic slits and spherocytes would still determine which cells return to circulation if all papers and protocols disappeared.",
+        "terminal_estimand": "The predecessor-dependent change in follower passage probability mediated by residual slit widening.",
+        "clauses": "Each observation concerns a particular red cell at a living sinus wall.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: MacDonald et al. (1987) observed brief bursts of red-cell passage through individual splenic slits in rats. Move: anomaly mining. The burst could reflect cells sharing an already open slit, or a cell could change the opening for its successor. Why the question follows: changing the first cell's geometry at a matched pressure history makes those mechanisms give different predictions for a follower arriving after the first cell exits.",
+      "recommended_solving_method": "Method: Extend MacDonald et al.’s same-slit imaging to viable perfused human red pulp. Randomize normal or low-surface-area leaders before matched patient spherocytes and vary the delay after exit. Needs: High-speed wall and cell imaging, control of local pressure and a queue-free preparation. First result: A change in aperture before follower contact that tracks the leader’s geometry and decays with the passage advantage would support a cell-specific effect. Compare pressure-only playback without a leader and fixed-width slits following Moreau et al. AI progress: Partial. Models can predict the observable delay range and pressure artifacts. Confirmation requires living tissue.",
+      "answer_criterion": "Measure the short-delay difference in intact follower passage between assigned leader classes within the same slit, with equivalent initial aperture, trans-slit pressure traces, follower shape and approach velocity. Independently image widening after complete leader exit and before follower contact. Use long delays, identical pressure playback without a cell, and a fixed-width control to separate wall memory from pressure, direct cell contact and prior deformation of the follower. Include blocked leaders in the outcome accounting to avoid selecting already-open slits. A reproducible coupled change in width and passage that disappears when the aperture is reset supports the mechanism. A confidence interval within ±5 percentage points for excess passage across the physiological delay range gives an informative null. The experiment need not distinguish passive recoil from endothelial contractility. Since failure of a leader to cross changes whether a follower can even be tested, report that rate by assigned arm and distinguish passage per assigned pair from successful-leader comparisons. A disparity confined to arm-level blockages would leave a residual opening after exit undetermined.",
+      "nearest_work": "MacDonald et al. observed bursts at individual rat slits. Guansheng Li et al. simulated passive slit deformation and a pressure-activated opening that persists after passage, including flow of cell suspensions. Moreau et al. showed that healthy cells can traverse rigid submicron slits and quantified effects of geometry and pressure. He Li et al. modeled membrane loss in a spherocyte as it crossed a slit. These results motivate the controls. The distinct prediction is that changing the preceding cell’s geometry changes an otherwise matched follower’s fate after the leader clears, even with the local pressure history and initial aperture matched.",
+      "sources": [
+        {
+          "id": "doi:10.1016/0026-2862(87)90011-2",
+          "title": "Kinetics of red blood cell passage through interendothelial slits into venous sinuses in rat spleen, analyzed by in vivo microscopy",
+          "year": 1987,
+          "first_author": "MacDonald"
+        },
+        {
+          "id": "doi:10.1016/j.compbiomed.2024.109198",
+          "title": "Red blood cell passage through deformable interendothelial slits in the spleen: Insights into splenic filtration and hemodynamics",
+          "year": 2024,
+          "first_author": "Li"
+        },
+        {
+          "id": "doi:10.1073/pnas.2300095120",
+          "title": "Physical mechanisms of red blood cell splenic filtration",
+          "year": 2023,
+          "first_author": "Moreau"
+        },
+        {
+          "id": "doi:10.1073/pnas.1806501115",
+          "title": "Mechanics of diseased red blood cells in human spleen and consequences for hereditary blood disorders",
+          "year": 2018,
+          "first_author": "Li"
+        }
+      ]
+    },
+    {
+      "headline": "Can the direction of bending make a six-sided bubble gain or lose gas in a dry foam?",
+      "question": "In a dry foam one bubble thick between concentric cylindrical walls, does rotating the same asymmetric six-neighbour configuration relative to the cylinder axis change the central bubble’s net rate of gas exchange, and how does that angular dependence scale as the gap-to-radius ratio tends to zero?",
+      "alternatives": [
+        "Can two intrinsically identical arrangements of bubbles on a cylinder have different coarsening rates solely because the cylinder bends around different axes relative to the arrangement?",
+        "Does the cancellation of gas entering and leaving a six-sided bubble survive finite cylindrical confinement at every orientation, or do its six films leave an orientation-dependent residual?"
+      ],
+      "domain": "Physics - soft condensed matter, foam coarsening and capillarity",
+      "motivation": "In an ideal dry two-dimensional foam, six sides make a bubble’s net gas flux vanish on a plane or an intrinsically flat cylinder, even when individual films carry gas. On a dome the cancellation fails by a measured amount set by Gaussian curvature. A cylinder has zero Gaussian curvature everywhere but its two walls have different circumferences. An angular dependence would identify a way in which the three-dimensional films break the topological growth law. Exact cancellation at every angle would extend the law to a family of physically thick layers.",
+      "presuppositions": [
+        "The central bubble spans the uniform gap h and has six distinct neighbours throughout a measurement. Its diameter D exceeds h and its neighbourhood does not wrap around the cylinder of mid-surface radius R.",
+        "The same intrinsically asymmetric patch can be prepared at different angles with the same labelled bubble volumes, connectivity and outer boundary data in unrolled coordinates before capillary relaxation. One or more pressure differences across its six films are nonzero.",
+        "The walls have the same wetting properties, the films can slide and equilibrate faster than the bubbles exchange gas, and the wetness can be varied independently of h and R. The target is the dry limit of small liquid borders at fixed nonzero h."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the net gas that crosses a bubble’s six films when their orientation changes relative to the bending direction of its layer.",
+        "deletion_test": "Even if every paper, database and protocol vanished, the six films would still transmit gas under their pressure differences and the net flux would still have a definite angular dependence or an exact cancellation.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Roth, Jones and Durian (2012) measured growth of six-sided bubbles on a spherical dome, consistent with the intrinsic curvature term of Avron and Levine (1992). Move: Symmetry and its breaking. Rotate a bubble patch on the unrolled mid-surface of a cylinder. The intrinsic foam law is invariant under this local rotation, while the two walls enclosing a finite thickness single out the axial direction. Why the question follows: rotation changes neither side count nor intrinsic curvature, so the six-film cancellation can test whether the symmetry survives confinement.",
+      "recommended_solving_method": "Method: Adapt Mughal et al.’s (2017) Surface Evolver calculation to a disordered patch. Relax each rotated copy at fixed bubble volumes and sum film areas times signed neighbour pressure differences. Needs: Mesh refinement and bench measurements of gas content in a cylindrical gap at several wetnesses. First result: An angular contrast on a converged mesh would give a predicted sign and size for a chosen pair of orientations. An analytic cancellation would give a testable null. AI progress: Partly. The model and its rotations can be computed without a laboratory.",
+      "answer_criterion": "For each prescribed asymmetric patch, measure G(θ) = [d(pV)/dt]/(p₀h) after mechanical equilibration at fixed temperature, where V and p are central gas volume and absolute pressure and p₀ is a reference pressure. Compare the same angular contrasts between cylindrical walls and flat walls at identical h. Vary the liquid-border radius independently and extrapolate to zero wetness first. A nonzero dry angular contrast replicated in independently prepared patches, with the angle and sign predicted for each patch by the relaxed film geometry, establishes the effect. Measure its leading dependence on h/R at fixed D/R. A cancellation identity for every admissible patch settles the exact null. With finite precision report simultaneous bounds on the contrasts over the angles and gap ratios tested. An orientation-independent nonzero flux is also possible: it would rule out exact six-film cancellation while preserving rotation invariance. Estimate the mean flux and angular contrasts separately.",
+      "falsifier": "A reproducible dry-limit contrast that follows the cylinder axis on rotation and is absent in flat controls falsifies orientation invariance. A contrast that vanishes with wetness at fixed h/R or tracks gravity instead falsifies its proposed attribution to dry extrinsic bending. Bounds below a proposed model amplitude exclude that model over the tested range.",
+      "controls": [
+        "Rotate the whole patch and its distant boundary conditions in unrolled coordinates. Keep the labelled bubble-volume pattern, initial adjacency and gap fixed. Allow the films to relax at each angle and exclude intervals with neighbour exchanges or ruptures.",
+        "Use a flat gap with the same orientation sequence, wall material, gas, surfactant and temperature. Repeat with the cylinder reoriented relative to gravity and map gap uniformity and the upper and lower liquid borders. Measure the planar shape-dependent wetness correction before dry extrapolation.",
+        "Calibrate the coarsening-rate scale with five- and seven-sided bubbles. Reconstruct gas volumes and pressure changes to distinguish diffusion from elastic or optical changes in projected area. Sum signed film fluxes before averaging over patches, since opposite angular phases can average to zero."
+      ],
+      "nearest_work": "Avron and Levine (1992) give the intrinsic curved-surface growth law. Roth et al. (2012) test it for a dome. Mughal, Cox and Schröder-Turk (2017) explicitly suggest studying coarsening in curved gaps and mean-curvature effects on bubble energy between concentric cylinders. Their calculation treats a single bubble at fixed volume. Its energy shift does not determine whether pressure-driven fluxes summed around six neighbouring films cancel upon rotation. Chieco and Durian (2021) measure six-sided growth due to liquid borders and bubble shape on a plane. MacPherson and Srolovitz (2007) relate growth of a bulk three-dimensional cell to its mean width and triple-line lengths. A wall-spanning bubble has two impermeable wall contacts with different boundary conditions from gas-transmitting internal faces. None of these works establishes an orientation-dependent dry flux or its cancellation in the cylindrical gap.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.69.208",
+          "first_author": "Avron",
+          "title": "Geometry and foams: 2D dynamics and 3D statics",
+          "year": 1992
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.86.021402",
+          "first_author": "Roth",
+          "title": "Coarsening of a two-dimensional foam on a dome",
+          "year": 2012
+        },
+        {
+          "id": "doi:10.1098/rsfs.2016.0106",
+          "first_author": "Mughal",
+          "title": "Curvature driven motion of a bubble in a toroidal Hele-Shaw cell",
+          "year": 2017
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.103.012610",
+          "first_author": "Chieco",
+          "title": "Experimentally testing a generalized coarsening model for individual bubbles in quasi-two-dimensional wet foams",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1038/nature05745",
+          "first_author": "MacPherson",
+          "title": "The von Neumann relation generalized to coarsening of three-dimensional microstructures",
+          "year": 2007
+        }
+      ]
+    }
+  ]
+}
