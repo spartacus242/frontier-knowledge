@@ -1,0 +1,76 @@
+{
+  "id": "Q-RES-42-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a dry foam one bubble thick between concentric cylindrical walls, does rotati",
+  "statement": "In a dry foam one bubble thick between concentric cylindrical walls, does rotating the same asymmetric six-neighbour configuration relative to the cylinder axis change the central bubble’s net rate of gas exchange, and how does that angular dependence scale as the gap-to-radius ratio tends to zero?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can the direction of bending make a six-sided bubble gain or lose gas in a dry foam?",
+      "question": "In a dry foam one bubble thick between concentric cylindrical walls, does rotating the same asymmetric six-neighbour configuration relative to the cylinder axis change the central bubble’s net rate of gas exchange, and how does that angular dependence scale as the gap-to-radius ratio tends to zero?",
+      "alternatives": [
+        "Can two intrinsically identical arrangements of bubbles on a cylinder have different coarsening rates solely because the cylinder bends around different axes relative to the arrangement?",
+        "Does the cancellation of gas entering and leaving a six-sided bubble survive finite cylindrical confinement at every orientation, or do its six films leave an orientation-dependent residual?"
+      ],
+      "domain": "Physics - soft condensed matter, foam coarsening and capillarity",
+      "motivation": "In an ideal dry two-dimensional foam, six sides make a bubble’s net gas flux vanish on a plane or an intrinsically flat cylinder, even when individual films carry gas. On a dome the cancellation fails by a measured amount set by Gaussian curvature. A cylinder has zero Gaussian curvature everywhere but its two walls have different circumferences. An angular dependence would identify a way in which the three-dimensional films break the topological growth law. Exact cancellation at every angle would extend the law to a family of physically thick layers.",
+      "presuppositions": [
+        "The central bubble spans the uniform gap h and has six distinct neighbours throughout a measurement. Its diameter D exceeds h and its neighbourhood does not wrap around the cylinder of mid-surface radius R.",
+        "The same intrinsically asymmetric patch can be prepared at different angles with the same labelled bubble volumes, connectivity and outer boundary data in unrolled coordinates before capillary relaxation. One or more pressure differences across its six films are nonzero.",
+        "The walls have the same wetting properties, the films can slide and equilibrate faster than the bubbles exchange gas, and the wetness can be varied independently of h and R. The target is the dry limit of small liquid borders at fixed nonzero h."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the net gas that crosses a bubble’s six films when their orientation changes relative to the bending direction of its layer.",
+        "deletion_test": "Even if every paper, database and protocol vanished, the six films would still transmit gas under their pressure differences and the net flux would still have a definite angular dependence or an exact cancellation.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Roth, Jones and Durian (2012) measured growth of six-sided bubbles on a spherical dome, consistent with the intrinsic curvature term of Avron and Levine (1992). Move: Symmetry and its breaking. Rotate a bubble patch on the unrolled mid-surface of a cylinder. The intrinsic foam law is invariant under this local rotation, while the two walls enclosing a finite thickness single out the axial direction. Why the question follows: rotation changes neither side count nor intrinsic curvature, so the six-film cancellation can test whether the symmetry survives confinement.",
+      "recommended_solving_method": "Method: Adapt Mughal et al.’s (2017) Surface Evolver calculation to a disordered patch. Relax each rotated copy at fixed bubble volumes and sum film areas times signed neighbour pressure differences. Needs: Mesh refinement and bench measurements of gas content in a cylindrical gap at several wetnesses. First result: An angular contrast on a converged mesh would give a predicted sign and size for a chosen pair of orientations. An analytic cancellation would give a testable null. AI progress: Partly. The model and its rotations can be computed without a laboratory.",
+      "answer_criterion": "For each prescribed asymmetric patch, measure G(θ) = [d(pV)/dt]/(p₀h) after mechanical equilibration at fixed temperature, where V and p are central gas volume and absolute pressure and p₀ is a reference pressure. Compare the same angular contrasts between cylindrical walls and flat walls at identical h. Vary the liquid-border radius independently and extrapolate to zero wetness first. A nonzero dry angular contrast replicated in independently prepared patches, with the angle and sign predicted for each patch by the relaxed film geometry, establishes the effect. Measure its leading dependence on h/R at fixed D/R. A cancellation identity for every admissible patch settles the exact null. With finite precision report simultaneous bounds on the contrasts over the angles and gap ratios tested. An orientation-independent nonzero flux is also possible: it would rule out exact six-film cancellation while preserving rotation invariance. Estimate the mean flux and angular contrasts separately.",
+      "falsifier": "A reproducible dry-limit contrast that follows the cylinder axis on rotation and is absent in flat controls falsifies orientation invariance. A contrast that vanishes with wetness at fixed h/R or tracks gravity instead falsifies its proposed attribution to dry extrinsic bending. Bounds below a proposed model amplitude exclude that model over the tested range.",
+      "controls": [
+        "Rotate the whole patch and its distant boundary conditions in unrolled coordinates. Keep the labelled bubble-volume pattern, initial adjacency and gap fixed. Allow the films to relax at each angle and exclude intervals with neighbour exchanges or ruptures.",
+        "Use a flat gap with the same orientation sequence, wall material, gas, surfactant and temperature. Repeat with the cylinder reoriented relative to gravity and map gap uniformity and the upper and lower liquid borders. Measure the planar shape-dependent wetness correction before dry extrapolation.",
+        "Calibrate the coarsening-rate scale with five- and seven-sided bubbles. Reconstruct gas volumes and pressure changes to distinguish diffusion from elastic or optical changes in projected area. Sum signed film fluxes before averaging over patches, since opposite angular phases can average to zero."
+      ],
+      "nearest_work": "Avron and Levine (1992) give the intrinsic curved-surface growth law. Roth et al. (2012) test it for a dome. Mughal, Cox and Schröder-Turk (2017) explicitly suggest studying coarsening in curved gaps and mean-curvature effects on bubble energy between concentric cylinders. Their calculation treats a single bubble at fixed volume. Its energy shift does not determine whether pressure-driven fluxes summed around six neighbouring films cancel upon rotation. Chieco and Durian (2021) measure six-sided growth due to liquid borders and bubble shape on a plane. MacPherson and Srolovitz (2007) relate growth of a bulk three-dimensional cell to its mean width and triple-line lengths. A wall-spanning bubble has two impermeable wall contacts with different boundary conditions from gas-transmitting internal faces. None of these works establishes an orientation-dependent dry flux or its cancellation in the cylindrical gap.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.69.208",
+          "first_author": "Avron",
+          "title": "Geometry and foams: 2D dynamics and 3D statics",
+          "year": 1992
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.86.021402",
+          "first_author": "Roth",
+          "title": "Coarsening of a two-dimensional foam on a dome",
+          "year": 2012
+        },
+        {
+          "id": "doi:10.1098/rsfs.2016.0106",
+          "first_author": "Mughal",
+          "title": "Curvature driven motion of a bubble in a toroidal Hele-Shaw cell",
+          "year": 2017
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.103.012610",
+          "first_author": "Chieco",
+          "title": "Experimentally testing a generalized coarsening model for individual bubbles in quasi-two-dimensional wet foams",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1038/nature05745",
+          "first_author": "MacPherson",
+          "title": "The von Neumann relation generalized to coarsening of three-dimensional microstructures",
+          "year": 2007
+        }
+      ]
+    },
+    "area": "Physics - soft condensed matter, foam coarsening and capillarity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-42"
+  ],
+  "statement_sha256": "7b81f5ad5c776e33a44336bec22f263738f8f812d64c8452883b80c7cb69a526"
+}

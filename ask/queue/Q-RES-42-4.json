@@ -1,0 +1,66 @@
+{
+  "id": "Q-RES-42-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At a human splenic sinus slit, does a red cell with reduced surface area for its",
+  "statement": "At a human splenic sinus slit, does a red cell with reduced surface area for its volume leave a wider opening than a normal discocyte after it exits, increasing a following hereditary spherocyte’s chance of crossing at the same pressure history?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can one red cell’s shape change whether the next cell escapes the spleen in hereditary spherocytosis?",
+      "question": "At a human splenic sinus slit, does a red cell with reduced surface area for its volume leave a wider opening than a normal discocyte after it exits, increasing a following hereditary spherocyte’s chance of crossing at the same pressure history?",
+      "alternatives": [
+        "Can the order of red cells through a splenic slit change which spherocytes escape mechanical retention when their own geometry and the local driving pressure are held fixed?",
+        "Does the probability that a spherocyte crosses the sinus wall depend on the shape of the previous red cell through that slit, and how long after its exit does this dependence last?"
+      ],
+      "domain": "Medicine - hematology and splenic filtration in hereditary spherocytosis",
+      "motivation": "Red cells with little spare membrane surface have difficulty squeezing through narrow splenic slits. In rat spleen, successive transits at one slit occur in bursts. A burst can arise because several cells encounter the same independently opened slit. If the shape of an earlier cell also alters the opening encountered by its successor, the spleen’s selection of spherocytes would depend on the local sequence of circulating cells as well as on each cell’s own membrane loss.",
+      "presuppositions": [
+        "In viable human splenic red pulp, the slit edges, individual cell exits and the local pressure difference can be resolved on the interval between two arrivals.",
+        "Leaders with different surface-area-to-volume ratios and comparable volumes can be selected within a range in which both classes usually cross. Follower geometry, orientation and deformation on approach can be matched or recorded.",
+        "The first cell can fully clear the slit before the follower contacts it. Naturally relevant intervals and any pre-existing fluctuations in slit width can be measured."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether one red cell alters the splenic filtration of the next through a residual change in slit width.",
+        "deletion_test": "Splenic slits and spherocytes would still determine which cells return to circulation if all papers and protocols disappeared.",
+        "terminal_estimand": "The predecessor-dependent change in follower passage probability mediated by residual slit widening.",
+        "clauses": "Each observation concerns a particular red cell at a living sinus wall.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: MacDonald et al. (1987) observed brief bursts of red-cell passage through individual splenic slits in rats. Move: anomaly mining. The burst could reflect cells sharing an already open slit, or a cell could change the opening for its successor. Why the question follows: changing the first cell's geometry at a matched pressure history makes those mechanisms give different predictions for a follower arriving after the first cell exits.",
+      "recommended_solving_method": "Method: Extend MacDonald et al.’s same-slit imaging to viable perfused human red pulp. Randomize normal or low-surface-area leaders before matched patient spherocytes and vary the delay after exit. Needs: High-speed wall and cell imaging, control of local pressure and a queue-free preparation. First result: A change in aperture before follower contact that tracks the leader’s geometry and decays with the passage advantage would support a cell-specific effect. Compare pressure-only playback without a leader and fixed-width slits following Moreau et al. AI progress: Partial. Models can predict the observable delay range and pressure artifacts. Confirmation requires living tissue.",
+      "answer_criterion": "Measure the short-delay difference in intact follower passage between assigned leader classes within the same slit, with equivalent initial aperture, trans-slit pressure traces, follower shape and approach velocity. Independently image widening after complete leader exit and before follower contact. Use long delays, identical pressure playback without a cell, and a fixed-width control to separate wall memory from pressure, direct cell contact and prior deformation of the follower. Include blocked leaders in the outcome accounting to avoid selecting already-open slits. A reproducible coupled change in width and passage that disappears when the aperture is reset supports the mechanism. A confidence interval within ±5 percentage points for excess passage across the physiological delay range gives an informative null. The experiment need not distinguish passive recoil from endothelial contractility. Since failure of a leader to cross changes whether a follower can even be tested, report that rate by assigned arm and distinguish passage per assigned pair from successful-leader comparisons. A disparity confined to arm-level blockages would leave a residual opening after exit undetermined.",
+      "nearest_work": "MacDonald et al. observed bursts at individual rat slits. Guansheng Li et al. simulated passive slit deformation and a pressure-activated opening that persists after passage, including flow of cell suspensions. Moreau et al. showed that healthy cells can traverse rigid submicron slits and quantified effects of geometry and pressure. He Li et al. modeled membrane loss in a spherocyte as it crossed a slit. These results motivate the controls. The distinct prediction is that changing the preceding cell’s geometry changes an otherwise matched follower’s fate after the leader clears, even with the local pressure history and initial aperture matched.",
+      "sources": [
+        {
+          "id": "doi:10.1016/0026-2862(87)90011-2",
+          "title": "Kinetics of red blood cell passage through interendothelial slits into venous sinuses in rat spleen, analyzed by in vivo microscopy",
+          "year": 1987,
+          "first_author": "MacDonald"
+        },
+        {
+          "id": "doi:10.1016/j.compbiomed.2024.109198",
+          "title": "Red blood cell passage through deformable interendothelial slits in the spleen: Insights into splenic filtration and hemodynamics",
+          "year": 2024,
+          "first_author": "Li"
+        },
+        {
+          "id": "doi:10.1073/pnas.2300095120",
+          "title": "Physical mechanisms of red blood cell splenic filtration",
+          "year": 2023,
+          "first_author": "Moreau"
+        },
+        {
+          "id": "doi:10.1073/pnas.1806501115",
+          "title": "Mechanics of diseased red blood cells in human spleen and consequences for hereditary blood disorders",
+          "year": 2018,
+          "first_author": "Li"
+        }
+      ]
+    },
+    "area": "Medicine - hematology and splenic filtration in hereditary spherocytosis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-42"
+  ],
+  "statement_sha256": "84b0470a202bb82ef7974db7ed204796c241a369029a34f50ea0bfe7564a003a"
+}

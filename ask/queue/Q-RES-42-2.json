@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-42-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Across n independent epochs, each formed by randomly permuting two copies of eac",
+  "statement": "Across n independent epochs, each formed by randomly permuting two copies of each of n server names and revealing successive pairs as n unit jobs, what is the asymptotically sharp order of the smallest g(n) for which an online scheduler can attain Pr(maxᵥ |Lᵥ−n| ≤ g(n)) ≥ 2/3 after the final epoch by irrevocably assigning each job to one of its two servers?",
+  "inputs": {
+    "candidate": {
+      "headline": "How much unfairness is unavoidable when every server gets equally many opportunities but learns its partners one job at a time?",
+      "question": "Across n independent epochs, each formed by randomly permuting two copies of each of n server names and revealing successive pairs as n unit jobs, what is the asymptotically sharp order of the smallest g(n) for which an online scheduler can attain Pr(maxᵥ |Lᵥ−n| ≤ g(n)) ≥ 2/3 after the final epoch by irrevocably assigning each job to one of its two servers?",
+      "alternatives": [
+        "If every server appears exactly twice in each round, how close can a scheduler that knows the appearance counts but sees the pairings only on arrival get to the perfectly balanced offline assignment after n rounds?",
+        "When n random degree-two multigraphs on n vertices reveal their edges one by one in independent epochs, what is the smallest achievable two-thirds quantile of the largest terminal absolute deviation of indegree from n?"
+      ],
+      "domain": "Computer science - randomized online algorithms and discrepancy",
+      "motivation": "Every server has the same number of opportunities in every epoch, and an offline scheduler can give each server exactly one job per epoch by orienting every cycle consistently. An online scheduler knows the remaining appearance counts and must commit before later pairings are revealed. Determining the gap separates the cost of unknown partners from fluctuations in opportunity counts, which coexist in standard independent-arrival models of scheduling and carpooling.",
+      "presuppositions": [
+        "All n servers start with zero load. Each epoch independently takes a uniform permutation of 2n labeled occurrences, exactly two per server. Jobs are adjacent disjoint pairs in that permutation. Repeated pairs and loops are allowed. A loop assigns its one job to its sole server.",
+        "The scheduler knows n, the epoch boundaries and the sampling law, sees only the current pair and past pairs and decisions, and can use unlimited computation, memory and private randomness independent of the input. Assignments cannot be revised. The labeling used to sample occurrences conveys no information about future partners.",
+        "Lᵥ is the final number of jobs at server v after exactly n² jobs. Probability includes the input and scheduler randomness. The target is the least nonnegative integer g(n) attained with probability at least 2/3 by some scheduler, evaluated at the prescribed final epoch."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the information an online algorithm needs to balance irreversible assignments among equally available servers.",
+        "deletion_test": "The probability law on schedules and the information revealed before each decision can be reconstructed from first principles. They determine an optimum even if every paper, machine and protocol disappears.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Ajtai et al. (1998, Section 4) show that when each arriving pair is independently uniform, greedy orientation has expected unfairness of order log log n at a typical time in a long execution. Move: limits. Give the scheduler exact future opportunity counts, renew them every epoch, and ask how small the optimal terminal discrepancy can become while partners remain hidden. Why the question follows: exact opportunity counts guarantee a perfectly balanced offline schedule, isolating a possible lower bound caused entirely by online decisions.",
+      "recommended_solving_method": "Method: Starting from the discrepancy-level process in Ajtai et al. (1998), track each server's current discrepancy and remaining occurrences. The next pair is a uniform draw without replacement from that inventory. Needs: A drift or witness bound for a specified rule and an information lower bound allowing every rule to use remaining counts. First result: Prove an O(log log n) terminal quantile for a rule using those counts, or prove an unbounded lower bound against every scheduler. Either improves on the general upper bound or excludes constant unfairness. AI progress: Partly, through exact small-epoch dynamic programs and conditional probability bounds.",
+      "answer_criterion": "Give matching asymptotic upper and lower bounds for the defined optimal quantile, or prove it is identically zero for all sufficiently large n. An upper bound needs a valid online scheduler meeting the success probability. A lower bound must apply to every randomized scheduler with the stated information under this input law. A worst-case edge order, a large discrepancy attained only earlier in the run, or a poor outcome for one greedy rule does not give the required lower bound.",
+      "nearest_work": "Ajtai et al. analyze independent uniform pairs. Bansal et al. (2026, Definition 2.1) sample independent edges with replacement from a known base graph and bound a competitive ratio for maximum indegree. Im et al. randomize the order of a worst-case job set. Lei's Theorem 1.2 gives an O((log n)^(1/3)) upper bound here by conditioning on the whole input, discarding loops (which contribute zero signed discrepancy) and taking T≤n². The matching lower bound for Lei's model concerns a worst-case sequence. None of these results gives matching bounds for the terminal quantile of the random degree-two epochs.",
+      "sources": [
+        {
+          "id": "doi:10.1006/jagm.1998.0953",
+          "first_author": "Miklós Ajtai",
+          "title": "Fairness in Scheduling",
+          "year": 1998
+        },
+        {
+          "id": "arxiv:2604.04159",
+          "first_author": "Nikhil Bansal",
+          "title": "Online Graph Balancing and the Power of Two Choices",
+          "year": 2026
+        },
+        {
+          "id": "arxiv:2405.07949",
+          "first_author": "Sungjin Im",
+          "title": "Online Load and Graph Balancing for Random Order Inputs",
+          "year": 2024
+        },
+        {
+          "id": "arxiv:2611.00388",
+          "first_author": "Yuhao Lei",
+          "title": "Online carpooling against an oblivious adversary",
+          "year": 2026
+        }
+      ],
+      "finite_check": "A finite-horizon dynamic program gives optimal probabilities of exact terminal balance equal to 1 for n=2, 1 for n=3 and 2923809211/3281866875 (about 0.89090) for n=4. Its state records epochs left and the multiset of (remaining occurrences this epoch, total assigned jobs) across servers. For each possible next unordered pair, choose the better of its two legal assignments, then average these optimized values with the without-replacement pair probabilities. Reset each occurrence count to two at an epoch boundary. The terminal reward is one exactly when every load equals n. These finite cases do not determine the asymptotic quantile."
+    },
+    "area": "Computer science - randomized online algorithms and discrepancy"
+  },
+  "distinct_from_units": [
+    "Q-GEN-42"
+  ],
+  "statement_sha256": "9fb5abd8ef2bb5d3d4edf5de5d13566c26a80238828b3eb69b605ad576395f55"
+}

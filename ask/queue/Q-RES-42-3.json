@@ -1,0 +1,60 @@
+{
+  "id": "Q-RES-42-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In still-attached Arabidopsis thaliana petals, is there a range of local IDA pep",
+  "statement": "In still-attached Arabidopsis thaliana petals, is there a range of local IDA peptide concentrations that sustains HAESA-family signaling after a higher exposure but leaves the pathway inactive in age-matched, previously unexposed abscission zones?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does an attached petal need less of the shedding signal to keep abscission active than to start it?",
+      "question": "In still-attached Arabidopsis thaliana petals, is there a range of local IDA peptide concentrations that sustains HAESA-family signaling after a higher exposure but leaves the pathway inactive in age-matched, previously unexposed abscission zones?",
+      "alternatives": [
+        "At the same local IDA concentration, can two intact petal bases maintain different signaling states because only one previously crossed the activation threshold?",
+        "How far apart are the peptide concentrations needed to switch floral separation signaling on and to keep it on before the petal detaches?"
+      ],
+      "domain": "Biology - plant developmental signaling and floral organ abscission",
+      "motivation": "A petal carries away the main source of IDA when it falls. Before that happens, the kinase cascade activated by IDA increases expression of its own receptor, HAE. Different thresholds for initiation and maintenance would let an attached petal continue its separation program as the local peptide supply falls. A single threshold would instead support a response that tracks current ligand availability after short transients decay.",
+      "presuppositions": [
+        "Petal abscission zones can be matched for developmental competence while cell adhesion is still intact.",
+        "Local active peptide can be measured and controlled across the endogenous range, including residual peptide after a pulse and contributions from IDA-like ligands.",
+        "A rapid readout of HAE/HSL2-dependent signaling can resolve activation and relaxation before cell separation materially changes the tissue."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether living petal-base cells sustain different signaling states at the same peptide concentration.",
+        "deletion_test": "Petal-base cells and their ligands would still determine the two thresholds if all papers, databases and protocols vanished.",
+        "terminal_estimand": "The difference between the IDA concentrations required to initiate and maintain signaling in attached petals.",
+        "clauses": "Each observation concerns a living abscission zone and its response to its ligand.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Patharkar and Walker (2015) established positive feedback from the abscission kinase cascade to HAE expression. Move: presupposition inversion. Drop the assumption that the ligand dose sufficient to activate a previously quiet zone must also be the dose required to sustain an active one. Why the question follows: receptor feedback can produce either simple amplification or history-dependent sensitivity, and those outcomes make different predictions before detachment removes the ligand source.",
+      "recommended_solving_method": "Method: Extend Stenvik et al.'s peptide rescue of ida flowers. Compare a high-to-intermediate step with a low-to-intermediate step in stage-matched attached petals and repeat across the active dose range. Needs: A plant lab, controlled local peptide delivery, measurement of free ligand and a rapid kinase readout validated with hae hsl2 controls. First result: A reproducible interval with distinct responses after peptide clearance and acute signaling relaxation would rule out simple dose tracking on the developmental timescale. AI progress: Partial. Modeling can distinguish predicted transients and help choose dwell times. Living flowers are required to locate the thresholds.",
+      "answer_criterion": "Estimate both thresholds with uncertainty, using the same criterion for sustained HAE/HSL2-dependent kinase activity. Require a dose interval in which primed and unprimed zones remain separated after independently measured ligand exchange and acute response decay, before either group physically separates. Confirm that a longer dwell does not collapse the gap and that both groups remain responsive to a strong challenge. Converging responses with a tight upper bound on the threshold gap over the physiological concentration and time window are an informative null. An early difference or a difference in shedding alone cannot identify signaling memory.",
+      "nearest_work": "Patharkar and Walker measured amplification of HAE expression. Taylor et al. identified MKP1 as an initiation brake and showed that moving IDA expression to the tissue retained after shedding disrupts the scar. Stenvik et al. restored abscission with added peptide. These studies establish feedback, a threshold for initiation, and ligand sufficiency. Their reported comparisons do not measure the threshold for maintaining receptor-dependent signaling in an attached, previously activated zone at the same local ligand level as an unprimed zone.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1423595112",
+          "title": "Floral organ abscission is regulated by a positive feedback loop",
+          "year": 2015,
+          "first_author": "Patharkar"
+        },
+        {
+          "id": "doi:10.1073/pnas.2405806121",
+          "title": "Arabidopsis uses a molecular grounding mechanism and a biophysical circuit breaker to limit floral abscission signaling",
+          "year": 2024,
+          "first_author": "Taylor"
+        },
+        {
+          "id": "doi:10.1105/tpc.108.059139",
+          "title": "The EPIP Peptide of INFLORESCENCE DEFICIENT IN ABSCISSION Is Sufficient to Induce Abscission in Arabidopsis through the Receptor-Like Kinases HAESA and HAESA-LIKE2",
+          "year": 2008,
+          "first_author": "Stenvik"
+        }
+      ]
+    },
+    "area": "Biology - plant developmental signaling and floral organ abscission"
+  },
+  "distinct_from_units": [
+    "Q-GEN-42"
+  ],
+  "statement_sha256": "9aff13e76ef119a7c0bbde5e0b4c388ef2c1230f4e3ec4963612062fa785e581"
+}

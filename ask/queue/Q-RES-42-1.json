@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-42-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For each fixed λ>0 and even N, does a spanning tree of two equal blocks with wit",
+  "statement": "For each fixed λ>0 and even N, does a spanning tree of two equal blocks with within-block edge weight 1 and cross-block weight λ/√N, sampled proportionally to the product of its edge weights, converge after division of distances by √N to the Brownian continuum random tree with rate-λ Poisson color flips conditioned on equal mass of the two colors, jointly in the tree metric and its two color measures?",
+  "inputs": {
+    "candidate": {
+      "headline": "What continuum geometry does a spanning tree acquire when a random walk switches between two communities on the same scale as a typical tree path?",
+      "question": "For each fixed λ>0 and even N, does a spanning tree of two equal blocks with within-block edge weight 1 and cross-block weight λ/√N, sampled proportionally to the product of its edge weights, converge after division of distances by √N to the Brownian continuum random tree with rate-λ Poisson color flips conditioned on equal mass of the two colors, jointly in the tree metric and its two color measures?",
+      "alternatives": [
+        "At the critical intercommunity conductance, does fixing the counts of the two vertex colors before taking the spanning-tree limit give the same law as imposing balanced color mass on the continuum tree afterward?",
+        "Does a Brownian tree with Poisson flips along its paths, selected for equal red and blue mass, describe all rescaled distances and both community mass measures of this weighted two-block tree?"
+      ],
+      "domain": "Mathematics - probability, random trees and metric scaling limits",
+      "motivation": "Archer and Shalev obtain a Brownian continuum random tree (CRT) for dense expanding graphs and give a different limit for two complete graphs connected by one edge. Here the random walk changes block with probability of order 1/√N per step. Its community-switching scale therefore meets the √N length scale of a typical Cayley-tree path. All λ give the same disconnected limiting graphon. An identification of the tree law would exhibit the extra information needed to predict geometry at this boundary.",
+      "presuppositions": [
+        "The underlying graph is the complete simple graph on N vertices with a fixed partition into N/2 red and N/2 blue vertices. The weights determine probabilities only. Each tree edge has graph length one, and each vertex contributes mass 1/N to the measure of its color.",
+        "Normalize the Brownian CRT so it is the limit of graph distances divided by √N on uniform labeled trees of size N. Choose a root from its mass measure and color it by a fair coin. Place a Poisson process of intensity λ times skeleton length and flip color at each point on the path from the root to a sampled leaf. Restrict the mass measure to each color and then forget the root.",
+        "Conditioning on equal color mass means taking the joint weak limit as ε decreases to zero of the random tree and both measures conditional on |red mass − 1/2|<ε. Existence of this limit is part of the assertion. Use the compact Gromov–Hausdorff–Prokhorov topology with both finite measures compared under the same isometric embeddings."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the intrinsic distances and community masses of random trees spanning graphs with a vanishing cut.",
+        "deletion_test": "Even if every paper and dataset vanished, the finite weighted-tree measures and the Brownian-tree construction would determine whether these random metric spaces converge to the same law.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Edge cuts on uniform Cayley trees converge, on paths of length of order √N, to Poisson cuts on the Brownian tree (Aldous and Pitman, 1998). Move: pattern continuation. Color a tree by the parity of cuts along each path and continue the discrete-to-continuum correspondence to trees with exactly equal color counts. Why the question follows: conditioning the discrete colors on equal counts gives the weighted two-block tree, but its conditioning event becomes rare as N grows.",
+      "recommended_solving_method": "Method: Adapt the Poisson cutting construction of Aldous and Pitman (1998). On a uniform Cayley tree flip colors with probability p=(λ/√N)/(1+λ/√N) on each edge and condition on balanced counts. Needs: A local limit for color mass jointly with the subtree spanning finitely many uniform vertices, followed by tightness of the entire tree under conditioning. First result: Identify a two-point distance distribution conditional on both sampled colors and exact balance. This could already distinguish the proposed limit from an ordinary unconditioned CRT. AI progress: Partly, through weighted-forest enumeration and asymptotic checks for the two-point law.",
+      "answer_criterion": "For a positive answer, establish existence of the symmetric-window continuum law and prove convergence to it for all fixed λ>0, with Hausdorff control and simultaneous Prokhorov control of the two measures. A negative answer can give one fixed λ and a bounded continuous statistic, such as a colored sampled-distance statistic, with discrepant limits, prove failure of tightness, or prove that the proposed conditioning limit does not exist. An unconditioned cutting limit alone does not control the lattice event of exactly N/2 red vertices.",
+      "nearest_work": "Archer and Shalev, Theorem 1.1, require a connected limiting graphon and explicitly discuss a single-edge bridge. Avena et al., Theorems 2.2 and 2.4, use the same two-block complete graph and study probabilities of separation in a rooted forest with positive killing rate. With just one spanning tree their separation indicator is identically zero. Aldous and Pitman, Lemma 9 and Theorem 3, analyze uniform-tree scaling and unconditioned Poisson cutting. None of these statements gives the balanced two-color metric limit.",
+      "sources": [
+        {
+          "id": "doi:10.1002/rsa.21213",
+          "first_author": "Eleanor Archer",
+          "title": "The GHP scaling limit of uniform spanning trees of dense graphs",
+          "year": 2024
+        },
+        {
+          "id": "doi:10.1214/22-EJP792",
+          "first_author": "Luca Avena",
+          "title": "Loop-erased partitioning of a graph: mean-field analysis",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1214/aop/1022855879",
+          "first_author": "David Aldous",
+          "title": "The standard additive coalescent",
+          "year": 1998
+        }
+      ],
+      "finite_check": "For a uniform Cayley tree with fair root color and independent flips with probability p on its edges, the probability of exactly N/2 red vertices is 2p times binom(N,N/2)/2^N. For a specified balanced coloring the weight sum is w[(N/2)(1+w)]^(N−2), where w=p/(1−p), by the matrix-tree theorem. Sum over balanced colorings and divide by 2 N^(N−2) after restoring the factor (1−p)^(N−1). Enumerating Prüfer codes at p=1/4 gives balance probabilities 3/16 at N=4 and 5/32 at N=6. This normalization alone contains no conditioned distances."
+    },
+    "area": "Mathematics - probability, random trees and metric scaling limits"
+  },
+  "distinct_from_units": [
+    "Q-GEN-42"
+  ],
+  "statement_sha256": "1976f6ba62eaa800c4a593550c68b68f0d66f7723c420858f11103c9ea8c8925"
+}
