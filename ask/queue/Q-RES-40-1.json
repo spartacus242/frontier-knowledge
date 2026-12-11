@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-40-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is there an absolute c > 0 such that every sufficiently large n-point integer se",
+  "statement": "Is there an absolute c > 0 such that every sufficiently large n-point integer set A with a noncongruent partner having exactly the same multiset of pairwise distances satisfies binom(n,2) − |{a′ − a : a,a′ in A, a < a′}| ≥ cn?",
+  "inputs": {
+    "candidate": {
+      "question": "Is there an absolute c > 0 such that every sufficiently large n-point integer set A with a noncongruent partner having exactly the same multiset of pairwise distances satisfies binom(n,2) − |{a′ − a : a,a′ in A, a < a′}| ≥ cn?",
+      "alternatives": [
+        "Can noncongruent pairs of n-mark integer rulers, for unbounded n, share a distance multiset from which deleting o(n) entries leaves no repeated value?",
+        "Must ambiguity in reconstructing a large integer point set on a line from its unlabeled distances cost at least a constant number of duplicate distance entries per point?"
+      ],
+      "domain": "Mathematics - inverse additive combinatorics and discrete geometry",
+      "motivation": "Bekir and Golomb classified the collision-free exceptions to reconstruction up to translation and reflection. They all have six marks. For seven marks, {0,1,3,6,13,14,18} and {0,1,5,12,13,15,18} already have the same distance multiset with just five excess entries. A linear lower bound would give a deterministic uniqueness guarantee for all large rulers below an observable threshold. A sublinear family would show that ambiguity can persist while excess entries per mark vanish.",
+      "presuppositions": [
+        "A and its partner B are finite sets of distinct integers with no prescribed diameter. Congruence allows translation and reflection of the line.",
+        "Compare the multisets over all unordered pairs of different marks, with multiplicities. A distance of multiplicity m contributes m−1 to the excess. The quantifiers are uniform in the diameter."
+      ],
+      "derivation": {
+        "seed": "For a collision-free multiset of positive distances, the only noncongruent integer rulers realizing it belong to a six-mark family classified by Bekir and Golomb.",
+        "move": "Limits. Let the number of marks grow and ask how cheaply ambiguity can survive when repeated distances are allowed.",
+        "why_it_follows": "The classification determines what happens at zero excess. A bound on excess per point asks whether that rigidity persists when the number of violations grows with the ruler."
+      },
+      "finite_check": "Direct enumeration of unordered pairs in the displayed seven-mark sets gives 21 distances with 16 distinct values. Exactly 1, 3, 5, 12 and 13 occur twice. The sets agree after neither translation nor reflection. In a separate exhaustive search over seven-mark integer rulers of span at most 24, normalized to start at zero with reflections identified, five was the smallest excess among noncongruent pairs sharing a distance multiset. This finite cap on diameter does not bound the unrestricted problem.",
+      "answer_criterion": "Prove an absolute positive linear lower bound for all sufficiently large ambiguous rulers, or produce and verify a sequence of noncongruent homometric pairs with n tending to infinity and excess divided by n tending to zero.",
+      "depth": {
+        "object_test": "The answer would be a fact about the number of repeated differences that identical distance data force in two genuinely different configurations of points on a line.",
+        "deletion_test": "Two finite integer sets would still have their distances, multiplicities and congruence classes if all papers and tables disappeared. The proposed bound is a statement about those sets.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1109/TIT.2007.899468",
+          "first_author": "Bekir",
+          "year": 2007,
+          "title": "There Are No Further Counterexamples to S. Piccard's Theorem"
+        },
+        {
+          "id": "doi:10.1137/0603035",
+          "first_author": "Rosenblatt",
+          "year": 1982,
+          "title": "The Structure of Homometric Sets"
+        }
+      ],
+      "recommended_solving_method": "Use the polynomial identity P_A(x)P_A(x⁻¹)=P_B(x)P_B(x⁻¹) for the two sets after translation. The direct-sum bound handles ordinary nonnegative factor switches. Use the Rosenblatt–Seymour factor-reflection description to analyze signed factors: what cancellations let two switched products stay binary while their autocorrelation has few duplicate entries? An AI agent can enumerate signed factors, certify finite examples and test candidate bounds.",
+      "partial_result": "Suppose A is the direct sum X+Y of p and q distinct marks, p,q≥2, so n=pq and every sum is unique. Pairs differing only in their X coordinate yield q copies of each of the binom(p,2) distances from X, counting multiplicity. These pairs alone have at least (q−1)binom(p,2) excess entries. The disjoint class of pairs differing only in their Y coordinate contributes at least (p−1)binom(q,2) more. Pooling classes can only increase excess. Thus the total is at least (p−1)(q−1)(p+q)/2 ≥ n^(3/2)/4. This settles the positive direct-sum subclass and leaves arbitrary binary supports arising from signed factorizations open."
+    },
+    "area": "Mathematics - inverse additive combinatorics and discrete geometry"
+  },
+  "distinct_from_units": [
+    "Q-GEN-40"
+  ],
+  "statement_sha256": "1d21d062b6866ecaee04a885314ee8a4023fcc566d21de73f6798f5bfa6fe691"
+}

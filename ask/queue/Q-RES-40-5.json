@@ -1,0 +1,81 @@
+{
+  "id": "Q-RES-40-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: As a relaxed, undoped 1T-TaS₂ flake approaches nearly commensurate–incommensurat",
+  "statement": "As a relaxed, undoped 1T-TaS₂ flake approaches nearly commensurate–incommensurate charge-density-wave coexistence from below, does the equilibrium width of the incommensurate strip between opposite mirror variants grow without bound at a straight basal-plane twin boundary parallel to a primitive lattice vector?",
+  "inputs": {
+    "candidate": {
+      "question": "As a relaxed, undoped 1T-TaS₂ flake approaches nearly commensurate–incommensurate charge-density-wave coexistence from below, does the equilibrium width of the incommensurate strip between opposite mirror variants grow without bound at a straight basal-plane twin boundary parallel to a primitive lattice vector?",
+      "alternatives": [
+        "Does the high-temperature charge-density wave completely wet a lateral mirror-twin boundary in the nearly commensurate phase of 1T-TaS₂?",
+        "At coexistence, do the two fronts on either side of an incommensurate strip at a mirror twin in 1T-TaS₂ bind at finite separation or unbind as the available lateral area increases?"
+      ],
+      "domain": "Physics - condensed matter, charge-density waves and interfacial thermodynamics",
+      "motivation": "Near 350 K, 1T-TaS₂ changes from a nearly commensurate (NC) charge-density wave with two mirror-related orientations, α and β, to an incommensurate (IC) wave. Zhao et al. produced lateral α/β boundaries. Domröse et al. resolved NC/IC fronts and showed that basal dislocations can nucleate IC order. If a mirror twin splits before bulk conversion, the crystal gains a line of equilibrium IC material whose width it can tune with temperature. A bound wall instead assigns a finite energy cost to separating the two fronts. The distinction sets the interfacial free energies entering theories of chiral-domain erasure.",
+      "presuppositions": [
+        "The flake has a first-order NC/IC boundary and distinguishable α, β and IC diffraction signatures. Calibrate their patterns and the coexistence temperature in each flake.",
+        "The target is a lateral electronic twin in a single, constant-thickness crystal. Fix thickness at nominally 50 nm, ambient pressure, zero applied current and vanishing applied strain. Opposite variants may be selected at distant edges to keep the wall in the specimen. Its mean in-plane direction is fixed.",
+        "The wall can equilibrate locally before the far-field variants disappear. A wall pinned throughout the measurement or a specimen that transforms irreversibly before equilibration supplies bounds only."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether two phase fronts bind in a mirror-twinned charge-density wave at thermal coexistence.",
+        "deletion_test": "The equilibrium free energy and separation of these fronts are properties of a crystal with opposing variants on its edges. They remain defined if every publication, instrument and database disappears.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Zhao et al. produced a boundary separating mirror orientations of the NC wave. Move: cross-field transplant of the bound-versus-unbound interface test used for grain-boundary premelting by Fensin et al. Why the question follows: the IC phase is available between the two variants at coexistence, but symmetry alone does not fix the energetic cost of separating its two fronts.",
+      "discriminating_observable": "Measure the instantaneous transverse separation w between α/IC and IC/β fronts across a straight wall segment, assigning w=0 to a direct twin with no resolved IC interior and recording its resolution bound. Identify IC by its own aligned satellite peaks, wavevector magnitude and harmonic pattern against a same-flake IC reference. A vanishing mean orientation between α and β can also result from unresolved twins. Take the large in-plane size limit at fixed thickness before approaching the equilibrium coexistence temperature from the NC side.",
+      "answer_criterion": "Reconstruct the effective free energy per unit wall length for a strip of width w from equilibrated width distributions at several undercoolings and lateral sizes, with the bulk cost w(f_IC−f_NC) per unit length separated out (f is free energy per flake area). At coexistence a minimum at finite w below the widely separated-front limit establishes binding. An unbound minimum at infinite separation, supported by growing IC plateaus and size-dependent cutoff of w, establishes complete wetting. Report confidence bounds on the binding depth and widths. Finite images that cannot discriminate weak binding from unbinding give only a bound over their temperature and size range.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-023-37927-6",
+          "first_author": "Zhao",
+          "year": 2023,
+          "title": "Spectroscopic visualization and phase manipulation of chiral charge density waves in 1T-TaS2",
+          "relevance": "Created in-plane boundaries by interlayer chirality locking and measured thermal switching. Their overlap edge imposes a thickness step, which the proposed interior measurement excludes."
+        },
+        {
+          "id": "doi:10.1021/acs.nanolett.4c03324",
+          "first_author": "Domröse",
+          "year": 2024,
+          "title": "Nanoscale Operando Imaging of Electrically Driven Charge-Density Wave Phase Transitions",
+          "relevance": "Imaged individual NC/IC fronts and enhanced nucleation at basal dislocations under bias. The proposed measurement concerns binding between two fronts at a mirror twin under uniform temperature."
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.64.1150",
+          "first_author": "Wu",
+          "year": 1990,
+          "title": "Direct observation of growth and melting of the hexagonal-domain charge-density-wave phase in 1<i>T</i>-<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant=\"normal\">TaS</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math>by scanning tunneling microscopy",
+          "relevance": "Measured the temperature-dependent size of commensurate domains and diffuse walls inside the NC phase. These ordinary discommensurations supply a same-handed control.",
+          "display_title": "Direct observation of growth and melting of the hexagonal-domain charge-density-wave phase in 1T-TaS2 by scanning tunneling microscopy"
+        },
+        {
+          "id": "arxiv:2601.03379",
+          "first_author": "Verhage",
+          "year": 2026,
+          "title": "The interplay between topology, defects and chiral order in the nearly-commensurate charge density wave of 1T-TaS2",
+          "relevance": "Preprint mapping defects and discussing localized loss of order in field-driven chiral switching at room temperature. Loss of an order-parameter amplitude alone does not identify the separate IC phase."
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.81.031601",
+          "first_author": "Fensin",
+          "year": 2010,
+          "title": "Structural disjoining potential for grain-boundary premelting and grain coalescence from molecular-dynamics simulations",
+          "relevance": "Two nickel grain boundaries showed distinct bound and unbound width behavior in simulations, providing the thermodynamic comparison. Its short-range force law is specific to that model."
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Use variable-temperature, low-dose scanning nanodiffraction with fast registered snapshots near a lateral twin and a separate nearly planar NC/IC interface. Bracket coexistence by the reversal of that mobile reference front’s drift under uniform stage heating. Map the twin at the same undercoolings from both temperature directions, with dwell-time checks. Fit the two interfaces in individual frames and along local normals to remove wall wandering. Require a plateau of resolved IC order across several modulation periods. Repeat for different distances to boundaries and endpoints, use tilt-resolved diffraction or surface-sensitive imaging to rule out through-thickness overlap, and compare with same-handed NC discommensurations. Map basal strain and defects, then repeat after relocating the twin relative to the same region to distinguish a locally shifted transition or a pinned IC nucleus. Vary probe dose to check heating.",
+        "needs": "A temperature-controlled diffraction microscope, uniform-thickness 1T-TaS₂ flakes, and calibrated single-phase and mobile-interface reference regions.",
+        "first_result": "A reproducible IC plateau at a twin below far-field coexistence, bounded on both sides in a single frame, would separate a true interfacial phase from apparent broadening caused by a wandering twin. It would establish a lower bound on w before deciding whether the fronts unbind.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An AI can fit competing interface models, simulate finite-size rounding and analyze diffraction maps. Equilibrium width and binding require new measurements."
+      }
+    },
+    "area": "Physics - condensed matter, charge-density waves and interfacial thermodynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-40"
+  ],
+  "statement_sha256": "864dc4cd2ce04717a4d80f05e22416f4ff334e7915cc300b9fea97db2a816e39"
+}

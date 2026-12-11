@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-40-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a homing pigeon has learned two routes from the same place with different c",
+  "statement": "When a homing pigeon has learned two routes from the same place with different companions, does seeing one companion before departure make the bird follow that companion’s route when it flies home alone?",
+  "inputs": {
+    "candidate": {
+      "question": "When a homing pigeon has learned two routes from the same place with different companions, does seeing one companion before departure make the bird follow that companion’s route when it flies home alone?",
+      "alternatives": [
+        "Can the identity of a bird that stays behind select which of two familiar landmark routes a lone pigeon takes home?",
+        "Does an individual homing pigeon remember where it flew with whom strongly enough for a brief encounter to switch its subsequent solo route?"
+      ],
+      "domain": "Biology - animal navigation and social memory",
+      "motivation": "Pettit and colleagues found that observers learned routes while flying with experienced pigeons, although the pairs’ paths could shift during training. Morford and colleagues found that after a delay, a route learned together was better retained in pairs than on solo tests. Both findings are compatible with birds pooling directions in flight. They leave open whether an individual can carry two competing traditions and use the identity of an absent companion to select one. That would give the social composition of a group a way to influence navigation even after the group splits.",
+      "presuppositions": [
+        "Experienced demonstrators can establish distinct landmark corridors from a common release site to one loft, and an observer can learn both. Eligibility requires separation of the observer’s own paired tracks before testing and successful solo continuation on each route from an independent mid-route release.",
+        "The bird can distinguish the two equally familiar companions. Brief exposure gives no information about a departure bearing and neither companion can be seen or heard at release.",
+        "Routes can be classified at preselected landmark gates beyond the initial flight segment. A third route, indecision, or a flight with no classifiable route remains an outcome."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a pigeon retrieves conflicting spatial memories.",
+        "deletion_test": "A pigeon and its companions would still determine its route if every paper and GPS track vanished.",
+        "terminal_estimand": "Change in signed solo corridor choice when the preflight companion changes.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: pairs can retain their shared homing route after individual route fidelity has declined (Morford et al., 2026). Move: presupposition inversion. Remove the companion before any steering can occur and give the focal bird two learned routes with equal destinations. A route-specific effect that survives separation would locate one part of collective navigation in an individual bird’s memory.",
+      "recommended_solving_method": "Extend paired-training and solo GPS tests with randomized, direction-free preflight encounters. Existing open tracks can help select gate spacing and simulate power. Testing the causal contrast requires new flights.",
+      "precedent_search": "Searched 'homing pigeon jointly learned route partner identity solo release', 'pigeon different partners two routes same release site', and analogous searches for social-context route retrieval in birds and fish. Pettit et al. tested solo navigation after paired learning. Flack et al. separated routes by release site. Morford et al. compared joint and individual retention with one learned route per site. None of those designs asked whether a companion left behind selects between two routes from one site. This is a candidate for a full novelty search.",
+      "sources": [
+        {
+          "id": "doi:10.1098/rspb.2012.2160",
+          "first_author": "Pettit",
+          "year": 2013,
+          "title": "Not just passengers: pigeons, Columba livia, can learn homing routes while flying with a more experienced conspecific"
+        },
+        {
+          "id": "doi:10.1098/rsbl.2014.0119",
+          "first_author": "Flack",
+          "year": 2014,
+          "title": "Learning multiple routes in homing pigeons"
+        },
+        {
+          "id": "doi:10.1038/s41598-026-39898-2",
+          "first_author": "Morford",
+          "year": 2026,
+          "title": "Collective route memories emerge through differential forgetting of navigational information in homing pigeons"
+        }
+      ],
+      "answer_criterion": "Alternate training with two demonstrators from one release point. Choose routes that share an initial bearing and diverge later. Give no reward for taking either branch. Before solo tests, randomly show a stationary companion out of view of the landscape, then remove it. Include no-companion trials and counterbalance training recency, side and release order. Score +1 for route A, −1 for B and 0 for another route, using two successive landmark gates. Estimate the within-bird difference between A-cue and B-cue means with uncertainty across birds. A replicated switch supports socially cued retrieval. A confidence interval contained within ±0.20 score units would exclude a substantial switch on this scale if the route-retention and recognition controls pass. Failure to learn or distinguish the routes makes that test inconclusive."
+    },
+    "area": "Biology - animal navigation and social memory"
+  },
+  "distinct_from_units": [
+    "Q-GEN-40"
+  ],
+  "statement_sha256": "b556531f02ce0d2d46a20032f7febf9d4f1dad083ab1165883d90e015b8f295a"
+}

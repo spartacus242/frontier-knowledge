@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-40-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do absolute constants C and K and a deterministic online algorithm exist such th",
+  "statement": "Do absolute constants C and K and a deterministic online algorithm exist such that, for every k and every sequence of n half-open intervals of lengths 1 or 2 with overlap depth at most k, the algorithm maintains a proper coloring from {1,…,k} using at most K k^C n log(n+1) changes to previously assigned colors?",
+  "inputs": {
+    "candidate": {
+      "question": "Do absolute constants C and K and a deterministic online algorithm exist such that, for every k and every sequence of n half-open intervals of lengths 1 or 2 with overlap depth at most k, the algorithm maintains a proper coloring from {1,…,k} using at most K k^C n log(n+1) changes to previously assigned colors?",
+      "alternatives": [
+        "For jobs of two known durations, one and two, can an online allocator keep k machines sufficient at peak demand k while reassigning only polynomially many old jobs in k times log(n+1) per arrival on average?",
+        "Does allowing a second interval length, twice the first, preserve a logarithmic amortized recoloring bound whose constant grows at most polynomially with the allowed overlap depth?"
+      ],
+      "domain": "Computer science - online algorithms and dynamic graph coloring",
+      "motivation": "For unit intervals, Bosek and Zych-Pawlewicz maintain k colors with O(k⁷ log n) amortized recolorings under insertion. The published result for general intervals gives O(k·k!·√n) per insertion on average. The two-duration class already contains graphs with no unit-interval representation. A polynomial dependence on k would make the logarithmic reassignment guarantee meaningful as the number of resources grows. A lower bound ruling it out would locate that cost even when job durations differ by only a factor of two.",
+      "presuppositions": [
+        "Here k≥1 is an integer. Each input is an interval [s,s+ℓ) with real s and ℓ in {1,2}. The algorithm sees both endpoints on arrival, knows k and the two lengths, and has no advance information about later arrivals. At every point at most k intervals overlap, and arrivals can depend on earlier outputs.",
+        "Colors are fixed labels. Each prefix must have a proper coloring from {1,…,k}. Each old interval whose label differs between successive outputs costs one, including changes caused by permuting labels. The new interval's initial color is free. There are no deletions or running-time restrictions. The constants and exponent are independent of k and n."
+      ],
+      "derivation": {
+        "seed": "Bosek and Zych-Pawlewicz proved an O(k⁷ log n) amortized recoloring bound for maintaining k colors under insertion of represented unit intervals of depth at most k.",
+        "move": "Presupposition inversion. Keep the same online model, palette bound and requirement of polynomial dependence on depth, and admit a second fixed duration twice the first.",
+        "why_it_follows": "The unit proof uses their common order by start and finish times. A contained unit interval can reverse that order, even when the overlap depth is bounded."
+      },
+      "finite_check": "The interval [0,2) meets each of [−3/4,1/4), [1/2,3/2) and [7/4,11/4). The latter three are pairwise disjoint. Their intersection graph is a claw, impossible for unit intervals since the three starts would have to be at least one unit apart inside an open interval of length two. Splitting a two-unit job into halves would require their colors to agree. This obstruction occurs already at depth two. It checks the distinction between the graph classes and gives no asymptotic lower bound.",
+      "answer_criterion": "Give one online strategy and absolute constants C and K attaining the stated bound uniformly in k and n, or prove that no such strategy and constants exist. A logarithmic bound with an arbitrary depth-dependent constant leaves the question open.",
+      "depth": {
+        "object_test": "The answer would be a fact about how the minimum reassignment cost of an online interval coloring scales simultaneously with the number of arrivals and the available resources.",
+        "deletion_test": "The allowed interval sequences, proper colorings and costs between successive colorings are mathematically defined and can be reconstructed after every publication, benchmark and implementation disappears.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.4230/LIPIcs.ESA.2022.25",
+          "first_author": "Bosek",
+          "year": 2022,
+          "title": "Dynamic Coloring of Unit Interval Graphs with Limited Recourse Budget"
+        },
+        {
+          "id": "doi:10.4230/LIPIcs.SWAT.2020.17",
+          "first_author": "Bosek",
+          "year": 2020,
+          "title": "Recoloring Interval Graphs with Limited Recourse Budget"
+        },
+        {
+          "id": "arxiv:2412.17193",
+          "first_author": "Curbelo",
+          "year": 2024,
+          "title": "Online coloring of short interval graphs and two-count interval graphs"
+        }
+      ],
+      "recommended_solving_method": "At a spatial cut the intervals crossing it form a clique. Across a region with two cuts, its left and right boundary colorings can encode up to k! relative permutations. Seek a compressed description that bounds how often insertions force a change in the chosen permutation, polynomially in k. For a lower bound, construct two-duration gadgets that force a long succession of different boundary assignments. AI-assisted enumeration of small k can expose which relative permutations are realizable.",
+      "fixed_depth_observation": "With bounded job lengths one can divide space into unit cells and maintain finite boundary-color tables on a dyadic hierarchy. Color choices on a cut must be injective because its crossing jobs form a clique. Feasibility for a fixed assignment of the left, middle and right boundary jobs can only be lost under insertion while membership is fixed, but the number of such assignments can grow factorially with k. Treating every assignment separately would not give the required polynomial dependence."
+    },
+    "area": "Computer science - online algorithms and dynamic graph coloring"
+  },
+  "distinct_from_units": [
+    "Q-GEN-40"
+  ],
+  "statement_sha256": "3fd0e25439ca2b8217c8878aec836d7fed58a9f23cf95e17e09b9083d3f930c1"
+}
