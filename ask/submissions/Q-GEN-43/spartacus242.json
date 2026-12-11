@@ -1,0 +1,260 @@
+{
+  "unit": "Q-GEN-43",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 12276062,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in probabilistic combinatorics, approximation algorithms, diatom cell biology, endodontics and solidification physics",
+    "text": "In the parking question, the same cars keep their preferred spots and arrive twice in independently shuffled orders. The total distance they drive past their preferred spots stays the same. The longest individual distance can change. We enumerated all 262,144 successful lists for seven cars. The probability that both runs have a displacement of at least four spots exceeds the product of the single-run probabilities by 0.14831. Whether that dependence persists at the known large-system scale is the question. For interval scheduling, the question concerns a rule that sees only today's jobs. The two possible endpoint deletions in a chain force different schedules, putting a lower bound on how many surviving jobs can change status. Achieving a matching upper bound with no update history remains the proposed test.\n\nThe diatom proposal asks whether descendants build local defects into the same parts of a fresh shell after the ancestral shell has gone to a different branch of the family. The position test accounts for the packing geometry that already explains why defects are common near the center. The dental proposal asks whether changing fluid motion can move a cracked tooth's pain from biting to release even when the two crack faces follow the same path. Demonstrating that independent control of motion and flow is possible in extracted teeth is a prerequisite. Applying the result to living teeth also depends on how well the replay reproduces local flow.\n\nRegular ice layers can form in a single freezing column. Two columns can have similar periods by chance. The proposed experiment asks whether a shared water feed causes their ice layers to form at a stable time offset and whether that offset returns after one column is briefly shifted. Separate feeds, matched pressures and slightly different natural periods distinguish hydraulic coupling from common forcing. The five candidates now have explicit tests for an independent reviewer to evaluate."
+  },
+  "started": "2026-12-11T06:09:56Z",
+  "finished": "2026-12-11T06:16:35Z",
+  "candidates": [
+    {
+      "headline": "Does the worst parking delay still remember the preferred spots after the cars are reshuffled?",
+      "question": "If the same uniform parking function on n spots is run in two independently shuffled arrival orders, do the two deficits (n+1−D₁)/(n+1)^(2/3) and (n+1−D₂)/(n+1)^(2/3), where Dᵢ is the largest displacement in run i, converge jointly to independent copies of their common marginal limit?",
+      "alternatives": [
+        "Does conditioning on the multiplicity of each preferred spot leave the limiting distribution of the largest displacement unchanged in probability?",
+        "On the scale of Petersson’s limit law, does knowing the largest displacement in one parking order tell us anything about the largest displacement after a fresh shuffle of the same cars?"
+      ],
+      "domain": "Mathematics — probabilistic combinatorics and random allocation",
+      "motivation": "The preferred spots fix the total displacement exactly. They leave the largest displacement free to vary with the order of arrival. Petersson’s limit theorem describes an extreme delay averaged over both sources of randomness. Whether it also predicts that delay for a typical fixed collection of preferred spots is a different question about how random congestion forms.",
+      "presuppositions": [
+        "Start with a uniform ordered list among the classical parking functions of length n. Each car parks at the first free spot at or to the right of its preference. Displacement counts spots passed. Every permutation of a successful list succeeds.",
+        "Independently permute the n labeled cars twice and start each run with all spots empty. The common multiset inherits the law of the original list. In particular, multisets receive probability proportional to their number of distinct orderings. Exchangeability preserves the one-run law in each run."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which fluctuations in extreme parking delays persist when the preferred spots are held fixed.",
+        "deletion_test": "After deletion of every paper, uniform parking functions and permutations would still determine the joint law.",
+        "terminal_estimand": "Factorization of the two-copy limit law.",
+        "clauses": "Each observation is a coupled pair of parking functions. No clause (a)–(e) applies.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Petersson established a nondegenerate limit for the deficit of the largest displacement at scale n^(2/3). Move: limits. Keep the same random collection of preferred spots in two runs and take that limit after independently shuffling both arrival orders. Why the question follows: the one-run law averages over the collection as well as over order, so it need not describe what happens at a typical fixed collection.",
+      "finite_check": "The order (1,1,2) gives maximum displacement 1, while (1,2,1) gives 2. This rules out exact permutation invariance. It does not resolve dependence at the growing fluctuation scale. At n=7, enumerate the 262,144 successful ordered lists and group them by their sorted entries. With D the maximum displacement, the one-run probability of D≥4 is 23827/65536. If a group contains b lists and a meet the threshold, it contributes a²/(262144b) to the paired probability. Summing gives 15441533/55050240, about 0.14831 above the squared marginal. A finite excess cannot decide the limit.",
+      "answer_criterion": "Write M for the multiset and Fₙ(t|M) for the conditional distribution function of one scaled deficit. Joint convergence to the product is equivalent to Var[Fₙ(t|M)] → 0 for every continuity point of Petersson’s limit: conditional independence makes this variance exactly the excess joint probability at (t,t), and Cauchy–Schwarz controls unequal thresholds. A positive limsup for one such variance disproves factorization.",
+      "nearest_work": "Petersson finds the one-run maximum law using the largest block of occupied cells. Elder et al. average individual marginal displacements over orders for fixed preferences and prove invariance of their sum. Aguilar-Fraga et al., Theorem 3.7, count one-run outcomes under a common displacement cap. None of these stated results evaluates a second moment of the conditional distribution over preference multisets.",
+      "recommended_solving_method": {
+        "method": "Retain the preference counts when decomposing by the last car, following Aguilar-Fraga et al., Theorem 3.7. Analyze the resulting conditional tail probabilities on Petersson’s scale.",
+        "needs": "A joint asymptotic argument. Exact counting for small n can test candidate recursions on a laptop.",
+        "first_result": "A positive lower bound on the variance along a subsequence at one fixed continuity point would disprove independence.",
+        "ai_progress": "Partly. An agent can enumerate conditional tails and verify recursions against exact results."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1017/S0963548312000582",
+          "title": "The Maximum Displacement for Linear Probing Hashing",
+          "year": 2013,
+          "first_author": "Petersson"
+        },
+        {
+          "id": "doi:10.46298/dmtcs.13113",
+          "title": "Cost-sharing in Parking Games",
+          "year": 2024,
+          "first_author": "Elder"
+        },
+        {
+          "id": "doi:10.46298/dmtcs.12598",
+          "title": "Interval and ℓ-interval Rational Parking Functions",
+          "year": 2024,
+          "first_author": "Aguilar-Fraga"
+        }
+      ]
+    },
+    {
+      "headline": "Can a schedule rebuilt from the current jobs match the stability of one that remembers which jobs it accepted?",
+      "question": "Is there a universal C such that for every 0<ε<1/2 a randomized rule using only the current unweighted intervals and a shared seed always schedules at least (1−ε) times the maximum number of jobs, while deletion of any one job changes the status of at most C/ε surviving jobs in expectation?",
+      "alternatives": [
+        "Can a history-independent choice of a near-maximum interval schedule attain worst-deletion sensitivity O(1/ε) under one common random seed?",
+        "For unweighted intervals, can fresh computation on either side of any deletion match the order of the best necessary change bound already forced by paths?"
+      ],
+      "domain": "Computer science — approximation algorithms and sensitivity of interval scheduling",
+      "motivation": "A dynamic scheduler can repair its existing solution with O(1/ε) changes per update. A rebuilt scheduler can recover the same current job set by many different update histories. It must choose one schedule for that set and seed that stays close to its choices on every neighboring set. A sharp bound would settle whether remembering prior commitments is essential to attaining the natural stability scale.",
+      "presuppositions": [
+        "Jobs have persistent distinct identifiers and nonempty, half-open intervals with rational endpoints. All jobs have value one. A feasible output is a set of pairwise disjoint jobs. The same identifier retains its interval across the deletion.",
+        "The rule Aε(I,R) depends only on the unordered input I and the seed R, sampled independently of I and of the deleted x. Both calls use the same R. For each I the approximation guarantee holds almost surely. The cost counts membership changes among jobs in I other than x. There is no running-time requirement."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability attainable by a schedule selected solely from the present interval set.",
+        "deletion_test": "After deletion of every paper, the interval families and scheduling rules would still determine the bound.",
+        "terminal_estimand": "Existence of a universal C/ε worst-deletion bound in expectation.",
+        "clauses": "Each instance is a finite set of jobs and one deletion. No clause (a)–(e) applies.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Bhore et al., Sections 2.1 and 3, maintain a near-maximum independent set of intervals using local exchanges of size O(1/ε). Move: presupposition inversion. Remove access to the previous set of accepted jobs, while allowing the algorithm to share randomness across inputs. Why the question follows: repairing each schedule locally need not select compatible schedules simultaneously for every deletion.",
+      "finite_check": "Consider 2k intervals [i,i+3/2), i=1,…,2k, whose intersection graph is a path. For εk<1, either endpoint deletion forces an exact schedule of k jobs. These two schedules use opposite parity classes. On the common 2k−2 internal jobs the two outputs disagree everywhere, so for every seed the two costs from the full input sum to at least 2k−2. One of the two fixed deletions therefore has expected cost at least k−1. Taking k of order 1/ε gives the lower bound.",
+      "answer_criterion": "A positive answer specifies a single map Aε for each ε and proves E[|(Aε(I,R) ∖ {x}) △ Aε(I ∖ {x},R)|] ≤ C/ε simultaneously as a bound for every I and x∈I. A negative answer shows that for every C there is an ε for which every qualifying rule violates the bound on some input and deletion. The constant is independent of the size, overlap depth and interval lengths.",
+      "nearest_work": "Bhore et al. repair the previously chosen independent set. Kumabe and Yoshida, Corollary 3.2, average over the deleted job and minimize the transportation cost separately for each pair of output distributions. Their counterexample for worst-case sensitivity uses a high-weight job. Konrad and Zamaraev, Section 6, partition interval graphs using well-spaced vertices and prove an approximation and a distributed round bound. These guarantees leave open how many accepted jobs change under the single shared seed here.",
+      "recommended_solving_method": {
+        "method": "Try choosing the separators of Konrad and Zamaraev’s interval algorithm by persistent random priorities, then solve the intervening pieces exactly. Bound the number of accepted jobs in pieces whose separator changes after deletion.",
+        "needs": "A coupling proof, or a family forcing conflicting choices for neighboring inputs. Small endpoint-order instances can be exhausted on a laptop.",
+        "first_result": "A matching upper bound on all proper interval graphs would settle the case in which no interval strictly contains another.",
+        "ai_progress": "Partly. An agent can search small families and verify proposed separator rules."
+      },
+      "sources": [
+        {
+          "id": "arxiv:2007.08643",
+          "title": "Dynamic Geometric Independent Set",
+          "year": 2020,
+          "first_author": "Bhore"
+        },
+        {
+          "id": "arxiv:2111.02657",
+          "title": "Average Sensitivity of Dynamic Programming",
+          "year": 2021,
+          "first_author": "Kumabe"
+        },
+        {
+          "id": "doi:10.1016/j.tcs.2022.04.047",
+          "title": "Distributed minimum vertex coloring and maximum independent set in chordal graphs",
+          "year": 2022,
+          "first_author": "Konrad"
+        }
+      ]
+    },
+    {
+      "headline": "Can a diatom inherit the locations of individual defects in its silica shell after the original shell half has passed to another descendant?",
+      "question": "In clonal Coscinodiscus granii, do newly formed valves reproduce the angular positions of a founder valve's five–seven pore defects in descendants born a full division after the founder valve left their branch, beyond the recurrence expected from valve shape and radial pore packing?",
+      "alternatives": [
+        "When a diatom lineage loses the original glass valve, does the next valve still reproduce the places where rows of pores ended on that ancestor?",
+        "Does radial packing determine only how many rows of pores must terminate at each radius, leaving a lineage-specific signal in the angles where those rows terminate?"
+      ],
+      "domain": "Biology - diatom morphogenesis and structural inheritance",
+      "motivation": "In C. granii, locally triangular rows of pores converge toward the valve center. Some rows must end. A termination has a recognizable pair of adjacent pores, one with five neighbors and the other with seven. Geometry explains the radial abundance and orientation of such defects without specifying every angular position. Recurrence at particular sites after the ancestral silica passes to the other branch would show that cells transmit spatial information finer than size or row count.",
+      "presuppositions": [
+        "Clonally related cells divide vegetatively, with each daughter inheriting one old valve and forming one new valve. The identities of new and inherited valves can be followed through successive divisions.",
+        "Five–seven defects can be resolved in the pore lattice of C. granii. Rotation, reflection between opposite faces, and changes in valve size must be tracked independently of the defect positions being compared.",
+        "Related and unrelated valves must be compared at comparable shape, local curvature, pore spacing and radial alignment. Inheritance of a particular defect, or a particular molecular carrier, is a possible result."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial information that a dividing diatom passes to its descendants when it builds a new silica wall.",
+        "deletion_test": "Even if every publication and image vanished, each new valve would still have a particular arrangement of pores and a particular relationship to the valves of its ancestors.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Feofilova et al. (2022) found a concentration of polarized five–seven defects toward the centers of C. granii valves. Move: symmetry and its breaking. Rotating an ideal circular valve preserves the packing constraint while moving every individual defect. Why the question follows: independent assembly and transmission of positional information can give the same radial profile but predict different angular recurrence in descendants.",
+      "recommended_solving_method": "Method: Combine Feofilova et al.'s pore-neighbor mapping with lineage tracking and pulse labeling of newly deposited silica, as in Shirokawa and Shimada (2016). Needs: Live three-dimensional images through three successive divisions, with cell orientation tracked independently of defects. First result: Excess positional matches after a complete division without the founder valve would rule out independent assembly conditional on the measured geometry. AI progress: Partly. Feofilova et al.'s ETH Zurich data (handle 20.500.11850/532190) support calibration of random-rotation and geometry-matched controls. The lineage maps require new observations.",
+      "answer_criterion": "Register rotations and face reflections by tracking rim fiducials and which valve faces up in live three-dimensional images, independently of the defects. Follow the branch that physically separates from the founder valve, through its next complete division. Score only the fresh valves made at that division. Estimate the excess fraction lying within one local pore spacing of a mapped ancestral defect over a null preserving annular counts, valve contours and fixed anatomical landmarks. Use matched unrelated lineages and rotated maps as controls, and score the retaining branch separately. A reproducible excess establishes positional memory after loss of the original silica. Either an intervening generation's templated wall or inherited cytoplasmic organization could carry it. An upper 95% confidence bound below five percentage points limits transmission at this spatial scale. If smaller effects remain unresolved, report the interval.",
+      "nearest_work": "Feofilova et al. (2022) mapped defects in individual C. granii valves and reproduced their radial distribution with an assembly model. Shirokawa and Shimada (2016) tested parent–offspring resemblance in Cyclotella using family totals or averages for striae, central area, cell diameter and central processes. Tesson and Hildebrand (2010) imaged cytoskeletal associations with developing C. granii valves. The discriminating observation is the fate of individual angular positions after segregation of the original valve.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2201014119",
+          "first_author": "Feofilova",
+          "year": 2022,
+          "title": "Geometrical frustration of phase-separated domains in Coscinodiscus diatom frustules"
+        },
+        {
+          "id": "doi:10.1098/rspb.2016.1632",
+          "first_author": "Shirokawa",
+          "year": 2016,
+          "title": "Cytoplasmic inheritance of parent–offspring cell structure in the clonal diatom Cyclotella meneghiniana"
+        },
+        {
+          "id": "doi:10.1371/journal.pone.0014300",
+          "first_author": "Tesson",
+          "year": 2010,
+          "title": "Extensive and Intimate Association of the Cytoskeleton with Forming Silica in Diatoms: Control over Patterning on the Meso- and Micro-Scale"
+        }
+      ]
+    },
+    {
+      "headline": "Can the same cracked tooth switch from hurting on biting to hurting on release when the fluid pulse through its dentin changes?",
+      "question": "In vital posterior teeth with incomplete dentinal cracks, can changing dentinal fluid flow shift sharp pain from biting to release at the same crack-face motion, as predicted by independently measured thresholds for inward and outward flow?",
+      "alternatives": [
+        "Can a change in fluid flow at a fixed trajectory of cusp movement reverse which half of a bite hurts in the same cracked tooth?",
+        "When a tooth hurts as its crack closes, can the pain be transferred to opening by making only the opening pulse exceed the tooth's directional flow threshold?"
+      ],
+      "domain": "Medicine - endodontics and orofacial pain",
+      "motivation": "Cracked teeth can hurt during loading or on release. The usual account links pain to fluid displaced by crack motion, which leaves the motion and fluid signals synchronized. In human premolars, the pain threshold for outward flow through exposed dentin was lower than for inward flow. A directional threshold would explain how the same moving crack could produce opposite symptoms, while a response driven chiefly by deformation at the crack would remain tied to its motion.",
+      "presuppositions": [
+        "The target teeth have vital pulps, accessible incomplete dentinal cracks, and reproducible brief pain during a nonpropagating bite cycle. Loading and release can be separated in time.",
+        "Local flow direction and speed at crack-connected tubules can be reconstructed with independently checked spatial and temporal accuracy. Bulk motion of fluid in the pulp chamber alone cannot establish the direction at a specific crack.",
+        "Short duration-matched pressure pulses with the tooth unloaded can estimate directional thresholds. Whether those thresholds transfer to a flexing tooth is the hypothesis.",
+        "Changing pressure at a fluid-filled crack mouth can alter tubule flow without appreciably changing local crack-face displacement or strain. This separation must first be demonstrated in extracted teeth."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about what sets the timing of sharp pain when a natural tooth crack opens and closes during chewing.",
+        "deletion_test": "A tooth's dentinal fluid, moving crack faces and sensory endings still interact during a bite if every dental paper, chart and instrument record disappears.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Charoenlarp et al. (2007) found different pain thresholds for outward and inward flow across stationary exposed dentin in people. Move: pattern continuation. Carry that directional threshold to a moving, fluid-filled crack in the same tooth. Why the question follows: if the thresholds transfer, exchanging which phase crosses its threshold should move the pain from loading to release or vice versa even at fixed crack motion.",
+      "recommended_solving_method": "Method: Adapt Charoenlarp et al.'s paired in-vivo pain and post-extraction flow measurements, adding optical crack tracking and a pressure-controlled crack-mouth chamber. Needs: Bench validation, then consenting patients whose cracked teeth are already scheduled for extraction, with blinded within-tooth trials. First result: Demonstrate in extracted teeth that opposing pressure biases can shift the larger tubule-flow pulse between phases at matched crack motion. This rules out inseparability of the two signals in that preparation. AI progress: Partly. A fluid–structure model can identify pressure and loading combinations for bench testing. The sensory endpoint requires patients.",
+      "answer_criterion": "Calibrate duration-matched inward and outward thresholds through the stationary crack. During randomized repeated bite cycles, use a pressure bias that is painless on its own and reproduce the same local crack opening, closure and strain. Confirm the signed tubule-flow waveforms by replay in the same tooth after extraction, accounting for background flow from tooth compression. Compare trials where only loading crosses its corresponding threshold with trials where only release does. A within-tooth reversal of the phase-specific pain probabilities supports directional fluid gating. Persistence of the original painful phase despite verified threshold exchange challenges it. Estimate the reversal fraction and uncertainty across teeth. Trials with indistinguishable flow or altered mechanics cannot decide the question. Because extraction can change pulpal pressure and tissue compliance, report how uncertainty in the replay changes each phase's threshold classification. A reversal is diagnostic only for teeth in which the two classifications remain distinct over that uncertainty.",
+      "nearest_work": "Brännström (1986) already applied hydrodynamics to cracked-tooth symptoms. Paphangkorakit and Osborn (2000) measured fluid displacement on loading and unloading extracted incisors. Charoenlarp et al. (2007) related pain in human premolars to directional flow calibrated after extraction, using stationary exposed dentin. These precedents motivate a within-tooth phase reversal with crack motion held fixed. Neither the reported population-average thresholds nor the sign of bulk incisor fluid displacement supplies the answer for a moving crack.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.archoralbio.2006.12.014",
+          "first_author": "Charoenlarp",
+          "year": 2007,
+          "title": "Pain and the rate of dentinal fluid flow produced by hydrostatic pressure stimulation of exposed dentine in man"
+        },
+        {
+          "id": "doi:10.1016/S0003-9969(00)00090-X",
+          "first_author": "Paphangkorakit",
+          "year": 2000,
+          "title": "The effect of normal occlusal forces on fluid movement through human dentine in vitro"
+        },
+        {
+          "id": "doi:10.1016/S0099-2399(86)80198-4",
+          "first_author": "Brännström",
+          "year": 1986,
+          "title": "The hydrodynamic theory of dentinal pain: Sensation in preparations, caries, and the dentinal crack syndrome"
+        }
+      ]
+    },
+    {
+      "headline": "Can a shared water supply synchronize the formation of ice lenses in two freezing sediments?",
+      "question": "When two columns of aqueous alumina form successive ice lenses at slightly different rates in separate steady temperature gradients, can a shared resistance to water inflow make new lenses appear at a stable phase difference, and what lag does it select?",
+      "alternatives": [
+        "Can the water drawn by one freezing colloid coordinate when another forms its next layer of ice?",
+        "Do slightly detuned ice-lens trains lock to a common frequency and recover a reproducible relative phase when their only connection is a resistive water supply?"
+      ],
+      "domain": "Physics - directional solidification and porous-media flow",
+      "generation_method": "Cross-field transplant",
+      "derivation": "Seed: Anderson and Worster (2012) observed recurrent cracklike ice lenses in slowly frozen aqueous alumina. Move: apply the phase-locking question from fluid-interface oscillators to two such growing fronts whose warm ends draw water through a shared hydraulic resistance. Why the question follows: a lens consumes liquid as it grows, so a change in its demand can alter the other front's pore-water pressure during a lens cycle.",
+      "motivation": "An ice lens is a layer of nearly particle-free ice that opens inside a freezing sediment. One-dimensional theories can explain a regular succession of lenses in one column. They leave open whether independent patches of a freezing bed can set each other's timing through their water supply. A reproducible lag would identify a route to coherent or alternating episodes of lens formation without a crack spreading between patches. A quantitative null would bound the reach of that mechanism in a material used to model frost heave and freeze-casting.",
+      "presuppositions": [
+        "Use the low-speed, cracklike lens regime of concentrated alumina, with the same initial dispersion in both columns. Count the birth of each new transverse lens from its earliest visible point if it subsequently spans at least half the column width.",
+        "Separate temperature controllers, translation stages and load supports isolate the fronts. Their only designed connection is liquid flow through a particle-retaining warm-end feed on each column. The cold ends can heave against separate fixed loads.",
+        "Adjust the constant pulling speeds until uncoupled mean lens frequencies differ by 5–10% and both event trains persist. Measure warm-end pressure and inflow in both columns to establish pressure transmission at lens-cycle frequencies.",
+        "The test concerns locking in a finite, calibrated range of hydraulic resistance. If lensing stops in either column, record suppression as a distinct outcome."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether water transport between freezing regions couples the timing of ice segregation.",
+        "deletion_test": "Two freezing sediments supplied by the same water would have definite lens-initiation times and pressure histories even if all measurements and publications disappeared.",
+        "result": "Pass"
+      },
+      "recommended_solving_method": {
+        "method": "Adapt the single-cell imaging experiment of Anderson and Worster (2012) to two columns. Compare common and separate constant-head feeds with matched mean branch pressure and matched resistance to each column's own flow.",
+        "needs": "Two directional-freezing cells, independent drives, pressure and flow sensors, a hydraulic manifold and time-lapse imaging.",
+        "first_result": "After shifting one column's phase, reproducible return to the former lag only with the common feed would demonstrate coupling at that setting.",
+        "ai_progress": "Partly. Two copies of the Anderson–Worster (2014) model coupled through a pressure node could predict a locking range. Its existence in the material requires measurements."
+      },
+      "answer_criterion": "Compare common-feed resistance at 0.1, 1 and 10 times the resistance of one identical branch line with separately supplied controls at each setting. Randomize initial phases and assign fresh column pairs to conditions. A locked trial has one lens per column per cycle with no slips for 30 cycles. Shift one front by a quarter cycle using a brief speed pulse and restore its original speed. After at most ten transient cycles, require another 30 slip-free cycles, with the lag in at least 27 of each block's 30 cycles within 0.1 cycle of the first block's circular mean. Measure lag from event times and report its circular interval across pairs, including multiple attracting lags if observed. A simultaneous 95% lower confidence bound above zero on the shared-minus-separate difference in locking probability at any setting supports hydraulic locking. Upper bounds below 0.20 at all three settings exclude a 20-percentage-point increase there. Other intervals are inconclusive. Report pressure transfer and lens suppression alongside these probabilities. Estimate lag separately for each repeatable state. Test common temperature or drive fluctuations as an alternative explanation using the independent feeds with the same drive settings.",
+      "nearest_work": "Anderson and Worster (2012, low-speed images and Movies S1/S4) followed the onset and growth of lenses in a single alumina dispersion. Their 2014 model coupled one lens train to viscous flow through its compacted particles. Um et al. (2020, Fig. 1) found in-phase and alternating droplet breakup at a double T junction. Breakup involves deformable fluid interfaces meeting in a channel. A lens opens in a compacting solid scaffold, and its demand for liquid is transmitted through that scaffold. The droplet result therefore supplies neither a lag nor a guarantee of locking for ice. Searches for frost heave, rhythmic ice banding, coupled freezing fronts, hydraulic competition, and synchronization did not identify a test of two lens trains connected only at the water feed.",
+      "sources": [
+        {
+          "id": "doi:10.1021/la303458m",
+          "title": "Periodic Ice Banding in Freezing Colloidal Dispersions",
+          "first_author": "Anthony M. Anderson",
+          "year": 2012
+        },
+        {
+          "id": "doi:10.1017/jfm.2014.500",
+          "title": "Freezing colloidal suspensions: periodic ice lenses and compaction",
+          "first_author": "Anthony M. Anderson",
+          "year": 2014
+        },
+        {
+          "id": "doi:10.1038/s41467-020-18930-7",
+          "title": "Phase synchronization of fluid-fluid interfaces as hydrodynamically coupled oscillators",
+          "first_author": "Eujin Um",
+          "year": 2020
+        }
+      ]
+    }
+  ]
+}
