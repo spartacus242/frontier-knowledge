@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-3-2",
+  "handle": "spartacus242",
+  "statement_sha256": "00483a19184f0e949f1e0d6f45c21bde09c56fa09d3e001c2ff1665ff3191c16",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2479518,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A stroke rehabilitation researcher or clinical sleep neurophysiologist",
+    "text": "I matched the sequence task and the EEG schedule to the proposed statistical model. Each tested participant contributes one overnight change in performance. Of the three EEG nights, the first is for acclimatisation, the second precedes training, and the third follows training. The comparison of spindle measures with overnight learning therefore uses differences between participants. Several EEG nights do not supply several paired learning outcomes for the same person. The paper describes a low-density recorder and a regression using EEG measures. It leaves open both how channels are combined and which parts of the night enter those measures. An analysis comparing the two sensorimotor regions across patients would require adequate bilateral coverage, identifiable lesion side and usable channel-level data. The publication establishes the design and leaves that reanalysis conditional."
+  },
+  "started": "2026-12-11T00:59:51Z",
+  "finished": "2026-12-11T01:09:10Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Published BMJ Open article in Europe PMC full-text XML (PMC10868290), cross-checked against the authors' hosted copy of the published PDF.",
+  "citation": {
+    "id": "doi:10.1136/bmjopen-2023-077442",
+    "first_author": "Weightman",
+    "year": 2024,
+    "title": "Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating sleep-dependent consolidation of motor sequence learning in the context of recovery after stroke"
+  },
+  "locus": "Participant recruitment (p. 2), Motor consolidation (p. 3), secondary outcomes (p. 4), one-month assessment and exploratory analyses (pp. 5–6), and Limitations (p. 7, first paragraph, quoted).",
+  "quote": "First, due to logistical constraints, consolidation of motor learning is only assessed at one timepoint, approximately 1 month post stroke.",
+  "finding": "Partly",
+  "note": "The 2024 paper is a protocol with a planned March 2027 end date. At about one month after stroke, participants use their affected arm and whole hand to practice a sequence in the evening. Morning retesting measures change in response time and accuracy. The optional home EEG assessment includes three nights and lists spindle density and slow oscillation–spindle coupling. The EEG analysis leaves time-window selection, electrode positions and hemispheric comparisons unspecified. The claim that the protocol prescribes whole-night pooling goes beyond the text."
+}
