@@ -1,0 +1,126 @@
+{
+ "unit": "Q-RES-11-3",
+ "handle": "spartacus242",
+ "statement_sha256": "01e7792083fd5b8df072526b17c07f70f2e4e838aaf7f8558bebd9666f45dd4f",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 140000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T22:17:43Z",
+ "finished": "2026-12-11T22:20:23Z",
+ "gate0": {
+  "canonical": "In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predict?",
+  "presuppositions": [
+   "In eyes with multifocal geographic atrophy, the local advance of a lesion margin between visits can be measured in a registered retinal coordinate system finely enough to follow two facing nonfoveal margins and the width of the retina between them before they meet.",
+   "A margin's expected advance can be forecast from its own earlier movement and from comparable single margins in the same eye (similar eccentricity, orientation and prior speed), so that an excess beside a second margin is a meaningful residual.",
+   "Atrophy that appears inside the bridge as a new focus can be told apart from movement of an existing margin, and the facing pairs are chosen before it is known whether they merge."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about human retinas with geographic atrophy: whether two approaching fronts of degeneration each speed up as the tissue between them narrows.",
+   "deletion_test": "Yes. The fronts advance through the retina at some speed with or without imaging; registration and models only measure it.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Serial registered images of eyes with at least two nonfoveal atrophic lesions whose margins face each other. For each facing margin and each interval: the measured advance along the normal, a forecast from that margin's earlier advance and from matched single margins in the same eye, and the bridge width at the start of the interval. The answer is the relation of forecast residual to bridge width on both sides. Residuals that rise as the bridge narrows answer yes; flat residuals mean the bridge closes at the sum of two ordinary speeds and answer no. A yes still has to be weighed against shared damage under the bridge before it is read as one front acting on the other.",
+  "presupposition_status": "(1) Supported for the measurement, with a stated limit exactly where the candidate looks. Shen and co-authors (2021) registered colour photographs one year apart in 237 eyes by vessel bifurcations and measured local border expansion at 10 micrometre pixels; Moult and co-authors (2021) computed local growth rates at 6 micrometre intervals along margins in 38 eyes on swept-source OCT. But Shen and co-authors write that they could not quantify local rates reliably where lesion margins merged or progressed along nonlinear paths, and removed 66 eyes with merging in a sensitivity analysis. Both studies use two visits, so a prior trajectory for each margin, which the candidate needs, is not available in them. (2) Partly supported. Local speed depends on location: Shen and co-authors found border expansion rising from 0.10 mm per year near the fovea to 0.24 mm per year at 3.0 to 3.5 mm, and Moult and co-authors found the fastest growth at about 0.5 to 1.6 mm and for growth directed away from the fovea. These are the covariates to match on; whether matching leaves residuals small enough to see an interaction was not seen in what I read. (3) Not established. Shen's meta-analysis notes that new foci appear and that multifocal lesions coalesce; a method that separates a new focus in a bridge from margin movement was not seen in what I read, and with visits a year apart it may not be separable."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "multifocal geographic atrophy lesion coalescence merging local growth rate between lesions faster bridge",
+    "returned": "Shen 2020 meta-analysis of unifocal against multifocal growth, a 2025 report on multifocality in AREDS2 (not opened), Moult 2022 on growth-rate metrics, Shen 2021, a long-term natural history paper"
+   },
+   {
+    "query": "Shen \"Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Location\" IOVS 2021",
+    "returned": "the article in PMC and in two repositories"
+   },
+   {
+    "query": "Moult \"Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics\" TVST 2021",
+    "returned": "the article in PMC and its repository records"
+   },
+   {
+    "query": "geographic atrophy multifocal lesions grow faster than unifocal perimeter adjusted growth rate interlesion distance local progression",
+    "returned": "Shen 2020, Moult 2022, Shen 2021, news items on lesion subtypes; nothing on distance between lesions"
+   },
+   {
+    "query": "Shen 2026 \"Pixel-Based Spatial Modeling Framework for Mapping At-Risk Retina in Geographic Atrophy Progression\"",
+    "returned": "a repository page that turned out to be a different 2026 paper from the same group, patents, Shen 2021, Moult 2021; the pixel-model article itself was not reached"
+   },
+   {
+    "query": "geographic atrophy growth direction toward neighbouring atrophy foci \"between\" lesions faster progression topographic analysis fundus autofluorescence",
+    "returned": "Shen 2021, Mauschitz 2012 on topography of atrophy, a 2021 Eye article not opened, a natural history paper"
+   },
+   {
+    "query": "Moult geographic atrophy growth model lesion merging multifocal \"merging\" swept-source OCT local growth rate choriocapillaris",
+    "returned": "Moult 2021, Moult 2022, two related OCT angiography papers not opened"
+   },
+   {
+    "query": "geographic atrophy deep learning prediction future atrophy regions distance to lesion border isolated islands spared retina between lesions predicted loss",
+    "returned": "deep-learning prediction papers from 2020 to 2024, including one on topographic insights (not opened); none found by title that addresses retina between two lesions"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1167/iovs.62.13.28",
+     "first_author": "Shen",
+     "year": 2021,
+     "title": "Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Location"
+    },
+    "unit_of_analysis": "237 eyes of 160 participants of the Age-Related Eye Disease Study with atrophy graded on colour photographs at two visits one year apart",
+    "endpoint": "local border expansion rate, the distance from each point of the later border to the baseline border",
+    "comparator": "seven concentric zones by distance from the fovea, and four quadrants",
+    "estimand": "how local border speed varies with retinal location",
+    "difference": "The nearest in method. Multifocal eyes were included by taking the union of lesions, and regions where margins merged were treated as unmeasurable and removed in a sensitivity analysis. A border facing another lesion was not a variable."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1167/tvst.10.7.26",
+     "first_author": "Moult",
+     "year": 2021,
+     "title": "Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics"
+    },
+    "unit_of_analysis": "38 eyes of 27 patients imaged by swept-source OCT at two visits one year apart; 88,356 margin points",
+    "endpoint": "local growth rate at each margin point from an atrophy-front growth model",
+    "comparator": "eccentricity, margin angle, growth direction and fundus position",
+    "estimand": "average local growth rate conditioned on position and direction",
+    "difference": "It gives the growth-field model in which each margin point has its own speed, the natural null for the candidate. I read its abstract and record page only; in that, proximity to another lesion is not among the conditioning variables."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1016/j.oret.2020.03.020",
+     "first_author": "Shen",
+     "year": 2020,
+     "title": "Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macular Degeneration: A Systematic Review and Meta-analysis"
+    },
+    "unit_of_analysis": "12 studies with 3,489 eyes of 3,001 patients",
+    "endpoint": "growth of the effective radius of atrophy per year",
+    "comparator": "multifocal against unifocal atrophy, before and after accounting for total baseline perimeter",
+    "estimand": "the ratio of growth rates and whether perimeter explains it",
+    "difference": "It bears on the null: multifocal atrophy grew about 46% faster, and the difference disappeared once total perimeter was accounted for, which the authors read as area growth proportional to perimeter. That is what independent fronts predict, but it is a whole-eye average and cannot show or exclude a local excess in narrow bridges."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "If facing margins speed up as they approach, islands of surviving retina between lesions are lost sooner than margin-speed maps predict, and local prediction models need a term for a second front; it would also point to a zone of injury extending ahead of each margin. If they do not, the perimeter-proportional picture holds down to the scale of single bridges.",
+  "audience": "Retinal imaging groups modelling geographic atrophy, designers of trials that use local growth endpoints, and clinicians advising patients with spared islands.",
+  "fecundity": "The same test for a margin approaching the fovea-sparing island, for margins approaching peripapillary atrophy, for treated against untreated eyes in complement-inhibitor trials, and for measures of the bridge itself such as photoreceptor layer thickness.",
+  "anchoring": "Anchored in three opened sources: local margin-speed measurement and its limit at merging margins (Shen 2021), a growth-field model of margin speed (Moult 2021), and perimeter accounting for faster multifocal growth (Shen 2020). The interaction itself has no anchor in what I read."
+ },
+ "solving_method": {
+  "method": "Use an existing longitudinal imaging set with three or more visits, such as the trial and natural-history cohorts these groups analyse, with the registration and distance-map method of Shen and co-authors or the growth model of Moult and co-authors. Mark facing nonfoveal margin pairs at the first visit, measure bridge width and each side's advance per interval, forecast from the previous interval and from matched single margins, and regress residuals on bridge width with eye as a random effect. Simulate independent fronts on the same baseline outlines first, as Moult and co-authors (2022) do for growth metrics, to learn what residual pattern geometry and registration error alone produce.",
+  "needs": "data (graded serial fundus autofluorescence or OCT with at least three visits, registered, with access to lesion outlines)",
+  "first_result": "From the simulation on real baseline outlines, the smallest speed excess detectable given registration error and visit spacing, and the number of facing pairs available in one cohort.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent could write the simulation and the analysis code and run them on any openly available outlines. Access to graded trial images depends on data holders."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A retina specialist or imaging scientist who studies progression of geographic atrophy.",
+  "text": "The candidate asks whether, when two atrophic lesions in one eye have margins facing each other away from the fovea, each margin advances faster as the retina between them narrows than its own earlier movement and comparable single margins would predict. I ran eight searches and opened five relevant papers. Shen and co-authors (2021) measured local border expansion in 237 eyes from photographs a year apart and found it rising with distance from the fovea, from 0.10 to 0.24 mm per year; they took the union of lesions in multifocal eyes and state that local rates could not be measured reliably where margins merged. Moult and co-authors (2021), of which I read the abstract and record page, mapped local growth rates in 38 eyes on OCT and found them highest at intermediate eccentricity and for growth away from the fovea. Shen and co-authors' meta-analysis (2020) found that multifocal atrophy grows about 46% faster than unifocal and that the difference disappears once total perimeter is accounted for. Moult and co-authors (2022) analyse how merging of foci distorts growth-rate metrics, and Mauschitz and co-authors (2012) describe the topography of atrophy; neither treats a second margin as affecting the first. I found no study that takes facing margins as its unit, and I grade novelty High, with two cautions: I could not reach the 2026 pixel-model paper that the candidate cites, which is the most likely place for a nearby result, and the perimeter finding already fits fronts that do not interact, though only as a whole-eye average. The practical weak points are that the published local-speed studies have two visits, so no prior trajectory per margin, that the bridge is where measurement is least reliable, and that a new focus arising in the bridge can look like acceleration. I recommend proceeding, beginning with a simulation of independent fronts on real outlines to set what excess could be detected."
+ }
+}
