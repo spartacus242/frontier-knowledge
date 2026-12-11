@@ -1,0 +1,64 @@
+{
+  "id": "Q-RES-45-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: On every fixed closed orientable hyperbolic surface of genus two and curvature −",
+  "statement": "On every fixed closed orientable hyperbolic surface of genus two and curvature −1, among ordered pairs of distinct unoriented simple closed geodesics each of length in [L,2L] with between 1 and ⌊L⌋ crossings inclusive, does the fraction in which both geodesics separate the surface tend to 1/2401 as L tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "headline": "When two long simple geodesics cross unusually rarely, do they retain the usual chance of both separating their surface?",
+      "question": "On every fixed closed orientable hyperbolic surface of genus two and curvature −1, among ordered pairs of distinct unoriented simple closed geodesics each of length in [L,2L] with between 1 and ⌊L⌋ crossings inclusive, does the fraction in which both geodesics separate the surface tend to 1/2401 as L tends to infinity?",
+      "alternatives": [
+        "After selecting two different genus-two simple closed geodesics uniformly from the length shell [L,2L], does conditioning on 0 < i(α,β) ≤ L preserve the limiting probability (1/49)² that cutting along either geodesic alone disconnects the surface?",
+        "On any fixed closed genus-two hyperbolic surface, do pairs of separating curves account for one in 2401 of the intersecting simple-geodesic pairs in [L,2L] whose crossing count is at most L, asymptotically?"
+      ],
+      "domain": "Mathematics - hyperbolic geometry and counting simple closed curves",
+      "motivation": "On a fixed genus-two surface the asymptotic frequency ratio of separating to nonseparating simple geodesics is 1:48. The same ratio holds in a length shell by subtraction. Two unrestricted draws therefore give the exact limiting benchmark 1/2401. An intersection budget proportional to length allows roughly a bounded number of crossings per unit of length while the product of the two lengths is quadratic. A change in the fraction would identify topological information concealed by ordinary length counting.",
+      "presuppositions": [
+        "Each primitive geometric curve counts once on the chosen metric, regardless of its orientations, parameterizations, or equivalences under surface symmetries. Separating means that cutting along that one curve disconnects the surface.",
+        "i(α,β) is the geometric intersection number, realized by these geodesics. Curvature fixes the length unit. The metric stays fixed as L grows.",
+        "The denominator is eventually nonzero. Take simple curves γ and δ intersecting once and pair Tδ^kγ with Tδ^(k+1)γ, where Tδ is a Dehn twist about δ. They meet once and each length is k times the length of δ up to bounded error. For every sufficiently large L a suitable k puts both in [L,2L]. This establishes eligibility of some pairs without estimating their frequency."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the topology of long geodesics on a fixed surface when their mutual crossings are sparse.",
+        "deletion_test": "The metric determines every length, crossing, and separating type. The fraction and its possible limit still exist as mathematical objects if all records and counting procedures vanish.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Mirzakhani's Theorem 6.4 gives a common limiting measure for each curve type up to a constant, and Delecroix et al. compute the genus-two frequency ratio 1:48. Move: Presupposition inversion. Remove the freedom to choose the second curve across all crossing patterns by restricting the mutual crossing count to grow only linearly with length. Why the question follows: multiplying the one-curve frequencies is justified before conditioning, but a shrinking neighborhood of zero intersection can select special pairs.",
+      "nearest_work": "Mirzakhani's orbit-measure convergence gives the product proportions on fixed positive-measure continuity sets after dividing lengths by L and intersection by L². The window here becomes (0,1/L]. Eskin, Mirzakhani and Mohammadi give a power saving for single-orbit length counts. Delecroix and collaborators compute frequencies by curve type and, in Higher genus meanders, count intersecting configurations up to orientation-preserving diffeomorphism. The present denominator counts each realization satisfying two length bounds on one fixed metric, so a topological configuration can have many representatives.",
+      "answer_criterion": "Prove convergence of the specified ratio to 1/2401 for every fixed metric, or give a fixed metric and a proof that along a sequence L→∞ the ratio stays a positive distance from 1/2401. A fixed positive cutoff for i/L², an average over metrics, or a finite numerical departure cannot decide this limit.",
+      "recommended_solving_method": "Method: Adapt Mirzakhani's type-specific orbit counts to the pair inequality in train-track coordinates, tracking errors relative to the number of eligible pairs. Needs: A uniform counting estimate near zero intersection or a family of pairs with a provably different leading contribution. First result: Prove the same proportion for a cutoff L^(2−δ) with an explicit δ>0, establishing at least one shrinking range where the product law survives. AI progress: Partly. An agent can analyze chart pairs or test counts on a specified metric; the limiting claim needs proof.",
+      "sources": [
+        {
+          "id": "doi:10.4007/annals.2008.168.97",
+          "title": "Growth of the number of simple closed geodesics on hyperbolic surfaces",
+          "first_author": "Maryam Mirzakhani",
+          "year": 2008
+        },
+        {
+          "id": "doi:10.1215/00127094-2021-0054",
+          "title": "Masur–Veech volumes, frequencies of simple closed geodesics, and intersection numbers of moduli spaces of curves",
+          "first_author": "Vincent Delecroix",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.4171/JEMS/1144",
+          "title": "Effective counting of simple closed geodesics on hyperbolic surfaces",
+          "first_author": "Alex Eskin",
+          "year": 2022
+        },
+        {
+          "id": "arxiv:2304.02567",
+          "title": "Higher genus meanders and Masur–Veech volumes",
+          "first_author": "Vincent Delecroix",
+          "year": 2023
+        }
+      ]
+    },
+    "area": "Mathematics - hyperbolic geometry and counting simple closed curves"
+  },
+  "distinct_from_units": [
+    "Q-GEN-45"
+  ],
+  "statement_sha256": "a8d950236b374ac1717dd2fa73a11048c1c1225fe763ac62c2c2795569f5c218"
+}

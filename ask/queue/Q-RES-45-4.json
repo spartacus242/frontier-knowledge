@@ -1,0 +1,81 @@
+{
+  "id": "Q-RES-45-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a cleared, pouch-shaped dilation of the human submandibular duct, does saliva",
+  "statement": "In a cleared, pouch-shaped dilation of the human submandibular duct, does saliva flowing in bursts retain more incoming microliths after a common final flush than steady flow of equal volume and duration, even when dissolved tracer clears equally well?",
+  "inputs": {
+    "candidate": {
+      "question": "In a cleared, pouch-shaped dilation of the human submandibular duct, does saliva flowing in bursts retain more incoming microliths after a common final flush than steady flow of equal volume and duration, even when dissolved tracer clears equally well?",
+      "alternatives": [
+        "Can a submandibular duct pouch clear a soluble marker yet retain arriving stone precursors because saliva arrives in bursts?",
+        "For the same saliva volume, does alternating basal and stimulated flow increase the fraction of preformed mineral grains left in a hilar pouch compared with steady flow when soluble washout is equivalent?"
+      ],
+      "domain": "Medicine - oral medicine and the mechanics of salivary stone disease",
+      "motivation": "Microcalculi occur in normal human submandibular glands, including in duct lumina. A widened pocket can remain near the gland after a hilar stone is removed, even when the duct is open. During low flow, incoming grains could settle or attach, while the next salivary burst could instead scour them out. These competing effects make the sign uncertain. A particle-specific effect would explain how fluid drainage can recover while a duct still traps potential stone precursors. A result in the opposite direction would identify brief peaks as the more effective clearing mechanism.",
+      "presuppositions": [
+        "A hilar pouch is a localized saccular dilation connected to the main submandibular duct with patent upstream and downstream paths. Preserve its three-dimensional shape, orientation and mucosal surface in the human-tissue test.",
+        "Use already formed, individually distinguishable mineral grains introduced upstream, with size and density matched to microliths measured in human material. Obtain the spectrum before comparing flow conditions. Confirm that labels preserve settling and adhesion properties.",
+        "Use aliquots of the same saliva, the same grain dose and entry-time distribution, and an identical particle-free final flush. Fix the tested pulsatile waveform from measured basal and stimulated submandibular flow, with the constant-flow comparison set to its time average."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether intermittent secretion lets a diseased human salivary duct retain incoming mineral grains after the fluid carrying them has cleared.",
+        "deletion_test": "Duct shape, saliva and grains determine particle retention. The physical effect could be measured anew if every published study vanished.",
+        "result": "Pass"
+      },
+      "generation_method": "Empty cell",
+      "derivation": "Seed: Woo et al. (2014) documented postoperative hilar pouches, and Epivatianos and Harrison (1989) observed microcalculi in human gland lumina. Move: Empty cell. Classify duct clearance by two separate outcomes, emptying of fluid and emptying of preformed mineral particles. Why the question follows: a duct that clears a dissolved tracer under either flow pattern could still trap grains selectively when flow alternates between basal and stimulated rates.",
+      "nearest_work": "Woo et al. found saccular dilation in four of 29 operated ducts. Sánchez Barrueco et al. (2023) imaged duct recanalization, residual dilation and persistent calculi. Park et al. (2012) compared recurrence after stone removal with and without a new duct opening. Zhu et al. (2014) modeled stimulated and unstimulated flow around stones already present in the parotid duct. De Souza Freitas et al. (2026) explicitly proposed dependent-wall sedimentation and local nucleation. None of those observations compares clearance of newly arriving solids across equal-volume flow histories in an initially cleared human pouch. Tracking marked incoming grains distinguishes their transport from new mineral precipitating on the wall and from old fragments left behind at surgery.",
+      "answer_criterion": "In cleared intact human duct segments with a hilar pouch, replay a measured basal/burst waveform and its time average for the same duration in randomized order, clearing the specimen between runs. Use distinguishable upstream grains and a nonbinding soluble tracer, and count the fraction of the introduced grains remaining inside the pouch after the common final flush. Verify dose recovery at the outlet and on inspection. Prespecify tracer equivalence within five percentage points and require at least 95% soluble washout in each arm. A paired retention difference above ten percentage points with a confidence interval above that margin supports substantial burst-dependent trapping. An interval within ±10 points bounds the effect. An interval below -10 points supports net scouring by bursts. Results outside these criteria remain indeterminate. This endpoint tests a proposed route to stone persistence. It cannot by itself establish the clinical recurrence rate.",
+      "recommended_solving_method": {
+        "method": "Use the postoperative imaging of Sánchez Barrueco et al. (2023) to reconstruct duct pouches. Adapt Zhu et al.'s salivary-flow modeling to particle transport, then compare paired waveforms in freshly excised human duct segments from clinically indicated operations.",
+        "needs": "Human tissue with preserved pouch geometry, gland-specific flow traces, saliva, traceable mineral grains and a soluble tracer. Replicas can establish feasibility.",
+        "first_result": "Quantify a particle-retention difference after matched soluble washout in a replica. Confirmation in preserved human tissue would establish the capacity of the duct itself.",
+        "ai_progress": "Partly. Simulate competing settling and scouring predictions and identify particle sizes at which they diverge. Human duct measurements require clinical and laboratory collaborators."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/0003-9969(89)90066-6",
+          "title": "The presence of microcalculi in normal human submandibular and parotid salivary glands",
+          "year": 1989,
+          "first_author": "Epivatianos"
+        },
+        {
+          "id": "doi:10.1016/j.bjoms.2014.08.005",
+          "title": "Anatomical recovery of the duct of the submandibular gland after transoral removal of a hilar stone without sialodochoplasty: evaluation of a phase II clinical trial",
+          "year": 2014,
+          "first_author": "Woo"
+        },
+        {
+          "id": "doi:10.1007/s00405-023-08081-y",
+          "title": "Transoral removal of submandibular hilar lithiasis: results on the salivary duct system, glandular parenchyma, and quality-of-life recovery",
+          "year": 2023,
+          "first_author": "Sánchez Barrueco"
+        },
+        {
+          "id": "doi:10.3342/ceo.2012.5.1.34",
+          "title": "Long-term Study of Sialodochoplasty for Preventing Submandibular Sialolithiasis Recurrence",
+          "year": 2012,
+          "first_author": "Park"
+        },
+        {
+          "id": "doi:10.1111/odi.12182",
+          "title": "Computational fluid dynamics analysis of salivary flow and its effect on sialolithogenesis",
+          "year": 2014,
+          "first_author": "Zhu"
+        },
+        {
+          "id": "doi:10.1007/s12070-026-06931-9",
+          "title": "Structural and Pathophysiological Insights into Sialolithiasis: A Case Series Integrating Literature Review, Microscopy and Elemental Analysis",
+          "year": 2026,
+          "first_author": "de Souza Freitas"
+        }
+      ]
+    },
+    "area": "Medicine - oral medicine and the mechanics of salivary stone disease"
+  },
+  "distinct_from_units": [
+    "Q-GEN-45"
+  ],
+  "statement_sha256": "e69d3bbd33005793bd0fdd94324c37c51a308b6cc4bf5f8c29efea90fded5a00"
+}

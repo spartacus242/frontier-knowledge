@@ -1,0 +1,70 @@
+{
+  "id": "Q-RES-45-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In climbing pea plants, after a dorsal touch suppresses the coil normally elicit",
+  "statement": "In climbing pea plants, after a dorsal touch suppresses the coil normally elicited by touching a tendril's ventral face, does the untouched growing internode still bend toward the former contact site over its next two complete sweeps?",
+  "inputs": {
+    "candidate": {
+      "question": "In climbing pea plants, after a dorsal touch suppresses the coil normally elicited by touching a tendril's ventral face, does the untouched growing internode still bend toward the former contact site over its next two complete sweeps?",
+      "alternatives": [
+        "Can a pea stem grow toward a support that briefly touched one of its tendrils even when a second touch cancels the tendril's grasp?",
+        "When a pea tendril receives a ventral touch followed by a dorsal one, does the stem retain directional information about that encounter after the tendril's local coiling response has been suppressed?"
+      ],
+      "domain": "Biology - plant sensory physiology and climbing growth",
+      "motivation": "Successive touches on opposite faces of a pea tendril can give a different coiling response according to which face was stimulated last. That creates a way to separate two possible consequences of encountering a support. The plant could abandon both grasping and directional growth together, or the tendril could release the grasp while the upper shoot continues to grow toward the encounter. The latter would expose a second route by which a brief contact can guide climbing without pulling on the stem.",
+      "presuppositions": [
+        "Use intact, light-grown Pisum sativum cv. Alaska with an expanding upper internode, a responsive tendril on the node below, and no standing support. Establish the touch interval that suppresses the local response on a separate set of plants.",
+        "Former contact direction means the horizontal vector from the stem axis to the touched tip immediately before stimulation. Balance azimuth and starting sweep phase, and assign controls at the same tendril positions.",
+        "Remove the probe before attachment. Monitor movement and load at the leaf base and the curvature of the touched tendril, and measure differential extension on opposite sides of the untouched internode so that motion of the whole plant cannot count as growth."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a climbing pea sends directional information from a briefly touched tendril to a separate growing organ.",
+        "deletion_test": "The living shoot and tendril determine how the stem grows after contact. This can be observed anew if the literature vanishes.",
+        "result": "Pass"
+      },
+      "generation_method": "Pattern continuation",
+      "derivation": "Seed: Jaffe (1970) found that touching the dorsal face of a pea tendril can inhibit coiling after ventral contact. Move: pattern continuation. Trace that cancellation from the stimulated tendril into the next growing internode. Why the question follows: the tendril could stop grasping while another organ continues to use the direction of the first encounter.",
+      "nearest_work": "Jaffe (1970) measured the stimulated tendril's curvature and pulling response. Jaffe (1977) showed that a dark-adapted tendril could retain a touch and coil later upon illumination, again in that same tendril. Guerra and colleagues (2024) tracked pea apices and tendrils during growth with or without a support. Their growth trajectories do not isolate what survives a reversed touch after the support is gone. Stolarz and colleagues (2003, PMID 12655354) found that injuring a sunflower leaf disturbed stem movements, including a transient superimposed bend. Here the stimulus is a reversible touch, and the readout is newly produced, directionally biased growth over complete sweeps. The queued rice-root question Q-RES-27-2 concerns entrainment of the stimulated root's oscillation.",
+      "answer_criterion": "Randomize plants to ventral-then-dorsal, ventral only, dorsal only, a double-dorsal control and matched probe approaches without contact. Predefine local coiling equivalence to sham and verify that ventral-only controls coil. Across two complete post-touch sweeps, estimate the resulting change in the internode's growth curvature projected toward the contacted tip, relative to its pre-touch drift and phase-matched controls. Reproducible bending toward the site after cancellation that exceeds both dorsal controls and sham, without sustained external force, supports independent directional guidance. A confidence bound within one tenth of the normal sweep radius for the corresponding tip deflection excludes a response of that size. A ventral-only stem bias lost after reversal would specifically support shared cancellation. Failed local cancellation or imprecise bounds leave the test open. Analyze the groups as assigned and report failures of local suppression, since retaining only individual plants that suppressed their coils could select for a different stem response.",
+      "recommended_solving_method": {
+        "method": "Adapt Guerra et al.'s stereoscopic tracking to Jaffe's two-sided touch sequence, adding marks on opposite faces of the upper internode to measure differential growth.",
+        "needs": "A growth chamber, force-controlled probes, synchronized cameras and intact climbing peas.",
+        "first_result": "Measure the signed stem deflection in plants whose local coiling response was suppressed. An effect that tracks the contact direction across plants would separate directional growth from local grasping.",
+        "ai_progress": "Partly. Analyze simulated trajectories and estimate the precision needed to distinguish directional growth from an unperturbed elliptical sweep. The touch experiment requires live plants."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1104/pp.45.6.756",
+          "title": "Physiological Studies on Pea Tendrils",
+          "year": 1970,
+          "first_author": "Jaffe",
+          "display_title": "Physiological Studies on Pea Tendrils: VI. The Characteristics of Sensory Perception and Transduction"
+        },
+        {
+          "id": "doi:10.1126/science.195.4274.191",
+          "title": "Experimental Separation of Sensory and Motor Functions in Pea Tendrils",
+          "year": 1977,
+          "first_author": "Jaffe"
+        },
+        {
+          "id": "doi:10.3390/plants13101389",
+          "title": "Ascent and Attachment in Pea Plants: A Matter of Iteration",
+          "year": 2024,
+          "first_author": "Guerra"
+        },
+        {
+          "id": "url:https://pubmed.ncbi.nlm.nih.gov/12655354/",
+          "first_author": "Stolarz",
+          "year": 2003,
+          "title": "Disturbances of stem circumnutations evoked by wound-induced variation potentials in Helianthus annuus L."
+        }
+      ]
+    },
+    "area": "Biology - plant sensory physiology and climbing growth"
+  },
+  "distinct_from_units": [
+    "Q-GEN-45"
+  ],
+  "statement_sha256": "7572e3722ec4bd5c1c654e42fb3d19f4778ff938553639647d617476f9827738"
+}

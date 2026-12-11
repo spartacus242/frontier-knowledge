@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-45-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is there an absolute constant C such that for every n ≥ 2 some cyclic listing of",
+  "statement": "Is there an absolute constant C such that for every n ≥ 2 some cyclic listing of all 2ⁿ distinct n-bit strings by single-bit flips satisfies |Nⱼ(I) − |I|/n| ≤ C for every bit j and every contiguous cyclic interval I of 1 through 2ⁿ flips, where Nⱼ(I) counts flips of bit j in I?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a counter visit every binary state by single-bit flips while sharing the flips evenly across bits over every stretch of its cycle?",
+      "question": "Is there an absolute constant C such that for every n ≥ 2 some cyclic listing of all 2ⁿ distinct n-bit strings by single-bit flips satisfies |Nⱼ(I) − |I|/n| ≤ C for every bit j and every contiguous cyclic interval I of 1 through 2ⁿ flips, where Nⱼ(I) counts flips of bit j in I?",
+      "alternatives": [
+        "Can one choose a Hamilton cycle of each binary cube so that the number of edges in any specified coordinate on any arc is within a dimension-independent additive constant of the arc length divided by the dimension?",
+        "Let D(n) minimize, over cyclic binary Gray codes on n bits, the largest absolute difference between the number of flips of one bit on a circular interval of at most one period and the interval's number of steps divided by n; is supₙ D(n) finite?"
+      ],
+      "domain": "Computer science - combinatorial generation and binary counters",
+      "motivation": "Balanced Gray codes distribute flips nearly equally over a full tour. A counter that starts and stops at arbitrary states also needs control over shorter stretches. A universal additive bound would guarantee that after any k consecutive increments within a tour, even the most heavily used bit is at most a constant number of writes above the equal share. Conversely, an unbounded discrepancy would identify a cost of exhaustive single-bit enumeration.",
+      "presuppositions": [
+        "Each increment changes one physical coordinate. The wrap from the last word to the first is an increment too, and every one of the 2ⁿ words appears exactly once.",
+        "An interval may wrap and has length at most one full cycle. The reference count |I|/n is real, so rounding, parity, and unequal full-cycle totals in some dimensions all count toward the allowed error.",
+        "The same C must serve every dimension, coordinate, starting state, and interval length. The question places no restriction on the time, memory, or representation needed to generate the listing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the coordinate-flip sequences that are possible during exhaustive single-bit enumeration of binary states.",
+        "deletion_test": "Adjacency, distinctness of the visited states, and flip totals on each interval are intrinsic to the binary cube. Removing every implementation and published construction leaves the same extremal question.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Bhat and Savage construct cyclic binary Gray codes in every dimension whose full-period coordinate counts differ pairwise by at most two. Move: Limits. Minimize the worst error over all start and stop times, then ask whether any size-independent upper bound survives. Why the question follows: a full-period construction can compensate for a long early surplus much later in the tour.",
+      "nearest_work": "Bhat and Savage control full-period totals. Bykov bounds the length of a window needed to see every coordinate at least once, and Goddyn and Gvozdjak give codes with a lower bound on the spacing between successive uses of a coordinate. These bounds constrain individual gaps. The proposed bound also controls the cumulative excess or deficit across a long succession of gaps. Simply cycling through the bits in order keeps the discrepancy below one but returns to its initial state after 2n steps, too soon to enumerate the cube for n≥3.",
+      "answer_criterion": "A positive answer gives a finite C and proves that a qualifying cycle exists in every dimension. A negative answer proves that for every C some dimension forces a violation on every Hamilton cycle. Global balance, bounds on individual gaps, or enumeration up to a fixed dimension alone cannot decide the question.",
+      "recommended_solving_method": "Method: Track centered prefix counts in a recursive cycle construction, starting with the splice construction of Bhat and Savage; differences of two prefix counts give the discrepancy on an ordinary interval. Needs: A proof controlling these differences and the wrap interval in every dimension, or an obstruction that grows with dimension. First result: Certify the optimum for a new small dimension to eliminate insufficient constants, or obtain a nontrivial all-interval bound for an infinite family. AI progress: Yes for finite enumeration and certificate checking; a uniform result requires a construction or lower-bound proof.",
+      "sources": [
+        {
+          "id": "doi:10.37236/1249",
+          "title": "Balanced Gray Codes",
+          "first_author": "Girish S. Bhat",
+          "year": 1996
+        },
+        {
+          "id": "doi:10.1134/S1990478916010099",
+          "title": "On locally balanced Gray codes",
+          "first_author": "I. S. Bykov",
+          "year": 2016
+        },
+        {
+          "id": "doi:10.37236/1720",
+          "title": "Binary Gray Codes with Long Bit Runs",
+          "first_author": "Luis Goddyn",
+          "year": 2003
+        }
+      ],
+      "finite_check": "Enumerating all Hamilton cycles rooted at the zero word, counting both orientations, gives 2, 12 and 2,688 cycles for dimensions 2, 3 and 4. Checking every starting edge, interval length from 1 through 2^n, and coordinate gives D(2)=1/2, D(3)=5/3 and D(4)=7/4. The zero-based transition sequence 0102032123031213 attains 7/4. Generate each walk by appending a single-bit neighbor not yet visited, accepting it only if the last word is a neighbor of zero. These checks do not bound D(n) for larger n."
+    },
+    "area": "Computer science - combinatorial generation and binary counters"
+  },
+  "distinct_from_units": [
+    "Q-GEN-45"
+  ],
+  "statement_sha256": "c2484882c199bc380f504dae1c29e6f6be3df0fb77168e4f5f47ef3326f73ae0"
+}
