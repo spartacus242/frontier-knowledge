@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-10-4",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In early medial knee osteoarthritis, does cartilage loss over two years concentr",
+  "statement": "In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded and loaded?",
+  "inputs": {
+    "research_unit": "Q-RES-10-4"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10",
+    "Q-RES-10-4"
+  ],
+  "statement_sha256": "471792b786d9f507ba5649509f6a06dd0218e5dc2bc8ad73307e4cb4c48f7747"
+}

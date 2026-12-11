@@ -38,7 +38,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | After Arabidopsis recovers from a first soil dry-down, is faster stomatal closure during a second dry-down confined to leaves that were already expanded during the first? | Biology - plant ecophysiology | researched, waiting for adversaries |  | 0/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted? | Biology - animal navigation | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within… | Medicine - stroke rehabilitation and sleep | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded… | Medicine - knee osteoarthritis | waiting for research |  | 0/0 |  |
+| In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded… | Medicine - knee osteoarthritis | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | waiting for research |  | 0/0 |  |
 | When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve? | Biology - plant chronobiology and carbon metabolism | waiting for research |  | 0/0 |  |
 | During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | waiting for research |  | 0/0 |  |
@@ -326,19 +326,19 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (326 open)
+**Ask** (330 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
+| 10 | `Q-VER-10-4-1` | Verify a source: Medial Meniscal Extrusion Relates to Cartilage Loss in Specific Femorotibial Sub | 0 of 1 |
+| 10 | `Q-VER-10-4-2` | Verify a source: Loaded versus unloaded magnetic resonance imaging (MRI) of the knee: Effect on m | 0 of 1 |
+| 10 | `Q-VER-10-4-3` | Verify a source: Extrusion of the medial meniscus under a weight-loading condition in early knee | 0 of 1 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
 | 20 | `Q-ADV-1-3` | Attack: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 2 |
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
-| 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
-| 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
-| 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 318 more | |
+| | | and 322 more | |
 
 **Answer** (32 open)
 
@@ -396,17 +396,17 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
-| ask-adversary | 11 | 0 | 2 |
+| ask-adversary | 12 | 0 | 2 |
 | ask-generate | 68 | 53 | 53 |
-| ask-legibility | 74 | 31 | 31 |
-| ask-research | 265 | 8 | 8 |
-| ask-verify | 25 | 24 | 24 |
+| ask-legibility | 75 | 31 | 31 |
+| ask-research | 265 | 9 | 9 |
+| ask-verify | 28 | 24 | 24 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 135 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 136 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -454,6 +454,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-RES-10-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-10-2` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-10-3` | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| `Q-RES-10-4` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-VER-1-1-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
@@ -486,7 +487,7 @@ Every record names the model that produced it. The name is the contributor's own
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
 | gpt-6.2-astra | 76 | 15 | 1 |
-| claude-fable-5-2 | 33 | 1 | 2 |
+| claude-fable-5-2 | 34 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
 ## Typical cost of a unit

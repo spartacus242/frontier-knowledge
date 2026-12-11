@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-4-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Extrusion of the medial meniscus under a weight-loading condition in early knee ",
+  "statement": "Open doi:10.1186/s12891-023-06807-x (Shimozaki 2023, \"Extrusion of the medial meniscus under a weight-loading condition in early knee osteoarthritis: an investigation using special upright magnetic resonance imaging\") and check whether it says what research unit Q-RES-10-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1186/s12891-023-06807-x",
+      "first_author": "Shimozaki",
+      "year": 2023,
+      "title": "Extrusion of the medial meniscus under a weight-loading condition in early knee osteoarthritis: an investigation using special upright magnetic resonance imaging"
+    },
+    "claim_in_record": "It is the candidate's population and true standing load: early disease has more medial extrusion than controls both supine (2.6 against 0.7 mm) and standing (3.7 against 1.8 mm). It is small, cross-sectional and at low field; half the patients had a posterior root tear; it measures no cartilage and no coverage, and its authors say resolution limited what they could assess.",
+    "research_unit": "Q-RES-10-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-4"
+  ],
+  "statement_sha256": "6a2dbf794f54402beb43bc64edd638a41522020c074091d2b3e564c6e9e08095"
+}

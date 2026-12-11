@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-4-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Medial Meniscal Extrusion Relates to Cartilage Loss in Specific Femorotibial Sub",
+  "statement": "Open doi:10.1002/acr.22615 (Bloecker 2015, \"Medial Meniscal Extrusion Relates to Cartilage Loss in Specific Femorotibial Subregions: Data from the Osteoarthritis Initiative\") and check whether it says what research unit Q-RES-10-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1002/acr.22615",
+      "first_author": "Bloecker",
+      "year": 2015,
+      "title": "Medial Meniscal Extrusion Relates to Cartilage Loss in Specific Femorotibial Subregions: Data from the Osteoarthritis Initiative"
+    },
+    "claim_in_record": "The nearest in aim: it asks where, within the medial compartment, cartilage loss goes with meniscal position, and finds the strongest correlation in the external medial tibia, the region normally under the meniscus (r = -0.34 in narrowed knees), weaker in the central, uncovered region. Coverage is static and from unloaded images; regions are fixed anatomical subregions, not defined by each knee's coverage; the comparison is of correlations across knees, not a paired within-knee difference; follow-up is one year in knees with established narrowing.",
+    "research_unit": "Q-RES-10-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-4"
+  ],
+  "statement_sha256": "c2d8ecb1ff7a96cbe2a535d8b159446a5e502525120c9c91c93c18cb0e90ac3f"
+}

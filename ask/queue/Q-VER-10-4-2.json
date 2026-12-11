@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-4-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Loaded versus unloaded magnetic resonance imaging (MRI) of the knee: Effect on m",
+  "statement": "Open doi:10.1016/j.ejro.2016.05.002 (Patel 2016, \"Loaded versus unloaded magnetic resonance imaging (MRI) of the knee: Effect on meniscus extrusion in healthy volunteers and patients with osteoarthritis\") and check whether it says what research unit Q-RES-10-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1016/j.ejro.2016.05.002",
+      "first_author": "Patel",
+      "year": 2016,
+      "title": "Loaded versus unloaded magnetic resonance imaging (MRI) of the knee: Effect on meniscus extrusion in healthy volunteers and patients with osteoarthritis"
+    },
+    "claim_in_record": "It establishes the phenomenon the candidate builds on: medial extrusion increases under load (1.0 to 1.8 mm overall, significant at grades 0, 1 and 3). It is cross-sectional, reports a single distance at the outer margin and no coverage map, and has no cartilage outcome reported and no follow-up.",
+    "research_unit": "Q-RES-10-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-4"
+  ],
+  "statement_sha256": "1d541a4c5759107f453a6ea656e68dab1239e4875021eb3f04e92214e0117ce5"
+}
