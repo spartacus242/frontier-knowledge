@@ -1,0 +1,127 @@
+{
+ "unit": "Q-RES-10-4",
+ "handle": "spartacus242",
+ "statement_sha256": "471792b786d9f507ba5649509f6a06dd0218e5dc2bc8ad73307e4cb4c48f7747",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 130000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T08:17:47Z",
+ "finished": "2026-12-11T08:20:09Z",
+ "gate0": {
+  "canonical": "In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded and loaded?",
+  "presuppositions": [
+   "In knees with early medial osteoarthritis the medial meniscus covers less of the tibial plateau under weight bearing than unloaded, so that a region exists that is covered at rest and uncovered under load.",
+   "That region can be mapped on the tibial surface by registering loaded and unloaded images to the same bone, and it is large enough, relative to image resolution and registration error, to have its cartilage thickness measured.",
+   "Cartilage thickness change over two years in early disease is large enough, relative to repeat-scan error, to compare two neighbouring regions within a knee.",
+   "Neighbouring regions that stay covered in both conditions, matched on baseline thickness, distance to the rim and anteroposterior position, exist in enough knees."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about osteoarthritic knees: whether cartilage that loses its meniscal cover only when the joint bears weight thins faster than adjacent cartilage that keeps it.",
+   "deletion_test": "Yes. Where cartilage is lost in relation to where the meniscus sits under load is a property of the joint; the measurement depends on imaging but the pattern does not.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A cohort of knees with early medial disease imaged at baseline both loaded and unloaded, with meniscal coverage mapped in each condition on one tibial surface, and unloaded quantitative cartilage imaging at baseline and two years. The answer is the paired within-knee difference in annualised thickness change between the dynamically uncovered region and matched persistently covered regions, with uncertainty at the level of knees and set against repeat-scan error, replicated in a second cohort.",
+  "presupposition_status": "(1) Established in direction, for extrusion at the outer margin. Patel and co-authors scanned 143 volunteers and patients unloaded and under an axial load of half body weight and found medial extrusion rising from 1.0 to 1.8 mm; Shimozaki and co-authors, with upright MRI in 12 early-osteoarthritis patients, report medial extrusion of 2.6 mm supine and 3.7 mm standing. Both measure how far the outer edge passes the tibial margin. Neither reports the position of the inner edge or a coverage map, which is what defines the candidate's region; that the inner edge retreats by a similar amount is an inference of mine. (2) FLAGGED, and this is the main risk. A shift of about one millimetre gives a band about one millimetre wide, a few voxels of a standard cartilage sequence and comparable to plausible error in registering a loaded to an unloaded scan; the upright scanner in Shimozaki's study was 0.4 tesla and its authors found its resolution limiting. I found no source that maps loaded against unloaded coverage on the tibial surface. (3) FLAGGED. In Bloecker and co-authors' knees with joint space narrowing, one-year subregional changes were detectable as correlations across 60 knees; a two-year change in early disease within a one-millimetre band has to exceed repeat-scan error, which the candidate rightly asks to be reported. (4) Unknown; depends on (2)."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "weight-bearing MRI meniscal extrusion change under load tibial cartilage coverage knee osteoarthritis loaded versus unloaded",
+    "returned": "Patel 2016 on loaded against unloaded MRI, Shimozaki 2023 on upright MRI in early osteoarthritis, two theses, a 2026 article not opened"
+   },
+   {
+    "query": "meniscal coverage tibial plateau predicts regional cartilage thickness loss longitudinal Osteoarthritis Initiative covered versus uncovered cartilage",
+    "returned": "Bloecker 2015 on extrusion and subregional cartilage loss, Bloecker's earlier cross-sectional coverage paper, a 2020 study of coverage and cartilage strain after walking"
+   },
+   {
+    "query": "\"Dynamic meniscal coverage under load predicts location of tibial cartilage loss in early medial knee osteoarthritis\"",
+    "returned": "the obvious title; no such paper, only the Bloecker papers and general extrusion studies"
+   },
+   {
+    "query": "meniscus-covered versus uncovered tibial cartilage thickness change subregions medial tibia Bloecker Wirth Eckstein meniscal extrusion cartilage loss",
+    "returned": "Bloecker 2015 again, a 2024 paper on meniscus covering ratio and cartilage thickness at 15 subregions (cross-sectional by its title, not opened)"
+   },
+   {
+    "query": "upright standing MRI OR weight-bearing CT meniscal extrusion increases with loading osteoarthritis predicts progression cartilage longitudinal",
+    "returned": "Patel 2016, Shimozaki 2023, and Zeng 2025, a two-year cohort with supine MRI"
+   },
+   {
+    "query": "location-specific cartilage thinning medial tibia under meniscus versus cartilage-cartilage contact region osteoarthritis progression spatial pattern thickness maps",
+    "returned": "papers on spatial patterns of cartilage loss, none using loaded coverage; not opened"
+   },
+   {
+    "query": "dynamic meniscal extrusion ultrasound standing versus supine predicts radiographic progression cartilage loss knee osteoarthritis cohort follow-up",
+    "returned": "ultrasound studies of extrusion with loading, mostly cross-sectional by their titles, and Zeng 2025; none relating the loading-induced change to where cartilage is lost"
+   },
+   {
+    "query": "weight-bearing MRI tibial cartilage area covered by meniscus loaded unloaded three-dimensional registration coverage map change with load",
+    "returned": "patents for knee loading devices and unrelated articles; no loaded against unloaded coverage map"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1002/acr.22615",
+     "first_author": "Bloecker",
+     "year": 2015,
+     "title": "Medial Meniscal Extrusion Relates to Cartilage Loss in Specific Femorotibial Subregions: Data from the Osteoarthritis Initiative"
+    },
+    "unit_of_analysis": "60 participants of the Osteoarthritis Initiative with one knee showing medial joint space narrowing and the other not",
+    "endpoint": "one-year change in cartilage thickness in eight medial subregions, five of them tibial",
+    "comparator": "baseline medial meniscal extrusion (distance and percentage of meniscal area beyond the tibial margin) from three-dimensional segmentation of standard MRI",
+    "estimand": "correlation across knees between extrusion and subregional cartilage loss",
+    "difference": "The nearest in aim: it asks where, within the medial compartment, cartilage loss goes with meniscal position, and finds the strongest correlation in the external medial tibia, the region normally under the meniscus (r = -0.34 in narrowed knees), weaker in the central, uncovered region. Coverage is static and from unloaded images; regions are fixed anatomical subregions, not defined by each knee's coverage; the comparison is of correlations across knees, not a paired within-knee difference; follow-up is one year in knees with established narrowing."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1016/j.ejro.2016.05.002",
+     "first_author": "Patel",
+     "year": 2016,
+     "title": "Loaded versus unloaded magnetic resonance imaging (MRI) of the knee: Effect on meniscus extrusion in healthy volunteers and patients with osteoarthritis"
+    },
+    "unit_of_analysis": "143 healthy volunteers and patients with knee osteoarthritis scanned at 3 tesla in one session",
+    "endpoint": "medial and lateral meniscal extrusion in millimetres",
+    "comparator": "the same knee unloaded and under an axial load of 50% of body weight",
+    "estimand": "within-knee change in extrusion with load, overall and by radiographic grade",
+    "difference": "It establishes the phenomenon the candidate builds on: medial extrusion increases under load (1.0 to 1.8 mm overall, significant at grades 0, 1 and 3). It is cross-sectional, reports a single distance at the outer margin and no coverage map, and has no cartilage outcome reported and no follow-up."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1186/s12891-023-06807-x",
+     "first_author": "Shimozaki",
+     "year": 2023,
+     "title": "Extrusion of the medial meniscus under a weight-loading condition in early knee osteoarthritis: an investigation using special upright magnetic resonance imaging"
+    },
+    "unit_of_analysis": "12 patients with early knee osteoarthritis (Kellgren-Lawrence grade 0 or 1 with symptoms) and 18 young healthy controls",
+    "endpoint": "medial, anterior and posterior extrusion of the medial meniscus",
+    "comparator": "supine against upright standing in a 0.4 tesla open scanner, and patients against controls",
+    "estimand": "group difference in extrusion in each position",
+    "difference": "It is the candidate's population and true standing load: early disease has more medial extrusion than controls both supine (2.6 against 0.7 mm) and standing (3.7 against 1.8 mm). It is small, cross-sectional and at low field; half the patients had a posterior root tear; it measures no cartilage and no coverage, and its authors say resolution limited what they could assess."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "A localised excess of thinning in the dynamically uncovered band would point to loss of load sharing at that spot as a mechanism of early cartilage damage, and would make loaded imaging, not the routine supine scan, the relevant way to judge meniscal protection. Equal thinning in covered neighbours would favour meniscal extrusion as a marker of general compartment disease.",
+  "audience": "Osteoarthritis imaging researchers, knee biomechanics groups, and clinicians weighing meniscal root repair or centralisation procedures.",
+  "fecundity": "The same contrast for compositional measures (T2, T1rho) that may change before thickness; for the femoral condyle facing the band; after root repair, where coverage is restored; and in cohorts with weight-bearing CT arthrography.",
+  "anchoring": "Anchored in three opened sources: extrusion related to subregional cartilage loss from unloaded images, extrusion increasing under load in a large sample, and greater extrusion standing in early disease. A fourth (Zeng and co-authors 2025, supine MRI, two years) found no association of extrusion with medial cartilage volume change, a reminder that the static relation is itself not robust."
+ },
+ "solving_method": {
+  "method": "Combine the two imaging designs in the sources: the loaded and unloaded acquisition of Patel and co-authors (axial loading in a high-field scanner, which keeps resolution, in preference to the low-field upright scanner) and the three-dimensional meniscus and cartilage segmentation with subregional thickness change of Bloecker and co-authors. Segment the meniscus in both conditions, register both to the tibial bone surface, define per knee the band covered only when unloaded, and compare its two-year thickness change with matched covered neighbours. My own suggestion, not from a source: measure registration error and repeat-scan error in the band first, in a few knees, since the band is about a millimetre wide.",
+  "needs": "a clinic and an instrument (MRI with a loading device or weight-bearing imaging, a cohort with early medial disease, two-year follow-up, quantitative cartilage analysis)",
+  "first_result": "A cross-sectional map in a few dozen early knees showing how wide the dynamically uncovered band is and how reproducibly it can be located. A band narrower than the combined registration and segmentation error would show the question cannot be answered with current imaging as posed, and would redirect it to knees with larger load-induced shifts such as root tears.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent cannot acquire loaded scans. It could look for public data sets with paired loaded and unloaded knee MRI and follow-up, and could estimate from published extrusion changes and cartilage precision figures whether the band is measurable; I found no such public data set in this unit."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "An osteoarthritis imaging researcher who works with quantitative cartilage MRI.",
+  "text": "The candidate asks whether, in early medial knee osteoarthritis, tibial cartilage that is under the meniscus when the knee is unloaded but uncovered when it bears weight thins faster over two years than neighbouring cartilage that stays covered in both conditions, compared within the same knee. I ran eight searches, including the title such a paper would carry, and opened six sources. I found no study that maps meniscal coverage loaded against unloaded on the tibial surface, and none that relates a loading-induced change in meniscal position to where cartilage is later lost. The three nearest are these. Bloecker and co-authors (Arthritis Care and Research 2015) related extrusion on standard MRI to one-year cartilage loss in subregions and found the strongest correlation in the external medial tibia, the area normally under the meniscus; that is the static, between-knee version of the idea. Patel and co-authors (European Journal of Radiology Open 2016) showed in 143 people that medial extrusion rises from 1.0 to 1.8 mm under half body weight. Shimozaki and co-authors (BMC Musculoskeletal Disorders 2023) showed with upright MRI that patients with early disease have more extrusion than controls supine and standing. Neither loading study has a cartilage outcome or follow-up. I rated novelty High on that basis, with the caution that eight searches cannot exclude conference abstracts or theses, two of which appeared in results and were not opened. I recommend Proceed with one substantial flag: the region the question is about is probably a band roughly one millimetre wide, since that is the size of the load-induced change in extrusion, and that is a few voxels and of the order of the error in registering a loaded to an unloaded scan. The published figures are for the outer edge of the meniscus; that the inner edge, which defines coverage, moves by a similar amount is my inference. Whether the band can be located and its thickness change measured is therefore the first thing to establish, and I say so in the solving method. A two-year cohort with supine MRI (Zeng and co-authors 2025) found no association between extrusion and medial cartilage volume change, so even the static relation is not settled. Limits: all sources were read through a summarising fetch tool; statements that a paper lacks something mean it was not in what I read; a 2024 paper on covering ratio and subregional thickness and a 2026 article appeared in results and were not opened."
+ }
+}
