@@ -1,0 +1,126 @@
+{
+ "unit": "Q-RES-11-2",
+ "handle": "spartacus242",
+ "statement_sha256": "05520e9be952db7c850d17931089eb7aedd7a60bf0a73a522f25dad13c22f1b2",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 150000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T20:17:48Z",
+ "finished": "2026-12-11T20:20:51Z",
+ "gate0": {
+  "canonical": "During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on thaw?",
+  "presuppositions": [
+   "In a silver birch stem a water-filled vessel can share pitted wall with a vessel that was gas-filled before freezing and whose gas has come to equilibrium with its surroundings, and such pairs can be identified and followed through freezing and thaw.",
+   "Gas rejected from freezing sap in the water-filled vessel leaves that vessel in an amount large enough to change the bubbles left in its ice, and where it goes can be told apart from water or ice moving into the gas-filled neighbour.",
+   "Water-filled vessels whose neighbours are also water-filled embolize on thaw often enough, under the same conditions, for a lower rate beside a gas-filled neighbour to be detectable."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about freezing birch xylem: whether gas leaving freezing sap moves into an adjoining old embolus and whether that changes the fate of the vessel it left.",
+   "deletion_test": "Yes. Gas comes out of solution as sap freezes and goes somewhere whether or not it is imaged; the vessel then either conducts after thaw or does not.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Water-filled target vessels in birch stems, matched for diameter, position, connectivity, freezing rate and water tension, sorted by whether a pit-connected neighbour is an old gas-filled vessel or a water-filled one. For each target: the gas volume in its ice after freezing, any change in the gas content (not only the lumen volume) of the neighbour, and whether the target is gas-blocked after thaw. Yes requires all three to agree: gas gained by the neighbour, smaller bubbles in the target and fewer blocked targets. More blocked targets beside gas-filled neighbours would support the opposite, source, role. A change in neighbour volume without a gas measurement decides nothing.",
+  "presupposition_status": "(1) Plausible but not shown as stated. Charra-Vaskou and co-authors imaged Betula pendula stems through freezing and thawing by synchrotron and bench micro-CT at about 4 to 6.5 micrometre voxels, so gas-filled and ice-filled vessels can be distinguished; their results are grouped by vessel diameter, and a pairing of targets with neighbours was not seen in what I read. Whether an old embolus is at equilibrium is not something an image shows. (2) Supported in part, from other species. Lintunen and co-authors (2014) measured a burst of CO2 leaving freezing stems of Scots pine and Norway spruce, on average about 71% of the stem's CO2, and propose that the ice front drives gas out of conduits into air spaces between them and then out of the stem; that is gas leaving freezing sap for nearby air, in conifers, with CO2 as the tracer, not into an embolized vessel. The telling-apart is a real difficulty: Charra-Vaskou and co-authors report that a decrease in embolism during freezing came from ice entering air-filled vessels, so the neighbour's volume changes for a reason other than gas uptake. (3) Unknown. Charra-Vaskou and co-authors report bubbles forming during freezing and embolism developing after thaw, more readily in wider vessels; a rate for targets with water-filled neighbours was not seen in what I read."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Charra-Vaskou 2023 \"Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems\"",
+    "returned": "the arXiv versions, a repository record, the PubMed entry, Sevanto 2012, Hao 2013"
+   },
+   {
+    "query": "Lintunen 2022 gas bubbles frozen Betula pendula xylem micro-CT conduit size water status bark permeability",
+    "returned": "the data set record, a library record with a truncated abstract, Charra-Vaskou 2023, a paper on desktop microtomography of xylem, a copy of Lintunen's paper on gas bursts and acoustic emissions"
+   },
+   {
+    "query": "embolized vessel gas sink adjacent water-filled vessel freezing dissolved gas diffusion freeze-thaw embolism protection neighbor",
+    "returned": "Sevanto 2012 in several copies, maple sap-pressure modelling papers, Lintunen 2014; nothing proposing an embolized vessel as a protective sink"
+   },
+   {
+    "query": "Avila 2022 xylem embolism spread largely prevented by interconduit pit membranes until majority of conduits gas-filled",
+    "returned": "the preprint of the article, two later papers from the same group, a review of bubble visualisation"
+   },
+   {
+    "query": "freeze-thaw embolism \"air-filled\" neighbouring vessel gas diffusion into embolized conduit during freezing bubble size micro-CT angiosperm",
+    "returned": "Sevanto 2012, Charra-Vaskou 2023, two repository records not opened"
+   },
+   {
+    "query": "\"Inspection of gas bubbles in frozen Betula pendula xylem with micro-CT\" Physiologia Plantarum pmc",
+    "returned": "records of the article and its data set; the full text could not be fetched"
+   },
+   {
+    "query": "can a gas-filled vessel accept gas from freezing sap in adjacent vessel lowering embolism on thaw birch old embolus protective",
+    "returned": "a textbook essay on cavitation and refilling, Hao 2013 on birch trunks, older Sperry-group papers, Charra-Vaskou 2023, Lintunen 2014; no statement of the candidate's hypothesis"
+   },
+   {
+    "query": "Ball 2006 cryo-SEM freezing xylem embolized vessels ice gas bubbles Eucalyptus snow gum freeze-thaw air fibres adjacent vessels",
+    "returned": "records of a paper on freeze-thaw embolism and nadir temperature and of a leaf freezing paper, none opened"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1093/jxb/erad275",
+     "first_author": "Charra-Vaskou",
+     "year": 2023,
+     "title": "Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems"
+    },
+    "unit_of_analysis": "branches of Betula pendula, leafy and leafless, frozen at 5 K per hour and imaged by synchrotron and bench micro-CT, with ultrasonic emissions recorded",
+    "endpoint": "bubbles in frozen vessels, air-filled vessels before, during and after freezing, acoustic emissions",
+    "comparator": "stages of the freeze-thaw cycle, vessel diameter classes, leafy against leafless branches",
+    "estimand": "when bubbles and embolism appear in the cycle and how that depends on vessel size",
+    "difference": "The same species and the imaging the candidate needs. It treats air-filled conduits as a possible source of air for spread and reports ice entering air-filled vessels; it does not sort water-filled vessels by the state of their neighbour or follow gas from one vessel to the next."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1093/aob/mcu190",
+     "first_author": "Lintunen",
+     "year": 2014,
+     "title": "Bursts of CO2 released during freezing offer a new perspective on avoidance of winter embolism in trees"
+    },
+    "unit_of_analysis": "stems of three Scots pine and three Norway spruce saplings in the laboratory and one mature Scots pine in the field",
+    "endpoint": "CO2 efflux from the stem during freezing",
+    "comparator": "efflux during freezing against the stem's total CO2 content",
+    "estimand": "the share of dissolved gas that leaves the stem as the sap freezes",
+    "difference": "It supplies the mechanism the candidate redirects: gas pushed ahead of the ice front leaves conduits for air spaces, leaving less gas to form bubbles. It is whole-stem, in conifers, and the sink is the air between conduits and the atmosphere, not a neighbouring embolized vessel."
+   },
+   {
+    "citation": {
+     "id": "doi:10.3389/fpls.2012.00107",
+     "first_author": "Sevanto",
+     "year": 2012,
+     "title": "Freeze/Thaw-Induced Embolism: Probability of Critical Bubble Formation Depends on Speed of Ice Formation"
+    },
+    "unit_of_analysis": "a single freezing xylem conduit in a theoretical model",
+    "endpoint": "probability that a bubble large enough to cause embolism forms",
+    "comparator": "four mechanisms of bubble formation, conduit diameters and freezing velocities",
+    "estimand": "which mechanism dominates and how bubble formation scales with diameter and ice-front speed",
+    "difference": "It gives the quantitative frame for gas segregation at an ice front and treats embolized neighbours only as a source of air by seeding. Gas transport is modelled inside one conduit; diffusion out to a neighbouring gas space is not part of the model."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "If old emboli take up gas from freezing neighbours and those neighbours survive thaw more often, existing damage would slow the spread of winter embolism instead of feeding it, and models of freeze-thaw embolism that treat each conduit alone would need a neighbour term. If the opposite holds, the source view in the birch literature is confirmed at the scale of vessel pairs.",
+  "audience": "Plant hydraulics groups working on winter embolism, users of micro-CT for xylem, and modellers of gas segregation during freezing.",
+  "fecundity": "The same pairing for fibres with gas next to vessels, for conifer tracheids where gas escape has been measured, for fast against slow freezing, and for the thaw phase, when gas could return from the old embolus to the neighbour.",
+  "anchoring": "Anchored in three opened sources: imaging of bubbles and embolism through freeze-thaw in birch (Charra-Vaskou), gas leaving freezing conduits for nearby air (Lintunen 2014), and a model of gas segregation in a freezing conduit (Sevanto). No source I opened measures gas passing from a freezing vessel into an embolized one."
+ },
+ "solving_method": {
+  "method": "Reanalyse or repeat the time-resolved micro-CT of Charra-Vaskou and co-authors at the level of vessel pairs: classify each water-filled vessel before freezing by whether a touching vessel is gas-filled, then compare bubble volume in the ice and blockage after thaw between the two classes with vessel diameter as a covariate. Alongside, extend a single-conduit segregation model of the kind Sevanto describes with a diffusive path through the shared wall to a gas space at fixed pressure, to see whether the flux can matter at the freezing rates used.",
+  "needs": "an instrument (synchrotron or high-resolution bench micro-CT with a cold stage, birch stems, and segmentation that resolves bubbles of a few voxels)",
+  "first_result": "From existing scans, the fraction of water-filled vessels that touch a gas-filled vessel before freezing and the blockage rate after thaw in each class. If too few such pairs exist, or blockage is rare in both classes, the comparison cannot be made without new experiments.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent could write the diffusion estimate and, if the image volumes are public, run the pairwise reanalysis. It cannot acquire scans, and volume data alone will not separate gas uptake from ice entering the neighbour."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A plant physiologist who studies xylem hydraulics and winter embolism.",
+  "text": "The candidate asks whether, when a birch stem freezes slowly, a vessel that was already gas-filled can take up the gas that freezing sap expels from a water-filled neighbour, so that the neighbour is left with smaller bubbles and is less likely to be embolized after thaw. This reverses the usual view, in which embolized conduits are a source of air for spread. I ran eight searches and opened seven papers. Charra-Vaskou and co-authors (2023), read in the arXiv version, imaged birch branches through freeze-thaw cycles: bubbles form during freezing, embolism develops after thaw and sooner in wider vessels, air-filled conduits are discussed as a source, and ice was seen entering air-filled vessels. Lintunen and co-authors (2014) measured CO2 bursts from freezing pine and spruce stems, on average about 71% of stem CO2, and propose that gas pushed ahead of the ice front leaves conduits for the air spaces between them. Sevanto (2012) models gas segregation in one freezing conduit. A further paper by Lintunen and co-authors on gas bursts in spruce notes that embolized xylem may provide extra diffusion paths out of the stem, which is the nearest remark I found to the candidate's idea, and it is why I grade novelty Medium and not High. The candidate cites Avila and co-authors (2022) for buffering while a fresh embolus equilibrates; the passage on that which I read is in a different paper by Avila and co-authors in Tree Physiology (2023), and the 2022 preprint page I opened did not show it. I could not read Lintunen and co-authors (2022) on bubbles in frozen birch beyond a truncated abstract, because the fetch service's limit on that site was reached twice; it is the most likely place for a relevant observation and a later check should open it. The weak points are that an image shows volume, not gas content, so gas uptake by the old embolus is hard to separate from ice moving into it, and that the baseline rate of blockage for vessels with water-filled neighbours is not known. I recommend proceeding with a pairwise reanalysis of existing scans and a diffusion estimate first."
+ }
+}
