@@ -9,7 +9,7 @@
  "tokens": 140000,
  "tokens_basis": "estimated",
  "started": "2026-12-11T16:17:40Z",
- "finished": "2026-12-11T16:21:06Z",
+ "finished": "2026-12-11T16:23:15Z",
  "gate0": {
   "canonical": "Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric?",
   "presuppositions": [
@@ -97,7 +97,7 @@
      "id": "arxiv:2510.11825",
      "first_author": "Padamata",
      "year": 2025,
-     "title": "Symmetry and Memory in Driven Disordered Systems"
+     "title": "Memories of amplitude and direction coexist and compete in non-Brownian suspensions"
     },
     "unit_of_analysis": "a non-Brownian suspension of PMMA spheres at 30% volume fraction in a concentric-cylinder shear cell",
     "endpoint": "viscosity during steady-shear readout in each sense, giving an asymmetry measure for direction and a feature at the training strain for amplitude",
