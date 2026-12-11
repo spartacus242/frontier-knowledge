@@ -1,0 +1,24 @@
+{
+  "id": "Q-LEG-RES-11-2",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Research: During slow freezing of silver birch stems, can an already gas-filled, pressure-",
+  "statement": "Read the records of unit Q-RES-11-2 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on thaw?",
+  "inputs": {
+    "reviewed_unit": "Q-RES-11-2",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-RES-11-2/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-11"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-RES-11-2"
+  ],
+  "statement_sha256": "cb7accefe16154cf5f79b07ed14fe00d82cf1346f54c54abde8ffebb55bff489"
+}

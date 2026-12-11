@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-2-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Bursts of CO2 released during freezing offer a new perspective on avoidance of w",
+  "statement": "Open doi:10.1093/aob/mcu190 (Lintunen 2014, \"Bursts of CO2 released during freezing offer a new perspective on avoidance of winter embolism in trees\") and check whether it says what research unit Q-RES-11-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1093/aob/mcu190",
+      "first_author": "Lintunen",
+      "year": 2014,
+      "title": "Bursts of CO2 released during freezing offer a new perspective on avoidance of winter embolism in trees"
+    },
+    "claim_in_record": "It supplies the mechanism the candidate redirects: gas pushed ahead of the ice front leaves conduits for air spaces, leaving less gas to form bubbles. It is whole-stem, in conifers, and the sink is the air between conduits and the atmosphere, not a neighbouring embolized vessel.",
+    "research_unit": "Q-RES-11-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-2"
+  ],
+  "statement_sha256": "9ae20eba0f653a41505f942609cdefbf551e96fe184844d4d94703f2f132d733"
+}

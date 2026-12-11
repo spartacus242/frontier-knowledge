@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-2-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Xylem embolism and bubble formation during freezing suggest complex dynamics of ",
+  "statement": "Open doi:10.1093/jxb/erad275 (Charra-Vaskou 2023, \"Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems\") and check whether it says what research unit Q-RES-11-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1093/jxb/erad275",
+      "first_author": "Charra-Vaskou",
+      "year": 2023,
+      "title": "Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems"
+    },
+    "claim_in_record": "The same species and the imaging the candidate needs. It treats air-filled conduits as a possible source of air for spread and reports ice entering air-filled vessels; it does not sort water-filled vessels by the state of their neighbour or follow gas from one vessel to the next.",
+    "research_unit": "Q-RES-11-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-2"
+  ],
+  "statement_sha256": "dd2d907868b5c2b45a4ab95b1f591c72fe1748fb67064e3a999947a480391f44"
+}

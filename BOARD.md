@@ -41,7 +41,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded… | Medicine - knee osteoarthritis | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve? | Biology - plant chronobiology and carbon metabolism | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | waiting for research |  | 0/0 |  |
+| During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predic… | Medicine - retinal degeneration in age-related macular degeneration | waiting for research |  | 0/0 |  |
 | In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the… | Medicine - Dupuytren disease and palmar fibrosis | waiting for research |  | 0/0 |  |
 | In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius inc… | Physics - experimental statistical mechanics of crumpled sheets | waiting for research |  | 0/0 |  |
@@ -336,7 +336,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (347 open)
+**Ask** (351 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -346,9 +346,9 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 10 | `Q-VER-11-1-1` | Verify a source: Tissue-specific clocks in Arabidopsis show asymmetric coupling | 0 of 1 |
 | 10 | `Q-VER-11-1-2` | Verify a source: The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despi | 0 of 1 |
 | 10 | `Q-VER-11-1-3` | Verify a source: Coordinated circadian timing through the integration of local inputs in Arabidop | 0 of 1 |
-| 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
-| 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
-| | | and 339 more | |
+| 10 | `Q-VER-11-2-1` | Verify a source: Xylem embolism and bubble formation during freezing suggest complex dynamics of | 0 of 1 |
+| 10 | `Q-VER-11-2-2` | Verify a source: Bursts of CO2 released during freezing offer a new perspective on avoidance of w | 0 of 1 |
+| | | and 343 more | |
 
 **Answer** (32 open)
 
@@ -406,17 +406,17 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
-| ask-adversary | 14 | 0 | 2 |
+| ask-adversary | 15 | 0 | 2 |
 | ask-generate | 70 | 55 | 55 |
-| ask-legibility | 82 | 34 | 34 |
-| ask-research | 275 | 11 | 11 |
-| ask-verify | 34 | 27 | 27 |
+| ask-legibility | 83 | 34 | 34 |
+| ask-research | 275 | 12 | 12 |
+| ask-verify | 37 | 27 | 27 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 146 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 147 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -470,6 +470,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-RES-10-4` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-10-5` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-11-1` | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| `Q-RES-11-2` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-VER-1-1-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
@@ -505,7 +506,7 @@ Every record names the model that produced it. The name is the contributor's own
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
 | gpt-6.2-astra | 81 | 15 | 1 |
-| claude-fable-5-2 | 39 | 1 | 2 |
+| claude-fable-5-2 | 40 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
 ## Typical cost of a unit

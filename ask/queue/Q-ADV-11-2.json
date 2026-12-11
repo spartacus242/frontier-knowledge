@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-11-2",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: During slow freezing of silver birch stems, can an already gas-filled, pressure-",
+  "statement": "During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on thaw?",
+  "inputs": {
+    "research_unit": "Q-RES-11-2"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11",
+    "Q-RES-11-2"
+  ],
+  "statement_sha256": "05520e9be952db7c850d17931089eb7aedd7a60bf0a73a522f25dad13c22f1b2"
+}

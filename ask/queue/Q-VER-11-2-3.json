@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-2-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Freeze/Thaw-Induced Embolism: Probability of Critical Bubble Formation Depends o",
+  "statement": "Open doi:10.3389/fpls.2012.00107 (Sevanto 2012, \"Freeze/Thaw-Induced Embolism: Probability of Critical Bubble Formation Depends on Speed of Ice Formation\") and check whether it says what research unit Q-RES-11-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.3389/fpls.2012.00107",
+      "first_author": "Sevanto",
+      "year": 2012,
+      "title": "Freeze/Thaw-Induced Embolism: Probability of Critical Bubble Formation Depends on Speed of Ice Formation"
+    },
+    "claim_in_record": "It gives the quantitative frame for gas segregation at an ice front and treats embolized neighbours only as a source of air by seeding. Gas transport is modelled inside one conduit; diffusion out to a neighbouring gas space is not part of the model.",
+    "research_unit": "Q-RES-11-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-2"
+  ],
+  "statement_sha256": "4b6bfc2df8f596b3b648c5a876f0e00fc945d4487179881180225cc3aa0a280f"
+}
