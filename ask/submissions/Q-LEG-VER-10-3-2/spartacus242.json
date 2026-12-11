@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-3-2",
+ "handle": "spartacus242",
+ "statement_sha256": "092a5ff649eb6dbf6dd383a0392414a65972bd6ff26026b43230bd40c6e7c7d8",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T04:17:39Z",
+ "finished": "2026-12-11T04:18:29Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "I matched the sequence task and the EEG schedule to the proposed statistical model.",
+     "why": "The study is not named, nor that it is a protocol with no results, nor what claim was being checked. The task, the hand used and the time after stroke, all in the note, are absent, so an expert cannot judge how close this cohort is to the question from the explanation alone."
+    },
+    {
+     "quote": "It leaves open both how channels are combined and which parts of the night enter those measures.",
+     "why": "This is the correction that makes the verdict 'Partly', and the text does not say so. The research record claimed the planned EEG analysis takes whole-night metrics without regard to hemisphere; the paper does not specify a time window, electrode positions or any hemispheric comparison, so the record asserted a plan where the protocol is silent. The explanation states the silence but not that it contradicts the record, and never gives the verdict."
+    },
+    {
+     "quote": "The publication establishes the design and leaves that reanalysis conditional.",
+     "why": "'That reanalysis' refers to a between-patient comparison of the two sensorimotor regions described only in the sentence before, and 'conditional' is not tied to who could do it or whether the data will be shared. A plain statement would help: the cohort could answer a between-patient version of the question only if the recorder covers both sides, lesion side is recorded, and channel-level data are available."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record read the published article in full-text XML and cross-checked the authors' PDF, covering recruitment, the consolidation task, outcomes, the one-month assessment, exploratory analyses and limitations, and quoted the authors' statement that consolidation is assessed at one time point about a month after stroke. It found 'Partly': protocol with a March 2027 end date, affected arm, evening practice and morning retest, optional three-night home EEG listing spindle density and coupling, and one consolidation measurement per participant are as the research record said; the statement that the protocol prescribes whole-night metrics without regard to hemisphere goes beyond the text, which leaves time window, electrode positions and hemispheric comparison unspecified. The explanation matches this and adds the role of each of the three EEG nights (acclimatisation, before training, after training), which the note lacks and which settles that several nights do not give several learning outcomes."
+  }
+ ],
+ "legibility": {
+  "reader": "A stroke rehabilitation researcher or clinical sleep neurophysiologist",
+  "text": "This unit reviews how a source check explained itself. The question under study: in subacute stroke, does overnight retention of a skill practised with the paretic hand depend more on sleep spindle activity over the injured hemisphere than over the opposite one, within patients across repeated nights? The research record cited the SMiLES protocol (Weightman and co-authors, BMJ Open 2024) as the nearest ongoing study. It claimed that it is a protocol without results, due to end in 2027; that it has the candidate's population, hand and outcome and plans spindle metrics; that consolidation is measured on one night per patient, so any comparison is between patients; that the planned EEG analysis takes whole-night metrics without regard to hemisphere; and that its data could give a between-patient version of the answer if the device covers both sensorimotor areas, which the protocol does not state. The checker read the full article and returned 'Partly'. Confirmed: it is a protocol with a planned end in March 2027; at about one month after stroke participants practise a sequence with the affected arm, using the whole hand, in the evening and are retested in the morning on response time and accuracy; an optional home EEG assessment lists spindle density and coupling of spindles to slow oscillations; and each participant contributes one overnight change, which the authors themselves name as a limitation. The checker adds a detail that closes a possible loophole: the EEG runs for three nights, but the first is for acclimatisation, the second comes before training and the third after it, so three nights still yield one learning outcome per person and the relation of spindles to consolidation can only be estimated across people. The correction: the protocol describes a low-density recorder and a regression on EEG measures and does not say which electrodes, which part of the night, or whether hemispheres are compared. The research record turned that silence into a plan to pool the whole night regardless of side, and that claim was mine and went beyond the text. What can be said is that a hemispheric analysis is not announced. A between-patient comparison of the two sensorimotor regions from these data would need electrodes on both sides, a recorded lesion side and access to channel-level recordings; none of the three is established by the paper. I read the checker's record in full and did not reopen the article in this unit. The explanation is accurate to the record and its account of the three nights is the clearest part, but it does not name the study, the claim or the verdict, and does not mark the correction as one, so I marked it partly clear and faithful."
+ }
+}
