@@ -1,0 +1,73 @@
+{
+  "id": "Q-RES-41-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When opposite sides of an inertially collapsing underwater bubble neck first mee",
+  "statement": "When opposite sides of an inertially collapsing underwater bubble neck first meet, can a rotating two-lobed shape oscillation leave the approaching water surfaces sliding past one another at a finite fraction of the collapse speed even when the liquid circulation around the neck is zero?",
+  "inputs": {
+    "candidate": {
+      "question": "When opposite sides of an inertially collapsing underwater bubble neck first meet, can a rotating two-lobed shape oscillation leave the approaching water surfaces sliding past one another at a finite fraction of the collapse speed even when the liquid circulation around the neck is zero?",
+      "alternatives": [
+        "Does the handedness of a quadrupole wave survive the nonlinear collapse of a bubble neck as a signed tangential velocity difference across the last gas gap?",
+        "On the smooth-contact branch of bubble breakup, what happens to the ratio of tangential slip to radial collapse speed as the gap closes for a weakly rotating quadrupole in otherwise irrotational water?"
+      ],
+      "domain": "Physics - fluid dynamics and free-surface singularities",
+      "motivation": "Water rushing into a slender air neck can preserve an initial two-lobed deformation until the facing surfaces touch. Turitsyn and colleagues calculated the normal approach speed. In the standing quadrupole used in those calculations, mirror symmetry forces transverse slip to vanish at the central contact. A rotating quadrupole breaks that symmetry while allowing exactly zero circulation around the neck. A finite slip would supply shear to the newly joined liquid. A rotating outline alone cannot establish that the liquid on its two sides moves differently.",
+      "presuppositions": [
+        "The target is the outer inertial flow of a clean, slender neck with initially irrotational liquid, zero circulation around the gas, and negligible gas stress at the measured gaps. The microscopic rupture of the final film lies outside this limit.",
+        "At the start of collapse the quadrupole displacement can be resolved as A[cos(2θ) cos ψ + η sin(2θ) sin ψ], where ψ increases during collapse. Reversing η gives a mirror pair with the same initial mode energy and reverses the sense in which the pattern turns.",
+        "The standing mode has a branch where opposite smooth surfaces meet. Whether this branch persists at small nonzero |η| is part of the test."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the tangential velocities of two facing water surfaces just before a collapsing bubble neck closes. It would determine whether a rotating shape deformation can supply shear even at zero circulation.",
+        "deletion_test": "A collapsing gas cavity has a shape and a velocity on each liquid face even if every published calculation and image disappears. A new measurement or a free-boundary calculation can recover them.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Schmidt et al. measured a quadrupolar vibration that survives contraction of an air neck, and Turitsyn et al. traced a standing vibration to smooth self-contact. Move: symmetry and its breaking. Combine the two angular quadrupoles a quarter of a cycle out of phase to remove the reflection that forces zero tangential slip. Why the question follows: reflection then allows a signed slip, but only nonlinear fluid dynamics decides whether any survives at contact.",
+      "answer_criterion": "At the two closest opposing points, take n across the gap from point 1 to point 2, t = z × n for a fixed vertical axis, and S = (u2 − u1)·t/|dR/dt|, where R is the area-equivalent neck radius and u1 and u2 are the liquid material velocities. For mirror preparations ±η measure [S(+η) − S(−η)]/2 versus gap h/R. A finite nonzero intercept in the outer inertial limit establishes slip. A bound shrinking to zero with h/R, or a demonstrated loss of smooth contact, gives a distinct answer. Report the intercept or decay law with uncertainty. Resolve an overlap in which the gas-film scale is much smaller than h and h is much smaller than R before extrapolating. Take the small gas-film scale relative to R first, keeping h in the inertial regime. No inference about the velocity jump after film rupture follows from the outer limit alone.",
+      "controls": [
+        "Use the standing quadrupole at η = 0 as the symmetry null. Match initial amplitude, phase, radial influx and all other prescribed initial modes between mirror preparations. Vary small |η| and rotate the whole preparation relative to the imaging system.",
+        "Track liquid tracers on both faces separately from the motion of the shape. Measure residual circulation on a contour enclosing the neck and bound shear or vorticity introduced by the excitation. Check sensitivity to gas pressure, liquid viscosity, spatial resolution and axial flow."
+      ],
+      "recommended_solving_method": "Extend the boundary-integral calculation of Lai et al. to both angular quadratures on the full circumference. Start with their A₂ = 0.01 and Ω₂ = 0.4π standing case, then impose opposite small quadrature components. An AI agent could compute the mirror-odd slip at a sequence of resolved gaps and test numerical convergence. A laboratory test needs synchronized imaging of the neck and liquid tracers, with a demonstrable inertial interval above the gas-film scale.",
+      "nearest_work": "Turitsyn et al. report finite normal approach speed for a standing vibration in Fig. 3. Lai et al. impose both in-plane mirror symmetries in their single-mode simulations (§5), which exclude the signed response. Schmidt's dissertation treats rotating perturbations in the linear regime with imposed circulation (chapter 4). Its mode equations allow superposition at zero circulation, but the contact occurs outside that regime. Keim's experiments resolve standing shape oscillations and gas-flow effects. The primary works checked do not give the tangential material-velocity difference for a traveling component at zero circulation.",
+      "sources": [
+        {
+          "id": "doi:10.1038/nphys1233",
+          "first_author": "Schmidt",
+          "year": 2009,
+          "title": "Memory-encoding vibrations in a disconnecting air bubble"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.103.124501",
+          "first_author": "Turitsyn",
+          "year": 2009,
+          "title": "Asymmetric Disconnection of an Underwater Air Bubble: Persistent Neck Vibrations Evolve into a Smooth Contact"
+        },
+        {
+          "id": "arxiv:1307.6420",
+          "first_author": "Lai",
+          "year": 2013,
+          "title": "Vibration and Nonlinear Resonance in the Break-up of an Underwater Bubble"
+        },
+        {
+          "id": "arxiv:1112.4440",
+          "first_author": "Schmidt",
+          "year": 2011,
+          "title": "Azimuthal Asymmetries and Vibrational Modes in Bubble Pinch-off"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.83.056325",
+          "first_author": "Keim",
+          "year": 2011,
+          "title": "Perturbed breakup of gas bubbles in water: Memory, gas flow, and coalescence"
+        }
+      ]
+    },
+    "area": "Physics - fluid dynamics and free-surface singularities"
+  },
+  "distinct_from_units": [
+    "Q-GEN-41"
+  ],
+  "statement_sha256": "42a9a5b975a8eba525804be22811c4f006bed0a673b8b3f88c5efcf7a2577661"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "Q-RES-41-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can every unknown n-bit word be reconstructed with probability at least 2/3 from",
+  "statement": "Can every unknown n-bit word be reconstructed with probability at least 2/3 from polynomially many independent observations, each obtained by sending every input bit independently and equiprobably to one of two labeled outputs and revealing both ordered subsequences with their interleaving hidden?",
+  "inputs": {
+    "candidate": {
+      "question": "Can every unknown n-bit word be reconstructed with probability at least 2/3 from polynomially many independent observations, each obtained by sending every input bit independently and equiprobably to one of two labeled outputs and revealing both ordered subsequences with their interleaving hidden?",
+      "alternatives": [
+        "Does a polynomial number of fresh random two-pile splits of fixed copies of any binary word suffice to recover its original order when both piles are read in order?",
+        "Is the minimum total variation distance, over distinct n-bit inputs, between their one-split laws on pairs of complementary subsequences bounded below by n^(−C) for some absolute C and all sufficiently large n?"
+      ],
+      "domain": "Computer science — information theory and trace reconstruction",
+      "motivation": "A single output is a fair deletion trace, for which a 2026 lower bound rules out polynomial worst-case sample complexity. Here all symbols survive somewhere, but their relative order across the two outputs is lost. This distinguishes the information cost of losing symbols from the cost of losing their synchronization. The lower bound for ordinary traces uses overlap between traces from k and k+1 copies of a block. Their paired outputs have different total lengths, so that overlap vanishes.",
+      "presuppositions": [
+        "All observations use the same fixed, deterministic binary input of known length n, with no encoding or choice of input distribution.",
+        "Routing choices are independent across positions and observations. The decoder receives the two labeled strings and their lengths on each observation, including any empty string. It receives no positions, timestamps or routing mask.",
+        "Computation is unrestricted. A single estimator for each n must attain 2/3 success uniformly over all inputs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about information preserved when a word is randomly split into complementary subsequences.",
+        "deletion_test": "Binary words and random routing would still fix the answer.",
+        "terminal_estimand": "Whether the worst-case sample complexity is polynomial in the input length.",
+        "clauses": "None of (a)–(e) applies. A case is a binary input word and its pair of random outputs.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "OpenAI’s 2026 lower bound shows superpolynomial worst-case sample complexity from one fair deletion trace per observation.",
+        "move": "Presupposition inversion. Return the deleted bits as a second ordered output while continuing to hide their positions.",
+        "why": "The two tracks have the same individual law as ordinary traces and together preserve the exact symbol counts on every observation."
+      },
+      "answer_criterion": "Prove constants C,K with worst-case recovery from K n^C pairs for all sufficiently large n, or rule out every such bound along an unbounded sequence of lengths. Equivalently, establish or refute an inverse-polynomial uniform lower bound on pairwise total variation. Pairwise likelihood tests with Hellinger affinity and a union bound over 2^n inputs give the forward sample bound from separation. The product-law total variation bound gives the converse.",
+      "finite_check": "For each of the 256 eight-bit inputs, enumerate the 256 routing masks and tally each ordered output pair. The minimum total variation over distinct inputs is 70/256, attained by 00010000 and 00001000. Keeping only the first output gives 35/256 for this pair. For 00111000 versus 00011100 the corresponding distances are 212/256 jointly and 70/256 on the first output. Each distance is one minus the sum of the smaller outcome multiplicities divided by 256.",
+      "sources": [
+        {
+          "id": "url:https://raw.githubusercontent.com/openai/math/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026/build/main.tex",
+          "title": "Quantitative lower bounds for trace reconstruction",
+          "year": 2026,
+          "first_author": "OpenAI"
+        },
+        {
+          "id": "arxiv:2607.04073",
+          "title": "Quasipolynomial Trace Reconstruction",
+          "year": 2026,
+          "first_author": "Burudgunte"
+        },
+        {
+          "id": "doi:10.1214/009117905000000675",
+          "title": "Riffle shuffles of decks with repeated cards",
+          "year": 2006,
+          "first_author": "Conger"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Compute paired output probabilities by counting the interleavings that give each input. Test the signed defect patterns in the ordinary-trace lower bound against the full paired laws.",
+        "needs": "An upper bound on pairwise distinguishability for an explicit hard family or a uniform lower bound across every competing pair.",
+        "first_result": "A bound for words with two separated runs of ones would test whether observing both tracks resolves uncertainty in the distance between repeated blocks.",
+        "ai_progress": "partly",
+        "ai_role": "Compute exact overlap tables and derive recurrences for structured inputs."
+      },
+      "nearest_work": "Burudgunte, Valiant and Wang’s ordinary-trace upper bound gives a quasipolynomial upper bound by discarding one output. Section 1 of OpenAI’s lower-bound preprint identifies common mass between traces of different-length runs as a source of hidden offsets. Conger and Viswanath analyze riffle-shuffle transition probabilities and mixing for decks with repeated labels. Here the boundary between the two output piles is visible and the target is the unknown starting word across independent repetitions."
+    },
+    "area": "Computer science — information theory and trace reconstruction"
+  },
+  "distinct_from_units": [
+    "Q-GEN-41"
+  ],
+  "statement_sha256": "99c7e3460faaf75ba4f7930aac1a886948a831d30dd1ee1596013c1f50d84dd4"
+}

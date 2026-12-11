@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-41-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In food-deprived Elysia crispata, does a retained chloroplast of intermediate ph",
+  "statement": "In food-deprived Elysia crispata, does a retained chloroplast of intermediate photosystem II efficiency become more likely to undergo lysosomal digestion when most other chloroplasts in its host cell outperform it, at matched focal efficiency, plastid number and mean cellular plastid efficiency?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does a sea slug keep or digest a stolen chloroplast according to how well the other chloroplasts in the same cell perform?",
+      "question": "In food-deprived Elysia crispata, does a retained chloroplast of intermediate photosystem II efficiency become more likely to undergo lysosomal digestion when most other chloroplasts in its host cell outperform it, at matched focal efficiency, plastid number and mean cellular plastid efficiency?",
+      "alternatives": [
+        "If a chloroplast goes from being among a cell's better performers to being among its poorer ones while its own efficiency stays fixed, does the sea slug digest it sooner?",
+        "Can a change in the distribution of photochemical efficiencies among a sea slug cell's stored chloroplasts alter the fate of an equally functional chloroplast at the same mean efficiency?"
+      ],
+      "domain": "Biology - cell physiology of animal kleptoplasty",
+      "motivation": "Elysia crispata sequesters individual algal chloroplasts in host membrane compartments called kleptosomes and digests them during prolonged food deprivation. If the probability of digestion depends on the performance of the other plastids occupying a cell, the same functional plastid can be valuable in one cell and expendable in another. That changes how a photosynthetic animal allocates a scarce stock of organelles between light harvesting and food.",
+      "presuppositions": [
+        "A viable plastid-bearing cell can contain several intact chloroplasts of one donor species with resolvably different photochemical efficiencies before digestion begins.",
+        "Peer efficiencies can be redistributed over overlapping ranges while the focal plastid's light exposure, age and efficiency, plastid number, cell-wide mean efficiency, tissue position and host nutritional state are comparable.",
+        "Host lysosomal delivery followed by cargo breakdown can be distinguished from chlorophyll fading, pigment export, plastid movement and death of the host cell."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how one animal cell allocates its retained chloroplasts to digestion.",
+        "deletion_test": "Living plastid-bearing cells would still determine each organelle's fate after the literature vanished.",
+        "terminal_estimand": "The difference in a focal plastid's digestion probability when most peers outperform it versus when most underperform it.",
+        "clauses": "The unit is an organelle in a living cell. Its biological fate answers the question.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Allard et al. (2025) found that a sea slug encloses individual captured chloroplasts and can digest them during prolonged starvation. Move: presupposition inversion. Remove the assumption that separate enclosure makes each plastid's fate independent of its peers. Why the question follows: independent disposal and cell-wide allocation make different predictions for the same focal organelle.",
+      "why_it_matters": "A peer effect would require models of kleptoplast persistence to include the other plastids sharing a host cell. An informative null would bound the contribution of peer composition relative to the focal organelle's condition and the host's nutritional state.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.cell.2025.06.003",
+          "title": "A host organelle integrates stolen chloroplasts for animal photosynthesis",
+          "first_author": "Allard",
+          "year": 2025
+        },
+        {
+          "id": "doi:10.1093/mollus/eyab022",
+          "title": "Kleptoplasts are continuously digested during feeding in the plastid-bearing sea slug Elysia viridis",
+          "first_author": "Frankenbach",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1111/nph.71688",
+          "title": "Chlorophagy targets chloroplasts irreversibly damaged by photoinhibition",
+          "first_author": "Nakamura",
+          "year": 2026
+        }
+      ],
+      "answer_criterion": "During the onset of digestion, identify intact focal plastids from the same acquisition pulse. Randomly assign matched cells within animals to patterned illumination of the other plastids to create two distributions with the same mean and count but opposite majorities above the focal value. Confirm the two distributions, focal efficiency and viability before scoring. Use sham illumination, monitor host-cell stress and track lysosomal cargo delivery followed by breakdown. Estimate the between-arm difference in 24-hour digestion risk with uncertainty across animals. A difference establishes dependence on peer composition. If digestion occurs in both arms and the 95% interval lies inside a prespecified margin of ±10 percentage points, that bounds the effect at this stage. Failed optical separation or too few digestion events leave the test inconclusive. The two treatments test the composition of the peer group. Distinguishing a response to rank itself from a response to variability, local damage signals or host stress requires further contrasts.",
+      "recommended_solving_method": "Single-organelle fluorescence imaging and lysosomal pulse–chase microscopy in live parapodial tissue could test this. An AI could help analyze registered images. Selective illumination and reliable tracking through digestion first need validation in Elysia.",
+      "nearest_work": "Searches for within-cell competition, selective clearance of low-yield kleptoplasts and single-organelle photoinhibition found three close precedents. Allard et al. observed host digestion and proposed regulation by lysosome availability. Frankenbach et al. followed donor turnover after a diet switch in E. viridis. Nakamura et al. found that plant cells selectively clear irreversibly damaged native chloroplasts. Each leaves open whether redistribution of peers changes the fate of an equally functional, already captured plastid."
+    },
+    "area": "Biology - cell physiology of animal kleptoplasty"
+  },
+  "distinct_from_units": [
+    "Q-GEN-41"
+  ],
+  "statement_sha256": "54b320fad32413f84f0d7adf8355cdf032859c082b0c51946aa8c5ec074986a5"
+}

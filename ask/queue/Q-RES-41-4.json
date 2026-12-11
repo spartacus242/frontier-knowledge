@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-41-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adults with intact atrioventricular conduction and two ventricular pacing sit",
+  "statement": "In adults with intact atrioventricular conduction and two ventricular pacing sites, when sequential pacing restores the three-dimensional T-wave area vector to its baseline range during native conduction, does the epicardial activation-recovery interval map retain distinct components of both sites' independently measured memory patterns?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can the human ventricle retain two regional memories of earlier activation after their effects on the net T wave cancel?",
+      "question": "In adults with intact atrioventricular conduction and two ventricular pacing sites, when sequential pacing restores the three-dimensional T-wave area vector to its baseline range during native conduction, does the epicardial activation-recovery interval map retain distinct components of both sites' independently measured memory patterns?",
+      "alternatives": [
+        "When pacing at a second site cancels the net T-wave change induced by the first, do regions of ventricular muscle retain both site-specific changes in electrical recovery?",
+        "Can two histories of ventricular activation coexist in the regional recovery pattern of a heart whose net repolarization vector has returned to baseline?"
+      ],
+      "domain": "Medicine - cardiac electrophysiology and ventricular repolarization",
+      "motivation": "Brief, appropriately directed ventricular pacing can partly or completely normalize pre-existing abnormal T waves. Separate human mapping experiments found that a period of single-site pacing can leave a localized delay in myocardial recovery. The two observations admit different tissue states at the same net T-wave vector. Regional delays from two pacing histories could persist together, or the second history could undo the first.",
+      "presuppositions": [
+        "A subset of patients can undergo controlled pacing from two sites and resume the same native ventricular activation at a matched heart rate between pacing episodes.",
+        "In that subset, isolated pacing at each site produces reproducible, spatially distinguishable recovery patterns whose changes in the global T-wave area vector point in sufficiently different directions to permit cancellation.",
+        "Repeat baseline maps and matched single-site washout visits can bound spontaneous regional drift, rate adaptation, and decay of the first site's memory over the time spent pacing the second."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether ventricular muscle retains two distinct regional repolarization changes at the same time.",
+        "deletion_test": "Ventricular recovery patterns would still settle the question if every tracing and publication vanished.",
+        "terminal_estimand": "The fraction of each isolated site's regional recovery pattern retained jointly at vector cancellation.",
+        "clauses": "The unit is a heart with a particular activation history. The endpoint is a spatial state of its muscle.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Chiale et al. (2010) observed reversal of abnormal T waves after a brief bout of pacing. Move: anomaly mining. If two localized memory patterns could coexist while their far-field effects opposed each other, restoration of the net vector would be expected. Why the question follows: coexisting patterns and local reversal can be distinguished by observing the recovering myocardium at cancellation.",
+      "why_it_matters": "Coexistence would mean that an apparently recovered net T wave can conceal a specific history of regional electrical remodeling after pacing changes. Regional recovery would put a quantitative limit on that interpretation. Either finding would change what electrophysiologists can infer from T-wave normalization in this setting.",
+      "sources": [
+        {
+          "id": "doi:10.1007/s10840-010-9473-9",
+          "title": "Reversal of primary and pseudo-primary T wave abnormalities by ventricular pacing. A novel manifestation of cardiac memory",
+          "first_author": "Chiale",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1161/CIRCEP.112.970491",
+          "title": "Repolarization changes underlying long-term cardiac memory due to right ventricular pacing: noninvasive mapping with electrocardiographic imaging",
+          "first_author": "Marrus",
+          "year": 2012
+        }
+      ],
+      "answer_criterion": "Use separate washed-out visits to map the change from baseline in epicardial activation-recovery intervals after site A alone, B alone, and sequential A/B pacing. Compare at matched time and heart rate during native conduction. Establish distinguishable single-site maps and each map's spontaneous decay first. Define cancellation from repeated baseline vectors, including magnitude and direction, then estimate both single-site map coefficients jointly in independently measured regions at cancellation. Both positive coefficients with lower confidence bounds above 20% of their matched single-site effects would establish substantial coexistence. A map back within baseline repeatability with both upper bounds below 20% would bound residual regional memory. One surviving component or a reproducible new spatial pattern is a distinct outcome. Absence of vector cancellation makes the conditional test inconclusive.",
+      "recommended_solving_method": "Use registered electrocardiographic imaging maps during native conduction in clinically supervised crossover visits, with local electrograms for independent confirmation where available. An AI could assess template separability and sensitivity in simulations. The physiological result requires fresh paired maps.",
+      "nearest_work": "Searches for sequential pacing memory at two sites, T-wave pseudonormalization, concealed regional gradients and cancellation led to Chiale et al., who measured 12-lead ECG changes, including QTc dispersion, after opposite-directed pacing. Marrus et al. mapped local recovery after single-site right ventricular pacing. Neither test identifies the simultaneous contributions of independently established regional memory patterns at global vector cancellation."
+    },
+    "area": "Medicine - cardiac electrophysiology and ventricular repolarization"
+  },
+  "distinct_from_units": [
+    "Q-GEN-41"
+  ],
+  "statement_sha256": "77e689c23f9638ae4a1921c81a6e1000bd06341f8c3b1bafd3a81d83798501d8"
+}
