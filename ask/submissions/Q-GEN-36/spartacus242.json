@@ -1,0 +1,224 @@
+{
+  "unit": "Q-GEN-36",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 13284616,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers evaluating candidate questions in geometry, randomized algorithms, plant physiology, clinical gait research and planetary spectroscopy",
+    "text": "The two mathematical questions ask how many points reveal a shape and how well two people can coordinate uniform draws from overlapping intervals. For the first, I checked two different sets of nine marks on a regular 18-gon. Their one-, two- and three-mark configurations have identical counts after rotations and reflections. Removing identical small caps at those marks gives noncongruent convex bodies. Expanding the three-point sampling integrals shows that the distance distributions agree. Four points distinguish this example for sufficiently small caps, but a universal identification threshold remains to be determined. For the interval problem, three overlapping intervals give a lower bound of 4/3 in the limit. For a universe of three elements the listed finite coupling attains 8/7. The unrestricted upper bound of two leaves a gap for intervals.\n\nThe experimental questions each compare states at the same measured starting condition. The plant experiment swaps the location of a carbon deficit while holding the focal and whole-plant starch reserves fixed. Nighttime tracing must confirm which source leaves feed the same growing tissue. The Parkinson’s study tests a participant at their ordinary body width after two different clearance-training conditions. The endpoint is an observed episode of freezing, and shoulder rotation provides a separate check of learning. The Io study matches both the terrain and the gas column during collapse and recovery within one eclipse. Different observation dates or disjoint gas abundances cannot give that paired comparison.\n\nI compared the five candidates with the ledger and the cited work. Each entry gives an answer criterion and a way to test its assumptions. A literature review for each candidate is the next stage of the project."
+  },
+  "started": "2026-12-11T02:29:52Z",
+  "finished": "2026-12-11T02:38:55Z",
+  "candidates": [
+    {
+      "question": "What is the least integer k, if one exists, for which the joint law of the labeled pairwise Euclidean distances of k independent uniform points determines every unit-area planar convex body up to Euclidean isometry?",
+      "alternatives": [
+        "Can a fixed number of points per draw identify every planar convex body from the exact distribution of their distance matrix, and what is the smallest such number?",
+        "At which order, if any, does equality of the full interpoint distance law force congruence for all unit-area convex bodies in the plane?"
+      ],
+      "domain": "Mathematics - convex and metric geometry",
+      "motivation": "Two points identify generic polygons under separation conditions on critical lengths. Symmetric arrangements can conceal information even from three points. At the other extreme Gromov recovers a metric measure space from the laws at every order. A sharp order would determine how much information a single distance configuration can carry about an entire convex region.",
+      "presuppositions": [
+        "A body is compact and convex with nonempty interior. It carries normalized planar Lebesgue measure. Both bodies have area one, and reflections as well as translations and rotations count as isometries.",
+        "The observable at order k is the exact probability measure of the vector (|Xi−Xj|) for all 1≤i<j≤k from the same draw. Point indices are retained. A histogram pooled across pairs loses their dependence.",
+        "The integer must work uniformly over all bodies, including bodies with repeated lengths, flat sides or symmetries. A higher order determines every smaller order by marginalization."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the Euclidean geometry of convex bodies and the amount of their shape encoded by finite distance configurations.",
+        "deletion_test": "Normalized area, congruence, and the joint distance law are defined from the body itself. They can be reconstructed from the definitions after any records disappear.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Give a universal sufficiency theorem at order k and a noncongruent pair with equal laws at order k−1, or prove that for every finite k there is such a pair at that order. Equality of laws means equality on every Borel set of distance vectors.",
+      "derivation": "Seed: Gromov's metric-measure reconstruction theorem (§3½.5) identifies a space from the distance-matrix laws at all finite orders. Move: presupposition inversion, dropping the availability of arbitrarily high orders while restricting the objects to convex uniform regions of the plane. Why the question follows: convexity restricts every point configuration, but surviving finite-order ambiguities show that low dimension alone does not identify the requisite order.",
+      "nearest_prior": "Gromov uses all orders. Pebody, Radcliffe and Scott's 18-point theorem counts congruent configurations of finite point sets under orientation-preserving motions. Its finite-set hypotheses and exact multiplicities cannot be obtained by replacing a uniform area measure with any one finite cloud. Their theorem for infinite compact sets with finite automorphism group allows an order depending on the set. O'Hara's 2026 preprint treats pair distances for generic polygons, where critical lengths can be resolved. The present target includes the exceptional shapes and asks for one order for all of them.",
+      "small_test": "Clip identical, disjoint shallow caps from the unit disk at normals with angles 2πj/18. Use S={0,1,2,3,4,6,8,14,15} for one body and T={0,1,2,3,5,6,7,9,13} for the other, then rescale both by the same factor to unit area. Check the 36 transformations j↦±j+t, and for each of the 84 triples a<b<c count the sorted cyclic gaps (b−a,c−b,18+a−c). No transformation matches the marks, but both histograms are equal. The circular boundary arcs identify the original disk, so the bodies are noncongruent. In the product of three indicators, expand each body indicator as disk minus cap indicators. Every term involves at most three marked positions. Summing all ordered choices, including repetitions, gives equal integrals against any bounded function of the three distances by the dihedral symmetry of the disk. Thus k≥4. Four consecutive positions occur twice in S and once in T, a finite check on where the construction stops using equal configuration counts. For sufficiently shallow caps, the six-distance vectors for four distinct caps at consecutive marks lie in a neighborhood separated from every other four-mark congruence type. Sum over all sample labelings. The four-point expansion cancels every term with at most three distinct caps, leaving different masses in that neighborhood from the two versus one consecutive quadruples.",
+      "recommended_solving_method": "Method: adapt Pebody, Radcliffe and Scott's recovery of orientation from small configurations to distance laws with area measure. For lower bounds, search exact orbit counts of marked regular polygons and lift collisions by clipping a disk. Needs: combinatorial enumeration and a proof connecting distance laws to convex geometry. First result: a cap construction with identical four-point laws would exclude order four. AI progress: partly, by enumerating marks and checking every orbit multiplicity exactly.",
+      "sources": [
+        {
+          "id": "doi:10.1007/978-0-8176-4583-0",
+          "first_author": "Gromov",
+          "year": 2007,
+          "title": "Metric Structures for Riemannian and Non-Riemannian Spaces"
+        },
+        {
+          "id": "doi:10.1137/S0895480101391648",
+          "first_author": "Pebody",
+          "year": 2003,
+          "title": "Finite Subsets of the Plane are 18-Reconstructible"
+        },
+        {
+          "id": "arxiv:2608.02288",
+          "first_author": "O'Hara",
+          "year": 2026,
+          "title": "Identification of generic polygonal domains by integral-geometric invariants"
+        }
+      ]
+    },
+    {
+      "question": "What is the smallest universal constant C such that, for every n, one shared-randomness sampler can output an exactly uniform point of each input integer interval I in {1,…,n} while keeping the disagreement probability on every pair I,J at most C times the total variation distance between their uniform laws?",
+      "alternatives": [
+        "How close can two parties with shared randomness, each given only its own integer interval, come simultaneously on every pair of intervals to the agreement attainable with full knowledge of both?",
+        "What is the exact infimum, over zero-communication shared samplers, of their worst disagreement-to-total-variation ratio on contiguous ranges, uniformly in the size of the ordered universe?"
+      ],
+      "domain": "Computer science - randomized algorithms and correlated sampling",
+      "motivation": "For general subsets the sharp unrestricted guarantee approaches twice total variation for near-identical laws. The lower-bound construction samples arbitrary subsets, which can have interior holes. On integer intervals of one fixed length m, a single uniform residue modulo m is present exactly once in each interval and attains the pairwise optimum. Handling nearby intervals of different lengths forces an additional cost. The sharp constant measures how much ordered range structure can improve coordination without communication.",
+      "presuppositions": [
+        "Intervals are nonempty contiguous subsets of the linear order 1,…,n, with variable endpoints and lengths and no wraparound. The sampler may depend on n.",
+        "All calls use the same random seed R, independent of the inputs, and the same local function f_n(I,R). Each individual output must be exactly uniform on I. Local computation and public randomness are unrestricted. There is no communication.",
+        "The total variation distance here equals 1−|I∩J|/max(|I|,|J|). Identical inputs agree with certainty. The ratio is taken only for distinct inputs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the achievable agreement of randomized algorithms working from separate ordered-range inputs.",
+        "deletion_test": "Interval endpoints, public coins and local output functions define a finite decision problem for every n. Its optimum exists independently of any benchmark, data collection or software implementation.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Prove matching upper and lower bounds for sup_n C_n, where C_n is the smallest attainable worst-pair ratio on {1,…,n}. An upper bound must exhibit samplers or prove their existence for every n. A matching lower bound can use a sequence of growing finite instances.",
+      "derivation": "Seed: Bavarian et al., Theorems 1.2–1.3, establish the sharp worst-case disagreement bound for unrestricted correlated sampling. Move: limits, imposing a public linear order and restricting the input sets to intervals, then asking for the maximum achievable agreement as the universe grows. Why the question follows: the hard examples use arbitrary holes, while uniform residues show that shifts of a single window length cost only total variation.",
+      "nearest_prior": "Bavarian et al. prove sharpness by including elements independently in each party's set, a family unavailable on one fixed line. Angel and Spinka give simultaneous couplings for arbitrary families and illustrate obstructions using supports with interior holes. Their upper bound 2δ/(1+δ) applies here, but neither lower-bound construction establishes the best constant for intervals. MinHash alone approaches factor two even on adjacent equal-length ranges, where a random residue attains factor one.",
+      "small_test": "Take A={1,…,n−1}, B={2,…,n}, D={1,…,n}, n≥3. On a common draw all three outputs can agree only when D's point belongs to {2,…,n−1}, with probability at most (n−2)/n. Every other draw has at least two disagreeing pairs. The three distances sum to 1/(n−1)+2/n, so C_n≥4(n−1)/(3n−2) and C≥4/3. For n=3 enumerate the 12 possible triples of outputs on A,B,D and assign nonnegative weights constrained by their uniform marginals. The lower bound 8/7 is attained by weights 3,9,9,2,14,2,3 divided by 42 on (1,2,1),(1,3,1),(1,3,3),(2,2,1),(2,2,2),(2,2,3),(2,3,3), respectively. Singleton intervals impose no extra cost.",
+      "recommended_solving_method": "Method: use a linear program with weights on deterministic selections, one selected point per interval. Read its dual certificates for difficult translated and nested intervals, then attempt a construction coupling the random residues across lengths. Needs: exact finite linear programs and an analytic bound for all n. First result: a universal bound below two would establish a strict improvement over the unrestricted constant, or a lower bound above 4/3 would show the three-interval obstruction is insufficient. AI progress: yes for small instances and independently checkable certificates.",
+      "sources": [
+        {
+          "id": "arxiv:1612.01041",
+          "first_author": "Bavarian",
+          "year": 2016,
+          "title": "Optimality of Correlated Sampling Strategies"
+        },
+        {
+          "id": "arxiv:1903.00632",
+          "first_author": "Angel",
+          "year": 2019,
+          "title": "Pairwise optimal coupling of multiple random variables"
+        }
+      ]
+    },
+    {
+      "question": "When two Arabidopsis plants have the same total rosette starch at dusk and the same starch in a focal mature leaf, does that leaf mobilize more of its reserve overnight if the starch-poor donor leaf supplies the same growing leaf as the focal leaf?",
+      "alternatives": [
+        "Does moving a fixed carbon deficit from one mature leaf to another change how quickly a third leaf spends its starch, depending on which growing leaves they feed?",
+        "Can the pattern of connections between source and sink leaves predict overnight starch loss in a source leaf after its own reserve, the rosette reserve and the length of the night are fixed?"
+      ],
+      "domain": "Biology - plant physiology, phloem transport and carbon allocation",
+      "motivation": "Pilkington and colleagues found that whole-plant starch breakdown responds to demand when Arabidopsis has more carbon than it can use for growth. Kölling and colleagues traced newly fixed carbon from one mature leaf to particular growing leaves. A rosette can therefore start a night with plenty of carbon in total while the sources supplying one growing leaf are relatively poor. Whether another source on that route compensates would establish the spatial scale at which a plant budgets carbon.",
+      "presuppositions": [
+        "In vegetative rosettes with surplus starch at dawn, a focal mature leaf and one other mature leaf can be shown by tracer transfer to supply the same expanding leaf more strongly than a third donor does.",
+        "The locations of a donor surplus and deficit can be exchanged while preserving night length, leaf temperatures, focal leaf age, focal dusk starch and the rosette total within specified tolerances.",
+        "There is enough overlap in dusk soluble sugar and in the size and growth history of the receiving leaf to distinguish reserve location from a pre-existing difference in sink demand. The shared route must still carry carbon at night."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether vascular connections coordinate how separate leaves in one plant release stored carbon to support growth at night.",
+        "deletion_test": "A mature leaf would still export carbon through its own phloem connections and lose a measurable amount of starch before dawn if all published work and records disappeared.",
+        "rows_test": "One focal mature leaf in an intact rosette assigned to one of the two donor-reserve arrangements.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Estimate the difference in the fraction of the focal leaf's dusk starch lost by the middle of the night, with the poor donor on the shared route versus the other route. Use replicate harvests through dawn and trace focal-leaf carbon reaching the shared sink. Match donor reserve contrasts, verify both dusk balances in independent plants and include a sham manipulation. A larger loss with increased delivery to the shared sink supports compensation. An interval wholly within a prespecified equivalence band around zero, with an intact tracer contrast and evidence that focal starch use can respond to demand, bounds this effect under the tested conditions.",
+      "derivation": "Seed: Pilkington et al. found that demand can alter overnight starch use when the plant has a surplus. Move: presupposition inversion. Keep the rosette total and the focal reserve fixed but exchange which other donor holds the deficit. Why the question follows: demand could feed back through shared vascular routes even when a whole-rosette measure predicts identical mobilization.",
+      "recommended_solving_method": "Method: Map overlapping source-to-sink routes with single-leaf carbon labeling as in Kölling et al., then exchange the daytime carbon supply to the two other donors under the same light schedule. Needs: intact rosettes, leaf chambers, carbon tracing and starch assays. First result: a route-dependent difference in focal starch loss and labeled carbon reaching the shared sink on the first night. AI progress: partly, by estimating power and testing whether the contrasts distinguish local from plant-wide control.",
+      "sources": [
+        {
+          "id": "doi:10.1111/pce.12381",
+          "first_author": "Pilkington",
+          "year": 2015,
+          "title": "Relationship between starch degradation and carbon demand for maintenance and growth in Arabidopsis thaliana in different irradiance and temperature regimes"
+        },
+        {
+          "id": "doi:10.1186/1746-4811-9-45",
+          "first_author": "Kölling",
+          "year": 2013,
+          "title": "A device for single leaf labelling with CO2 isotopes to study carbon allocation and partitioning in Arabidopsis thaliana"
+        }
+      ]
+    },
+    {
+      "question": "In people with Parkinson’s disease and doorway-triggered freezing, does briefly learning to walk with a wider body shift the doorway widths that trigger freezing on the first unencumbered approach after the added width is removed?",
+      "alternatives": [
+        "Can two approaches to the same doorway, at the same actual body width, have different freezing risk because the person has just learned a different amount of lateral clearance?",
+        "After a person who freezes at doorways adapts to a removable lateral extension, is there a transient shift in the relationship between doorway width and observable freezing of stepping?"
+      ],
+      "domain": "Medicine - movement disorders, Parkinson’s disease and locomotor control",
+      "motivation": "Cohen and colleagues found similar doorway passability judgments in Parkinson’s groups with and without freezing, although people who froze showed a marked discrepancy between imagined and actual walking times in narrow openings. Hackney and colleagues found that adults adjust when to rotate their shoulders to account for a carried object's width. If a recently learned width persists long enough to change freezing after the object is gone, two physically identical approaches can trigger different motor blocks. That would identify recent experience of body clearance as a component of the disorder.",
+      "presuppositions": [
+        "A participant can show reproducible doorway-related freezing, and training can safely change how much lateral clearance the participant allows in preparation for crossing.",
+        "An observed transient failure to advance the feet despite intending to walk can be distinguished from deliberate stopping, ordinary slowing and protective shoulder rotation.",
+        "Separate sessions allow walking with equal-mass wide and narrow extensions under comparable exertion, contact history and turning demands. A support harness and yielding doorway edges can be identical across conditions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether short-term learning of body clearance changes the probability of an involuntary gait block in people with Parkinson’s disease.",
+        "deletion_test": "The same walker would still have a history of moving through openings and could still freeze on approaching the next one if every gait study and rating protocol disappeared.",
+        "rows_test": "One patient's first unencumbered doorway approach after one adaptation block, with repeated blocks clustered by patient.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Randomize wide and narrow training in a within-person crossover, remove the extension and compare blinded video-confirmed pre-crossing freezing at the same passable doorway widths. Use the first unencumbered approach in each block, independent blocks at different test widths, and wide-open passage as a control for general hesitation. Check adaptation separately by the doorway width at which the person begins to turn their shoulders. A shift in the freezing-versus-width curve near marginal clearance, followed by decay on repeated unencumbered approaches, supports a carryover effect. A precise equivalence bound with demonstrable clearance adaptation and enough baseline freezing supports dissociation.",
+      "derivation": "Seed: Hackney et al. showed that walkers rescale aperture-crossing movements to the width of a carried object. Move: pattern continuation. Test for persistence of that recalibration when the additional width returns to zero in a disorder where passage through doorways can block stepping. Why the question follows: an aftereffect can expose a history-dependent trigger on a trial with identical current body and doorway geometry.",
+      "recommended_solving_method": "Method: Combine Hackney et al.’s width-adaptation task with actual doorway walking as in Cohen et al., using counterbalanced sessions, yielding barriers and fall protection. Needs: a clinical gait laboratory, repeated first-approach trials and independent video ratings. First result: an adaptation-dependent change in freezing at identical test widths with preserved open-passage gait. AI progress: partly, by simulating the crossover and estimating how many informative episodes discriminate a shift from ordinary variability.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.neuropsychologia.2011.10.014",
+          "first_author": "Cohen",
+          "year": 2011,
+          "title": "Freezing of gait is associated with a mismatch between motor imagery and motor execution in narrow doorways, not with failure to judge doorway passability"
+        },
+        {
+          "id": "doi:10.1080/00222895.2014.913002",
+          "first_author": "Hackney",
+          "year": 2014,
+          "title": "Is the Critical Point for Aperture Crossing Adapted to the Person-Plus-Object System?"
+        }
+      ]
+    },
+    {
+      "question": "Above the same terrain on Io’s Jupiter-facing hemisphere, does gaseous SO₂ have a different ³⁴S/³²S ratio at the same total SO₂ abundance on the falling and rising branches of a Jupiter eclipse?",
+      "alternatives": [
+        "When the same number of SO₂ molecules is present above a fixed region of Io on the falling and rising branches of an eclipse, what is the signed difference in their sulfur isotope composition?",
+        "Does the sulfur isotope ratio of Io’s gaseous SO₂ retrace its path as a Jupiter eclipse removes and restores the atmosphere above the same surface region?"
+      ],
+      "domain": "Physics — planetary atmospheres and sulfur isotope geochemistry",
+      "motivation": "De Pater et al. found that Io’s SO₂ emission faded on entry into Jupiter’s shadow and briefly overshot its later value on emergence. Their fits attributed much of the eclipse loss to a shrinking gas-covered area, with similar local columns where gas remained. De Kleer et al. measured ³⁴S/³²S = 0.0595 ± 0.0038 in SO₂ across two observations and used the enrichment to constrain long-term sulfur loss. A reproducible difference between the two branches would show that part of the atmospheric isotope signal depends on eclipse history even at fixed gas abundance.",
+      "presuppositions": [
+        "Define the footprint before observing, for example within 30° latitude and 40° longitude of the sub-Jovian point. The same terrain must remain measurable on both branches, and its SO₂ burden must traverse a common interval resolvable at the observing cadence.",
+        "Abundance is the total number of gaseous SO₂ molecules per unit footprint area, including terrain with negligible gas. The isotope ratio is the ratio of the two integrated isotopologue columns over that same footprint. Rare oxygen and sulfur isotopologues must be accounted for or bounded in estimating total SO₂.",
+        "Multiple transitions can separate changing excitation, opacity, emitting area and plume velocities from isotope abundance to the accuracy claimed. A varying altitude profile or unresolved heterogeneity large enough to imitate a branch difference makes the result inconclusive."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about Io’s gas-phase sulfur isotope composition as SO₂ condenses and sublimates.",
+        "deletion_test": "Io’s cycling atmosphere would still fix the answer if the literature vanished.",
+        "terminal_estimand": "The mean within-eclipse difference in isotope ratio between recovery and collapse at matched SO₂ abundance.",
+        "clauses": "Each row is a state of the gas over one region during an eclipse. Its physical composition determines the contrast.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Estimate R_out(N) − R_in(N) within each eclipse, where N is the area-averaged total column and R is ³⁴SO₂/³²SO₂. Predefine column bins from ordinary-SO₂ pilot data, retain only bins traversed and resolved on both branches, and propagate their joint uncertainty with R. A replicated signed difference with a simultaneous 95% band excluding zero in a bin establishes a phase dependence. A band for the mean within-eclipse difference wholly inside ±0.0077 across the supported bins would exclude a systematic branch offset as large as half the nominal published excess above the VCDT reference (0.0595 − 0.04416). An unresolved contrast, or lack of overlapping burdens, leaves the question open. Even a precise null permits common offsets on both branches and smaller kinetic effects. A difference alone cannot distinguish isotope exchange with frost from changing proportions of volcanic and sublimated gas.",
+      "derivation": "Seed: de Pater et al. (2020) measured asymmetric collapse and recovery in ordinary SO₂. Move: test symmetry under reversal by comparing isotope composition on the two paths through the same abundance. Why the question follows: temperature changes alone can alter the brightness of a fixed mixture, whereas a true isotope difference at matched abundance requires a change in the gas mixture or in how isotopes partition.",
+      "recommended_solving_method": {
+        "method": "Combine the mapped eclipse spectroscopy of de Pater et al. with the multiple isotope transitions of de Kleer et al. Fit a common surface footprint and matched altitude sensitivities while allowing temperature and emitting area to change.",
+        "needs": "Obtain repeated, minute-resolved isotopologue spectra throughout individual eclipses from a viewing geometry clear of Jupiter, for example from a Jovian spacecraft. Ground-based ingress and egress on different dates only give a cross-visit contrast when epoch is confounded with phase.",
+        "first_result": "An isotope contrast in one common column bin would test whether gas burden alone predicts composition there.",
+        "ai_progress": "Partly. An agent can use published line lists and maps to simulate sensitivity, geometry and false branch signals."
+      },
+      "sources": [
+        {
+          "id": "doi:10.3847/PSJ/abb93d",
+          "first_author": "Imke de Pater",
+          "year": 2020,
+          "title": "ALMA Observations of Io Going into and Coming out of Eclipse"
+        },
+        {
+          "id": "doi:10.1126/science.adj0625",
+          "first_author": "Katherine de Kleer",
+          "year": 2024,
+          "title": "Isotopic evidence of long-lived volcanism on Io"
+        },
+        {
+          "id": "doi:10.1029/2023JE008086",
+          "first_author": "Hughes",
+          "year": 2024,
+          "title": "Using Io's Sulfur Isotope Cycle to Understand the History of Tidal Heating"
+        }
+      ],
+      "nearest_prior": "De Kleer et al. (2024) derived one sulfur isotope ratio per observing date and a combined value. De Pater et al. (2020) followed ordinary SO₂ through eclipse transitions on different dates. Hughes et al. (2024, doi:10.1029/2023JE008086, section 2) modeled exchange with frost while holding atmospheric size constant over 0.1-million-year time steps. None of these measurements or calculations determines the two isotope ratios in the same eclipse at a matched SO₂ burden."
+    }
+  ]
+}
