@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-3-3",
+ "handle": "spartacus242",
+ "statement_sha256": "971b95e59f87ed43be33d693c3d95087a487a7cbd70572cda4506cfb66282238",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T06:17:47Z",
+ "finished": "2026-12-11T06:18:38Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "I compared the task, EEG analysis and figures with the cited claim.",
+     "why": "The paper, the claim and the verdict 'Supports' are not stated, and the result itself is missing from the explanation: the correlations (r = 0.65 for spindle density, r = 0.57 for power), the number of nappers and the excluded outlier are only in the note. An expert reading this field alone is told how the difference was computed but not what it showed."
+    },
+    {
+     "quote": "A nonsignificant correlation at either electrode alone leaves its true association uncertain.",
+     "why": "This is a real caution about the research record's phrase 'neither side alone', and it is not marked as one. With 13 subjects, failing to reach significance at a single electrode does not show absence of a relation, so the contrast between 'the difference' and 'either side' is weaker than the wording suggests. The explanation should say that this tempers the record without changing the verdict."
+    },
+    {
+     "quote": "The authors used hemisphere labels based on the trained hand and acknowledged that practice can activate both sides.",
+     "why": "It is unclear what follows from this for the check. Presumably that 'learning hemisphere' means the hemisphere opposite the trained hand by convention, not one shown to be doing the learning, which bears on carrying the idea over to stroke; the sentence leaves the reader to supply that."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the open-access full text and its figures, read the abstract, the spindle analysis with Figures 3 and 4, the subject and task methods and the introduction's account of the hemisphere labels, and quoted the abstract's statement that relationships emerged for the difference that were not evident for either hemisphere alone. It found 'Supports': 14 of 26 healthy right-handed adults aged 18 to 30 napped; after one outlier was excluded, the C4 minus C3 difference correlated with gains in left-hand sequence performance across 13 nappers; neither electrode alone did. It adds that recruitment of the intact hemisphere after stroke, which the research record mentions, is a separate claim that needs stroke evidence and is not supported by this paper. The explanation is consistent with all of this. It gives the design and the cautions and leaves out the numbers and the last point about the unsupported stroke statement."
+  }
+ ],
+ "legibility": {
+  "reader": "A motor-learning researcher or clinical sleep neurophysiologist",
+  "text": "This unit reviews how a source check explained itself. The question under study: in subacute stroke, does overnight retention of a skill practised with the paretic hand depend more on sleep spindle activity over the injured hemisphere than over the opposite one? The research record cited Nishida and Walker (PLoS ONE 2007) as the finding that makes the question reasonable. It claimed that the side difference in spindles, and neither side alone, tracked consolidation of a one-handed skill; that this was in healthy young adults, in a nap, between subjects, with no lesion; and, as its own reasoning, that after stroke the learning hemisphere is the damaged one and paretic-hand movement can recruit the intact hemisphere, so the direction of the relation cannot be predicted from this result. The checker read the full text and returned 'Supports'. By its record, 26 healthy right-handed adults aged 18 to 30 practised a finger sequence with the left hand in the morning and were retested eight hours later; 14 took a midday nap with EEG. For each napper the authors subtracted the spindle measure at the left central electrode (C3) from that at the right central electrode (C4), the side opposite the trained hand, and related the difference to the gain in performance across people. With one outlier on spindle density excluded, the correlation over 13 nappers was r = 0.65 (p = 0.01) for density and r = 0.57 (p = 0.04) for power, and neither electrode taken alone showed a significant association. So the cited finding is as described, with one observation per person. The checker attaches three cautions that the research record lacked. A correlation that is not significant at one electrode in 13 people does not show there is none, so 'neither side alone' means 'not detected', not 'absent'. The hemispheres are labelled by the trained hand, and the authors acknowledge that practice can engage both sides, so 'learning hemisphere' is a convention. And the research record's remark that the paretic hand can recruit the intact hemisphere is a statement about stroke physiology for which this paper offers no evidence; it needs a stroke source. The paper therefore motivates testing a lateralised relation after stroke and gives no estimate of its sign in patients. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and its cautions are well chosen, but it omits the result it is checking, the claim and the verdict, and does not say which of its sentences qualify the research record, so I marked it partly clear and faithful."
+ }
+}
