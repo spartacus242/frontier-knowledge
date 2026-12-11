@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-3-3",
+  "handle": "spartacus242",
+  "statement_sha256": "89bcfd7bf4bf105da1889c82729292ad6f6087ad0e63395a425e6bb5297f80e8",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2839613,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A motor-learning researcher or clinical sleep neurophysiologist",
+    "text": "I compared the task, EEG analysis and figures with the cited claim. Each napper practiced with the nondominant left hand in the morning and repeated the same sequence eight hours later. The authors subtracted each person's left-central spindle measure from their right-central measure, then compared that difference with performance gain across people. This was one observation per napper. A nonsignificant correlation at either electrode alone leaves its true association uncertain. The authors used hemisphere labels based on the trained hand and acknowledged that practice can activate both sides. The study enrolled healthy adults. It motivates testing the direction of a spindle–retention relationship after stroke and supplies no estimate of that direction in patients."
+  },
+  "started": "2026-12-11T01:29:51Z",
+  "finished": "2026-12-11T01:33:27Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "The PLOS ONE open-access full text and the published article's Figure 3, also indexed in PubMed Central (PMC1828623).",
+  "citation": {
+    "id": "doi:10.1371/journal.pone.0000341",
+    "first_author": "Nishida",
+    "year": 2007,
+    "title": "Daytime Naps, Motor Memory Consolidation and Regionally Specific Sleep Spindles"
+  },
+  "locus": "Abstract, Methodology/Principal Findings (quotation). Results, Sleep spindle analysis and Figures 3–4. Materials and Methods, Subjects and Motor skill task. Introduction, explanation of the hemisphere labels.",
+  "quote": "strong positive relationships with offline memory improvement emerged–correlations that were not evident for either hemisphere alone.",
+  "finding": "Supports",
+  "note": "The paper supports the healthy-adult nap finding for which it was cited. Fourteen of 26 healthy right-handed adults aged 18–30 took a midday nap. After one spindle-density outlier was excluded, the right-minus-left central EEG difference (C4−C3) correlated with gains in left-hand sequence performance across 13 nappers. Reported Pearson correlations were r = 0.65 (p = 0.01) for spindle density and r = 0.57 (p = 0.04) for spindle power. Neither individual central electrode showed a significant association. Recruitment of the intact hemisphere after stroke is a separate physiological claim requiring stroke evidence."
+}
