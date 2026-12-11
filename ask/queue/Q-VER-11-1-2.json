@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-1-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despi",
+  "statement": "Open doi:10.1093/plphys/kiac226 (Moraes 2022, \"The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despite severely disrupted circadian clock function\") and check whether it says what research unit Q-RES-11-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1093/plphys/kiac226",
+      "first_author": "Moraes",
+      "year": 2022,
+      "title": "The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despite severely disrupted circadian clock function"
+    },
+    "claim_in_record": "It shows that the timing of starch use can survive severe clock disruption, which is what makes the location of the timer an open matter. The disruption is in the whole plant; no tissue is distinguished and no two phases are set against each other.",
+    "research_unit": "Q-RES-11-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-1"
+  ],
+  "statement_sha256": "33e4c5f0767f12dad839f0c7c81d27fc0aed16432f3b0db1f91e0422fdefef77"
+}

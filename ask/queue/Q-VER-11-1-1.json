@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-1-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Tissue-specific clocks in Arabidopsis show asymmetric coupling",
+  "statement": "Open doi:10.1038/nature13919 (Endo 2014, \"Tissue-specific clocks in Arabidopsis show asymmetric coupling\") and check whether it says what research unit Q-RES-11-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1038/nature13919",
+      "first_author": "Endo",
+      "year": 2014,
+      "title": "Tissue-specific clocks in Arabidopsis show asymmetric coupling"
+    },
+    "claim_in_record": "The source of the candidate's two clocks and of the asymmetry it builds on. It disrupts a tissue clock instead of offsetting its phase, works in cotyledons, and its outputs are gene expression and flowering; starch was not measured.",
+    "research_unit": "Q-RES-11-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-1"
+  ],
+  "statement_sha256": "900c962286f1a963a3e74f0e04f6c224687596f8d8b0278b1a27f91816fba602"
+}

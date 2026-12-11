@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-11-1",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: When phloem companion cells and mesophyll cells in the same mature Arabidopsis l",
+  "statement": "When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve?",
+  "inputs": {
+    "research_unit": "Q-RES-11-1"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11",
+    "Q-RES-11-1"
+  ],
+  "statement_sha256": "5d8041a3e9e017a66856b38570b643a7b7d2b5ff94b5d2c849ce5cd65ff13ed5"
+}
