@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-4-1",
+ "handle": "spartacus242",
+ "statement_sha256": "2c8b64eb0708ccb48fd10ca556e6f90b3d57eacefb4a5ccec90dcc1a68177f94",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T10:17:43Z",
+ "finished": "2026-12-11T10:18:37Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "I matched the exposure to the table column before comparing regions.",
+     "why": "The paper, the claim under check and the verdict 'Partly' are not stated, and the central number being checked, r = -0.34 in narrowed knees for the external medial tibia against -0.17 centrally, appears only in the note. 'The exposure' is not defined at this point; the reader learns two sentences later that there are at least two extrusion measures (percentage of meniscal area extruded, and extrusion distance on a posterior slice)."
+    },
+    {
+     "quote": "In the contralateral knees, Table 3 gives −0.24 externally for extruded area. The −0.30 in the abstract corresponds to extrusion distance on a posterior slice in Table 2.",
+     "why": "This resolves an apparent inconsistency between abstract and table, which is useful, but the reader is not told that there was one to resolve, nor that the figures concern the knees without narrowing, which are not the ones the research record quoted. An expert cannot tell whether this sentence bears on the claim or is a side finding."
+    },
+    {
+     "quote": "The coefficients establish a descriptive ranking. The authors report no direct significance test for their difference.",
+     "why": "It is not said which coefficients (external against central medial tibia), and the consequence is left out: the research record's 'strongest in the external region, weaker centrally' is a ranking of two correlations in 60 knees that may not differ statistically. That is a real qualification of the record and it should be marked as one."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the publisher's full text and the open author manuscript, read the sample, MRI analysis, Figure 3, the statistical analysis, the results paragraph on extrusion and Tables 2 and 3, and quoted the authors' sentence that the strongest correlation was for the external medial tibia and that in the central medial tibia was lower. It found 'Partly': the ranking and r = -0.34 against -0.17 in narrowed knees, the anatomical definition of regions, the across-knee correlations and the one-year follow-up are as the research record said; the paper does not state the loading condition of the baseline MRI, so 'from unloaded images' is not in the source; both knees of each participant were followed, not only narrowed ones; and which study is nearest in aim is beyond a one-source check. The explanation agrees with the note and adds the reconciliation of the abstract's -0.30 with Table 3's -0.24 and the absence of a test of the difference. It omits the loading point, which is the note's reason for the verdict. The record's citation gives the title as 'Relationship Between Medial Meniscal Extrusion and Cartilage Loss in Specific Femorotibial Subregions', the published form; the research record used the title of the author manuscript."
+  }
+ ],
+ "legibility": {
+  "reader": "A musculoskeletal radiologist or osteoarthritis epidemiologist",
+  "text": "This unit reviews how a source check explained itself. The question under study: in early medial knee osteoarthritis, does tibial cartilage that is uncovered by the meniscus only under weight bearing thin faster over two years than neighbouring cartilage covered in both conditions? The research record cited Bloecker and co-authors (Arthritis Care and Research 2015) as the nearest study in aim. It claimed that the paper asks where in the medial compartment cartilage loss goes with meniscal position; that it finds the strongest correlation in the external medial tibia, the region normally under the meniscus (r = -0.34 in narrowed knees), and a weaker one centrally; that coverage is static and from unloaded images; that regions are fixed anatomical subregions; that the comparison is of correlations across knees and not a paired within-knee difference; and that follow-up is one year in knees with established narrowing. The checker read the full text and returned 'Partly'. Confirmed: in knees with joint space narrowing, the baseline percentage of meniscal area extruded correlated with one-year thickness change at r = -0.34 in the external medial tibia and -0.17 in the central medial tibia, negative meaning thinning; the authors describe the external region as normally covered by the meniscus; the regions are defined anatomically (Figure 3); each coefficient relates extrusion to thickness change across knees, so nothing in the paper compares covered with uncovered tissue inside one knee. Qualified: the authors give no test of the difference between the two coefficients, so the ranking is descriptive. Both knees of 60 participants were followed, one with narrowing and one without; in the knees without narrowing the corresponding external coefficient is -0.24 in Table 3, and the -0.30 printed in the abstract belongs to a different measure, extrusion distance on a posterior slice in Table 2. Not in the source: the paper describes a baseline MRI and does not state its loading condition, so 'from unloaded images' was my assumption as author of the research record, reasonable for a standard scanner but not something the paper says. The checker also notes that calling this the nearest study is a judgment a single source cannot confirm. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and its sorting of which number belongs to which measure is valuable, but it does not state the claim, the verdict or the main correlation, and omits the loading point that produced the verdict, so I marked it partly clear and faithful."
+ }
+}
