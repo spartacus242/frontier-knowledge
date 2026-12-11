@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-4-1",
+  "handle": "spartacus242",
+  "statement_sha256": "c2d8ecb1ff7a96cbe2a535d8b159446a5e502525120c9c91c93c18cb0e90ac3f",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1881188,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A musculoskeletal radiologist or osteoarthritis epidemiologist",
+    "text": "I matched the exposure to the table column before comparing regions. In the contralateral knees, Table 3 gives −0.24 externally for extruded area. The −0.30 in the abstract corresponds to extrusion distance on a posterior slice in Table 2. Figure 3 defines the cartilage regions anatomically. Each regional coefficient relates extrusion to thickness change across knees. A paired comparison of tissue that an individual knee’s meniscus did or did not cover would require a different analysis. The coefficients establish a descriptive ranking. The authors report no direct significance test for their difference. Which prior study is closest in aim is a judgment beyond this one-source check."
+  },
+  "started": "2026-12-11T08:44:28Z",
+  "finished": "2026-12-11T08:47:34Z",
+  "maintainer_trial": true,
+  "access_route": "Publisher full text (https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/acr.22615) and the open author manuscript (https://pmc.ncbi.nlm.nih.gov/articles/PMC4624520/).",
+  "opened": true,
+  "locus": "Results, paragraph on central-slice extrusion (quoted below) and Tables 2 and 3, external and central medial tibia rows. Study sample, MRI analysis, Figure 3 and Statistical analysis establish the cohort, regions and comparison.",
+  "quote": "The strongest correlation was observed for eMT, and that in cMT was lower by comparison.",
+  "finding": "Partly",
+  "note": "Table 3 supports the reported ranking. In narrowed knees, baseline percentage of meniscal area extruded correlated with one-year thickness change at r = −0.34 externally and −0.17 centrally. The negative sign denotes thinning. The authors describe the external region as normally meniscus-covered. Both knees of 60 participants were followed, one with narrowing and one without. The paper describes a baseline MRI but leaves the loading condition unspecified.",
+  "citation": {
+    "id": "doi:10.1002/acr.22615",
+    "first_author": "Bloecker",
+    "year": 2015,
+    "title": "Relationship Between Medial Meniscal Extrusion and Cartilage Loss in Specific Femorotibial Subregions: Data From the Osteoarthritis Initiative"
+  }
+}
