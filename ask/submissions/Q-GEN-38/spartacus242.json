@@ -1,0 +1,402 @@
+{
+  "unit": "Q-GEN-38",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 13109593,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in probability, online algorithms, plant dispersal, clinical neuro-otology and phonon transport evaluating these five candidate questions",
+    "text": "The lattice question asks how much the final pattern far from a small region can change the odds of finding a particle there. Rapid decay of ordinary correlations gives no uniform bound after observing a rare exterior. On a four-by-four grid I counted arrival orders for two exteriors with the same nearest neighbors around a pair of hidden sites. Their probabilities for filling the left site are about 48.1% and 51.9%. This exact example separates local admissibility from probability. Only a bound or a persistent discrepancy at growing distances can settle the infinite-lattice question.\n\nThe scheduling question asks how much of a provisional roster must change when one new slot arrives, if every prefix of the revised roster has to respect every participant's cumulative share. With two equally entitled participants per slot, repeatedly joining two paths forces a logarithmic average number of revisions. There is a matching upper bound for this case. Pair consecutive appearances for each participant and enforce one assignment per completed pair. When joining two sets of linked choices requires reversal, reversing the smaller set means that its size at least doubles before the same cost can be charged again. The open question is whether arbitrary shares permit the same bound.\n\nThe empirical candidates use three comparisons. The plant experiment reverses the direction of a humidity front while keeping each point's wet–dry cycle fixed. Its ecological significance depends on observing comparable fronts where the seeds disperse. The clinical experiment tests whether two learned head loads can cue different eye movements in the same patient when the attempted turn, initial neck effort and actual displacement are matched. For the crystal experiment, the matching variable is the independently measured energy of a polar lattice vibration at the same temperature. The remaining difference in transverse heat deflection tests how well that energy predicts the isotope contrast. Other changes induced by pressure could contribute even if the angles agree. These are candidate questions with defined outcomes for independent review."
+  },
+  "started": "2026-12-11T03:29:54Z",
+  "finished": "2026-12-11T03:37:58Z",
+  "candidates": [
+    {
+      "headline": "Can distant frozen patterns change local probabilities in a jammed lattice even when particle correlations decay faster than exponentially?",
+      "question": "For the stationary jammed occupation field X of nearest-neighbor random sequential adsorption on the square lattice, does every finite block B have a conditional law given X outside B that admits a continuous version on the support of the exterior law in the product topology?",
+      "alternatives": [
+        "If two possible exteriors agree on an increasingly thick collar around a fixed block of the jammed lattice, must the block's conditional filling probabilities converge uniformly to one another?",
+        "Can two sequences of positive-probability exterior observations in the square-lattice parking process converge to the same exterior while keeping a fixed gap in the conditional probability of a filling?"
+      ],
+      "domain": "Mathematics - probability, lattice random fields and random sequential adsorption",
+      "motivation": "Ritchie constructed the jammed state from independent arrival times using almost surely finite descending paths and proved superexponential decay of pair correlations. Observing a large jammed pattern conditions the hidden arrival times that produced it. A local change can therefore reveal how strongly those times are coupled after conditioning. The distinction matters to the prospect of describing irreversible deposition by local conditional equilibrium laws.",
+      "presuppositions": [
+        "At each site of Z² an independent uniform time in (0,1) determines one arrival. A site is retained if it has no previously retained nearest neighbor. The infinite-volume field is the stationary thermodynamic limit constructed by Ritchie.",
+        "Continuity is relative to the support of the law of X on B's complement. Hard constraints and zero-probability fillings are permitted. Regularity is required for all finite blocks: a singleton is already forced by its neighbors in a maximal independent set.",
+        "Write B_R for the sites at graph distance at most R from B. For each R ≥ r take two positive-probability complete specifications of X on B_R outside B that agree on B_r outside B. No probability is assigned by fiat to an individual infinite exterior."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the law of the terminal state of an irreversible stochastic process and whether final configurations can transmit conditional influence to arbitrary distances.",
+        "deletion_test": "An array of independent real numbers and the nearest-neighbor exclusion rule define a probability measure whose conditional continuity has a truth value independently of any report or experiment.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Ritchie's descending-path construction gives a stationary parking field with superexponentially decaying pair correlations. Move: symmetry and its breaking, reversing the direction from local input clocks determining typical outputs to observed outputs conditioning the possible histories. Why the question follows: a rare exterior may sustain competing local histories even when the unconditional process rapidly forgets distant clocks.",
+      "why_it_matters": "A positive result would justify approximating local conditional probabilities from a sufficiently thick observed collar uniformly even in rare saturated packings. A negative result would exhibit an obstruction to such a static local description in a canonical irreversible system despite its exceptionally weak ordinary correlations.",
+      "closest_prior": "Ritchie (2006) controls the unconditioned two-point law. Coletti et al. (2024) also study mixing and the dynamics with frozen initial boundaries. A boundary fixed before arrivals has a different clock law from an exterior observed after jamming. Jahnel and Külske (2023) find discontinuities after removing isolated Bernoulli sites at high density, using a distinct deterministic thinning rule and tunable occupation parameter.",
+      "finite_check": "Exact free 4-by-4 grid, numbered 0 through 15 row by row. Hide the adjacent sites {5,6}. If the occupied exterior sites are {0,3,8,11,13} or {0,3,8,11,14} (all others vacant), the exterior nearest neighbors of the hidden bond are the same. Both exteriors admit exactly two fillings, one hidden site occupied. The respective probabilities that site 5 is occupied are 92800/193033 and 100233/193033. For the first exterior, 300972672000 arrival orders accept site 5 and 325079674920 accept site 6. Reflection exchanges the counts for the second exterior. Counts come from conditioning on the first available site v, deleting its closed neighborhood and summing over v; the full distribution sums to 16!. The finite difference tests the formulation, while quasilocality concerns arbitrarily large collars in the infinite lattice. An independent enumeration obtained the same filling counts by appending one arrival at a time, admitting each rejected site only once at least one of its retained neighbors had arrived.",
+      "recommended_solving_method": {
+        "method": "Following the two-layer approach of Jahnel and Külske, condition the arrival clocks on the occupied set. On a finite graph, integrate over retained times t_i: each vacant site v contributes 1 − min_{i retained adjacent to v} t_i.",
+        "needs": "A uniform comparison estimate on these constrained integrals, or a proof of a persistent conditional jump.",
+        "first_result": "Prove uniform decay of exterior influence on a strip of fixed width, or isolate a family of exterior patterns supporting distinct conditioned limits.",
+        "ai_progress": "Partly. Exact enumeration and transfer operators can test candidate bad exteriors and produce finite-width bounds."
+      },
+      "sources": [
+        {
+          "id": "arxiv:math/0412343",
+          "first_author": "Ritchie",
+          "authors": [
+            "Thomas Logan Ritchie"
+          ],
+          "year": 2006,
+          "title": "Construction of the Thermodynamic Jamming Limit for the Parking Process and Other Exclusion Schemes on Z^d",
+          "publisher": "Journal of Statistical Physics",
+          "url": "https://arxiv.org/pdf/math/0412343",
+          "relevance": "Stationary construction and superexponential two-point decay for the parking process."
+        },
+        {
+          "id": "doi:10.1007/s10955-024-03336-2",
+          "first_author": "Coletti",
+          "authors": [
+            "Cristian F. Coletti",
+            "Sandro Gallo",
+            "Alejandro Roldán-Correa",
+            "León A. Valencia"
+          ],
+          "year": 2024,
+          "title": "Fluctuations of the Occupation Density for a Parking Process",
+          "publisher": "Journal of Statistical Physics",
+          "url": "https://link.springer.com/article/10.1007/s10955-024-03336-2",
+          "relevance": "Definition 2.1 distinguishes initially frozen boundary conditions; Section 2.2 spells out the decreasing-path clock construction."
+        },
+        {
+          "id": "doi:10.3150/22-BEJ1572",
+          "first_author": "Jahnel",
+          "authors": [
+            "Benedikt Jahnel",
+            "Christof Külske"
+          ],
+          "year": 2023,
+          "title": "Gibbsianness and non-Gibbsianness for Bernoulli lattice fields under removal of isolated sites",
+          "publisher": "Bernoulli",
+          "url": "https://arxiv.org/pdf/2109.13997",
+          "relevance": "A distinct image of independent lattice variables loses conditional continuity under a local thinning at high density."
+        }
+      ],
+      "answer_criterion": "For each fixed B, take the supremum of the total-variation distance between the two conditional laws on B over all R ≥ r and all positive-probability exteriors specified above. Show it tends to zero as r grows for every B, or exhibit one B, an ε > 0 and a sequence of collars of diverging radius with a gap at least ε. These finite-cylinder criteria avoid arbitrary choices of conditional versions on null events."
+    },
+    {
+      "headline": "Can a changing schedule meet every prefix quota with only logarithmically many reassignments per new slot on average?",
+      "question": "Does a deterministic online algorithm exist that, for every sequence of T rational entitlement vectors over any finite number of recipients, maintains a supported assignment of all slots satisfying every historical prefix quota after every arrival and changes at most C T log(1+T) previously announced slot labels in total for a universal constant C?",
+      "alternatives": [
+        "Can exact cumulative rounding under unpredictable, changing shares attain the logarithmic amortized reassignment cost already forced when each slot has two equally entitled recipients?",
+        "When each newly revealed slot may be given only to a recipient with positive share, is the worst-case total recourse for simultaneous floor-or-ceiling rounding of every prefix Θ(T log(1+T))?"
+      ],
+      "domain": "Computer science - online algorithms, dependent rounding and scheduling",
+      "motivation": "Offline cumulative rounding can meet every prefix quota in one schedule. With decisions fixed at arrival, four recipients already suffice to force a quota violation. The gap matters for provisional rosters whose entries can be revised before execution: the relevant resource is the number of assignments that must change. Pairwise equal entitlements already force logarithmic amortized revisions, but they also admit an algorithm attaining that bound.",
+      "presuppositions": [
+        "One indivisible slot arrives per step t. Its rational vector p_t has nonnegative entries summing to one. A current label j_s for slot s must satisfy p_s(j_s)>0. At step t the algorithm sees p_1,...,p_t and may relabel any earlier slots.",
+        "After each update, for every k ≤ t and every recipient i, the number of labels i in the current first k slots must lie between floor(sum_{s≤k} p_s(i)) and ceil(sum_{s≤k} p_s(i)), inclusive.",
+        "Recourse at step t is the Hamming distance between the previous schedule and the first t−1 entries of the newly announced schedule. First assignments are free and repeated changes are counted separately across steps. T and recipient count are unrestricted and input vectors may depend on prior outputs; there is no running-time restriction."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum cost of maintaining a simultaneously rounded sequence of growing quota constraints with only causal access to its fractional inputs.",
+        "deletion_test": "The minimax revision cost is defined by the combinatorics of eligible labels, prefix sums and sequential decisions, regardless of how schedules are stored or evaluated.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Cembrano, Correa, Griesbach and Verdugo's four-recipient obstruction to irrevocable global quota, contrasted with their offline feasibility proposition. Move: presupposition inversion, relaxing irrevocability but charging for each change to an earlier label. Why the question follows: the amount of revision needed to recover offline fairness measures the price of missing future entitlement information.",
+      "why_it_matters": "A positive answer would give the optimal price of maintaining cumulative rounding under arbitrary future shares. A negative answer would separate general entitlement schedules from two-choice binary rounding by exhibiting a qualitatively more costly source of forced revisions.",
+      "closest_prior": "Cembrano et al. establish offline feasibility and classify the zero-recourse online case. Theorem 4 of Gölz et al. constructs a full-horizon cumulative rounding. Bernstein, Holm and Rotenberg bound revisions for newly arriving clients assigned to fixed server capacities, building on Grove et al.'s degree-two replacement bounds. Their capacity constraint alone does not force earlier prefixes to fill each recipient's lower quota, and their general bound contains a second logarithm. He et al. count the same type of reassignment for envy-freeness up to one item. That condition uses bundle valuations rather than the prescribed entitlement at each historical prefix.",
+      "finite_check": "Use slots with two shares of 1/2, each slot an edge pointing to its recipient. For m=2^k disjoint single-edge paths, repeatedly join two paths of equal length by adding an edge between their currently winning endpoints. An internal vertex has two incident half-shares and must receive exactly one edge, so the whole path must be coherently oriented. Each merger forces reversal of an entire old path. At level j=0,...,k−1 there are m/2^(j+1) mergers of paths of length 2^(j+1)−1. For T=2m−1 this costs at least m(k−1)+1 revisions, including at least 17 for T=15. This adapts the classical path-merging lower-bound idea from matching with replacements. Conversely, for arbitrary streams of equally split pairs, pair each recipient's successive incident slots (first and second, third and fourth, etc.) and require exactly one award per pair. The resulting Boolean parity constraints are feasible by offline cumulative rounding. Maintain connected components and complement the smaller component whenever a newly imposed parity requires it. Every flipped label's component at least doubles, yielding O(T log(1+T)) revisions in this entire special case. General fractions do not reduce to these fixed parity constraints.",
+      "recommended_solving_method": {
+        "method": "Build on the cumulative rounding flow of Gölz et al. and examine alternating paths when the next fractional vector extends recipient prefix constraints.",
+        "needs": "A combinatorial recourse proof or a family of adversarial entitlement vectors forcing superlogarithmic amortized revisions.",
+        "first_result": "Handle thirds or unequal pairs, where the pairing argument no longer supplies a parity system.",
+        "ai_progress": "Partly. Enumerating feasible histories on small denominators and short horizons can expose forced exchanges and test a charging argument."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1137/1.9781611978971.174",
+          "first_author": "Cembrano",
+          "authors": [
+            "Javier Cembrano",
+            "José Correa",
+            "Svenja M. Griesbach",
+            "Victor Verdugo"
+          ],
+          "year": 2026,
+          "title": "Online Proportional Apportionment",
+          "publisher": "SIAM, Proceedings of SODA 2026",
+          "url": "https://arxiv.org/html/2510.14752v1",
+          "relevance": "Introduction and Theorem 1 give the irrevocable obstruction; Proposition 1 establishes offline feasibility for the global and local quotas."
+        },
+        {
+          "id": "doi:10.1287/opre.2022.0419",
+          "first_author": "Gölz",
+          "authors": [
+            "Paul Gölz",
+            "Dominik Peters",
+            "Ariel D. Procaccia"
+          ],
+          "year": 2026,
+          "title": "In This Apportionment Lottery, the House Always Wins",
+          "publisher": "Operations Research, volume 74",
+          "url": "https://arxiv.org/html/2202.11061",
+          "relevance": "Theorem 4 provides full-horizon cumulative rounding; Section 6.2 gives applications to shifts and courses."
+        },
+        {
+          "id": "doi:10.1145/3344999",
+          "first_author": "Bernstein",
+          "authors": [
+            "Aaron Bernstein",
+            "Jacob Holm",
+            "Eva Rotenberg"
+          ],
+          "year": 2019,
+          "title": "Online Bipartite Matching with Amortized O(log² n) Replacements",
+          "publisher": "Journal of the ACM",
+          "url": "https://arxiv.org/abs/1707.06063",
+          "relevance": "The general replacement bound concerns matching to fixed capacities. Their introduction identifies the earlier tight degree-two bounds of Grove, Kao, Krishnan and Vitter."
+        },
+        {
+          "id": "doi:10.24963/ijcai.2019/49",
+          "first_author": "He",
+          "authors": [
+            "Jiafan He",
+            "Ariel D. Procaccia",
+            "Alexandros Psomas",
+            "David Zeng"
+          ],
+          "year": 2019,
+          "title": "Achieving a Fairer Future by Changing the Past",
+          "publisher": "IJCAI",
+          "url": "https://ijcai.org/proceedings/2019/49",
+          "relevance": "Defines adjustment cost for previously allocated items, with EF1 in each current round."
+        }
+      ],
+      "answer_criterion": "Give one deterministic causal construction and a universal C proving the bound on every finite stream, or prove that for every such algorithm the ratio of total required revisions to T log(1+T) is unbounded on a family of streams. A bound dependent on recipient count does not answer the dimension-independent question."
+    },
+    {
+      "domain": "Biology - plant dispersal ecology and biomechanics",
+      "question": "In musk stork's-bill (Erodium moschatum), does a humidity front travelling across level ground bias the horizontal displacement of awned seeds, such that reversing the front reverses the population's drift while each point experiences the same humidity cycle?",
+      "alternatives": [
+        "Can the order in which a moisture front reaches neighbouring patches determine which way detached musk stork's-bill seeds travel?",
+        "On level ground with initially random seed orientations, how much net displacement per wet–dry cycle follows the direction in which a humidity front travels?"
+      ],
+      "motivation": "Stamp measured an average of 7 cm of secondary movement by E. moschatum seeds but found no consistent radial movement away from the parent. A detached awn uncoils as it absorbs moisture and recoils as it dries. A progressing humidity boundary can therefore reach different parts of an awn at different times. If that timing sets which end grips the ground during the stroke, a moving microclimate could determine the direction of dispersal before burial.",
+      "presuppositions": [
+        "Intact E. moschatum dispersal units retain their capacity for humidity-driven motion before germination.",
+        "A humidity change of field-relevant amplitude can be made to advance across an awn on a timescale comparable to that of its movement. Measure whether this combination actually occurs at occupied field sites.",
+        "The surface can provide traction without runoff, wind transport, a systematic slope or a preferred substrate direction. Starting orientations and positions within the humidity wave can be balanced."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the direction in which a moving moisture front disperses detached plant seeds.",
+        "deletion_test": "The seeds would still grip the substrate and move as humidity changes, irrespective of whether anyone has measured the movement.",
+        "terminal_estimand": "Mean front-reversing horizontal displacement per seed per cycle.",
+        "clauses": "The observation unit is a seed trajectory. The outcome is physical dispersal across the ground.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Stamp (1989) tracked secondary movement driven by the hygroscopic awn in E. moschatum.",
+        "method": "Symmetry and its breaking",
+        "move": "A randomly oriented seed population on level ground has no preferred horizontal axis under uniform humidity cycles. Shift the start time of an otherwise identical cycle across space and reverse that shift.",
+        "why": "If the environment sets the direction of the seed's stroke, reversing the front must reverse the corresponding component of drift."
+      },
+      "closest_precedent": "Stamp (1989) measured distance from the release site, burial and recruitment in this species. Abraham et al. established a mechanism of coiling in E. gruinum. Neither source assigns a direction to a travelling humidity front or tests reversal of population drift. An awn that consistently advances towards its own tip still predicts zero mean drift from randomized orientations under spatially uniform cycles.",
+      "significance": "A directional effect would give dispersal ecologists a mechanism by which a plant's detached, non-growing tissue can direct seeds across neighbouring microsites. A tight bound would constrain that mechanism while preserving the known benefits of humidity-driven exploration and burial.",
+      "recommended_solving_method": "Combine field microclimate measurements with mirrored laboratory wave replays and video tracking. An AI agent can model awn response times, front widths and tracking precision. Field measurements and real seed trajectories are needed to establish drift.",
+      "sources": [
+        {
+          "title": "Efficacy of explosive vs. hygroscopic seed dispersal by an annual grassland species",
+          "authors": "Nancy E. Stamp",
+          "year": 1989,
+          "url": "https://doi.org/10.1002/j.1537-2197.1989.tb11347.x",
+          "access": "Publisher abstract",
+          "finding": "Measured surface movement and burial by intact E. moschatum diaspores and greater survivorship for seedlings from buried seeds.",
+          "id": "doi:10.1002/j.1537-2197.1989.tb11347.x",
+          "first_author": "Stamp"
+        },
+        {
+          "title": "Tilted cellulose arrangement as a novel mechanism for hygroscopic coiling in the stork's bill awn",
+          "authors": "Yael Abraham et al.",
+          "year": 2012,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3284132/",
+          "access": "Full text",
+          "finding": "Microscopy of E. gruinum and a physical model identify how the orientation of cellulose drives coiling.",
+          "id": "doi:10.1098/rsif.2011.0395",
+          "first_author": "Abraham"
+        },
+        {
+          "title": "Awn Morphology Influences Dispersal, Microsite Selection and Burial of Australian Native Grass Diaspores",
+          "authors": "Annette M. Cavanagh, John W. Morgan and Robert C. Godfree",
+          "year": 2020,
+          "url": "https://doi.org/10.3389/fevo.2020.581967",
+          "access": "Full text",
+          "finding": "Laboratory and simulated grassland experiments link awn morphology to surface dispersal and burial in grasses.",
+          "id": "doi:10.3389/fevo.2020.581967",
+          "first_author": "Cavanagh"
+        }
+      ],
+      "answer_criterion": "Measure humidity traces at awn height across litter edges in occupied grassland and determine a representative front speed, width and amplitude before testing seeds. In replicated, level rough-bed trays, use a segmented vapour-permeable cover to replay that profile moving left, moving right or synchronously. Balance starting headings and wave phases. Verify negligible horizontal airflow, liquid transfer and substrate motion. Film seed and awn-tip trajectories for ten full cycles. Retain all seeds at their final positions if they lodge or bury. Estimate half the difference in mean signed horizontal displacement between the two wave directions, divided by ten. Compare with synchronous trials and inert controls matched for geometry and mass. Predeclare a consequential drift of one seed-body length in ten cycles. If awns cycle, intact seeds travel on synchronous controls, the mirrored humidity profiles are verified and the 95% interval lies inside the two equivalence bounds, field-scale fronts of the tested kind contribute less drift than that threshold. Failure to find coherent fronts in the field undercuts the ecological premise even if an artificial wave drives seeds."
+    },
+    {
+      "domain": "Medicine - neuro-otology and compensation for bilateral vestibular loss",
+      "question": "In adults with chronic bilateral vestibulopathy, can a learned cue for how far a given neck effort will turn the head switch the size of the first compensatory saccade on a single trial, even when the effort produces no actual turn?",
+      "alternatives": [
+        "After learning two head loads, do patients with bilateral vestibular loss retrieve distinct gaze corrections for the same attempted turn according to the load they expect?",
+        "When actual head displacement and visual error are both zero, does the first corrective eye movement reflect the currently signalled neck-effort-to-angle relationship after accounting for the load on the previous trial?"
+      ],
+      "motivation": "People with bilateral vestibulopathy can produce early corrective saccades, and predictable head turns shorten saccade latency. People with complete vestibular loss also have difficulty optimizing large gaze shifts after an increase in head inertia. These findings leave open whether two previously learned relationships between neck effort and head motion can coexist and be recalled when maintaining gaze on a fixed point.",
+      "presuppositions": [
+        "Patients can make comfortable reproducible horizontal neck efforts, maintain central fixation and generate compensatory saccades on ordinary free-turn trials.",
+        "Two loads yield measurably different head angles for the same brief torque pulse within a safe comfortable range. Participants distinguish the cues and can report the expected displacement for each after training.",
+        "Initial head orientation, torque trajectory, neck-muscle coactivation and residual head motion can be matched across physically identical catch trials. The probe is insensitive to the visual error that would normally follow the turn."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the human gaze-control system uses learned movement predictions after bilateral vestibular loss.",
+        "deletion_test": "The same cue and neck effort could still elicit different or equal eye movements in a patient if the research records vanished.",
+        "terminal_estimand": "Within-person difference in early signed saccadic displacement elicited by two learned load cues during matched, unsuccessful turns.",
+        "clauses": "The observation unit is a patient's attempted turn. The outcome is a gaze-stabilizing motor command expressed as eye motion.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Lagadec et al. (2025) found earlier covert corrective saccades during active head turns in bilateral vestibulopathy.",
+        "method": "Presupposition inversion",
+        "move": "Remove the usual fixed relation between a person's neck effort and the head rotation it predicts. Train two reliable, interleaved relations and give identical mechanical input at recall.",
+        "why": "A single recent calibration and two cue-selectable calibrations predict different responses when the current cue changes but the previous load and actual motion are identical."
+      },
+      "closest_precedent": "Kasai and Zee (1978) studied anticipatory eye–head coordination in patients. Sadeghi et al. (2012) braked planned head turns in monkeys and identified a motor signal in vestibular neurons. Sağlam et al. (2014) tested learning after increasing head inertia in patients, and Lagadec et al. (2025) tested predictability and voluntary turns. The unresolved contrast is the immediately retrieved correction after two interleaved cue–load pairings on identical probes. Finding any response to a blocked turn, or showing history-dependent adaptation to a single load, cannot settle it. Izawa and Koda (2026) also assessed slow compensatory movements in healthy subjects during voluntary head movement. The proposed cue reversal and matched blocked trials test learned selection between corrections.",
+      "significance": "Immediate recall would show that patients can call up different gaze corrections as the mechanics of voluntary head motion change. A tight bound despite successful cue learning would constrain the predictive strategies available to rehabilitation when a fixed exercise must generalize to unfamiliar loads.",
+      "recommended_solving_method": "Use trial-balanced cue–load training and occasional motionless probes, with force, eye and head recordings. An AI agent can compare a recent-trial model with a cue-specific model and simulate the precision needed to separate them. New patient recordings are needed for the decisive comparison.",
+      "sources": [
+        {
+          "title": "Oculomotor compensatory strategies in bilateral vestibulopathy: Predictive and active conditions of head movements",
+          "authors": "Vincent Lagadec et al.",
+          "year": 2025,
+          "url": "https://doi.org/10.1177/09574271251355180",
+          "access": "Publisher abstract",
+          "finding": "Measured first corrective saccades and vestibulo-ocular reflex gain under passive random, cued and active turns.",
+          "id": "doi:10.1177/09574271251355180",
+          "first_author": "Lagadec"
+        },
+        {
+          "title": "Vestibular and cerebellar contribution to gaze optimality",
+          "authors": "Murat Sağlam, Stefan Glasauer and Nadine Lehnen",
+          "year": 2014,
+          "url": "https://doi.org/10.1093/brain/awu006",
+          "access": "Institutional abstract and full-article methods and results",
+          "finding": "Investigated learning after increasing head inertia during large gaze shifts, including five people with chronic complete bilateral vestibular loss.",
+          "id": "doi:10.1093/brain/awu006",
+          "first_author": "Sağlam"
+        },
+        {
+          "title": "Neural correlates of sensory substitution in vestibular pathways following complete vestibular loss",
+          "authors": "Soroush G. Sadeghi, Lloyd B. Minor and Kathleen E. Cullen",
+          "year": 2012,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3503523/",
+          "access": "Full text",
+          "finding": "Braking attempted head turns in macaques exposed vestibular premotor signals related to motor commands after bilateral loss.",
+          "id": "doi:10.1523/JNEUROSCI.2493-12.2012",
+          "first_author": "Sadeghi"
+        },
+        {
+          "title": "Eye-head coordination in labyrinthine-defective human beings",
+          "authors": "T. Kasai and D. S. Zee",
+          "year": 1978,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/638756/",
+          "access": "Indexed abstract",
+          "finding": "Studied compensatory eye–head coordination in three people without labyrinthine function.",
+          "id": "doi:10.1016/0006-8993(78)90439-0",
+          "first_author": "Kasai"
+        },
+        {
+          "id": "doi:10.3389/fneur.2026.1922717",
+          "first_author": "Izawa",
+          "year": 2026,
+          "title": "Compensatory eye movements during voluntary head and neck movements",
+          "relevance": "Passive and active head rotation in healthy adults assessed compensatory slow eye movements; the clinical candidate instead tests rapid cue-dependent selection after training on two loads."
+        }
+      ],
+      "answer_criterion": "During seated fixation of a stationary target, train participants to produce a standardized brief leftward or rightward neck torque in a supported rotary rig. Interleave two signalled resistances that yield different small turns at the same effort. On rare probes the head support is locked before effort onset, and the central target is blanked before the go cue. Use a head sensor, torque transducer, neck EMG and binocular eye tracking. Balance current cue by previous load and turn direction. On probes, score the signed amplitude of the first saccade beginning within 150 ms of torque onset, counting absent saccades as zero. Compare high- versus low-displacement cues within participants on the common torque and EMG range. Include cue-only no-effort trials, pretraining baselines and a counterbalanced reversal of cue–load identity. Require demonstrable recognition of both cue–load associations, early saccades on uncaught turns and adequate matching of probe kinematics and effort. Predeclare an equivalence margin of 20% of the between-load difference in free head displacement. An interval inside both bounds would rule out recall larger than that margin under these probe conditions. Failed cue learning or too few early responses would leave the mechanism unresolved."
+    },
+    {
+      "question": "When hydrostatic pressure brings insulating oxygen-18-enriched SrTiO₃ into the paraelectric phase and matches its lowest zone-center polar phonon energy to that of oxygen-16 SrTiO₃ at the same temperature, how much of the difference in their signed phonon thermal Hall angles survives?",
+      "alternatives": [
+        "Can two electrically insulating strontium titanate crystals with different oxygen masses deflect phonon heat currents by different angles at equal temperature, magnetic field and polar-mode energy?",
+        "How much of the low-temperature isotope contrast in transverse heat deflection can be reversed in one oxygen-18 crystal by driving it through the ferroelectric boundary to the soft-mode energy of the oxygen-16 reference?"
+      ],
+      "domain": "Physics — condensed matter, phonon transport and quantum paraelectricity",
+      "motivation": "Sim and colleagues found that oxygen-18 enrichment suppresses the peak transverse thermal conductivity of insulating strontium titanate by up to roughly two orders of magnitude and that its thermal Hall angle falls on cooling below the ferroelectric transition. Isotope exchange changes the mass and entails prolonged annealing. Venturini and colleagues showed that about 0.7 kbar suppresses ferroelectric order in a highly enriched crystal. This permits a reversible test of how much of the transport contrast follows the energy of the polar vibration at fixed isotope composition. A residual would constrain models that use that energy as the only state variable for transverse heat deflection.",
+      "presuppositions": [
+        "The compared crystals are insulating throughout the run. A mobile-carrier contribution, including phonon drag from oxygen-vacancy donors, would confound an inference about phonons in an insulator.",
+        "The lowest infrared-active transverse optical branch can be followed in the same polarization geometry in both crystals. A range of its energies must overlap at the same temperature in the paraelectric phases. This overlap and the loss of ferroelectric order require measurements in the specimens used.",
+        "The isotope contrast and pressure response can be resolved above contact and cell backgrounds. Strain gradients, ferroelastic twin populations and nonpolar pressure effects can also influence transport."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about transverse heat flow carried by lattice vibrations in insulating strontium titanate.",
+        "deletion_test": "The pressured isotope crystals would still set the field-odd heat current if the literature and measurement protocols vanished.",
+        "terminal_estimand": "The remaining signed difference in phonon thermal Hall angle at matched temperature, field and polar-mode energy.",
+        "clauses": "The row is a crystal at a physical state. The experiment measures its heat flow under independently tunable pressure.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Sim et al. observed a large ambient-pressure isotope contrast in transverse heat conduction. Move: presupposition inversion. Compare the isotope compositions after changing the soft-mode energy reversibly with pressure in the enriched specimen. Why the question follows: an independently matched energy in the two paraelectrics gives a direct test of how much of the isotope contrast survives.",
+      "recommended_solving_method": "Measure longitudinal and field-odd transverse thermal conductivities on matched-cut crystals from the same boule, one enriched above 97% oxygen-18 and one sham-annealed in oxygen-16. In the same indexed geometry define h=κxy(odd)/κxx(even) at a common field, e.g. 9 T, and report both tensor components separately. At fixed temperatures such as 18, 20 and 22 K, sweep hydrostatic pressure in both crystals. Independently map the lowest transverse optical mode by polarized far-infrared spectroscopy and confirm loss of ferroelectric order dielectrically. Choose the heavy-crystal pressure p*(T) from the measured overlap with the light crystal at ambient pressure before inspecting h. Repeat on pressure release and on independent pairs. Monitor hydrostaticity with a manometer and strain or twin redistribution by diffraction. Verify insulation, use matched contacts, reverse field and heat current, and record the pressure dependence of sound speed, mode width and κxx to identify accompanying changes. AI can size the measurement from published curves and propagate interpolation and matching error. The experimental determination requires new measurements.",
+      "answer_criterion": "For each temperature report R=[h18(p*)−h16(0)]/[h18(0)−h16(0)] with a confidence interval including crystal-pair variation and uncertainty in the matching pressure. R=0 is full recovery and R=1 retains the entire ambient contrast. For example, aim for a 95% half-width of 0.2 in R, bracket the target mode energy within 5%, and tighten the bracket until its uncertainty contributes less than 0.1 in R. Intermediate values and sign reversals are answers. An unresolved ambient denominator, missed energy overlap or pressure-path irreversibility prevents that comparison. A recovered angle supports the single-scale description over the measured range, but a direct pressure effect could compensate another isotope dependence. A residual rejects sufficiency of this one gap, while leaving other polar fluctuations, mode damping and pressure-sensitive scattering open.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.126.015901",
+          "first_author": "Sim",
+          "year": 2021,
+          "title": "Sizable Suppression of Thermal Hall Effect upon Isotopic Substitution in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mrow>\n                          <mml:mi>SrTiO</mml:mi>\n                        </mml:mrow>\n                        <mml:mrow>\n                          <mml:mn>3</mml:mn>\n                        </mml:mrow>\n                      </mml:msub>\n                    </mml:math>",
+          "url": "https://doi.org/10.1103/PhysRevLett.126.015901",
+          "relevance": "Ambient-pressure isotope comparison and separate measurements of κxx, κxy and Hall angle. Figures 3–4 distinguish the conductivity peak ratio from the Hall-angle downturn.",
+          "display_title": "Sizable Suppression of Thermal Hall Effect upon Isotopic Substitution in SrTiO₃"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.69.184105",
+          "first_author": "Venturini",
+          "year": 2004,
+          "title": "Pressure as a probe of the physics of<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msup><mml:mrow/><mml:mrow><mml:mn>18</mml:mn></mml:mrow></mml:msup></mml:mrow><mml:mi mathvariant=\"normal\">O</mml:mi></mml:math>-substituted<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant=\"normal\">SrTiO</mml:mi></mml:mrow><mml:mrow><mml:mn>3</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math>",
+          "url": "https://doi.org/10.1103/PhysRevB.69.184105",
+          "relevance": "Dielectric measurements locate suppression of the ferroelectric state at about 0.7 kbar and above in a sample with >97% oxygen-18.",
+          "display_title": "Pressure as a probe of the physics of ¹⁸O-substituted SrTiO₃"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.100.214111",
+          "first_author": "Coak",
+          "year": 2019,
+          "title": "Pressure dependence of ferroelectric quantum critical fluctuations",
+          "url": "https://doi.org/10.1103/PhysRevB.100.214111",
+          "relevance": "Maps the temperature and pressure dependence of the zone-center polar-mode energy in strontium titanate through its dielectric response."
+        },
+        {
+          "id": "doi:10.1038/s41535-026-00876-6",
+          "first_author": "Xiang",
+          "year": 2026,
+          "title": "Phonon thermal Hall effect: the roles of disorder, annealing, and metallic contacts",
+          "url": "https://doi.org/10.1038/s41535-026-00876-6",
+          "relevance": "Sample, annealing and contact comparisons establish sensitivity to disorder and strain, important alternate explanations for an isotope contrast."
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.124.167601",
+          "first_author": "Chen",
+          "year": 2020,
+          "title": "Enhanced Thermal Hall Effect in Nearly Ferroelectric Insulators",
+          "url": "https://doi.org/10.1103/PhysRevLett.124.167601",
+          "relevance": "The theory's polar enhancement also depends on flexoelectric coupling and, in the extrinsic channel, the phonon mean free path."
+        },
+        {
+          "id": "arxiv:2610.32224",
+          "first_author": "Jain",
+          "year": 2026,
+          "title": "Intrinsic Paramagnetism of Optical Phonons and Thermal Hall Effect in Quantum Paraelectrics",
+          "url": "https://arxiv.org/abs/2610.32224",
+          "relevance": "This preprint predicts gap-dependent thermal Hall conductivity from chiral polar modes and examines broadening and coupling. The normalized angle at matched energies in different real isotopic lattices is an additional empirical condition."
+        }
+      ],
+      "prior_art_check": "The targeted search found the ambient isotope Hall experiment, pressure-dependent dielectric studies, disorder and annealing tests, and models predicting polar-mode enhancement of κxy. None of the inspected sources compares the signed Hall angles of the two isotopic crystals at equal measured polar-mode energy and temperature. The generation search leaves independent novelty review open."
+    }
+  ]
+}
