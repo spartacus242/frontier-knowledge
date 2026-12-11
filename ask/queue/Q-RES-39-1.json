@@ -1,0 +1,82 @@
+{
+  "id": "Q-RES-39-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For ternary words, does forbidding squares of root length p lower the entropy by",
+  "statement": "For ternary words, does forbidding squares of root length p lower the entropy by the same exponential order as the fraction of length-2p words that this single new prohibition removes, as p tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "question": "For ternary words, does forbidding squares of root length p lower the entropy by the same exponential order as the fraction of length-2p words that this single new prohibition removes, as p tends to infinity?",
+      "alternatives": [
+        "Write h_p for the entropy after excluding all factors uu with 1 ≤ |u| ≤ p and f_p for the fraction of length-2p words allowed at level p−1 that are excluded at level p; does ((h_{p−1}−h_p)/f_p)^(1/p) tend to 1?",
+        "When a square first becomes forbidden at period p, can the number of ways to extend it to either side change its effect on long-word growth by a factor exponential in p, relative to its frequency among isolated legal blocks?"
+      ],
+      "domain": "Mathematics - combinatorics on words and symbolic dynamics",
+      "motivation": "A long square can pass every shorter-period test. Counting such blocks gives a local measure of the cost of forbidding them. The entropy decrement measures that cost in arbitrarily long words, where distinct squares may overlap and some blocks may have few continuations. At six small periods both costs vanish together. Agreement on the exponential scale beyond those exceptional lengths would connect an enumeration of circular words to the information lost when an additional range of repetitions is excluded.",
+      "presuppositions": [
+        "Words are linear strings on three labeled letters. Write A_p(n) for the number of length-n words with no contiguous square uu for 1 ≤ |u| ≤ p. Set h_p = lim_{n→∞} log A_p(n)/n with natural logarithms. The limit exists by submultiplicativity.",
+        "Let S_n count fully square-free length-n words, and let C_p count labeled, rooted strings u of length p for which uu contains no shorter square. At length 2p the new prohibition removes exactly those C_p words, so f_p = C_p/(S_{2p}+C_p). Every allowed finite word counts even if it has few long extensions.",
+        "Shur's Proposition 1 identifies those roots with rooted square-free circular words. The six exceptional positive lengths are 5, 7, 9, 10, 14 and 17. Thus f_p>0 for p≥18. The limit is taken over all such p. No positivity of h_{p−1}−h_p is assumed; a zero numerator contributes a zero pth root."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the multiplicities and overlaps of repetitions determine the exponential growth of a language.",
+        "deletion_test": "The language, its finite counts and its entropies are specified by equality of letters. All can be defined anew from the alphabet and the avoidance rule.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Richard and Grimm tabulated the entropies of successive bounded-period languages. Their plateaus occur at precisely the missing circular square-free lengths classified by Currie and Shur.",
+        "move": "Unification and coincidence. Replace the observed agreement of the zero sets by a comparison of the magnitudes at all sufficiently large periods.",
+        "why_the_question_follows": "Shur’s correspondence explains which words are removed at the shortest affected length. It leaves open how much those words contribute to the growth of arbitrarily long strings."
+      },
+      "finite_checks": "Independent depth-first enumeration gives (C_p, S_{2p}) = (252,168546), (228,285750), (300,484446), (42,821154) for p=18,19,20,21, respectively. Combining these with the rounded radii in Richard–Grimm Table 1 gives (h_{p−1}−h_p)/f_p of about 0.35, 0.34, 0.28, 0.24. These are finite comparisons. At each exceptional p there is no new forbidden factor, so equality of the two consecutive languages, and hence a plateau, is exact.",
+      "nearest_prior_boundary": "Richard and Grimm calculate individual bounded-period entropies through p=24. Shur bounds the limiting growth rate using regular approximations and proves the circular-root characterization. Cheriyath and Agarwal relate entropy loss in finite-type shifts to correlation polynomials; their comparisons under alphabet-size or zero-cross-correlation hypotheses do not control this sequence of changing hosts and overlapping squares. None of these comparisons supplies an asymptotic estimate relative to f_p.",
+      "answer_criterion": "Prove the displayed pth-root limit is 1, or give an ε>0 and infinitely many p at which the pth root differs from 1 by at least ε. A fixed number of zero or atypical decrements cannot settle an asymptotic claim.",
+      "sources": [
+        {
+          "id": "doi:10.37236/1767",
+          "first_author": "Richard",
+          "year": 2004,
+          "title": "On the Entropy and Letter Frequencies of Ternary Square-Free Words",
+          "url": "https://doi.org/10.37236/1767",
+          "location": "Section 2, Table 1"
+        },
+        {
+          "id": "doi:10.37236/412",
+          "first_author": "Shur",
+          "year": 2010,
+          "title": "On Ternary Square-Free Circular Words",
+          "url": "https://doi.org/10.37236/412",
+          "location": "Proposition 1 and classification of admissible lengths"
+        },
+        {
+          "id": "arxiv:1009.4415",
+          "first_author": "Shur",
+          "year": 2010,
+          "title": "Numerical values of the growth rates of power-free languages",
+          "url": "https://arxiv.org/abs/1009.4415",
+          "location": "Introduction and Table 2"
+        },
+        {
+          "id": "doi:10.1017/S1446788722000052",
+          "first_author": "Cheriyath",
+          "year": 2023,
+          "title": "Subshifts of finite type with a hole",
+          "url": "https://doi.org/10.1017/S1446788722000052",
+          "location": "Sections 2, 4–6"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Combine Shur’s circular-word characterization with Richard and Grimm’s finite automata. Compare the perturbed spectral radius with the counts of newly forbidden words, controlling extensions and overlaps.",
+        "needs": "A proof with estimates uniform in p. Finite enumeration and interval bounds on spectral radii can test candidate estimates.",
+        "first_result": "Bound one side of the ratio on the pth-root scale, or exhibit an infinite family of periods where newly forbidden squares miss every maximal-entropy component.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An agent can enumerate the roots, certify finite bounds and search for a uniform comparison lemma."
+      }
+    },
+    "area": "Mathematics - combinatorics on words and symbolic dynamics"
+  },
+  "distinct_from_units": [
+    "Q-GEN-39"
+  ],
+  "statement_sha256": "56f23afb208279061608bd8c0c00f8431471c91efcae37169e3a6af10d44fabf"
+}

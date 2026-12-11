@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-39-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a tail cut between two prospective fission planes in an adult Schmidtea me",
+  "statement": "After a tail cut between two prospective fission planes in an adult Schmidtea mediterranea, do the surviving trunk planes stay with their original tissue as the tail regenerates, or do they shift to the positions characteristic of the new body proportions?",
+  "inputs": {
+    "candidate": {
+      "question": "After a tail cut between two prospective fission planes in an adult Schmidtea mediterranea, do the surviving trunk planes stay with their original tissue as the tail regenerates, or do they shift to the positions characteristic of the new body proportions?",
+      "alternatives": [
+        "Can shifting a flatworm’s tail tip move the boundaries at which its surviving trunk will later divide, even when the tissue that contained an old boundary is still present?",
+        "When the old and new body maps predict different sites of asexual fission, which map does a regenerating planarian follow?"
+      ],
+      "domain": "Biology - developmental patterning and planarian asexual reproduction",
+      "motivation": "Arnold and colleagues found mechanically weak transverse planes in adult flatworms. Their number changes with growth, starvation and regeneration. Normal spacing can be restored both when old boundaries survive and when the body positions a fresh series. These alternatives give different accounts of how an adult allocates its own tissue to future offspring.",
+      "presuppositions": [
+        "The target is the asexual strain of S. mediterranea in which compression planes have been shown to correspond to sites of transverse division.",
+        "A destructive map of one longitudinal half must predict the positions of its partner’s transverse planes. Test this by mapping both halves immediately in a calibration cohort.",
+        "Retained tissue must be recognizable across regeneration. Predictions from old tissue and current geometry must separate by more than the measured registration uncertainty.",
+        "A longitudinal-split-only control, an intact-width tail-cut control, equal feeding and random assignment of the surviving side are needed to distinguish realignment from effects specific to preparing a half-worm."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether future divisions of an adult flatworm are tied to old tissue or repositioned as its body axis changes.",
+        "deletion_test": "A surviving piece of trunk would retain or change its propensity to split at a given location during regeneration even if no map of the animal existed.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Arnold et al. found size-dependent distributions of fission planes. Move: presupposition inversion, dropping the assumption that restoration of the usual spacing identifies what happened to each old boundary. Why the question follows: a cut placed between boundaries shifts the body axis while marked trunk tissue survives.",
+      "nearest_prior_art": "Arnold et al. (2019) measured plane counts and distributions in growing, starving and amputated animals. Herath and Lobo (2020) modeled the location of a fission event from interacting morphogen patterns, including after anterior amputation. Neither followed individual mechanical boundaries in surviving tissue after a deliberately off-plane posterior cut. Their model predicts individual fission events, so test it against the actual next division only where its predicted position is distinct from tissue retention. Forsthoefel et al. (2011) tracked pre-existing gut tissue during remodeling.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-019-1478-7",
+          "first_author": "Arnold",
+          "year": 2019,
+          "title": "Wnt and TGFβ coordinate growth and patterning to regulate size-dependent behaviour"
+        },
+        {
+          "id": "doi:10.1016/j.jtbi.2019.110042",
+          "first_author": "Herath",
+          "year": 2020,
+          "title": "Cross-inhibition of Turing patterns explains the self-organized regulatory mechanism of planarian fission"
+        },
+        {
+          "id": "doi:10.1016/j.ydbio.2011.05.669",
+          "first_author": "Forsthoefel",
+          "year": 2011,
+          "title": "Stem cell-based growth, regeneration, and remodeling of the planarian intestine"
+        }
+      ],
+      "recommended_solving_method": "Map one longitudinal half immediately. Shorten its partner between planes and register old gut branches and adjacent body-wall landmarks independently of fission sites throughout recovery. Compress separate cohorts at successive times and film actual divisions in a parallel cohort. AI could use pilot body outlines to simulate the published reaction–diffusion model over the proposed cut positions and determine where its next-division prediction would differ measurably from retention.",
+      "answer_criterion": "For a pre-injury plane, predict its current site by tracking local tissue. Estimate the alternative site independently from animals with matching regenerated length and pharynx position. Select cases where these sites differ by at least four registration errors. Express the observed displacement from the tissue prediction as a fraction of the separation. An interval confined to the first quarter supports retention and bounds realignment. An interval in the last quarter supports resetting. Record intermediate positions, lost planes and new planes separately. Overlapping predictions cannot discriminate the mechanisms."
+    },
+    "area": "Biology - developmental patterning and planarian asexual reproduction"
+  },
+  "distinct_from_units": [
+    "Q-GEN-39"
+  ],
+  "statement_sha256": "674a4e0bbecd53bf9cf3cd0d78f47a56447e515cd77ab6d6e81af6c222e6cf79"
+}

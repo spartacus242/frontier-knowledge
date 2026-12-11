@@ -1,0 +1,74 @@
+{
+  "id": "Q-RES-39-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For optimal demand paging on independent uniform permutations of n pages, with k",
+  "statement": "For optimal demand paging on independent uniform permutations of n pages, with k=⌊αn⌋ cache slots and fixed 0<α<1, does the long-run expected number of misses per epoch above n−k decay as exp(−I(α)n²+o(n²)) with 0<I(α)<∞, and what is I(α) or the correct leading decay law?",
+  "inputs": {
+    "candidate": {
+      "question": "For optimal demand paging on independent uniform permutations of n pages, with k=⌊αn⌋ cache slots and fixed 0<α<1, does the long-run expected number of misses per epoch above n−k decay as exp(−I(α)n²+o(n²)) with 0<I(α)<∞, and what is I(α) or the correct leading decay law?",
+      "alternatives": [
+        "If each epoch requests every page exactly once in a fresh random order, how rare is an epoch in which farthest-in-future eviction incurs one additional miss beyond the n−k unavoidable misses, at a fixed cache fraction?",
+        "With mandatory admission and full knowledge of future reshuffles, what is the leading logarithmic asymptotic of the excess misses per epoch over the optimum attained when bypass is allowed?"
+      ],
+      "domain": "Computer science - paging algorithms and stochastic analysis",
+      "motivation": "A fixed cache that can bypass an arriving page attains exactly k hits every epoch after warm-up. Mandatory admission forces an eviction even when the new page has the latest next use. On shuffled scans this costs at most one extra read per epoch, making the usual limiting miss fraction 1−α insensitive to the difference. The excess determines the run length over which perfect advance information can be expected to match bypassing and gives a sharp performance target for the classical replacement model under shuffling.",
+      "presuppositions": [
+        "Each epoch is an independent uniform permutation of the same n labeled unit-size pages. There is one cache of k slots. Each miss loads the requested page and evicts an existing page if full. The requested page must be resident after service. There is no prefetching or bypass.",
+        "Let M_T be the minimum total misses from an empty cache on T epochs with the whole trace known. Define δ_{n,k} = lim_{T→∞} E[M_T]/T − (n−k). The limit exists by subadditivity of expected optimal miss counts on concatenated independent epoch blocks. Use the T limit first and then n→∞ at fixed α.",
+        "Farthest-in-future eviction realizes the offline optimum. Ties beyond the finite horizon do not affect its cost. In the continuing process, evictions within an epoch need at most the current and next permutations. Only the initial fill contributes a transient to the average."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the frequency with which mandatory admission forces excess page transfers even for an optimal replacement algorithm with complete foresight.",
+        "deletion_test": "Independent permutations, a finite memory and the requirement that each requested page enter memory determine the optimum for every finite trace and its limiting expected cost.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Mohan et al. exploit one visit per item per shuffled epoch by retaining a fixed subset and bypassing misses. After the first epoch they obtain one hit per retained item.",
+        "move": "Presupposition inversion. Replace optional admission by classical demand paging while giving the replacement policy the entire future sequence.",
+        "why_the_question_follows": "The capacity bound survives the change, but mandatory admission can cost a hit even under full foresight. Its frequency measures the remaining cost of that single change."
+      },
+      "finite_checks": "For a full cache, the farthest-in-future rule incurs n−k misses if the first request hits and n−k+1 if it misses. After servicing one request there is always a previously served resident available to evict, since its next use is later than every unserved resident’s. Only the first request can force eviction of an unserved resident. Exact enumeration of the epoch-boundary chain (states are the k cached ranks in the current permutation, transitions average all n! next permutations) gives δ_{3,2}=1/9, δ_{4,2}=27/157 and δ_{4,3}=1/66. On the half-capacity diagonal δ_{6,3}=0.0322398646625 to the displayed precision. An elementary bound is δ_{n,k}≥2^(−nk)/(k+1): if the earliest absent rank is r>1, a fresh shuffle placing the r−1 pages already served in its first r−1 positions forces the earliest absent rank in the next epoch down by at least one. This event has probability 1/binom(n,r−1)≥2^(−n), and r≤k+1. The bound permits quadratic logarithmic decay but gives no matching positive rate. An independent enumeration over all possible next permutations gives a stationary excess of about 0.00176057405152 at n=8,k=4. Another transition check for k≥2 uses the two earliest cached ranks a1<a2. Put b=a2 when a1=1, otherwise b=a1. Given the current ranks, the next epoch starts with a miss with probability (b−2)/n: before rank b, the requests 1 through b−2 each leave a sole already-served resident that is discarded at the following miss. After rank b is served there are at least two already-served residents, so the page ranked first in the next permutation survives any later eviction. That page's position in this epoch is uniform.",
+      "nearest_prior_boundary": "Bélády identifies an optimal policy on each trace. Mohan et al. derive the exact k-hit benchmark with optional admission. Dryden et al. exploit a known shuffle seed for distributed caching and prefetching. The first gives an algorithm, the second gives the relaxed-model optimum, and the third studies multi-level I/O performance. None provides the decay law of excess strict-admission misses in independent full shuffles.",
+      "answer_criterion": "For every fixed α in (0,1), prove a quadratic logarithmic rate and identify it by a formula or evaluable variational problem. If that speed fails, give matching leading logarithmic asymptotics in the regimes of failure or prove that a single leading rate fails to exist. Finite transition tables and the limit of misses per request alone do not determine this quantity.",
+      "sources": [
+        {
+          "id": "doi:10.1147/sj.52.0078",
+          "first_author": "Belady",
+          "year": 1966,
+          "title": "A study of replacement algorithms for a virtual-storage computer",
+          "url": "https://doi.org/10.1147/sj.52.0078",
+          "location": "Optimal replacement on a given reference sequence"
+        },
+        {
+          "id": "doi:10.14778/3446095.3446100",
+          "first_author": "Mohan",
+          "year": 2021,
+          "title": "Analyzing and Mitigating Data Stalls in DNN Training",
+          "url": "https://doi.org/10.14778/3446095.3446100",
+          "location": "MinIO cache description and Figure 12"
+        },
+        {
+          "id": "doi:10.1145/3458817.3476181",
+          "first_author": "Dryden",
+          "year": 2021,
+          "title": "Clairvoyant Prefetching for Distributed Machine Learning I/O",
+          "url": "https://doi.org/10.1145/3458817.3476181",
+          "location": "Section 3, I/O access patterns"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Express Bélády’s rule as a Markov chain on the ranks resident at epoch boundaries. Identify which sequences of independent permutations can force the earliest missing rank to drift from order n to 1.",
+        "needs": "Exact small chains and a uniform probability bound or large-deviation proof.",
+        "first_result": "At half capacity, bound the probability of the first request missing from above by exp(−c n²) for some c>0, or exhibit more probable paths with a smaller exponent.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An agent can enumerate rank chains and test candidate estimates or entropy-minimizing paths."
+      }
+    },
+    "area": "Computer science - paging algorithms and stochastic analysis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-39"
+  ],
+  "statement_sha256": "3edf86e856aec8fa51a1aff10e2509e924d80b472dcfb8ad73dfb96c46194151"
+}

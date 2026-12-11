@@ -1,0 +1,57 @@
+{
+  "id": "Q-RES-39-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In idiopathic calcium oxalate stone disease, does a previously empty pit on a re",
+  "statement": "In idiopathic calcium oxalate stone disease, does a previously empty pit on a renal papilla preferentially harbor a new plaque-attached stone at follow-up compared with an equally large, initially stone-free patch of the same papilla with the same visible Randall’s plaque coverage?",
+  "inputs": {
+    "candidate": {
+      "question": "In idiopathic calcium oxalate stone disease, does a previously empty pit on a renal papilla preferentially harbor a new plaque-attached stone at follow-up compared with an equally large, initially stone-free patch of the same papilla with the same visible Randall’s plaque coverage?",
+      "alternatives": [
+        "Once a papillary pit is empty, is that patch more likely, less likely or equally likely to bear a subsequent attached calcium oxalate stone as comparable unpitted surface on the same papilla?",
+        "Do later attached calcium oxalate stones concentrate at the footprints left by earlier stones once local plaque coverage and position on the papilla are taken into account?"
+      ],
+      "domain": "Medicine - nephrolithiasis and renal papillary pathology",
+      "motivation": "An attached calcium oxalate stone can carry a piece of interstitial mineral plaque away when it detaches, leaving a shallow pit. The injury could expose a durable anchoring surface, or the departing stone could exhaust the local substrate. The sign of the association would show whether sites of previous injury tend to keep bearing attached stones or whether stones appear elsewhere on the same kidney tissue.",
+      "presuppositions": [
+        "The population is idiopathic calcium oxalate stone formers returning for clinically indicated same-kidney endoscopy. The endpoint counts stones remaining attached at reinspection and therefore depends on both formation and retention.",
+        "Use pits seen before manipulation in previously uninstrumented kidneys. Exclude dilated ducts, plugs, uncertain scars and patches subsequently contacted by a basket, biopsy or laser. Analyze pits created at documented stone removal separately.",
+        "Baseline visible plaque area, distance from the papillary tip, patch area and registration precision must overlap between pitted and unpitted sites. Visible plaque is an imperfect measure of mineral depth or epithelial integrity, so spatial enrichment alone would not establish causation."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the sites of earlier papillary injury concentrate subsequent attached calcium oxalate stones within the human kidney.",
+        "deletion_test": "A stone can grow and remain attached at an old pit or elsewhere on the papilla irrespective of whether either event is recorded.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: stones shed from interstitial plaque can leave pits that persist. Move: symmetry and its breaking, reversing the established temporal association from stone-to-pit to pit-to-subsequent-stone. Why the question follows: detachment could expose fresh substrate or deplete it, giving opposite spatial predictions for recurrence.",
+      "nearest_prior_art": "Borofsky et al. observed pit formation after stone detachment and matched 32 papillae from one patient across 330 days to show pit stability. Cohen et al. related plaque and pitting at papilla level and historical recurrence at patient level. Adamsky et al. proposed that repeated insult can change papillary contour. None compared the density of subsequent attachments in previously empty pits with that on flat plaque-bearing tissue.",
+      "sources": [
+        {
+          "id": "doi:10.1089/end.2018.0589",
+          "year": 2019,
+          "first_author": "Borofsky",
+          "title": "Association Between Randall’s Plaque Stone Anchors and Renal Papillary Pits"
+        },
+        {
+          "id": "doi:10.1089/end.2016.0537",
+          "year": 2017,
+          "first_author": "Cohen",
+          "title": "Endoscopic Evidence That Randall's Plaque is Associated with Surface Erosion of the Renal Papilla"
+        },
+        {
+          "id": "doi:10.1016/j.juro.2018.02.272",
+          "year": 2018,
+          "first_author": "Adamsky",
+          "title": "PD03-06 PLAQUE, PITTING, CONTOUR LOSS - A PATHOGENETIC SEQUENCE IN RENAL PAPILLAE OF IDIOPATHIC CALCIUM STONE FORMERS"
+        }
+      ],
+      "recommended_solving_method": "Use serial video from clinically indicated procedures. Register surfaces from independent papillary landmarks with pits and stones masked. Check registration error against pit diameter before including a matched pair. Require sufficient visibility at both procedures and stone-free surfaces at baseline. Image analysis can assess registration and the attainable number of informative pairs if a cohort shares paired images.",
+      "answer_criterion": "Freeze baseline pit footprints and equal-area flat patches before viewing follow-up stones. At reinspection locate the center of each new attachment and corroborate attachment to plaque from the removed stone when feasible. Estimate a paired risk ratio within papillae with uncertainty clustered by patient and follow-up interval reported. An interval wholly within 0.8–1.25 would rule out a large spatial preference among reinspected patients. Enrichment and depletion have opposite implications. Stones formed and shed between observations fall outside this endpoint."
+    },
+    "area": "Medicine - nephrolithiasis and renal papillary pathology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-39"
+  ],
+  "statement_sha256": "6f4db609ca2e085d4d08ecbb1931f186c2e5c67e4598f85c1bbf240ebb62d043"
+}

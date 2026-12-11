@@ -190,6 +190,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In musk stork's-bill (Erodium moschatum), does a humidity front travelling across level ground bias the horizontal displacement of awned seeds, such that reversing the front reverses the population's drift while each po… | Biology - plant dispersal ecology and biomechanics | waiting for research |  | 0/0 |  |
 | In adults with chronic bilateral vestibulopathy, can a learned cue for how far a given neck effort will turn the head switch the size of the first compensatory saccade on a single trial, even when the effort produces no… | Medicine - neuro-otology and compensation for bilateral vestibular loss | waiting for research |  | 0/0 |  |
 | When hydrostatic pressure brings insulating oxygen-18-enriched SrTiO₃ into the paraelectric phase and matches its lowest zone-center polar phonon energy to that of oxygen-16 SrTiO₃ at the same temperature, how much of t… | Physics — condensed matter, phonon transport and quantum paraelectricity | waiting for research |  | 0/0 |  |
+| For ternary words, does forbidding squares of root length p lower the entropy by the same exponential order as the fraction of length-2p words that this single new prohibition removes, as p tends to infinity? | Mathematics - combinatorics on words and symbolic dynamics | waiting for research |  | 0/0 |  |
+| For optimal demand paging on independent uniform permutations of n pages, with k=⌊αn⌋ cache slots and fixed 0<α<1, does the long-run expected number of misses per epoch above n−k decay as exp(−I(α)n²+o(n²)) with 0<I(α)<… | Computer science - paging algorithms and stochastic analysis | waiting for research |  | 0/0 |  |
+| After a tail cut between two prospective fission planes in an adult Schmidtea mediterranea, do the surviving trunk planes stay with their original tissue as the tail regenerates, or do they shift to the positions charac… | Biology - developmental patterning and planarian asexual reproduction | waiting for research |  | 0/0 |  |
+| In idiopathic calcium oxalate stone disease, does a previously empty pit on a renal papilla preferentially harbor a new plaque-attached stone at follow-up compared with an equally large, initially stone-free patch of th… | Medicine - nephrolithiasis and renal papillary pathology | waiting for research |  | 0/0 |  |
+| In PSR B1957+20, does a brief excursion of the interpulse from its Low to its High radio state and back produce the same time-integrated main-pulse change per unit interpulse change as a long excursion, or does this res… | Physics - neutron-star magnetospheres and pulsar radio emission | waiting for research |  | 0/0 |  |
 | For an integer U sampled uniformly from [X,2X], does the covariance between counts of sums of two squares in two mean-spacing windows starting at U and U+floor(sqrt X) tend to zero as X tends to infinity? | Mathematics - analytic number theory | waiting for research |  | 0/0 |  |
 | In square-lattice first-passage percolation with independent Uniform[1,2] edge weights, does independently resampling the weights in a midpoint strip of width of order sqrt n leave all but a vanishing fraction of the or… | Mathematics - random metrics and disordered systems | waiting for research |  | 0/0 |  |
 | For W=GGᵀ with G an n-by-n real standard Gaussian matrix, does n³ times the minimum over single-coordinate principal deletions of the increase in the smallest eigenvalue converge to a nondegenerate law? | Mathematics - random matrix theory | waiting for research |  | 0/0 |  |
@@ -291,7 +296,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (286 open)
+**Ask** (292 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -303,7 +308,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 278 more | |
+| | | and 284 more | |
 
 **Answer** (32 open)
 
@@ -362,16 +367,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 11 | 0 | 2 |
-| ask-generate | 61 | 46 | 46 |
-| ask-legibility | 67 | 29 | 29 |
-| ask-research | 230 | 8 | 8 |
+| ask-generate | 62 | 47 | 47 |
+| ask-legibility | 68 | 29 | 29 |
+| ask-research | 235 | 8 | 8 |
 | ask-verify | 25 | 24 | 24 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 126 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 127 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -448,7 +453,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 69 | 15 | 1 |
+| gpt-6.2-astra | 70 | 15 | 1 |
 | claude-fable-5-2 | 31 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

@@ -1,0 +1,72 @@
+{
+  "id": "Q-RES-39-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In PSR B1957+20, does a brief excursion of the interpulse from its Low to its Hi",
+  "statement": "In PSR B1957+20, does a brief excursion of the interpulse from its Low to its High radio state and back produce the same time-integrated main-pulse change per unit interpulse change as a long excursion, or does this response fall when the excursion ends within the measured 25 ms lag between the two pulse components?",
+  "inputs": {
+    "candidate": {
+      "question": "In PSR B1957+20, does a brief excursion of the interpulse from its Low to its High radio state and back produce the same time-integrated main-pulse change per unit interpulse change as a long excursion, or does this response fall when the excursion ends within the measured 25 ms lag between the two pulse components?",
+      "alternatives": [
+        "Can an interpulse episode that lasts fewer than fifteen rotations leave the full signature of a mode change in the main pulse after the interpulse has already returned to its Low state?",
+        "Does the main-pulse response to a short High-state episode lose integrated amplitude, or simply arrive later and spread over more rotations?"
+      ],
+      "domain": "Physics - neutron-star magnetospheres and pulsar radio emission",
+      "motivation": "Mahajan and colleagues found that changes in the interpulse of this 1.6 ms pulsar lead changes in its main pulse by about 25 ms. They determined the lag by pooling the time series. Their transition rule omitted excursions that turn back before reaching the other established state. A delayed copy and a response that requires a sustained change can both give this average lag. Short excursions separate their predictions even when the main pulse is too faint to classify on a single rotation.",
+      "presuppositions": [
+        "The High and Low states refer to the two observed radio profiles. An excursion must resemble the sustained High state in interpulse shape and polarization after allowing for overall brightness fluctuations. Its occurrence at short durations needs to be established independently of the main pulse.",
+        "Both phase windows have a reproducible, nonzero profile contrast between long High and Low intervals. Observations can resolve individual rotations outside eclipse and estimate how frequently short excursions are confused with pulse-to-pulse variations.",
+        "The comparison concerns the emergent radio patterns. A duration dependence could arise from locally varying radio emissivity or from a common driver with different responses in the two regions. Inferring a causal propagation path would require additional evidence."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the coupling of the two pulse components of a neutron star during a change of magnetospheric state, specifically whether brief state excursions lose their main-pulse counterpart.",
+        "deletion_test": "The pulsar would continue to switch radio states and emit radiation at each rotational longitude if every observation, telescope and analysis protocol disappeared. The relative changes could be measured anew.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Mahajan et al. measured a roughly fifteen-rotation lag between the main-pulse and interpulse state changes in PSR B1957+20. They also found that the state durations span a wide range.",
+        "move": "Pattern continuation. Follow a change of state down to episodes whose duration is shorter than the lag between components.",
+        "why_the_question_follows": "A delayed signal can arrive after its apparent source has returned to baseline. If short events instead fail to change the second component, integrating across the full delayed response can distinguish suppression from pulse broadening."
+      },
+      "significance": "The mean lag is consistent with both faithful transmission and a delayed global response that accompanies only sustained local changes. A strong deficit would rule out every fixed linear delay-and-smoothing model of these two state coordinates at the tested amplitudes. Preserved area would constrain activation models that discard short episodes, even if their detailed waveforms are too weak to recover individually.",
+      "null_prediction": "For a fixed linear response m[n] = sum_k h[k] i[n-k], summing a baseline-subtracted isolated episode and its entire tail gives sum_n m[n] = (sum_k h[k]) (sum_n i[n]). Delay and temporal smoothing change the shape while preserving this ratio. This yields R = 1 for matched episode amplitudes when the same response applies at both durations.",
+      "novelty_search": "Searched the source name with interpulse excursions, failed transitions, main-pulse lag, mode duration and response amplitude, and searched other interpulsars for short mixed modes, partial nulls and communication across emission regions. The nearest results address time-averaged lags, component coexistence or short versus long nulls. None of the located studies formulated a duration test of the preserved response area.",
+      "recommended_solving_method": {
+        "method": "Use rotation-resolved radio observations away from the binary eclipse. Learn High and Low pulse-shape and circular-polarization templates on long, separate training intervals. Select excursion boundaries using only the interpulse in one set of interleaved frequency channels. Use the other channels to measure the interpulse area and confirm the High-state morphology, and keep the main-pulse measurements blinded to selection. Fit and test the full response tail on long events, require isolated excursions with flanking Low intervals, and repeat at longer integration windows to bound missed area. Match observing conditions and event amplitude across lengths. Calibrate duration errors and false-short-event contamination with injected fixed-gain excursions, unaltered Low segments and off-pulse noise. Repeat in independent observing sessions.",
+        "needs": "High-time-resolution polarimetric records with sufficient sensitivity and exposure to distinguish brief High-like interpulses from single-pulse fluctuations. A new off-eclipse observing campaign may be needed.",
+        "first_result": "Demonstrate reproducible 5–15-rotation excursions in withheld interpulse channels and recover their expected integrated gain in blind, known-delay signal injections before unblinding the main pulse.",
+        "ai_progress": "partly",
+        "ai_progress_note": "An agent can implement the event-selection, noise and injection analyses on available calibrated recordings. Additional telescope observations depend on the number of usable short excursions."
+      },
+      "answer_criterion": "Define a signed state coordinate in each pulse component by projecting its radio profile onto the difference between its long High and Low templates. Normalize each to zero in Low and one in High. For isolated Low–High–Low excursions of a given duration, let G be the sum of baseline-subtracted main-pulse coordinates across all events and their response tails, divided by the corresponding interpulse sum. Compare R = G(5–15 rotations) / G(60–150 rotations), matching the interpulse amplitude and profile shape. A reproducible upper 95% confidence bound below 0.5 would establish at least a twofold loss. An interval contained in [0.8, 1.2] would exclude a loss above 20% over these durations. Intermediate estimates quantify partial suppression. If the short excursions cannot be established above the false-event background, report their rate limit and leave R unresolved. Measure false detections arising from broadband pulse variations in addition to receiver noise, since even interleaved channels can share astrophysical intensity fluctuations.",
+      "sources": [
+        {
+          "id": "doi:10.3847/2041-8213/aae713",
+          "first_author": "Mahajan",
+          "year": 2018,
+          "title": "Mode Changing and Giant Pulses in the Millisecond Pulsar PSR B1957+20",
+          "distinction": "Measures the aggregate lag, the duration distribution and giant-pulse properties. Section 3.1 and its footnote describe a transition rule excluding turnbacks. Section 3.3 estimates the lag across the full time series. Neither gives the duration-dependent integrated counterpart of a brief excursion."
+        },
+        {
+          "id": "doi:10.1111/j.1365-2966.2012.21985.x",
+          "first_author": "Latham",
+          "year": 2012,
+          "title": "Modal sequencing and dynamic emission properties of an 8-h Giant Metrewave Radio Telescope observation of pulsar B1822−09",
+          "distinction": "Identifies simultaneous precursor and interpulse emission during and outside switches in B1822−09, establishing a nearby precedent for briefly mixed modes. It tests component coexistence and modulation, without measuring whether delayed response area is preserved across short and long episodes."
+        },
+        {
+          "id": "doi:10.1111/j.1365-2966.2010.17114.x",
+          "first_author": "Kloumann",
+          "year": 2010,
+          "title": "On the long and short nulls, modes and interpulse emission of radio pulsar B1944+17",
+          "distinction": "Distinguishes short gaps in the observed beam from longer cessations of emission. The proposed contrast uses two emitting states, matches the excursion morphology, and integrates the second component after the first returns to baseline."
+        }
+      ]
+    },
+    "area": "Physics - neutron-star magnetospheres and pulsar radio emission"
+  },
+  "distinct_from_units": [
+    "Q-GEN-39"
+  ],
+  "statement_sha256": "422737e2aa6655f8a66ef5ea6d26b2f7c4c74378aad168a57a14ad906aa81aa5"
+}
