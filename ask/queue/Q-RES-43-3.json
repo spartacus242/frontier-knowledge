@@ -1,0 +1,58 @@
+{
+  "id": "Q-RES-43-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In clonal Coscinodiscus granii, do newly formed valves reproduce the angular pos",
+  "statement": "In clonal Coscinodiscus granii, do newly formed valves reproduce the angular positions of a founder valve's five–seven pore defects in descendants born a full division after the founder valve left their branch, beyond the recurrence expected from valve shape and radial pore packing?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a diatom inherit the locations of individual defects in its silica shell after the original shell half has passed to another descendant?",
+      "question": "In clonal Coscinodiscus granii, do newly formed valves reproduce the angular positions of a founder valve's five–seven pore defects in descendants born a full division after the founder valve left their branch, beyond the recurrence expected from valve shape and radial pore packing?",
+      "alternatives": [
+        "When a diatom lineage loses the original glass valve, does the next valve still reproduce the places where rows of pores ended on that ancestor?",
+        "Does radial packing determine only how many rows of pores must terminate at each radius, leaving a lineage-specific signal in the angles where those rows terminate?"
+      ],
+      "domain": "Biology - diatom morphogenesis and structural inheritance",
+      "motivation": "In C. granii, locally triangular rows of pores converge toward the valve center. Some rows must end. A termination has a recognizable pair of adjacent pores, one with five neighbors and the other with seven. Geometry explains the radial abundance and orientation of such defects without specifying every angular position. Recurrence at particular sites after the ancestral silica passes to the other branch would show that cells transmit spatial information finer than size or row count.",
+      "presuppositions": [
+        "Clonally related cells divide vegetatively, with each daughter inheriting one old valve and forming one new valve. The identities of new and inherited valves can be followed through successive divisions.",
+        "Five–seven defects can be resolved in the pore lattice of C. granii. Rotation, reflection between opposite faces, and changes in valve size must be tracked independently of the defect positions being compared.",
+        "Related and unrelated valves must be compared at comparable shape, local curvature, pore spacing and radial alignment. Inheritance of a particular defect, or a particular molecular carrier, is a possible result."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the spatial information that a dividing diatom passes to its descendants when it builds a new silica wall.",
+        "deletion_test": "Even if every publication and image vanished, each new valve would still have a particular arrangement of pores and a particular relationship to the valves of its ancestors.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Feofilova et al. (2022) found a concentration of polarized five–seven defects toward the centers of C. granii valves. Move: symmetry and its breaking. Rotating an ideal circular valve preserves the packing constraint while moving every individual defect. Why the question follows: independent assembly and transmission of positional information can give the same radial profile but predict different angular recurrence in descendants.",
+      "recommended_solving_method": "Method: Combine Feofilova et al.'s pore-neighbor mapping with lineage tracking and pulse labeling of newly deposited silica, as in Shirokawa and Shimada (2016). Needs: Live three-dimensional images through three successive divisions, with cell orientation tracked independently of defects. First result: Excess positional matches after a complete division without the founder valve would rule out independent assembly conditional on the measured geometry. AI progress: Partly. Feofilova et al.'s ETH Zurich data (handle 20.500.11850/532190) support calibration of random-rotation and geometry-matched controls. The lineage maps require new observations.",
+      "answer_criterion": "Register rotations and face reflections by tracking rim fiducials and which valve faces up in live three-dimensional images, independently of the defects. Follow the branch that physically separates from the founder valve, through its next complete division. Score only the fresh valves made at that division. Estimate the excess fraction lying within one local pore spacing of a mapped ancestral defect over a null preserving annular counts, valve contours and fixed anatomical landmarks. Use matched unrelated lineages and rotated maps as controls, and score the retaining branch separately. A reproducible excess establishes positional memory after loss of the original silica. Either an intervening generation's templated wall or inherited cytoplasmic organization could carry it. An upper 95% confidence bound below five percentage points limits transmission at this spatial scale. If smaller effects remain unresolved, report the interval.",
+      "nearest_work": "Feofilova et al. (2022) mapped defects in individual C. granii valves and reproduced their radial distribution with an assembly model. Shirokawa and Shimada (2016) tested parent–offspring resemblance in Cyclotella using family totals or averages for striae, central area, cell diameter and central processes. Tesson and Hildebrand (2010) imaged cytoskeletal associations with developing C. granii valves. The discriminating observation is the fate of individual angular positions after segregation of the original valve.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.2201014119",
+          "first_author": "Feofilova",
+          "year": 2022,
+          "title": "Geometrical frustration of phase-separated domains in Coscinodiscus diatom frustules"
+        },
+        {
+          "id": "doi:10.1098/rspb.2016.1632",
+          "first_author": "Shirokawa",
+          "year": 2016,
+          "title": "Cytoplasmic inheritance of parent–offspring cell structure in the clonal diatom Cyclotella meneghiniana"
+        },
+        {
+          "id": "doi:10.1371/journal.pone.0014300",
+          "first_author": "Tesson",
+          "year": 2010,
+          "title": "Extensive and Intimate Association of the Cytoskeleton with Forming Silica in Diatoms: Control over Patterning on the Meso- and Micro-Scale"
+        }
+      ]
+    },
+    "area": "Biology - diatom morphogenesis and structural inheritance"
+  },
+  "distinct_from_units": [
+    "Q-GEN-43"
+  ],
+  "statement_sha256": "845cee0ac311593a8e01a68b20c37c7c2df363c771b3f3cbaa51aac4a3a99ec7"
+}

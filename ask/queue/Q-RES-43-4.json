@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-43-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In vital posterior teeth with incomplete dentinal cracks, can changing dentinal ",
+  "statement": "In vital posterior teeth with incomplete dentinal cracks, can changing dentinal fluid flow shift sharp pain from biting to release at the same crack-face motion, as predicted by independently measured thresholds for inward and outward flow?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can the same cracked tooth switch from hurting on biting to hurting on release when the fluid pulse through its dentin changes?",
+      "question": "In vital posterior teeth with incomplete dentinal cracks, can changing dentinal fluid flow shift sharp pain from biting to release at the same crack-face motion, as predicted by independently measured thresholds for inward and outward flow?",
+      "alternatives": [
+        "Can a change in fluid flow at a fixed trajectory of cusp movement reverse which half of a bite hurts in the same cracked tooth?",
+        "When a tooth hurts as its crack closes, can the pain be transferred to opening by making only the opening pulse exceed the tooth's directional flow threshold?"
+      ],
+      "domain": "Medicine - endodontics and orofacial pain",
+      "motivation": "Cracked teeth can hurt during loading or on release. The usual account links pain to fluid displaced by crack motion, which leaves the motion and fluid signals synchronized. In human premolars, the pain threshold for outward flow through exposed dentin was lower than for inward flow. A directional threshold would explain how the same moving crack could produce opposite symptoms, while a response driven chiefly by deformation at the crack would remain tied to its motion.",
+      "presuppositions": [
+        "The target teeth have vital pulps, accessible incomplete dentinal cracks, and reproducible brief pain during a nonpropagating bite cycle. Loading and release can be separated in time.",
+        "Local flow direction and speed at crack-connected tubules can be reconstructed with independently checked spatial and temporal accuracy. Bulk motion of fluid in the pulp chamber alone cannot establish the direction at a specific crack.",
+        "Short duration-matched pressure pulses with the tooth unloaded can estimate directional thresholds. Whether those thresholds transfer to a flexing tooth is the hypothesis.",
+        "Changing pressure at a fluid-filled crack mouth can alter tubule flow without appreciably changing local crack-face displacement or strain. This separation must first be demonstrated in extracted teeth."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about what sets the timing of sharp pain when a natural tooth crack opens and closes during chewing.",
+        "deletion_test": "A tooth's dentinal fluid, moving crack faces and sensory endings still interact during a bite if every dental paper, chart and instrument record disappears.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Charoenlarp et al. (2007) found different pain thresholds for outward and inward flow across stationary exposed dentin in people. Move: pattern continuation. Carry that directional threshold to a moving, fluid-filled crack in the same tooth. Why the question follows: if the thresholds transfer, exchanging which phase crosses its threshold should move the pain from loading to release or vice versa even at fixed crack motion.",
+      "recommended_solving_method": "Method: Adapt Charoenlarp et al.'s paired in-vivo pain and post-extraction flow measurements, adding optical crack tracking and a pressure-controlled crack-mouth chamber. Needs: Bench validation, then consenting patients whose cracked teeth are already scheduled for extraction, with blinded within-tooth trials. First result: Demonstrate in extracted teeth that opposing pressure biases can shift the larger tubule-flow pulse between phases at matched crack motion. This rules out inseparability of the two signals in that preparation. AI progress: Partly. A fluid–structure model can identify pressure and loading combinations for bench testing. The sensory endpoint requires patients.",
+      "answer_criterion": "Calibrate duration-matched inward and outward thresholds through the stationary crack. During randomized repeated bite cycles, use a pressure bias that is painless on its own and reproduce the same local crack opening, closure and strain. Confirm the signed tubule-flow waveforms by replay in the same tooth after extraction, accounting for background flow from tooth compression. Compare trials where only loading crosses its corresponding threshold with trials where only release does. A within-tooth reversal of the phase-specific pain probabilities supports directional fluid gating. Persistence of the original painful phase despite verified threshold exchange challenges it. Estimate the reversal fraction and uncertainty across teeth. Trials with indistinguishable flow or altered mechanics cannot decide the question. Because extraction can change pulpal pressure and tissue compliance, report how uncertainty in the replay changes each phase's threshold classification. A reversal is diagnostic only for teeth in which the two classifications remain distinct over that uncertainty.",
+      "nearest_work": "Brännström (1986) already applied hydrodynamics to cracked-tooth symptoms. Paphangkorakit and Osborn (2000) measured fluid displacement on loading and unloading extracted incisors. Charoenlarp et al. (2007) related pain in human premolars to directional flow calibrated after extraction, using stationary exposed dentin. These precedents motivate a within-tooth phase reversal with crack motion held fixed. Neither the reported population-average thresholds nor the sign of bulk incisor fluid displacement supplies the answer for a moving crack.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.archoralbio.2006.12.014",
+          "first_author": "Charoenlarp",
+          "year": 2007,
+          "title": "Pain and the rate of dentinal fluid flow produced by hydrostatic pressure stimulation of exposed dentine in man"
+        },
+        {
+          "id": "doi:10.1016/S0003-9969(00)00090-X",
+          "first_author": "Paphangkorakit",
+          "year": 2000,
+          "title": "The effect of normal occlusal forces on fluid movement through human dentine in vitro"
+        },
+        {
+          "id": "doi:10.1016/S0099-2399(86)80198-4",
+          "first_author": "Brännström",
+          "year": 1986,
+          "title": "The hydrodynamic theory of dentinal pain: Sensation in preparations, caries, and the dentinal crack syndrome"
+        }
+      ]
+    },
+    "area": "Medicine - endodontics and orofacial pain"
+  },
+  "distinct_from_units": [
+    "Q-GEN-43"
+  ],
+  "statement_sha256": "591bf36d00debe08854240224c36f621c85054fe15e9163fe611d682433d27ca"
+}

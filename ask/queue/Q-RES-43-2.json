@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-43-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is there a universal C such that for every 0<ε<1/2 a randomized rule using only ",
+  "statement": "Is there a universal C such that for every 0<ε<1/2 a randomized rule using only the current unweighted intervals and a shared seed always schedules at least (1−ε) times the maximum number of jobs, while deletion of any one job changes the status of at most C/ε surviving jobs in expectation?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a schedule rebuilt from the current jobs match the stability of one that remembers which jobs it accepted?",
+      "question": "Is there a universal C such that for every 0<ε<1/2 a randomized rule using only the current unweighted intervals and a shared seed always schedules at least (1−ε) times the maximum number of jobs, while deletion of any one job changes the status of at most C/ε surviving jobs in expectation?",
+      "alternatives": [
+        "Can a history-independent choice of a near-maximum interval schedule attain worst-deletion sensitivity O(1/ε) under one common random seed?",
+        "For unweighted intervals, can fresh computation on either side of any deletion match the order of the best necessary change bound already forced by paths?"
+      ],
+      "domain": "Computer science — approximation algorithms and sensitivity of interval scheduling",
+      "motivation": "A dynamic scheduler can repair its existing solution with O(1/ε) changes per update. A rebuilt scheduler can recover the same current job set by many different update histories. It must choose one schedule for that set and seed that stays close to its choices on every neighboring set. A sharp bound would settle whether remembering prior commitments is essential to attaining the natural stability scale.",
+      "presuppositions": [
+        "Jobs have persistent distinct identifiers and nonempty, half-open intervals with rational endpoints. All jobs have value one. A feasible output is a set of pairwise disjoint jobs. The same identifier retains its interval across the deletion.",
+        "The rule Aε(I,R) depends only on the unordered input I and the seed R, sampled independently of I and of the deleted x. Both calls use the same R. For each I the approximation guarantee holds almost surely. The cost counts membership changes among jobs in I other than x. There is no running-time requirement."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the stability attainable by a schedule selected solely from the present interval set.",
+        "deletion_test": "After deletion of every paper, the interval families and scheduling rules would still determine the bound.",
+        "terminal_estimand": "Existence of a universal C/ε worst-deletion bound in expectation.",
+        "clauses": "Each instance is a finite set of jobs and one deletion. No clause (a)–(e) applies.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Bhore et al., Sections 2.1 and 3, maintain a near-maximum independent set of intervals using local exchanges of size O(1/ε). Move: presupposition inversion. Remove access to the previous set of accepted jobs, while allowing the algorithm to share randomness across inputs. Why the question follows: repairing each schedule locally need not select compatible schedules simultaneously for every deletion.",
+      "finite_check": "Consider 2k intervals [i,i+3/2), i=1,…,2k, whose intersection graph is a path. For εk<1, either endpoint deletion forces an exact schedule of k jobs. These two schedules use opposite parity classes. On the common 2k−2 internal jobs the two outputs disagree everywhere, so for every seed the two costs from the full input sum to at least 2k−2. One of the two fixed deletions therefore has expected cost at least k−1. Taking k of order 1/ε gives the lower bound.",
+      "answer_criterion": "A positive answer specifies a single map Aε for each ε and proves E[|(Aε(I,R) ∖ {x}) △ Aε(I ∖ {x},R)|] ≤ C/ε simultaneously as a bound for every I and x∈I. A negative answer shows that for every C there is an ε for which every qualifying rule violates the bound on some input and deletion. The constant is independent of the size, overlap depth and interval lengths.",
+      "nearest_work": "Bhore et al. repair the previously chosen independent set. Kumabe and Yoshida, Corollary 3.2, average over the deleted job and minimize the transportation cost separately for each pair of output distributions. Their counterexample for worst-case sensitivity uses a high-weight job. Konrad and Zamaraev, Section 6, partition interval graphs using well-spaced vertices and prove an approximation and a distributed round bound. These guarantees leave open how many accepted jobs change under the single shared seed here.",
+      "recommended_solving_method": {
+        "method": "Try choosing the separators of Konrad and Zamaraev’s interval algorithm by persistent random priorities, then solve the intervening pieces exactly. Bound the number of accepted jobs in pieces whose separator changes after deletion.",
+        "needs": "A coupling proof, or a family forcing conflicting choices for neighboring inputs. Small endpoint-order instances can be exhausted on a laptop.",
+        "first_result": "A matching upper bound on all proper interval graphs would settle the case in which no interval strictly contains another.",
+        "ai_progress": "Partly. An agent can search small families and verify proposed separator rules."
+      },
+      "sources": [
+        {
+          "id": "arxiv:2007.08643",
+          "title": "Dynamic Geometric Independent Set",
+          "year": 2020,
+          "first_author": "Bhore"
+        },
+        {
+          "id": "arxiv:2111.02657",
+          "title": "Average Sensitivity of Dynamic Programming",
+          "year": 2021,
+          "first_author": "Kumabe"
+        },
+        {
+          "id": "doi:10.1016/j.tcs.2022.04.047",
+          "title": "Distributed minimum vertex coloring and maximum independent set in chordal graphs",
+          "year": 2022,
+          "first_author": "Konrad"
+        }
+      ]
+    },
+    "area": "Computer science — approximation algorithms and sensitivity of interval scheduling"
+  },
+  "distinct_from_units": [
+    "Q-GEN-43"
+  ],
+  "statement_sha256": "09f593c0858309853129384ab8f3c4e895cc99aa30390e7c3ee5f58ed4975c0b"
+}

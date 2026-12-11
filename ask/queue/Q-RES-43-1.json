@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-43-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: If the same uniform parking function on n spots is run in two independently shuf",
+  "statement": "If the same uniform parking function on n spots is run in two independently shuffled arrival orders, do the two deficits (n+1−D₁)/(n+1)^(2/3) and (n+1−D₂)/(n+1)^(2/3), where Dᵢ is the largest displacement in run i, converge jointly to independent copies of their common marginal limit?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does the worst parking delay still remember the preferred spots after the cars are reshuffled?",
+      "question": "If the same uniform parking function on n spots is run in two independently shuffled arrival orders, do the two deficits (n+1−D₁)/(n+1)^(2/3) and (n+1−D₂)/(n+1)^(2/3), where Dᵢ is the largest displacement in run i, converge jointly to independent copies of their common marginal limit?",
+      "alternatives": [
+        "Does conditioning on the multiplicity of each preferred spot leave the limiting distribution of the largest displacement unchanged in probability?",
+        "On the scale of Petersson’s limit law, does knowing the largest displacement in one parking order tell us anything about the largest displacement after a fresh shuffle of the same cars?"
+      ],
+      "domain": "Mathematics — probabilistic combinatorics and random allocation",
+      "motivation": "The preferred spots fix the total displacement exactly. They leave the largest displacement free to vary with the order of arrival. Petersson’s limit theorem describes an extreme delay averaged over both sources of randomness. Whether it also predicts that delay for a typical fixed collection of preferred spots is a different question about how random congestion forms.",
+      "presuppositions": [
+        "Start with a uniform ordered list among the classical parking functions of length n. Each car parks at the first free spot at or to the right of its preference. Displacement counts spots passed. Every permutation of a successful list succeeds.",
+        "Independently permute the n labeled cars twice and start each run with all spots empty. The common multiset inherits the law of the original list. In particular, multisets receive probability proportional to their number of distinct orderings. Exchangeability preserves the one-run law in each run."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which fluctuations in extreme parking delays persist when the preferred spots are held fixed.",
+        "deletion_test": "After deletion of every paper, uniform parking functions and permutations would still determine the joint law.",
+        "terminal_estimand": "Factorization of the two-copy limit law.",
+        "clauses": "Each observation is a coupled pair of parking functions. No clause (a)–(e) applies.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Petersson established a nondegenerate limit for the deficit of the largest displacement at scale n^(2/3). Move: limits. Keep the same random collection of preferred spots in two runs and take that limit after independently shuffling both arrival orders. Why the question follows: the one-run law averages over the collection as well as over order, so it need not describe what happens at a typical fixed collection.",
+      "finite_check": "The order (1,1,2) gives maximum displacement 1, while (1,2,1) gives 2. This rules out exact permutation invariance. It does not resolve dependence at the growing fluctuation scale. At n=7, enumerate the 262,144 successful ordered lists and group them by their sorted entries. With D the maximum displacement, the one-run probability of D≥4 is 23827/65536. If a group contains b lists and a meet the threshold, it contributes a²/(262144b) to the paired probability. Summing gives 15441533/55050240, about 0.14831 above the squared marginal. A finite excess cannot decide the limit.",
+      "answer_criterion": "Write M for the multiset and Fₙ(t|M) for the conditional distribution function of one scaled deficit. Joint convergence to the product is equivalent to Var[Fₙ(t|M)] → 0 for every continuity point of Petersson’s limit: conditional independence makes this variance exactly the excess joint probability at (t,t), and Cauchy–Schwarz controls unequal thresholds. A positive limsup for one such variance disproves factorization.",
+      "nearest_work": "Petersson finds the one-run maximum law using the largest block of occupied cells. Elder et al. average individual marginal displacements over orders for fixed preferences and prove invariance of their sum. Aguilar-Fraga et al., Theorem 3.7, count one-run outcomes under a common displacement cap. None of these stated results evaluates a second moment of the conditional distribution over preference multisets.",
+      "recommended_solving_method": {
+        "method": "Retain the preference counts when decomposing by the last car, following Aguilar-Fraga et al., Theorem 3.7. Analyze the resulting conditional tail probabilities on Petersson’s scale.",
+        "needs": "A joint asymptotic argument. Exact counting for small n can test candidate recursions on a laptop.",
+        "first_result": "A positive lower bound on the variance along a subsequence at one fixed continuity point would disprove independence.",
+        "ai_progress": "Partly. An agent can enumerate conditional tails and verify recursions against exact results."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1017/S0963548312000582",
+          "title": "The Maximum Displacement for Linear Probing Hashing",
+          "year": 2013,
+          "first_author": "Petersson"
+        },
+        {
+          "id": "doi:10.46298/dmtcs.13113",
+          "title": "Cost-sharing in Parking Games",
+          "year": 2024,
+          "first_author": "Elder"
+        },
+        {
+          "id": "doi:10.46298/dmtcs.12598",
+          "title": "Interval and ℓ-interval Rational Parking Functions",
+          "year": 2024,
+          "first_author": "Aguilar-Fraga"
+        }
+      ]
+    },
+    "area": "Mathematics — probabilistic combinatorics and random allocation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-43"
+  ],
+  "statement_sha256": "1f0408ae5282c7b83677f8a30428f3113361a87a392476ae8d9934cacd32541f"
+}

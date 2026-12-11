@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-43-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When two columns of aqueous alumina form successive ice lenses at slightly diffe",
+  "statement": "When two columns of aqueous alumina form successive ice lenses at slightly different rates in separate steady temperature gradients, can a shared resistance to water inflow make new lenses appear at a stable phase difference, and what lag does it select?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a shared water supply synchronize the formation of ice lenses in two freezing sediments?",
+      "question": "When two columns of aqueous alumina form successive ice lenses at slightly different rates in separate steady temperature gradients, can a shared resistance to water inflow make new lenses appear at a stable phase difference, and what lag does it select?",
+      "alternatives": [
+        "Can the water drawn by one freezing colloid coordinate when another forms its next layer of ice?",
+        "Do slightly detuned ice-lens trains lock to a common frequency and recover a reproducible relative phase when their only connection is a resistive water supply?"
+      ],
+      "domain": "Physics - directional solidification and porous-media flow",
+      "generation_method": "Cross-field transplant",
+      "derivation": "Seed: Anderson and Worster (2012) observed recurrent cracklike ice lenses in slowly frozen aqueous alumina. Move: apply the phase-locking question from fluid-interface oscillators to two such growing fronts whose warm ends draw water through a shared hydraulic resistance. Why the question follows: a lens consumes liquid as it grows, so a change in its demand can alter the other front's pore-water pressure during a lens cycle.",
+      "motivation": "An ice lens is a layer of nearly particle-free ice that opens inside a freezing sediment. One-dimensional theories can explain a regular succession of lenses in one column. They leave open whether independent patches of a freezing bed can set each other's timing through their water supply. A reproducible lag would identify a route to coherent or alternating episodes of lens formation without a crack spreading between patches. A quantitative null would bound the reach of that mechanism in a material used to model frost heave and freeze-casting.",
+      "presuppositions": [
+        "Use the low-speed, cracklike lens regime of concentrated alumina, with the same initial dispersion in both columns. Count the birth of each new transverse lens from its earliest visible point if it subsequently spans at least half the column width.",
+        "Separate temperature controllers, translation stages and load supports isolate the fronts. Their only designed connection is liquid flow through a particle-retaining warm-end feed on each column. The cold ends can heave against separate fixed loads.",
+        "Adjust the constant pulling speeds until uncoupled mean lens frequencies differ by 5–10% and both event trains persist. Measure warm-end pressure and inflow in both columns to establish pressure transmission at lens-cycle frequencies.",
+        "The test concerns locking in a finite, calibrated range of hydraulic resistance. If lensing stops in either column, record suppression as a distinct outcome."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether water transport between freezing regions couples the timing of ice segregation.",
+        "deletion_test": "Two freezing sediments supplied by the same water would have definite lens-initiation times and pressure histories even if all measurements and publications disappeared.",
+        "result": "Pass"
+      },
+      "recommended_solving_method": {
+        "method": "Adapt the single-cell imaging experiment of Anderson and Worster (2012) to two columns. Compare common and separate constant-head feeds with matched mean branch pressure and matched resistance to each column's own flow.",
+        "needs": "Two directional-freezing cells, independent drives, pressure and flow sensors, a hydraulic manifold and time-lapse imaging.",
+        "first_result": "After shifting one column's phase, reproducible return to the former lag only with the common feed would demonstrate coupling at that setting.",
+        "ai_progress": "Partly. Two copies of the Anderson–Worster (2014) model coupled through a pressure node could predict a locking range. Its existence in the material requires measurements."
+      },
+      "answer_criterion": "Compare common-feed resistance at 0.1, 1 and 10 times the resistance of one identical branch line with separately supplied controls at each setting. Randomize initial phases and assign fresh column pairs to conditions. A locked trial has one lens per column per cycle with no slips for 30 cycles. Shift one front by a quarter cycle using a brief speed pulse and restore its original speed. After at most ten transient cycles, require another 30 slip-free cycles, with the lag in at least 27 of each block's 30 cycles within 0.1 cycle of the first block's circular mean. Measure lag from event times and report its circular interval across pairs, including multiple attracting lags if observed. A simultaneous 95% lower confidence bound above zero on the shared-minus-separate difference in locking probability at any setting supports hydraulic locking. Upper bounds below 0.20 at all three settings exclude a 20-percentage-point increase there. Other intervals are inconclusive. Report pressure transfer and lens suppression alongside these probabilities. Estimate lag separately for each repeatable state. Test common temperature or drive fluctuations as an alternative explanation using the independent feeds with the same drive settings.",
+      "nearest_work": "Anderson and Worster (2012, low-speed images and Movies S1/S4) followed the onset and growth of lenses in a single alumina dispersion. Their 2014 model coupled one lens train to viscous flow through its compacted particles. Um et al. (2020, Fig. 1) found in-phase and alternating droplet breakup at a double T junction. Breakup involves deformable fluid interfaces meeting in a channel. A lens opens in a compacting solid scaffold, and its demand for liquid is transmitted through that scaffold. The droplet result therefore supplies neither a lag nor a guarantee of locking for ice. Searches for frost heave, rhythmic ice banding, coupled freezing fronts, hydraulic competition, and synchronization did not identify a test of two lens trains connected only at the water feed.",
+      "sources": [
+        {
+          "id": "doi:10.1021/la303458m",
+          "title": "Periodic Ice Banding in Freezing Colloidal Dispersions",
+          "first_author": "Anthony M. Anderson",
+          "year": 2012
+        },
+        {
+          "id": "doi:10.1017/jfm.2014.500",
+          "title": "Freezing colloidal suspensions: periodic ice lenses and compaction",
+          "first_author": "Anthony M. Anderson",
+          "year": 2014
+        },
+        {
+          "id": "doi:10.1038/s41467-020-18930-7",
+          "title": "Phase synchronization of fluid-fluid interfaces as hydrodynamically coupled oscillators",
+          "first_author": "Eujin Um",
+          "year": 2020
+        }
+      ]
+    },
+    "area": "Physics - directional solidification and porous-media flow"
+  },
+  "distinct_from_units": [
+    "Q-GEN-43"
+  ],
+  "statement_sha256": "83077c02f5aae530638277994bf9c23dc052f56724808bc04bf46b72fad0a84e"
+}
