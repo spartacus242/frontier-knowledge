@@ -1,0 +1,209 @@
+{
+  "unit": "Q-GEN-35",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 14964838,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in probabilistic combinatorics, string algorithms, migration biology, clinical vision and porous-media physics",
+    "text": "The tree question asks whether one random choice can serve every connected spanning subgraph at once. Pairwise couplings work, but two deletion paths can reach the same graph and must agree there. We tested a proposed construction for the complete graph on four vertices by counting its 96 equally weighted outcomes. For each of its 38 connected spanning subgraphs, every allowed tree occurred equally often, and the inclusion condition held on every outcome. This gives an example rather than a general construction. For the string question we checked every possible single-bit change in two Christoffel words by sorting cyclic rotations, then reproduced the run counts independently by repeatedly doubling the lengths of ranked prefixes. These finite counts leave the proposed uniform bounds open.\n\nThe monarch question links a larva's light schedule to its first adult flight direction. Adult clock-shift controls establish the scale of a meaningful rotation, and consistent flight bearings in the larval groups are necessary to interpret it. In the stroke question, an object is seen in the intact visual field and removed before the eyes move. Comparing recall of its orientation at a particular place with recognition of the orientation alone tests which kind of memory the eye-movement detour affects.\n\nFor trapped gas, the proposed experiment looks for a pressure pulse and a second bubble crossing a constriction while water still separates the bubbles. A nearby model shows that a change in gas occupancy can trigger another capillary event. Requiring separation and bounding solute travel help distinguish those mechanisms. For each question we compared the underlying object and proposed test to the ledger index and to nearby publications. Uncertainty about earlier equivalent formulations remains for the follow-up literature reviews."
+  },
+  "started": "2026-12-11T01:59:52Z",
+  "finished": "2026-12-11T02:08:51Z",
+  "candidates": [
+    {
+      "question": "For every finite connected simple graph G, can uniform spanning trees T_H of all connected spanning subgraphs H of G be sampled jointly so that T_K ∩ E(H) ⊆ T_H almost surely for every pair H ⊆ K?",
+      "alternatives": [
+        "Can uniform tree measures on all connected spanning subgraphs of a fixed graph share one probability space on which deleting any edge retains every surviving tree edge?",
+        "Are the complements E(H) ∖ T_H of uniform spanning trees realizably monotone under subgraph inclusion, meaning that a single coupling makes all these complements grow by inclusion as edges are added?"
+      ],
+      "domain": "Mathematics - probabilistic combinatorics and uniform spanning trees",
+      "motivation": "Lyons's domination theorem for nested cycle spaces couples the complements for each nested pair, and these couplings can be joined along any fixed chain of deletions. In a branching family, two deletion orders can reach the same subgraph. Fill and Machida show that pairwise monotonicity can fail to admit a joint realization for general measures on a diamond. A graph-specific answer would establish whether exact uniform sampling can retain every surviving tree edge under all deletion orders with a single assignment of trees.",
+      "presuppositions": [
+        "All graphs are finite, undirected and unweighted. Each subgraph has the full vertex set and remains connected. Its marginal assigns equal probability to every spanning tree.",
+        "The family contains one random tree per subgraph. A single event of probability one must satisfy every inclusion. The coupling may use arbitrary dependence."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which joint probability laws exist for the spanning trees of nested finite graphs.",
+        "deletion_test": "The finite sets of trees, their uniform probabilities and all edge inclusions would persist if every paper and protocol vanished.",
+        "result": "Pass"
+      },
+      "derivation": "Seed. projection onto nested cycle spaces gives stochastic domination for two tree complements (Lyons, Theorem 6.2). Move. presupposition inversion, dropping the restriction to one comparison or one deletion chain. This matters because different chains must assign the same tree to their common endpoint.",
+      "finite_check": "For K4 on vertices 0,1,2,3, choose the edge order (01,02,03,12,13,23) with probability 1/4 or (01,02,12,13,23,03) with probability 3/4, uniformly relabel the vertices, and use that order for Kruskal's algorithm on every H. Direct enumeration over 24 relabelings, with the second choice counted three times, gives each spanning tree of H exactly 96/τ(H) occurrences on all 38 connected spanning subgraphs, where τ(H) is the number of spanning trees. Fixed edge priorities guarantee the required edge inclusions.",
+      "recommended_solving_method": "Use the marginal equations to test small graph families with overlapping cycles. An AI agent can exploit graph symmetries to search for a rational separating inequality or an exact mixture of compatible tree assignments. A proof for arbitrary graphs would need a construction or structural theorem.",
+      "sources": [
+        {
+          "id": "doi:10.1007/s10240-003-0016-0",
+          "first_author": "Lyons",
+          "year": 2003,
+          "title": "Determinantal probability measures"
+        },
+        {
+          "id": "doi:10.1214/aop/1008956698",
+          "first_author": "Fill",
+          "year": 2001,
+          "title": "Stochastic monotonicity and realizable monotonicity"
+        }
+      ],
+      "answer_criterion": "Prove existence for every finite connected simple graph, or exhibit one graph whose uniform marginals violate a necessary condition for a joint law, for example an exact infeasibility certificate for the finite marginal equations."
+    },
+    {
+      "question": "For a primitive binary Christoffel word of length n with p ones (1 ≤ p ≤ n/2), is the expected number of runs in its cyclic Burrows–Wheeler transform after one uniformly located bit flip bounded above and below by universal positive constants times 1 + d(n,p), where d counts the divisions in Euclid's algorithm?",
+      "alternatives": [
+        "Does the Euclidean algorithm's division count predict, up to universal constant factors, the position-averaged run count after one substitution in every primitive binary Christoffel word?",
+        "For the lower mechanical word with coprime length n and minority count p, does summing the cyclic BWT run counts of its n one-bit substitutions give Θ(n(1 + d(n,p))) uniformly over p and n?"
+      ],
+      "domain": "Computer science - string algorithms and sensitivity of compressed text representations",
+      "motivation": "Mantaci, Restivo and Sciortino characterize binary words whose cyclic Burrows–Wheeler transform has two runs, including the primitive Christoffel words. Giuliani and colleagues show that a single specified substitution in even-order Fibonacci words can produce a logarithmic number of runs. This leaves open how many runs an edit at a typical position creates across the two-run class. The Euclidean division count measures the number of stages in the word's continued-fraction construction and can stay small even for a long word. A uniform bound would identify the structural parameter governing expected loss of compression under a single random substitution.",
+      "presuppositions": [
+        "Take integers n ≥ 2 and 1 ≤ p ≤ n/2 with gcd(n,p) = 1. Use w[i] = floor((i+1)p/n) − floor(ip/n), 0 ≤ i < n. Rotation of w leaves the distribution in the question unchanged.",
+        "Choose one index uniformly from 0 through n−1 and replace its bit by its complement. Sort all n rotations lexicographically with 0 < 1 and concatenate their last bits. Count maximal contiguous equal-bit runs in the resulting linear column. There is no terminal symbol and equal rotations have equal last bits.",
+        "Start Euclid's algorithm at (n,p) and count every remainder division through the final zero remainder. The constants must be independent of both integers."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how many runs survive or are created in the Burrows–Wheeler transform of a binary word when a uniformly chosen bit is flipped.",
+        "deletion_test": "The words, edit neighborhoods, sorted rotations and run counts are defined by finite arithmetic and would have the same values if the research record disappeared.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: flipping a specified bit of an even-order Fibonacci word increases the number of runs from two to logarithmic in its length (Giuliani et al.). Move: pattern continuation from the all-ones continued-fraction pattern to arbitrary quotient sequences. Why the question follows: averaging over the edit location tests whether the number of recursive levels exposed by a typical edit controls the effect.",
+      "finite_check": "Sorting rotations separately after each possible flip gives run counts 4, 6, 8 with multiplicities 3, 6, 4 at (n,p) = (13,5). At (89,34) it gives 6, 8, 10, 12 with multiplicities 6, 31, 40, 12. The unedited transform has two runs in both cases.",
+      "recommended_solving_method": "An AI agent can enumerate flip locations for continued fractions with the same depth and widely varying quotients, then group the positions by which standard factors contain the edit. Bounds on the mean number of newly separated blocks per Euclidean stage could prove the estimate, while a family with exceptional quotients could disprove it.",
+      "sources": [
+        {
+          "id": "doi:10.1016/S0020-0190(02)00512-4",
+          "first_author": "Mantaci",
+          "year": 2003,
+          "title": "Burrows–Wheeler transform and Sturmian words"
+        },
+        {
+          "id": "doi:10.1007/s00224-024-10212-9",
+          "first_author": "Giuliani",
+          "year": 2025,
+          "title": "Bit Catastrophes for the Burrows-Wheeler Transform"
+        }
+      ],
+      "answer_criterion": "Prove uniform two-sided bounds on the exact average divided by 1 + d(n,p), or construct an infinite family on which that ratio tends to zero or is unbounded."
+    },
+    {
+      "question": "In wild-derived eastern monarchs from autumn broods, does a six-hour difference in larval dawn shift the mean bearing on the first adult flight under a common sun by at least half the shift produced by a six-hour adult clock change, when no daily cue intervenes after the larval stage?",
+      "alternatives": [
+        "If sibling caterpillars experience dawn six hours apart and complete metamorphosis in constant darkness and temperature, do their first sun-guided adult headings differ in the direction and by at least half the angle seen after shifting adult dawn?",
+        "How much of the heading rotation induced by a six-hour clock shift in adult fall monarchs can a six-hour shift confined to caterpillar life produce before the emerging butterflies experience another dawn?"
+      ],
+      "domain": "Biology - insect migration and developmental chronobiology",
+      "motivation": "An adult monarch uses time of day to keep a migratory bearing as the sun moves. Froy and colleagues shifted the light cycle of newly formed pupae and shifted the hour of adult emergence. Merlin and colleagues connected adult flight direction to clocks in the antennae. Those results establish two different clock outputs on opposite sides of emergence. They leave open how early in life the compass can acquire its phase. A carryover would link larval timekeeping to adult navigation across metamorphosis. A tight upper bound in butterflies with a functioning compass would limit the role of larval light history in determining their initial bearing.",
+      "derivation": "Seed: Illuminating a newly formed monarch pupa on a shifted cycle shifts the timing of emergence (Froy et al., 2003). Move: trace the acquisition of daily phase backward one life stage and forward into a different behavior, sun-guided flight. Why the question follows: a clock that times emergence and a compass that steers the adult can acquire their time signals at different developmental stages.",
+      "presuppositions": [
+        "Split each wild-derived family between otherwise identical larval schedules, with equal day length, spectrum and light dose. Switch both groups together during overlapping darkness before any individual pupates. Hold temperature and husbandry constant without a daily timing cue through emergence and the test. Record pupation and emergence times individually.",
+        "Flight must be measurable before post-emergence entrainment. Use a predetermined age range after wing expansion and the same external test time, UV-transmitting sky geometry and magnetic field. Balance chamber, family, age and test date. Use separate age-matched siblings re-entrained to the two adult schedules to measure the signed reference rotation in the same setup.",
+        "Rearing and darkness may suppress directed flight. Report participation and circular concentration in every arm. A missing or disoriented cohort cannot supply a mean-bearing contrast. Carryover could pass through the timing of pupation or emergence, so a positive result would not identify a continuous oscillator or its tissue."
+      ],
+      "recommended_solving_method": "Split autumn-brood siblings across the two schedules and compare their first directions in a common flight simulator. An agent can plan the circular analysis and estimate precision from adult reference flights. The larval contrast requires new animals.",
+      "depth": {
+        "object_test": "The answer would be a fact about when a monarch acquires the time reference for its migratory bearing.",
+        "deletion_test": "Monarchs undergoing metamorphosis would still fix the answer.",
+        "terminal_estimand": "The signed first-flight heading shift induced by larval dawn, relative to the adult clock-shift response.",
+        "clauses": "Each row is a butterfly. Its remembered light history and flight direction are biological properties.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1084874",
+          "first_author": "Froy",
+          "year": 2003,
+          "title": "Illuminating the Circadian Clock in Monarch Butterfly Migration"
+        },
+        {
+          "id": "doi:10.1126/science.1176221",
+          "first_author": "Merlin",
+          "year": 2009,
+          "title": "Antennal Circadian Clocks Coordinate Sun Compass Orientation in Migratory Monarch Butterflies"
+        }
+      ],
+      "answer_criterion": "Take one mean heading per butterfly during its first sustained flight and give each family equal weight. Let B be the signed angular contrast between larval schedules and A the contrast between adult schedules, oriented so the expected adult shift is positive. Use a predeclared angular branch to handle wraparound at 180 degrees. Estimate B/A with a family-clustered 95% interval. Require the 95% lower bound for A to exceed 30 degrees, a nonzero resultant length in each larval arm (95% region for its mean flight vector excludes the origin), and comparable flight participation before interpreting the ratio. An interval wholly above 0.5 supports substantial carryover; one wholly within ±0.5 bounds it below half the adult effect. A wholly negative interval below −0.5 establishes a substantial reversed effect. If a larval arm fails to orient, it has no interpretable bearing even if the adult controls orient. Otherwise report the estimate and uncertainty. Antennal clock phase in separate unexposed siblings could localize a behavioral null."
+    },
+    {
+      "question": "In adults with stable homonymous hemianopia after occipital stroke, does recall of an object's orientation at its original location fall selectively when two eye movements briefly place that now-empty location in the blind field between seeing the object and being cued to recall it?",
+      "alternatives": [
+        "With the same object seen and the same location tested in the intact field, does a brief detour of its remembered position through the blind hemifield increase confusion between its orientation and a neighboring object's orientation?",
+        "Does a stroke-related blind field interrupt the memory linking an object's form to its place when neither the object nor its probe was ever shown there?"
+      ],
+      "domain": "Medicine - neuro-ophthalmology and visual function after stroke",
+      "motivation": "Ritchie and colleagues found that a prime shown in the blind field could improve detection at its expected sighted-field position after a saccade. Zerr and colleagues found that healthy observers could retain orientation information tied to locations across eye movements. The corresponding clinical problem arises when someone notices several objects, looks away, then needs to know which object occupied a particular place. If briefly moving an already-seen location into the blind field weakens that association, a visual field defect can impair scene memory even where initial sight and final access are intact. Preserved recall would constrain explanations of scanning difficulty that require an intact visual map at each intermediate fixation.",
+      "derivation": "Seed: In hemianopia, sensory information can facilitate detection at a world location carried from the blind field into the sighted field by one eye movement (Ritchie et al., 2012). Move: reverse the direction and close the route, putting a location into the deficit only while the display is blank. Why the question follows: arrival of a weak signal in intact cortex does not establish survival of an already encoded feature-location association during a detour through impaired visual space.",
+      "presuppositions": [
+        "Map each patient's binocular field and exclude spatial neglect and unstable fixation. Present four bars with different, randomly assigned orientations at sighted locations. Remove all bars before randomly cueing one of two rehearsed two-saccade routes by sound; patients cannot know the route at encoding. Use gaze tracking to verify the intermediate positions and keep the display blank there.",
+        "Both routes share a start point and a distinct common endpoint. Match duration and saccade amplitude, counterbalance directions and lesion sides, and verify comparable landing error. Choose positions so a designated item's former location enters the dense field defect on only one route. Include other locations that stay in the sighted field on both routes. Apply identical geometries to age-matched controls.",
+        "At final fixation a sighted spatial cue selects the item unpredictably. The observer chooses its orientation from two centrally displayed alternatives, the target and the orientation from another location. Random orientations limit verbal recoding. The contrast identifies a behavioral cost of the detour and cannot by itself locate the storage circuit. Interleave a second test type revealed only after the final fixation: choose between a previously shown orientation from the designated location and a novel foil without indicating any location. Match baseline difficulty. This measures retention of the same feature without requiring the observer to remember where it was."
+      ],
+      "recommended_solving_method": "A gaze-tracked clinical experiment can compare the two blank-interval routes within observers. An agent can design counterbalanced trajectories and model precision. Individual visual-field maps and new patient observations are needed.",
+      "depth": {
+        "object_test": "The answer would be a fact about visual memory for a seen object's form and place after occipital stroke.",
+        "deletion_test": "Stroke survivors' visual systems would still fix the answer.",
+        "terminal_estimand": "Excess loss of location-specific orientation recall from a blind-field detour.",
+        "clauses": "Each row is a person's memory trial. The outcome concerns retention of scene information during changes of gaze.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.neuropsychologia.2012.02.006",
+          "first_author": "Ritchie",
+          "year": 2012,
+          "title": "Trans-saccadic priming in hemianopia: Sighted-field sensitivity is boosted by a blind-field prime"
+        },
+        {
+          "id": "doi:10.1038/s41598-017-16156-0",
+          "first_author": "Zerr",
+          "year": 2017,
+          "title": "Remapping high-capacity, pre-attentive, fragile sensory memory"
+        }
+      ],
+      "answer_criterion": "For the designated locations, estimate the within-person change in correct choices from the all-sighted route to the blind-field detour. Subtract the route change at always-sighted locations, then subtract the analogous contrast in controls assigned the same geometries. Define a positive value as an excess loss. With the baseline sighted-route accuracy above 65% (chance 50%), an observer-clustered 95% interval wholly above five percentage points establishes a location-specific recall cost of that size. Attribute the loss specifically to binding only if the corresponding route contrast for location-free recognition lies within ±5 points and recognition accuracy is above chance in both arms. A parallel decline in recognition leaves feature loss as an explanation. An interval contained in ±5 points bounds the cost below that margin. A comparably precise opposite sign establishes facilitation. Report remaining intervals as unresolved."
+    },
+    {
+      "question": "In a sealed, water-wet pore network undergoing Ostwald ripening, can the sudden passage of one nitrogen bubble through a pore throat cause a second, gas-disconnected bubble to cross a throat through a pressure transient in the intervening water?",
+      "alternatives": [
+        "When the first bubble in a ripening pore network jumps, how much does that jump change the probability that a separate bubble crosses its own capillary barrier before dissolved gas can travel between the two?",
+        "Can a capillary rearrangement spread from one trapped bubble to another through water alone during ripening, and does damping the pressure transient suppress the second crossing?"
+      ],
+      "domain": "Physics - capillary dynamics and multiphase flow in porous media",
+      "motivation": "Chai and colleagues imaged trapped CO2 reconnecting during a 58-hour interval without imposed flow. Li and colleagues resolved millisecond bursts and rapid water motion across many pores during forced drainage. Laku and colleagues model one capillary event triggering another when gas changes the number of occupied throats at a pore. Here a water-filled path separates the source and receiver throughout. A water-borne pressure pulse could therefore let one trapped bubble rearrange another during passive ripening. Its presence would identify a fast route by which separated bubbles change which pores contain gas, even while diffusion sets the slow rate of gas exchange.",
+      "derivation": "Seed: Chai et al. observed reconnection of trapped gas during passive ripening. Move: presupposition inversion, dropping the assumption that separate bubbles communicate only by exchanging dissolved gas on the timescale of a throat crossing. Why the question follows: a jump releases interfacial energy into the shared water while the bubbles themselves can remain separate.",
+      "presuppositions": [
+        "Use a sealed, rigid glass network with a continuous water phase, trapped nitrogen, a stable temperature and no imposed pressure gradient. A growing source bubble occasionally passes a constriction as dissolved nitrogen redistributes.",
+        "Source and receiver remain separated by at least one fully water-filled pore throughout the observation. A receiver crossing changes which pore contains gas and persists after the water pressure relaxes.",
+        "Matched water paths can have different resistance to rapid flow but comparable diffusive conductance. Measure both responses independently and match the source jump volume and the receiver's initial distance from its capillary threshold."
+      ],
+      "answer_criterion": "In paired networks, compare the probability of a lasting receiver crossing immediately after a source jump for a path that transmits the pulse and one that attenuates it. Subtract each network's crossing probability in equally long, jump-free windows matched for receiver curvature, growth rate and ripening time. Use a window covering the measured pressure pulse but shorter than one hundredth of L²/D, where L is the minimum water-path separation and D the dissolved nitrogen diffusivity. Bound solute advection using water tracers. Evidence for triggering requires a positive excess with a 95% interval above zero, a measured pressure transient at the receiver of the appropriate sign, and no gas contact. An upper 95% limit below five extra crossings per 100 source jumps bounds the effect at that sensitivity. Failure to distinguish pulse transmission or to bound solute arrival leaves the mechanism unresolved.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether energy released by one trapped bubble can carry another across a capillary barrier through their shared water during passive ripening.",
+        "deletion_test": "Removing all publications and protocols leaves the bubbles, their capillary barriers and their hydraulic coupling intact. Whether a second bubble moves in response to the first still has a physical answer.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1021/acs.est.5c06424",
+          "first_author": "Chai",
+          "year": 2025,
+          "title": "Pore-Scale Imaging to Quantify the Evolution and Reduction in Trapped CO2 due to Ostwald Ripening"
+        },
+        {
+          "id": "doi:10.3389/frwa.2021.710370",
+          "first_author": "Li",
+          "year": 2021,
+          "title": "Pore-Scale Dynamics of Liquid CO2–Water Displacement in 2D Axisymmetric Porous Micromodels Under Strong Drainage and Weak Imbibition Conditions: High-Speed μPIV Measurements"
+        },
+        {
+          "id": "arxiv:2604.06581",
+          "first_author": "Laku",
+          "year": 2026,
+          "title": "Modeling Ostwald Ripening Dynamics in Porous Microstructures"
+        }
+      ],
+      "recommended_solving_method": "Image both bubbles and the intervening water at high speed in paired glass micromodels, measuring local pressure and the displacement of water tracers during each jump. Simulation can identify geometries with matched diffusion and different pressure responses, but the proposed contrast requires a physical measurement."
+    }
+  ]
+}
