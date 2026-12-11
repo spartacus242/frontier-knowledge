@@ -1,0 +1,127 @@
+{
+ "unit": "Q-RES-10-3",
+ "handle": "spartacus242",
+ "statement_sha256": "0af298d4336d43a99f3cba90194d7deea12433823c466179658fcb1a159c82f0",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 150000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T00:17:45Z",
+ "finished": "2026-12-11T00:20:39Z",
+ "gate0": {
+  "canonical": "During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within the same patient?",
+  "presuppositions": [
+   "People in the subacute phase after stroke can practise a skill with the paretic hand and show measurable overnight retention of it, varying from night to night within a patient.",
+   "Sleep spindles can be measured separately over the sensorimotor cortex of each hemisphere in these patients, and the spindle measure over the injured hemisphere is comparable with that over the other side.",
+   "Spindle activity over one hemisphere is related to consolidation of a skill learned with the opposite hand, so that a hemisphere-specific relation is plausible.",
+   "The side difference in spindle activity varies enough within a patient across nights to be modelled at fixed bilateral mean."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the recovering human brain: whether sleep-dependent retention of a skill practised with the paretic hand is tied to spindle activity of the lesioned hemisphere more than to that of the intact one.",
+   "deletion_test": "Yes. Which hemisphere's sleep activity goes with what the patient retains is a property of the patient's physiology, not of the recording or scoring conventions, though the measure depends on them.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A cohort of adults with a first unilateral subcortical ischaemic stroke, in the subacute phase, each trained on equivalent sequences with the paretic hand on several evenings and retested the next morning, with sleep EEG over homologous sensorimotor sites on every such night. The answer is the within-patient coefficient relating retention to N2 spindle density over the injured hemisphere, the coefficient for the opposite hemisphere, and their difference with its uncertainty, adjusted as the candidate specifies and with an untrained sequence as a specificity control, replicated in an independent cohort.",
+  "presupposition_status": "(1) FLAGGED, only partly established. The evidence I opened that sleep supports offline motor learning after stroke is in chronic stroke and mostly with the less affected hand: Siengsukon and co-authors (2015, doi:10.3389/fneur.2015.00225) used the ipsilesional hand in 20 people more than six months after stroke, and a systematic review (Frange and co-authors 2023, doi:10.1055/s-0043-1772805) found the impaired arm tested in two of seven studies and one study in the acute phase. Whether paretic-hand retention in the subacute phase is sleep-dependent is what the SMiLES study is now collecting data on. (2) FLAGGED. In five patients two to three days after stroke, Simpson and co-authors found spindles and other sleep oscillations markedly asymmetric between perilesional and opposite electrodes, with medication as a confounder. A lower spindle count over the injured side may reflect damaged tissue or altered signal and not less consolidation-related activity, so equal units on the two sides cannot be assumed; restricting to subcortical strokes helps for cortex but, in my own judgment and not from a source, lesions of thalamus or internal capsule may themselves alter spindle generation on that side. (3) Established in healthy adults: Nishida and Walker found that the spindle difference between the learning and non-learning hemisphere, and neither hemisphere alone, correlated with offline improvement. In rats with cortical stroke, Kim and co-authors (2022, doi:10.1016/j.celrep.2022.110426) related perilesional spindle coupling to next-day reach performance, with no contralesional recording. (4) Not established; no source I opened reports night-to-night variation of spindle laterality in a patient."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "stroke sleep spindles ipsilesional hemisphere motor skill overnight consolidation paretic hand offline learning",
+    "returned": "Siengsukon 2015, Backhaus 2018 on naps after stroke, a 2023 review, a 2024 EEG-fMRI study in healthy adults, the SMiLES protocol, Kim 2022 in rats"
+   },
+   {
+    "query": "Siengsukon Boyd sleep enhances off-line motor learning after stroke spindles EEG hemisphere",
+    "returned": "Siengsukon 2015 in several copies and the Simpson 2023 pilot on laterality of sleep oscillations after stroke"
+   },
+   {
+    "query": "\"Lateralized sleep spindle activity predicts overnight motor skill retention after stroke\"",
+    "returned": "the obvious title; no such paper, only Simpson 2023, Siengsukon 2015 and a trial registration on naps"
+   },
+   {
+    "query": "sleep spindle asymmetry affected versus unaffected hemisphere stroke motor recovery spindle density interhemispheric subacute",
+    "returned": "Simpson 2023 and its preprint; no study relating the asymmetry to a motor outcome"
+   },
+   {
+    "query": "sleep spindles predict motor recovery subacute stroke EEG spindle density affected hemisphere rehabilitation outcome longitudinal patients",
+    "returned": "Simpson 2023 again, a conference abstract on sleep EEG after stroke, one 2025 article not opened"
+   },
+   {
+    "query": "local sleep spindles contralateral motor cortex trained hand offline gains unilateral motor learning spindle lateralization healthy adults C3 C4",
+    "returned": "Nishida and Walker 2007, Baena 2024, a 2025 paper on spindles in regions engaged by motor learning (not opened)"
+   },
+   {
+    "query": "within-subject repeated nights stroke rehabilitation wearable EEG sleep spindles motor learning paretic hand overnight retention trial registered",
+    "returned": "the SMiLES protocol and registration, a registration on acoustic cueing in slow-wave sleep for stroke rehabilitation (not opened)"
+   },
+   {
+    "query": "Kim Ganguly \"Recovery of consolidation after sleep following stroke\" spindles slow oscillations perilesional contralesional human translation",
+    "returned": "Kim and co-authors 2022 in Cell Reports (already opened in the eScholarship copy), its preprint, and Simpson 2023 as the only human follow-up; no human study with a retention measure"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.3389/fneur.2023.1243575",
+     "first_author": "Simpson",
+     "year": 2023,
+     "title": "Disturbed laterality of non-rapid eye movement sleep oscillations in post-stroke human sleep: a pilot study"
+    },
+    "unit_of_analysis": "five hospitalised patients with middle cerebral artery stroke recorded two to three days after onset, and three healthy subjects from a public data set",
+    "endpoint": "density of slow oscillations, delta waves and spindles at perilesional electrodes relative to opposite-hemisphere electrodes, as a laterality index",
+    "comparator": "the opposite hemisphere within patient, and healthy subjects",
+    "estimand": "hemispheric asymmetry of sleep oscillations after stroke",
+    "difference": "It measures the laterality the candidate needs, including spindles, and finds it disturbed (spindle index about 1.65 against about 1.05 in healthy subjects). It has no motor or memory measure at all, which its authors state as a limitation; the patients are acute and mostly cortical, on sedative or antiepileptic drugs, with one or two nights each. It describes the predictor and says nothing about retention."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1136/bmjopen-2023-077442",
+     "first_author": "Weightman",
+     "year": 2024,
+     "title": "Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating sleep-dependent consolidation of motor sequence learning in the context of recovery after stroke"
+    },
+    "unit_of_analysis": "up to 150 adults recruited within seven days of a stroke affecting the upper limb, assessed at about one and six months",
+    "endpoint": "overnight consolidation of a serial reaction time task performed with the paretic arm at about one month; arm function at six months",
+    "comparator": "between-patient differences in sleep measured by actigraphy, and in a subset by portable low-density EEG over three nights",
+    "estimand": "association of sleep at one month with consolidation and with later arm function, consolidation as mediator; exploratory association of consolidation with spindle density and slow oscillation and spindle coupling",
+    "difference": "A protocol without results, due to end in 2027. It has the candidate's population, hand and outcome, and plans spindle metrics, but consolidation is measured on one night per patient, so the comparison is between patients, and the planned EEG analysis takes whole-night metrics without regard to hemisphere. Its data, if the device has electrodes over both sensorimotor areas, which the protocol does not state, could give a between-patient version of the answer."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1371/journal.pone.0000341",
+     "first_author": "Nishida",
+     "year": 2007,
+     "title": "Daytime Naps, Motor Memory Consolidation and Regionally Specific Sleep Spindles"
+    },
+    "unit_of_analysis": "26 healthy right-handed adults trained on a finger-tapping sequence with the left hand; 14 napped with polysomnography",
+    "endpoint": "offline improvement from morning training to evening test",
+    "comparator": "spindle density and power at the central electrode over the learning hemisphere minus that over the non-learning hemisphere",
+    "estimand": "correlation across subjects between the hemispheric spindle difference and offline improvement (r = 0.65 for density)",
+    "difference": "It is the finding that makes the candidate reasonable: the side difference in spindles, and neither side alone, tracked consolidation of a one-handed skill. It is in healthy young adults, in a nap, between subjects, with no lesion. After stroke the learning hemisphere is the damaged one, and paretic-hand movement can recruit the intact hemisphere, so the direction of the relation is not predictable from this result."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "If retention follows injured-hemisphere spindles specifically, sleep monitoring during rehabilitation should be lateralised, whole-scalp spindle counts would understate the relation, and interventions that boost spindles or their coupling could be aimed at one side. If it follows the intact hemisphere, or neither more than the other, that would say consolidation of paretic-hand skill in this phase leans on contralesional or bilateral circuits, which bears on the debate about the role of the intact hemisphere in recovery.",
+  "audience": "Stroke rehabilitation researchers, sleep and memory researchers, and groups developing sleep-targeted stimulation for recovery.",
+  "fecundity": "The same contrast for coupling of spindles to slow oscillations, which the rat work points to; for cortical strokes; for the chronic phase; for the less affected hand as a within-patient control; and whether shifting spindle laterality by stimulation or cueing changes retention.",
+  "anchoring": "Anchored in opened sources for each link: disturbed spindle laterality after stroke in humans, an ongoing cohort measuring paretic-arm consolidation and spindles, the laterality and consolidation relation in healthy adults, and perilesional spindle coupling tracking recovery in rats."
+ },
+ "solving_method": {
+  "method": "Extend the SMiLES design (evening training on a sequence task with the paretic arm, morning retest, portable EEG at home for several nights) in the two ways the candidate requires: train and retest on every recorded night with counterbalanced equivalent sequences, and use electrodes over both sensorimotor areas so that the Nishida and Walker difference measure can be computed, here as injured minus intact side. Analyse nights within patients with a mixed model. The laterality index of Simpson and co-authors and the slow oscillation coupling measures of Kim and co-authors are natural secondary predictors.",
+  "needs": "a clinic (subacute stroke patients, repeated home or ward sleep EEG with bilateral central electrodes, a motor learning task)",
+  "first_result": "A between-patient estimate from an existing cohort with one consolidation night each and bilateral central EEG: the correlation of retention with the side difference in spindle density. It would show whether the effect is large enough to be worth the repeated-night design and which direction it takes; it could not separate stable patient differences such as lesion size from the night-to-night relation the candidate asks about.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent cannot collect the data. It could search for open post-stroke polysomnography with motor learning outcomes and bilateral central channels and run the between-patient analysis, and could check whether the SMiLES device records from both hemispheres; I did not find such open data in this unit."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A clinical neuroscientist who studies sleep and motor recovery after stroke.",
+  "text": "The candidate asks whether, in the subacute phase after a unilateral subcortical stroke, overnight retention of a skill practised with the paretic hand depends more on spindle activity over the injured hemisphere than over the intact one, analysed within patients across repeated training nights. I ran eight searches, including the title such a paper would carry, and opened eight sources. I found no study that relates hemisphere-specific spindles to overnight motor retention after stroke. The three nearest are these. Simpson and co-authors (Frontiers in Neurology 2023) show in five acute patients that spindles and slower sleep oscillations are strongly asymmetric between perilesional and opposite electrodes, with no behavioural measure. The SMiLES protocol (Weightman and co-authors, BMJ Open 2024) is a running cohort of up to 150 patients that measures overnight consolidation of a paretic-arm sequence task at about one month and, in a subset, spindle density from a portable low-density EEG; it measures consolidation once per patient and plans no analysis by hemisphere, and has no results yet. Nishida and Walker (PLoS ONE 2007) show in healthy adults that the spindle difference between the learning and non-learning hemisphere, and neither side alone, correlated with offline improvement of a one-handed sequence (r = 0.65). I rated novelty Medium: each ingredient exists and a cohort is collecting most of the needed measurements, but the lateralised, within-patient question has not been posed. I recommend Proceed with two flags. First, sleep-dependent retention with the paretic hand in the subacute phase is not yet established; the published stroke evidence is mainly chronic and with the less affected hand. Second, a spindle count over the injured hemisphere may be lower for reasons unrelated to consolidation, so the two sides are not in equal units, and the candidate's adjustment for the bilateral mean does not remove that. Limits of this unit: I read every source through a summarising fetch tool, not line by line, so statements that a paper does not contain something mean it was not in what I read; the SMiLES protocol does not state its EEG channels in the part read; a 2025 paper on regional spindles and motor learning and one 2025 stroke article appeared in results and were not opened; the remark that thalamic or capsular lesions may alter spindle generation is my own and unsourced."
+ }
+}
