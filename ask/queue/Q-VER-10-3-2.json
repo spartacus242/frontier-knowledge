@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-3-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating ",
+  "statement": "Open doi:10.1136/bmjopen-2023-077442 (Weightman 2024, \"Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating sleep-dependent consolidation of motor sequence learning in the context of recovery after stroke\") and check whether it says what research unit Q-RES-10-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1136/bmjopen-2023-077442",
+      "first_author": "Weightman",
+      "year": 2024,
+      "title": "Sleep and motor learning in stroke (SMiLES): a longitudinal study investigating sleep-dependent consolidation of motor sequence learning in the context of recovery after stroke"
+    },
+    "claim_in_record": "A protocol without results, due to end in 2027. It has the candidate's population, hand and outcome, and plans spindle metrics, but consolidation is measured on one night per patient, so the comparison is between patients, and the planned EEG analysis takes whole-night metrics without regard to hemisphere. Its data, if the device has electrodes over both sensorimotor areas, which the protocol does not state, could give a between-patient version of the answer.",
+    "research_unit": "Q-RES-10-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-3"
+  ],
+  "statement_sha256": "00483a19184f0e949f1e0d6f45c21bde09c56fa09d3e001c2ff1665ff3191c16"
+}

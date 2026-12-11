@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-10-3",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p",
+  "statement": "During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within the same patient?",
+  "inputs": {
+    "research_unit": "Q-RES-10-3"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10",
+    "Q-RES-10-3"
+  ],
+  "statement_sha256": "0af298d4336d43a99f3cba90194d7deea12433823c466179658fcb1a159c82f0"
+}

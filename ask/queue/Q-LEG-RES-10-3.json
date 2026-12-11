@@ -1,0 +1,24 @@
+{
+  "id": "Q-LEG-RES-10-3",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Research: During subacute stroke rehabilitation, does overnight retention of a practiced p",
+  "statement": "Read the records of unit Q-RES-10-3 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within the same patient?",
+  "inputs": {
+    "reviewed_unit": "Q-RES-10-3",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-RES-10-3/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-10"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-RES-10-3"
+  ],
+  "statement_sha256": "c25eb1e1dab4a5bd05a3b7c6c77c634f7f4dd0a6399bfba3890d4c5ba07e43b7"
+}

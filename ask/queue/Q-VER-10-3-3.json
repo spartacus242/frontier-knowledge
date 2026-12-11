@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-3-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Daytime Naps, Motor Memory Consolidation and Regionally Specific Sleep Spindles",
+  "statement": "Open doi:10.1371/journal.pone.0000341 (Nishida 2007, \"Daytime Naps, Motor Memory Consolidation and Regionally Specific Sleep Spindles\") and check whether it says what research unit Q-RES-10-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1371/journal.pone.0000341",
+      "first_author": "Nishida",
+      "year": 2007,
+      "title": "Daytime Naps, Motor Memory Consolidation and Regionally Specific Sleep Spindles"
+    },
+    "claim_in_record": "It is the finding that makes the candidate reasonable: the side difference in spindles, and neither side alone, tracked consolidation of a one-handed skill. It is in healthy young adults, in a nap, between subjects, with no lesion. After stroke the learning hemisphere is the damaged one, and paretic-hand movement can recruit the intact hemisphere, so the direction of the relation is not predictable from this result.",
+    "research_unit": "Q-RES-10-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-3"
+  ],
+  "statement_sha256": "89bcfd7bf4bf105da1889c82729292ad6f6087ad0e63395a425e6bb5297f80e8"
+}

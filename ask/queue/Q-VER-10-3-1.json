@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-3-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Disturbed laterality of non-rapid eye movement sleep oscillations in post-stroke",
+  "statement": "Open doi:10.3389/fneur.2023.1243575 (Simpson 2023, \"Disturbed laterality of non-rapid eye movement sleep oscillations in post-stroke human sleep: a pilot study\") and check whether it says what research unit Q-RES-10-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.3389/fneur.2023.1243575",
+      "first_author": "Simpson",
+      "year": 2023,
+      "title": "Disturbed laterality of non-rapid eye movement sleep oscillations in post-stroke human sleep: a pilot study"
+    },
+    "claim_in_record": "It measures the laterality the candidate needs, including spindles, and finds it disturbed (spindle index about 1.65 against about 1.05 in healthy subjects). It has no motor or memory measure at all, which its authors state as a limitation; the patients are acute and mostly cortical, on sedative or antiepileptic drugs, with one or two nights each. It describes the predictor and says nothing about retention.",
+    "research_unit": "Q-RES-10-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-3"
+  ],
+  "statement_sha256": "b39d3c268c3386361404ffe1157ee5e6b026e588928924f5fcca4b3663d5547b"
+}
