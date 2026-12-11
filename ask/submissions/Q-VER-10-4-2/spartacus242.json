@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-4-2",
+  "handle": "spartacus242",
+  "statement_sha256": "1d541a4c5759107f453a6ea656e68dab1239e4875021eb3f04e92214e0117ce5",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2333823,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A musculoskeletal radiologist or osteoarthritis epidemiologist",
+    "text": "The same knee was scanned twice during one session, first at rest and then after ten minutes of axial loading at half body weight. On a coronal image at the middle of the tibial plateau, the reader measured the distance between the cartilage margin and the edge of the meniscal body. Cartilage thus supplied a landmark. The cartilage-loss evidence in the discussion came from other cohorts. Table 2 establishes the within-grade results, while the separate comparison across grades (p = 0.38) leaves open whether the loading response varies with disease severity."
+  },
+  "started": "2026-12-11T09:14:29Z",
+  "finished": "2026-12-11T09:17:11Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Original published article, open full-text PDF via PubMed Central: https://pmc.ncbi.nlm.nih.gov/articles/PMC4906039/pdf/",
+  "locus": "Sections 2.2–2.3 and Figure 2 (loading and distance measurement), Table 2 and sections 3.2–3.3 (medial extrusion, overall and by radiographic grade), and section 4 (discussion of cartilage loss).",
+  "quote": "The differences in medial meniscus extrusion between loading and unloading remained statistically significant across KL scores 0, 1 and 3.",
+  "finding": "Supports",
+  "note": "Table 2 gives mean medial meniscal extrusion of 1.0 mm unloaded and 1.8 mm loaded in 143 participants (p < 0.0001). The within-grade comparisons met the paper’s significance threshold at Kellgren–Lawrence grades 0, 1 and 3. The article reports no surface coverage map, measured cartilage outcome or longitudinal follow-up.",
+  "citation": {
+    "id": "doi:10.1016/j.ejro.2016.05.002",
+    "first_author": "Patel",
+    "year": 2016,
+    "title": "Loaded versus unloaded magnetic resonance imaging (MRI) of the knee: Effect on meniscus extrusion in healthy volunteers and patients with osteoarthritis"
+  }
+}
