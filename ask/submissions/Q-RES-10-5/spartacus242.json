@@ -1,0 +1,129 @@
+{
+ "unit": "Q-RES-10-5",
+ "handle": "spartacus242",
+ "statement_sha256": "d7b76e309646fb3e7d2191bde7553e17d2db73b3006c92bf40fca88cf01360f6",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 140000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T16:17:40Z",
+ "finished": "2026-12-11T16:23:15Z",
+ "gate0": {
+  "canonical": "Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric?",
+  "presuppositions": [
+   "A frictional sphere packing at fixed confining pressure, sheared repeatedly and symmetrically in the xy plane at amplitude A, reaches a stationary cyclic response, and that trained state carries a memory of A that a later sweep of xy probe amplitudes can read as a change of slope in residual particle displacement near A.",
+   "The same training leaves a contact-normal fabric with a deviatoric part aligned with the training shear, measurably above untrained controls, and a single symmetric xz cycle of amplitude B reduces both signals gradually enough with B/A that each has a half-height crossing that can be located."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about trained granular packings: whether the amplitude-selective response and the mean contact orientation left by training are lost at the same transverse strain or at different ones.",
+   "deletion_test": "Yes. Which of the two survives a larger transverse excursion is a property of the packing; imaging or simulation only reveals it.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Replicate packings trained at amplitude A in xy, each given one symmetric xz cycle of amplitude B and returned to zero strain, with B/A spanning from well below to well above 1. For each B, one set of replicas gives the amplitude-memory signal (slope change near A in residual displacement against xy probe amplitude) and a separate set gives the projection of the contact-normal tensor on its trained deviatoric direction, both expressed as a fraction of the trained excess over untrained controls. The answer is the pair of half-height values of B/A with uncertainties, at two system sizes. Amplitude memory crossing first answers yes; fabric first, coincident crossings, or no crossing for either answers no or limits the question.",
+  "presupposition_status": "(1) Supported in part, in systems that differ from the candidate's. Lindeman trained two-dimensional packings of about 35 low-friction hydrogel spheres with five shear cycles at 5% and read the training strain as a cusp in particle displacement against readout amplitude, absent in untrained packings. Benson and co-authors trained about 20,000 acrylic spheres under a fixed top weight by cyclic compression of one wall, with matching soft-sphere simulations, and read the trained amplitude as a dip in mean displacement whose strength depended on the static friction coefficient. Neither is a symmetric simple shear of frictional spheres in three dimensions with a slope-change readout, so the exact readout the candidate names is an extrapolation. (2) The fabric half is not established in what I read. None of the three opened papers measures a contact-normal tensor; Benson and co-authors mention contact networks only as a possible store, and Padamata and Keim infer structural anisotropy from viscosity. That cyclic symmetric training at small amplitude leaves a fabric excess large enough to track is assumed, and symmetric cycling could leave it near zero. (3) On the transverse cycle: Lindeman shows that a memory trained along one shear mode is not visible when read along a nearly orthogonal mode, and that the order of mixed cycles matters; a single transverse cycle of varied amplitude followed by a readout along the original direction was not seen in what I read."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "orthogonal shear cycle erase memory of shear amplitude cyclically trained granular packing contact fabric",
+    "returned": "Lindeman's multi-dimensional memory paper (preprint and Soft Matter version), Benson 2021, Adhikari and Sastry on memory in sphere assemblies, an adhesive suspension memory paper"
+   },
+   {
+    "query": "memory of shear direction cyclically sheared jammed packing transverse shear readout amplitude memory",
+    "returned": "Lindeman again, Padamata and Keim 2025 on direction and amplitude memory in a suspension, a marginal-stability training paper, the Keim review of memory formation in matter"
+   },
+   {
+    "query": "granular experiment memory formation cyclic shear amplitude readout residual displacement frictional particles",
+    "returned": "Benson 2021, Lindeman, Paulsen 2014 on sheared suspensions, a 2024 review of mechanical memories; none with a transverse erasing cycle"
+   },
+   {
+    "query": "fabric anisotropy evolution orthogonal shear reversal granular DEM \"contact fabric\" cyclic shear direction change memory erased",
+    "returned": "soil-mechanics DEM studies of fabric under cyclic and multidirectional loading and a 2009 two-dimensional cyclic shear experiment; none framed as memory of a trained amplitude"
+   },
+   {
+    "query": "Benson Peshkov Richardson Losert \"Memory in three-dimensional cyclically driven granular material\" Physical Review E doi",
+    "returned": "the NSF repository entry (Physical Review E 103, issue 6) and the arXiv versions"
+   },
+   {
+    "query": "memory encoded in contact fabric anisotropy cyclic shear frictional granular simulation amplitude memory \"fabric\" readout",
+    "returned": "the same memory papers and one 2026 preprint not opened; no study pairing a fabric measure with an amplitude readout"
+   },
+   {
+    "query": "shear jammed granular \"orthogonal\" shear fabric tensor fragile state response perpendicular shear direction simulation frictional spheres",
+    "returned": "shear-jamming and fragile-state papers on fabric under shear reversal; none on trained amplitude memory"
+   },
+   {
+    "query": "single transverse shear cycle erases amplitude memory amorphous solid simulation \"orthogonal\" direction cyclic shear training erasure threshold",
+    "returned": "Padamata and Keim, elasto-plastic model papers on cyclic training, Adhikari and Sastry; no transverse-cycle erasure threshold"
+   },
+   {
+    "query": "does orthogonal shear erase amplitude memory before contact fabric anisotropy in trained granular packing",
+    "returned": "Lindeman, Padamata and Keim, a 2025 meeting abstract on sequence-dependent memory, a colloidal gel paper on orthogonal memories; nothing stating the candidate's comparison"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1039/d5sm00470e",
+     "first_author": "Lindeman",
+     "year": 2025,
+     "title": "Multi-dimensional memory in low-friction granular materials"
+    },
+    "unit_of_analysis": "two-dimensional packings of about 35 hydrogel spheres in a box whose shape can be sheared along two nearly orthogonal modes",
+    "endpoint": "particle displacement from the trained configuration after each readout cycle, plotted against readout amplitude; a cusp marks a memory",
+    "comparator": "training along one mode against the other, mixed against alternating two-mode training, and untrained packings",
+    "estimand": "presence and position of the cusp for each pairing of training path and readout path",
+    "difference": "The nearest: it trains in one shear direction and involves a second. But the second direction is used to read out or to co-train, not as a single erasing cycle of varied amplitude followed by a readout along the first; there is no contact measurement, the particles are low-friction and few, and no erasure threshold is reported."
+   },
+   {
+    "citation": {
+     "id": "arxiv:2010.04150",
+     "first_author": "Benson",
+     "year": 2020,
+     "title": "Memory in 3D cyclically driven granular material"
+    },
+    "unit_of_analysis": "about 20,000 acrylic spheres under a fixed top weight, imaged in index-matched fluid, with soft-sphere simulations including static, rolling and twisting friction",
+    "endpoint": "mean translational and rotational displacement after one cycle, against probe amplitude",
+    "comparator": "probe amplitudes below and above the trained one, and static friction coefficients of 0.05, 0.2 and 0.5 in simulation",
+    "estimand": "the dip in translational displacement at the trained amplitude and its dependence on friction",
+    "difference": "It shows that a three-dimensional frictional packing at fixed pressure holds a readable amplitude memory, the candidate's first presupposition. The drive is cyclic compression along one axis, there is no second direction, and contacts are discussed as a possible store but no fabric tensor is reported."
+   },
+   {
+    "citation": {
+     "id": "arxiv:2510.11825",
+     "first_author": "Padamata",
+     "year": 2025,
+     "title": "Memories of amplitude and direction coexist and compete in non-Brownian suspensions"
+    },
+    "unit_of_analysis": "a non-Brownian suspension of PMMA spheres at 30% volume fraction in a concentric-cylinder shear cell",
+    "endpoint": "viscosity during steady-shear readout in each sense, giving an asymmetry measure for direction and a feature at the training strain for amplitude",
+    "comparator": "oscillatory training amplitudes from 0.2 to 2 after steady shear in one sense, ending along or against the readout direction",
+    "estimand": "how the directional imprint and the amplitude memory each vary with training amplitude",
+    "difference": "The nearest in logic: two kinds of memory, one directional and one of amplitude, are followed together and found to compete, with the directional one erased at large training amplitude. It is a dilute suspension, not a packing under pressure; direction means the sense of shear in one plane, not an orthogonal plane; and structure is inferred from viscosity, not from contacts."
+   }
+  ],
+  "novelty": "Medium"
+ },
+ "gate3": {
+  "consequence": "If the amplitude memory is lost at smaller transverse strain than the fabric excess, the memory cannot be carried by mean contact orientation alone and must sit in finer features such as specific contacts near sliding or particle positions; coincident thresholds would allow a fabric-based description of the trained state. Either result constrains continuum models that use a fabric tensor as the only internal variable.",
+  "audience": "Groups working on memory in driven disordered matter, granular experimentalists with three-dimensional imaging, and modellers of cyclic loading in granular mechanics.",
+  "fecundity": "The same comparison for rotations against translations, which Benson and co-authors found to behave differently; for the transverse plane yz as well as xz; for many small transverse cycles against one large one; and for frictionless spheres, where the fabric excess may be absent.",
+  "anchoring": "Anchored in three opened sources: a cusp readout of trained shear amplitude that is direction-specific (Lindeman), a friction-dependent amplitude memory in a three-dimensional packing at fixed pressure (Benson), and two competing memories followed together in a suspension (Padamata). The fabric presupposition has no anchor in what I read."
+ },
+ "solving_method": {
+  "method": "Discrete-element simulation first: periodic frictional spheres at fixed pressure with a strain tensor that can be driven in xy and xz independently, trained at A until residual displacement per cycle is stationary, then one xz cycle at each B, then either a parallel sweep of xy probe amplitudes on copies or a fabric measurement. Simulation removes the need for separate destructive replicas because a state can be copied. An experiment in the style of Benson and co-authors, with a cell that shears in two planes, would follow.",
+  "needs": "a simulation (a discrete-element code with rolling and sliding friction and stress-controlled boundaries, a few tens of thousands of grains, some hundreds of training cycles for each replica and size)",
+  "first_result": "For one friction coefficient and one size, whether training at A leaves any fabric excess over untrained controls at zero strain. If it does not, the comparison has no second signal and the question must be restated with another structural measure.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent with an open discrete-element code and modest computing could run the simulation arm and the controls. It cannot run the imaging experiment, and the simulation result would depend on the contact model chosen."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A soft-matter physicist who studies memory in cyclically driven disordered materials.",
+  "text": "The candidate takes a packing of frictional spheres trained by many shear cycles of one amplitude A in one plane, applies a single shear cycle of amplitude B in a perpendicular plane, and asks which is lost at smaller B: the amplitude-selective response to a later probe in the original plane, or the excess of contact orientations aligned with the training shear. I ran nine searches and opened three papers, one of them in both its preprint and its published form. Lindeman's experiment on about 35 low-friction hydrogel spheres in two dimensions is the closest: training along one shear mode gives a cusp at the training strain when read along the same mode and no cusp when read along a nearly orthogonal one, and the order of mixed cycles matters. Benson and co-authors show a friction-dependent amplitude memory in about 20,000 acrylic spheres under a fixed weight, driven by cyclic compression in one direction only. Padamata and Keim follow a directional imprint and an amplitude memory together in a sheared suspension and find that they compete. In what I read, nobody applies one transverse cycle of varied size and then reads the original memory, and nobody measures a contact-normal tensor alongside an amplitude readout. I grade novelty Medium, not High, because Lindeman's two-direction design sits one step from the candidate and my search was limited to what a web search returns; soil-mechanics simulations of fabric under multidirectional cyclic loading exist and I did not open them. The weak point is the second presupposition: that symmetric cyclic training leaves a measurable fabric excess at zero strain is assumed by the candidate and not shown in any source I opened, and by symmetry it could be small. I therefore recommend proceeding with a first step that tests exactly that, in simulation, before the two thresholds are compared. The published version of the Benson paper is in Physical Review E volume 103; I cite the arXiv version because that is the identifier I could confirm."
+ }
+}
