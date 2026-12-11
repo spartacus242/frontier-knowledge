@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-5-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Multi-dimensional memory in low-friction granular materials",
+  "statement": "Open doi:10.1039/d5sm00470e (Lindeman 2025, \"Multi-dimensional memory in low-friction granular materials\") and check whether it says what research unit Q-RES-10-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1039/d5sm00470e",
+      "first_author": "Lindeman",
+      "year": 2025,
+      "title": "Multi-dimensional memory in low-friction granular materials"
+    },
+    "claim_in_record": "The nearest: it trains in one shear direction and involves a second. But the second direction is used to read out or to co-train, not as a single erasing cycle of varied amplitude followed by a readout along the first; there is no contact measurement, the particles are low-friction and few, and no erasure threshold is reported.",
+    "research_unit": "Q-RES-10-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-5"
+  ],
+  "statement_sha256": "aa594b6c8a10e8295782d2ba004e60aa6b818695fba715660d18c605ce89dd70"
+}

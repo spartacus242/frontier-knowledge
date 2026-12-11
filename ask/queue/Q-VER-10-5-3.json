@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-5-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Memories of amplitude and direction coexist and compete in non-Brownian suspensi",
+  "statement": "Open arxiv:2510.11825 (Padamata 2025, \"Memories of amplitude and direction coexist and compete in non-Brownian suspensions\") and check whether it says what research unit Q-RES-10-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:2510.11825",
+      "first_author": "Padamata",
+      "year": 2025,
+      "title": "Memories of amplitude and direction coexist and compete in non-Brownian suspensions"
+    },
+    "claim_in_record": "The nearest in logic: two kinds of memory, one directional and one of amplitude, are followed together and found to compete, with the directional one erased at large training amplitude. It is a dilute suspension, not a packing under pressure; direction means the sense of shear in one plane, not an orthogonal plane; and structure is inferred from viscosity, not from contacts.",
+    "research_unit": "Q-RES-10-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-5"
+  ],
+  "statement_sha256": "473c537d8506197c3f391c90e00da7e39e7564b6196b94f5f249f719d6237087"
+}

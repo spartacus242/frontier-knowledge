@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-10-5-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Memory in 3D cyclically driven granular material",
+  "statement": "Open arxiv:2010.04150 (Benson 2020, \"Memory in 3D cyclically driven granular material\") and check whether it says what research unit Q-RES-10-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:2010.04150",
+      "first_author": "Benson",
+      "year": 2020,
+      "title": "Memory in 3D cyclically driven granular material"
+    },
+    "claim_in_record": "It shows that a three-dimensional frictional packing at fixed pressure holds a readable amplitude memory, the candidate's first presupposition. The drive is cyclic compression along one axis, there is no second direction, and contacts are discussed as a possible store but no fabric tensor is reported.",
+    "research_unit": "Q-RES-10-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-10-5"
+  ],
+  "statement_sha256": "cb5580cb827c7c7de731e018908d245e83ced5dbcbfdd4b8cd6507749a3bdca4"
+}

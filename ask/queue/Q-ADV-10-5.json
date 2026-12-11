@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-10-5",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: Does an orthogonal shear cycle erase a cyclically trained granular packing's mem",
+  "statement": "Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric?",
+  "inputs": {
+    "research_unit": "Q-RES-10-5"
+  },
+  "distinct_from_units": [
+    "Q-GEN-10",
+    "Q-RES-10-5"
+  ],
+  "statement_sha256": "d7b76e309646fb3e7d2191bde7553e17d2db73b3006c92bf40fca88cf01360f6"
+}
