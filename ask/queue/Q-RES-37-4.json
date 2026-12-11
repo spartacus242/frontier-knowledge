@@ -1,0 +1,72 @@
+{
+  "id": "Q-RES-37-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After jammed disks with direction-independent friction are trained around a clos",
+  "statement": "After jammed disks with direction-independent friction are trained around a closed path in two shear strains and brought to rest, does reversing the training path reverse a bulk difference between clockwise and counterclockwise probe work that remains proportional to loop area as the probe shrinks?",
+  "inputs": {
+    "candidate": {
+      "question": "After jammed disks with direction-independent friction are trained around a closed path in two shear strains and brought to rest, does reversing the training path reverse a bulk difference between clockwise and counterclockwise probe work that remains proportional to loop area as the probe shrinks?",
+      "alternatives": [
+        "Can the sense in which two shear strains were cycled be read from the work done on a resting packing of circular grains by an arbitrarily small loop in the same two strains?",
+        "In a stopped, stress-matched packing of rough disks, does the part of the first quasistatic probe work that changes sign with both training and probe direction have a finite nonzero small-loop coefficient?"
+      ],
+      "domain": "Physics - granular matter and the mechanics of frictional solids",
+      "motivation": "A packing can remember the order of two shears. A stronger memory would persist in its incremental mechanics after the drive ends, even when the last loading direction and the conventional measures of stress and contact orientation agree. This would give constitutive models a reason to retain the handedness of loading history. A signal confined to finite excursions would instead place that memory in the onset of rearrangements.",
+      "presuppositions": [
+        "Use initially isotropic, bidisperse circular disks with the same friction law in either sliding direction, at a packing fraction that remains jammed throughout the cycle.",
+        "The shear coordinates are the two independent area-preserving distortions of a plane. The prescribed cell shape traces a closed loop with no accumulated rotation of the boundaries.",
+        "Opposite training loops can finish with an identical short, straight return to the reference shape. Compare ensembles at matched packing fraction, measured stress tensor and second-rank contact-orientation tensor after motion has decayed.",
+        "Use independent repackings for each first probe. The bulk small-loop limit means extrapolating in sample size at fixed probe radius before reducing the radius, after checking the quasistatic limit."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the mechanical state of a jammed packing of rough disks.",
+        "deletion_test": "A physical packing would still require measurable work to traverse a loop of deformations after training even if all existing records vanished.",
+        "terminal_estimand": "The small-loop limit of the component of work density per strain-space area odd in both training and probe sense.",
+        "clauses": "Each observation concerns a physical packing and its work under deformation. The estimand is a material response.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Lindeman measured memory of the order of two shear deformations in a granular layer (2025). Move: symmetry and its breaking. Reverse only the sense of a closed training path, then reverse the sense of a fresh mechanical probe. Why the question follows: a signed memory could enter the first incremental response even when the two histories share their strain range and final loading direction.",
+      "answer_criterion": "Let W(t,p;a) be first-cycle boundary work per sample volume, with training sense t and probe sense p each ±1, for a circular probe of radius a. Estimate K(a) = [W(+,+;a) − W(+,−;a) − W(−,+;a) + W(−,−;a)]/(4πa²). An answer determines its bulk quasistatic small-a scaling, with uncertainty and a stated range of radii and sizes. A resolved plateau supports an area term. Decay toward zero with a bound on the intercept, or evidence of a different power law, distinguishes finite-amplitude memory. The contrast concerns one first probe and permits release of energy stored during preparation.",
+      "closest_work": "Lindeman read a displacement cusp at the training amplitude. La Ragione found unequal incremental stiffness components following uniaxial loading of an anisotropic aggregate. Huang and colleagues simulated an odd response while oscillatory shear powered a solid with ratchet friction. Bandi and Ecke measured return-point memory under uniaxial compression. The proposed observable concerns the part of first probe work selected by two independent reversals in resting, stress-matched packings with ordinary friction. McNamara and colleagues identified spurious closed-path work in common numerical contact models, making experimental confirmation particularly important.",
+      "sources": [
+        {
+          "id": "doi:10.1039/D5SM00470E",
+          "first_author": "Lindeman",
+          "year": 2025,
+          "title": "Multi-dimensional memory in low-friction granular materials"
+        },
+        {
+          "id": "doi:10.1016/j.jmps.2016.05.031",
+          "first_author": "La Ragione",
+          "year": 2016,
+          "title": "The incremental response of a stressed, anisotropic granular material: loading and unloading"
+        },
+        {
+          "id": "arxiv:2311.18720",
+          "first_author": "Huang",
+          "year": 2023,
+          "title": "Odd elasticity in driven granular matter"
+        },
+        {
+          "id": "doi:10.1088/1367-2630/aea4e5",
+          "first_author": "Bandi",
+          "year": 2026,
+          "title": "Memory and hysteresis in frictional granular matter"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.77.031304",
+          "first_author": "McNamara",
+          "year": 2008,
+          "title": "Microscopic origin of granular ratcheting"
+        }
+      ],
+      "recommended_solving_method": "Use a two-axis shear cell and independent preparations of photoelastic disks. Rotate the common terminal segment and probe starting azimuth across runs. Include zero-enclosed-area training, untrained packings and a reciprocal elastic calibration sample. Record boundary work and track slips and rearrangements. An AI agent could test the four-way work contrast in discrete-element simulations, including an energy-consistent sticking-contact control. A physical packing is needed to establish that the effect survives real contact mechanics."
+    },
+    "area": "Physics - granular matter and the mechanics of frictional solids"
+  },
+  "distinct_from_units": [
+    "Q-GEN-37"
+  ],
+  "statement_sha256": "cbbe9c4f36d48a1872d5a7e7c8701a5d0f75add1d31958d446a1df75afcbc543"
+}

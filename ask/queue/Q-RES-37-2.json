@@ -1,0 +1,65 @@
+{
+  "id": "Q-RES-37-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a bumblebee leaves one flower, does the electric field at a still-full, un",
+  "statement": "After a bumblebee leaves one flower, does the electric field at a still-full, untouched flower on the same plant make the next bumblebee less likely to land there?",
+  "inputs": {
+    "candidate": {
+      "question": "After a bumblebee leaves one flower, does the electric field at a still-full, untouched flower on the same plant make the next bumblebee less likely to land there?",
+      "alternatives": [
+        "Can a bee visit make nectar at another flower on the same plant temporarily harder for a second bee to find through electric cues alone?",
+        "Does restoring an untouched flower's previsit electric field reverse the change in landing probability caused by a visit to its neighbour?"
+      ],
+      "domain": "Biology - sensory ecology and pollinator foraging",
+      "motivation": "A bumblebee changes a flower's electrical potential and can learn electric cues associated with rewards. A plant can carry a pollinator-like electrical disturbance away from its source. If a second bee avoids an untouched flower in response, even plentiful nectar could look locally depleted. That would change how we explain competition between foragers on a flowering plant.",
+      "presuppositions": [
+        "Bombus terrestris workers forage on the focal flowering plants in the arena. Petunia integrifolia offers an experimentally studied pairing, with no assumption that this bumblebee is its principal wild pollinator.",
+        "An untouched receiver flower and an equally rewarding reference can be presented after the first bee departs. The second bee has no visual access to the first visit or prior experience of the test pair.",
+        "The electric field in the approach path can be independently measured and restored with negligible changes to scent, motion, sound and field at the reference. Electrical transmission to the receiver, perceptibility and avoidance are hypotheses."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a visit changes the next bee's choice of an untouched flower.",
+        "deletion_test": "Bees and flowering plants would still determine the answer if the literature vanished.",
+        "terminal_estimand": "The change in landing probability at the untouched flower attributable to its postvisit electric field.",
+        "clauses": "Each row is a foraging choice. The outcome is a bee's behaviour.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Clarke and colleagues showed that bee visits alter floral potential and that workers learn floral electric patterns. Move: presupposition inversion. Drop the assumption that the flower carrying a visitation cue is the one whose reward was taken. Why the question follows: a cue spreading through the plant could induce avoidance where food is still available.",
+      "closest_prior": "Clarke et al. studied visitation and single-flower reward discrimination. Woodburn et al. and Woodburn's dissertation measured transmission of imposed pollinator-like fields to stems of neighbouring plants. Montgomery et al. explicitly suggested that scent from a visited flower might attract bees to the same plant's other flowers. The proposed endpoint is avoidance at the untouched corolla causally attributable to its own external electric field after an actual visit. A stem voltage, a scent response or reduced return to the visited flower would not establish that claim.",
+      "recommended_solving_method": "Use a blinded first-choice experiment and map the field in air at each receiver. Start by establishing the size and lifetime of any change after the donor departs. AI could analyse field traces and estimate the choice contrast, but new bee and flower observations are needed.",
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1230883",
+          "first_author": "Clarke",
+          "year": 2013,
+          "title": "Detection and Learning of Floral Electric Fields by Bumblebees"
+        },
+        {
+          "id": "doi:10.1088/1742-6596/2702/1/012012",
+          "first_author": "Woodburn",
+          "year": 2024,
+          "title": "Electrostatic detection and electric signalling in plants: do flowers act as antennas?"
+        },
+        {
+          "id": "url:https://research-information.bris.ac.uk/en/studentTheses/electrostatic-detection-and-electrical-signalling-in-plants/",
+          "first_author": "Woodburn",
+          "year": 2026,
+          "title": "Electrostatic detection and electrical signalling in plants: Are flowers antennas"
+        },
+        {
+          "id": "doi:10.1007/s00114-021-01740-2",
+          "first_author": "Montgomery",
+          "year": 2021,
+          "title": "Bumblebee electric charge stimulates floral volatile emissions in Petunia integrifolia but not in Antirrhinum majus"
+        }
+      ],
+      "answer_criterion": "Randomly arrange a visited donor, its untouched receiver and an untouched reference on a separate plant. Conceal and separately ventilate the donor. Give a new bee one first landing choice after the donor bee leaves. Cross a donor visit or sham with local restoration of the receiver's previsit field or sham restoration, holding its nectar and apparatus fixed. Map the field outside the receiver throughout the approach window. The headline estimate is how much restoring the field rescues receiver choices after a visit, minus the same contrast after a sham visit. A replicated positive rescue together with reduced choices after an uncorrected visit supports avoidance. A consistently opposite sign means attraction. A 95% interval inside ±5 percentage points rules out a choice effect of that size under the tested conditions if restoration worked and positive-control bees discriminated a known electric cue. Absence of a measurable receiver field would locate the failure earlier in the proposed mechanism."
+    },
+    "area": "Biology - sensory ecology and pollinator foraging"
+  },
+  "distinct_from_units": [
+    "Q-GEN-37"
+  ],
+  "statement_sha256": "f2eb6cf8f46c03487edc568d9192f5dbc148c397a83d4aa47d7da37b3c15b270"
+}

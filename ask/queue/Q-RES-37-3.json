@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-37-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a spreading visual migraine aura reaches a permanent blind patch caused by ",
+  "statement": "When a spreading visual migraine aura reaches a permanent blind patch caused by a small primary visual cortex infarct, does the extra distance around the infarct predict when the shimmering edge appears in the seeing field beyond it?",
+  "inputs": {
+    "candidate": {
+      "question": "When a spreading visual migraine aura reaches a permanent blind patch caused by a small primary visual cortex infarct, does the extra distance around the infarct predict when the shimmering edge appears in the seeing field beyond it?",
+      "alternatives": [
+        "Does a small gap in primary visual cortex leave a timing delay on the far side of the corresponding blind patch during a migraine aura?",
+        "At a location where sight is preserved beyond an old occipital infarct, does the aura arrive on its usual schedule or after the time needed to travel around the missing tissue?"
+      ],
+      "domain": "Medicine - headache neurology and neuro-ophthalmology",
+      "motivation": "A patient with an old occipital stroke reported migraine zigzags outside a permanent blind patch and none inside it. That observation leaves open whether the disturbance continued on schedule elsewhere or had to travel around the damaged cortex. Its time of arrival in the functioning visual field is observable under either account and could explain why patients experience interruptions in the course of an aura after stroke.",
+      "presuppositions": [
+        "Recruit adults with a stable, bounded homonymous scotoma, an MRI-localized chronic V1 infarct and recurrent, independently diagnosed visual migraine aura. Some attacks must approach the mapped blind patch with a seeing region beyond it.",
+        "Map retinotopy in surviving cortex, reconstruct infarct boundaries and estimate the former surface across the gap with uncertainty small relative to the predicted detour. An infarct in V1 can spare representations elsewhere in visual cortex.",
+        "Pre-infarct attack histories, baseline perimetry, fixation monitoring, unimpeded sectors of the same wavefront and comparison patients with a matched scotoma from an isolated optic-radiation lesion help to identify attacks and control for perceptual omissions. Some attacks can end before a far-side arrival."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the course of visual migraine aura in a brain with a focal infarct.",
+        "deletion_test": "Damaged cortex and migraine attacks would still determine the answer if records vanished.",
+        "terminal_estimand": "The excess time to far-side scintillation per minute of predicted cortical detour.",
+        "clauses": "Each row is an attack. The neural event causes a symptom in surviving vision.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Lepore's patient 6 saw fortification patterns outside a stable homonymous scotoma after an occipital stroke. Move: anomaly mining. If the damaged cortex obstructs a spreading disturbance, the missing segment may leave a timing signature in cortex that still supports sight. Why the question follows: the silent patch cannot distinguish an interrupted path from an invisible passage, but the intact territory on its far side can.",
+      "closest_prior": "Lepore compared altered aura phenotypes after visual pathway lesions and documented absence of zigzags within a scotoma, without timing arrivals beyond the lesion. Dahlem et al. compared the simulated path of aura on an individual folded cortex to a geodesic and described scintillations disappearing and reappearing. Their obstacle was cortical shape, with no chronic infarct supplying a competing path prediction. Hadjikhani et al. measured the speed and retinotopy of an aura-associated fMRI signal. The proposed comparison uses the same incoming edge and two patient-specific predictions at an intact far-side location. Even a positive timing result would support a route constraint, not establish the precise neural route without an attack-time recording.",
+      "recommended_solving_method": "Combine Lepore's baseline field localization with attack drawings and the cortical surface reconstruction used by Dahlem et al. A pilot could determine whether the two arrival forecasts are distinguishable given mapping uncertainty. AI could compute those forecasts on reconstructed surfaces. Adjudicated attacks and observed far-side times require patients and clinicians.",
+      "sources": [
+        {
+          "id": "doi:10.1111/j.1468-2982.2008.01751.x",
+          "first_author": "Lepore",
+          "year": 2009,
+          "title": "Effects of Visual Pathway Lesions on the Visual Aura of Migraine"
+        },
+        {
+          "id": "doi:10.3389/fncom.2015.00029",
+          "first_author": "Dahlem",
+          "year": 2015,
+          "title": "Cortical hot spots and labyrinths: why cortical neuromodulation for episodic migraine with aura should be personalized"
+        },
+        {
+          "id": "doi:10.1073/pnas.071582498",
+          "first_author": "Hadjikhani",
+          "year": 2001,
+          "title": "Mechanisms of migraine aura revealed by functional MRI in human visual cortex"
+        }
+      ],
+      "answer_criterion": "Before observing far-side symptoms, map the initial aura edge onto the cortical surface. For each predeclared seeing location beyond the patch, predict two arrival times from the entire incoming edge, one allowing passage across the reconstructed former V1 surface and one excluding the infarct. Estimate speed on intact sectors of the same attack. Time the first scintillation at that location with fixation-monitored serial drawings. Score non-arrivals separately through attack end and compare like locations in cortex-sparing optic-radiation lesions using a virtual obstacle of the corresponding shape. Test geometries for which the forecasts differ by at least four minutes. Reproducible excess delays increasing with the predicted detour and absent in controls support a local obstacle. Arrival within one minute of the free-passage prediction, with an uncertainty interval excluding half the predicted delay, rules out the simple V1 detour for those geometries. Arrests alone or agreement of both predictions are inconclusive about the timing law."
+    },
+    "area": "Medicine - headache neurology and neuro-ophthalmology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-37"
+  ],
+  "statement_sha256": "23bc505c3830f3f57e5582065ad9bb4e771b7c58f70b236cb388d55e4b6a701f"
+}

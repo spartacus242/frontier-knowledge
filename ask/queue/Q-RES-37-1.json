@@ -1,0 +1,68 @@
+{
+  "id": "Q-RES-37-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For each fixed odd prime p and edge probability 0<q<1, as n grows through intege",
+  "statement": "For each fixed odd prime p and edge probability 0<q<1, as n grows through integers divisible by p exactly once, does the joint law of the sandpile groups of G(n,q) and its complement, each taken modulo p², approach in total variation the law of the cokernels of a uniform symmetric matrix M over Z/p²Z and its translate nI−J−M?",
+  "inputs": {
+    "candidate": {
+      "question": "For each fixed odd prime p and edge probability 0<q<1, as n grows through integers divisible by p exactly once, does the joint law of the sandpile groups of G(n,q) and its complement, each taken modulo p², approach in total variation the law of the cokernels of a uniform symmetric matrix M over Z/p²Z and its translate nI−J−M?",
+      "alternatives": [
+        "If every potential edge is given an independent uniform weight in Z/p²Z and its complement is given one minus that weight, does this substitution preserve the asymptotic joint distribution of the two reduced Laplacian cokernels when p divides n exactly once?",
+        "For a dense random graph and its edge complement, can one predict every joint probability for the numbers of cyclic factors of order p and p² in their sandpile quotients by replacing one reduced Laplacian with a uniform symmetric matrix while keeping their sum fixed?"
+      ],
+      "domain": "Mathematics — algebraic graph theory and random finite abelian groups",
+      "motivation": "Wood's theorem determines each graph's marginal sandpile distribution. The reduced Laplacians of a graph and its complement add to nI−J, where J is the all-ones matrix. Modulo p this is rank one when p divides n, so the two p-ranks differ by at most one. Modulo p² the scalar term returns when p² does not divide n. This is the first level at which the rank-one reduction alone cannot describe the coupling. The moving matrix model retains the actual value of n modulo p².",
+      "presuppositions": [
+        "G(n,q) is a labeled simple undirected Erdős–Rényi graph. Condition on both G and its complement being connected. For fixed q in (0,1) that event has probability tending to one.",
+        "For a connected graph H, write K(H) for the integer cokernel of its reduced Laplacian (delete the row and column of the same fixed vertex). Its quotient modulo p² is K(H)/p²K(H), which distinguishes elements of order p from cyclic factors reaching order p².",
+        "Set m=n−1 and R=Z/p²Z. The comparison draws M uniformly from the symmetric m×m matrices over R. Each cokernel is R^m modulo the image of its matrix. I and J have size m, with J all ones. Both comparison cokernels use the very same draw of M.",
+        "The laws concern ordered pairs of abstract group isomorphism classes. Both are taken at the same n, and no convergence of the comparator across distinct residues of n/p is assumed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about two finite abelian groups attached to complementary edge sets and the arithmetic information those groups share.",
+        "deletion_test": "The question survives deletion of the literature. Each finite probability can be recovered from graphs, matrix arithmetic and the specified product measures, and their asymptotic comparison is then a mathematical statement.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Wood's single-graph theorem determines the limiting distribution of sandpile groups at one prime. Move: limits. Examine the first lift, from p to p², at sizes divisible by p exactly once, where the scalar term in the Laplacian sum reappears. Why the question follows: rank-one dependence of the pair at p gives a starting point for asking whether the underlying edge distribution still matters when the groups are lifted.",
+      "why_it_matters": "A positive answer would compute joint torsion statistics of complementary chip-firing systems from a finite-ring matrix ensemble. A persistent discrepancy would exhibit information about the binary edge constraint that both single-group universal laws discard.",
+      "checked_example": "Original finite calculation. Among all 32,768 labeled six-vertex graphs, 20,640 have connected complements and are themselves connected. Exactly 2,280 of those have 3-rank one on both sides. In that class neither group ever contains an element of order 9. Two exact computations agreed: reduced determinants with elimination over F₃, and spanning-tree counts by subset summation with direct enumeration of modular kernel lines.",
+      "benchmark_check": "For the same n=6 and p=3, the matrix model gives conditional probability 1/12 that both cokernels contain an element of order 9 given both 3-ranks equal one. The rank-one update forces the common kernel to be a line spanned by x in the hyperplane sum(x)=0 in F₃⁵. Congruences preserving this linear functional act transitively on its 40 lines, of which 10 satisfy x·x=0 by direct count. In a uniform lift the obstruction xᵀMx/3 is uniform modulo 3 (use an integer lift of x). The two lift obstructions sum to (6/3)x·x modulo 3. Both therefore vanish with probability (10/40)/3. This finite discrepancy leaves the asymptotic question open.",
+      "recommended_solving_method": "Method: adapt Wood's surjection moments (arXiv:1402.5149) to two maps whose source matrices add to nI−J. Needs: finite-ring linear algebra, a joint moment-determination argument and estimates for sums of independent edge indicators. First result: compute the limiting probability of order-p² elements on both sides conditional on both p-ranks being one, and compare with the uniform matrix prediction. AI progress: partial. Exact finite counts, enumeration of isotropic kernel lines, and symbolic low-rank moments are feasible.",
+      "novelty_screen": "Checked the ledger index and searched under sandpile group, critical group, graph Jacobian, generalized coinvariant graphs, complement Laplacian, and joint cokernels of shifted random matrices. UQ-20261028-02 concerns reflection-linked quadratic class groups, a different object and coupling. The closest sources found did not state this graph-complement universality question.",
+      "answer_criterion": "A positive answer proves that the total variation distance tends to zero for every stated p and q, using the actual nI−J at each size. A negative answer gives a fixed p,q, an admissible subsequence and events of ordered pairs whose probability gap stays bounded away from zero.",
+      "sources": [
+        {
+          "id": "doi:10.1090/jams/866",
+          "first_author": "Wood",
+          "year": 2017,
+          "title": "The distribution of sandpile groups of random graphs"
+        },
+        {
+          "id": "arxiv:2311.07078",
+          "first_author": "Hodges",
+          "year": 2023,
+          "title": "The Distribution of Sandpile Groups of Random Graphs with their Pairings"
+        },
+        {
+          "id": "doi:10.1515/forum-2023-0131",
+          "first_author": "Jung",
+          "year": 2024,
+          "title": "Joint distribution of the cokernels of random p-adic matrices II"
+        },
+        {
+          "id": "doi:10.1016/j.amc.2024.129198",
+          "first_author": "Abiad",
+          "year": 2025,
+          "title": "Distinguishing graphs by their spectra, Smith normal forms and complements"
+        }
+      ],
+      "nearest_prior": "Melanie Matchett Wood: Theorem 1.1 gives the law for one graph at one prime. Its cross-prime result also concerns one graph. Eliot Hodges: The extra object is the canonical bilinear pairing on a single sandpile group. The present observable consists of two groups obtained from complementary Laplacians. Jiwan Jung and Jungin Lee: Their random matrices are Haar on the full matrix space with shifts p x_i I. The complement couples symmetric Laplacians by a shift whose reduction modulo p has rank one. Aida Abiad: They use the two Smith forms together to distinguish graph isomorphism classes and enumerate generalized coinvariant graphs through ten vertices. The observable here is an asymptotic probability law at a fixed prime."
+    },
+    "area": "Mathematics — algebraic graph theory and random finite abelian groups"
+  },
+  "distinct_from_units": [
+    "Q-GEN-37"
+  ],
+  "statement_sha256": "9be5507975601bd0ede4834d70f721127694b6df2799276681c86180f18c1990"
+}

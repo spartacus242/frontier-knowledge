@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-37-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a pre-existing salt-density staircase, can the residual oscillation left by o",
+  "statement": "In a pre-existing salt-density staircase, can the residual oscillation left by one internal-wave packet predict, from its phase and decay, the threshold at which a later, nonoverlapping packet irreversibly mixes adjacent layers?",
+  "inputs": {
+    "candidate": {
+      "question": "In a pre-existing salt-density staircase, can the residual oscillation left by one internal-wave packet predict, from its phase and decay, the threshold at which a later, nonoverlapping packet irreversibly mixes adjacent layers?",
+      "alternatives": [
+        "Once an internal-wave packet has passed a density staircase, how does the minimum amplitude of a second packet needed for cross-interface mixing vary with the phase and remaining amplitude of the trapped wave?",
+        "Can two internal-wave packets that each leave a staircase intact on their own cause interlayer mixing at equal incident energy in one phase relation and leave it intact in the opposite phase relation, over a delay window set by the staircase mode’s decay?"
+      ],
+      "domain": "Physics - geophysical fluid dynamics and stratified turbulence",
+      "motivation": "A density staircase can keep oscillating long after a single incident packet has left. Existing packet calculations quantify the gradual radiation of that energy. If the surviving phase sets when the next packet can mix water between layers, the spacing and relative phase of wave arrivals would carry information about vertical transport that an energy budget averaged over the arrivals omits.",
+      "presuppositions": [
+        "A finite staircase of uniform-salinity layers separated by thin stable density jumps can be prepared between regions of continuous stable stratification. Fix the initial profile, incident horizontal wavenumber and packet envelope.",
+        "Choose a mode whose measured decay is longer than the incident envelope and whose shear is resolved. Incoming packets have disjoint arrival windows at the staircase, before spurious wall reflections return or with absorbing boundaries.",
+        "The first packet is independently verified to cause no excess mixing above a declared threshold on its own. Incident energy flux and envelope are matched across changes of the second packet’s carrier phase.",
+        "A finite onset must be defined because molecular diffusion always mixes salt. Use the same post-wave observation window, no-wave diffusion baseline and minimum irreversible change for every comparison.",
+        "A new staircase is prepared for each pair. The interface and thresholds are selected before examining the phase contrast. Changes to mixing elsewhere and uncertainty in the background profile enter the error budget."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about wave-driven irreversible transport across density interfaces.",
+        "deletion_test": "Salt redistributed between water layers by wave-driven mixing would remain redistributed if all instruments and published accounts vanished.",
+        "terminal_estimand": "The second-packet mixing threshold as a function of phase and delay relative to the independently measured decaying mode.",
+        "clauses": "Each trial concerns a physical fluid and the redistribution of its density. The threshold is a physical response.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Bracamontes-Ramirez and Sutherland found that one packet excites a leaky staircase mode with a measurable decay time (2024). Move: pattern continuation from one transient arrival to two separated arrivals. Why the question follows: a second packet can encounter the stored oscillation after the original packet has gone, allowing a linear prediction about the phase to be tested against the nonlinear onset of mixing.",
+      "answer_criterion": "Fix the first packet below its isolated mixing threshold. For each delay and second-packet phase, estimate the incident amplitude at which half of replicate staircases exceed a fixed excess increase in sorted background potential energy, with persistent redistribution of salinity across a prespecified interior interface. Predict the threshold surface independently by adding the measured single-packet shear waveforms with their phases and delay and applying a peak-shear criterion calibrated on isolated packets. Test the predicted phase of greatest threshold reduction and its decay on held-out delays. A tightly bounded phase-independent threshold despite a resolved mode, or a different phase or decay law, also answers the question.",
+      "closest_work": "Bracamontes-Ramirez and Sutherland tracked energy stored and reradiated following one packet. Ghaemsaidi and colleagues measured transmission through layered stratification. Dossmann and colleagues measured irreversible mixing and staircase formation under sustained forcing of initially smooth stratification. The proposed test asks whether a free oscillation left by the first packet predicts irreversible tracer exchange under a second isolated arrival. Measuring a phase-dependent interfacial displacement alone would establish only reversible interference.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevFluids.9.064801",
+          "first_author": "Bracamontes-Ramirez",
+          "year": 2024,
+          "title": "Transient internal wave excitation of resonant modes in a density staircase"
+        },
+        {
+          "id": "doi:10.1017/jfm.2015.682",
+          "first_author": "Ghaemsaidi",
+          "year": 2016,
+          "title": "The impact of multiple layering on internal wave transmission"
+        },
+        {
+          "id": "doi:10.1002/2017JC013309",
+          "first_author": "Dossmann",
+          "year": 2017,
+          "title": "Mixing and Formation of Layers by Internal Wave Forcing"
+        }
+      ],
+      "recommended_solving_method": "Prepare salinity staircases in a wave tank and measure velocity and calibrated density before and after each packet pair. Compare opposite carrier phases and delays longer than the mode lifetime, verify incident flux upstream, and rule out reflected waves and direct packet overlap. First use a finite-amplitude Boussinesq simulation to test whether a phase-reversing shift in the mixing threshold survives diffusion and shear instability. An AI agent could produce that calculation and predict guide values for a tank experiment."
+    },
+    "area": "Physics - geophysical fluid dynamics and stratified turbulence"
+  },
+  "distinct_from_units": [
+    "Q-GEN-37"
+  ],
+  "statement_sha256": "5cec4c43149e8f26b1ba015276dd71565a55aa29c203dbf3ff4137d7aa072314"
+}
