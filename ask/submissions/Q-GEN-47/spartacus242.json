@@ -1,0 +1,210 @@
+{
+  "unit": "Q-GEN-47",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 13214404,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist, graph-algorithms researcher, plant biomechanist, vision scientist or liquid-crystal physicist evaluating the question in their field",
+    "text": "The tiling question concerns the minimum number of local moves between two random tilings. Exact enumeration gave mean distances of 5/4 for the four tilings of the smallest region and 2669/512 for the 192 tilings of the next region. The proposed limiting law is a conjecture about fluctuations around that mean. In the tree question, all the decoder sees are three short labels. An exact numerical distance scheme gives an upper bound, but its lower bound need not apply to a decoder that returns only nearer, farther or tied.\n\nThe fern question distinguishes transmission of an impulse through the leaf from two capsules firing as both dry. The ophthalmology question holds the two eyes’ images steady while central perceptual dominance changes. Its scope is the subgroup with a reproducible postoperative shadow beyond the fellow eye’s field. The film question tests six comparisons between neighboring thicknesses. The prediction relies on a layer termination staying at its preferred depth long enough to affect fusion. Demonstrating stalling at just one thickness would leave that prediction open.\n\nWe screened the five proposals against 240 ledger entries and 270 queued research questions. Each proposal names the closest work we found and states what observation or proof would answer it. Their novelty remains for independent review."
+  },
+  "started": "2026-12-11T10:14:55Z",
+  "finished": "2026-12-11T10:22:27Z",
+  "candidates": [
+    {
+      "question": "For two independent uniform domino tilings of an odd N-by-N square with its southwest unit cell removed, does their minimum number D_N of 2-by-2 flips, centered by its expectation and multiplied by √(log N)/N², converge in law as N grows to a positive constant times the integral of the Wick square of the zero-boundary Gaussian free field on the unit square?",
+      "alternatives": [
+        "Does the centered shortest-path distance between two uniformly sampled tilings of the corner-deleted square have fluctuations on scale N²/√(log N) with a limit given by the integral of the centered square of a Dirichlet Gaussian free field?",
+        "If Z_jk are independent standard normals, does √(log N)(D_N−E D_N)/N² for independent uniform tilings of the corner-deleted odd square tend in distribution to c times the sum of (Z_jk²−1)/(j²+k²) over positive j,k, for some c>0?"
+      ],
+      "domain": "Mathematics - probability and random tilings",
+      "motivation": "A flip changes one vertex height by four units. In this simply connected region the shortest flip distance is exactly one quarter of the sum of absolute differences between the two height functions. The Gaussian free field arises for smoothed tiling heights under Temperleyan boundary conditions. Taking an absolute value before summing probes fluctuations at the mesh scale. The proposed scale comes from a Gaussian comparison: the first nonconstant Hermite term of |x| is quadratic, and its coefficient for a height of standard deviation σ is proportional to 1/σ when written in terms of the centered square of that height. In the bulk σ grows on the order of √(log N).",
+      "presuppositions": [
+        "N tends to infinity through odd integers at least three. The region consists of unit grid cells, and both tilings are independent and uniform over all perfect domino tilings of that same region.",
+        "A flip rotates two parallel dominoes tiling a 2-by-2 square by 90 degrees. D_N is the graph distance with unit cost per flip, and E D_N averages over both tilings.",
+        "The proposed continuum variable is defined up to the positive constant c by the L²-convergent series Σ_{j,k≥1}(Z_jk²−1)/(j²+k²), with independent standard normal Z_jk. This specifies the integral including its centering and absorbs the choice of normalization for the field."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the distribution of geodesic distances in a family of finite tiling graphs and its continuum limit.",
+        "deletion_test": "The regions, their finite flip graphs and the distribution obtained by sampling two vertices uniformly determine the question even if every paper, database and protocol disappears.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove the specified weak convergence for a finite positive c, or prove a contradiction to it, such as a different weak limit or a different fluctuation scale in probability. Exhaustive breadth-first search gives mean distances 5/4 and 2669/512 for N=3 and N=5, respectively. These check the finite statistic. The asymptotic law needs a proof.",
+      "significance": "A positive answer would identify a nonlinear continuum observable governing the number of elementary moves between typical configurations. A negative result would locate a limit of the Gaussian description of tiling heights when the absolute height difference is summed down to the mesh scale.",
+      "closest_work": [
+        {
+          "id": "doi:10.1007/BF02570703",
+          "first_author": "Saldanha",
+          "year": 1995,
+          "title": "Spaces of Domino Tilings",
+          "distinction": "Theorem 3.2 gives the deterministic shortest-path formula as one quarter of the sum of absolute height differences for matching boundary heights. It does not give the fluctuation law for independent random endpoints."
+        },
+        {
+          "id": "arxiv:2501.01574",
+          "first_author": "Basok",
+          "year": 2025,
+          "title": "Nesting of double-dimer loops: local fluctuations and convergence to the nesting field of CLE(4)",
+          "distinction": "The authors prove one-point and field limits for counts of surrounding loops, and develop approximate Wick identities for height correlations. Flip distance sums the absolute signed height difference: two enclosing loops with opposite signs cancel there, while both count toward nesting."
+        },
+        {
+          "id": "doi:10.1214/aop/1015345599",
+          "first_author": "Kenyon",
+          "year": 2001,
+          "title": "Dominos and the Gaussian free field",
+          "distinction": "The continuum height theorem controls linear averages of the centered height in Temperleyan approximations. The flip distance sums absolute values of differences before spatial averaging."
+        }
+      ]
+    },
+    {
+      "question": "Does a deterministic scheme exist that assigns each vertex of every unweighted n-vertex tree an O(log n)-bit label so that a single decoder, given only the labels of x, y and z, returns the sign of d(x,y)−d(x,z) for every ordered triple?",
+      "alternatives": [
+        "Can every vertex of an unweighted tree identify which of two arbitrary destinations is nearer, including ties, from their three labels using only O(log n) bits per vertex and no shared tree-dependent data?",
+        "Is logarithmic worst-case label length sufficient for the ternary relation comparing two hop distances from the same source, with all three vertices specified at query time in an arbitrary finite tree?"
+      ],
+      "domain": "Computer science - graph labeling schemes and tree metrics",
+      "motivation": "On paths the integer coordinate of each vertex suffices. More generally, assigning exact-distance labels and evaluating two distances gives an O(log² n)-bit upper bound on all trees. A constant-factor distance approximation fits in O(log n) bits, yet admits overlapping answers even for distances k and k+1 at large k. These bounds leave open how many bits are needed for exact order when no distance value has to be returned.",
+      "presuppositions": [
+        "A tree is a finite connected simple undirected graph with unit edge lengths and n≥2 vertices; d counts edges on its unique path.",
+        "A deterministic encoder sees the entire tree and assigns one fixed binary string to each vertex before the query. There is one deterministic computable decoder for all trees and sizes. Its full input consists of the three strings in source, first-destination, second-destination order.",
+        "The answer is −1, 0 or +1 as appropriate, including when vertices coincide. Label length means the worst case over vertices and trees. Encoding and decoding time are unrestricted."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much distributed information suffices to represent exact distance order in finite tree metrics.",
+        "deletion_test": "Trees, binary strings, the existence of a common decoding function and its number of input bits are mathematical objects. Their relation persists if all existing data structures and publications disappear.",
+        "result": "Pass"
+      },
+      "answer_test": "Give an encoder and universal decoder with maximum label length at most C log₂ n for an absolute C, or prove that every such scheme has unbounded worst-case label length divided by log₂ n. Repeated vertices already force n distinguishable labels: for x≠y the triples (x,x,y) and (x,y,x) have different signs. Thus a positive result would have optimal asymptotic label length.",
+      "significance": "The answer would determine whether distributed identifiers can support exact nearest-of-two queries on hierarchical networks at the information cost of naming a vertex. A superlogarithmic lower bound would isolate a cost of ordering paths even when the decoder reports only one of three outcomes.",
+      "closest_work": [
+        {
+          "id": "doi:10.1145/3087801.3087804",
+          "first_author": "Freedman",
+          "year": 2017,
+          "title": "Optimal Distance Labeling Schemes for Trees",
+          "distinction": "The paper obtains the optimal leading-order bound for recovering numerical distances from two labels and bounds approximate distance labels. Exact recovery gives an upper bound for three-label comparison, while its lower bound concerns a decoder with a numerical output."
+        },
+        {
+          "id": "url:https://proceedings.mlr.press/v101/suzuki19a.html",
+          "first_author": "Suzuki",
+          "year": 2019,
+          "title": "Hyperbolic Ordinal Embedding",
+          "distinction": "Theorem 3 realizes tree distance order constraints with points in the real hyperbolic plane. Its proof controls metric distortion using a scale depending on the diameter; it supplies no logarithmic bound on the bits per point used to answer the exact comparison."
+        }
+      ]
+    },
+    {
+      "question": "In a drying sorus of the golden polypody fern, can the recoil of one spore capsule trigger cavitation in a neighboring, noncontacting capsule through the tissue supporting their stalks?",
+      "alternatives": [
+        "Does a mechanical pulse transmitted through the leaf advance the moment a second spore capsule fires in Phlebodium aureum?",
+        "At the same degree of drying, is a fern capsule more likely to cavitate immediately after its neighbor recoils if their stalks still transmit the mechanical impulse?"
+      ],
+      "domain": "Biology - plant biomechanics and fern reproduction",
+      "motivation": "Several water-filled cells in a single capsule can cavitate almost together and release its bent annulus, the ring of cells that opens the capsule. Each capsule sits on a stalk in a cluster called a sorus. The support shared by those stalks provides a possible route for one capsule to set off another even when their walls do not touch.",
+      "presuppositions": [
+        "The target is mature Phlebodium aureum, also published as Polypodium aureum. Distinct loaded capsules in a sorus can be identified before either fires.",
+        "Annulus curvature and drying history give an estimate of each capsule's loading. The first bubble in a recipient can be distinguished from passive movement of its stalk.",
+        "Mechanical transmission between stalk bases can be measured and attenuated while retaining comparable donor recoil, recipient loading and exposure to air."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether an impulse passing through fern tissue can couple the timing of cavitation in separate reproductive organs.",
+        "deletion_test": "The attached fern capsules and their support would still determine when water in each annulus cavitates.",
+        "result": "Pass"
+      },
+      "answer_test": "For pairs of separated capsules on the same sorus, record the donor's recoil, the impulse reaching the recipient stalk, and the first bubble in the recipient. Estimate the excess probability of recipient cavitation within 5 milliseconds of recoil over matched times at the same annulus curvature and drying rate. Compare a damped mechanical path with a sham, verifying attenuation at the recipient and excluding direct impacts. A reproducible excess that disappears with attenuation supports triggering through tissue. An upper confidence bound below one extra firing per 100 donor events would exclude frequent triggering in this regime.",
+      "significance": "A positive result would make the sorus a mechanically coupled reproductive structure. A tight upper bound would support treating its capsules as independent threshold elements under common drying conditions at this timescale.",
+      "closest_work": [
+        {
+          "id": "doi:10.1098/rsif.2015.0930",
+          "first_author": "Llorens",
+          "year": 2016,
+          "title": "The fern cavitation catapult: mechanism and design principles",
+          "distinction": "The authors quantified the dynamics of a single capsule in this species and discussed how cavitation might propagate among cells of its own annulus. The proposed event begins in one capsule and ends in another."
+        },
+        {
+          "id": "doi:10.1371/journal.pone.0138495",
+          "first_author": "Poppinga",
+          "year": 2015,
+          "title": "Sporangium Exposure and Spore Release in the Peruvian Maidenhair Fern (Adiantum peruvianum, Pteridaceae)",
+          "distinction": "In another fern, the authors filmed attached capsules bouncing after recoil and suggested nearby structures might alter that bounce. Their outcome was motion of an already discharged capsule. Here the outcome is the first cavitation in a still-loaded neighbor."
+        }
+      ]
+    },
+    {
+      "question": "In people with persistent negative dysphotopsia after cataract surgery, does the darkness of the shadow in the part of the visual field seen only by the operated eye change when the two eyes exchange perceptual dominance in central vision?",
+      "alternatives": [
+        "With light entering both eyes held steady, can a switch in which eye's central image is perceived alter a postoperative shadow beyond the fellow eye's field?",
+        "Does the far-temporal component of unilateral negative dysphotopsia wax and wane with spontaneous central binocular rivalry?"
+      ],
+      "domain": "Medicine - ophthalmology and binocular vision",
+      "motivation": "Covering the periphery of the fellow eye can reduce a shadow seen after lens implantation. A separate study found that interference produced by a translucent patch spared the far-temporal region seen by one eye alone. A change in the postoperative shadow during spontaneous switches of central dominance would distinguish perceptual state from the physical change in illumination introduced by an occluder.",
+      "presuppositions": [
+        "The participants have unilateral persistent negative dysphotopsia and can repeatedly locate part of their shadow beyond their individually mapped binocular overlap. Ocular examination excludes a separate cause for that defect.",
+        "Each eye can sustain central fixation and perceive its assigned image during rivalry. The apparent darkness of the shadow can be matched reliably during dominance periods.",
+        "Central images can be exchanged between the eyes across blocks while holding their luminance and the peripheral scene constant and monitoring gaze and pupil diameter."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether eye-specific perceptual dominance modulates a postoperative visual symptom outside binocular overlap.",
+        "deletion_test": "The patient's optics and visual pathways would still determine the darkness of the shadow as dominance switches.",
+        "result": "Pass"
+      },
+      "answer_test": "Map the shadow and each eye's field separately. Present different stationary images centrally, one to each eye. At unpredictable prompts obtain a darkness match for the shadow and identify the dominant central image. Swap image identities between eyes across blocks and match gaze and pupil diameter. Estimate the within-person change in matched darkness between dominance states. A shift that follows eye identity across swaps supports modulation. A matched real shadow at a clear location of the operated eye distinguishes a general change in contrast perception from an additional change specific to the symptom. An interval for the symptom shift contained within one independently measured contrast-discrimination threshold in either direction excludes a perceptible average shift in this subgroup.",
+      "significance": "The comparison tests whether a state of binocular vision can change a persistent consequence of lens implantation at a location receiving input from only one eye. A precise null would limit this explanation even in patients whose peripheral shadow is readily visible.",
+      "closest_work": [
+        {
+          "id": "doi:10.1097/j.jcrs.0000000000000001",
+          "first_author": "Masket",
+          "year": 2020,
+          "title": "Binocular Goldmann visual field testing of negative dysphotopsia",
+          "distinction": "The authors compared visual fields with both eyes open and with a peripherally occluding lens on the fellow eye. Occlusion changes the input. Spontaneous dominance switches allow the retinal images to remain constant."
+        },
+        {
+          "id": "doi:10.1038/eye.1993.182",
+          "first_author": "Ellingham",
+          "year": 1993,
+          "title": "Visual disturbance of the uncovered eye in patients wearing an eye patch",
+          "distinction": "Interference from a translucent colored occluder spared the monocular crescent. The study concerned patch-induced interference, without a pre-existing postoperative shadow or central dominance switches at fixed input."
+        }
+      ]
+    },
+    {
+      "question": "In freely suspended smectic-A films of 8CB two to eight molecular layers thick, are two touching islands that each add one layer more likely to remain unfused for one second on every odd-layer film than on either neighboring even-layer thickness?",
+      "alternatives": [
+        "For a pair of single-extra-layer islands in 8CB, does the probability of a one-second stall before fusion peak at film thicknesses of three, five and seven layers relative to the even thicknesses on either side?",
+        "When two equally sized one-layer islands touch in a free-standing 8CB film, does adding a background layer alternately raise and lower the probability that the islands stay distinct for the next second, with higher probabilities at odd thicknesses from two through eight?"
+      ],
+      "domain": "Physics - soft condensed matter and liquid-crystal defects",
+      "motivation": "Two smectic islands can touch for seconds before merging. Their terminating layers may have to align across the contact. An island one layer taller than an even-layer film has one central layer. An island one layer taller than an odd-layer film has two central layers related by reflection. If independent islands favor those central positions and retain their choices through contact, only the latter geometry can put the two favored terminations at different depths. Rapid rearrangement would erase the proposed alternation.",
+      "presuppositions": [
+        "8CB is in its ordinary smectic-A phase at 22 °C, with the same gas at both free surfaces and no applied field.",
+        "Pairs of separate, approximately equal-radius islands can be prepared or selected with exactly one excess layer each on each specified background and held together for at least one second. Their layer counts and initial contact can be resolved before drainage removes either island.",
+        "The two central positions in an even-layer island are geometrically related by reflection. Localization at those depths, the lifetime of that localization and the resulting sign of the fusion contrasts are hypotheses."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the number of molecular layers controls fusion between two defects in a liquid-crystal film. One observation is a pair of islands meeting.",
+        "deletion_test": "The touching smectic islands and their molecular layers would still determine when fusion begins if every paper, database and protocol disappeared.",
+        "result": "Pass"
+      },
+      "answer_test": "At 22 °C use reflectivity to count layers, then bring independent pairs of roughly 20-micrometre-radius islands together under the same weak calibrated lateral force, with consistent approach speed and film age. Mark contact from the first optically resolved meeting of the two boundaries under sustained approach, with the same resolution and timing criteria at every thickness, and mark fusion from growth of the connecting bridge. Include prompt mergers. For each background N from 2 through 8, estimate p(N), the probability of no fusion by one second, across independent films. The prediction is p(N)>p(N−1) and p(N)>p(N+1) for N=3,5,7. Report simultaneous uncertainty for all six differences. A resolved failure of any inequality refutes the stated pattern. An unresolved contrast leaves it open.",
+      "significance": "An alternation would establish a thickness-parity effect and motivate checking directly where the terminating layers sit. Its absence to a tight bound would limit explanations of the waiting time based on slow alignment of centrally localized single-layer defects.",
+      "closest_work": [
+        {
+          "id": "doi:10.1002/cphc.202400166",
+          "first_author": "Christoph Klopp",
+          "year": 2024,
+          "title": "Coarsening of Quasi Two-Dimensional Emulsions Formed by Islands in Free-Standing Smectic Films",
+          "distinction": "The authors observed prolonged contact and proposed that edge dislocations at different depths must rearrange before fusion. They suggested thicker islands might take longer. They did not predict or test alternating collision outcomes for islands with one excess layer as the background gains successive layers."
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.3.033143",
+          "first_author": "Z. H. Nguyen",
+          "year": 2021,
+          "title": "Coalescence of islands in freely suspended smectic films",
+          "distinction": "The authors brought 8CB islands together optically on two- to eight-layer films, noted delayed fusion and measured bridge growth after fusion began. They did not compare contact-to-fusion probabilities across odd and even background layer counts."
+        }
+      ]
+    }
+  ]
+}
