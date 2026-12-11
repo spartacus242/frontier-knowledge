@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-35-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For every finite connected simple graph G, can uniform spanning trees T_H of all",
+  "statement": "For every finite connected simple graph G, can uniform spanning trees T_H of all connected spanning subgraphs H of G be sampled jointly so that T_K ∩ E(H) ⊆ T_H almost surely for every pair H ⊆ K?",
+  "inputs": {
+    "candidate": {
+      "question": "For every finite connected simple graph G, can uniform spanning trees T_H of all connected spanning subgraphs H of G be sampled jointly so that T_K ∩ E(H) ⊆ T_H almost surely for every pair H ⊆ K?",
+      "alternatives": [
+        "Can uniform tree measures on all connected spanning subgraphs of a fixed graph share one probability space on which deleting any edge retains every surviving tree edge?",
+        "Are the complements E(H) ∖ T_H of uniform spanning trees realizably monotone under subgraph inclusion, meaning that a single coupling makes all these complements grow by inclusion as edges are added?"
+      ],
+      "domain": "Mathematics - probabilistic combinatorics and uniform spanning trees",
+      "motivation": "Lyons's domination theorem for nested cycle spaces couples the complements for each nested pair, and these couplings can be joined along any fixed chain of deletions. In a branching family, two deletion orders can reach the same subgraph. Fill and Machida show that pairwise monotonicity can fail to admit a joint realization for general measures on a diamond. A graph-specific answer would establish whether exact uniform sampling can retain every surviving tree edge under all deletion orders with a single assignment of trees.",
+      "presuppositions": [
+        "All graphs are finite, undirected and unweighted. Each subgraph has the full vertex set and remains connected. Its marginal assigns equal probability to every spanning tree.",
+        "The family contains one random tree per subgraph. A single event of probability one must satisfy every inclusion. The coupling may use arbitrary dependence."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which joint probability laws exist for the spanning trees of nested finite graphs.",
+        "deletion_test": "The finite sets of trees, their uniform probabilities and all edge inclusions would persist if every paper and protocol vanished.",
+        "result": "Pass"
+      },
+      "derivation": "Seed. projection onto nested cycle spaces gives stochastic domination for two tree complements (Lyons, Theorem 6.2). Move. presupposition inversion, dropping the restriction to one comparison or one deletion chain. This matters because different chains must assign the same tree to their common endpoint.",
+      "finite_check": "For K4 on vertices 0,1,2,3, choose the edge order (01,02,03,12,13,23) with probability 1/4 or (01,02,12,13,23,03) with probability 3/4, uniformly relabel the vertices, and use that order for Kruskal's algorithm on every H. Direct enumeration over 24 relabelings, with the second choice counted three times, gives each spanning tree of H exactly 96/τ(H) occurrences on all 38 connected spanning subgraphs, where τ(H) is the number of spanning trees. Fixed edge priorities guarantee the required edge inclusions.",
+      "recommended_solving_method": "Use the marginal equations to test small graph families with overlapping cycles. An AI agent can exploit graph symmetries to search for a rational separating inequality or an exact mixture of compatible tree assignments. A proof for arbitrary graphs would need a construction or structural theorem.",
+      "sources": [
+        {
+          "id": "doi:10.1007/s10240-003-0016-0",
+          "first_author": "Lyons",
+          "year": 2003,
+          "title": "Determinantal probability measures"
+        },
+        {
+          "id": "doi:10.1214/aop/1008956698",
+          "first_author": "Fill",
+          "year": 2001,
+          "title": "Stochastic monotonicity and realizable monotonicity"
+        }
+      ],
+      "answer_criterion": "Prove existence for every finite connected simple graph, or exhibit one graph whose uniform marginals violate a necessary condition for a joint law, for example an exact infeasibility certificate for the finite marginal equations."
+    },
+    "area": "Mathematics - probabilistic combinatorics and uniform spanning trees"
+  },
+  "distinct_from_units": [
+    "Q-GEN-35"
+  ],
+  "statement_sha256": "ba97e63e743b2deda12f78ed794e1cd59fd8b18d44ad014a6e9df0cfb20c76dc"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-35-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adults with stable homonymous hemianopia after occipital stroke, does recall ",
+  "statement": "In adults with stable homonymous hemianopia after occipital stroke, does recall of an object's orientation at its original location fall selectively when two eye movements briefly place that now-empty location in the blind field between seeing the object and being cued to recall it?",
+  "inputs": {
+    "candidate": {
+      "question": "In adults with stable homonymous hemianopia after occipital stroke, does recall of an object's orientation at its original location fall selectively when two eye movements briefly place that now-empty location in the blind field between seeing the object and being cued to recall it?",
+      "alternatives": [
+        "With the same object seen and the same location tested in the intact field, does a brief detour of its remembered position through the blind hemifield increase confusion between its orientation and a neighboring object's orientation?",
+        "Does a stroke-related blind field interrupt the memory linking an object's form to its place when neither the object nor its probe was ever shown there?"
+      ],
+      "domain": "Medicine - neuro-ophthalmology and visual function after stroke",
+      "motivation": "Ritchie and colleagues found that a prime shown in the blind field could improve detection at its expected sighted-field position after a saccade. Zerr and colleagues found that healthy observers could retain orientation information tied to locations across eye movements. The corresponding clinical problem arises when someone notices several objects, looks away, then needs to know which object occupied a particular place. If briefly moving an already-seen location into the blind field weakens that association, a visual field defect can impair scene memory even where initial sight and final access are intact. Preserved recall would constrain explanations of scanning difficulty that require an intact visual map at each intermediate fixation.",
+      "derivation": "Seed: In hemianopia, sensory information can facilitate detection at a world location carried from the blind field into the sighted field by one eye movement (Ritchie et al., 2012). Move: reverse the direction and close the route, putting a location into the deficit only while the display is blank. Why the question follows: arrival of a weak signal in intact cortex does not establish survival of an already encoded feature-location association during a detour through impaired visual space.",
+      "presuppositions": [
+        "Map each patient's binocular field and exclude spatial neglect and unstable fixation. Present four bars with different, randomly assigned orientations at sighted locations. Remove all bars before randomly cueing one of two rehearsed two-saccade routes by sound; patients cannot know the route at encoding. Use gaze tracking to verify the intermediate positions and keep the display blank there.",
+        "Both routes share a start point and a distinct common endpoint. Match duration and saccade amplitude, counterbalance directions and lesion sides, and verify comparable landing error. Choose positions so a designated item's former location enters the dense field defect on only one route. Include other locations that stay in the sighted field on both routes. Apply identical geometries to age-matched controls.",
+        "At final fixation a sighted spatial cue selects the item unpredictably. The observer chooses its orientation from two centrally displayed alternatives, the target and the orientation from another location. Random orientations limit verbal recoding. The contrast identifies a behavioral cost of the detour and cannot by itself locate the storage circuit. Interleave a second test type revealed only after the final fixation: choose between a previously shown orientation from the designated location and a novel foil without indicating any location. Match baseline difficulty. This measures retention of the same feature without requiring the observer to remember where it was."
+      ],
+      "recommended_solving_method": "A gaze-tracked clinical experiment can compare the two blank-interval routes within observers. An agent can design counterbalanced trajectories and model precision. Individual visual-field maps and new patient observations are needed.",
+      "depth": {
+        "object_test": "The answer would be a fact about visual memory for a seen object's form and place after occipital stroke.",
+        "deletion_test": "Stroke survivors' visual systems would still fix the answer.",
+        "terminal_estimand": "Excess loss of location-specific orientation recall from a blind-field detour.",
+        "clauses": "Each row is a person's memory trial. The outcome concerns retention of scene information during changes of gaze.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.neuropsychologia.2012.02.006",
+          "first_author": "Ritchie",
+          "year": 2012,
+          "title": "Trans-saccadic priming in hemianopia: Sighted-field sensitivity is boosted by a blind-field prime"
+        },
+        {
+          "id": "doi:10.1038/s41598-017-16156-0",
+          "first_author": "Zerr",
+          "year": 2017,
+          "title": "Remapping high-capacity, pre-attentive, fragile sensory memory"
+        }
+      ],
+      "answer_criterion": "For the designated locations, estimate the within-person change in correct choices from the all-sighted route to the blind-field detour. Subtract the route change at always-sighted locations, then subtract the analogous contrast in controls assigned the same geometries. Define a positive value as an excess loss. With the baseline sighted-route accuracy above 65% (chance 50%), an observer-clustered 95% interval wholly above five percentage points establishes a location-specific recall cost of that size. Attribute the loss specifically to binding only if the corresponding route contrast for location-free recognition lies within ±5 points and recognition accuracy is above chance in both arms. A parallel decline in recognition leaves feature loss as an explanation. An interval contained in ±5 points bounds the cost below that margin. A comparably precise opposite sign establishes facilitation. Report remaining intervals as unresolved."
+    },
+    "area": "Medicine - neuro-ophthalmology and visual function after stroke"
+  },
+  "distinct_from_units": [
+    "Q-GEN-35"
+  ],
+  "statement_sha256": "50a0a35d146ac5313a33599556ceb92124c3980413ff0c220c27e0764ff6c81a"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-35-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a sealed, water-wet pore network undergoing Ostwald ripening, can the sudden ",
+  "statement": "In a sealed, water-wet pore network undergoing Ostwald ripening, can the sudden passage of one nitrogen bubble through a pore throat cause a second, gas-disconnected bubble to cross a throat through a pressure transient in the intervening water?",
+  "inputs": {
+    "candidate": {
+      "question": "In a sealed, water-wet pore network undergoing Ostwald ripening, can the sudden passage of one nitrogen bubble through a pore throat cause a second, gas-disconnected bubble to cross a throat through a pressure transient in the intervening water?",
+      "alternatives": [
+        "When the first bubble in a ripening pore network jumps, how much does that jump change the probability that a separate bubble crosses its own capillary barrier before dissolved gas can travel between the two?",
+        "Can a capillary rearrangement spread from one trapped bubble to another through water alone during ripening, and does damping the pressure transient suppress the second crossing?"
+      ],
+      "domain": "Physics - capillary dynamics and multiphase flow in porous media",
+      "motivation": "Chai and colleagues imaged trapped CO2 reconnecting during a 58-hour interval without imposed flow. Li and colleagues resolved millisecond bursts and rapid water motion across many pores during forced drainage. Laku and colleagues model one capillary event triggering another when gas changes the number of occupied throats at a pore. Here a water-filled path separates the source and receiver throughout. A water-borne pressure pulse could therefore let one trapped bubble rearrange another during passive ripening. Its presence would identify a fast route by which separated bubbles change which pores contain gas, even while diffusion sets the slow rate of gas exchange.",
+      "derivation": "Seed: Chai et al. observed reconnection of trapped gas during passive ripening. Move: presupposition inversion, dropping the assumption that separate bubbles communicate only by exchanging dissolved gas on the timescale of a throat crossing. Why the question follows: a jump releases interfacial energy into the shared water while the bubbles themselves can remain separate.",
+      "presuppositions": [
+        "Use a sealed, rigid glass network with a continuous water phase, trapped nitrogen, a stable temperature and no imposed pressure gradient. A growing source bubble occasionally passes a constriction as dissolved nitrogen redistributes.",
+        "Source and receiver remain separated by at least one fully water-filled pore throughout the observation. A receiver crossing changes which pore contains gas and persists after the water pressure relaxes.",
+        "Matched water paths can have different resistance to rapid flow but comparable diffusive conductance. Measure both responses independently and match the source jump volume and the receiver's initial distance from its capillary threshold."
+      ],
+      "answer_criterion": "In paired networks, compare the probability of a lasting receiver crossing immediately after a source jump for a path that transmits the pulse and one that attenuates it. Subtract each network's crossing probability in equally long, jump-free windows matched for receiver curvature, growth rate and ripening time. Use a window covering the measured pressure pulse but shorter than one hundredth of L²/D, where L is the minimum water-path separation and D the dissolved nitrogen diffusivity. Bound solute advection using water tracers. Evidence for triggering requires a positive excess with a 95% interval above zero, a measured pressure transient at the receiver of the appropriate sign, and no gas contact. An upper 95% limit below five extra crossings per 100 source jumps bounds the effect at that sensitivity. Failure to distinguish pulse transmission or to bound solute arrival leaves the mechanism unresolved.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether energy released by one trapped bubble can carry another across a capillary barrier through their shared water during passive ripening.",
+        "deletion_test": "Removing all publications and protocols leaves the bubbles, their capillary barriers and their hydraulic coupling intact. Whether a second bubble moves in response to the first still has a physical answer.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1021/acs.est.5c06424",
+          "first_author": "Chai",
+          "year": 2025,
+          "title": "Pore-Scale Imaging to Quantify the Evolution and Reduction in Trapped CO2 due to Ostwald Ripening"
+        },
+        {
+          "id": "doi:10.3389/frwa.2021.710370",
+          "first_author": "Li",
+          "year": 2021,
+          "title": "Pore-Scale Dynamics of Liquid CO2–Water Displacement in 2D Axisymmetric Porous Micromodels Under Strong Drainage and Weak Imbibition Conditions: High-Speed μPIV Measurements"
+        },
+        {
+          "id": "arxiv:2604.06581",
+          "first_author": "Laku",
+          "year": 2026,
+          "title": "Modeling Ostwald Ripening Dynamics in Porous Microstructures"
+        }
+      ],
+      "recommended_solving_method": "Image both bubbles and the intervening water at high speed in paired glass micromodels, measuring local pressure and the displacement of water tracers during each jump. Simulation can identify geometries with matched diffusion and different pressure responses, but the proposed contrast requires a physical measurement."
+    },
+    "area": "Physics - capillary dynamics and multiphase flow in porous media"
+  },
+  "distinct_from_units": [
+    "Q-GEN-35"
+  ],
+  "statement_sha256": "f0b2b3bbd069acc0500d5bf46a2f3c600b939bdfe549ee48f783974d47b32da9"
+}

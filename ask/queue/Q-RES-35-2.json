@@ -1,0 +1,51 @@
+{
+  "id": "Q-RES-35-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a primitive binary Christoffel word of length n with p ones (1 ≤ p ≤ n/2), i",
+  "statement": "For a primitive binary Christoffel word of length n with p ones (1 ≤ p ≤ n/2), is the expected number of runs in its cyclic Burrows–Wheeler transform after one uniformly located bit flip bounded above and below by universal positive constants times 1 + d(n,p), where d counts the divisions in Euclid's algorithm?",
+  "inputs": {
+    "candidate": {
+      "question": "For a primitive binary Christoffel word of length n with p ones (1 ≤ p ≤ n/2), is the expected number of runs in its cyclic Burrows–Wheeler transform after one uniformly located bit flip bounded above and below by universal positive constants times 1 + d(n,p), where d counts the divisions in Euclid's algorithm?",
+      "alternatives": [
+        "Does the Euclidean algorithm's division count predict, up to universal constant factors, the position-averaged run count after one substitution in every primitive binary Christoffel word?",
+        "For the lower mechanical word with coprime length n and minority count p, does summing the cyclic BWT run counts of its n one-bit substitutions give Θ(n(1 + d(n,p))) uniformly over p and n?"
+      ],
+      "domain": "Computer science - string algorithms and sensitivity of compressed text representations",
+      "motivation": "Mantaci, Restivo and Sciortino characterize binary words whose cyclic Burrows–Wheeler transform has two runs, including the primitive Christoffel words. Giuliani and colleagues show that a single specified substitution in even-order Fibonacci words can produce a logarithmic number of runs. This leaves open how many runs an edit at a typical position creates across the two-run class. The Euclidean division count measures the number of stages in the word's continued-fraction construction and can stay small even for a long word. A uniform bound would identify the structural parameter governing expected loss of compression under a single random substitution.",
+      "presuppositions": [
+        "Take integers n ≥ 2 and 1 ≤ p ≤ n/2 with gcd(n,p) = 1. Use w[i] = floor((i+1)p/n) − floor(ip/n), 0 ≤ i < n. Rotation of w leaves the distribution in the question unchanged.",
+        "Choose one index uniformly from 0 through n−1 and replace its bit by its complement. Sort all n rotations lexicographically with 0 < 1 and concatenate their last bits. Count maximal contiguous equal-bit runs in the resulting linear column. There is no terminal symbol and equal rotations have equal last bits.",
+        "Start Euclid's algorithm at (n,p) and count every remainder division through the final zero remainder. The constants must be independent of both integers."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how many runs survive or are created in the Burrows–Wheeler transform of a binary word when a uniformly chosen bit is flipped.",
+        "deletion_test": "The words, edit neighborhoods, sorted rotations and run counts are defined by finite arithmetic and would have the same values if the research record disappeared.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: flipping a specified bit of an even-order Fibonacci word increases the number of runs from two to logarithmic in its length (Giuliani et al.). Move: pattern continuation from the all-ones continued-fraction pattern to arbitrary quotient sequences. Why the question follows: averaging over the edit location tests whether the number of recursive levels exposed by a typical edit controls the effect.",
+      "finite_check": "Sorting rotations separately after each possible flip gives run counts 4, 6, 8 with multiplicities 3, 6, 4 at (n,p) = (13,5). At (89,34) it gives 6, 8, 10, 12 with multiplicities 6, 31, 40, 12. The unedited transform has two runs in both cases.",
+      "recommended_solving_method": "An AI agent can enumerate flip locations for continued fractions with the same depth and widely varying quotients, then group the positions by which standard factors contain the edit. Bounds on the mean number of newly separated blocks per Euclidean stage could prove the estimate, while a family with exceptional quotients could disprove it.",
+      "sources": [
+        {
+          "id": "doi:10.1016/S0020-0190(02)00512-4",
+          "first_author": "Mantaci",
+          "year": 2003,
+          "title": "Burrows–Wheeler transform and Sturmian words"
+        },
+        {
+          "id": "doi:10.1007/s00224-024-10212-9",
+          "first_author": "Giuliani",
+          "year": 2025,
+          "title": "Bit Catastrophes for the Burrows-Wheeler Transform"
+        }
+      ],
+      "answer_criterion": "Prove uniform two-sided bounds on the exact average divided by 1 + d(n,p), or construct an infinite family on which that ratio tends to zero or is unbounded."
+    },
+    "area": "Computer science - string algorithms and sensitivity of compressed text representations"
+  },
+  "distinct_from_units": [
+    "Q-GEN-35"
+  ],
+  "statement_sha256": "c14dd9afd466ad542f61e2b2ba0468e5fb8ad03d299a69b5a9548a096de428c9"
+}

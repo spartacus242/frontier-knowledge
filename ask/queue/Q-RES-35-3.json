@@ -1,0 +1,52 @@
+{
+  "id": "Q-RES-35-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In wild-derived eastern monarchs from autumn broods, does a six-hour difference ",
+  "statement": "In wild-derived eastern monarchs from autumn broods, does a six-hour difference in larval dawn shift the mean bearing on the first adult flight under a common sun by at least half the shift produced by a six-hour adult clock change, when no daily cue intervenes after the larval stage?",
+  "inputs": {
+    "candidate": {
+      "question": "In wild-derived eastern monarchs from autumn broods, does a six-hour difference in larval dawn shift the mean bearing on the first adult flight under a common sun by at least half the shift produced by a six-hour adult clock change, when no daily cue intervenes after the larval stage?",
+      "alternatives": [
+        "If sibling caterpillars experience dawn six hours apart and complete metamorphosis in constant darkness and temperature, do their first sun-guided adult headings differ in the direction and by at least half the angle seen after shifting adult dawn?",
+        "How much of the heading rotation induced by a six-hour clock shift in adult fall monarchs can a six-hour shift confined to caterpillar life produce before the emerging butterflies experience another dawn?"
+      ],
+      "domain": "Biology - insect migration and developmental chronobiology",
+      "motivation": "An adult monarch uses time of day to keep a migratory bearing as the sun moves. Froy and colleagues shifted the light cycle of newly formed pupae and shifted the hour of adult emergence. Merlin and colleagues connected adult flight direction to clocks in the antennae. Those results establish two different clock outputs on opposite sides of emergence. They leave open how early in life the compass can acquire its phase. A carryover would link larval timekeeping to adult navigation across metamorphosis. A tight upper bound in butterflies with a functioning compass would limit the role of larval light history in determining their initial bearing.",
+      "derivation": "Seed: Illuminating a newly formed monarch pupa on a shifted cycle shifts the timing of emergence (Froy et al., 2003). Move: trace the acquisition of daily phase backward one life stage and forward into a different behavior, sun-guided flight. Why the question follows: a clock that times emergence and a compass that steers the adult can acquire their time signals at different developmental stages.",
+      "presuppositions": [
+        "Split each wild-derived family between otherwise identical larval schedules, with equal day length, spectrum and light dose. Switch both groups together during overlapping darkness before any individual pupates. Hold temperature and husbandry constant without a daily timing cue through emergence and the test. Record pupation and emergence times individually.",
+        "Flight must be measurable before post-emergence entrainment. Use a predetermined age range after wing expansion and the same external test time, UV-transmitting sky geometry and magnetic field. Balance chamber, family, age and test date. Use separate age-matched siblings re-entrained to the two adult schedules to measure the signed reference rotation in the same setup.",
+        "Rearing and darkness may suppress directed flight. Report participation and circular concentration in every arm. A missing or disoriented cohort cannot supply a mean-bearing contrast. Carryover could pass through the timing of pupation or emergence, so a positive result would not identify a continuous oscillator or its tissue."
+      ],
+      "recommended_solving_method": "Split autumn-brood siblings across the two schedules and compare their first directions in a common flight simulator. An agent can plan the circular analysis and estimate precision from adult reference flights. The larval contrast requires new animals.",
+      "depth": {
+        "object_test": "The answer would be a fact about when a monarch acquires the time reference for its migratory bearing.",
+        "deletion_test": "Monarchs undergoing metamorphosis would still fix the answer.",
+        "terminal_estimand": "The signed first-flight heading shift induced by larval dawn, relative to the adult clock-shift response.",
+        "clauses": "Each row is a butterfly. Its remembered light history and flight direction are biological properties.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1084874",
+          "first_author": "Froy",
+          "year": 2003,
+          "title": "Illuminating the Circadian Clock in Monarch Butterfly Migration"
+        },
+        {
+          "id": "doi:10.1126/science.1176221",
+          "first_author": "Merlin",
+          "year": 2009,
+          "title": "Antennal Circadian Clocks Coordinate Sun Compass Orientation in Migratory Monarch Butterflies"
+        }
+      ],
+      "answer_criterion": "Take one mean heading per butterfly during its first sustained flight and give each family equal weight. Let B be the signed angular contrast between larval schedules and A the contrast between adult schedules, oriented so the expected adult shift is positive. Use a predeclared angular branch to handle wraparound at 180 degrees. Estimate B/A with a family-clustered 95% interval. Require the 95% lower bound for A to exceed 30 degrees, a nonzero resultant length in each larval arm (95% region for its mean flight vector excludes the origin), and comparable flight participation before interpreting the ratio. An interval wholly above 0.5 supports substantial carryover; one wholly within ±0.5 bounds it below half the adult effect. A wholly negative interval below −0.5 establishes a substantial reversed effect. If a larval arm fails to orient, it has no interpretable bearing even if the adult controls orient. Otherwise report the estimate and uncertainty. Antennal clock phase in separate unexposed siblings could localize a behavioral null."
+    },
+    "area": "Biology - insect migration and developmental chronobiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-35"
+  ],
+  "statement_sha256": "00387ae793d580c0a9bdb60e02226a9125fde25dc173dc41a705754b6776f0b5"
+}
