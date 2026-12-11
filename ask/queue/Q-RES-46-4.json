@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-46-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In human nonsegmental vitiligo, do dermal fibroblasts from fully repigmented ski",
+  "statement": "In human nonsegmental vitiligo, do dermal fibroblasts from fully repigmented skin lower the interferon-gamma exposure required for T cells to cause fresh melanocyte loss compared with fibroblasts from nearby skin that has never lost pigment, when both encounter the same immune and epidermal cells?",
+  "inputs": {
+    "candidate": {
+      "question": "In human nonsegmental vitiligo, do dermal fibroblasts from fully repigmented skin lower the interferon-gamma exposure required for T cells to cause fresh melanocyte loss compared with fibroblasts from nearby skin that has never lost pigment, when both encounter the same immune and epidermal cells?",
+      "alternatives": [
+        "When dermal fibroblasts are the only cells exchanged between otherwise matched pieces of reconstructed human skin, does susceptibility to renewed melanocyte loss follow the fibroblasts from a former vitiligo patch?",
+        "Can fibroblasts retain a local susceptibility to renewed depigmentation after visible recovery even when the original skin-resident T cells are absent?"
+      ],
+      "domain": "Medicine - autoimmune dermatology and vitiligo relapse",
+      "motivation": "Vitiligo can recur at a repigmented site, and resident and recirculating T cells cooperate in experimental disease. Xu et al. found that fibroblasts from different body regions differ in their interferon responses and can determine where depigmentation occurs in mice. The open distinction is whether human fibroblasts from two sites within one anatomical region differ enough after visible recovery to transfer a threshold for melanocyte loss under identical immune pressure.",
+      "presuppositions": [
+        "A documented, fully repigmented lesion and a nearby never-depigmented area with comparable anatomical position, sun and treatment exposure can be sampled from the same person.",
+        "Autologous human skin reconstructions can separate the fibroblast contribution from differences in T-cell specificity, melanocyte source, epidermal composition and lingering drug or cytokine exposure.",
+        "Melanocyte survival and T-cell-dependent loss can be measured separately from reversible suppression of pigment production."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the susceptibility of melanocytes to autoimmune loss in the presence of fibroblasts from a recovered skin lesion.",
+        "deletion_test": "Repigmented human skin would still determine the answer.",
+        "result": "Pass"
+      },
+      "answer_test": "Reconstitute paired skin using each patient's two fibroblast sources after a common washout, with the same autologous keratinocytes, melanocytes and melanocyte-reactive T-cell pool and no carried-over resident immune cells. Across a common range of interferon-gamma exposures, estimate the threshold for a prespecified absolute loss of viable melanocytes above the matched no-T-cell loss, allowing for thresholds outside the tested range. A lower threshold that follows the fibroblasts when positions are exchanged supports transfer of susceptibility. Replicated equivalence within a prespecified meaningful margin in responsive constructs supports a small or absent contribution. Matched stimulation without T cells, and direct cell counts, distinguish immune loss from altered pigmentation or direct cytokine effects. This comparison identifies a persistent site difference. Establishing that the original lesion induced it would require pre-lesion sampling.",
+      "significance": "A transferred threshold would identify a dermal contribution to local susceptibility that can survive visible recovery and replacement of the original immune cells. It would give relapse studies a different target from persistence of autoreactive lymphocytes alone. A tight null would constrain that explanation in human skin.",
+      "derivation": "Xu et al. showed that fibroblasts from different body regions respond differently to interferon. Local recurrence after repigmentation raises a second possibility within one region. A healed patch may retain exceptional susceptibility through its fibroblasts even when the immune cells are held constant.",
+      "closest_work": [
+        {
+          "id": "doi:10.1038/s41586-021-04221-8",
+          "first_author": "Xu",
+          "year": 2022,
+          "title": "Anatomically distinct fibroblast subsets determine skin autoimmune patterns",
+          "distinction": "Compared body regions, profiled human skin and established causality for lesion patterning in mice. It did not compare two fibroblast sources from one human anatomical region after one site had repigmented."
+        },
+        {
+          "id": "doi:10.1016/j.jid.2018.10.032",
+          "first_author": "Richmond",
+          "year": 2019,
+          "title": "Resident Memory and Recirculating Memory T Cells Cooperate to Maintain Disease in a Mouse Model of Vitiligo",
+          "distinction": "Demonstrated cooperating immune compartments during established murine disease. The fibroblast source was not exchanged in recovered human skin."
+        },
+        {
+          "id": "doi:10.1038/s41594-025-01522-8",
+          "first_author": "Mikulski",
+          "year": 2025,
+          "title": "Heritable maintenance of chromatin modifications confers transcriptional memory of interferon-γ signaling",
+          "distinction": "Identified persistent priming of interferon-responsive genes and found transcriptional memory in primary fibroblasts. The result concerns gene reinduction and does not establish a change in melanocyte survival in human vitiligo."
+        }
+      ]
+    },
+    "area": "Medicine - autoimmune dermatology and vitiligo relapse"
+  },
+  "distinct_from_units": [
+    "Q-GEN-46"
+  ],
+  "statement_sha256": "032f4797b50ca97f37c1d12665b10ba14b1fb732dc458f5d25fd49f32746188e"
+}

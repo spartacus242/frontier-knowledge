@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-46-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For the minimum-cost perfect matching M of K_{n,n} with independent mean-one exp",
+  "statement": "For the minimum-cost perfect matching M of K_{n,n} with independent mean-one exponential edge costs, if two distinct edges of M are sampled uniformly and forbidden, does the probability that both lie on the same alternating cycle of M and the new optimum have a positive lower limit as n tends to infinity?",
+  "inputs": {
+    "candidate": {
+      "question": "For the minimum-cost perfect matching M of K_{n,n} with independent mean-one exponential edge costs, if two distinct edges of M are sampled uniformly and forbidden, does the probability that both lie on the same alternating cycle of M and the new optimum have a positive lower limit as n tends to infinity?",
+      "alternatives": [
+        "When two assignments in an optimal random job allocation become unavailable, does the probability of repairing them through a single exchange cycle stay bounded away from zero?",
+        "If M' is the optimum after jointly deleting a uniformly sampled pair of matched edges, is liminf_{n→∞} P(M △ M' is a single alternating cycle) strictly positive?"
+      ],
+      "domain": "Computer science - probabilistic analysis of combinatorial optimization and assignment algorithms",
+      "motivation": "Forbidding one optimal edge forces exactly one alternating cycle: reverting any other cycle would preserve feasibility and reduce cost. With two forbidden edges, the optimum can exchange along one joint cycle or along two disjoint cycles. Prior work computes the cost of single-edge exclusions in random Vickrey auctions and gives algorithms for single-vertex updates. Neither determines how often two failures require one joint exchange.",
+      "presuppositions": [
+        "Use the complete bipartite graph with n vertices on each side, n≥2, and independent exponential random costs of mean one on all n² edges.",
+        "First compute the minimum-total-cost perfect matching M. Conditional on M, choose an unordered pair uniformly among its distinct edges using fresh randomness.",
+        "Forbid both selected edges at once, retain all other costs, and recompute a minimum-total-cost perfect matching M'. Such a matching exists and both optima are almost surely unique. Count only the edges in the symmetric difference M △ M'."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how two forbidden edges interact in the cycle structure of an optimal random assignment.",
+        "deletion_test": "The weighted graph law and the two optimization problems determine the probability without access to papers or algorithm implementations.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove that for some constant c>0 the probability of one cycle is at least c for all sufficiently large n, or exhibit an unbounded sequence of sizes along which that probability tends to zero. Both one-cycle and two-cycle repairs can occur at n=4.",
+      "significance": "The probability measures how often two failures involving distinct jobs and machines force their reassignments into a single cycle. A positive lower limit would give an average-case obstruction to decomposing an exact batched update into two vertex-disjoint exchanges, even on instances with independent costs.",
+      "closest_work": [
+        {
+          "id": "doi:10.1007/978-3-642-03685-9_33",
+          "first_author": "Chebolu",
+          "year": 2009,
+          "title": "Average-Case Analyses of Vickrey Costs",
+          "distinction": "The assignment application uses the increase in optimum cost after excluding each winning edge separately to study expected payments. The target is the cycle structure after jointly excluding two winning edges."
+        },
+        {
+          "id": "doi:10.1016/j.ipl.2023.106432",
+          "first_author": "Morita",
+          "year": 2024,
+          "title": "Fast primal-dual update against local weight update in linear assignment problem and its application",
+          "distinction": "The update algorithm uses a minimum-weight exchange cycle for cost changes around one vertex. Two distinct matching edges have disjoint endpoints, and the paper gives no random two-failure interaction probability."
+        },
+        {
+          "id": "doi:10.1002/rsa.1015",
+          "first_author": "Aldous",
+          "year": 2001,
+          "title": "The ζ(2) limit in the random assignment problem",
+          "distinction": "Determines the limiting optimal cost and proves that near-optima agree on almost all edges. A sublinear set of changed edges can still form either one cycle or two."
+        }
+      ],
+      "small_case": "Both outcomes have positive probability already on four rows. Give the diagonal the smallest costs and exclude its first two edges. Make the two off-diagonal edges of (1 2) cheap and all other off-diagonal edges expensive to force one cycle. Instead make the four off-diagonal edges of (1 3)(2 4) cheap to force two cycles. Strict cost intervals around either construction have positive probability under exponential sampling. This finite example gives no bound uniform in size."
+    },
+    "area": "Computer science - probabilistic analysis of combinatorial optimization and assignment algorithms"
+  },
+  "distinct_from_units": [
+    "Q-GEN-46"
+  ],
+  "statement_sha256": "826859385cdc62cb64058af7007cea75d7e47776a4317535bcd7969f72a870c8"
+}

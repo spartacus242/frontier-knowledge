@@ -1,0 +1,60 @@
+{
+  "id": "Q-RES-46-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the bulk local limit U of a uniform random sorting network, with U(i,t) the p",
+  "statement": "In the bulk local limit U of a uniform random sorting network, with U(i,t) the position at time t of the particle initially at i and S_i its limiting displacement per unit time, is P(S_0 = S_1) positive?",
+  "inputs": {
+    "candidate": {
+      "question": "In the bulk local limit U of a uniform random sorting network, with U(i,t) the position at time t of the particle initially at i and S_i its limiting displacement per unit time, is P(S_0 = S_1) positive?",
+      "alternatives": [
+        "Can particles that start one site apart in a uniform random sorting network's infinite bulk limit travel at exactly the same asymptotic speed?",
+        "Does the joint speed law for initially adjacent particles in the central local swap process place positive probability on its diagonal?"
+      ],
+      "domain": "Mathematics - probability and random sorting networks",
+      "motivation": "Each particle has an arcsine speed distribution. Spatial mixing implies that equality of speeds becomes arbitrarily unlikely as the initial separation grows. Neither fact settles what happens one site apart. In the multi-type totally asymmetric simple exclusion process, initially adjacent particles share a speed with probability 1/6 even though each speed has a continuous law.",
+      "presuppositions": [
+        "A finite sorting network is a shortest sequence of adjacent swaps reversing 1,...,n. Choose it uniformly among all such sequences.",
+        "Take the central local limit with unscaled lattice positions and n finite-network swaps per unit of local time. Form S_i = lim_{t→∞}(U(i,t)−i)/t in this infinite process, where each limit exists almost surely.",
+        "The two speeds belong to the same realization of U, at the fixed initial sites 0 and 1."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the joint velocities of initially adjacent particles in a random sorting network.",
+        "deletion_test": "The law of shortest adjacent-swap paths and its bulk limit determine this mass independently of any paper or computation.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a strictly positive lower bound on the diagonal mass, or prove that the mass is zero. Equivalently, use continuity from above to determine whether P(|S_0−S_1|≤ε) stays bounded away from zero as ε decreases to zero.",
+      "significance": "A positive answer would identify neighbors whose separation grows sublinearly despite a continuous one-particle velocity law. A zero would distinguish uniform shortest sorting paths from the exclusion process at the level of two neighboring trajectories, a distinction invisible in a one-particle limit shape.",
+      "closest_work": [
+        {
+          "id": "doi:10.1090/jams/993",
+          "first_author": "Dauvergne",
+          "year": 2022,
+          "title": "The Archimedean limit of random sorting networks",
+          "distinction": "Theorem 7 of the linked preprint identifies the arcsine law for one local particle's speed. It leaves the diagonal of the two-particle law undetermined.",
+          "open_text": "https://arxiv.org/abs/1802.08934"
+        },
+        {
+          "id": "doi:10.1214/18-AIHP887",
+          "first_author": "Angel",
+          "year": 2019,
+          "title": "The Local Limit of Random Sorting Networks",
+          "distinction": "Theorem 1 of the linked preprint establishes the bulk swap process and spatial mixing. Mixing concerns separations tending to infinity.",
+          "open_text": "https://arxiv.org/abs/1702.08368"
+        },
+        {
+          "id": "doi:10.1214/10-AOP561",
+          "first_author": "Amir",
+          "year": 2011,
+          "title": "The TASEP speed process",
+          "distinction": "Theorem 1.7 gives diagonal mass 1/6 for two neighbors under the exclusion dynamics, which use independent clocks at eligible swaps. Uniform reduced words define a different path measure."
+        }
+      ]
+    },
+    "area": "Mathematics - probability and random sorting networks"
+  },
+  "distinct_from_units": [
+    "Q-GEN-46"
+  ],
+  "statement_sha256": "5cbf3dcccb9e2930e73b39822413d83b362db69cb8e6849fed431b85443dfff3"
+}

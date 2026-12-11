@@ -230,6 +230,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In climbing pea plants, after a dorsal touch suppresses the coil normally elicited by touching a tendril's ventral face, does the untouched growing internode still bend toward the former contact site over its next two c… | Biology - plant sensory physiology and climbing growth | waiting for research |  | 0/0 |  |
 | In a cleared, pouch-shaped dilation of the human submandibular duct, does saliva flowing in bursts retain more incoming microliths after a common final flush than steady flow of equal volume and duration, even when diss… | Medicine - oral medicine and the mechanics of salivary stone disease | waiting for research |  | 0/0 |  |
 | Can a small transverse ripple on a single ferrofluid surface shock traveling along a horizontal field grow by a factor of e before the unperturbed shock loses half its peak slope, at a wavelength between four and sixtee… | Physics - nonlinear surface waves and ferrohydrodynamics | waiting for research |  | 0/0 |  |
+| In the bulk local limit U of a uniform random sorting network, with U(i,t) the position at time t of the particle initially at i and S_i its limiting displacement per unit time, is P(S_0 = S_1) positive? | Mathematics - probability and random sorting networks | waiting for research |  | 0/0 |  |
+| For the minimum-cost perfect matching M of K_{n,n} with independent mean-one exponential edge costs, if two distinct edges of M are sampled uniformly and forbidden, does the probability that both lie on the same alterna… | Computer science - probabilistic analysis of combinatorial optimization and assignment algorithms | waiting for research |  | 0/0 |  |
+| Before a target makes an unpredictable turn in one of two equally likely directions, does a big brown bat orient the two lobes of a single sonar call toward both possible target positions when the axis joining those pos… | Biology - sensory ecology and bat echolocation | waiting for research |  | 0/0 |  |
+| In human nonsegmental vitiligo, do dermal fibroblasts from fully repigmented skin lower the interferon-gamma exposure required for T cells to cause fresh melanocyte loss compared with fibroblasts from nearby skin that h… | Medicine - autoimmune dermatology and vitiligo relapse | waiting for research |  | 0/0 |  |
+| In a rolled polyester sheet with a disordered crease pattern, does swapping which of two parallel folds is a mountain and which is a valley redirect new permanent creases between their neighboring facets under the same … | Physics - thin-sheet mechanics and plastic deformation | waiting for research |  | 0/0 |  |
 | For a uniformly random permutation of length n, does the fraction of a longest increasing subsequence made up of positions common to every longest increasing subsequence converge in probability to a deterministic consta… | Mathematics - probabilistic combinatorics | waiting for research |  | 0/0 |  |
 | For unit-rod random sequential adsorption on a circle of circumference L, are the scaled deficit of the largest final gap and the time when that gap becomes bounded by its final two rods asymptotically independent with … | Physics - random sequential adsorption | waiting for research |  | 0/0 |  |
 | In the two-dimensional neutral voter model with two uniquely labeled seeds initially floor(u√t) lattice steps apart for fixed u>0, does their joint survival probability to time t divided by the square of the single-seed… | Mathematics - interacting particle systems | waiting for research |  | 0/0 |  |
@@ -326,7 +331,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (330 open)
+**Ask** (336 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -338,7 +343,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-1-3` | Attack: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 2 |
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
-| | | and 322 more | |
+| | | and 328 more | |
 
 **Answer** (32 open)
 
@@ -397,16 +402,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 12 | 0 | 2 |
-| ask-generate | 68 | 53 | 53 |
-| ask-legibility | 75 | 31 | 31 |
-| ask-research | 265 | 9 | 9 |
+| ask-generate | 69 | 54 | 54 |
+| ask-legibility | 76 | 31 | 31 |
+| ask-research | 270 | 9 | 9 |
 | ask-verify | 28 | 24 | 24 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 136 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 137 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -486,7 +491,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 76 | 15 | 1 |
+| gpt-6.2-astra | 77 | 15 | 1 |
 | claude-fable-5-2 | 34 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

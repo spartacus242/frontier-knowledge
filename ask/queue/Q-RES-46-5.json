@@ -1,0 +1,75 @@
+{
+  "id": "Q-RES-46-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In a rolled polyester sheet with a disordered crease pattern, does swapping whic",
+  "statement": "In a rolled polyester sheet with a disordered crease pattern, does swapping which of two parallel folds is a mountain and which is a valley redirect new permanent creases between their neighboring facets under the same twist?",
+  "inputs": {
+    "candidate": {
+      "question": "In a rolled polyester sheet with a disordered crease pattern, does swapping which of two parallel folds is a mountain and which is a valley redirect new permanent creases between their neighboring facets under the same twist?",
+      "alternatives": [
+        "With all crease lines fixed on the sheet, does the length of new damage near each of two old folds depend on which one prefers to bend toward the cylinder's exterior?",
+        "Can two sheets with the same crease map, total crease length and fold-angle magnitudes acquire systematically different local damage under identical torsion solely because two folds have exchanged bend directions?"
+      ],
+      "domain": "Physics - thin-sheet mechanics and plastic deformation",
+      "motivation": "Axially compacted Mylar can accumulate the same total length of new creases after very different histories. Under twist, old folds can be reused and sharpen. Reversing the twist or rerolling the sheet inside out changes the subsequent folding path, but those operations can also change the alignment of the whole crease network with the applied shear. An individual plastic crease has a preferred bend direction. The unresolved issue is whether that signed local property selects which previously intact facets acquire permanent damage, even when the layout and loading are fixed.",
+      "presuppositions": [
+        "Mountain and valley denote the two signs of a crease's unloaded bend angle relative to a marked face, which is always mounted outside the cylinder.",
+        "Replicas of a disordered pattern can be embossed from opposite faces at selected segments, retaining equal angle magnitudes, lengths and hinge stiffnesses within a measured tolerance. Two parallel target folds with disjoint neighboring facets can exchange signs without making extra scars before loading. Both preparations must be checked by unloaded profilometry.",
+        "A common twist range can produce resolvable permanent creases in the sheet interior before tearing or saturation. Fresh specimens permit a single loading cycle per test."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about where a plastic sheet yields under torsion and whether the preferred bending directions of its old folds help determine where new scars form.",
+        "deletion_test": "The folds would retain their preferred curvatures and the polyester would still acquire permanent scars under load if the papers, scans and procedures disappeared.",
+        "result": "Pass"
+      },
+      "answer_test": "Emboss replicate copies of several disordered crease maps in one film stock. In half the copies give target A an outward bend and B an inward bend. Exchange their signs in the other half. Use equal lengths and angle magnitudes at A and B and keep the remaining pattern fixed. Match cylinder radius, marked face, axial constraint, direction of imposed shear relative to the crease map and peak twist. Unloaded scans before and after one cycle give the newly scarred length per initial facet area beside A and B, excluding the old lines themselves. Compare the A-minus-B difference between the two assignments within each map, with independent sheet replication and sham-mounted, untwisted controls. A reproducible redistribution following the sign swap rules out an explanation based only on crease axes and unsigned hinge weakness. Equivalence bounds on that contrast, set from a resolvable new crease in a target facet, bound the role of polarity for the tested geometries. No local yielding or unbalanced pre-existing scars leave the comparison inconclusive.",
+      "significance": "A global damage law can predict the right amount of new crease length while missing where it appears. A sign-dependent redistribution would identify information a model of local failure must retain even when the entire planar crease map is known. A tight null would support treating creases as unoriented weak hinges for that prediction in the tested loading regime.",
+      "closest_work": [
+        {
+          "id": "url:https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37378965",
+          "first_author": "Leembruggen",
+          "year": 2024,
+          "title": "Buckling, wrinkling, and crumpling of simulated thin sheets",
+          "distinction": "Chapter 4, especially Fig. 4.4, compares repeated and reversed torsion in simulation, discusses inside-out rerolling in experiments and tracks changes in signed plasticity. It does not compare sign-swapped local folds at fixed loading and fixed crease layout."
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.6.043206",
+          "first_author": "Dawadi",
+          "year": 2024,
+          "title": "Memory in cyclically crumpled sheets",
+          "distinction": "Experiments on repeatedly wrung sheets resolve crease sharpening and changes in folding paths. The response is followed across cycles of a given specimen without exchanging the preferred bends of two selected creases."
+        },
+        {
+          "id": "doi:10.1016/j.mechmachtheory.2020.103947",
+          "first_author": "Feng",
+          "year": 2020,
+          "title": "Rigid Foldability and Mountain-Valley Crease Assignments of Square-Twist Origami Pattern",
+          "distinction": "Different assignments on a fixed graph change rigid foldability. Additional designed creases restore compatible motion in certain assignments. Neither the rigid kinematics nor those added hinges determine where a disordered film spontaneously yields.",
+          "open_text": "https://arxiv.org/abs/2003.12921"
+        },
+        {
+          "id": "doi:10.1038/s42005-018-0072-x",
+          "first_author": "Gottesman",
+          "year": 2018,
+          "title": "A state variable for crumpled thin sheets",
+          "distinction": "The axial compaction law predicts accumulated crease length from the compaction and previous total length. It does not predict the position of each new crease."
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.112.244301",
+          "first_author": "Lechenault",
+          "year": 2014,
+          "title": "Mechanical Response of a Creased Sheet",
+          "distinction": "The authors measured the preferred angle, hinge response and panel bending in simple folded Mylar. These quantities motivate the intervention but do not imply a measurable redistribution of permanent damage."
+        }
+      ],
+      "limitations": "Opposite-side embossing can change stiffness or leave additional plastic marks, so compare moment-angle curves on witness folds and inspect both faces before the twist. A local polarity effect can act through changes in the unloaded three-dimensional shape or in self-contact. This experiment estimates their combined consequence. A null on manufactured replicas bounds that regime only.",
+      "derivation": "The seed is repeated reuse and sharpening of old folds in the wringing experiments of Dawadi and Kudrolli. Apply presupposition inversion to the account that a crease acts as a weak axis by keeping the axis and reversing its preferred bend. If that bend directs yielding, the location of new scars should track the exchange of mountain and valley on otherwise identical maps."
+    },
+    "area": "Physics - thin-sheet mechanics and plastic deformation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-46"
+  ],
+  "statement_sha256": "da0ac41b369d0b92fa5124a8cdb22cb700412b7118dcd3ffb0d07a664c7daea0"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "Q-RES-46-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Before a target makes an unpredictable turn in one of two equally likely directi",
+  "statement": "Before a target makes an unpredictable turn in one of two equally likely directions, does a big brown bat orient the two lobes of a single sonar call toward both possible target positions when the axis joining those positions changes but their midpoint stays fixed?",
+  "inputs": {
+    "candidate": {
+      "question": "Before a target makes an unpredictable turn in one of two equally likely directions, does a big brown bat orient the two lobes of a single sonar call toward both possible target positions when the axis joining those positions changes but their midpoint stays fixed?",
+      "alternatives": [
+        "If a target may move to either end of a known axis, does rotating that axis around its midpoint rotate the two strongest regions of the bat's next outgoing sonar call before the target moves?",
+        "Does Eptesicus fuscus distribute sound across two possible future positions in the same pulse, or aim at their midpoint or sample them on successive pulses?"
+      ],
+      "domain": "Biology - sensory ecology and bat echolocation",
+      "motivation": "In flying big brown bats, Ghose et al. resolved a forward and a ventral sound lobe near 35 kHz and suggested the ventral lobe might monitor the ground. In a separate experiment Salles et al. showed that bats anticipate the position of a target following a single trajectory. Two possible trajectories with a shared midpoint separate anticipation of one position from simultaneous sampling of alternatives.",
+      "presuppositions": [
+        "An individual can learn which pair of escape directions is possible while the two branches within each pair remain equally probable. Test this independently from its behavior after the turn.",
+        "The paired bearings fall within a physically attainable range for the bat's emitted lobes. Establish the usable angular separation and frequency band in ordinary flight before testing anticipation.",
+        "The common approach path, immediate echoes and distance above the ground can be matched across the learned conditions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about where a bat directs its emitted sound while anticipating uncertain prey motion.",
+        "deletion_test": "Bats tracking moving prey would still determine the answer.",
+        "result": "Pass"
+      },
+      "answer_test": "Use two learned flight contexts with identical target motion until the fork and equal branch probabilities. Rotate the pair of possible target bearings around its unchanged midpoint, counterbalance the context cues, and reverse their meanings. In a fixed pre-turn interval reconstruct each pulse's frequency-resolved sound field. Compare the weaker of the two gains at the expected endpoints with the weaker gain at the unused, rotated pair, after normalizing source level. Require two resolved peaks in the same pulse and a preference that reverses with the learned mapping at matched flight heading, altitude and floor geometry. A single broad peak, alternation between successive calls, and a world-fixed ventral lobe make different predictions. If the bats demonstrably learned the contexts and sampling precision excludes an effect large enough to change echo detectability, the simultaneous-aiming account fails under those conditions.",
+      "significance": "A positive result would show that an animal can organize one outgoing sensory sample around two mutually exclusive futures. A fixed downward lobe, predictive central aim, and successive looks imply different roles for the shape of the emitted beam.",
+      "derivation": "Ghose et al. measured a two-lobed sonar field in flight. Two equally likely branches of a prey trajectory can share a midpoint while favoring different orientations of that sound field.",
+      "closest_work": [
+        {
+          "id": "doi:10.1121/1.2799491",
+          "first_author": "Ghose",
+          "year": 2007,
+          "title": "Flying big brown bats emit a beam with two lobes in the vertical plane",
+          "distinction": "Measured the sound pattern in pursuit and proposed a role in altitude sensing. The experiments did not rotate a pair of possible future prey directions."
+        },
+        {
+          "id": "doi:10.1073/pnas.2011719117",
+          "first_author": "Salles",
+          "year": 2020,
+          "title": "Echolocating bats accumulate information from acoustic snapshots to predict auditory object motion",
+          "distinction": "Measured predictive head aim and calling as a perched bat tracked a moving target. A single expected trajectory could explain its results."
+        },
+        {
+          "id": "doi:10.1371/journal.pbio.1002544",
+          "first_author": "Wohlgemuth",
+          "year": 2016,
+          "title": "Action Enhances Acoustic Cues for 3-D Target Localization by Echolocating Bats",
+          "distinction": "Related head waggles and ear positions to tracking and echo reception. Head roll alone does not establish where the two peaks of one emitted call fall."
+        }
+      ]
+    },
+    "area": "Biology - sensory ecology and bat echolocation"
+  },
+  "distinct_from_units": [
+    "Q-GEN-46"
+  ],
+  "statement_sha256": "9ffed2e47eb38b267a4f664bb7e7ac2b6e5bc9af5ac875d0fcf19800f7e1a80e"
+}
