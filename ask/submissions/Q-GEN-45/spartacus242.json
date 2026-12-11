@@ -1,0 +1,285 @@
+{
+  "unit": "Q-GEN-45",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 15237053,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in hyperbolic geometry, combinatorial algorithms, plant physiology, oral medicine and fluid dynamics",
+    "text": "A randomly selected long simple closed geodesic on a surface with two handles separates the surface with limiting probability 1/49. For two unrestricted draws that puts the probability both separate at 1/2401. The proposed question counts pairs subject to a crossing budget that is small relative to the product of their lengths. The one-curve result supplies a precise comparison while leaving this conditional fraction undetermined. The Gray-code question asks whether a counter that visits every binary state by flipping one bit at a time can share flips evenly on every stretch of the cycle. Exact enumeration of all 2,688 oriented four-bit cycles starting at zero gave a best worst-case error of 7/4 flips relative to the equal share. The question asks for a bound that holds as the number of bits grows.\n\nTouching opposite faces of a pea tendril in sequence can suppress its grasp. Tracking new growth on an untouched section of stem would show whether the plant can still use the direction of the encounter after the grasp is canceled. The salivary-duct question likewise needs two separate observations. A dissolved tracer can leave a duct pouch even if mineral grains settle there. Following marked incoming grains under matched volumes of steady and intermittent flow would distinguish their retention from precipitation or fragments of a prior stone. It would test a transport mechanism. Clinical recurrence would require separate evidence.\n\nThe ferrofluid proposal examines a surface front created by one pulse in a horizontal magnetic field. An imposed side-to-side ripple that grows before the parent front has substantially decayed would show that an individual front can generate transverse structure. Comparing equal and opposite initial ripples separates their response from background motion. A bound on growth in the specified wavelength band would constrain that mechanism. The five proposals are ready for independent literature review."
+  },
+  "started": "2026-12-11T07:32:27Z",
+  "finished": "2026-12-11T07:40:27Z",
+  "candidates": [
+    {
+      "headline": "When two long simple geodesics cross unusually rarely, do they retain the usual chance of both separating their surface?",
+      "question": "On every fixed closed orientable hyperbolic surface of genus two and curvature −1, among ordered pairs of distinct unoriented simple closed geodesics each of length in [L,2L] with between 1 and ⌊L⌋ crossings inclusive, does the fraction in which both geodesics separate the surface tend to 1/2401 as L tends to infinity?",
+      "alternatives": [
+        "After selecting two different genus-two simple closed geodesics uniformly from the length shell [L,2L], does conditioning on 0 < i(α,β) ≤ L preserve the limiting probability (1/49)² that cutting along either geodesic alone disconnects the surface?",
+        "On any fixed closed genus-two hyperbolic surface, do pairs of separating curves account for one in 2401 of the intersecting simple-geodesic pairs in [L,2L] whose crossing count is at most L, asymptotically?"
+      ],
+      "domain": "Mathematics - hyperbolic geometry and counting simple closed curves",
+      "motivation": "On a fixed genus-two surface the asymptotic frequency ratio of separating to nonseparating simple geodesics is 1:48. The same ratio holds in a length shell by subtraction. Two unrestricted draws therefore give the exact limiting benchmark 1/2401. An intersection budget proportional to length allows roughly a bounded number of crossings per unit of length while the product of the two lengths is quadratic. A change in the fraction would identify topological information concealed by ordinary length counting.",
+      "presuppositions": [
+        "Each primitive geometric curve counts once on the chosen metric, regardless of its orientations, parameterizations, or equivalences under surface symmetries. Separating means that cutting along that one curve disconnects the surface.",
+        "i(α,β) is the geometric intersection number, realized by these geodesics. Curvature fixes the length unit. The metric stays fixed as L grows.",
+        "The denominator is eventually nonzero. Take simple curves γ and δ intersecting once and pair Tδ^kγ with Tδ^(k+1)γ, where Tδ is a Dehn twist about δ. They meet once and each length is k times the length of δ up to bounded error. For every sufficiently large L a suitable k puts both in [L,2L]. This establishes eligibility of some pairs without estimating their frequency."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the topology of long geodesics on a fixed surface when their mutual crossings are sparse.",
+        "deletion_test": "The metric determines every length, crossing, and separating type. The fraction and its possible limit still exist as mathematical objects if all records and counting procedures vanish.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Mirzakhani's Theorem 6.4 gives a common limiting measure for each curve type up to a constant, and Delecroix et al. compute the genus-two frequency ratio 1:48. Move: Presupposition inversion. Remove the freedom to choose the second curve across all crossing patterns by restricting the mutual crossing count to grow only linearly with length. Why the question follows: multiplying the one-curve frequencies is justified before conditioning, but a shrinking neighborhood of zero intersection can select special pairs.",
+      "nearest_work": "Mirzakhani's orbit-measure convergence gives the product proportions on fixed positive-measure continuity sets after dividing lengths by L and intersection by L². The window here becomes (0,1/L]. Eskin, Mirzakhani and Mohammadi give a power saving for single-orbit length counts. Delecroix and collaborators compute frequencies by curve type and, in Higher genus meanders, count intersecting configurations up to orientation-preserving diffeomorphism. The present denominator counts each realization satisfying two length bounds on one fixed metric, so a topological configuration can have many representatives.",
+      "answer_criterion": "Prove convergence of the specified ratio to 1/2401 for every fixed metric, or give a fixed metric and a proof that along a sequence L→∞ the ratio stays a positive distance from 1/2401. A fixed positive cutoff for i/L², an average over metrics, or a finite numerical departure cannot decide this limit.",
+      "recommended_solving_method": "Method: Adapt Mirzakhani's type-specific orbit counts to the pair inequality in train-track coordinates, tracking errors relative to the number of eligible pairs. Needs: A uniform counting estimate near zero intersection or a family of pairs with a provably different leading contribution. First result: Prove the same proportion for a cutoff L^(2−δ) with an explicit δ>0, establishing at least one shrinking range where the product law survives. AI progress: Partly. An agent can analyze chart pairs or test counts on a specified metric; the limiting claim needs proof.",
+      "sources": [
+        {
+          "id": "doi:10.4007/annals.2008.168.97",
+          "title": "Growth of the number of simple closed geodesics on hyperbolic surfaces",
+          "first_author": "Maryam Mirzakhani",
+          "year": 2008
+        },
+        {
+          "id": "doi:10.1215/00127094-2021-0054",
+          "title": "Masur–Veech volumes, frequencies of simple closed geodesics, and intersection numbers of moduli spaces of curves",
+          "first_author": "Vincent Delecroix",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.4171/JEMS/1144",
+          "title": "Effective counting of simple closed geodesics on hyperbolic surfaces",
+          "first_author": "Alex Eskin",
+          "year": 2022
+        },
+        {
+          "id": "arxiv:2304.02567",
+          "title": "Higher genus meanders and Masur–Veech volumes",
+          "first_author": "Vincent Delecroix",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "headline": "Can a counter visit every binary state by single-bit flips while sharing the flips evenly across bits over every stretch of its cycle?",
+      "question": "Is there an absolute constant C such that for every n ≥ 2 some cyclic listing of all 2ⁿ distinct n-bit strings by single-bit flips satisfies |Nⱼ(I) − |I|/n| ≤ C for every bit j and every contiguous cyclic interval I of 1 through 2ⁿ flips, where Nⱼ(I) counts flips of bit j in I?",
+      "alternatives": [
+        "Can one choose a Hamilton cycle of each binary cube so that the number of edges in any specified coordinate on any arc is within a dimension-independent additive constant of the arc length divided by the dimension?",
+        "Let D(n) minimize, over cyclic binary Gray codes on n bits, the largest absolute difference between the number of flips of one bit on a circular interval of at most one period and the interval's number of steps divided by n; is supₙ D(n) finite?"
+      ],
+      "domain": "Computer science - combinatorial generation and binary counters",
+      "motivation": "Balanced Gray codes distribute flips nearly equally over a full tour. A counter that starts and stops at arbitrary states also needs control over shorter stretches. A universal additive bound would guarantee that after any k consecutive increments within a tour, even the most heavily used bit is at most a constant number of writes above the equal share. Conversely, an unbounded discrepancy would identify a cost of exhaustive single-bit enumeration.",
+      "presuppositions": [
+        "Each increment changes one physical coordinate. The wrap from the last word to the first is an increment too, and every one of the 2ⁿ words appears exactly once.",
+        "An interval may wrap and has length at most one full cycle. The reference count |I|/n is real, so rounding, parity, and unequal full-cycle totals in some dimensions all count toward the allowed error.",
+        "The same C must serve every dimension, coordinate, starting state, and interval length. The question places no restriction on the time, memory, or representation needed to generate the listing."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the coordinate-flip sequences that are possible during exhaustive single-bit enumeration of binary states.",
+        "deletion_test": "Adjacency, distinctness of the visited states, and flip totals on each interval are intrinsic to the binary cube. Removing every implementation and published construction leaves the same extremal question.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Bhat and Savage construct cyclic binary Gray codes in every dimension whose full-period coordinate counts differ pairwise by at most two. Move: Limits. Minimize the worst error over all start and stop times, then ask whether any size-independent upper bound survives. Why the question follows: a full-period construction can compensate for a long early surplus much later in the tour.",
+      "nearest_work": "Bhat and Savage control full-period totals. Bykov bounds the length of a window needed to see every coordinate at least once, and Goddyn and Gvozdjak give codes with a lower bound on the spacing between successive uses of a coordinate. These bounds constrain individual gaps. The proposed bound also controls the cumulative excess or deficit across a long succession of gaps. Simply cycling through the bits in order keeps the discrepancy below one but returns to its initial state after 2n steps, too soon to enumerate the cube for n≥3.",
+      "answer_criterion": "A positive answer gives a finite C and proves that a qualifying cycle exists in every dimension. A negative answer proves that for every C some dimension forces a violation on every Hamilton cycle. Global balance, bounds on individual gaps, or enumeration up to a fixed dimension alone cannot decide the question.",
+      "recommended_solving_method": "Method: Track centered prefix counts in a recursive cycle construction, starting with the splice construction of Bhat and Savage; differences of two prefix counts give the discrepancy on an ordinary interval. Needs: A proof controlling these differences and the wrap interval in every dimension, or an obstruction that grows with dimension. First result: Certify the optimum for a new small dimension to eliminate insufficient constants, or obtain a nontrivial all-interval bound for an infinite family. AI progress: Yes for finite enumeration and certificate checking; a uniform result requires a construction or lower-bound proof.",
+      "sources": [
+        {
+          "id": "doi:10.37236/1249",
+          "title": "Balanced Gray Codes",
+          "first_author": "Girish S. Bhat",
+          "year": 1996
+        },
+        {
+          "id": "doi:10.1134/S1990478916010099",
+          "title": "On locally balanced Gray codes",
+          "first_author": "I. S. Bykov",
+          "year": 2016
+        },
+        {
+          "id": "doi:10.37236/1720",
+          "title": "Binary Gray Codes with Long Bit Runs",
+          "first_author": "Luis Goddyn",
+          "year": 2003
+        }
+      ],
+      "finite_check": "Enumerating all Hamilton cycles rooted at the zero word, counting both orientations, gives 2, 12 and 2,688 cycles for dimensions 2, 3 and 4. Checking every starting edge, interval length from 1 through 2^n, and coordinate gives D(2)=1/2, D(3)=5/3 and D(4)=7/4. The zero-based transition sequence 0102032123031213 attains 7/4. Generate each walk by appending a single-bit neighbor not yet visited, accepting it only if the last word is a neighbor of zero. These checks do not bound D(n) for larger n."
+    },
+    {
+      "question": "In climbing pea plants, after a dorsal touch suppresses the coil normally elicited by touching a tendril's ventral face, does the untouched growing internode still bend toward the former contact site over its next two complete sweeps?",
+      "alternatives": [
+        "Can a pea stem grow toward a support that briefly touched one of its tendrils even when a second touch cancels the tendril's grasp?",
+        "When a pea tendril receives a ventral touch followed by a dorsal one, does the stem retain directional information about that encounter after the tendril's local coiling response has been suppressed?"
+      ],
+      "domain": "Biology - plant sensory physiology and climbing growth",
+      "motivation": "Successive touches on opposite faces of a pea tendril can give a different coiling response according to which face was stimulated last. That creates a way to separate two possible consequences of encountering a support. The plant could abandon both grasping and directional growth together, or the tendril could release the grasp while the upper shoot continues to grow toward the encounter. The latter would expose a second route by which a brief contact can guide climbing without pulling on the stem.",
+      "presuppositions": [
+        "Use intact, light-grown Pisum sativum cv. Alaska with an expanding upper internode, a responsive tendril on the node below, and no standing support. Establish the touch interval that suppresses the local response on a separate set of plants.",
+        "Former contact direction means the horizontal vector from the stem axis to the touched tip immediately before stimulation. Balance azimuth and starting sweep phase, and assign controls at the same tendril positions.",
+        "Remove the probe before attachment. Monitor movement and load at the leaf base and the curvature of the touched tendril, and measure differential extension on opposite sides of the untouched internode so that motion of the whole plant cannot count as growth."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a climbing pea sends directional information from a briefly touched tendril to a separate growing organ.",
+        "deletion_test": "The living shoot and tendril determine how the stem grows after contact. This can be observed anew if the literature vanishes.",
+        "result": "Pass"
+      },
+      "generation_method": "Pattern continuation",
+      "derivation": "Seed: Jaffe (1970) found that touching the dorsal face of a pea tendril can inhibit coiling after ventral contact. Move: pattern continuation. Trace that cancellation from the stimulated tendril into the next growing internode. Why the question follows: the tendril could stop grasping while another organ continues to use the direction of the first encounter.",
+      "nearest_work": "Jaffe (1970) measured the stimulated tendril's curvature and pulling response. Jaffe (1977) showed that a dark-adapted tendril could retain a touch and coil later upon illumination, again in that same tendril. Guerra and colleagues (2024) tracked pea apices and tendrils during growth with or without a support. Their growth trajectories do not isolate what survives a reversed touch after the support is gone. Stolarz and colleagues (2003, PMID 12655354) found that injuring a sunflower leaf disturbed stem movements, including a transient superimposed bend. Here the stimulus is a reversible touch, and the readout is newly produced, directionally biased growth over complete sweeps. The queued rice-root question Q-RES-27-2 concerns entrainment of the stimulated root's oscillation.",
+      "answer_criterion": "Randomize plants to ventral-then-dorsal, ventral only, dorsal only, a double-dorsal control and matched probe approaches without contact. Predefine local coiling equivalence to sham and verify that ventral-only controls coil. Across two complete post-touch sweeps, estimate the resulting change in the internode's growth curvature projected toward the contacted tip, relative to its pre-touch drift and phase-matched controls. Reproducible bending toward the site after cancellation that exceeds both dorsal controls and sham, without sustained external force, supports independent directional guidance. A confidence bound within one tenth of the normal sweep radius for the corresponding tip deflection excludes a response of that size. A ventral-only stem bias lost after reversal would specifically support shared cancellation. Failed local cancellation or imprecise bounds leave the test open. Analyze the groups as assigned and report failures of local suppression, since retaining only individual plants that suppressed their coils could select for a different stem response.",
+      "recommended_solving_method": {
+        "method": "Adapt Guerra et al.'s stereoscopic tracking to Jaffe's two-sided touch sequence, adding marks on opposite faces of the upper internode to measure differential growth.",
+        "needs": "A growth chamber, force-controlled probes, synchronized cameras and intact climbing peas.",
+        "first_result": "Measure the signed stem deflection in plants whose local coiling response was suppressed. An effect that tracks the contact direction across plants would separate directional growth from local grasping.",
+        "ai_progress": "Partly. Analyze simulated trajectories and estimate the precision needed to distinguish directional growth from an unperturbed elliptical sweep. The touch experiment requires live plants."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1104/pp.45.6.756",
+          "title": "Physiological Studies on Pea Tendrils",
+          "year": 1970,
+          "first_author": "Jaffe",
+          "display_title": "Physiological Studies on Pea Tendrils: VI. The Characteristics of Sensory Perception and Transduction"
+        },
+        {
+          "id": "doi:10.1126/science.195.4274.191",
+          "title": "Experimental Separation of Sensory and Motor Functions in Pea Tendrils",
+          "year": 1977,
+          "first_author": "Jaffe"
+        },
+        {
+          "id": "doi:10.3390/plants13101389",
+          "title": "Ascent and Attachment in Pea Plants: A Matter of Iteration",
+          "year": 2024,
+          "first_author": "Guerra"
+        },
+        {
+          "id": "url:https://pubmed.ncbi.nlm.nih.gov/12655354/",
+          "first_author": "Stolarz",
+          "year": 2003,
+          "title": "Disturbances of stem circumnutations evoked by wound-induced variation potentials in Helianthus annuus L."
+        }
+      ]
+    },
+    {
+      "question": "In a cleared, pouch-shaped dilation of the human submandibular duct, does saliva flowing in bursts retain more incoming microliths after a common final flush than steady flow of equal volume and duration, even when dissolved tracer clears equally well?",
+      "alternatives": [
+        "Can a submandibular duct pouch clear a soluble marker yet retain arriving stone precursors because saliva arrives in bursts?",
+        "For the same saliva volume, does alternating basal and stimulated flow increase the fraction of preformed mineral grains left in a hilar pouch compared with steady flow when soluble washout is equivalent?"
+      ],
+      "domain": "Medicine - oral medicine and the mechanics of salivary stone disease",
+      "motivation": "Microcalculi occur in normal human submandibular glands, including in duct lumina. A widened pocket can remain near the gland after a hilar stone is removed, even when the duct is open. During low flow, incoming grains could settle or attach, while the next salivary burst could instead scour them out. These competing effects make the sign uncertain. A particle-specific effect would explain how fluid drainage can recover while a duct still traps potential stone precursors. A result in the opposite direction would identify brief peaks as the more effective clearing mechanism.",
+      "presuppositions": [
+        "A hilar pouch is a localized saccular dilation connected to the main submandibular duct with patent upstream and downstream paths. Preserve its three-dimensional shape, orientation and mucosal surface in the human-tissue test.",
+        "Use already formed, individually distinguishable mineral grains introduced upstream, with size and density matched to microliths measured in human material. Obtain the spectrum before comparing flow conditions. Confirm that labels preserve settling and adhesion properties.",
+        "Use aliquots of the same saliva, the same grain dose and entry-time distribution, and an identical particle-free final flush. Fix the tested pulsatile waveform from measured basal and stimulated submandibular flow, with the constant-flow comparison set to its time average."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether intermittent secretion lets a diseased human salivary duct retain incoming mineral grains after the fluid carrying them has cleared.",
+        "deletion_test": "Duct shape, saliva and grains determine particle retention. The physical effect could be measured anew if every published study vanished.",
+        "result": "Pass"
+      },
+      "generation_method": "Empty cell",
+      "derivation": "Seed: Woo et al. (2014) documented postoperative hilar pouches, and Epivatianos and Harrison (1989) observed microcalculi in human gland lumina. Move: Empty cell. Classify duct clearance by two separate outcomes, emptying of fluid and emptying of preformed mineral particles. Why the question follows: a duct that clears a dissolved tracer under either flow pattern could still trap grains selectively when flow alternates between basal and stimulated rates.",
+      "nearest_work": "Woo et al. found saccular dilation in four of 29 operated ducts. Sánchez Barrueco et al. (2023) imaged duct recanalization, residual dilation and persistent calculi. Park et al. (2012) compared recurrence after stone removal with and without a new duct opening. Zhu et al. (2014) modeled stimulated and unstimulated flow around stones already present in the parotid duct. De Souza Freitas et al. (2026) explicitly proposed dependent-wall sedimentation and local nucleation. None of those observations compares clearance of newly arriving solids across equal-volume flow histories in an initially cleared human pouch. Tracking marked incoming grains distinguishes their transport from new mineral precipitating on the wall and from old fragments left behind at surgery.",
+      "answer_criterion": "In cleared intact human duct segments with a hilar pouch, replay a measured basal/burst waveform and its time average for the same duration in randomized order, clearing the specimen between runs. Use distinguishable upstream grains and a nonbinding soluble tracer, and count the fraction of the introduced grains remaining inside the pouch after the common final flush. Verify dose recovery at the outlet and on inspection. Prespecify tracer equivalence within five percentage points and require at least 95% soluble washout in each arm. A paired retention difference above ten percentage points with a confidence interval above that margin supports substantial burst-dependent trapping. An interval within ±10 points bounds the effect. An interval below -10 points supports net scouring by bursts. Results outside these criteria remain indeterminate. This endpoint tests a proposed route to stone persistence. It cannot by itself establish the clinical recurrence rate.",
+      "recommended_solving_method": {
+        "method": "Use the postoperative imaging of Sánchez Barrueco et al. (2023) to reconstruct duct pouches. Adapt Zhu et al.'s salivary-flow modeling to particle transport, then compare paired waveforms in freshly excised human duct segments from clinically indicated operations.",
+        "needs": "Human tissue with preserved pouch geometry, gland-specific flow traces, saliva, traceable mineral grains and a soluble tracer. Replicas can establish feasibility.",
+        "first_result": "Quantify a particle-retention difference after matched soluble washout in a replica. Confirmation in preserved human tissue would establish the capacity of the duct itself.",
+        "ai_progress": "Partly. Simulate competing settling and scouring predictions and identify particle sizes at which they diverge. Human duct measurements require clinical and laboratory collaborators."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/0003-9969(89)90066-6",
+          "title": "The presence of microcalculi in normal human submandibular and parotid salivary glands",
+          "year": 1989,
+          "first_author": "Epivatianos"
+        },
+        {
+          "id": "doi:10.1016/j.bjoms.2014.08.005",
+          "title": "Anatomical recovery of the duct of the submandibular gland after transoral removal of a hilar stone without sialodochoplasty: evaluation of a phase II clinical trial",
+          "year": 2014,
+          "first_author": "Woo"
+        },
+        {
+          "id": "doi:10.1007/s00405-023-08081-y",
+          "title": "Transoral removal of submandibular hilar lithiasis: results on the salivary duct system, glandular parenchyma, and quality-of-life recovery",
+          "year": 2023,
+          "first_author": "Sánchez Barrueco"
+        },
+        {
+          "id": "doi:10.3342/ceo.2012.5.1.34",
+          "title": "Long-term Study of Sialodochoplasty for Preventing Submandibular Sialolithiasis Recurrence",
+          "year": 2012,
+          "first_author": "Park"
+        },
+        {
+          "id": "doi:10.1111/odi.12182",
+          "title": "Computational fluid dynamics analysis of salivary flow and its effect on sialolithogenesis",
+          "year": 2014,
+          "first_author": "Zhu"
+        },
+        {
+          "id": "doi:10.1007/s12070-026-06931-9",
+          "title": "Structural and Pathophysiological Insights into Sialolithiasis: A Case Series Integrating Literature Review, Microscopy and Elemental Analysis",
+          "year": 2026,
+          "first_author": "de Souza Freitas"
+        }
+      ]
+    },
+    {
+      "question": "Can a small transverse ripple on a single ferrofluid surface shock traveling along a horizontal field grow by a factor of e before the unperturbed shock loses half its peak slope, at a wavelength between four and sixteen initial front widths?",
+      "alternatives": [
+        "At which transverse wavelengths, if any, does a ripple on a freely traveling ferrofluid surface shock grow by a factor of e before the unperturbed shock loses half its peak slope?",
+        "Can sideways structure grow on one magnetically steepened surface wave during its lifetime, even before it meets another wave?"
+      ],
+      "domain": "Physics - nonlinear surface waves and ferrohydrodynamics",
+      "motivation": "A single pulse can steepen into a shock that keeps its longitudinal profile as it travels down a narrow ferrofluid canal. On a surface extended in both horizontal directions, simulations find preferential energy transfer across the field via resonant wave interactions. If an individual front amplifies ripples, it supplies a distinct source of transverse structure even in the absence of a wave ensemble. A bound on such gain would constrain models that attribute the transition away from one-dimensional shock dynamics to breakup of individual fronts.",
+      "presuppositions": [
+        "The reference state is the finite-slope shock generated by a single pulse in PBG400 ferrofluid at the magnetic wave-speed parameter of 0.51 m/s in Ricard and Falcon's Fig. 17(c). Its longitudinal profile can be reproduced across a wider basin before a reflected wave returns.",
+        "The front has a unique maximum of longitudinal slope magnitude across the imaged span. Its unperturbed width, defined as the full width at half maximum of that slope peak, and its decay time can be measured.",
+        "The initial front displacement can be varied in sign and amplitude while preserving the mean shock profile. The response proportional to that displacement can be resolved separately from background waves and reflections."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the ability of a single magnetically steepened liquid surface to amplify deformations along its moving front.",
+        "deletion_test": "The free surface, viscosity, capillary stress and magnetic restoring force determine the evolution of a rippled front even if every paper, measurement protocol and recorded image vanishes.",
+        "result": "Pass"
+      },
+      "generation_method": "Symmetry and its breaking",
+      "derivation": "Seed: Ricard and Falcon (2023) followed the longitudinal profile of a shock produced by one pulse in a narrow ferrofluid canal. Move: symmetry and its breaking. Displace the front by different amounts across the canal and compare with its initially straight profile. Why the question follows: propagation of a uniform front does not establish whether it restores or amplifies a lateral deformation.",
+      "nearest_work": "Ricard and Falcon (2023) resolved the longitudinal profile after a single pulse. Kochurin et al. (2022) resolved transfer across the field in a driven wave ensemble on a two-dimensional surface. Zubarev and Zubareva (2025) obtained undistorted arbitrary wave shapes for an ideal high-permeability liquid when magnetic forces dominate gravity and capillarity. The target is the gain of a front displacement in a single finite-permeability, viscously decaying shock with gravity and surface tension retained.",
+      "answer_criterion": "Launch matched pulses with opposite small sinusoidal displacements of the front. For each transverse mode, extract the component of front position that reverses with the imposed displacement and measure its gain relative to its value once forcing ends. Test all allowed transverse modes with wavelengths from four to sixteen initial front widths, verifying linear response at a second seed amplitude. A mode gaining a factor of e before the matched straight front loses half its peak slope establishes amplification on the shock's lifetime. A simultaneous upper bound below e for every tested mode throughout that interval excludes amplification of that size on those scales. Report the gains and uncertainty even if intermediate growth falls below this threshold.",
+      "recommended_solving_method": {
+        "method": "Extend the single-pulse experiment of Ricard and Falcon with a segmented paddle. Image the front position across a wide basin and reverse the imposed ripple phase in paired launches.",
+        "needs": "A horizontal-field ferrofluid basin, two-dimensional surface profilometry, and a reflection-free window covering the decay interval.",
+        "first_result": "A wavelength-resolved gain curve at one measured shock profile would identify fast amplification or bound its size.",
+        "ai_progress": "Partly. An agent could compute the response of a finite-permeability free-surface model and test whether it predicts gain on the measured decay time. The empirical curve requires new images."
+      },
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevFluids.8.014804",
+          "first_author": "Ricard",
+          "title": "Transition from wave turbulence to acousticlike shock-wave regime",
+          "year": 2023
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.105.L063101",
+          "first_author": "Kochurin",
+          "title": "Three-dimensional direct numerical simulation of free-surface magnetohydrodynamic wave turbulence",
+          "year": 2022
+        },
+        {
+          "id": "doi:10.1016/j.physd.2025.134885",
+          "first_author": "Zubarev",
+          "title": "Elastic interaction of counter-propagating waves of arbitrary amplitude on the surface of a magnetic fluid in a tangential magnetic field in 3D geometry",
+          "year": 2025
+        }
+      ]
+    }
+  ]
+}
