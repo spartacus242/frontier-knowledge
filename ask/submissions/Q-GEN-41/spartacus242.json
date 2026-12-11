@@ -1,0 +1,277 @@
+{
+  "unit": "Q-GEN-41",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 9626201,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A research editor assigning the five questions to specialists in combinatorics, information theory, cell physiology, cardiac electrophysiology and fluid mechanics",
+    "text": "Each question specifies two outcomes that existing observations leave distinguishable. For a random permutation and its square, a theorem fixes the limiting distribution of each longest increasing subsequence separately. Squaring uses the same permutation twice, so the joint distribution requires a separate argument. At length eight we enumerated all 40,320 permutations. The probability that both lengths are at most four exceeds the product of the separate probabilities by 0.0200. Independence in the limit remains open in this submission. For a binary word split at random into two ordered strings, retaining both strings reveals every bit but hides the order between them. We enumerated all routing masks for every eight-bit word. The closest distinct inputs produced output distributions at total variation distance 70/256. The question asks how fast the smallest distance can fall as words grow.\n\nThe sea slug question holds one stored chloroplast's photochemical efficiency fixed and varies the performance of other chloroplasts in its cell. Tracking digestion would test whether the host responds to that distribution. The cardiac question asks what a return of the net T-wave vector to baseline can conceal. It compares spatial maps after two pacing histories with each site's own map, measured separately during native conduction. Both questions specify baseline variability or an effect range small enough to make a negative result informative.\n\nA collapsing bubble neck can preserve a two-lobed shape oscillation. A standing oscillation has a symmetry that excludes tangential slip at central contact. A rotating oscillation removes that symmetry even at zero circulation. Velocities measured on the two water surfaces would show whether signed slip survives the final approach above the gas-film scale. The search found relevant work on each observable, and the five proposals remain candidates for independent prior-art review."
+  },
+  "started": "2026-12-11T05:09:55Z",
+  "finished": "2026-12-11T05:15:45Z",
+  "candidates": [
+    {
+      "question": "For a uniform random permutation π of {1,…,n}, do the lengths of the longest increasing subsequences of π and π², each centered at 2√n and divided by n^(1/6), converge jointly to two independent GUE Tracy–Widom variables?",
+      "alternatives": [
+        "At the scale of typical longest increasing subsequences, does knowing how long an increasing subsequence π admits change the limiting distribution of the longest one in π²?",
+        "For fixed real s and t, does the probability that π and π² both avoid increasing patterns of lengths ⌊2√n+s n^(1/6)⌋+1 and ⌊2√n+t n^(1/6)⌋+1 tend to F₂(s)F₂(t)?"
+      ],
+      "domain": "Mathematics — probabilistic combinatorics and random permutations",
+      "motivation": "Kammoun’s theorem fixes each marginal law. Squaring commutes with conjugation and can split each cycle into at most two, so π² meets the same small-cycle-count hypothesis as π. Yet inversion of π preserves the subsequence length exactly despite giving the same two marginal laws. Squaring thus tests whether applying a group operation retains information about a typical extreme subsequence. Existing strong-avoidance results concern the extremal scale n^(1/3).",
+      "presuppositions": [
+        "Draw π uniformly from all n! permutations. Evaluate π and its compositional square on the same draw, in one-line notation.",
+        "L(σ) counts the entries in a longest strictly increasing subsequence. F₂ denotes the GUE Tracy–Widom cumulative distribution function.",
+        "The marginal limit follows because the expected cycle count of π is the harmonic number H_n and the cycle count of π² is at most twice that of π. Joint convergence is the assertion under test."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about increasing subsequences of two powers of the same permutation.",
+        "deletion_test": "Uniform permutations and composition would still fix the answer.",
+        "terminal_estimand": "Whether the limiting joint distribution factorizes at every pair of real thresholds.",
+        "clauses": "None of (a)–(e) applies. One case is a permutation together with its square.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "Kammoun’s one-permutation universality theorem gives the Tracy–Widom law for conjugation-invariant permutations whose cycle count is o_P(n^(1/6)).",
+        "move": "Unification and coincidence. Apply the theorem to two observables with the same limit that arise from one permutation, then ask whether the limits are independent.",
+        "why": "The entire second permutation is determined by the first, while its extreme subsequence could fluctuate independently."
+      },
+      "answer_criterion": "Writing X_n=(L(π)−2√n)/n^(1/6) and Y_n likewise for π², prove convergence of Pr(X_n≤s,Y_n≤t) to F₂(s)F₂(t) for every fixed s,t, or exhibit fixed thresholds with a rigorously positive limsup absolute discrepancy.",
+      "finite_check": "Exact enumeration of all 40,320 permutations at n=8 gives 33,324 with L(π)≤4, 26,968 with L(π²)≤4, and 23,096 satisfying both. The joint probability exceeds the product by 0.02002155. These counts can be reproduced by evaluating LIS on p and [p[p[i]] for i in range(8)] for every zero-based permutation p.",
+      "sources": [
+        {
+          "id": "doi:10.1214/18-EJP244",
+          "title": "Monotonous subsequences and the descent process of invariant random permutations",
+          "year": 2018,
+          "first_author": "Kammoun"
+        },
+        {
+          "id": "doi:10.1016/j.disc.2020.112017",
+          "title": "Pattern-avoiding permutation powers",
+          "year": 2020,
+          "first_author": "Burcroff"
+        },
+        {
+          "id": "arxiv:2312.14351",
+          "title": "Powers of permutations that avoid chains of patterns",
+          "year": 2023,
+          "first_author": "Archer"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Use Kammoun’s cycle-joining coupling, then express a uniform cycle as a random circular ordering. π uses successive labels and π² uses labels two places apart.",
+        "needs": "Control the joint extreme paths in the two dependent point sets.",
+        "first_result": "A decorrelation bound for bounded functions of the two centered lengths at fixed thresholds in the uniform-cycle model would transfer to uniform permutations. Joining O_P(log n) cycles changes either length by O_P(log n).",
+        "ai_progress": "partly",
+        "ai_role": "Enumerate joint tables exactly and test candidate couplings before attempting uniform bounds."
+      },
+      "nearest_work": "Kammoun (Theorem 1.2) fixes the marginal law. Burcroff and Defant (Section 3) count permutations at the extremal n=k³ for joint avoidance of an increasing pattern of length k+1. Archer and Geary formulate chain avoidance with different patterns on successive powers, deriving enumerations for specific small patterns. None of these results computes the joint critical-window probabilities."
+    },
+    {
+      "question": "Can every unknown n-bit word be reconstructed with probability at least 2/3 from polynomially many independent observations, each obtained by sending every input bit independently and equiprobably to one of two labeled outputs and revealing both ordered subsequences with their interleaving hidden?",
+      "alternatives": [
+        "Does a polynomial number of fresh random two-pile splits of fixed copies of any binary word suffice to recover its original order when both piles are read in order?",
+        "Is the minimum total variation distance, over distinct n-bit inputs, between their one-split laws on pairs of complementary subsequences bounded below by n^(−C) for some absolute C and all sufficiently large n?"
+      ],
+      "domain": "Computer science — information theory and trace reconstruction",
+      "motivation": "A single output is a fair deletion trace, for which a 2026 lower bound rules out polynomial worst-case sample complexity. Here all symbols survive somewhere, but their relative order across the two outputs is lost. This distinguishes the information cost of losing symbols from the cost of losing their synchronization. The lower bound for ordinary traces uses overlap between traces from k and k+1 copies of a block. Their paired outputs have different total lengths, so that overlap vanishes.",
+      "presuppositions": [
+        "All observations use the same fixed, deterministic binary input of known length n, with no encoding or choice of input distribution.",
+        "Routing choices are independent across positions and observations. The decoder receives the two labeled strings and their lengths on each observation, including any empty string. It receives no positions, timestamps or routing mask.",
+        "Computation is unrestricted. A single estimator for each n must attain 2/3 success uniformly over all inputs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about information preserved when a word is randomly split into complementary subsequences.",
+        "deletion_test": "Binary words and random routing would still fix the answer.",
+        "terminal_estimand": "Whether the worst-case sample complexity is polynomial in the input length.",
+        "clauses": "None of (a)–(e) applies. A case is a binary input word and its pair of random outputs.",
+        "result": "Pass"
+      },
+      "derivation": {
+        "seed": "OpenAI’s 2026 lower bound shows superpolynomial worst-case sample complexity from one fair deletion trace per observation.",
+        "move": "Presupposition inversion. Return the deleted bits as a second ordered output while continuing to hide their positions.",
+        "why": "The two tracks have the same individual law as ordinary traces and together preserve the exact symbol counts on every observation."
+      },
+      "answer_criterion": "Prove constants C,K with worst-case recovery from K n^C pairs for all sufficiently large n, or rule out every such bound along an unbounded sequence of lengths. Equivalently, establish or refute an inverse-polynomial uniform lower bound on pairwise total variation. Pairwise likelihood tests with Hellinger affinity and a union bound over 2^n inputs give the forward sample bound from separation. The product-law total variation bound gives the converse.",
+      "finite_check": "For each of the 256 eight-bit inputs, enumerate the 256 routing masks and tally each ordered output pair. The minimum total variation over distinct inputs is 70/256, attained by 00010000 and 00001000. Keeping only the first output gives 35/256 for this pair. For 00111000 versus 00011100 the corresponding distances are 212/256 jointly and 70/256 on the first output. Each distance is one minus the sum of the smaller outcome multiplicities divided by 256.",
+      "sources": [
+        {
+          "id": "url:https://raw.githubusercontent.com/openai/math/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026/build/main.tex",
+          "title": "Quantitative lower bounds for trace reconstruction",
+          "year": 2026,
+          "first_author": "OpenAI"
+        },
+        {
+          "id": "arxiv:2607.04073",
+          "title": "Quasipolynomial Trace Reconstruction",
+          "year": 2026,
+          "first_author": "Burudgunte"
+        },
+        {
+          "id": "doi:10.1214/009117905000000675",
+          "title": "Riffle shuffles of decks with repeated cards",
+          "year": 2006,
+          "first_author": "Conger"
+        }
+      ],
+      "recommended_solving_method": {
+        "method": "Compute paired output probabilities by counting the interleavings that give each input. Test the signed defect patterns in the ordinary-trace lower bound against the full paired laws.",
+        "needs": "An upper bound on pairwise distinguishability for an explicit hard family or a uniform lower bound across every competing pair.",
+        "first_result": "A bound for words with two separated runs of ones would test whether observing both tracks resolves uncertainty in the distance between repeated blocks.",
+        "ai_progress": "partly",
+        "ai_role": "Compute exact overlap tables and derive recurrences for structured inputs."
+      },
+      "nearest_work": "Burudgunte, Valiant and Wang’s ordinary-trace upper bound gives a quasipolynomial upper bound by discarding one output. Section 1 of OpenAI’s lower-bound preprint identifies common mass between traces of different-length runs as a source of hidden offsets. Conger and Viswanath analyze riffle-shuffle transition probabilities and mixing for decks with repeated labels. Here the boundary between the two output piles is visible and the target is the unknown starting word across independent repetitions."
+    },
+    {
+      "headline": "Does a sea slug keep or digest a stolen chloroplast according to how well the other chloroplasts in the same cell perform?",
+      "question": "In food-deprived Elysia crispata, does a retained chloroplast of intermediate photosystem II efficiency become more likely to undergo lysosomal digestion when most other chloroplasts in its host cell outperform it, at matched focal efficiency, plastid number and mean cellular plastid efficiency?",
+      "alternatives": [
+        "If a chloroplast goes from being among a cell's better performers to being among its poorer ones while its own efficiency stays fixed, does the sea slug digest it sooner?",
+        "Can a change in the distribution of photochemical efficiencies among a sea slug cell's stored chloroplasts alter the fate of an equally functional chloroplast at the same mean efficiency?"
+      ],
+      "domain": "Biology - cell physiology of animal kleptoplasty",
+      "motivation": "Elysia crispata sequesters individual algal chloroplasts in host membrane compartments called kleptosomes and digests them during prolonged food deprivation. If the probability of digestion depends on the performance of the other plastids occupying a cell, the same functional plastid can be valuable in one cell and expendable in another. That changes how a photosynthetic animal allocates a scarce stock of organelles between light harvesting and food.",
+      "presuppositions": [
+        "A viable plastid-bearing cell can contain several intact chloroplasts of one donor species with resolvably different photochemical efficiencies before digestion begins.",
+        "Peer efficiencies can be redistributed over overlapping ranges while the focal plastid's light exposure, age and efficiency, plastid number, cell-wide mean efficiency, tissue position and host nutritional state are comparable.",
+        "Host lysosomal delivery followed by cargo breakdown can be distinguished from chlorophyll fading, pigment export, plastid movement and death of the host cell."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how one animal cell allocates its retained chloroplasts to digestion.",
+        "deletion_test": "Living plastid-bearing cells would still determine each organelle's fate after the literature vanished.",
+        "terminal_estimand": "The difference in a focal plastid's digestion probability when most peers outperform it versus when most underperform it.",
+        "clauses": "The unit is an organelle in a living cell. Its biological fate answers the question.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Allard et al. (2025) found that a sea slug encloses individual captured chloroplasts and can digest them during prolonged starvation. Move: presupposition inversion. Remove the assumption that separate enclosure makes each plastid's fate independent of its peers. Why the question follows: independent disposal and cell-wide allocation make different predictions for the same focal organelle.",
+      "why_it_matters": "A peer effect would require models of kleptoplast persistence to include the other plastids sharing a host cell. An informative null would bound the contribution of peer composition relative to the focal organelle's condition and the host's nutritional state.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.cell.2025.06.003",
+          "title": "A host organelle integrates stolen chloroplasts for animal photosynthesis",
+          "first_author": "Allard",
+          "year": 2025
+        },
+        {
+          "id": "doi:10.1093/mollus/eyab022",
+          "title": "Kleptoplasts are continuously digested during feeding in the plastid-bearing sea slug Elysia viridis",
+          "first_author": "Frankenbach",
+          "year": 2021
+        },
+        {
+          "id": "doi:10.1111/nph.71688",
+          "title": "Chlorophagy targets chloroplasts irreversibly damaged by photoinhibition",
+          "first_author": "Nakamura",
+          "year": 2026
+        }
+      ],
+      "answer_criterion": "During the onset of digestion, identify intact focal plastids from the same acquisition pulse. Randomly assign matched cells within animals to patterned illumination of the other plastids to create two distributions with the same mean and count but opposite majorities above the focal value. Confirm the two distributions, focal efficiency and viability before scoring. Use sham illumination, monitor host-cell stress and track lysosomal cargo delivery followed by breakdown. Estimate the between-arm difference in 24-hour digestion risk with uncertainty across animals. A difference establishes dependence on peer composition. If digestion occurs in both arms and the 95% interval lies inside a prespecified margin of ±10 percentage points, that bounds the effect at this stage. Failed optical separation or too few digestion events leave the test inconclusive. The two treatments test the composition of the peer group. Distinguishing a response to rank itself from a response to variability, local damage signals or host stress requires further contrasts.",
+      "recommended_solving_method": "Single-organelle fluorescence imaging and lysosomal pulse–chase microscopy in live parapodial tissue could test this. An AI could help analyze registered images. Selective illumination and reliable tracking through digestion first need validation in Elysia.",
+      "nearest_work": "Searches for within-cell competition, selective clearance of low-yield kleptoplasts and single-organelle photoinhibition found three close precedents. Allard et al. observed host digestion and proposed regulation by lysosome availability. Frankenbach et al. followed donor turnover after a diet switch in E. viridis. Nakamura et al. found that plant cells selectively clear irreversibly damaged native chloroplasts. Each leaves open whether redistribution of peers changes the fate of an equally functional, already captured plastid."
+    },
+    {
+      "headline": "Can the human ventricle retain two regional memories of earlier activation after their effects on the net T wave cancel?",
+      "question": "In adults with intact atrioventricular conduction and two ventricular pacing sites, when sequential pacing restores the three-dimensional T-wave area vector to its baseline range during native conduction, does the epicardial activation-recovery interval map retain distinct components of both sites' independently measured memory patterns?",
+      "alternatives": [
+        "When pacing at a second site cancels the net T-wave change induced by the first, do regions of ventricular muscle retain both site-specific changes in electrical recovery?",
+        "Can two histories of ventricular activation coexist in the regional recovery pattern of a heart whose net repolarization vector has returned to baseline?"
+      ],
+      "domain": "Medicine - cardiac electrophysiology and ventricular repolarization",
+      "motivation": "Brief, appropriately directed ventricular pacing can partly or completely normalize pre-existing abnormal T waves. Separate human mapping experiments found that a period of single-site pacing can leave a localized delay in myocardial recovery. The two observations admit different tissue states at the same net T-wave vector. Regional delays from two pacing histories could persist together, or the second history could undo the first.",
+      "presuppositions": [
+        "A subset of patients can undergo controlled pacing from two sites and resume the same native ventricular activation at a matched heart rate between pacing episodes.",
+        "In that subset, isolated pacing at each site produces reproducible, spatially distinguishable recovery patterns whose changes in the global T-wave area vector point in sufficiently different directions to permit cancellation.",
+        "Repeat baseline maps and matched single-site washout visits can bound spontaneous regional drift, rate adaptation, and decay of the first site's memory over the time spent pacing the second."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether ventricular muscle retains two distinct regional repolarization changes at the same time.",
+        "deletion_test": "Ventricular recovery patterns would still settle the question if every tracing and publication vanished.",
+        "terminal_estimand": "The fraction of each isolated site's regional recovery pattern retained jointly at vector cancellation.",
+        "clauses": "The unit is a heart with a particular activation history. The endpoint is a spatial state of its muscle.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Chiale et al. (2010) observed reversal of abnormal T waves after a brief bout of pacing. Move: anomaly mining. If two localized memory patterns could coexist while their far-field effects opposed each other, restoration of the net vector would be expected. Why the question follows: coexisting patterns and local reversal can be distinguished by observing the recovering myocardium at cancellation.",
+      "why_it_matters": "Coexistence would mean that an apparently recovered net T wave can conceal a specific history of regional electrical remodeling after pacing changes. Regional recovery would put a quantitative limit on that interpretation. Either finding would change what electrophysiologists can infer from T-wave normalization in this setting.",
+      "sources": [
+        {
+          "id": "doi:10.1007/s10840-010-9473-9",
+          "title": "Reversal of primary and pseudo-primary T wave abnormalities by ventricular pacing. A novel manifestation of cardiac memory",
+          "first_author": "Chiale",
+          "year": 2010
+        },
+        {
+          "id": "doi:10.1161/CIRCEP.112.970491",
+          "title": "Repolarization changes underlying long-term cardiac memory due to right ventricular pacing: noninvasive mapping with electrocardiographic imaging",
+          "first_author": "Marrus",
+          "year": 2012
+        }
+      ],
+      "answer_criterion": "Use separate washed-out visits to map the change from baseline in epicardial activation-recovery intervals after site A alone, B alone, and sequential A/B pacing. Compare at matched time and heart rate during native conduction. Establish distinguishable single-site maps and each map's spontaneous decay first. Define cancellation from repeated baseline vectors, including magnitude and direction, then estimate both single-site map coefficients jointly in independently measured regions at cancellation. Both positive coefficients with lower confidence bounds above 20% of their matched single-site effects would establish substantial coexistence. A map back within baseline repeatability with both upper bounds below 20% would bound residual regional memory. One surviving component or a reproducible new spatial pattern is a distinct outcome. Absence of vector cancellation makes the conditional test inconclusive.",
+      "recommended_solving_method": "Use registered electrocardiographic imaging maps during native conduction in clinically supervised crossover visits, with local electrograms for independent confirmation where available. An AI could assess template separability and sensitivity in simulations. The physiological result requires fresh paired maps.",
+      "nearest_work": "Searches for sequential pacing memory at two sites, T-wave pseudonormalization, concealed regional gradients and cancellation led to Chiale et al., who measured 12-lead ECG changes, including QTc dispersion, after opposite-directed pacing. Marrus et al. mapped local recovery after single-site right ventricular pacing. Neither test identifies the simultaneous contributions of independently established regional memory patterns at global vector cancellation."
+    },
+    {
+      "question": "When opposite sides of an inertially collapsing underwater bubble neck first meet, can a rotating two-lobed shape oscillation leave the approaching water surfaces sliding past one another at a finite fraction of the collapse speed even when the liquid circulation around the neck is zero?",
+      "alternatives": [
+        "Does the handedness of a quadrupole wave survive the nonlinear collapse of a bubble neck as a signed tangential velocity difference across the last gas gap?",
+        "On the smooth-contact branch of bubble breakup, what happens to the ratio of tangential slip to radial collapse speed as the gap closes for a weakly rotating quadrupole in otherwise irrotational water?"
+      ],
+      "domain": "Physics - fluid dynamics and free-surface singularities",
+      "motivation": "Water rushing into a slender air neck can preserve an initial two-lobed deformation until the facing surfaces touch. Turitsyn and colleagues calculated the normal approach speed. In the standing quadrupole used in those calculations, mirror symmetry forces transverse slip to vanish at the central contact. A rotating quadrupole breaks that symmetry while allowing exactly zero circulation around the neck. A finite slip would supply shear to the newly joined liquid. A rotating outline alone cannot establish that the liquid on its two sides moves differently.",
+      "presuppositions": [
+        "The target is the outer inertial flow of a clean, slender neck with initially irrotational liquid, zero circulation around the gas, and negligible gas stress at the measured gaps. The microscopic rupture of the final film lies outside this limit.",
+        "At the start of collapse the quadrupole displacement can be resolved as A[cos(2θ) cos ψ + η sin(2θ) sin ψ], where ψ increases during collapse. Reversing η gives a mirror pair with the same initial mode energy and reverses the sense in which the pattern turns.",
+        "The standing mode has a branch where opposite smooth surfaces meet. Whether this branch persists at small nonzero |η| is part of the test."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the tangential velocities of two facing water surfaces just before a collapsing bubble neck closes. It would determine whether a rotating shape deformation can supply shear even at zero circulation.",
+        "deletion_test": "A collapsing gas cavity has a shape and a velocity on each liquid face even if every published calculation and image disappears. A new measurement or a free-boundary calculation can recover them.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Schmidt et al. measured a quadrupolar vibration that survives contraction of an air neck, and Turitsyn et al. traced a standing vibration to smooth self-contact. Move: symmetry and its breaking. Combine the two angular quadrupoles a quarter of a cycle out of phase to remove the reflection that forces zero tangential slip. Why the question follows: reflection then allows a signed slip, but only nonlinear fluid dynamics decides whether any survives at contact.",
+      "answer_criterion": "At the two closest opposing points, take n across the gap from point 1 to point 2, t = z × n for a fixed vertical axis, and S = (u2 − u1)·t/|dR/dt|, where R is the area-equivalent neck radius and u1 and u2 are the liquid material velocities. For mirror preparations ±η measure [S(+η) − S(−η)]/2 versus gap h/R. A finite nonzero intercept in the outer inertial limit establishes slip. A bound shrinking to zero with h/R, or a demonstrated loss of smooth contact, gives a distinct answer. Report the intercept or decay law with uncertainty. Resolve an overlap in which the gas-film scale is much smaller than h and h is much smaller than R before extrapolating. Take the small gas-film scale relative to R first, keeping h in the inertial regime. No inference about the velocity jump after film rupture follows from the outer limit alone.",
+      "controls": [
+        "Use the standing quadrupole at η = 0 as the symmetry null. Match initial amplitude, phase, radial influx and all other prescribed initial modes between mirror preparations. Vary small |η| and rotate the whole preparation relative to the imaging system.",
+        "Track liquid tracers on both faces separately from the motion of the shape. Measure residual circulation on a contour enclosing the neck and bound shear or vorticity introduced by the excitation. Check sensitivity to gas pressure, liquid viscosity, spatial resolution and axial flow."
+      ],
+      "recommended_solving_method": "Extend the boundary-integral calculation of Lai et al. to both angular quadratures on the full circumference. Start with their A₂ = 0.01 and Ω₂ = 0.4π standing case, then impose opposite small quadrature components. An AI agent could compute the mirror-odd slip at a sequence of resolved gaps and test numerical convergence. A laboratory test needs synchronized imaging of the neck and liquid tracers, with a demonstrable inertial interval above the gas-film scale.",
+      "nearest_work": "Turitsyn et al. report finite normal approach speed for a standing vibration in Fig. 3. Lai et al. impose both in-plane mirror symmetries in their single-mode simulations (§5), which exclude the signed response. Schmidt's dissertation treats rotating perturbations in the linear regime with imposed circulation (chapter 4). Its mode equations allow superposition at zero circulation, but the contact occurs outside that regime. Keim's experiments resolve standing shape oscillations and gas-flow effects. The primary works checked do not give the tangential material-velocity difference for a traveling component at zero circulation.",
+      "sources": [
+        {
+          "id": "doi:10.1038/nphys1233",
+          "first_author": "Schmidt",
+          "year": 2009,
+          "title": "Memory-encoding vibrations in a disconnecting air bubble"
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.103.124501",
+          "first_author": "Turitsyn",
+          "year": 2009,
+          "title": "Asymmetric Disconnection of an Underwater Air Bubble: Persistent Neck Vibrations Evolve into a Smooth Contact"
+        },
+        {
+          "id": "arxiv:1307.6420",
+          "first_author": "Lai",
+          "year": 2013,
+          "title": "Vibration and Nonlinear Resonance in the Break-up of an Underwater Bubble"
+        },
+        {
+          "id": "arxiv:1112.4440",
+          "first_author": "Schmidt",
+          "year": 2011,
+          "title": "Azimuthal Asymmetries and Vibrational Modes in Bubble Pinch-off"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.83.056325",
+          "first_author": "Keim",
+          "year": 2011,
+          "title": "Perturbed breakup of gas bubbles in water: Memory, gas flow, and coalescence"
+        }
+      ]
+    }
+  ]
+}
