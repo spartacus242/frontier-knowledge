@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-4-3",
+ "handle": "spartacus242",
+ "statement_sha256": "a29697116fa2f3eab16e80090ba9714cb8120f28d6dd43cf3a48985eec8a407b",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-11T14:17:41Z",
+ "finished": "2026-12-11T14:18:32Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Tables 1 and 2 compare the groups separately in each posture.",
+     "why": "The explanation does not say which groups, what was measured or what the tables show. The numbers the check confirmed (2.6 against 0.7 mm supine, 3.7 against 1.8 mm standing, 12 patients and 18 controls) are only in the note, as are the paper's identity, the claim and the verdict 'Supports'."
+    },
+    {
+     "quote": "The study found no clear difference in that change (p = 0.51).",
+     "why": "This is the finding of the check that matters most for the question, and it is left bare. The size of the change on standing in each group is not given, and the consequence is not drawn: early-disease knees start with more extrusion, but the amount added by standing was not shown to differ from that in healthy knees, so the load-induced shift is not specific to disease in these data."
+    },
+    {
+     "quote": "The authors specifically tied the imaging limitation to visualizing ligaments, while reporting extrusion measurements in both postures.",
+     "why": "This qualifies the research record, which said the authors found resolution limited 'what they could assess'; the limitation they state concerns ligaments, not the extrusion measurements. The sentence does not say it is a qualification, and a reader without the claim in view cannot see why the distinction is being made."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the full text in PubMed Central, read the participants and MRI methods with Figures 1 and 2, the three tables and the discussion's imaging limitation, which it quoted. It found 'Supports': 12 patients with symptomatic early disease against 18 healthy volunteers, medial extrusion 2.6 against 0.7 mm supine and 3.7 against 1.8 mm standing, six patients with a posterior root tear, a 0.4 tesla scanner giving linear distances from the tibial margin, and no cartilage outcome or coverage area, all as the research record said. The explanation is consistent with the note and adds points the note lacks: participants really stood, the change on standing did not differ between groups (p = 0.51), controls were much younger, the design was retrospective, and the stated resolution limit was about ligaments. It omits the headline numbers, the root tears and the absence of cartilage and coverage measures."
+  }
+ ],
+ "legibility": {
+  "reader": "A musculoskeletal radiologist or osteoarthritis epidemiologist",
+  "text": "This unit reviews how a source check explained itself. The question under study: in early medial knee osteoarthritis, does tibial cartilage that is uncovered by the meniscus only under weight bearing thin faster over two years than neighbouring cartilage covered in both conditions? The research record cited Shimozaki and co-authors (BMC Musculoskeletal Disorders 2023) as the study in the candidate's population under true standing load. It claimed that early disease has more medial extrusion than controls both supine (2.6 against 0.7 mm) and standing (3.7 against 1.8 mm); that the study is small, cross-sectional and at low field; that half the patients had a posterior root tear; that it measures no cartilage and no coverage; and that its authors say resolution limited what they could assess. The checker read the full text and returned 'Supports'. By its record, 12 patients with symptomatic early knee osteoarthritis and 18 healthy volunteers were scanned supine and standing in a 0.4 tesla upright scanner, and linear distances from the tibial margin to the meniscus were measured, with repeat readings for reliability. Mean medial extrusion in patients against controls was 2.6 against 0.7 mm supine and 3.7 against 1.8 mm standing, both p < 0.01. Six of the twelve patients had a medial meniscus posterior root tear. No cartilage outcome and no coverage area are reported. The checker's explanation adds what bears most on the question. The increase on standing was compared between groups in a third table and did not clearly differ (p = 0.51); from the means above it is about 1.1 mm in both. So early-disease knees are more extruded in either posture, while the additional shift under load looks the same as in healthy knees, which suggests the band of cartilage uncovered only under load is not wider in disease in these data. The comparison is retrospective and cross-sectional, and the controls were much younger than the patients, so the group difference is confounded with age. Finally, the limitation the authors attach to image resolution is that ligaments such as the meniscotibial ligament could not be evaluated; they do not say it limited the extrusion measurements. The research record's wording was broader than that, and should be read as referring to ligaments. I read the checker's record in full and did not reopen the paper in this unit; the figure of about 1.1 mm is my subtraction of the reported means, not a number from the record. The explanation is accurate to the record and brings out the between-group change and the scope of the resolution limit, but it gives no numbers, does not name the paper, the claim or the verdict, and does not say what its observations imply, so I marked it partly clear and faithful."
+ }
+}
