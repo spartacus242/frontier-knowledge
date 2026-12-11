@@ -1,0 +1,259 @@
+{
+  "unit": "Q-GEN-44",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 12882681,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Specialists in combinatorics, succinct data structures, animal biomechanics, endocrinology and soft condensed matter",
+    "text": "In the polygon question, the input is a table of integers obtained from a triangulation. Within each row we retain every entry but erase its position. Different triangulations could then look identical. Two independent enumerations agree through 13 vertices. An ear-insertion enumeration found a distinct profile for each of the 24,834 classes through rotations and reflections at exactly 15 vertices. The question remains open beyond the sizes checked here. The array question asks for the number of bits needed to find the minimum in any range after the user specifies one adjacent swap. Enumerating all 40,320 eight-entry permutations gives 8,584 distinct sets of possible answers. Classical range-minimum and top-two queries bound the asymptotic rate, but those bounds do not yet agree.\n\nThe stick-insect question asks whether fluid from a middle foot changes the grip of the hind foot that follows. Counting all steps, including ones where the feet miss each other's footprints, gives the effect during ordinary climbing. The parathyroid question asks whether a short calcium pulse can shift later hormone bursts in isolated benign tumor tissue. The comparison first requires a rhythm that predicts subsequent bursts in untreated tissue. A burst that disappears during the calcium pulse provides no evidence by itself that later bursts have shifted.\n\nThe gel question asks whether a droplet that once occupied a larger cavity in silicone can draw oil from a second droplet when both have the same present radius. Swapping which cavity receives the larger expansion tests whether any transfer follows its history. Matching current curvature, checking oil mass balance and observing different waiting times distinguish a sustained pressure difference from an initial size mismatch or a concentration transient. These are proposals for independent research. The small enumerations and prior experiments establish the comparisons that remain to be tested."
+  },
+  "started": "2026-12-11T06:50:27Z",
+  "finished": "2026-12-11T06:57:52Z",
+  "candidates": [
+    {
+      "headline": "Can a polygon triangulation be reconstructed after the entries within each row of its Conway–Coxeter frieze lose their order?",
+      "question": "For every n ≥ 4, do the multisets of Conway–Coxeter frieze entries at each fixed cyclic chord span determine a triangulation of a convex n-gon up to rotation and reflection?",
+      "alternatives": [
+        "Can two triangulations of the same polygon, unrelated by a dihedral symmetry, have the same integer frieze entries with the same multiplicities at every boundary span?",
+        "If each nonconstant row of a positive integral Conway–Coxeter frieze is independently shuffled within one polygon period, can one recover the cyclic sequence of triangle counts up to reversal and rotation?"
+      ],
+      "domain": "Mathematics - polygon triangulations, integral friezes and combinatorial reconstruction",
+      "motivation": "The ordered counts of triangles at consecutive vertices determine a triangulation by ear removal. If their order is lost, the smaller triangulation cannot immediately be recovered, because the two neighbors of an ear must be decremented. Longer rows record interactions among consecutive counts and may recover these missing adjacencies. Exact enumeration finds distinct profiles for all 24,834 dihedral classes at n=15. A general answer would decide whether unordered matching numbers grouped by boundary span form a complete invariant of polygon triangulations.",
+      "presuppositions": [
+        "The vertices are numbered cyclically modulo n, and q_i counts the triangles incident with vertex i. The labels are used to compute the invariant. Two triangulations are equivalent if some rotation or reflection carries one diagonal set onto the other.",
+        "For i modulo n set F(i,0)=0, F(i,1)=1 and F(i,d+1)=q_(i+d) F(i,d)−F(i,d−1). The input consists of the multiset {F(i,d) : i modulo n}, with multiplicities, separately for each d=2,...,floor(n/2). For even n each diameter contributes twice. The symmetric complementary spans carry the same multiset.",
+        "Every polygon dissection under consideration is a complete triangulation by noncrossing diagonals. The positive integral frieze has boundary edges and the chosen triangulation diagonals specialized to 1."
+      ],
+      "derivation": "Seed: Conway and Coxeter show that the ordered quiddity, the cyclic counts of incident triangles, determines the triangulation. Move: Presupposition inversion. Remove the cyclic ordering information separately in every row and retain each entry’s chord span. Why the question follows: the longer continuants encode interactions that the disordered first row has lost.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the matching numbers of a polygon triangulation, grouped by cyclic span, determine its combinatorial type.",
+        "deletion_test": "Yes. Each triangulation generates these integers by the displayed recurrence. Equality of the resulting multisets and dihedral equivalence are intrinsic finite relations.",
+        "result": "Pass"
+      },
+      "answer_criterion": "A positive answer requires a proof for every n that equal profiles force dihedrally equivalent quiddities or diagonal sets. A negative answer requires two explicit valid triangulations, exact equality of all row multisets, and a check that every rotation and reflection fails to identify the triangulations.",
+      "recommended_solving_method": {
+        "method": "Use the Conway–Coxeter ear-removal recursion, tracking which assignments of neighboring quiddity entries are compatible with the multisets of longer continuants.",
+        "needs": "Exact integer arithmetic to enumerate dihedral classes, followed by a reconstruction proof or a certified collision.",
+        "first_result": "Prove reconstruction for the infinite family whose triangle adjacency graph is a path, or exhibit a collision within it. This determines whether branching is necessary for ambiguity.",
+        "ai_progress": "Yes. An agent can generate quiddities by ear insertion, test the path family and derive constraints on neighbor assignments."
+      },
+      "nearest_work": "Conway and Coxeter retain the cyclic order of the quiddity. Bessenrodt, Holm and Jørgensen compute the determinant and Smith normal form of the frieze matrix, both independent of the chosen triangulation at fixed n. Acharya et al. reconstruct words from substring composition multisets. Their invariants are additive in letter counts, whereas a continuant depends on the order of its internal entries and the cyclic word must be a valid quiddity.",
+      "sources": [
+        {
+          "id": "doi:10.2307/3615561",
+          "title": "Triangulated polygons and frieze patterns",
+          "first_author": "Conway",
+          "year": 1973
+        },
+        {
+          "id": "doi:10.1016/j.jcta.2013.11.003",
+          "title": "Generalized frieze pattern determinants and higher angulations of polygons",
+          "first_author": "Bessenrodt",
+          "year": 2014
+        },
+        {
+          "id": "arxiv:1403.2439",
+          "title": "String Reconstruction from Substring Compositions",
+          "first_author": "Acharya",
+          "year": 2014
+        }
+      ],
+      "finite_check": "Starting at (1,1,1), insert a 1 in each cyclic gap and increment its two neighbors, reducing by dihedral symmetry after each step. The 733, 2282, 7528 and 24834 dihedral classes for n=12, 13, 14 and 15 each have distinct profiles at their respective sizes. An independent enumeration recursively chose the triangle incident to a fixed boundary edge and combined the triangulations on its two sides. It reproduced all 733 distinct profiles from 16,796 labeled triangulations at n=12, and 2,282 from 58,786 at n=13, after identifying rotations and reflections.",
+      "queue_check": "The public queue question Q-RES-33-1 concerns a uniform degree bound along shortest diagonal-flip paths. Its target is the geometry of the flip graph. It does not ask about frieze entries or reconstruction. The ledger index contains no matching entry."
+    },
+    {
+      "headline": "How much information must an array retain to answer range-minimum queries after any one adjacent swap?",
+      "question": "How many bits per entry are necessary and sufficient to encode, in the worst case as n grows, the position of every interval minimum of an n-element permutation after any one query-specified adjacent swap or no swap?",
+      "alternatives": [
+        "What is the exponential growth rate of the number of distinct indexed tuples consisting of a permutation’s Cartesian tree and the Cartesian tree after swapping each adjacent pair in turn?",
+        "When the original permutation is discarded and each query starts from the original order, what is the sharp leading space constant for recovering any interval minimum after one local transposition?"
+      ],
+      "domain": "Computer science - succinct data structures and the effective entropy of range queries",
+      "motivation": "Ordinary range minima require two bits per entry to leading order. Allowing any one adjacent transposition reveals comparisons hidden by a small value at the edge of an interval. Storing the two smallest positions in every interval suffices, since a swap across an endpoint removes just one element from the interval enlarged to include the incoming position. Those top-two answers cost log2(27/4) bits per entry to leading order. The permutations (2,4,1,5,3) and (3,4,1,5,2) agree on all allowed queries, yet have different second-minimum positions on [1,5]. The question determines the information cost of protecting a static range index against a local reorder.",
+      "presuppositions": [
+        "A is a permutation of 1 through n. A query supplies 1 ≤ i ≤ j ≤ n and t in {0,...,n−1}. When t>0, exchange entries at positions t and t+1, then return the position of the minimum in [i,j] in the resulting array. For t=0 use A. Queries never accumulate edits.",
+        "Count worst-case bits in a fixed-length, lossless encoding with no access to A at query time and no bound on decoding time. If N_n counts distinct complete answer tables, the optimum is ceil(log2 N_n).",
+        "Direct sums of permutations retain both component tables by restricting queries to the two component intervals. Thus N_(m+n) ≥ N_m N_n. The top-two encoding bounds the growth exponentially, so the rate lim (log2 N_n)/n exists."
+      ],
+      "derivation": "Seed: Auvray et al. describe the changes to a Cartesian tree caused by a swap of adjacent entries. Move: Limits. Keep the swap position as a query parameter and require one representation of the original array to answer for every such position. Why the question follows: possible neighbors of one tree shape and the indexed tuple realized by one particular permutation carry different information.",
+      "depth": {
+        "object_test": "The answer would be a fact about the information content shared by all interval minima of a permutation and of its single-swap variants.",
+        "deletion_test": "Yes. Permutations, adjacent swaps and interval order determine every entry in every answer table independently of how algorithms or publications describe them.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Identify c by an explicit value or an independently evaluable mathematical characterization and prove log2 N_n = cn + o(n). A lossless encoding and a lower bound with the same leading constant suffice. Finite table counts can falsify an exact counting conjecture, while a claimed rate needs an asymptotic proof.",
+      "recommended_solving_method": {
+        "method": "Use Auvray et al.’s swap analysis to identify which comparisons between the inward spines of the two Cartesian subtrees can affect the indexed answer tuple. Count the realizable choices recursively.",
+        "needs": "Exact enumeration and a proof giving matching exponential bounds.",
+        "first_result": "Prove a recurrence for the number of profiles at a fixed tree shape and verify it against exhaustive permutations through n=8. A discrepancy would identify an overlooked dependency.",
+        "ai_progress": "Yes. An agent can implement both counts and search for the smallest conflicting tree shape."
+      },
+      "nearest_work": "Fischer gives the sharp leading constant for queries on the original array. Auvray et al. characterize one-swap neighbors and use them for approximate pattern matching. Their graph combines all representatives of a tree shape. The present tuple retains the indexed result for each swap on a single representative. Gawrychowski and Nicholson determine the effective entropy for top-two range queries, which supplies the upper bound here.",
+      "sources": [
+        {
+          "id": "arxiv:0812.2775",
+          "title": "Optimal Succinctness for Range Minimum Queries",
+          "first_author": "Fischer",
+          "year": 2008
+        },
+        {
+          "id": "arxiv:2306.16065",
+          "title": "Approximate Cartesian Tree Matching: an Approach Using Swaps",
+          "first_author": "Auvray",
+          "year": 2023
+        },
+        {
+          "id": "arxiv:1411.6581",
+          "title": "Optimal Encodings for Range Top-k, Selection, and Min-Max",
+          "first_author": "Gawrychowski",
+          "year": 2014
+        }
+      ],
+      "finite_check": "Enumerating indexed interval-answer tables over all permutations gives N_n = 2, 6, 22, 90, 394, 1808, 8584 for n=2 through 8. An independent direct enumeration of interval answers reproduced the counts through n=7. A separate enumeration formed a tuple of Cartesian-tree shapes for each of the 40,320 length-eight permutations, retaining the identity of each swap, and likewise obtained 8,584 distinct tables.",
+      "queue_check": "A search of public queue statements and the ledger index found no matching question about range minima or Cartesian-tree swap profiles."
+    },
+    {
+      "headline": "Do climbing stick insects prepare a foothold for the next leg with fluid left by the preceding one?",
+      "question": "In Indian stick insects walking upside down on a uniformly microrough surface too finely textured for the claws to grip, how much does fluid deposited by a middle foot change the probability that the next hind foot on that side loses its grip?",
+      "alternatives": [
+        "When a stick insect reaches back to a foothold already touched by its middle foot, does the fluid that foot left help the hind foot hold on?",
+        "Across all eligible middle- and hind-leg steps in inverted Carausius morosus, how much does removing the first foot's natural deposit change the rate of slips by the following foot?"
+      ],
+      "domain": "Biology - insect locomotion and adhesion",
+      "motivation": "Stick insects guide a hind foot toward the position of the middle foot. A previous footfall can identify a solid support and can also physically change it. Single-pad studies show that fluid improves attachment to some rough surfaces, but freely walking insects leave far less fluid than a pad placed by hand. A mechanical benefit carried from leg to leg would give foot placement a role beyond finding support. A tight upper bound would show how little this mechanism contributes even where wet adhesion should help.",
+      "presuppositions": [
+        "Carausius morosus can walk inverted on a repeatable microtexture whose asperities the claws cannot hook. Verify by imaging contact, since claws could otherwise supply the grip.",
+        "Middle-foot liftoff and hind-foot touchdown can be localized at pad scale. The frequency of footprint overlap and the amount of secretion transferred in free movement are open quantities, including zero.",
+        "Surface exchange can preserve the position, chemistry, texture, temperature and motion cues of the foothold. Sham exchange and an unvisited patch control for disturbance, and debris-free contacts allow a change to be attributed to secretion."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a climbing insect's middle and hind legs share a foothold and whether the first can physically alter the second leg's grip.",
+        "deletion_test": "Yes. Each middle-leg contact leaves a particular surface for the hind leg, and that surface has a physical effect on whether the animal slips even if all records vanish.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Wosnitza, Engelen and Gruhn (2013) showed that hind-foot placement tracks the middle leg's position. Move: silence mapping shifts the question from how the hind leg locates a support to what the middle foot does to that support before the hind foot arrives. Why the question follows: on a microrough surface, even a correctly located foothold could perform differently after another leg wets it.",
+      "nearest_work": "Wosnitza et al. measured targeting on a slippery surface. Drechsler and Federle showed that depleting secretion weakens single-pad pull-off on rough surfaces, and tested repeated sliding at one spot. Dirks and Federle found detectable secretion in just 7 of 117 free stick-insect steps on glass, all during inverted walking. These results make abundance and spatial overlap decisive unknowns. None of the three measured an effect of a naturally deposited middle-foot footprint on the next hind foot.",
+      "answer_criterion": "Randomly retain or replace the footprint after middle-foot liftoff, with identical sham movements. The primary effect is the difference in the probability of an unplanned pad displacement exceeding one pad width from load onset to intended liftoff, averaged over all eligible steps, including missed or undetectable footprints. Verify any effect follows the deposit by shifting it sideways and mapping overlap. A 95% interval wholly inside ±2 percentage points bounds the contribution to fewer than two slips per hundred steps in that regime. A signed interval outside that band establishes the direction of a consequential effect.",
+      "recommended_solving_method": "Method: combine Wosnitza's footfall tracking with Dirks and Federle's footprint imaging on a transparent microtextured walkway with exchangeable identical tiles. Needs: freely walking insects, synchronized pad-scale videos and sham exchanges. First result: measure how often a hind pad actually crosses its middle foot's deposit and give an upper bound on effects confined to those contacts. AI progress: partial. An agent can model registration error and score archived or newly collected video once available.",
+      "sources": [
+        {
+          "id": "doi:10.1242/jeb.092106",
+          "year": 2013,
+          "first_author": "Wosnitza",
+          "title": "Segment-specific and state-dependent targeting accuracy of the stick insect"
+        },
+        {
+          "id": "doi:10.1007/s00359-006-0150-5",
+          "year": 2006,
+          "first_author": "Drechsler",
+          "title": "Biomechanics of smooth adhesive pads in insects: influence of tarsal secretion on attachment performance"
+        },
+        {
+          "id": "doi:10.1098/rsif.2010.0575",
+          "year": 2011,
+          "first_author": "Dirks",
+          "title": "Mechanisms of fluid production in smooth adhesive pads of insects"
+        }
+      ]
+    },
+    {
+      "headline": "Can a brief rise in calcium reset the rhythm of hormone release inside a benign parathyroid tumor?",
+      "question": "In isolated human parathyroid adenoma tissue, can a brief rise in extracellular ionized calcium during an otherwise spontaneous burst rhythm shift the timing of later parathyroid hormone bursts for several cycles after calcium and burst amplitude recover?",
+      "alternatives": [
+        "Does a human parathyroid adenoma maintain a minute-scale secretory rhythm whose timing can be advanced or delayed by a transient calcium signal?",
+        "After calcium briefly rises and returns to baseline around isolated adenoma tissue, do subsequent hormone bursts follow a new schedule or resume on their previous one?"
+      ],
+      "domain": "Medicine - endocrine physiology and primary hyperparathyroidism",
+      "motivation": "Women with primary hyperparathyroidism and controls in Harms et al. released about five parathyroid hormone bursts per hour despite large differences in burst size. During a sustained calcium elevation, healthy people reduce both burst mass and frequency. A persistent timing change after a single calcium transient in isolated tumor tissue would locate a calcium-sensitive timing mechanism within the lesion itself. Its absence in tissue that still pulses and responds acutely would constrain how systemic feedback can account for the clinical rhythm.",
+      "presuppositions": [
+        "Resected sporadic adenoma tissue can retain architecture, viability, secretion and calcium responsiveness during observation. The size and direction of the acute response can differ between lesions.",
+        "It is unverified whether these preparations sustain a predictable spontaneous minute-scale rhythm under constant calcium. Test this prospectively in consecutive specimens using held-out unstimulated intervals and report the frequency of qualifying preparations.",
+        "Collection cadence, local calcium washout and hormone transport time must resolve individual bursts. Matched sham trajectories must remain predictable for the post-pulse comparison, and scoring must allow for an acutely suppressed or missed burst."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a benign parathyroid tumor contains a local timing mechanism that retains the effect of a brief calcium signal after secretion recovers.",
+        "deletion_test": "Yes. Viable tumor tissue has a pattern of hormone release and a physical response to a transient calcium signal independently of any paper, database or assay protocol.",
+        "result": "Pass"
+      },
+      "derivation": "Seed: Harms et al. (1994) found similar minute-scale burst frequencies in primary hyperparathyroidism and controls despite a marked difference in hormone release per burst. Move: anomaly mining asks how timing could remain regular when secretion and calcium feedback are altered. Why the question follows: a local burst generator whose timing can be reset predicts a persistent phase displacement after a brief calcium signal, distinguishable from suppression of a single burst.",
+      "nearest_work": "Harms et al. measured circulating hormone, leaving contributions from separate glands and systemic feedback unresolved. Schmitt et al. studied healthy volunteers during a sustained 105-minute calcium clamp and quantified burst mass and frequency. Koh et al. measured secretion by intact adenoma pieces at different calcium concentrations in 15-minute collection windows. None of these three measured late burst timing after a brief, phase-timed calcium exposure in isolated tumor tissue. Orwoll et al. (1986) measured how rapidly dispersed cells from human adenomas change their secretion when calcium changes. Measuring this acute rate and amplitude does not establish that a transient resets the timing of later bursts after secretion recovers.",
+      "answer_criterion": "In rhythmically secreting specimens, compare a short calcium pulse at early and late phases with phase-matched sham pulses. Reference each trajectory to its preceding rhythm, accounting for whole missed cycles. A reproducible displacement of at least one fifth of a cycle at the second and third fully recovered bursts, with intervals between bursts back at baseline and uncertainty excluding zero, supports resetting. Confidence intervals wholly within ±0.1 cycle at both phases bound a lasting reset under the tested conditions. If viable specimens fail to pulse predictably, bound the fraction that can express a testable local rhythm instead of treating them as negative phase observations.",
+      "recommended_solving_method": "Method: adapt the intact-tissue assay of Koh et al. to continuous flow with one-minute intact-hormone collections and simultaneous effluent calcium measurements. Needs: viable resected adenomas, replicate tissue pieces, and stable sham time series. First result: establish whether burst timing under constant calcium predicts held-out bursts more accurately than a randomized interval sequence. AI progress: partial. An agent can validate phase and missed-burst recovery on simulations, then analyze the experimental series.",
+      "sources": [
+        {
+          "id": "doi:10.1210/jcem.78.1.8288713",
+          "year": 1994,
+          "first_author": "Harms",
+          "title": "Pulse amplitude and frequency modulation of parathyroid hormone in primary hyperparathyroidism"
+        },
+        {
+          "id": "doi:10.1210/jcem.81.12.8954021",
+          "year": 1996,
+          "first_author": "Schmitt",
+          "title": "Control of pulsatile and tonic parathyroid hormone secretion by ionized calcium"
+        },
+        {
+          "id": "doi:10.1210/clinem/dgab524",
+          "year": 2021,
+          "first_author": "Koh",
+          "title": "Ex Vivo Intact Tissue Analysis Reveals Alternative Calcium-sensing Behaviors in Parathyroid Adenomas"
+        },
+        {
+          "id": "doi:10.1210/jcem-62-5-950",
+          "year": 1986,
+          "first_author": "Orwoll",
+          "title": "Acute parathyroid hormone secretory dynamics: hormone secretion from normal primate and adenomatous human tissue in response to changes in extracellular calcium concentration"
+        }
+      ]
+    },
+    {
+      "domain": "Physics - soft condensed matter, phase separation and elasticity",
+      "headline": "Can a gel remember how large a droplet once grew strongly enough to draw oil from another droplet of the same size?",
+      "question": "When two spherical oil droplets of the same current radius in identically cross-linked silicone are allowed to exchange dissolved oil, does the droplet that once reached twice that radius gain oil from its partner after both have rested at the same temperature and load?",
+      "alternatives": [
+        "Can giving one of two matched oil-filled cavities a larger past expansion select which droplet subsequently grows?",
+        "After two droplets return to the same curvature in silicone from the same batch, does reversing which cavity experienced the larger expansion reverse the direction of oil transfer?"
+      ],
+      "motivation": "Kim and colleagues observed that the shape of an oil-filled cavity in stretched silicone retained information about its largest expansion. Rosowski and colleagues found that a spatial difference in gel stiffness can drive oil between droplets, even against the ordinary curvature-driven direction. Shape memory alone does not establish a pressure difference between two spherical droplets. The missing quantity is the oil transfer attributable to their past expansions at the same present radius and far-field stiffness.",
+      "derivation": "Seed: Kim et al. (2020) found that growth and unloading in silicone retain information about a cavity's previous maximum expansion. Move: pattern continuation. Follow that mechanical memory from a single cavity into a pair of droplets that can exchange oil. Why the question follows: if previous expansion leaves a pressure difference at matched current radii, dissolved oil can move toward one droplet even in gel of uniform initial stiffness.",
+      "presuppositions": [
+        "Oil can diffuse through the connecting gel while its two droplets remain distinct, approximately spherical and fully enclosed by the network. Cracks, detached interfaces, secondary droplets and leaks can be detected.",
+        "Sealed, separately conditioned chambers from one silicone cure can attain the same present droplet radius and temperature after different expansions. Their far-field modulus, swelling, oil composition and applied stresses can be matched independently of the local changes caused by expansion.",
+        "The dissolved oil inventory and each droplet volume can be followed separately, with enough precision to distinguish droplet-to-droplet transfer from equilibration of an initial concentration gradient. Relaxation over the observation window can be measured."
+      ],
+      "significance": "A persistent preference would require an internal variable for cavity history in models of droplet competition in permanently cross-linked solids. It would also give a means of directing material through a gel of uniform initial stiffness by changing the history of its inclusions. A tight null would separate visible mechanical damage from its ability to redistribute a condensed phase and would bound the error of ignoring that history under these conditions.",
+      "nearest_work": "Kim et al. (2020), Fig. 3, followed the shape of a single cavity during shrinkage and regrowth in prestretched silicone. Rosowski et al. (2020) demonstrated oil transfer across an imposed matrix contrast and distinguished its direction from the prediction based on curvature. Curk and Luijten (2023) allowed the stress-free cavity radius to evolve by viscoelastic relaxation and predicted ensemble coarsening regimes. Their model supplies a physical reason for a waiting-time-dependent signal. The proposed experiment exchanges peak-radius assignments in one permanently cross-linked formulation, measures the sign of transfer between matched spheres, and tests whether it survives a tenfold increase in rest time. The targeted literature search located no direct experiment with that comparison.",
+      "recommended_solving_method": "Method: Combine the cavity-cycling microscopy of Kim et al. (2020) with the diffusive exchange experiment of Rosowski et al. (2020). Needs: Matched silicone microchambers, thermal control, an oil-permeable bridge, three-dimensional imaging, concentration mapping and a pressure measurement on sister specimens. First result: An exchange signal that follows the larger past radius when the physical sides are swapped would rule out a fixed spatial bias. AI progress: Partly. A diffusion calculation with a relaxing cavity as in Curk and Luijten (2023) can establish the concentration transient and the resolution needed to distinguish it from a persistent pressure difference.",
+      "depth": {
+        "object_test": "The answer would be a fact about whether the mechanical history of an oil-filled cavity can determine the direction of material transfer between equal-sized droplets in a cross-linked solid.",
+        "deletion_test": "Even if every paper, instrument record and laboratory protocol vanished, two connected droplets prepared with those expansion histories would still exchange oil according to their chemical potentials. The sign and magnitude of the transfer would still have a physical answer.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/sciadv.aaz0418",
+          "first_author": "Kim",
+          "year": 2020,
+          "title": "Extreme cavity expansion in soft solids: Damage without fracture"
+        },
+        {
+          "id": "doi:10.1039/D0SM00628A",
+          "first_author": "Rosowski",
+          "year": 2020,
+          "title": "Elastic stresses reverse Ostwald ripening"
+        },
+        {
+          "id": "doi:10.1073/pnas.2304655120",
+          "first_author": "Curk",
+          "year": 2023,
+          "title": "Phase separation and ripening in a viscoelastic gel"
+        }
+      ],
+      "answer_criterion": "Use a sealed pair of single-droplet gel chambers joined by a closable diffusion bridge. Randomly assign the two sides peak radii of 2R and 1.1R, then approach R = 10 micrometres from above on both sides. Match radii to 1 percent, record residual asymmetry and reverse which side receives the larger excursion across independent pairs. Equilibrate each chamber separately until its internal dissolved-oil profile is stationary. Hold separate sets of pairs for 10 and 100 times the independently measured chamber diffusion time before opening the bridge. Set the post-opening observation time in advance using separate unequal-stiffness reference pairs that exchange 10 percent of one droplet's initial volume. Measure the signed transfer into the previously larger cavity, in units of one initial droplet volume, using three-dimensional droplet volumes and a dissolved-oil mass balance on both sides. Equal-peak pairs and closed-bridge pairs establish the baseline for spontaneous size divergence, secular drift and preparation effects. Measure cavity pressure on matched sister specimens and correct for the measured Laplace-pressure mismatch. A positive finding requires simultaneous 95 percent intervals for the mean signed transfer above +0.05 at both waiting times, reversal in laboratory coordinates on swapping sides, and a lower corrected pressure in the recipient. Simultaneous intervals within [-0.05,+0.05] bound directed transfer below 5 percent on those timescales. Consistently negative transfer establishes an effect in the opposite direction. A signal confined to short waits identifies a transient. Imprecision or failed mass balance leaves the test inconclusive."
+    }
+  ]
+}
