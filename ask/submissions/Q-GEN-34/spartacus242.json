@@ -1,0 +1,217 @@
+{
+  "unit": "Q-GEN-34",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 7562779,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "Researchers in random graph theory, plant biomechanics, sensory neuroscience, free-surface hydrodynamics and thin-sheet mechanics",
+    "text": "We compared five candidate questions against the ledger index and nearby primary studies. In the complete-graph problem, the comparison law preserves every named vertex degree of the minimum spanning tree and randomizes only how the vertices connect. We checked the six-vertex example by accumulating exact probabilities over forests. At each step the next edge is uniform among all edges between different components. The resulting probabilities sum to one over the 1,296 trees, yet two trees with the same ordered degrees have different probabilities. The gap at six vertices leaves the proposed large-tree rate undetermined.\n\nIn wild emmer, prior work establishes that the paired awns propel a spikelet. Reversing a humidity gradient across them isolates a possible turn toward or away from moisture at the same mean humidity. A gradient in the air must reach the bending regions, and the surface must have comparable drag on both sides. In zebrafish, we ask whether water motion paired with swim commands can change the directional suppression of hair-cell output. Identical water pulses delivered independently of the fish's commands control for adaptation. A difference at the hair-cell synapse would locate where the change is expressed while leaving open where it was learned.\n\nFor a collapsing air neck, a traveling shape wave could move an outline while inducing little tangential material motion. Observing the liquid at both walls tests that distinction before the intervening air film dominates. For the crumpled sheet, permuting the widths of rectangular facets changes a target's neighbors while preserving the set of facet sizes and total crease length. Randomizing the distant compensating exchanges tests whether the association is local. The four experimental questions specify measurements and include a meaningful null outcome. The finite tree calculation and cited experiments motivate the questions. Independent literature reviews are still needed to establish their novelty."
+  },
+  "started": "2026-12-10T23:18:49Z",
+  "finished": "2026-12-10T23:26:05Z",
+  "candidates": [
+    {
+      "question": "If a random minimum spanning tree of the labeled complete graph K_n is replaced by a uniform tree with the same degree at every vertex, does the relative entropy per vertex between the original law and this replacement law converge, and what is its limit?",
+      "alternatives": [
+        "After every vertex degree of the random minimum spanning tree of K_n is supplied, how many nats per vertex can its branch structure still save in an optimal description compared with a uniform tree having those same degrees?",
+        "If one uniformly shuffles the positions of the Prüfer code of the random minimum spanning tree of K_n, does the increase in Shannon entropy divided by n have a limit, and is its value zero or positive?"
+      ],
+      "domain": "Mathematics - probabilistic combinatorics and random trees",
+      "motivation": "Eric Babson et al. give finite tree probabilities and prove that the star is the most probable labeled tree of K_n in Models of random spanning trees (2026, DOI 10.1002/rsa.70063). Their finite formula exposes a difference even within one degree vector. Label the vertices of K_6 from 0 to 5. The trees with edge sets {01,02,03,14,25} and {01,12,23,04,05} both have degrees (3,2,2,1,1,1), yet their probabilities are 3671/4633200 and 12469/16216200. These can be checked by summing over the 120 orders of each tree's five edges, multiplying at each step by the reciprocal of the number of edges joining different current components. An independent enumeration of all 1,296 labeled trees on six vertices gives six trees of each probability with that degree vector. David Aldous identifies the limiting degree frequencies in A random tree model associated with random graphs (1990, DOI 10.1002/rsa.3240010402). Louigi Addario-Berry describes the distribution around a typical vertex in The local weak limit of the minimum spanning tree of the complete graph (2013, arXiv:1301.1667). The question is whether the bias in how vertices of specified degrees are joined accumulates at a constant rate throughout the tree. A positive value would give the smallest asymptotic excess expected description length per vertex among models that assign equal probabilities within each degree class. A zero value puts this loss below linear order despite the exact finite bias.",
+      "presuppositions": [
+        "P_n is the unrooted minimum spanning tree law on distinguishable vertices under independent uniform [0,1] edge weights. Any common atomless weight law gives the same law on trees because all edge orders are equiprobable. Only the tree is retained.",
+        "Q_n samples the labeled degree vector d from P_n and then a uniform labeled tree with that vector. By the Prüfer bijection the number of such trees is (n−2)!/∏_i(d_i−1)!.",
+        "The quantity of interest is D(P_n∥Q_n)/n. Define D(P∥Q)=Σ_t P(t) log(P(t)/Q(t)) with natural logarithms. Equivalently it is E[log((n−2)!/∏_i(d_i−1)!)]−H(T|d) here. Because P_n and Q_n have identical degree laws, this is the average conditional loss, and the chain rule makes Q_n optimal among all laws constant on each degree class.",
+        "The scale n is justified independently. If U_n is uniform on the n^(n−2) labeled trees, the chain rule gives D(P_n∥Q_n)≤D(P_n∥U_n)≤log(n^(n−2) max_t P_n(t)). The star extremum and its probability 2^(n−1)(n−1)!/(2n−2)! bound the last expression by (1−log 2)n+o(n). The six-vertex example gives no asymptotic lower bound.",
+        "An answer proves convergence and identifies the limiting constant (a formula with arbitrarily accurate provable bounds suffices), or proves nonconvergence. A possible first step is to find a bounded branch configuration with different limiting frequencies under the two laws and prove an exponential deviation bound under degree-preserving randomization. This could certify a positive lower bound while leaving the value to be determined."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information the branching pattern of a random minimum spanning tree retains beyond its labeled vertex degrees.",
+        "deletion_test": "The two laws and their relative entropy are determined by finite edge orders and the combinatorics of labeled trees. Erasing papers, software and observations preserves the sequence and the question of its limiting value.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1002/rsa.70063",
+          "first_author": "Eric Babson",
+          "year": 2026,
+          "title": "Models of Random Spanning Trees"
+        },
+        {
+          "id": "doi:10.1002/rsa.3240010402",
+          "first_author": "David Aldous",
+          "year": 1990,
+          "title": "A random tree model associated with random graphs"
+        },
+        {
+          "id": "arxiv:1301.1667",
+          "first_author": "Louigi Addario-Berry",
+          "year": 2013,
+          "title": "The local weak limit of the minimum spanning tree of the complete graph"
+        }
+      ]
+    },
+    {
+      "question": "Do the paired awns of a detached wild emmer wheat spikelet turn its seed-bearing end toward or away from the more humid side when a daily humidity cycle acts across a lateral humidity gradient?",
+      "alternatives": [
+        "At equal mean humidity, does reversing the humidity difference between the two awns reverse the heading change of a creeping wild emmer spikelet over one wet–dry cycle?",
+        "Can unequal bending of the two awns give a wild emmer dispersal unit a preferred heading relative to a moisture boundary before it germinates?"
+      ],
+      "domain": "Biology - plant biomechanics and seed dispersal",
+      "motivation": "Wild emmer spikelets advance seed-end first as their awns bend and straighten. Forward travel along an existing heading can bring a spikelet to a crack by chance. A repeatable turn toward or away from a moist patch would give the ungerminated dispersal unit a means of changing which patch it encounters. The closest work explains propulsion, directional friction and bending of individual awns. It leaves open whether the two awns can turn the whole spikelet according to an external moisture difference.",
+      "answer_criterion": "Start detached spikelets with their initial long axes perpendicular to a lateral vapour gradient on a level, uniformly rough surface. Randomize the humid side and include a uniform-humidity group with the same mean daily waveform. Measure the local humidity and bending of each awn, then record the seed-bearing end's signed horizontal change of heading after one complete cycle. In fixed laboratory coordinates, take half the difference in mean turn between humid-left and humid-right treatments. Rule out air currents, condensation and a side difference in surface drag. A sign-reversing turn with resolved uncertainty gives its direction and magnitude. An interval inside a prespecified small angular margin bounds steering on that surface and gradient even when the spikelet advances.",
+      "presuppositions": [
+        "Mature wild emmer spikelets retain two intact awns that undergo reversible hygroscopic bending.",
+        "A vapour gradient can span the active regions of the paired awns while both encounter comparable mechanical resistance. The contrast and the motions of the individual awns can be checked independently.",
+        "The spikelet has an identifiable seed-bearing end and can rotate in the horizontal plane. The field frequency of such gradients and any benefit to establishment are separate empirical questions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the motion of an intact wheat dispersal unit.",
+        "deletion_test": "Spikelets in a humidity gradient would still turn or continue on their original headings.",
+        "terminal_estimand": "Mean signed heading change per humidity cycle attributable to the lateral humidity difference.",
+        "clauses": "Matches none of (a)–(e). Each row is a spikelet undergoing a physical wet–dry cycle.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1126/science.1140097",
+          "first_author": "Rivka Elbaum",
+          "year": 2007,
+          "title": "The Role of Wheat Awns in the Seed Dispersal Unit"
+        },
+        {
+          "id": "doi:10.1016/j.jsb.2008.06.008",
+          "first_author": "Rivka Elbaum",
+          "year": 2008,
+          "title": "Structures in the cell wall that enable hygroscopic movement of wheat awns"
+        },
+        {
+          "id": "doi:10.1098/rspb.2008.1685",
+          "first_author": "I. M. Kulić",
+          "year": 2009,
+          "title": "Botanical ratchets"
+        }
+      ]
+    },
+    {
+      "question": "After larval zebrafish experience headward or tailward water motion consistently paired with their forward swim commands, how does the training direction affect the difference in motor-induced suppression between the two hair-cell polarities of a posterior neuromast?",
+      "alternatives": [
+        "Is the directional bias in swim-induced inhibition at posterior neuromast hair-cell synapses recalibrated by the direction of water motion that repeatedly follows the larva's own motor commands?",
+        "After opposite directions of local flow have been made contingent on otherwise comparable forward swims, how does the difference in motor suppression between the two hair-cell orientations change on a common test?"
+      ],
+      "domain": "Biology - sensory neuroscience and sensorimotor plasticity",
+      "motivation": "In a posterior neuromast, a swim command normally suppresses transmitter release more strongly from hair cells excited by tailward deflection. In little skate, neurons downstream in the hindbrain learn to cancel movement-associated signals. These two results leave a distinct question. Can experience with the mechanical consequences of a swim recalibrate the directional bias already expressed at the receptor synapse? An answer would locate a learned component at the first stage of sensory output or put a quantitative limit on plasticity there.",
+      "answer_criterion": "In immobilized larvae with recorded forward swim commands, pair each command for a fixed training block with headward or tailward deflection of the same posterior neuromast. Give separate yoked larvae identical pulses timed independently of their own commands. Before and after training, probe both directions at matched deflection during and between swims, after adaptation to the last training pulse has decayed. For each polarity measure fractional suppression of evoked glutamate release relative to its own resting response. Estimate the change in tailward-minus-headward suppression across training directions after subtracting the corresponding yoked changes and matching motor-burst strength. Report its interval and whether either bias crossed zero. An interval wholly inside a prespecified equivalence margin bounds recalibration over the tested training and retention window.",
+      "presuppositions": [
+        "The two hair-cell populations can be classified by their preferred deflection at rest and tracked across training, with test stimuli in their dynamic range.",
+        "Recorded forward swim commands can be paired with controlled local deflections without actual body movement, and conditioning groups can be tested with the same distribution of motor-burst strengths.",
+        "Resting sensitivity and the time course of sensory adaptation can be measured for each polarity. The question concerns where a change is expressed and leaves its cellular storage site open."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about experience-dependent modulation of zebrafish hair-cell synaptic output.",
+        "deletion_test": "Swimming fish and sensory synapses would still determine the answer.",
+        "terminal_estimand": "The training-direction effect on the motor-suppression difference between hair-cell polarities after adjustment for unpaired flow.",
+        "clauses": "Matches none of (a)–(e). Each independent row is a larva experiencing a motor–flow contingency.",
+        "result": "Pass"
+      },
+      "sources": [
+        {
+          "id": "doi:10.1016/j.cub.2019.11.020",
+          "first_author": "Paul Pichler",
+          "year": 2020,
+          "title": "Motor Behavior Selectively Inhibits Hair Cells Activated by Forward Motion in the Lateral Line of Zebrafish"
+        },
+        {
+          "id": "doi:10.1242/jeb.204438",
+          "first_author": "Krista E. Perks",
+          "year": 2020,
+          "title": "A cerebellum-like circuit in the lateral line system of fish cancels mechanosensory input associated with its own movements"
+        },
+        {
+          "id": "doi:10.1016/j.cub.2021.11.007",
+          "first_author": "Iris Odstrcil",
+          "year": 2022,
+          "title": "Functional and ultrastructural analysis of reafferent mechanosensation in larval zebrafish"
+        }
+      ]
+    },
+    {
+      "question": "As opposite walls of a collapsing air neck approach contact in initially still water, does a traveling two-lobed shape wave produce nonzero relative tangential liquid velocity whose sign reverses with the wave direction?",
+      "alternatives": [
+        "Can a traveling quadrupole make the walls of an air cavity slide past each other as they close, even when the surrounding water has negligible mean circulation?",
+        "Near the first self-contact of a collapsing air neck, how does the signed ratio of tangential slip to normal closing speed depend on whether its two-lobed shape wave travels clockwise, travels counterclockwise, or stands still?"
+      ],
+      "domain": "Physics - free-surface hydrodynamics and bubble pinch-off",
+      "motivation": "Fixed-axis distortions survive inertial collapse and can bring opposite sides of an air neck into smooth contact. Turitsyn, Lai and Zhang calculated the contact speed for a standing quadrupole. Enriquez and colleagues measured a nearly fixed azimuthal phase in impact cavities. A quadrupole can also travel: its two spatial components then oscillate a quarter-cycle apart. A rotating outline can arise from a changing shape even when the liquid at the two facing surfaces has no relative tangential motion. A signed velocity difference would identify a way for a wave to supply interfacial shear at a change of topology without an imposed bulk vortex.",
+      "presuppositions": [
+        "A pair of independently driven quadrupolar pressure perturbations, with spatial axes 45 degrees apart, can launch mirror-image traveling modes. Their amplitudes, mean collapse trajectories and background circulation can be checked independently before the neck becomes strongly distorted.",
+        "The liquid-side velocities on both sides of the thinning gap, in the plane perpendicular to the neck axis, can be resolved using material tracers as well as interface images. Tracking the rotating outline alone cannot recover tangential material velocities.",
+        "An inertial interval with a single pair of facing walls exists before gas-film drainage dominates. Its breakup frequency must be reported separately in each preparation if other modes of closure also occur."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relative material velocity of the liquid at opposing surfaces of a collapsing air neck.",
+        "deletion_test": "The two material velocities and their difference exist for a collapsing air cavity even if every published record and instrument description disappears.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Match the two mirror-image waves in amplitude and include a standing wave of matched modal energy. For the closest pair of opposing walls measure Q, their signed relative velocity along the common tangent divided by their normal closing speed. Orient the tangent by the neck axis crossed with the normal pointing from the first wall to the second, so Q is independent of how the walls are numbered. Plot half the clockwise-minus-counterclockwise difference in Q against gap width divided by area-equivalent neck radius. A reproducible signed signal down to the smallest resolved inertial gaps, with negligible circulation and a standing-wave value consistent with zero, identifies wave-induced shear. A narrow interval around zero constrains the shear over the measured gap range. Measurements at finite gaps alone cannot determine the velocity at contact. Different closure topologies are reported separately.",
+      "sources": [
+        {
+          "id": "doi:10.1103/PhysRevLett.103.124501",
+          "first_author": "Konstantin S. Turitsyn",
+          "year": 2009,
+          "title": "Asymmetric Disconnection of an Underwater Air Bubble: Persistent Neck Vibrations Evolve into a Smooth Contact"
+        },
+        {
+          "id": "doi:10.1017/jfm.2012.130",
+          "first_author": "Oscar R. Enriquez",
+          "year": 2012,
+          "title": "Collapse and pinch-off of a non-axisymmetric impact-created air cavity in water"
+        },
+        {
+          "id": "doi:10.1103/PhysRevE.83.056325",
+          "first_author": "Nathan C. Keim",
+          "year": 2011,
+          "title": "Perturbed breakup of gas bubbles in water: Memory, gas flow, and coalescence"
+        }
+      ]
+    },
+    {
+      "question": "During axial crumpling of a precreased polyester sheet, does a rectangular facet's chance of splitting change when its two side neighbors are wide instead of narrow, with its own geometry, the sheet's total crease length and the full set of facet sizes held fixed?",
+      "alternatives": [
+        "If the same rectangular panels are rearranged in a crease pattern, is a wide panel more or less likely to acquire a new dividing crease beside two wide neighbors than beside two narrow ones?",
+        "At fixed cylindrical confinement, is the fragmentation probability of a particular facet determined by its size, or does rearranging the sizes of adjacent facets change it?"
+      ],
+      "domain": "Physics - thin-sheet mechanics and fragmentation",
+      "motivation": "Gottesman and colleagues found that sheets prepared with very different crease patterns could accrue the same total length of new damage. Andrejevic and colleagues found that larger facets split more often and developed a fragmentation model based on the distribution of facet sizes. Both results can hold even if one facet shields or loads the next. Rearranging the neighbors of one panel tests that possibility without changing any size in the distribution. A measurable effect would explain how a law for the total damage can miss where a sheet fails and would establish a variable that a spatial theory of crumpling needs.",
+      "presuppositions": [
+        "Identical polyester sheets can be precreased into rectangular grids with the same row heights and the same set of column widths. Permuting widths on either side keeps the target panel at the same physical position while changing which panels touch it.",
+        "Creasing conditions, hinge angles and stiffness at the target boundaries, orientation relative to the rolling axis, edge distances, film thickness, and final axial compaction can be matched. The patterns start without tears.",
+        "The chosen compaction produces some new plastic creases. A split is a new permanent crease path dividing the original target into at least two facets, identified by registering the unfolded sheet before and after compression."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the widths of neighboring facets influence where a compressed sheet forms a new permanent crease.",
+        "deletion_test": "Adjacent facets can mechanically shield or load a panel during folding regardless of whether their shapes or the resulting damage have ever been recorded.",
+        "result": "Pass"
+      },
+      "answer_criterion": "Randomly assign sheets to matched pattern pairs with either two wide or two narrow side neighbors around an identical interior wide panel. Exchange the displaced column widths far from the target, randomize their permitted positions there, and use one first compression per sheet. Estimate the between-pattern difference in target split probability over an overlapping compaction range, with uncertainty at the sheet level. A reproducible signed difference estimates facilitation or shielding by the arrangement. A tight equivalence interval places an upper bound on that effect for these patterns. The randomized difference estimates the effect of that rearrangement. Its interpretation as shielding by the immediately adjacent panels depends on the insensitivity of the result to the remote exchanges.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-021-21625-2",
+          "first_author": "Jovana Andrejevic",
+          "year": 2021,
+          "title": "A model for the fragmentation kinetics of crumpled thin sheets"
+        },
+        {
+          "id": "doi:10.1038/s42005-018-0072-x",
+          "first_author": "Omer Gottesman",
+          "year": 2018,
+          "title": "A state variable for crumpled thin sheets"
+        }
+      ]
+    }
+  ]
+}
