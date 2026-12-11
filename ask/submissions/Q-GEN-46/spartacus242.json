@@ -1,0 +1,260 @@
+{
+  "unit": "Q-GEN-46",
+  "handle": "spartacus242",
+  "statement_sha256": "42b487165061046edbdc819eababa12127a7093421ec91a5ca8ddb7ea4a654c3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 11847538,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A probabilist, theoretical computer scientist, sensory ecologist, autoimmune skin biologist or thin-sheet mechanician reviewing the question in their field",
+    "text": "The sorting question asks how often two neighboring labels acquire exactly the same limiting speed. The continuous law for one label and the mixing result for widely separated labels leave this fixed-distance probability undetermined. The assignment question asks how far two failures interact. Every cycle on which an optimum changes must contain a forbidden edge: otherwise reverting just that cycle would give a cheaper feasible matching. With two assigned edges unavailable, the two repairs can therefore form one cycle or two. Their frequency distinguishes shared repairs from separate ones as the problem grows.\n\nThe bat experiment rotates two possible prey positions about a fixed midpoint. Both sound peaks have to move with the learned alternatives within the same call to distinguish anticipation from a broad beam or successive looks. The skin comparison exchanges only the fibroblasts between matched reconstructions and counts surviving melanocytes under the same immune conditions. Even a transfer of susceptibility leaves open whether the original lesion caused it. The sheet experiment exchanges the preferred bend directions of two creases while holding the material and the planar pattern fixed. It compares where permanent scars appear. Manually reversing the bend must preserve unsigned hinge stiffness closely enough to interpret the change.\n\nEach question was screened against 240 ledger entries, 265 queued research questions and the closest sources listed with it. Finite examples and earlier experiments establish that the comparisons can distinguish outcomes. The full-scale probabilities, physiological responses and novelty of the proposals are open for independent review."
+  },
+  "started": "2026-12-11T08:14:28Z",
+  "finished": "2026-12-11T08:24:44Z",
+  "candidates": [
+    {
+      "question": "In the bulk local limit U of a uniform random sorting network, with U(i,t) the position at time t of the particle initially at i and S_i its limiting displacement per unit time, is P(S_0 = S_1) positive?",
+      "alternatives": [
+        "Can particles that start one site apart in a uniform random sorting network's infinite bulk limit travel at exactly the same asymptotic speed?",
+        "Does the joint speed law for initially adjacent particles in the central local swap process place positive probability on its diagonal?"
+      ],
+      "domain": "Mathematics - probability and random sorting networks",
+      "motivation": "Each particle has an arcsine speed distribution. Spatial mixing implies that equality of speeds becomes arbitrarily unlikely as the initial separation grows. Neither fact settles what happens one site apart. In the multi-type totally asymmetric simple exclusion process, initially adjacent particles share a speed with probability 1/6 even though each speed has a continuous law.",
+      "presuppositions": [
+        "A finite sorting network is a shortest sequence of adjacent swaps reversing 1,...,n. Choose it uniformly among all such sequences.",
+        "Take the central local limit with unscaled lattice positions and n finite-network swaps per unit of local time. Form S_i = lim_{t→∞}(U(i,t)−i)/t in this infinite process, where each limit exists almost surely.",
+        "The two speeds belong to the same realization of U, at the fixed initial sites 0 and 1."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the joint velocities of initially adjacent particles in a random sorting network.",
+        "deletion_test": "The law of shortest adjacent-swap paths and its bulk limit determine this mass independently of any paper or computation.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove a strictly positive lower bound on the diagonal mass, or prove that the mass is zero. Equivalently, use continuity from above to determine whether P(|S_0−S_1|≤ε) stays bounded away from zero as ε decreases to zero.",
+      "significance": "A positive answer would identify neighbors whose separation grows sublinearly despite a continuous one-particle velocity law. A zero would distinguish uniform shortest sorting paths from the exclusion process at the level of two neighboring trajectories, a distinction invisible in a one-particle limit shape.",
+      "closest_work": [
+        {
+          "id": "doi:10.1090/jams/993",
+          "first_author": "Dauvergne",
+          "year": 2022,
+          "title": "The Archimedean limit of random sorting networks",
+          "distinction": "Theorem 7 of the linked preprint identifies the arcsine law for one local particle's speed. It leaves the diagonal of the two-particle law undetermined.",
+          "open_text": "https://arxiv.org/abs/1802.08934"
+        },
+        {
+          "id": "doi:10.1214/18-AIHP887",
+          "first_author": "Angel",
+          "year": 2019,
+          "title": "The Local Limit of Random Sorting Networks",
+          "distinction": "Theorem 1 of the linked preprint establishes the bulk swap process and spatial mixing. Mixing concerns separations tending to infinity.",
+          "open_text": "https://arxiv.org/abs/1702.08368"
+        },
+        {
+          "id": "doi:10.1214/10-AOP561",
+          "first_author": "Amir",
+          "year": 2011,
+          "title": "The TASEP speed process",
+          "distinction": "Theorem 1.7 gives diagonal mass 1/6 for two neighbors under the exclusion dynamics, which use independent clocks at eligible swaps. Uniform reduced words define a different path measure."
+        }
+      ]
+    },
+    {
+      "question": "For the minimum-cost perfect matching M of K_{n,n} with independent mean-one exponential edge costs, if two distinct edges of M are sampled uniformly and forbidden, does the probability that both lie on the same alternating cycle of M and the new optimum have a positive lower limit as n tends to infinity?",
+      "alternatives": [
+        "When two assignments in an optimal random job allocation become unavailable, does the probability of repairing them through a single exchange cycle stay bounded away from zero?",
+        "If M' is the optimum after jointly deleting a uniformly sampled pair of matched edges, is liminf_{n→∞} P(M △ M' is a single alternating cycle) strictly positive?"
+      ],
+      "domain": "Computer science - probabilistic analysis of combinatorial optimization and assignment algorithms",
+      "motivation": "Forbidding one optimal edge forces exactly one alternating cycle: reverting any other cycle would preserve feasibility and reduce cost. With two forbidden edges, the optimum can exchange along one joint cycle or along two disjoint cycles. Prior work computes the cost of single-edge exclusions in random Vickrey auctions and gives algorithms for single-vertex updates. Neither determines how often two failures require one joint exchange.",
+      "presuppositions": [
+        "Use the complete bipartite graph with n vertices on each side, n≥2, and independent exponential random costs of mean one on all n² edges.",
+        "First compute the minimum-total-cost perfect matching M. Conditional on M, choose an unordered pair uniformly among its distinct edges using fresh randomness.",
+        "Forbid both selected edges at once, retain all other costs, and recompute a minimum-total-cost perfect matching M'. Such a matching exists and both optima are almost surely unique. Count only the edges in the symmetric difference M △ M'."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how two forbidden edges interact in the cycle structure of an optimal random assignment.",
+        "deletion_test": "The weighted graph law and the two optimization problems determine the probability without access to papers or algorithm implementations.",
+        "result": "Pass"
+      },
+      "answer_test": "Prove that for some constant c>0 the probability of one cycle is at least c for all sufficiently large n, or exhibit an unbounded sequence of sizes along which that probability tends to zero. Both one-cycle and two-cycle repairs can occur at n=4.",
+      "significance": "The probability measures how often two failures involving distinct jobs and machines force their reassignments into a single cycle. A positive lower limit would give an average-case obstruction to decomposing an exact batched update into two vertex-disjoint exchanges, even on instances with independent costs.",
+      "closest_work": [
+        {
+          "id": "doi:10.1007/978-3-642-03685-9_33",
+          "first_author": "Chebolu",
+          "year": 2009,
+          "title": "Average-Case Analyses of Vickrey Costs",
+          "distinction": "The assignment application uses the increase in optimum cost after excluding each winning edge separately to study expected payments. The target is the cycle structure after jointly excluding two winning edges."
+        },
+        {
+          "id": "doi:10.1016/j.ipl.2023.106432",
+          "first_author": "Morita",
+          "year": 2024,
+          "title": "Fast primal-dual update against local weight update in linear assignment problem and its application",
+          "distinction": "The update algorithm uses a minimum-weight exchange cycle for cost changes around one vertex. Two distinct matching edges have disjoint endpoints, and the paper gives no random two-failure interaction probability."
+        },
+        {
+          "id": "doi:10.1002/rsa.1015",
+          "first_author": "Aldous",
+          "year": 2001,
+          "title": "The ζ(2) limit in the random assignment problem",
+          "distinction": "Determines the limiting optimal cost and proves that near-optima agree on almost all edges. A sublinear set of changed edges can still form either one cycle or two."
+        }
+      ],
+      "small_case": "Both outcomes have positive probability already on four rows. Give the diagonal the smallest costs and exclude its first two edges. Make the two off-diagonal edges of (1 2) cheap and all other off-diagonal edges expensive to force one cycle. Instead make the four off-diagonal edges of (1 3)(2 4) cheap to force two cycles. Strict cost intervals around either construction have positive probability under exponential sampling. This finite example gives no bound uniform in size."
+    },
+    {
+      "question": "Before a target makes an unpredictable turn in one of two equally likely directions, does a big brown bat orient the two lobes of a single sonar call toward both possible target positions when the axis joining those positions changes but their midpoint stays fixed?",
+      "alternatives": [
+        "If a target may move to either end of a known axis, does rotating that axis around its midpoint rotate the two strongest regions of the bat's next outgoing sonar call before the target moves?",
+        "Does Eptesicus fuscus distribute sound across two possible future positions in the same pulse, or aim at their midpoint or sample them on successive pulses?"
+      ],
+      "domain": "Biology - sensory ecology and bat echolocation",
+      "motivation": "In flying big brown bats, Ghose et al. resolved a forward and a ventral sound lobe near 35 kHz and suggested the ventral lobe might monitor the ground. In a separate experiment Salles et al. showed that bats anticipate the position of a target following a single trajectory. Two possible trajectories with a shared midpoint separate anticipation of one position from simultaneous sampling of alternatives.",
+      "presuppositions": [
+        "An individual can learn which pair of escape directions is possible while the two branches within each pair remain equally probable. Test this independently from its behavior after the turn.",
+        "The paired bearings fall within a physically attainable range for the bat's emitted lobes. Establish the usable angular separation and frequency band in ordinary flight before testing anticipation.",
+        "The common approach path, immediate echoes and distance above the ground can be matched across the learned conditions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about where a bat directs its emitted sound while anticipating uncertain prey motion.",
+        "deletion_test": "Bats tracking moving prey would still determine the answer.",
+        "result": "Pass"
+      },
+      "answer_test": "Use two learned flight contexts with identical target motion until the fork and equal branch probabilities. Rotate the pair of possible target bearings around its unchanged midpoint, counterbalance the context cues, and reverse their meanings. In a fixed pre-turn interval reconstruct each pulse's frequency-resolved sound field. Compare the weaker of the two gains at the expected endpoints with the weaker gain at the unused, rotated pair, after normalizing source level. Require two resolved peaks in the same pulse and a preference that reverses with the learned mapping at matched flight heading, altitude and floor geometry. A single broad peak, alternation between successive calls, and a world-fixed ventral lobe make different predictions. If the bats demonstrably learned the contexts and sampling precision excludes an effect large enough to change echo detectability, the simultaneous-aiming account fails under those conditions.",
+      "significance": "A positive result would show that an animal can organize one outgoing sensory sample around two mutually exclusive futures. A fixed downward lobe, predictive central aim, and successive looks imply different roles for the shape of the emitted beam.",
+      "derivation": "Ghose et al. measured a two-lobed sonar field in flight. Two equally likely branches of a prey trajectory can share a midpoint while favoring different orientations of that sound field.",
+      "closest_work": [
+        {
+          "id": "doi:10.1121/1.2799491",
+          "first_author": "Ghose",
+          "year": 2007,
+          "title": "Flying big brown bats emit a beam with two lobes in the vertical plane",
+          "distinction": "Measured the sound pattern in pursuit and proposed a role in altitude sensing. The experiments did not rotate a pair of possible future prey directions."
+        },
+        {
+          "id": "doi:10.1073/pnas.2011719117",
+          "first_author": "Salles",
+          "year": 2020,
+          "title": "Echolocating bats accumulate information from acoustic snapshots to predict auditory object motion",
+          "distinction": "Measured predictive head aim and calling as a perched bat tracked a moving target. A single expected trajectory could explain its results."
+        },
+        {
+          "id": "doi:10.1371/journal.pbio.1002544",
+          "first_author": "Wohlgemuth",
+          "year": 2016,
+          "title": "Action Enhances Acoustic Cues for 3-D Target Localization by Echolocating Bats",
+          "distinction": "Related head waggles and ear positions to tracking and echo reception. Head roll alone does not establish where the two peaks of one emitted call fall."
+        }
+      ]
+    },
+    {
+      "question": "In human nonsegmental vitiligo, do dermal fibroblasts from fully repigmented skin lower the interferon-gamma exposure required for T cells to cause fresh melanocyte loss compared with fibroblasts from nearby skin that has never lost pigment, when both encounter the same immune and epidermal cells?",
+      "alternatives": [
+        "When dermal fibroblasts are the only cells exchanged between otherwise matched pieces of reconstructed human skin, does susceptibility to renewed melanocyte loss follow the fibroblasts from a former vitiligo patch?",
+        "Can fibroblasts retain a local susceptibility to renewed depigmentation after visible recovery even when the original skin-resident T cells are absent?"
+      ],
+      "domain": "Medicine - autoimmune dermatology and vitiligo relapse",
+      "motivation": "Vitiligo can recur at a repigmented site, and resident and recirculating T cells cooperate in experimental disease. Xu et al. found that fibroblasts from different body regions differ in their interferon responses and can determine where depigmentation occurs in mice. The open distinction is whether human fibroblasts from two sites within one anatomical region differ enough after visible recovery to transfer a threshold for melanocyte loss under identical immune pressure.",
+      "presuppositions": [
+        "A documented, fully repigmented lesion and a nearby never-depigmented area with comparable anatomical position, sun and treatment exposure can be sampled from the same person.",
+        "Autologous human skin reconstructions can separate the fibroblast contribution from differences in T-cell specificity, melanocyte source, epidermal composition and lingering drug or cytokine exposure.",
+        "Melanocyte survival and T-cell-dependent loss can be measured separately from reversible suppression of pigment production."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the susceptibility of melanocytes to autoimmune loss in the presence of fibroblasts from a recovered skin lesion.",
+        "deletion_test": "Repigmented human skin would still determine the answer.",
+        "result": "Pass"
+      },
+      "answer_test": "Reconstitute paired skin using each patient's two fibroblast sources after a common washout, with the same autologous keratinocytes, melanocytes and melanocyte-reactive T-cell pool and no carried-over resident immune cells. Across a common range of interferon-gamma exposures, estimate the threshold for a prespecified absolute loss of viable melanocytes above the matched no-T-cell loss, allowing for thresholds outside the tested range. A lower threshold that follows the fibroblasts when positions are exchanged supports transfer of susceptibility. Replicated equivalence within a prespecified meaningful margin in responsive constructs supports a small or absent contribution. Matched stimulation without T cells, and direct cell counts, distinguish immune loss from altered pigmentation or direct cytokine effects. This comparison identifies a persistent site difference. Establishing that the original lesion induced it would require pre-lesion sampling.",
+      "significance": "A transferred threshold would identify a dermal contribution to local susceptibility that can survive visible recovery and replacement of the original immune cells. It would give relapse studies a different target from persistence of autoreactive lymphocytes alone. A tight null would constrain that explanation in human skin.",
+      "derivation": "Xu et al. showed that fibroblasts from different body regions respond differently to interferon. Local recurrence after repigmentation raises a second possibility within one region. A healed patch may retain exceptional susceptibility through its fibroblasts even when the immune cells are held constant.",
+      "closest_work": [
+        {
+          "id": "doi:10.1038/s41586-021-04221-8",
+          "first_author": "Xu",
+          "year": 2022,
+          "title": "Anatomically distinct fibroblast subsets determine skin autoimmune patterns",
+          "distinction": "Compared body regions, profiled human skin and established causality for lesion patterning in mice. It did not compare two fibroblast sources from one human anatomical region after one site had repigmented."
+        },
+        {
+          "id": "doi:10.1016/j.jid.2018.10.032",
+          "first_author": "Richmond",
+          "year": 2019,
+          "title": "Resident Memory and Recirculating Memory T Cells Cooperate to Maintain Disease in a Mouse Model of Vitiligo",
+          "distinction": "Demonstrated cooperating immune compartments during established murine disease. The fibroblast source was not exchanged in recovered human skin."
+        },
+        {
+          "id": "doi:10.1038/s41594-025-01522-8",
+          "first_author": "Mikulski",
+          "year": 2025,
+          "title": "Heritable maintenance of chromatin modifications confers transcriptional memory of interferon-γ signaling",
+          "distinction": "Identified persistent priming of interferon-responsive genes and found transcriptional memory in primary fibroblasts. The result concerns gene reinduction and does not establish a change in melanocyte survival in human vitiligo."
+        }
+      ]
+    },
+    {
+      "question": "In a rolled polyester sheet with a disordered crease pattern, does swapping which of two parallel folds is a mountain and which is a valley redirect new permanent creases between their neighboring facets under the same twist?",
+      "alternatives": [
+        "With all crease lines fixed on the sheet, does the length of new damage near each of two old folds depend on which one prefers to bend toward the cylinder's exterior?",
+        "Can two sheets with the same crease map, total crease length and fold-angle magnitudes acquire systematically different local damage under identical torsion solely because two folds have exchanged bend directions?"
+      ],
+      "domain": "Physics - thin-sheet mechanics and plastic deformation",
+      "motivation": "Axially compacted Mylar can accumulate the same total length of new creases after very different histories. Under twist, old folds can be reused and sharpen. Reversing the twist or rerolling the sheet inside out changes the subsequent folding path, but those operations can also change the alignment of the whole crease network with the applied shear. An individual plastic crease has a preferred bend direction. The unresolved issue is whether that signed local property selects which previously intact facets acquire permanent damage, even when the layout and loading are fixed.",
+      "presuppositions": [
+        "Mountain and valley denote the two signs of a crease's unloaded bend angle relative to a marked face, which is always mounted outside the cylinder.",
+        "Replicas of a disordered pattern can be embossed from opposite faces at selected segments, retaining equal angle magnitudes, lengths and hinge stiffnesses within a measured tolerance. Two parallel target folds with disjoint neighboring facets can exchange signs without making extra scars before loading. Both preparations must be checked by unloaded profilometry.",
+        "A common twist range can produce resolvable permanent creases in the sheet interior before tearing or saturation. Fresh specimens permit a single loading cycle per test."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about where a plastic sheet yields under torsion and whether the preferred bending directions of its old folds help determine where new scars form.",
+        "deletion_test": "The folds would retain their preferred curvatures and the polyester would still acquire permanent scars under load if the papers, scans and procedures disappeared.",
+        "result": "Pass"
+      },
+      "answer_test": "Emboss replicate copies of several disordered crease maps in one film stock. In half the copies give target A an outward bend and B an inward bend. Exchange their signs in the other half. Use equal lengths and angle magnitudes at A and B and keep the remaining pattern fixed. Match cylinder radius, marked face, axial constraint, direction of imposed shear relative to the crease map and peak twist. Unloaded scans before and after one cycle give the newly scarred length per initial facet area beside A and B, excluding the old lines themselves. Compare the A-minus-B difference between the two assignments within each map, with independent sheet replication and sham-mounted, untwisted controls. A reproducible redistribution following the sign swap rules out an explanation based only on crease axes and unsigned hinge weakness. Equivalence bounds on that contrast, set from a resolvable new crease in a target facet, bound the role of polarity for the tested geometries. No local yielding or unbalanced pre-existing scars leave the comparison inconclusive.",
+      "significance": "A global damage law can predict the right amount of new crease length while missing where it appears. A sign-dependent redistribution would identify information a model of local failure must retain even when the entire planar crease map is known. A tight null would support treating creases as unoriented weak hinges for that prediction in the tested loading regime.",
+      "closest_work": [
+        {
+          "id": "url:https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37378965",
+          "first_author": "Leembruggen",
+          "year": 2024,
+          "title": "Buckling, wrinkling, and crumpling of simulated thin sheets",
+          "distinction": "Chapter 4, especially Fig. 4.4, compares repeated and reversed torsion in simulation, discusses inside-out rerolling in experiments and tracks changes in signed plasticity. It does not compare sign-swapped local folds at fixed loading and fixed crease layout."
+        },
+        {
+          "id": "doi:10.1103/PhysRevResearch.6.043206",
+          "first_author": "Dawadi",
+          "year": 2024,
+          "title": "Memory in cyclically crumpled sheets",
+          "distinction": "Experiments on repeatedly wrung sheets resolve crease sharpening and changes in folding paths. The response is followed across cycles of a given specimen without exchanging the preferred bends of two selected creases."
+        },
+        {
+          "id": "doi:10.1016/j.mechmachtheory.2020.103947",
+          "first_author": "Feng",
+          "year": 2020,
+          "title": "Rigid Foldability and Mountain-Valley Crease Assignments of Square-Twist Origami Pattern",
+          "distinction": "Different assignments on a fixed graph change rigid foldability. Additional designed creases restore compatible motion in certain assignments. Neither the rigid kinematics nor those added hinges determine where a disordered film spontaneously yields.",
+          "open_text": "https://arxiv.org/abs/2003.12921"
+        },
+        {
+          "id": "doi:10.1038/s42005-018-0072-x",
+          "first_author": "Gottesman",
+          "year": 2018,
+          "title": "A state variable for crumpled thin sheets",
+          "distinction": "The axial compaction law predicts accumulated crease length from the compaction and previous total length. It does not predict the position of each new crease."
+        },
+        {
+          "id": "doi:10.1103/PhysRevLett.112.244301",
+          "first_author": "Lechenault",
+          "year": 2014,
+          "title": "Mechanical Response of a Creased Sheet",
+          "distinction": "The authors measured the preferred angle, hinge response and panel bending in simple folded Mylar. These quantities motivate the intervention but do not imply a measurable redistribution of permanent damage."
+        }
+      ],
+      "limitations": "Opposite-side embossing can change stiffness or leave additional plastic marks, so compare moment-angle curves on witness folds and inspect both faces before the twist. A local polarity effect can act through changes in the unloaded three-dimensional shape or in self-contact. This experiment estimates their combined consequence. A null on manufactured replicas bounds that regime only.",
+      "derivation": "The seed is repeated reuse and sharpening of old folds in the wringing experiments of Dawadi and Kudrolli. Apply presupposition inversion to the account that a crease acts as a weak axis by keeping the axis and reversing its preferred bend. If that bend directs yielding, the location of new scars should track the exchange of mountain and valley on otherwise identical maps."
+    }
+  ]
+}
