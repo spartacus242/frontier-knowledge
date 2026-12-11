@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-3-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion K",
+  "statement": "Open doi:10.1167/tvst.10.7.26 (Moult 2021, \"Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics\") and check whether it says what research unit Q-RES-11-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1167/tvst.10.7.26",
+      "first_author": "Moult",
+      "year": 2021,
+      "title": "Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics"
+    },
+    "claim_in_record": "It gives the growth-field model in which each margin point has its own speed, the natural null for the candidate. I read its abstract and record page only; in that, proximity to another lesion is not among the conditioning variables.",
+    "research_unit": "Q-RES-11-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-3"
+  ],
+  "statement_sha256": "a8288c32e8df05e09216fd3fdd95e580d1203af50c75d1699b5f614f643333e8"
+}

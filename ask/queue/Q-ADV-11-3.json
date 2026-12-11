@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-11-3",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In multifocal geographic atrophy, does each of two opposing nonfoveal lesion mar",
+  "statement": "In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predict?",
+  "inputs": {
+    "research_unit": "Q-RES-11-3"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11",
+    "Q-RES-11-3"
+  ],
+  "statement_sha256": "01e7792083fd5b8df072526b17c07f70f2e4e838aaf7f8558bebd9666f45dd4f"
+}

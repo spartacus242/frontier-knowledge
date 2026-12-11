@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-3-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Locatio",
+  "statement": "Open doi:10.1167/iovs.62.13.28 (Shen 2021, \"Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Location\") and check whether it says what research unit Q-RES-11-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1167/iovs.62.13.28",
+      "first_author": "Shen",
+      "year": 2021,
+      "title": "Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Location"
+    },
+    "claim_in_record": "The nearest in method. Multifocal eyes were included by taking the union of lesions, and regions where margins merged were treated as unmeasurable and removed in a sensitivity analysis. A border facing another lesion was not a variable.",
+    "research_unit": "Q-RES-11-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-3"
+  ],
+  "statement_sha256": "3af0fd8affab0a542bb43bff4162feec9643687cf522995206df8a078d84d037"
+}

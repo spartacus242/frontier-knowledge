@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-3-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macu",
+  "statement": "Open doi:10.1016/j.oret.2020.03.020 (Shen 2020, \"Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macular Degeneration: A Systematic Review and Meta-analysis\") and check whether it says what research unit Q-RES-11-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1016/j.oret.2020.03.020",
+      "first_author": "Shen",
+      "year": 2020,
+      "title": "Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macular Degeneration: A Systematic Review and Meta-analysis"
+    },
+    "claim_in_record": "It bears on the null: multifocal atrophy grew about 46% faster, and the difference disappeared once total perimeter was accounted for, which the authors read as area growth proportional to perimeter. That is what independent fronts predict, but it is a whole-eye average and cannot show or exclude a local excess in narrow bridges.",
+    "research_unit": "Q-RES-11-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-3"
+  ],
+  "statement_sha256": "d3418398fe69583eaedeca8ef335d8699e74069f7c7398e0a65b93741c0f1be3"
+}
