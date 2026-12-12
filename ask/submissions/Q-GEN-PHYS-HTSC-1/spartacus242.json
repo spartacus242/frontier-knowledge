@@ -1,0 +1,254 @@
+{
+  "unit": "Q-GEN-PHYS-HTSC-1",
+  "handle": "spartacus242",
+  "statement_sha256": "0b553ade3e8843d9ef3c3fe3417fc943b4e58c277bc9bab3a34777392aa9eef7",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex desktop with three fresh contributor sessions",
+  "fresh_context": true,
+  "tokens": 13415781,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A condensed-matter physicist studying pairing and phase coherence in cuprates",
+    "text": "Two questions ask what sets the temperature at which superconducting planes lock together. In stripe-ordered La1.885Ba0.115CuO4, c-axis compression lowers the bulk transition temperature when applied on its own. Does that slope reverse when a separate diagonal load has removed long-range tetragonal tilt order, but stripe diffraction is still visible? In trilayer Bi2223, charge modulation is concentrated on the central plane. Comparing four small phase twists of the outer planes cancels the contributions of two independent Josephson links and isolates the part of the phase energy involving both outer planes. Three further questions concern pairing within a plane. One varies four-spin exchange while holding two measured types of parent spin-wave energy fixed, and asks whether the doped plane still changes its d-wave susceptibility. Another resolves the two inequivalent oxygen sites in an orbital domain and asks whether the lower transfer energy accompanies stronger singlet pairing across that oxygen. The last compares compressed and stretched charge stripes with equally large phase slips. Averaging the tunnelling signal over a whole stripe cycle separates a change of its envelope from a mere displacement of its peaks. Some comparisons require new measurements or controlled numerical extrapolations. A result for a model susceptibility, a local tunnelling weight or a constrained phase stiffness would address the corresponding part of the parent question. None directly measures the entire pairing interaction."
+  },
+  "started": "2026-12-12T19:15:26Z",
+  "finished": "2026-12-12T19:25:01Z",
+  "candidates": [
+    {
+      "headline": "Does squeezing a striped cuprate between its layers have the opposite effect once a lattice tilt disappears?",
+      "question": "In La1.885Ba0.115CuO4, does the low-load c-axis compression slope of the bulk superconducting transition temperature change from negative to positive across the loss of long-range low-temperature tetragonal tilt order under independently held diagonal in-plane compression, while charge stripes remain detectable?",
+      "alternatives": [
+        "With charge stripes still present, can removing their tetragonal lattice environment change the sign of the response of bulk Tc to pressure perpendicular to the copper-oxide planes?",
+        "How does the incremental c-axis stress coefficient of three-dimensional Tc differ on the two sides of the tilt-order boundary reached by compressing at 45 degrees to the Cu–O bonds?"
+      ],
+      "domain": "Physics - experimental superconductivity and lattice response",
+      "motivation": "Islam and colleagues found that c-axis compression alone depresses three-dimensional Tc in this compound. Thomarat and colleagues found that diagonal in-plane compression can suppress the low-temperature tetragonal diffraction peak while a charge-order peak survives. The separately measured one-axis responses leave the c-axis slope in that stripe-bearing, tilt-suppressed state undetermined.",
+      "presuppositions": [
+        "Reversible ranges of in-plane loading exist on both sides with independently characterized tilt and charge diffraction signals near the transition. Loss of a bulk diffraction peak sets a limit on long-range order and allows local tilts.",
+        "A small c-axis increment can be imposed at fixed in-plane stress and comparable composition without damaging the sample. Structural phase fractions, transverse strains and the bulk transition are independently resolved."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the onset of bulk phase coherence responds to shortening the layer separation in two stripe-bearing lattice states.",
+        "deletion_test": "Each state has its own stress-dependent equilibrium transition temperature regardless of whether diffraction or magnetometry was used to identify it.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "A reversal would implicate the stripe-bearing lattice state in determining whether interplane compression helps or frustrates three-dimensional coherence. A negative slope that survives the loss of long-range tilt order would limit explanations that require that order."
+        }
+      ],
+      "derivation": "Combine a known negative out-of-plane slope with the separately established ability to remove long-range tilt order while retaining charge stripes. The mixed response cannot be read from either individual stress axis.",
+      "possible_approach": "Use compression-positive stresses. Determine the one-sided slope dTc,3D/dσc at zero added c-axis load at several fixed diagonal loads. Use a single bulk criterion throughout, check both loading directions for hysteresis, and record stripe intensity and structural phase fractions. Estimate each slope and its interval so a weaker negative response is distinguishable from a reversal. Correlation with loss of a diffraction peak does not identify a unique microscopic coupling.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s42005-025-02215-w",
+          "first_author": "Islam",
+          "year": 2025,
+          "title": "Contrasting c-axis and in-plane uniaxial stress effects on superconductivity and stripe order in La1.885Ba0.115CuO4"
+        },
+        {
+          "id": "doi:10.1038/s42005-024-01760-0",
+          "first_author": "Thomarat",
+          "year": 2024,
+          "title": "Tuning of charge order by uniaxial stress in a cuprate superconductor"
+        }
+      ]
+    },
+    {
+      "headline": "Can four-spin exchange change electron pairing while two parent spin-wave energies stay fixed?",
+      "question": "In the projected square-lattice model specified here at one-eighth hole doping, what is the first-order change in the uniform d-wave pair susceptibility when four-spin plaquette exchange is increased while the two zone-boundary magnon energies of the undoped parent are held fixed?",
+      "alternatives": [
+        "Can two infinitesimally different magnetic Hamiltonians with matched parent magnon energies produce different responses to a d-wave pair field after doping?",
+        "Does transferring exchange weight from two-spin terms into a four-spin plaquette term strengthen or weaken the d-wave pair response along the specified matched-energy path?"
+      ],
+      "domain": "Physics - quantum many-body theory of cuprates",
+      "motivation": "Neutron measurements on La2CuO4 show zone-boundary dispersion consistent with appreciable cyclic exchange. Ring exchange has also been studied in doped two-leg ladders. A square-plane comparison with the two parent energies matched would test what those magnetic benchmarks leave undetermined about pairing.",
+      "presuppositions": [
+        "The parent stays in its antiferromagnetic phase for infinitesimal coupling changes, with identifiable magnon peaks at (π,0) and (π/2,π/2) in inverse lattice-spacing units.",
+        "The two parent peak energies have a nonsingular local Jacobian with respect to the nearest- and diagonal-neighbour exchanges J1 and J2. The doped system has a finite static response at the selected normal-state temperature."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the sensitivity of pairing correlations to independent spin interactions in a doped copper-oxide plane model.",
+        "deletion_test": "The constrained thermodynamic response is determined by the Hamiltonian, density and temperature even if every numerical spectrum is deleted.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "A nonzero response would demonstrate in a cuprate model that matching two standard magnetic energy scales leaves room for different pairing strengths. An uncertainty bound near zero would constrain this particular route by which four-spin exchange could matter."
+        }
+      ],
+      "derivation": "Invert the assumption that tuning cyclic exchange must also change the selected magnon benchmarks. Vary two ordinary exchange constants to compensate, then look for the remaining effect in the doped pair response.",
+      "possible_approach": "Use nearest/diagonal projected hopping t and −0.2t and exchange Jb(Si·Sj−ni nj/4) on corresponding bonds, with J1=0.35t, J2=0 initially. Label a plaquette 1–2–3–4 in cyclic order and add K[(S1·S2)(S3·S4)+(S1·S4)(S2·S3)−(S1·S3)(S2·S4)] on each plaquette. Adjust J1,J2 at K=0 to hold both zero-temperature parent magnon energies fixed to first order, without retuning hoppings. At fixed hole density and kBT=0.15t, χd is the imaginary-time integral of the zero-momentum nearest-neighbour singlet pair correlator per site, using +1 on x bonds and −1 on y bonds. Evaluate the derivative of tχd with respect to K/t by combining the three partial derivatives along the calibrated path. Extrapolate finite-size trends and propagate the matching uncertainty. An ill-conditioned Jacobian limits the comparison. Two matched peaks do not fix the whole spin spectrum, and this finite-temperature response is not a direct Tc measurement.",
+      "sources": [
+        {
+          "id": "arxiv:cond-mat/0006384",
+          "first_author": "Coldea",
+          "year": 2000,
+          "title": "Spin Waves and Electronic Interactions in La2CuO4",
+          "publication_doi": "10.1103/PhysRevLett.86.5377"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.72.014523",
+          "first_author": "Roux",
+          "year": 2005,
+          "title": "Doped two-leg ladder with ring exchange: Exact diagonalization and density matrix renormalization group computations"
+        },
+        {
+          "id": "doi:10.1038/s41535-019-0169-9",
+          "first_author": "Maier",
+          "year": 2019,
+          "title": "Pairfield fluctuations of a 2D Hubbard model"
+        }
+      ]
+    },
+    {
+      "headline": "Within a copper-oxide unit cell, is pairing stronger across the oxygen with the lower charge-transfer energy?",
+      "question": "Across oppositely oriented orbital domains in superconducting Bi2Sr2CaCu2O8+x near 0.17 holes per planar Cu, what signed change in the relative magnitudes of x- and y-directed Cu–Cu singlet pair amplitudes accompanies the splitting of the two bridging-oxygen charge-transfer energies at matched mean transfer energy, planar hole density and strain?",
+      "alternatives": [
+        "When the lower-energy oxygen changes from the x to the y direction across orbital domains, does the stronger Cu–Cu bond pair amplitude rotate with it?",
+        "What is the signed domain-interior slope of the normalized difference in the two bond pair magnitudes against the x-minus-y oxygen energy difference once their scalar backgrounds are matched?"
+      ],
+      "domain": "Physics - electronic structure and pairing in copper oxides",
+      "motivation": "Wang and colleagues resolved oppositely oriented domains in the oxygen charge-transfer energy splitting. Other work related a cell-scale charge-transfer modulation to pair tunnelling, and three-band calculations already predict unequal bond magnitudes under nematic order. None of those observations fixes the sign or size of the conditional bond-specific relation in those domains.",
+      "presuppositions": [
+        "The two crystallographic axes, local strain and the sublattice-resolved charge-transfer energies can be registered in domain interiors with overlapping mean energies and hole densities.",
+        "The nearest-neighbour amplitudes refer to singlets in the same Cu-centred orbital convention. Comparing a local tunnelling signal with these amplitudes requires independent control of orbital matrix elements, tip symmetry and intra-cell interference."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the directional preference of singlet pairs in a copper-oxide unit cell whose two bridging oxygens have different transfer energies.",
+        "deletion_test": "The two oxygen environments and the relative pair magnitudes along their bonds would exist even if the tunnelling maps and theory papers were lost.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "If the stronger singlet bond consistently follows the lower transfer energy, a pairing model must account for that directional relation as well as the cell-average trend. A null would bound how well the local bridging-oxygen splitting predicts pairing."
+        }
+      ],
+      "derivation": "The measured domains exchange the identities of the two oxygen sites. Use that exchange as a sign test for the relation between bond pairing and the oxygen energies. Taking absolute pair magnitudes removes the sign reversal intrinsic to d-wave symmetry.",
+      "possible_approach": "Within each registered region define A=(|Fx|−|Fy|)/(|Fx|+|Fy|) and δε=εx−εy, with opposite bonds along each axis averaged equally. Compare the conditional slope of A against δε at low temperature in matched interiors of both orientations. Use a bond-sensitive calculation or a validated tunnelling forward model for the same orbital basis. A signal above an oxygen atom alone is insufficient to assign a bond amplitude. A slope cannot separate all kinetic and interaction effects, but its sign, magnitude or upper bound can test specific models.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41563-024-01817-z",
+          "first_author": "Wang",
+          "year": 2024,
+          "title": "Discovery of orbital ordering in Bi2Sr2CaCu2O8+x"
+        },
+        {
+          "id": "doi:10.1073/pnas.2207449119",
+          "first_author": "O’Mahony",
+          "year": 2022,
+          "title": "On the electron pairing mechanism of copper-oxide high temperature superconductivity"
+        },
+        {
+          "id": "doi:10.1140/epjb/e2020-10290-3",
+          "first_author": "Zegrodnik",
+          "year": 2020,
+          "title": "Superconductivity and intra-unit-cell electronic nematic phase in the three-band model of cuprates"
+        },
+        {
+          "id": "arxiv:2611.04815",
+          "first_author": "Yao",
+          "year": 2026,
+          "title": "Intra-unit-cell Josephson scanning tunneling spectroscopy of the cuprate Bi1.2Pb0.8Sr2CaCu2O8+δ"
+        }
+      ]
+    },
+    {
+      "headline": "Can a charge pattern in the middle of a trilayer change how its two outer superconducting planes lock together?",
+      "question": "In an optimally doped Bi2Sr2Ca2Cu3O10+δ trilayer, how does changing the amplitude of the short-range inner-plane charge modulation near 0.33 reciprocal lattice units change the mixed phase stiffness of its two outer planes when the inner phase, layer-averaged fillings and uniform pair magnitudes are fixed?",
+      "alternatives": [
+        "Does inner-plane charge order affect the phase energy of a trilayer in a way that cannot be accounted for by adding two independent inner-to-outer Josephson energies?",
+        "At fixed inner superconducting phase, does charge order change the difference between the energy costs of equal and opposite rotations of the two outer phases?"
+      ],
+      "domain": "Physics - interlayer phase coherence in superconductors",
+      "motivation": "Smit and colleagues identified charge order associated with the inner plane of optimally doped Bi2223 alongside different pairing and quasiparticle properties on the two types of plane. Theory already links stripe order to nearest-plane Josephson coupling. Changes in the two ordinary links and a change involving both outer phases are distinct possibilities.",
+      "presuppositions": [
+        "Use the same low temperature below Tc and the same charge-domain orientation, profile and correlation length as its amplitude is varied. The constrained states lie on the same stable superconducting branch.",
+        "The two gauge-invariant phase differences relative to the central plane can be specified independently in a constrained free energy. In-plane fillings and uniform pair magnitudes can be matched, with interblock boundary conditions held fixed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the phase energy of three coupled superconducting planes depends jointly on both outer phases and on charge modulation in the middle plane.",
+        "deletion_test": "An imposed relative phase twist costs a physical free energy whether or not it has been inferred from a particular spectrum.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "A sizable change would identify a contribution to trilayer phase coherence that two independent Josephson links cannot capture under these constraints. A small upper bound would narrow the role available to this term in models of the high Bi2223 transition temperature."
+        }
+      ],
+      "derivation": "Use the fact that the charge modulation is layer selective to ask which part of the interplane phase energy can sense it. A mixed derivative cancels any free energy that is just a sum of two individual link energies.",
+      "possible_approach": "Let f(u,v) be the constrained free energy per in-plane cell, with u and v the two outer-to-inner phase differences. Form [f(h,h)−f(h,−h)−f(−h,h)+f(−h,−h)]/(4h²) at small h. Compare its limit with and without a charge modulation at the measured wavevector in a trilayer description constrained by the material. Keep the middle phase fixed throughout, since relaxing it can produce an apparent outer-plane coupling even with independent links. A nonzero change would not distinguish direct hopping, virtual processes or multipair transfer on its own.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-026-78722-3",
+          "first_author": "Smit",
+          "year": 2026,
+          "title": "Coherence and pairing enhancement in a trilayer cuprate with layer-selective charge order"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.80.132504",
+          "first_author": "Wollny",
+          "year": 2009,
+          "title": "Inter-layer Josephson coupling in stripe-ordered superconducting cuprates"
+        }
+      ]
+    },
+    {
+      "headline": "Does Cooper pairing distinguish a compressed charge stripe from a stretched one?",
+      "question": "In underdoped superconducting Bi2Sr2CaCu2O8+δ, does cycle-averaged local Cooper-pair tunnelling weight at an isolated compressive π/2 slip of the four-cell charge modulation differ from that at a dilative slip of equal magnitude, relative to matched nearby domain interiors?",
+      "alternatives": [
+        "At equal loss of charge-order amplitude, do locally crowded and locally separated charge crests affect the condensate-sensitive tunnelling signal differently?",
+        "Is there a component of the local pairing response that changes sign when a charge-order phase slip changes from compression to dilation?"
+      ],
+      "domain": "Physics - spatial competition of charge order and superconductivity",
+      "motivation": "Phase-sensitive charge maps support locally four-cell order with phase slips in Bi2212. Hamidian and colleagues resolved a Cooper-pair tunnelling modulation near one quarter of a reciprocal lattice vector along the Cu–O axes. It is therefore important to compare complete charge cycles on the two sides of a slip. Neither a periodic signal nor a common enhancement at all defects determines whether the pairing response distinguishes the direction of a local shift in stripe spacing.",
+      "presuppositions": [
+        "The four-cell reference and the sense of a localized slip can be identified from charge data independent of the pair map. Both compressive and dilative slips occur in sufficient numbers at the same doping and temperature.",
+        "A pair-sensitive signal can be registered with the charge texture and compared over equivalent stripe phases and widths after accounting for normal tunnelling conductance, local hole density, disorder, strain and magnetic field."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the strength of condensate-sensitive pair tunnelling depends on the sense in which a charge stripe loses registry with the atomic lattice.",
+        "deletion_test": "The local charge crests crowd together or spread apart at a slip, and the local response to a weak pair probe would be defined even in the absence of an image.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "An effect odd under compression versus dilation would require a description of local pairing to track more than the loss of charge-order amplitude at a defect. A bound near zero would still allow both defects to enhance or suppress pairing equally."
+        }
+      ],
+      "derivation": "Exchange two defects with the same size of phase jump and opposite changes in local stripe spacing. This tests a symmetry of the coupling to pairing that a usual defect-versus-bulk comparison discards.",
+      "possible_approach": "Work below Tc at negligible field. Classify slips by crest crowding or separation along the charge modulation and reject unresolved sign assignments. For each class subtract a wall-free comparison with equivalent local stripe-phase coverage from the normal-resistance-corrected pair weight averaged over a complete local cycle. Compare those two contrasts with uncertainty clustered by domain and specimen. Match charge amplitude, defect width, orientation, smooth hole density and dopant environment. A tunnelling contrast alone would not identify the microscopic binding interaction.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1614247113",
+          "first_author": "Mesaros",
+          "year": 2016,
+          "title": "Commensurate 4a0-period charge density modulations throughout the Bi2Sr2CaCu2O8+x pseudogap regime"
+        },
+        {
+          "id": "arxiv:1511.08124",
+          "first_author": "Hamidian",
+          "year": 2015,
+          "title": "Detection of a Cooper-pair density wave in Bi2Sr2CaCu2O8+x",
+          "publication_doi": "10.1038/nature17411"
+        },
+        {
+          "id": "doi:10.1126/science.abd7213",
+          "first_author": "Wandel",
+          "year": 2022,
+          "title": "Enhanced charge density wave coherence in a light-quenched, high-temperature superconductor"
+        }
+      ]
+    }
+  ]
+}
