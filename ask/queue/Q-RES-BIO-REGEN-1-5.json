@@ -1,0 +1,49 @@
+{
+  "id": "Q-RES-BIO-REGEN-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During anterior gut regeneration in the sea cucumber Eupentacta quinquesemita, w",
+  "statement": "During anterior gut regeneration in the sea cucumber Eupentacta quinquesemita, what fraction of newly formed cavities empty into a neighboring cavity before their epithelial walls meet and before the anterior and posterior gut tubes connect?",
+  "inputs": {
+    "candidate": {
+      "question": "During anterior gut regeneration in the sea cucumber Eupentacta quinquesemita, what fraction of newly formed cavities empty into a neighboring cavity before their epithelial walls meet and before the anterior and posterior gut tubes connect?",
+      "alternatives": [
+        "How often does an early anterior gut cavity disappear by draining into a separate neighbor?",
+        "Before the two gut rudiments connect, how much of the fall in cavity number comes from fluid transfer between separate cavities?"
+      ],
+      "domain": "Biology - gut regeneration and epithelial morphogenesis",
+      "motivation": "Fixed sections of the rebuilding gut show many small cavities followed by fewer, larger ones. The authors describe their fusion. Fluid transfer between cavities could also lower their number while their epithelial boundaries remain separate.",
+      "presuppositions": [
+        "Distinct epithelial-lined cavities appear in the anterior rudiment before the gut reconnects.",
+        "Individual cavities can be followed from appearance to merger, loss or gut reconnection.",
+        "Fluid entering a neighbor can be distinguished from leakage, independent fluid secretion and an undetected brief opening between cavities."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how separate cavities become one digestive passage in a regenerating adult gut.",
+        "deletion_test": "Cavities form and lose or retain fluid in living animals regardless of whether anyone records their fates.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Frequent transfer would identify fluid redistribution as a contributor to rebuilding a digestive tube. A small upper bound would limit that explanation and increase the importance of accounting for wall fusion or other cavity fates."
+        }
+      ],
+      "derivation": "Presupposition inversion. A falling count of cavities across fixed specimens does not uniquely imply that each disappearing cavity physically merged with another.",
+      "seed_source": {
+        "id": "doi:10.1186/s40851-019-0133-3",
+        "first_author": "Okada",
+        "year": 2019,
+        "title": "Regeneration of the digestive tract of an anterior-eviscerating sea cucumber, Eupentacta quinquesemita, and the involvement of mesenchymal–epithelial transition in digestive tube formation"
+      },
+      "what_counts_as_an_answer": "Follow a cohort of newly formed cavities in three dimensions to the specified endpoint. Score transfer only when loss from one cavity is accompanied by entry into a separate neighbor and continuous boundaries are resolved. Report unresolved fates and a fraction or bound accounting for clustering by animal.",
+      "novelty_limit": "The seed paper already asks how cavities merge. The proposed quantity concerns disappearance before contact. Fluid redistribution is known in other developmental systems, so the open comparison is specific to the regenerating adult gut."
+    },
+    "area": "Biology - gut regeneration and epithelial morphogenesis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-REGEN-1"
+  ],
+  "statement_sha256": "fa9205ccd947e684466b61d8f750168ceaa5d5923fc1ff3dacb198e68479e5b4"
+}

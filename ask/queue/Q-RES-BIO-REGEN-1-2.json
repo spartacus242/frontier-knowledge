@@ -1,0 +1,49 @@
+{
+  "id": "Q-RES-BIO-REGEN-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a larval zebrafish replaces an entire lateral-line sensory organ, does recr",
+  "statement": "When a larval zebrafish replaces an entire lateral-line sensory organ, does recruiting nearby progenitor cells reduce the number of additional sensory organs those cells later supply in the same body segment?",
+  "inputs": {
+    "candidate": {
+      "question": "When a larval zebrafish replaces an entire lateral-line sensory organ, does recruiting nearby progenitor cells reduce the number of additional sensory organs those cells later supply in the same body segment?",
+      "alternatives": [
+        "Does rebuilding one lost neuromast leave fewer locally derived intercalary neuromasts as the fish grows?",
+        "Can the same local progenitor pool supply both a replacement neuromast and the usual complement of new organs between its neighbors?"
+      ],
+      "domain": "Biology - sensory organ regeneration and postembryonic development",
+      "motivation": "Cells between neuromasts, the organs that detect water motion, contribute both to growth of the lateral line and to replacement of a whole lost organ. Some descendants remain between organs after replacement. Their persistence leaves open how much organ-forming capacity remains during subsequent development.",
+      "presuppositions": [
+        "The replacement organ can be distinguished from a surviving remnant.",
+        "Organs formed between pre-existing neuromasts by the local lineage can be distinguished from organs deposited or budded by other lineages.",
+        "Corresponding segments can be compared at matched developmental stages long enough to distinguish delay from lasting loss."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a local population of sensory progenitors divides its output between repair and normal organ production.",
+        "deletion_test": "A growing fish still allocates cells to its sensory organs after organ loss whether or not its lineages have been observed.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "A deficit in later organs attributable to allocation of the same cells would identify a developmental cost of replacing an organ. Preserved local output from the same clones would demonstrate reserve capacity, while recruitment of different clones would show compensation."
+        }
+      ],
+      "derivation": "Limits. Follow a population with two established roles through the point where the second role could expose a cost of performing the first.",
+      "seed_source": {
+        "id": "doi:10.1186/s12915-016-0249-2",
+        "first_author": "Sánchez",
+        "year": 2016,
+        "title": "Mechanosensory organ regeneration in zebrafish depends on a population of multipotent progenitor cells kept latent by Schwann cells"
+      },
+      "what_counts_as_an_answer": "Trace the same local clones through loss of one primary neuromast, its regrowth and formation of juvenile intercalary organs. Compare local lineage output and total organ counts at homologous sites, controlling for damage to neighboring nerves and glia. Score rescue by other lineages separately.",
+      "novelty_limit": "The progenitors' two roles and their short-term persistence after repair are established. The proposed endpoint is their later organ output, including whether a neighboring lineage masks a loss."
+    },
+    "area": "Biology - sensory organ regeneration and postembryonic development"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-REGEN-1"
+  ],
+  "statement_sha256": "dec18a2d661c4b2a7b966ab1ce32bca4db2563ba0f31328a29d2d33dd0d272c3"
+}

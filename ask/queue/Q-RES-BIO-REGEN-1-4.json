@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-BIO-REGEN-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: During kidney regeneration in adult zebrafish, does the first open connection be",
+  "statement": "During kidney regeneration in adult zebrafish, does the first open connection between a new nephron and a surviving distal tubule reduce the chance that a neighboring, already-formed nephron precursor also opens into that tubule?",
+  "inputs": {
+    "candidate": {
+      "question": "During kidney regeneration in adult zebrafish, does the first open connection between a new nephron and a surviving distal tubule reduce the chance that a neighboring, already-formed nephron precursor also opens into that tubule?",
+      "alternatives": [
+        "Do surviving distal tubules become locally less receptive to a second nephron after a nearby nephron connects?",
+        "If two nephron precursors already occupy separate sites on the same tubule, does opening one outlet suppress completion of the other?"
+      ],
+      "domain": "Biology - renal regeneration and nephron integration",
+      "motivation": "A new nephron needs a continuous passage into the surviving kidney. Work on how a single nephron opens into a distal tubule leaves a separate question about whether two already assembled precursors compete for outlets along that tubule.",
+      "presuppositions": [
+        "Two distinct precursors can occur at separate sites on one surviving adult tubule often enough for comparison. This is a prerequisite to test.",
+        "Opening of a lumen can be distinguished from contact between two epithelia.",
+        "Local tubule injury, available surface, precursor maturity and separation can be compared across pairs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the first functional connection changes the fate of another developing kidney unit on a shared tubule.",
+        "deletion_test": "Two precursors in a living kidney will or will not gain continuous outlets irrespective of whether renal anatomy has ever been studied.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Suppression would place a limit on replacement of functional kidney units in the surviving recipient tissue even when multiple precursors form. A precise null would bound the size of that limit at the separations and maturity stages examined."
+        }
+      ],
+      "derivation": "Limits. After progenitors have assembled, ask whether the next step is constrained by another unit's successful connection to the same recipient.",
+      "seed_source": {
+        "id": "doi:10.1242/dev.205074",
+        "first_author": "Kamei",
+        "year": 2026,
+        "title": "Reciprocal inhibition of Wnt signaling pathways pattern the interconnection of epithelial tubules in the regenerating zebrafish kidney"
+      },
+      "closest_prior": {
+        "id": "doi:10.1038/nature09669",
+        "first_author": "Diep",
+        "year": 2011,
+        "title": "Identification of adult nephron progenitors capable of kidney regeneration in zebrafish"
+      },
+      "what_counts_as_an_answer": "Establish how often adjacent precursors occur on one adult tubule and track each to an open lumen. Compare like pairs across branches. An association with connection order alone cannot establish inhibition: that requires separating the timing of the first connection from shared tubule health and the second precursor's maturity.",
+      "novelty_limit": "An earlier larval study removed an aggregate and observed neighboring nephron development. That result concerns precursor formation in a developing kidney rather than competition for continuous outlets in a regenerating adult kidney."
+    },
+    "area": "Biology - renal regeneration and nephron integration"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-REGEN-1"
+  ],
+  "statement_sha256": "eee578c167ca6163c7f47a9d5e71acf67e21a067aed079fd452760ebf3d36879"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "Q-RES-BIO-REGEN-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After the usual window for lens regeneration closes in the axolotl, does an eye ",
+  "statement": "After the usual window for lens regeneration closes in the axolotl, does an eye that replaced its lens as a hatchling retain the ability to form a second lens from its iris?",
+  "inputs": {
+    "candidate": {
+      "question": "After the usual window for lens regeneration closes in the axolotl, does an eye that replaced its lens as a hatchling retain the ability to form a second lens from its iris?",
+      "alternatives": [
+        "Can two eyes of the same older axolotl differ in lens-forming ability because only one regenerated early in life?",
+        "Does an early episode of lens replacement extend the period during which that iris can make a complete lens?"
+      ],
+      "domain": "Biology - sensory organ regeneration and development",
+      "motivation": "An axolotl iris can replace the lens early after hatching, but previously uninjured eyes lose that ability as development proceeds. An age series of first injuries leaves open whether an iris that has already made a lens follows the same timetable.",
+      "presuppositions": [
+        "A complete first replacement can be distinguished from surviving lens material.",
+        "A later replacement can be identified as an organized lens of iris origin.",
+        "Local eye maturation and possible effects on the opposite eye can be assessed independently."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether past regeneration changes the lifetime of lens-forming competence in a living iris.",
+        "deletion_test": "An iris has or lacks the capacity to make a second lens after its host matures even if no one has ever documented its first replacement.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Renewed lens formation restricted to previously regenerating eyes would show that local history can extend competence within one genotype. Failure in both groups would put a bound on how much prior regeneration can overcome the developmental restriction."
+        }
+      ],
+      "derivation": "Presupposition inversion. Remove the assumption that the age limit found in previously uninjured eyes also describes an iris that has already replaced its lens.",
+      "seed_source": {
+        "id": "doi:10.1186/1741-7007-10-103",
+        "first_author": "Suetsugu-Maki",
+        "year": 2012,
+        "title": "Lens regeneration in axolotl: new evidence of developmental plasticity"
+      },
+      "what_counts_as_an_answer": "Compare late iris-derived lens formation in eyes assigned to early lens loss or sham treatment, with uninjured animals as a separate reference. Confirm the first replacement, account for paired eyes, and check whether any apparent extension persists at comparable stages of eye maturation.",
+      "novelty_limit": "Repeated lens regeneration in adult newts and the age limit for first regeneration in axolotls are prior results. The proposed comparison asks whether a previous replacement carries competence through the axolotl's own developmental transition."
+    },
+    "area": "Biology - sensory organ regeneration and development"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-REGEN-1"
+  ],
+  "statement_sha256": "ee0f37e227a498c125dcd4b02667ebd7d17ef246a150009d6ad792209fe249b5"
+}

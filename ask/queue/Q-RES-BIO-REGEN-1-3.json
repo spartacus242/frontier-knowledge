@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-BIO-REGEN-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a new injury elsewhere in an adult zebrafish ventricle, does a previously ",
+  "statement": "After a new injury elsewhere in an adult zebrafish ventricle, does a previously regenerated region deposit more new collagen than equally distant, previously uninjured myocardium that also survives the new injury?",
+  "inputs": {
+    "candidate": {
+      "question": "After a new injury elsewhere in an adult zebrafish ventricle, does a previously regenerated region deposit more new collagen than equally distant, previously uninjured myocardium that also survives the new injury?",
+      "alternatives": [
+        "Can a second ventricular wound selectively restart collagen deposition at the site of a resolved scar outside the new wound?",
+        "Does local injury history change how otherwise viable heart tissue responds to damage elsewhere in the same ventricle?"
+      ],
+      "domain": "Biology - heart regeneration and scar resolution",
+      "motivation": "Descendants of fibroblasts activated by injury persist after zebrafish heart muscle regenerates. Repeated injury at the same site can leave more collagen, but it also damages that site again. A remote second injury separates local tissue history from a second local loss of muscle.",
+      "presuppositions": [
+        "The original region can reach a defined state of scar resolution.",
+        "Previously injured and comparison regions can be matched for distance, tissue compartment, survival and perfusion after the second injury.",
+        "Newly deposited collagen can be distinguished from matrix left by the first injury."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a recovered region of heart muscle responds differently to a later injury elsewhere in the heart.",
+        "deletion_test": "Regenerated myocardium will deposit or withhold new matrix in response to another wound independently of any published record.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Selective deposition would show that tissue can retain a fibrotic response after apparent regeneration. Similar deposition with a tight uncertainty bound would weaken this explanation for recurrent scarring when the old site escapes a second injury."
+        }
+      ],
+      "derivation": "Remove direct re-injury from the repeated-wound comparison. The previously injured and uninjured regions now share a later insult elsewhere.",
+      "seed_source": {
+        "id": "doi:10.1073/pnas.1716713115",
+        "first_author": "Sánchez-Iranzo",
+        "year": 2018,
+        "title": "Transient fibrosis resolves via fibroblast inactivation in the regenerating zebrafish heart"
+      },
+      "closest_prior": {
+        "id": "doi:10.1038/s41598-020-68200-1",
+        "first_author": "Bise",
+        "year": 2020,
+        "title": "Multiple cryoinjuries modulate the efficiency of zebrafish heart regeneration"
+      },
+      "what_counts_as_an_answer": "Compare the change in newly deposited collagen at the healed site and a matched viable region following a separate injury. Include recovered animals without a second injury, vary site locations, and distinguish a regional response from the stronger claim that a particular cell lineage remembers its history.",
+      "novelty_limit": "Directly injuring the previously regenerated region has already been studied. The question concerns collagen made in a recently challenged heart at a healed site outside the new lesion."
+    },
+    "area": "Biology - heart regeneration and scar resolution"
+  },
+  "distinct_from_units": [
+    "Q-GEN-BIO-REGEN-1"
+  ],
+  "statement_sha256": "20e74cb637e141b21360d37960392f2d49a225395e7ee563219f494285a6070e"
+}
