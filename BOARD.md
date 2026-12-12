@@ -42,7 +42,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve? | Biology - plant chronobiology and carbon metabolism | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predic… | Medicine - retinal degeneration in age-related macular degeneration | researched, waiting for adversaries |  | 0/1 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predic… | Medicine - retinal degeneration in age-related macular degeneration | researched, waiting for adversaries |  | 0/2 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the… | Medicine - Dupuytren disease and palmar fibrosis | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius inc… | Physics - experimental statistical mechanics of crumpled sheets | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block? | Biology - fungal ecology and spatial foraging | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
@@ -340,7 +340,6 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 10 | `Q-VER-11-3-2` | Verify a source: Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion K | 0 of 1 |
 | 10 | `Q-VER-11-3-3` | Verify a source: Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macu | 0 of 1 |
 | 10 | `Q-VER-11-4-1` | Verify a source: New insights into the anatomy at the palmodigital junction in Dupuytren's diseas | 0 of 1 |
 | 10 | `Q-VER-11-4-2` | Verify a source: Clusters in Short-term Disease Course in Participants With Primary Dupuytren Dis | 0 of 1 |
@@ -348,6 +347,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 10 | `Q-VER-11-5-1` | Verify a source: A state variable for crumpled thin sheets | 0 of 1 |
 | 10 | `Q-VER-11-5-2` | Verify a source: A model for the fragmentation kinetics of crumpled thin sheets | 0 of 1 |
 | 10 | `Q-VER-11-5-3` | Verify a source: Ridge Network in Crumpled Paper | 0 of 1 |
+| 10 | `Q-VER-12-1-1` | Verify a source: Ecological memory and relocation decisions in fungal mycelial networks: response | 0 of 1 |
 | | | and 357 more | |
 
 **Answer** (32 open)
@@ -408,15 +408,15 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
 | ask-generate | 70 | 55 | 55 |
-| ask-legibility | 97 | 36 | 36 |
+| ask-legibility | 98 | 36 | 36 |
 | ask-research | 275 | 16 | 16 |
-| ask-verify | 49 | 37 | 37 |
+| ask-verify | 49 | 38 | 38 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 163 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 164 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -514,6 +514,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-VER-11-2-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-11-2-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-11-3-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
+| `Q-VER-11-3-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 
 ## Models used
 
@@ -521,7 +522,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 91 | 15 | 1 |
+| gpt-6.2-astra | 92 | 15 | 1 |
 | claude-fable-5-2 | 46 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
