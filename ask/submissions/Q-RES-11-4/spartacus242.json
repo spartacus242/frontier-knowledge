@@ -1,0 +1,126 @@
+{
+ "unit": "Q-RES-11-4",
+ "handle": "spartacus242",
+ "statement_sha256": "65423f3288237c3dadbdd430d0f447ea5bafde36155f67e2aff55ac04c29303e",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 140000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T00:17:59Z",
+ "finished": "2026-12-12T00:20:46Z",
+ "gate0": {
+  "canonical": "In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the neighboring finger stays still?",
+  "presuppositions": [
+   "In a hand with Dupuytren disease in one finger ray, extending that finger while the neighbouring finger is held still strains identifiable parts of the neighbouring ray's fascia, and that strain can be mapped in a living hand at a resolution finer than the ray.",
+   "New nodules appear in an initially unaffected neighbouring ray of untreated hands often enough to be studied, and the sites where they appear can be registered against a baseline map and shown to have been free of disease at baseline.",
+   "The strain a site receives from the diseased ray can be separated from the strain it receives from its own finger's movement, from its distance to the existing cord, and from everyday loading."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about hands with Dupuytren disease: whether new fibrotic nodules in a neighbouring ray start where the fascia is strained by movement of the diseased finger.",
+   "deletion_test": "Yes. Nodules form at particular places in the fascia and the fascia carries load between rays or does not, whatever is used to see either.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A prospective cohort of untreated hands with disease in one ray. At baseline, sites in the neighbouring ray are mapped for the strain produced when the diseased finger is extended with the neighbour held still, and for the strain produced by moving an unaffected finger as a control, together with thickness and appearance. At follow-up, persistent new nodules are located on the same map. The answer is whether new nodules fall at the sites strained from the diseased ray more often than at matched sites in the same ray, after distance to the original cord and the neighbour's own motion are allowed for, and with early nodules excluded in a second pass. An excess confined to those sites answers yes; a pattern explained by distance alone answers no.",
+  "presupposition_status": "(1) Anatomically plausible, not measured. Malsagova and co-authors dissected 26 rays of 13 hands and describe a palmodigital spiralling sheet whose parts from adjacent fingers converge at the palmodigital crease, run together briefly and diverge, which they connect with cords that pass from one digit to the next. In three embalmed hands they report that tension in a single sheet changed little with movement of the proximal interphalangeal joint and decreased somewhat with flexion of the metacarpophalangeal joint; transmission from one ray to the next was not examined. A strain map of palmar fascia in a living hand was not seen in what I read; Flint wrote in 1990 that no biomechanical studies of fibrotic palms had been done, and my searches for elastography returned only case-level reports. (2) Uncertain, and possibly limiting. Lanting and co-authors followed 247 participants (370 hands) with primary disease for 20 months, measuring the area of nodules and cords per finger; most stayed stable, and both increase and decrease occurred. The paper as I read it does not report nodules appearing in a new ray, so the event rate the candidate depends on is unknown to me. The five-year report from the same cohort, of which I read an author's version, found none of the usual risk factors associated with progression. (3) Not established. No source I opened separates sources of strain at a fascial site."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Lanting 2014 \"Patterns of Dupuytren Disease in Fingers\" rays affected together",
+    "returned": "index records of the article without abstract, theses and later papers from the same group, Lanting's short-term course paper"
+   },
+   {
+    "query": "Dupuytren disease new nodule location mechanical strain palmar aponeurosis tension adjacent ray progression prospective",
+    "returned": "clinical overviews, the five-year cohort report of Broekstra and co-authors, Lanting's course paper; nothing relating nodule location to strain"
+   },
+   {
+    "query": "Verhoekx 2012 mechanical environment Dupuytren's contracture cell contractility MMP-mediated matrix remodeling",
+    "returned": "repository records of the article, a 2013 paper by Verhoekx on another topic, two theses"
+   },
+   {
+    "query": "palmar fascia strain measurement in vivo ultrasound elastography finger extension Dupuytren nodules sites of tension pretendinous band",
+    "returned": "a case report using elastography, general reference pages, a thesis; no strain map of the palmar fascia during finger movement"
+   },
+   {
+    "query": "Malsagova \"palmodigital spiralling sheet\" Dupuytren anatomy palmodigital junction",
+    "returned": "a repository copy of the article, older anatomy papers, a 1974 chapter"
+   },
+   {
+    "query": "Dupuytren nodules arise at sites of mechanical tension hypothesis palmar fascia strain distribution finite element or cadaver study finger extension transverse fibres",
+    "returned": "Flint's 1990 chapter on the genesis of the palmar lesion, Afoke 1998 on tissue mechanics, several PMC reviews not opened"
+   },
+   {
+    "query": "Dupuytren disease spread to adjacent finger ray new nodules untreated hand strain transmitted from affected finger",
+    "returned": "patient-information pages only"
+   },
+   {
+    "query": "Dupuytren cross-ray strain prospective nodule localization interdigital fascial coupling natatory ligament load transfer between fingers",
+    "returned": "MRI teaching pages, a systematic review of imaging for Dupuytren disease (not opened), a 2026 preprint (not opened), the Malsagova article, reference pages; no cross-ray strain study by title"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1177/1753193419863418",
+     "first_author": "Malsagova",
+     "year": 2019,
+     "title": "New insights into the anatomy at the palmodigital junction in Dupuytren's disease: the palmodigital spiralling sheet"
+    },
+    "unit_of_analysis": "26 middle and ring finger rays from 13 fresh-frozen hands, three embalmed hands for movement, and findings at fasciectomy",
+    "endpoint": "course and attachments of fascial fibres at the palmodigital junction, and their tension during joint movement",
+    "comparator": "normal anatomy against the cords found at operation",
+    "estimand": "which fascial structures link palm and digit and where those of adjacent fingers meet",
+    "difference": "It supplies the physical connection between neighbouring rays that the candidate's mechanism needs. It is anatomy of normal hands; no strain was transmitted from a diseased ray and no nodule was followed."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1016/j.jhsa.2015.10.027",
+     "first_author": "Lanting",
+     "year": 2016,
+     "title": "Clusters in Short-term Disease Course in Participants With Primary Dupuytren Disease"
+    },
+    "unit_of_analysis": "247 participants with primary disease, 370 hands, examined every 3 to 6 months for 20 months",
+    "endpoint": "surface area of nodules and cords per finger and passive extension deficit per ray",
+    "comparator": "clusters of change over time, and baseline characteristics",
+    "estimand": "how often disease in a finger increases, stays stable or regresses, and what predicts it",
+    "difference": "The nearest in design: a prospective, untreated cohort with per-finger measurement. It records amount of disease per finger, not mapped sites, has no mechanical measurement, and does not report where new disease first appears."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1002/jor.22220",
+     "first_author": "Verhoekx",
+     "year": 2013,
+     "title": "The mechanical environment in dupuytren's contracture determines cell contractility and associated MMP-mediated matrix remodeling"
+    },
+    "unit_of_analysis": "cells cultured from Dupuytren nodules, cords and control tissue in a tension-culture force monitor",
+    "endpoint": "force generated, matrix remodelling, and expression of matrix metalloproteinases and their inhibitors",
+    "comparator": "static load, unloading and overloading; nodule against cord and control cells",
+    "estimand": "how change in mechanical load alters contractile and remodelling behaviour by cell source",
+    "difference": "It shows that cells from diseased tissue respond to load, the biological half of the mechanism. The cells are already from nodules; whether load starts disease in normal fascia, and where, is outside it. I read the repository record and abstract, not the full text."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "If new nodules start where the diseased ray loads its neighbour, spread across fingers has a local mechanical route and early release of tension in the first ray becomes a candidate for limiting it; if location is unrelated to transmitted strain, shared susceptibility of the whole palm remains the simpler account of multi-finger disease.",
+  "audience": "Hand surgeons and researchers on Dupuytren disease, groups running prospective cohorts of early disease, and mechanobiologists of fibrosis.",
+  "fecundity": "The same test for recurrence sites after treatment of one ray, for extension of disease proximally within a ray, for the thumb web, and for plantar fibromatosis.",
+  "anchoring": "Anchored in three opened sources: fascial sheets of adjacent fingers that converge (Malsagova), a prospective untreated cohort measured per finger (Lanting), and load-responsive cells from nodules (Verhoekx). Strain mapping in the living palm and the rate of new-ray involvement have no anchor in what I read."
+ },
+ "solving_method": {
+  "method": "Two steps before any cohort. First, in cadaver hands of the kind Malsagova and co-authors dissected, measure whether pulling one finger into extension displaces or strains marked points on the neighbouring ray's fascia with that finger fixed, and where. Second, from an existing prospective cohort such as the one Lanting and co-authors describe, count how often an initially clear neighbouring ray acquires a nodule and where on the ray. Only if both give usable numbers, add site-level mapping, for example by ultrasound, to a prospective cohort.",
+  "needs": "a clinic and an instrument (cadaver hands with strain markers, access to a prospective cohort's records, and high-frequency ultrasound for site mapping in living hands)",
+  "first_result": "From cohort records, the yearly rate at which an unaffected neighbouring ray acquires a first nodule. If it is very low, the prospective comparison is impractical at ordinary cohort sizes.",
+  "ai_progress": "no",
+  "ai_progress_note": "Every step needs hands, cadavers or cohort records that are not public; an agent could at most draft the measurement protocol and a sample-size calculation once a rate is known."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A hand surgeon or researcher who studies Dupuytren disease.",
+  "text": "The candidate asks whether, in an untreated hand with Dupuytren disease in a single ray, new nodules in the neighbouring ray start at the places in the fascia that are strained when the diseased finger is extended and the neighbour is held still. I ran eight searches and opened six papers with usable content. Malsagova and co-authors (2019) dissected 26 rays and describe a spiralling fascial sheet at the junction of palm and finger; the sheets of adjacent fingers converge, run together for a short distance and diverge, which gives a physical link between rays. Lanting and co-authors (2016) followed 247 untreated participants for 20 months with per-finger measurement of nodule and cord area and found most disease stable, with increase and regression both occurring; the five-year report of the same cohort by Broekstra and co-authors found no usual risk factor associated with progression. For Verhoekx and co-authors I read the abstract record: cells from nodules generate more force and change their matrix enzymes more than cord or control cells when load is changed. Flint's 1990 chapter proposes that loading of the longitudinal fascial bundles starts the palmar lesion and says no biomechanical study had tested it, and Afoke and co-authors (1998) measured the mechanics of excised cord and nodule. I found no study that maps strain in the palmar fascia of a living hand, none that locates the first nodule in a newly involved ray, and none that joins the two, so I grade novelty High. I could not read the abstract of Lanting and co-authors (2014) on patterns of finger involvement, which the candidate cites; I found only its bibliographic record. The weak points are practical: the rate at which a clear neighbouring ray acquires a nodule is not in what I read and may be low, strain from the diseased ray has to be separated from distance to the existing cord, which predicts the same sites, and disease too early to detect at baseline could produce both the strain and the later nodule. I recommend proceeding, with a cadaver measurement of cross-ray strain and a count of new-ray events in an existing cohort as the first steps."
+ }
+}
