@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-4-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The mechanical environment in dupuytren's contracture determines cell contractil",
+  "statement": "Open doi:10.1002/jor.22220 (Verhoekx 2013, \"The mechanical environment in dupuytren's contracture determines cell contractility and associated MMP-mediated matrix remodeling\") and check whether it says what research unit Q-RES-11-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1002/jor.22220",
+      "first_author": "Verhoekx",
+      "year": 2013,
+      "title": "The mechanical environment in dupuytren's contracture determines cell contractility and associated MMP-mediated matrix remodeling"
+    },
+    "claim_in_record": "It shows that cells from diseased tissue respond to load, the biological half of the mechanism. The cells are already from nodules; whether load starts disease in normal fascia, and where, is outside it. I read the repository record and abstract, not the full text.",
+    "research_unit": "Q-RES-11-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-4"
+  ],
+  "statement_sha256": "e08a983f30d574211a1b532761f98c38e52b6c64f388a4c9d3079e9e49b2bd3e"
+}

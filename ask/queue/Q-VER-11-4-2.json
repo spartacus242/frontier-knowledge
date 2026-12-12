@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-4-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Clusters in Short-term Disease Course in Participants With Primary Dupuytren Dis",
+  "statement": "Open doi:10.1016/j.jhsa.2015.10.027 (Lanting 2016, \"Clusters in Short-term Disease Course in Participants With Primary Dupuytren Disease\") and check whether it says what research unit Q-RES-11-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1016/j.jhsa.2015.10.027",
+      "first_author": "Lanting",
+      "year": 2016,
+      "title": "Clusters in Short-term Disease Course in Participants With Primary Dupuytren Disease"
+    },
+    "claim_in_record": "The nearest in design: a prospective, untreated cohort with per-finger measurement. It records amount of disease per finger, not mapped sites, has no mechanical measurement, and does not report where new disease first appears.",
+    "research_unit": "Q-RES-11-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-4"
+  ],
+  "statement_sha256": "7129e28d4441f415f9dfbe5d142c53eb234dbd3e7db042bde6baf83d6c717d4e"
+}

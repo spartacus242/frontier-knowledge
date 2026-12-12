@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-4-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: New insights into the anatomy at the palmodigital junction in Dupuytren's diseas",
+  "statement": "Open doi:10.1177/1753193419863418 (Malsagova 2019, \"New insights into the anatomy at the palmodigital junction in Dupuytren's disease: the palmodigital spiralling sheet\") and check whether it says what research unit Q-RES-11-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1177/1753193419863418",
+      "first_author": "Malsagova",
+      "year": 2019,
+      "title": "New insights into the anatomy at the palmodigital junction in Dupuytren's disease: the palmodigital spiralling sheet"
+    },
+    "claim_in_record": "It supplies the physical connection between neighbouring rays that the candidate's mechanism needs. It is anatomy of normal hands; no strain was transmitted from a diseased ray and no nodule was followed.",
+    "research_unit": "Q-RES-11-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-4"
+  ],
+  "statement_sha256": "06da414b1b08d2618561049329e9994b8a6729e9b8d174fcbb43b0be3f5ea05e"
+}

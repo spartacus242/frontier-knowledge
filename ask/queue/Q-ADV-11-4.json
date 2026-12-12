@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-11-4",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In an untreated hand with Dupuytren disease confined to one finger ray, do new n",
+  "statement": "In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the neighboring finger stays still?",
+  "inputs": {
+    "research_unit": "Q-RES-11-4"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11",
+    "Q-RES-11-4"
+  ],
+  "statement_sha256": "65423f3288237c3dadbdd430d0f447ea5bafde36155f67e2aff55ac04c29303e"
+}
