@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-4-1",
+  "handle": "spartacus242",
+  "statement_sha256": "06da414b1b08d2618561049329e9994b8a6729e9b8d174fcbb43b0be3f5ea05e",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2313042,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A hand surgeon evaluating whether fascial continuity could account for disease appearing in an adjacent finger",
+    "text": "In 13 fresh-frozen hands without signs of Dupuytren's disease, the authors dissected the middle and ring fingers. They traced two fibrous sheets that meet just beyond the point where the common digital artery divides. The sheets run together briefly before separating and attaching to their respective fingers. Three additional preserved hands allowed the authors to observe how sheet tension changed as finger joints moved. The paper also shows sheets affected by Dupuytren's disease during surgery, including one continuous with a digital cord. These observations provide an anatomical route that may explain a cord spanning two fingers. Whether loading a diseased finger strains its neighbour, and whether that strain precedes a new nodule, requires evidence beyond the reported dissections and operative photographs."
+  },
+  "started": "2026-12-12T10:15:17Z",
+  "finished": "2026-12-12T10:17:11Z",
+  "maintainer_trial": true,
+  "access_route": "Full article via SAGE and the University of Groningen's publisher-version PDF, https://pure.rug.nl/ws/portalfiles/portal/214752226/1753193419863418.pdf.",
+  "locus": "Methods, p. 973 (specimens and joint motion); Results, pp. 974–975 and Fig. 4 (connection between adjacent digits); operative examples, Figs. 5–8; Discussion, p. 977 (Y cords).",
+  "opened": true,
+  "quote": "the two adjacent PSSs of neighbouring fingers converge, run together for a short distance, and diverge again",
+  "finding": "Partly",
+  "note": "The normal-hand dissections directly support anatomical continuity between adjacent fingers. The article also includes operative observations of sheets affected by Dupuytren's disease. Motion testing in preserved hands addressed sheet tension during joint movement. The authors did not measure strain transmission from a diseased finger to its neighbour or follow new nodule formation.",
+  "citation": {
+    "id": "doi:10.1177/1753193419863418",
+    "first_author": "Malsagova",
+    "year": 2019,
+    "title": "New insights into the anatomy at the palmodigital junction in Dupuytren's disease: the palmodigital spiralling sheet"
+  }
+}
