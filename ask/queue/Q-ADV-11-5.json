@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-11-5",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at ",
+  "statement": "In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius increases?",
+  "inputs": {
+    "research_unit": "Q-RES-11-5"
+  },
+  "distinct_from_units": [
+    "Q-GEN-11",
+    "Q-RES-11-5"
+  ],
+  "statement_sha256": "268233387c92a93f594a3bdd25d32d6817fa7386c36b5be60848c5866df8cbc7"
+}

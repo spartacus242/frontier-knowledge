@@ -44,7 +44,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predic… | Medicine - retinal degeneration in age-related macular degeneration | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In an untreated hand with Dupuytren disease confined to one finger ray, do new nodules in an initially unaffected neighboring ray preferentially arise at fascial sites strained when the affected finger extends while the… | Medicine - Dupuytren disease and palmar fibrosis | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius inc… | Physics - experimental statistical mechanics of crumpled sheets | waiting for research |  | 0/0 |  |
+| In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius inc… | Physics - experimental statistical mechanics of crumpled sheets | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block? | Biology - fungal ecology and spatial foraging | waiting for research |  | 0/0 |  |
 | Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster? | Biology - developmental mechanics in freshwater Hydra | waiting for research |  | 0/0 |  |
 | In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft? | Medicine - retinal biomechanics in pseudoxanthoma elasticum | waiting for research |  | 0/0 |  |
@@ -336,7 +336,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (359 open)
+**Ask** (363 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -348,7 +348,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 10 | `Q-VER-11-1-3` | Verify a source: Coordinated circadian timing through the integration of local inputs in Arabidop | 0 of 1 |
 | 10 | `Q-VER-11-2-1` | Verify a source: Xylem embolism and bubble formation during freezing suggest complex dynamics of | 0 of 1 |
 | 10 | `Q-VER-11-2-2` | Verify a source: Bursts of CO2 released during freezing offer a new perspective on avoidance of w | 0 of 1 |
-| | | and 351 more | |
+| | | and 355 more | |
 
 **Answer** (32 open)
 
@@ -406,17 +406,17 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
-| ask-adversary | 17 | 0 | 2 |
+| ask-adversary | 18 | 0 | 2 |
 | ask-generate | 70 | 55 | 55 |
-| ask-legibility | 85 | 34 | 34 |
-| ask-research | 275 | 14 | 14 |
-| ask-verify | 43 | 27 | 27 |
+| ask-legibility | 86 | 34 | 34 |
+| ask-research | 275 | 15 | 15 |
+| ask-verify | 46 | 27 | 27 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 149 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 150 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -473,6 +473,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-RES-11-2` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-11-3` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-RES-11-4` | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| `Q-RES-11-5` | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | `Q-VER-1-1-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-1-1-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
@@ -508,7 +509,7 @@ Every record names the model that produced it. The name is the contributor's own
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
 | gpt-6.2-astra | 81 | 15 | 1 |
-| claude-fable-5-2 | 42 | 1 | 2 |
+| claude-fable-5-2 | 43 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
 ## Typical cost of a unit

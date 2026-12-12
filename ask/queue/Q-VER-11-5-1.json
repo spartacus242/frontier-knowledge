@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-5-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: A state variable for crumpled thin sheets",
+  "statement": "Open doi:10.1038/s42005-018-0072-x (Gottesman 2018, \"A state variable for crumpled thin sheets\") and check whether it says what research unit Q-RES-11-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1038/s42005-018-0072-x",
+      "first_author": "Gottesman",
+      "year": 2018,
+      "title": "A state variable for crumpled thin sheets"
+    },
+    "claim_in_record": "It establishes the material, the mapping and the whole-sheet total that the candidate takes as given. Spatial distribution is described in a sentence for two examples; no window variance or spectrum is reported.",
+    "research_unit": "Q-RES-11-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-5"
+  ],
+  "statement_sha256": "a04a72e5d98e7ede388c30dcc16489449f4fcd4edb2a3e59c71f44ccc7c414d2"
+}

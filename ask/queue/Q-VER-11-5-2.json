@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-5-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: A model for the fragmentation kinetics of crumpled thin sheets",
+  "statement": "Open doi:10.1038/s41467-021-21625-2 (Andrejevic 2021, \"A model for the fragmentation kinetics of crumpled thin sheets\") and check whether it says what research unit Q-RES-11-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1038/s41467-021-21625-2",
+      "first_author": "Andrejevic",
+      "year": 2021,
+      "title": "A model for the fragmentation kinetics of crumpled thin sheets"
+    },
+    "claim_in_record": "It gives a mechanism that could even out damage, larger facets breaking more often, but it is a model of the size distribution with no spatial coordinates, and the authors say it is independent of the spatial homogeneity of damage.",
+    "research_unit": "Q-RES-11-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-5"
+  ],
+  "statement_sha256": "931213132eb788ff3b866f334f049010318121307848971f5b770d613865da1c"
+}

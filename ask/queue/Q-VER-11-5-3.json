@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-11-5-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Ridge Network in Crumpled Paper",
+  "statement": "Open arxiv:cond-mat/0703020 (Andresen 2007, \"Ridge Network in Crumpled Paper\") and check whether it says what research unit Q-RES-11-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:cond-mat/0703020",
+      "first_author": "Andresen",
+      "year": 2007,
+      "title": "Ridge Network in Crumpled Paper"
+    },
+    "claim_in_record": "The nearest study of spatial arrangement: it notes that small cells group with small and large with large. It concerns paper crumpled once by hand, treats the pattern as a network, and does not measure ridge length in windows of growing size.",
+    "research_unit": "Q-RES-11-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-11-5"
+  ],
+  "statement_sha256": "5a209d110040fbd1128e4c5a0f0166cff6b05fb81e9dc993e59f7f4dc701f822"
+}
