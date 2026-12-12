@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-PHYS-YM-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the zero-temperature four-dimensional continuum pure G₂ theory, do the spin-a",
+  "statement": "In the zero-temperature four-dimensional continuum pure G₂ theory, do the spin-averaged residual static potentials between gluon-screened sources in representations R,S ∈ {7,14} have a common leading term −g_R g_S exp(−mₛr)/(4πr), with both couplings nonzero and mₛ the independently measured lightest vacuum scalar mass?",
+  "inputs": {
+    "candidate": {
+      "headline": "Which glueball mediates the residual force in centerless G₂?",
+      "question": "In the zero-temperature four-dimensional continuum pure G₂ theory, do the spin-averaged residual static potentials between gluon-screened sources in representations R,S ∈ {7,14} have a common leading term −g_R g_S exp(−mₛr)/(4πr), with both couplings nonzero and mₛ the independently measured lightest vacuum scalar mass?",
+      "alternatives": [
+        "After subtracting isolated screening-cloud energies, do all three potentials have a nonzero Yukawa tail at the scalar pole mass and a rank-one matrix of leading residues?",
+        "If C_RS = −lim_{r→∞} 4πr exp(mₛr) U_RS(r), are the limits finite with C₇₇ and C₁₄,₁₄ positive and C₇,₁₄² = C₇₇ C₁₄,₁₄?"
+      ],
+      "domain": "Physics - screening and mass generation in exceptional gauge groups",
+      "motivation": "Both representations can be screened by gluons despite their different screening clouds. String breaking for both has been resolved in three-dimensional simulations. Four-dimensional intermediate-distance string tensions and general spectral arguments for forces between color singlets leave open what dominates the long-distance force in these three channels.",
+      "presuppositions": [
+        "Use a θ = 0 vacuum, infinite volume, and fixed physical separation in taking the continuum limit. Assume identifiable isolated lowest screening multiplets and a lightest massive scalar vacuum pole.",
+        "U_RS is the centroid of the energy levels tending to the product of those two multiplets, weighted by degeneracy, minus the two isolated source energies in the same regularization. Take r large after this subtraction. This average resolves the ambiguity from spin splittings.",
+        "The couplings are real constants independent of r. Both the identity of the leading exchange and its nonzero coupling to each type of source are part of the question."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the particle mediating long-range interactions between two species of screened color sources.",
+        "deletion_test": "The energy shift between two screened sources is a property of the theory at fixed separation, regardless of how one infers it.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "evidence",
+          "how": "A common positive vacuum mass in all three forces would connect local scalar spectroscopy to screening in a compact simple group with trivial center. A different leading exchange would identify an infrared sector that the static-force argument has to account for."
+        }
+      ],
+      "possible_approach": "Resolve screened levels with source-cloud operators and extract their centroids. Determine the scalar mass separately from vacuum correlators. Fit the three large-distance shifts jointly and test the residue determinant, both diagonal amplitudes, and competing threshold tails.",
+      "sources": [
+        {
+          "id": "arxiv:1006.2305",
+          "first_author": "Wellegehausen",
+          "year": 2010,
+          "title": "Casimir Scaling and String Breaking in G(2) Gluodynamics"
+        },
+        {
+          "id": "doi:10.1103/PhysRevD.92.096007",
+          "first_author": "Giordano",
+          "year": 2015,
+          "title": "Remarks on the static dipole-dipole potential at large distances"
+        }
+      ]
+    },
+    "area": "Physics - screening and mass generation in exceptional gauge groups"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-YM-1"
+  ],
+  "statement_sha256": "f43cd303c9628e280741e5ad7b6e1a3813a63df80623a2c006819b9ab3488f7b"
+}

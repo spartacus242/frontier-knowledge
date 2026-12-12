@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-PHYS-YM-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In four-dimensional continuum pure SU(3) at θ = 0, does the residual R(T) = χₜ(T",
+  "statement": "In four-dimensional continuum pure SU(3) at θ = 0, does the residual R(T) = χₜ(T) − χₜ(0) − [m₀″(0)/m₀(0)] I(T) decay at low temperature with exponential rate equal to the lightest tensor glueball mass?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does subtracting the scalar thermal response expose the tensor mass?",
+      "question": "In four-dimensional continuum pure SU(3) at θ = 0, does the residual R(T) = χₜ(T) − χₜ(0) − [m₀″(0)/m₀(0)] I(T) decay at low temperature with exponential rate equal to the lightest tensor glueball mass?",
+      "alternatives": [
+        "Is −lim_{T→0} T log(|R(T)|/m₀⁴) = m₂, where m₀ and m₂ are independently measured scalar and tensor pole masses at θ = 0?",
+        "After cancelling the lightest scalar contribution to the thermal shift in topological susceptibility using the trace anomaly, is the leading surviving activation energy the tensor mass?"
+      ],
+      "domain": "Physics - thermodynamics and topology of gauge theories",
+      "motivation": "A free relativistic species has pressure T⁴F(m/T), so its trace anomaly I equals −m∂ₘP. If its mass is even in θ, its contribution to the susceptibility shift is −m″∂ₘP. The scalar contribution therefore cancels with a coefficient determined at zero temperature. Existing mass-curvature and glueball-gas studies motivate testing what survives in the interacting theory.",
+      "presuppositions": [
+        "χₜ(T) is the second θ derivative of the free-energy density. At θ = 0 use P(T) = f(0,0) − f(T,0) and I(T) = T dP/dT − 4P. Derivatives of m₀ are with respect to θ.",
+        "Take infinite spatial volume and the continuum limit at fixed T before cooling. Assume a CP-invariant vacuum smooth near θ = 0 and identifiable positive scalar and tensor masses. The lightest scalar has an independently determined curvature.",
+        "An identically zero low-temperature residual has infinite rate. A different rate or absence of a limit falsifies the proposed equality."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which excitations carry the thermal response to topological angle once the scalar contribution cancels.",
+        "deletion_test": "The pressure, vacuum-angle sensitivity and spectrum are properties of the equilibrium theory. Their limiting relation would survive removal of every measurement protocol.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "evidence",
+          "how": "Identifying a second mass scale in this bulk response would cross-check the scalar and tensor spectrum using independent thermodynamic data. Softer states with a cancelling response can remain invisible."
+        }
+      ],
+      "possible_approach": "Measure the scalar curvature independently of thermal data. Compare the residual slope with the tensor mass while propagating the uncertainty in the subtraction. A tiny curvature error restores a scalar exponential at sufficiently small T. Check for a vanishing tensor coefficient and for lower multiparticle contributions.",
+      "sources": [
+        {
+          "id": "arxiv:2402.03096",
+          "first_author": "Bonanno",
+          "year": 2024,
+          "title": "The θ-dependence of the Yang-Mills spectrum from analytic continuation"
+        },
+        {
+          "id": "doi:10.1140/epjc/s10052-023-11557-0",
+          "first_author": "Trotti",
+          "year": 2023,
+          "title": "Thermodynamics of the glueball resonance gas"
+        }
+      ]
+    },
+    "area": "Physics - thermodynamics and topology of gauge theories"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-YM-1"
+  ],
+  "statement_sha256": "1ee53bf4f52af347ea6f6bf9c0e440deeea5d286c46bcf66133692a55b3c71e7"
+}

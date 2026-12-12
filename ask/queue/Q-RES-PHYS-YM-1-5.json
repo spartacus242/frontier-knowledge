@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-PHYS-YM-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For continuum pure SU(2) on ℝ² × T² at θ = 0 with one unit of magnetic flux thro",
+  "statement": "For continuum pure SU(2) on ℝ² × T² at θ = 0 with one unit of magnetic flux through a rectangular torus of sides L and L/2, does the lightest center-neutral scalar bound state at the lowest two-torelon threshold have binding B(L) satisfying 0 < lim_{LΛ→0} L B(L)/g_MSbar(1/L)⁸ < ∞?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does a rectangular torus change the weak binding power?",
+      "question": "For continuum pure SU(2) on ℝ² × T² at θ = 0 with one unit of magnetic flux through a rectangular torus of sides L and L/2, does the lightest center-neutral scalar bound state at the lowest two-torelon threshold have binding B(L) satisfying 0 < lim_{LΛ→0} L B(L)/g_MSbar(1/L)⁸ < ∞?",
+      "alternatives": [
+        "After the continuum limit at fixed L, does lifting the square-torus flux-channel degeneracy leave a binding energy proportional to the eighth power of the running coupling divided by L?",
+        "With B set to zero if this scalar pole is absent, does its dimensionless binding divided by g_MSbar(1/L)⁸ tend to a strictly positive finite constant as both compact circumferences shrink at fixed ratio 2:1?"
+      ],
+      "domain": "Physics - weak-coupling compactification of gauge theories",
+      "motivation": "Misumi finds binding on a square twisted lattice torus at fixed lattice width. Two different winding-flux channels there have equal free thresholds. A rectangle separates their thresholds already in the free spectrum. Virtual transitions then compete with elastic corrections in the lower channel, and the sign of the effective interaction matters for binding in the one remaining spatial direction.",
+      "presuppositions": [
+        "Euclidean time and one spatial coordinate are noncompact. Λ is the Yang–Mills scale and g_MSbar is the four-dimensional coupling in the modified minimal subtraction scheme. First take the continuum limit at each fixed physical L.",
+        "The torelon is the lightest stable excitation carrying winding electric flux. Measure its interacting pole mass m_t at each L. In the even scalar sector at zero total momentum use the lowest isolated neutral pole coupled to a pair of these light torelons below their threshold, defining B = 2m_t − M_pole. Put B = 0 if no such bound state exists.",
+        "Fix the 2:1 aspect ratio as L shrinks. No assumption is made about the sign or order of the first surviving contact interaction."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the binding energy of a pair of winding-flux excitations when the two compact spatial directions have different lengths.",
+        "deletion_test": "The pole and its separation from the two-particle threshold follow from the Hamiltonian with the prescribed geometry and flux.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "method",
+          "how": "This tests exactly which part of weak-coupling neutral binding survives changing the compact geometry and removing the lattice cutoff. It provides a controlled checkpoint for attempts to continue a gap from small compact dimensions to large ones."
+        }
+      ],
+      "possible_approach": "Match the lower-channel scattering amplitude after integrating out the heavier flux pair, including direct terms and physical mass renormalization at the same order. In one spatial dimension a weak attractive contact interaction produces binding quadratic in its strength. Compare the resulting pole with the interacting threshold and check uniformity as the lattice spacing vanishes.",
+      "sources": [
+        {
+          "id": "arxiv:2612.00849",
+          "first_author": "Misumi",
+          "year": 2026,
+          "title": "Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on R² × T² with 't Hooft flux"
+        }
+      ]
+    },
+    "area": "Physics - weak-coupling compactification of gauge theories"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-YM-1"
+  ],
+  "statement_sha256": "200760b72e52d78f26ed405253547f8e54cb63ecc8369c77434d920ccb8cb360"
+}

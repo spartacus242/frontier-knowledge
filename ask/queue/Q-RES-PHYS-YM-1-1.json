@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-PHYS-YM-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the zero-temperature continuum SU(3) Yang–Mills vacuum at θ = 0, does the lig",
+  "statement": "In the zero-temperature continuum SU(3) Yang–Mills vacuum at θ = 0, does the lightest observed scalar glueball pole contribute more than half the inverse-cubic moment of the connected stress-tensor trace spectral measure?",
+  "inputs": {
+    "candidate": {
+      "headline": "How much scalar spectral weight can lie below the observed glueball?",
+      "question": "In the zero-temperature continuum SU(3) Yang–Mills vacuum at θ = 0, does the lightest observed scalar glueball pole contribute more than half the inverse-cubic moment of the connected stress-tensor trace spectral measure?",
+      "alternatives": [
+        "Let dρ(s) be the connected Källén–Lehmann measure of Θ = Tᵐₘ in invariant mass squared s, and let Z be the atom at the measured scalar mass squared M². Is ∫_{[0,∞)∖{M²}} s⁻³ dρ(s) < Z/M⁶?",
+        "Would removing the observed scalar pole reduce this positive dispersive moment by more than the entire remaining contribution, counting an infrared divergence as a negative answer?"
+      ],
+      "domain": "Physics - spectral theory of Yang–Mills fields",
+      "motivation": "The dispersive trace sum rule gives a way to integrate all scalar states with a weight that emphasizes low masses. Independent lattice matrix elements give access to the weight of the particular glueball pole. Their ratio asks how much of that infrared response the glueball actually carries.",
+      "presuppositions": [
+        "Use one infinite-volume continuum vacuum of four-dimensional pure SU(3) with a positive connected spectral measure and a stable scalar pole of nonzero trace residue. The connected correlator removes the vacuum atom.",
+        "Use the same renormalized trace operator for the pole and the full measure. Local contact polynomials have no dispersive weight. A massless physical atom or a divergent remainder makes the strict inequality false."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the trace of the stress tensor distributes positive spectral weight over invariant masses.",
+        "deletion_test": "The spectral weights are matrix elements in the vacuum and continue to define the inequality in the absence of any literature.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "would bound",
+          "how": "A positive answer bounds ρ([0,ε²]) by Z(ε/M)⁶ for every 0 < ε < M. This constrains possible hidden low-energy scalar weight while leaving the mass threshold itself and other channels open."
+        }
+      ],
+      "possible_approach": "Determine M and its pole residue independently. Bound the full moment using the contact-subtracted dispersive sum rule or its separated-point Euclidean representation. Control the short-distance tail and the infrared remainder when comparing twice the pole moment with the total.",
+      "sources": [
+        {
+          "id": "arxiv:1703.01239",
+          "first_author": "Prochazka",
+          "year": 2017,
+          "title": "On the Flow of Box R Weyl-Anomaly"
+        },
+        {
+          "id": "arxiv:0808.3151",
+          "first_author": "Meyer",
+          "year": 2008,
+          "title": "Glueball matrix elements: a lattice calculation and applications"
+        }
+      ]
+    },
+    "area": "Physics - spectral theory of Yang–Mills fields"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-YM-1"
+  ],
+  "statement_sha256": "36c755d4cc6a81092d3ac9f16c10134aed5476ad7dc1c66dad8591a1562cb65f"
+}
