@@ -1,6 +1,6 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "news": {
   "OP-MATH-RH": [
    {
@@ -23,6 +23,21 @@
      }
     ],
     "checked": "2026-12-05"
+   },
+   {
+    "date": "2026-12-02",
+    "status": "Claim, machine-checked, not refereed",
+    "headline": "Mathematicians who checked the machine proof tell IEEE Spectrum they trust the result, and that nobody yet understands the argument",
+    "summary": "An IEEE Spectrum article dated 2 December 2026 quotes several mathematicians by name. Andrew Sutherland of MIT, who re-ran the formal check himself on roughly 1,000 to 1,500 processor cores in about an hour, said: \"We know now that the Riemann hypothesis is true\", and added that \"a proof is also supposed to be an argument that other mathematicians can understand\". Kevin Buzzard of Imperial College London told the magazine by email that he counts the hypothesis as established, and said of the prize rules: \"The guidelines were written for a different time.\" Dan Margalit of Vanderbilt said: \"As much as we can ever be sure of anything, the Riemann hypothesis is correct\", and also that for him \"human understanding is the whole point\" of mathematics. The article describes the machine proof as \"not yet fully understood by humans\" and says of Alessandro Masullo's human-written proof that it \"was far from complete\" and that completing and verifying it \"could take years.\" It restates the prize conditions: publication in a recognized journal, two years, and general acceptance. So named experts now say they believe the statement, on the strength of the formal check, while the conditions this page uses for calling a problem closed (a refereed publication and acceptance by the field) have not been met. We read the article through a text copy retrieved on 11 December; its page shows a modification date of 7 December and does not say what changed.",
+    "sources": [
+     {
+      "publisher": "IEEE Spectrum",
+      "title": "The Proof That Shook Mathematics",
+      "date": "2026-12-02",
+      "url": "https://spectrum.ieee.org/riemann-ai-proof"
+     }
+    ],
+    "checked": "2026-12-12"
    },
    {
     "date": "2026-12-02",
