@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-12-1-1",
+  "handle": "spartacus242",
+  "statement_sha256": "c45f946aade23c6f69c96772f43db3f43259b2235e5b2761f04dfb4c3349b159",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1584120,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A fungal ecologist interpreting directional regrowth experiments",
+    "text": "Figure 1 shows how the authors divided each image through the original wood block. A cord that curves and one that runs straight can contribute to the same bait-side coverage score. Figure 6 tests which side regrew more after transfer to fresh soil. Two of the 18 planned size combinations showed a significant bias toward the former bait side. Two combinations had no regrowth to score. Across treatments, earlier bait-side coverage also predicted later coverage (Table 2). Pre-bait images showed no initial preference, but all groups subsequently received bait and the bait side had more soil available. The observations support persistence of a growth direction. They leave the specific role of the former bait location unresolved."
+  },
+  "started": "2026-12-12T13:15:20Z",
+  "finished": "2026-12-12T13:17:59Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full published article on PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC6976561/ (doi:10.1038/s41396-019-0536-3).",
+  "locus": "Methods and Fig. 1, pp. 381-382. Results, Figs. 3 and 6 and Table 2, pp. 383-385. Discussion, Mycelial memory of direction of growth, p. 386.",
+  "quote": "there was memory of the predominant direction in which the mycelium developed.",
+  "finding": "Partly",
+  "note": "The open soil allowed a direct route to the bait. The study measured visible fungal coverage on each side of the wood block. It did not establish where each cord exited or whether its path was straight."
+}
