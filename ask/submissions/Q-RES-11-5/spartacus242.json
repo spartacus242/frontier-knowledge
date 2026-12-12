@@ -1,0 +1,126 @@
+{
+ "unit": "Q-RES-11-5",
+ "handle": "spartacus242",
+ "statement_sha256": "268233387c92a93f594a3bdd25d32d6817fa7386c36b5be60848c5866df8cbc7",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 130000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T02:18:03Z",
+ "finished": "2026-12-12T02:20:29Z",
+ "gate0": {
+  "canonical": "In the homogeneous interior of repeatedly crumpled and reopened Mylar sheets at fixed mean damage, does the variance of the total permanent crease length in a disk grow more slowly than the disk's area as its radius increases?",
+  "presuppositions": [
+   "Permanent creases in repeatedly crumpled and reopened Mylar can be mapped in the sheet's own coordinates, each crease counted once whatever its sign, so that total crease length inside a disk is a defined quantity.",
+   "The interior of such a sheet is statistically homogeneous at matched mean crease density, and sheets can be made large enough that disks much wider than a facet and much narrower than the sheet exist over a useful range of radii.",
+   "Variance between windows reflects the material and not edge effects, scanner resolution, crease-detection thresholds or the fact that the whole-sheet total is nearly fixed at a given state."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about crumpled sheets: whether the amount of permanent crease in a region fluctuates from place to place less than area-proportional scaling would give.",
+   "deletion_test": "Yes. The creases are in the sheet and their length in any region is fixed once the sheet is crumpled, whether or not it is scanned.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Crease maps of independently crumpled sheets of several widths brought to the same mean crease density. For interior disks of radius R, the variance of total crease length C(R) across positions and sheets, divided by the disk area, plotted against R for R well above the mean facet span and well below the sheet width. A ratio that falls toward zero with R answers yes; a plateau or a rise answers no. The same conclusion should appear in the low-wave-number behaviour of the crease-density spectrum, and should hold as sheet width grows, since a nearly fixed whole-sheet total by itself forces the variance down for windows comparable to the sheet.",
+  "presupposition_status": "(1) Supported. Gottesman and co-authors crumpled Mylar sheets 30 micrometres thick and 100 mm on a side repeatedly in a cylinder, flattened and scanned them with a laser profilometer, and extracted creases from mean-curvature maps by edge detection, over 507 scans; they report ridge and valley length separately and their sum. Andrejevic and co-authors segmented 24 such patterns by hand into facets. (2) Not established, and the size range is the difficulty. Gottesman and co-authors describe patterns at small gap as having creases that are relatively long and uniformly distributed across the sheet and at large gap as dominated by short, more localised creases; that is a qualitative remark on two examples. Andrejevic and co-authors state that their model is independent of details such as the spatial homogeneity of damage across the sheet. With 100 mm sheets and facets of millimetre size, the range between facet span and sheet width is narrow, so larger sheets than those in the opened studies would be needed. Andresen and co-authors, for paper crumpled once by hand, show a trend for small facets to neighbour small ones and large to neighbour large, which is clustering and points away from suppressed fluctuations in that different system. (3) Not established. Total crease length at a given state is tightly determined in the data of Gottesman and co-authors, which is exactly the whole-sheet constraint the candidate warns about; no source I opened separates it from bulk behaviour."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "hyperuniform crease network crumpled sheet crease length density fluctuations variance window",
+    "returned": "Gottesman 2018 in several copies, Andrejevic 2021, a 2025 paper on hyperuniformity of disordered network metamaterials, a news item; nothing applying hyperuniformity to crease networks"
+   },
+   {
+    "query": "Gottesman \"A state variable for crumpled thin sheets\" Communications Physics total crease length logarithmic",
+    "returned": "the article at the publisher, in repositories and on arXiv"
+   },
+   {
+    "query": "Andrejevic \"A model for the fragmentation kinetics of crumpled thin sheets\" Nature Communications facet area distribution",
+    "returned": "the article in PMC, repository and arXiv copies, a meeting abstract"
+   },
+   {
+    "query": "crumpled paper crease pattern spatial statistics homogeneity correlation length ridge network two-point correlation structure factor",
+    "returned": "Andresen and co-authors on the ridge network in crumpled paper, two meeting abstracts on ridge-network statistics (not opened), an older preprint not opened"
+   },
+   {
+    "query": "Hoffmann \"Machine learning in a data-limited regime\" crumpled sheets ridge valley Science Advances",
+    "returned": "the article in PMC and on arXiv (not opened), press material"
+   },
+   {
+    "query": "Harvard thesis crumpling Mylar crease length grid cells standard deviation sparse regions fill new creases repeated crumpling homogeneity",
+    "returned": "news and magazine pieces about the Harvard crumpling work; the thesis itself was reached only through the address the candidate gives"
+   },
+   {
+    "query": "hyperuniformity fragmentation process random tessellation edge length variance scaling window hyperuniform line network",
+    "returned": "Maher and Newhall 2025 on network metamaterials, papers on networks built from hyperuniform point patterns and on hyperuniform random measures (not opened)"
+   },
+   {
+    "query": "repeated crumpling damage localization new creases form where existing creases sparse spatial distribution crease density uniform sheet experiment",
+    "returned": "Gottesman 2018, Andrejevic 2021, Hoffmann 2019, a preprint on memory in cyclically crumpled sheets (not opened)"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1038/s42005-018-0072-x",
+     "first_author": "Gottesman",
+     "year": 2018,
+     "title": "A state variable for crumpled thin sheets"
+    },
+    "unit_of_analysis": "Mylar sheets 100 mm square and 30 micrometres thick, crumpled repeatedly in a cylinder to set gaps and scanned flat after each crumple; 507 scans",
+    "endpoint": "total crease length of the whole sheet",
+    "comparator": "number of crumples and compaction ratio",
+    "estimand": "how total crease length grows with repeated crumpling, collapsing to one logarithmic curve",
+    "difference": "It establishes the material, the mapping and the whole-sheet total that the candidate takes as given. Spatial distribution is described in a sentence for two examples; no window variance or spectrum is reported."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1038/s41467-021-21625-2",
+     "first_author": "Andrejevic",
+     "year": 2021,
+     "title": "A model for the fragmentation kinetics of crumpled thin sheets"
+    },
+    "unit_of_analysis": "24 hand-segmented crease patterns of Mylar sheets at seven compaction ratios and up to 24 crumples",
+    "endpoint": "distribution of facet areas, and the fraction of facets that break as a function of area",
+    "comparator": "number of crumples and compaction ratio, against a fragmentation rate equation",
+    "estimand": "the scaling form of the facet-area distribution and the breakup rate, which rises as the square root of facet area",
+    "difference": "It gives a mechanism that could even out damage, larger facets breaking more often, but it is a model of the size distribution with no spatial coordinates, and the authors say it is independent of the spatial homogeneity of damage."
+   },
+   {
+    "citation": {
+     "id": "arxiv:cond-mat/0703020",
+     "first_author": "Andresen",
+     "year": 2007,
+     "title": "Ridge Network in Crumpled Paper"
+    },
+    "unit_of_analysis": "sheets of printing paper crumpled by hand and scanned by laser profilometry",
+    "endpoint": "ridge length and node degree distributions, degree correlations, clustering, facet and Voronoi cell areas",
+    "comparator": "network statistics against standard distributions, and sizes of neighbouring cells",
+    "estimand": "the statistical structure of the ridge network",
+    "difference": "The nearest study of spatial arrangement: it notes that small cells group with small and large with large. It concerns paper crumpled once by hand, treats the pattern as a network, and does not measure ridge length in windows of growing size."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "If the variance grows more slowly than area, repeated local fragmentation organises damage over distances far beyond a facet, and crumpled sheets join the systems where an irreversible process produces suppressed long-wavelength fluctuations; models with only a size distribution would then be missing a spatial rule. A plateau would mean the uniform look of heavily crumpled sheets is ordinary homogeneity.",
+  "audience": "Groups studying crumpling and mechanical memory in thin sheets, the hyperuniformity community, and modellers of fragmentation.",
+  "fecundity": "The same measurement for signed crease length, for facet centres as a point pattern, for hand-crumpled against confined sheets, for simulated sheets where size is not limiting, and for how the variance scaling changes with the number of crumples.",
+  "anchoring": "Anchored in three opened sources: crease mapping and a state-determined total length (Gottesman), size-biased facet breakup (Andrejevic), and a network study of crumpled paper that notes clustering of facet sizes (Andresen). The scaling of window variance has no anchor in what I read."
+ },
+ "solving_method": {
+  "method": "Start from existing maps of the kind Gottesman and co-authors and Andrejevic and co-authors produced: compute crease length in interior disks over the available range of radii and the low-wave-number spectrum of crease density, and compare with a null in which the same facets are shuffled. Because 100 mm sheets leave little range between facet size and sheet width, follow with larger sheets at the same state, and with a spatial version of the fragmentation model in which facets keep their positions, to learn what size-biased breakup alone predicts for the variance.",
+  "needs": "data (crease maps from the published experiments, and new scans of wider sheets at matched state for the scaling range)",
+  "first_result": "On existing maps, variance of crease length against disk area over the usable radii, with the shuffled null and an estimate of how much of any suppression the fixed whole-sheet total explains.",
+  "ai_progress": "partly",
+  "ai_progress_note": "An agent could run the window analysis if the crease maps are shared and could simulate a spatial fragmentation model. It cannot crumple and scan larger sheets."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A soft-matter physicist who works on crumpling or on hyperuniform disordered systems.",
+  "text": "The candidate asks whether the permanent crease pattern left by repeated crumpling of Mylar is hyperuniform in its crease-length density: whether the variance of total crease length in a disk grows more slowly than the disk's area, for disks much larger than a facet and much smaller than the sheet. I ran eight searches and opened five sources. Gottesman and co-authors (2018) crumpled 100 mm Mylar sheets repeatedly, mapped creases by profilometry and showed that the total crease length of a sheet follows one logarithmic curve in the number of crumples; on spatial arrangement they only remark that creases look uniformly distributed at strong compaction and more localised at weak compaction. Andrejevic and co-authors (2021) fit the facet-area distribution with a fragmentation model in which larger facets break more often, and say the model does not depend on spatial homogeneity. Andresen and co-authors (2007) analysed the ridge network of hand-crumpled paper and noted that small facets tend to sit beside small ones. I also read the abstract of Maher and Newhall (2025), who measure hyperuniformity of designed networks with a variance-based measure, which shows the tools exist for line networks, and the record of Li's thesis, which the candidate cites for grid-cell statistics; the record page does not show those statistics and I did not read the thesis itself. I found no measurement of crease-length variance across window sizes and no use of hyperuniformity for crumpled sheets, so I grade novelty High, noting that I did not open the paper by Hoffmann and co-authors or two meeting abstracts on ridge-network statistics. The main weakness is range: with 100 mm sheets and millimetre facets there is little room between the two scales, and the near-fixed total for the whole sheet pushes window variance down by itself, so a convincing answer needs larger sheets. The clustering seen in hand-crumpled paper also suggests the answer could be no. I recommend proceeding, first on existing maps with a shuffled null."
+ }
+}
