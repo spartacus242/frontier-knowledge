@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-5-3",
+  "handle": "spartacus242",
+  "statement_sha256": "473c537d8506197c3f391c90e00da7e39e7564b6196b94f5f249f719d6237087",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 895951,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A soft-matter researcher assessing whether suspension rheology provides a precedent for a cross-plane memory test in a confined granular packing",
+    "text": "The rheometer drove a suspension of neutrally buoyant spheres between concentric cylinders. Clockwise and counterclockwise rotations reversed a single shear coordinate. At training amplitudes of 0.6 and 1.4, the measured viscosity still depended on the original shear direction, and its strain derivative showed a peak near the trained amplitude. Figure 3 separates two meanings of directional memory. The readout that isolated preparation history showed almost no directional signal by a strain amplitude of 1.8. When training ended with a fixed stroke direction, the signal reached a minimum around 1.6 and then grew as the last stroke wrote a new direction. Above 1.6 the amplitude peak also faded into the background. The experiment inferred structural anisotropy from bulk viscosity. The authors proposed measuring pair correlations in future work. These observations leave open how a pressure-confined contact network responds to a change of shear plane."
+  },
+  "started": "2026-12-12T05:15:12Z",
+  "finished": "2026-12-12T05:17:07Z",
+  "maintainer_trial": true,
+  "access_route": "Full arXiv v2 paper at https://arxiv.org/html/2510.11825v2 and https://arxiv.org/pdf/2510.11825v2. First posted in 2025, revised under the cited title in 2026.",
+  "locus": "Page 2, Experiments and Fig. 2; p. 3, Figs. 3–4 and adjoining paragraphs; p. 4, Discussion on pair correlations and the comparison with jammed solids.",
+  "opened": true,
+  "quote": "The subsequent rise corresponds to a new memory of the final direction of training",
+  "finding": "Partly",
+  "note": "The experiments support coexistence, competition and loss of the initial shear direction. Stronger training can write the direction of the final stroke. The suspension contains 30% particles by volume. The authors use dilute comparatively and distinguish their sample from the dilute limit. Direction is the sense of shear in a single geometry. Viscosity is the structural probe. Ranking this paper against others requires more than this source.",
+  "citation": {
+    "id": "arxiv:2510.11825",
+    "first_author": "Padamata",
+    "year": 2025,
+    "title": "Memories of amplitude and direction coexist and compete in non-Brownian suspensions"
+  }
+}
