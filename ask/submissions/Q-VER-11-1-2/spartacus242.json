@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-1-2",
+  "handle": "spartacus242",
+  "statement_sha256": "33e4c5f0767f12dad839f0c7c81d27fc0aed16432f3b0db1f91e0422fdefef77",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1638798,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant circadian physiologist assessing whether a particular tissue supplies the timing signal for overnight starch use",
+    "text": "Figure 2D tests whether starch use follows the external light cycle or stays near a daily rhythm. The authors fitted the early nighttime decline in starch and extrapolated when the supply would run out. In the triple mutant, these projected times were 22.6, 24.6 and 26.2 hours after the previous dawn for cycles lasting 17, 24 and 28 hours. An eleven-hour difference in the light cycle shifted the projection by only 3.6 hours. The timing was less precise after an unexpectedly early dusk. The mutations were inherited throughout the plant, and the authors measured starch in bulk samples. Aligning transcript measurements to dawn or dusk did not impose opposing phases in two tissues. The results show that substantial timing function survives clock disruption, while leaving its tissue of origin unresolved."
+  },
+  "started": "2026-12-12T06:15:13Z",
+  "finished": "2026-12-12T06:17:23Z",
+  "maintainer_trial": true,
+  "access_route": "Full primary article via PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC9348821/, and the publisher's full PDF at https://academic.oup.com/plphys/article-pdf/189/4/2332/45228418/kiac226.pdf.",
+  "locus": "Figures 1, 2D, 3 and 4 and accompanying Results; Discussion paragraph interpreting Figs. 1, 3 and 4; Materials and methods, Plant material, Plant growth and Metabolites.",
+  "opened": true,
+  "quote": "Rather unexpectedly, lhy cca1 elf3 retained the ability to pace starch mobilization to close to dawn.",
+  "finding": "Supports",
+  "note": "The inherited mutations affected the plant genotype. Starch and transcript measurements did not resolve clock function tissue by tissue or deliberately impose a phase difference between two tissues. The study leaves both the tissue source of the timing signal and its molecular basis open.",
+  "citation": {
+    "id": "doi:10.1093/plphys/kiac226",
+    "first_author": "Moraes",
+    "year": 2022,
+    "title": "The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despite severely disrupted circadian clock function"
+  }
+}
