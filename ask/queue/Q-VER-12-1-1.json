@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-1-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Ecological memory and relocation decisions in fungal mycelial networks: response",
+  "statement": "Open doi:10.1038/s41396-019-0536-3 (Fukasawa 2020, \"Ecological memory and relocation decisions in fungal mycelial networks: responses to quantity and location of new resources\") and check whether it says what research unit Q-RES-12-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1038/s41396-019-0536-3",
+      "first_author": "Fukasawa",
+      "year": 2020,
+      "title": "Ecological memory and relocation decisions in fungal mycelial networks: responses to quantity and location of new resources"
+    },
+    "claim_in_record": "The study the candidate starts from. The route to bait was straight over open soil, so the side the cords left from, the side with more mycelium and the bearing of the bait coincide; the effect was significant in two of 18 combinations and there was no control without bait.",
+    "research_unit": "Q-RES-12-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-1"
+  ],
+  "statement_sha256": "c45f946aade23c6f69c96772f43db3f43259b2235e5b2761f04dfb4c3349b159"
+}

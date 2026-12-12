@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-1-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Timing of Resource Addition Affects the Migration Behavior of Wood Decomposer Fu",
+  "statement": "Open doi:10.3390/jof7080654 (Fukasawa 2021, \"Timing of Resource Addition Affects the Migration Behavior of Wood Decomposer Fungal Mycelia\") and check whether it says what research unit Q-RES-12-1 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.3390/jof7080654",
+      "first_author": "Fukasawa",
+      "year": 2021,
+      "title": "Timing of Resource Addition Affects the Migration Behavior of Wood Decomposer Fungal Mycelia"
+    },
+    "claim_in_record": "A replication attempt of the directional effect: present in Pholiota brunnescens, absent in P. velutina. Again a straight route, with no separation of exit direction from bait bearing.",
+    "research_unit": "Q-RES-12-1"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-1"
+  ],
+  "statement_sha256": "977cec5442f1010b9186d24adb7803dd1c339cdd3d916dced76970e6b0fb6298"
+}

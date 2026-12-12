@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-12-1",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: When a wood-decay fungus reaches food by a detour, does the direction of regrowt",
+  "statement": "When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block?",
+  "inputs": {
+    "research_unit": "Q-RES-12-1"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12",
+    "Q-RES-12-1"
+  ],
+  "statement_sha256": "2d751cc349c049ce028161a9c86ea2bc8a5fb5a431793a8d4421ea9115c8fd87"
+}
