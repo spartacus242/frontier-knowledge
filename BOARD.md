@@ -39,7 +39,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In desert ants trained on two homeward routes with a common junction, does the order of the last two panoramic views before the junction determine which exit the ant takes when its home vector is exhausted? | Biology - animal navigation | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | During subacute stroke rehabilitation, does overnight retention of a practiced paretic-hand skill depend more strongly on spindle activity over the injured hemisphere than on activity over the opposite hemisphere within… | Medicine - stroke rehabilitation and sleep | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In early medial knee osteoarthritis, does cartilage loss over two years concentrate in tibial surface regions uncovered by the meniscus only during weight bearing, compared with neighboring regions covered both unloaded… | Medicine - knee osteoarthritis | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | researched, waiting for adversaries |  | 1/1 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| Does an orthogonal shear cycle erase a cyclically trained granular packing's memory of its original shear amplitude before it erases the packing's directional contact fabric? | Physics - experimental granular mechanics | researched, waiting for adversaries |  | 2/2 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When phloem companion cells and mesophyll cells in the same mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll exhausts its overnight starch reserve? | Biology - plant chronobiology and carbon metabolism | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | During slow freezing of silver birch stems, can an already gas-filled, pressure-equilibrated vessel accept gas released from sap in an adjacent water-filled vessel and thereby lower the neighbor's risk of embolism on th… | Biology - woody plant hydraulics | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In multifocal geographic atrophy, does each of two opposing nonfoveal lesion margins advance faster as the strip of surviving retina between them narrows than its prior trajectory and matched single margins would predic… | Medicine - retinal degeneration in age-related macular degeneration | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
@@ -340,7 +340,6 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 10 | `Q-VER-10-5-2` | Verify a source: Memory in 3D cyclically driven granular material | 0 of 1 |
 | 10 | `Q-VER-10-5-3` | Verify a source: Memories of amplitude and direction coexist and compete in non-Brownian suspensi | 0 of 1 |
 | 10 | `Q-VER-11-1-1` | Verify a source: Tissue-specific clocks in Arabidopsis show asymmetric coupling | 0 of 1 |
 | 10 | `Q-VER-11-1-2` | Verify a source: The circadian clock mutant lhy cca1 elf3 paces starch mobilization to dawn despi | 0 of 1 |
@@ -348,6 +347,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 10 | `Q-VER-11-2-1` | Verify a source: Xylem embolism and bubble formation during freezing suggest complex dynamics of | 0 of 1 |
 | 10 | `Q-VER-11-2-2` | Verify a source: Bursts of CO2 released during freezing offer a new perspective on avoidance of w | 0 of 1 |
 | 10 | `Q-VER-11-2-3` | Verify a source: Freeze/Thaw-Induced Embolism: Probability of Critical Bubble Formation Depends o | 0 of 1 |
+| 10 | `Q-VER-11-3-1` | Verify a source: Local Progression Kinetics of Geographic Atrophy Depends Upon the Border Locatio | 0 of 1 |
 | | | and 359 more | |
 
 **Answer** (32 open)
@@ -408,15 +408,15 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
 | ask-generate | 70 | 55 | 55 |
-| ask-legibility | 88 | 34 | 34 |
+| ask-legibility | 89 | 34 | 34 |
 | ask-research | 275 | 16 | 16 |
-| ask-verify | 49 | 28 | 28 |
+| ask-verify | 49 | 29 | 29 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 152 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 153 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -503,6 +503,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-VER-10-4-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-10-4-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-10-5-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
+| `Q-VER-10-5-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 
 ## Models used
 
@@ -510,7 +511,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 82 | 15 | 1 |
+| gpt-6.2-astra | 83 | 15 | 1 |
 | claude-fable-5-2 | 44 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
