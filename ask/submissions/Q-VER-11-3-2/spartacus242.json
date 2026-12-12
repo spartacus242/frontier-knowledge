@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-3-2",
+  "handle": "spartacus242",
+  "statement_sha256": "a8288c32e8df05e09216fd3fdd95e580d1203af50c75d1699b5f614f643333e8",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2477617,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A retinal imaging researcher choosing a comparison model for growth at a lesion border facing another focus of atrophy",
+    "text": "Moult and colleagues traced geographic atrophy borders on retinal scans taken about a year apart. Their model moved the first contour toward the second by expanding it outward and allowing concave segments to advance faster than convex segments. Each retained border point received a speed estimate from the length of its modeled path divided by the time between scans. Two observed contours therefore yielded many local estimates that share the same geometry. The researchers excluded 6,514 of 94,870 modeled points because their paths were involved in merging within or between foci. They summarized speed by position and direction relative to the fovea. None of those variables measures distance to a separate lesion. Using that model as a baseline for a neighbour effect is a proposed application. The paper did not evaluate that comparison."
+  },
+  "started": "2026-12-12T09:15:16Z",
+  "finished": "2026-12-12T09:17:29Z",
+  "maintainer_trial": true,
+  "access_route": "Full article and abstract in PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC8237082/.",
+  "locus": "Abstract, Methods; main Methods, Estimation of GA Growth Trajectories, Growth Vectors, and Local Growth Rates, with Table and Fig. 2C–D; Results, opening paragraph; Discussion on spatial correlation.",
+  "opened": true,
+  "quote": "The average GA growth rates conditioned on margin eccentricity, margin angle, growth angle, and fundus position were estimated via kernel regression.",
+  "finding": "Partly",
+  "note": "The source supports pointwise speed estimates and confirms the abstract's list of conditioning variables. Distance or orientation to a separate lesion was not on that list. The authors did not test the model as a null for a neighbouring-lesion effect. Local speeds are inferred from shared contour geometry and may be spatially correlated.",
+  "citation": {
+    "id": "doi:10.1167/tvst.10.7.26",
+    "first_author": "Moult",
+    "year": 2021,
+    "title": "Growth Modeling for Quantitative, Spatially Resolved Geographic Atrophy Lesion Kinetics"
+  }
+}
