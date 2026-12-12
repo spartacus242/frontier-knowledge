@@ -1,0 +1,25 @@
+{
+  "id": "Q-LEG-VER-11-3-3",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Verify a source: Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macu",
+  "statement": "Read the records of unit Q-VER-11-3-3 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Open doi:10.1016/j.oret.2020.03.020 (Shen 2020, \"Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macular Degeneration: A Systematic Review and Meta-analysis\") and check whether it says what research unit Q-RES-11-3 says it says.",
+  "inputs": {
+    "reviewed_unit": "Q-VER-11-3-3",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-VER-11-3-3/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-11",
+      "Q-RES-11-3"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-VER-11-3-3"
+  ],
+  "statement_sha256": "4dfe0a9c4846b6b204c840c6c07f20d475cb3b26d36e3a2c16cb6a4fa17c8055"
+}
