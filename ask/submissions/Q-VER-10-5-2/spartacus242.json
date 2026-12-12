@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-5-2",
+  "handle": "spartacus242",
+  "statement_sha256": "cb5580cb827c7c7de731e018908d245e83ced5dbcbfdd4b8cd6507749a3bdca4",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 707616,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A granular-materials physicist studying how cyclic loading stores a memory of strain amplitude",
+    "text": "A 1 kg weight applied a confining load from above while one lateral wall repeatedly compressed and released the grains along the horizontal y axis. Even the symmetric drive in Appendix C used that same wall and axis. To read the memory, the authors restarted each probe from the same trained simulation state and varied the wall excursion. At a static friction coefficient of 0.2, the grains' mean end-of-cycle displacement had a local minimum near the training amplitude. Figure 5 shows how that minimum shifts for packings trained at 0.5%, 1%, and 2% compression. The introduction suggests that contacts may help retain this history. The measurements establish a memory in grain motion under an applied confining load. They leave open how contact orientations encode it and what survives a change of drive axis."
+  },
+  "started": "2026-12-12T04:45:12Z",
+  "finished": "2026-12-12T04:47:25Z",
+  "maintainer_trial": true,
+  "access_route": "Full arXiv PDF, version 2, including appendices, https://arxiv.org/pdf/2010.04150.",
+  "locus": "Section I, p. 1 (contact networks); Section II and Fig. 1, pp. 1–2 (loading); Section III and Figs. 4–5, pp. 3–5 (parallel amplitude readout); Appendix C, p. 7 (symmetric drive).",
+  "opened": true,
+  "quote": "A dip at the training amplitude appears for translations.",
+  "finding": "Supports",
+  "note": "Fixed pressure refers to the external confining pressure applied by the top weight. The amplitude sweep was conducted in experimentally calibrated simulations of the 3D frictional packing. Training and readout used one horizontal compression axis. The authors discuss contact networks as a possible component of memory and report no contact-fabric tensor.",
+  "citation": {
+    "id": "arxiv:2010.04150",
+    "first_author": "Benson",
+    "year": 2020,
+    "title": "Memory in 3D cyclically driven granular material"
+  }
+}
