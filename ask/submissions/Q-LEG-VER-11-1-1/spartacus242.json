@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-11-1-1",
+ "handle": "spartacus242",
+ "statement_sha256": "8dc8c030fa216461381c0a0da4acb8d0b0f43186a182edd0ec12283ac46e4b11",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T12:17:36Z",
+ "finished": "2026-12-12T12:18:31Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Under constant light, disrupting the vascular clock changed the rhythm of TOC1 expression in both the vasculature and the mesophyll of Arabidopsis cotyledons.",
+     "why": "How the clock was disrupted is not said. The research record names the method, overexpression of CCA1 from the SUC2 promoter for vasculature and the CAB3 promoter for mesophyll, and the explanation neither repeats nor confirms it; nor does it name the paper, the claim under check or the verdict 'Supports'."
+    },
+    {
+     "quote": "Those reciprocal observations establish the direction of influence under the conditions tested.",
+     "why": "'The conditions tested' is left open. The first sentence gives constant light and cotyledons, and the record's quote from the paper carries the authors' own caution, 'at least in this condition'; the explanation would be clearer if it said that the asymmetry is shown for seedling cotyledons in constant light and not for mature leaves through a night, which is where the question sits."
+    },
+    {
+     "quote": "Their analysis of a starch box concerned a promoter sequence.",
+     "why": "A reader who has not seen the paper cannot tell why a starch box is mentioned. The note explains it: the starch box of Extended Data Figure 6 is a DNA motif, and the paper has no measurement of starch content or of its decline overnight."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the full author manuscript from a university repository, with Methods and figure legends, and cites Figure 1 and the tissue-isolation methods, Figure 4b to d for the perturbations, FT and flowering, and Extended Data Figures 5 and 6; it quotes 'Thus, at least in this condition, asymmetric dominance of the vasculature clock over the mesophyll clock was revealed.' It found 'Supports'. Its note says the authors perturbed each tissue clock in turn and observed expression rhythms in both, did not impose a defined phase difference between functioning clocks, used cotyledons for the tissue assays and whole plants for flowering, and report no measurement of starch; the starch box is a DNA motif. The explanation agrees with the note and adds that the observations were under constant light, that TOC1 was the gene followed, that tissue differences in expression timing are reported, and that FT expression and leaf number at flowering were measured under long days. It omits the perturbation method and the verdict."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant circadian physiologist evaluating the evidence for tissue-specific control of night-time starch use",
+  "text": "This unit reviews how a source check explained itself. The question under study: when phloem companion cells and mesophyll cells in one mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll runs out of its overnight starch? The research record cited Endo and co-authors (Nature 2014) as the basis for there being two tissue clocks with unequal influence. It claimed that clock-gene rhythms were measured separately in mesophyll, vasculature and epidermis isolated from cotyledons; that one tissue's clock was perturbed at a time by overexpressing CCA1 from the SUC2 promoter (vasculature) or the CAB3 promoter (mesophyll); that the vascular perturbation also disturbed TOC1 expression in mesophyll while the mesophyll perturbation left the vascular rhythm running; that this is disruption of a clock and not a set phase offset; and that the outputs were gene expression and flowering, with no starch measured. The checker read the full author manuscript and returned 'Supports'. By its record, under constant light, disrupting the vascular clock changed the rhythm of TOC1 expression in both vasculature and mesophyll of cotyledons, while disrupting the mesophyll clock left vascular TOC1 oscillating. The authors conclude that the vascular clock dominates the mesophyll clock and qualify it with 'at least in this condition'. The paper also reports that tissues differ in the timing of gene expression, but it did not set a defined phase difference between two working clocks; each experiment has one clock disrupted. Under long days the authors measured expression of FLOWERING LOCUS T and counted leaves at first flower, in whole plants. The word starch appears in the paper only as the name of a promoter motif, the starch box, in an analysis of DNA sequences; starch content and its fall during the night were not measured. For the question this means three things. The direction of influence between the two clocks is supported, for cotyledons in constant light. The tool the question needs, two functioning clocks held at different phases, is not provided by this paper. And nothing in it connects either clock to starch. The checker's record does not mention the promoters or CCA1 by name, so I cannot say from it whether that detail of the research record was checked. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and well ordered, but it does not name the paper, the claim, the perturbation or the verdict, and it mentions the starch box without saying why, so I marked it partly clear and faithful."
+ }
+}
