@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-2-1",
+  "handle": "spartacus242",
+  "statement_sha256": "dd2d907868b5c2b45a4ab95b1f591c72fe1748fb67064e3a999947a480391f44",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2500852,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant hydraulics researcher interpreting X-ray microtomography of freeze–thaw embolism in birch",
+    "text": "The authors followed a silver birch stem through freezing and thawing. The fraction of vessels scored as air-filled fell as the stem froze. Longitudinal images showed a mixture of ice and gas in some lumens. Figure 5 tracks the stem over time by growth ring. Figure 6 groups vessels by diameter, and Figure 7 shows ice protruding into gas voids in frozen material. These observations are consistent with liquid sap being displaced into a vessel and freezing there. They leave the phase of the material at the instant it crossed the wall unresolved. The authors discuss air seeding through pits as a possible explanation for spread across successive cycles. Testing that mechanism would require identifying a source vessel and following gas into a connected neighbour. The reported counts and images do not establish that path."
+  },
+  "started": "2026-12-12T07:15:14Z",
+  "finished": "2026-12-12T07:18:18Z",
+  "maintainer_trial": true,
+  "access_route": "Full typeset article via Oxford University Press, https://academic.oup.com/jxb/article/74/18/5840/7226116, and the authors' archived manuscript at https://hal.science/hal-04224672v1/document.",
+  "locus": "Introduction, p. 5841; Methods, p. 5843; Results accompanying Figs. 5–7, pp. 5845–5849; Discussion, pp. 5849–5850; Conclusion, p. 5851.",
+  "opened": true,
+  "quote": "Longitudinal observation of the vessels showed that this decrease in embolism was induced by the entry of ice into air-filled vessels.",
+  "finding": "Supports",
+  "note": "The paper reports ice in previously air-filled silver birch vessels and discusses air seeding through pits as a possible route of spread. The images locate ice and gas within vessel lumens. They do not trace gas from an identified donor to a recipient or compare the fates of water-filled vessels by the starting state of their neighbours.",
+  "citation": {
+    "id": "doi:10.1093/jxb/erad275",
+    "first_author": "Charra-Vaskou",
+    "year": 2023,
+    "title": "Xylem embolism and bubble formation during freezing suggest complex dynamics of pressure in Betula pendula stems"
+  }
+}
