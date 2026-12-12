@@ -1,0 +1,223 @@
+{
+  "unit": "Q-GEN-CS-GI-1",
+  "handle": "spartacus242",
+  "statement_sha256": "86a998934f016c434c3ab161d6fad64dd06af4ca7e530c3cc06aab95a6ad5d6b",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 15274823,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A graph algorithms researcher familiar with isomorphism testing, canonical forms and parameterized running times",
+    "text": "Each question specifies what the algorithm sees and what would count as separating two graphs. The circulant problem promises a cyclic structure on only one side. The smoothing problem gives the algorithm just the final graph and asks for a failure bound uniform in the host. The design problem isolates the first binary rank at which the projective triple system loses uniqueness. The layout problem requires an exact adjacency word shared by isomorphic inputs, which is more than finding one optimal layout. The spectral question measures refinement dimension in the number of vertices after any gadgets have been added. Conclusions about a refinement method on these restricted inputs do not establish worst-case complexity for general graph isomorphism. The index and focused searches yielded no exact match for the five formulations. The accompanying sources identify nearby theorems and the distinctions that an independent novelty review would need to test."
+  },
+  "started": "2026-12-12T15:15:22Z",
+  "finished": "2026-12-12T15:22:34Z",
+  "candidates": [
+    {
+      "question": "Is there an absolute k such that k-dimensional Weisfeiler–Leman refinement identifies every simple undirected circulant on p^a q^b vertices, for distinct primes p and q and positive integers a and b, against every finite simple graph?",
+      "alternatives": [
+        "Is absolute Weisfeiler–Leman dimension bounded on undirected circulants whose orders have exactly two distinct prime divisors?",
+        "Can a fixed tuple dimension separate every circulant of order p^a q^b from every nonisomorphic simple graph, including graphs that are not circulants?"
+      ],
+      "domain": "Computer science - graph identification and finite model theory",
+      "motivation": "Three-dimensional refinement identifies prime-power circulants. For two prime divisors, a known bound against other circulants grows with the exponents. It leaves open whether an absolute bound works against arbitrary comparison graphs.",
+      "presuppositions": [
+        "A circulant is a Cayley graph on the cyclic group with an inverse-closed connection set excluding zero. No cyclic order or generating set is supplied.",
+        "Only one input graph has the promise. Graphs are identified by comparing stable k-tuple color multiplicities with consistent color names.",
+        "The same k must work for all choices of both primes and exponents."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information bounded-size vertex tuples preserve about adjacency in cyclic graphs with two prime divisors.",
+        "deletion_test": "The cyclic adjacencies and the indistinguishability relation on finite graphs would be the same if the literature and all implementations disappeared.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "A uniform bound gives one polynomial-time refinement test whenever one graph meets this arithmetic promise. An unbounded family would identify a limit of this method even though circulants admit other isomorphism algorithms."
+        }
+      ],
+      "derivation": "Empty cell. Add a second prime to the prime-power identification theorem and allow arbitrary exponents, preserving the original one-sided comparison.",
+      "seed_source": {
+        "id": "doi:10.5802/alco.315",
+        "first_author": "Ponomarenko",
+        "year": 2023,
+        "title": "On the WL-dimension of circulant graphs of prime power order"
+      },
+      "closest_result": {
+        "id": "arxiv:2406.15822",
+        "first_author": "Wu",
+        "year": 2024,
+        "title": "On the Weisfeiler-Leman dimension of circulant graphs"
+      },
+      "lower_bound_source": {
+        "id": "doi:10.37236/14534",
+        "first_author": "Wu",
+        "year": 2026,
+        "title": "A Lower Bound for the Weisfeiler-Leman Dimension of Circulant Graphs"
+      },
+      "what_counts_as_an_answer": "Prove one bound independent of p, q, a and b, or give, for every k, a promised circulant and a nonisomorphic graph indistinguishable by k-WL. One possible approach tests whether cyclic prime-power sections can be consistently matched over their two-dimensional subgroup lattice.",
+      "novelty_limit": "The relative upper bound counts prime factors with multiplicity. The known lower-bound construction uses more than two distinct primes. Neither yields the absolute two-prime statement."
+    },
+    {
+      "question": "As even n tends to infinity, does stable two-dimensional Weisfeiler–Leman refinement distinguish every vertex of H △ R with probability 1 − o(1), uniformly over deterministic simple graphs H on [n], when R is an independent, uniformly random simple cubic graph on [n]?",
+      "alternatives": [
+        "Does the maximum over hosts of the probability of a repeated diagonal pair color tend to zero after toggling the edges of a uniformly random cubic graph?",
+        "For every sequence of fixed hosts of increasing even order, do the stable diagonal 2-WL colors canonically label their vertices after exactly three incident pairs per vertex are toggled at random in this model?"
+      ],
+      "domain": "Computer science - smoothed analysis of graph isomorphism",
+      "motivation": "Random cubic graphs alone typically have distinct distance profiles. Perturbation results for arbitrary hosts use independently chosen edges or extra canonical-labeling steps. A cubic perturbation gives every vertex the same number of toggles and removes independence among these choices.",
+      "presuppositions": [
+        "The host H is chosen before R. Symmetric difference toggles all 3n/2 edges of R, and the algorithm sees only the resulting uncolored graph.",
+        "Pair refinement starts from equality, adjacency and nonadjacency and updates a pair using the multiset of paired colors through each intermediate vertex.",
+        "Distinguishing every vertex means that all diagonal pairs (v,v) have different stable colors. Uniformity requires the maximum failure probability over H to tend to zero."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how often an isomorphism-invariant partition separates the vertices of a perturbed graph.",
+        "deletion_test": "The distribution of a uniform cubic graph, edge toggling and the stable partition determine the probability without any code or publication.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "A positive result gives a polynomial-time canonical vertex order on typical perturbed instances of every fixed host. A negative result identifies hosts where this particular inexpensive refinement cannot supply such an order. Independent perturbations do not decide isomorphism of the original hosts."
+        }
+      ],
+      "derivation": "Presupposition inversion. Begin with the distinct vertex profiles of a typical cubic graph and toggle its edges on an arbitrary fixed background.",
+      "seed_source": {
+        "id": "doi:10.1016/S0304-0208(08)73545-X",
+        "first_author": "Bollobás",
+        "year": 1982,
+        "title": "Distinguishing Vertices of Random Graphs"
+      },
+      "closest_result": {
+        "id": "arxiv:2410.06095",
+        "first_author": "Anastos",
+        "year": 2024,
+        "title": "Smoothed analysis for graph isomorphism"
+      },
+      "what_counts_as_an_answer": "Bound the worst-host probability of a diagonal color collision by o(1), or exhibit a sequence of hosts and an infinite subsequence with collision probability bounded below. Degree-preserving switches in the random cubic graph give one route to analyzing the dependent toggles.",
+      "novelty_limit": "Cubic inputs with an empty host and independent-edge perturbations are close precedents. Fixing the perturbation degree does not fix the resulting graph's degree. The claim asks what unassisted pair refinement detects."
+    },
+    {
+      "question": "For v = 2^m − 1 and m ≥ 4, is there a deterministic v^{O(1)}-time isomorphism test for the point–block incidence graphs of Steiner triple systems whose block incidence vectors have rank v − m + 1 over the two-element field?",
+      "alternatives": [
+        "At the first binary rank above the minimum for this order, can two explicitly listed Steiner triple systems be tested for isomorphism in polynomial time?",
+        "If the orthogonal complement of the triple-vector span on 2^m − 1 points has dimension m − 1, can a point relabeling between two block sets be recognized in 2^{O(m)} time?"
+      ],
+      "domain": "Computer science - isomorphism of finite incidence structures",
+      "motivation": "At minimum binary rank there is only the projective design up to isomorphism. One rank higher, the number of isomorphism types grows exponentially. The dual code gives coordinates up to an unknown change of basis, so equality of the codes alone cannot decide whether the triple sets match.",
+      "presuppositions": [
+        "Every unordered pair of distinct points belongs to exactly one triple. A block vector has a 1 in the three point positions of its triple.",
+        "Both inputs have the stated rank; no coordinates or correspondence are supplied. The incidence graph has one vertex per point and one per block, joined by incidence.",
+        "The exponent is independent of m. For m ≥ 4 the point degree (v − 1)/2 is different from the block degree 3."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the complexity of identifying finite triple systems under an arbitrary relabeling of their points.",
+        "deletion_test": "Rank, incidence, permitted bijections and the asymptotic cost of computing equivalence are properties of the mathematical problem irrespective of catalogues or software.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "special case",
+          "how": "A polynomial test would resolve GI on an infinite family of simple incidence graphs with many distinct isomorphism types. The different point and block degrees make the reduction exact without giving the algorithm a labeling or a partition."
+        }
+      ],
+      "derivation": "Pattern continuation. Move from the unique minimum-rank design to the first stratum containing exponentially many distinct types.",
+      "seed_source": {
+        "id": "doi:10.1006/jcta.2000.3161",
+        "first_author": "Tonchev",
+        "year": 2001,
+        "title": "A Mass Formula for Steiner Triple Systems STS(2ⁿ−1) of 2-Rank 2ⁿ−n"
+      },
+      "what_counts_as_an_answer": "Give a uniform polynomial-time decision algorithm and a proof for all promised inputs, or establish a lower bound ruling one out. A route to investigate is whether invariants of the triple choices modulo swaps inside the coordinate fibers can avoid enumerating the full group of changes of basis.",
+      "novelty_limit": "Enumeration and counting results concern precisely this rank. A mass formula and equivalence of the block spans do not give a polynomial-time decision procedure on a pair of systems. Failure of one invariant would only rule out that approach."
+    },
+    {
+      "question": "Can a deterministic algorithm compute the lexicographically least adjacency word among all minimum-width linear rank layouts of an n-vertex simple graph in f(k)n^C bit operations, for some computable f and absolute C, where k is the graph's linear rank-width?",
+      "alternatives": [
+        "Is computing this specified canonical adjacency word fixed-parameter tractable in linear rank-width?",
+        "Given only a graph, can one optimize its adjacency encoding over all layouts attaining minimum binary cut-rank width with a polynomial exponent independent of that width?"
+      ],
+      "domain": "Computer science - parameterized canonization and graph decompositions",
+      "motivation": "An optimal linear rank layout can already be found in fixed-parameter time. Two isomorphic inputs may receive different optimal layouts. Minimizing the adjacency word over tied layouts would remove the ambiguity, but finding one optimal layout does not perform that minimization.",
+      "presuppositions": [
+        "For an ordering v1,...,vn, use the maximum binary matrix rank of adjacency across its prefix cuts as the width. Linear rank-width is the minimum over all orderings.",
+        "For j from 2 through n, append the bits for adjacency of vj to v1,...,v(j−1), in that order; compare words with 0 before 1. Output n alongside the word, including when it is empty.",
+        "No layout is supplied. A unique output word is required; multiple orders may realize the same word."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the computational complexity of an invariant extremum over graph layouts defined by adjacency and binary rank.",
+        "deletion_test": "The optimal width and least word remain determined by the graph, and the existence of a uniform algorithm is independent of which algorithms have been written down.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "Equality of graph orders and these exact words decides isomorphism. The requested running time would give a uniform parameterized isomorphism test. Hardness for this particular extremum would only constrain this route to canonization."
+        }
+      ],
+      "derivation": "Symmetry and its breaking. Replace arbitrary choices in a minimum-width ordering by an extremum whose value agrees across all relabelings.",
+      "seed_source": {
+        "id": "arxiv:1507.02184",
+        "first_author": "Jeong",
+        "year": 2015,
+        "title": "The \"art of trellis decoding\" is fixed-parameter tractable"
+      },
+      "closest_result": {
+        "id": "arxiv:1901.10330",
+        "first_author": "Grohe",
+        "year": 2019,
+        "title": "Canonisation and Definability for Graphs of Bounded Rank Width"
+      },
+      "what_counts_as_an_answer": "Prove a single algorithm computes the specified minimum with the stated running time, or rule out such a bound. An approach is to ask which partial optimal layouts can be merged in a dynamic program while preserving the least extendible adjacency prefix. A conditional hardness result must name its assumption.",
+      "novelty_limit": "Known construction of one optimal layout and known canonization at each fixed rank-width do not by themselves establish a uniform bound for this specified word."
+    },
+    {
+      "question": "Do there exist a constant c with 0 < c < 1 and infinitely many orders n for which two nonisomorphic unweighted simple graphs on n vertices, both with n distinct adjacency eigenvalues, remain indistinguishable by stable floor(cn)-dimensional Weisfeiler–Leman refinement?",
+      "alternatives": [
+        "Can simple adjacency spectrum coexist with a linear lower bound, in the final number of vertices, on the tuple dimension needed to separate two uncolored graphs?",
+        "Does the maximum separating dimension for pairs of nonisomorphic n-vertex simple-spectrum graphs have a positive limit superior after division by n?"
+      ],
+      "domain": "Computer science - graph spectra and limits of combinatorial isomorphism tests",
+      "motivation": "There are unweighted simple-spectrum examples at every fixed refinement dimension. A related linear lower bound uses a weighted or multigraph encoding. A construction that adds many vertices to distinguish eigenvalues can make the required dimension small relative to the final order.",
+      "presuppositions": [
+        "Both graphs are finite, loopless, undirected and uncolored, and have 0–1 adjacency matrices with no repeated eigenvalue.",
+        "Dimension is measured by standard tuple refinement to stability and n is the order after all graph constructions.",
+        "For the alternative extremal formulation, the maximum is zero if no nonisomorphic pair exists at order n."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the extremal tuple dimension of graphs subject to a spectral constraint.",
+        "deletion_test": "The adjacency eigenvalues and stable tuple colors of two graphs depend only on their edge sets, including in the absence of any published algorithm.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "A positive answer would isolate a linear limitation of refinement on a class that already has polynomial-time isomorphism algorithms. A negative answer would prove a sublinear bound on the separating dimension for this class, without establishing a constant bound or a new polynomial-time algorithm."
+        }
+      ],
+      "derivation": "Limits. Replace 'larger than every fixed dimension' by a bound relative to the number of vertices in the finished, unweighted graphs.",
+      "seed_source": {
+        "id": "arxiv:2610.09042",
+        "first_author": "Maehara",
+        "year": 2026,
+        "title": "Distinguishing graphs with simple spectrum by homomorphism counts"
+      },
+      "what_counts_as_an_answer": "Supply a simple-spectrum pair family and prove a lower bound linear in final graph order, or prove an o(n) upper bound uniform over all nonisomorphic pairs with the promise. For constructions based on parity gadgets, both the indistinguishability proof and the vertex cost of enforcing distinct eigenvalues matter.",
+      "novelty_limit": "Unbounded dimension does not determine its rate of growth. The lower bound sought is about one family of tests and would be compatible with the known polynomial-time algorithms under a simple-spectrum promise.",
+      "closest_result": {
+        "id": "arxiv:2605.23446",
+        "first_author": "Hordan",
+        "year": 2026,
+        "title": "Weisfeiler-Leman Is Incomplete on Simple Spectrum Graphs, so Canonicalize Them"
+      }
+    }
+  ]
+}
