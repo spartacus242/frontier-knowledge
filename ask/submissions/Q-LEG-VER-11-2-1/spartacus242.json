@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-11-2-1",
+ "handle": "spartacus242",
+ "statement_sha256": "1603c13035ef4d839c9e53108abbfc4b85ae96c7671c973bd07dc693575dc6e8",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T18:18:04Z",
+ "finished": "2026-12-12T18:19:01Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "The fraction of vessels scored as air-filled fell as the stem froze.",
+     "why": "The paper, the claim under check and the verdict 'Supports' are not stated, and the sentence is given before the reader knows why a fall in air-filled vessels during freezing matters. The paper's own statement of the cause, quoted in the record, that the decrease was induced by the entry of ice into air-filled vessels, is not in the explanation."
+    },
+    {
+     "quote": "They leave the phase of the material at the instant it crossed the wall unresolved.",
+     "why": "This is a careful point made too briefly. It means that an image of ice inside a formerly air-filled vessel cannot show whether what entered was liquid sap that then froze or ice itself, and 'the wall' is the wall between vessels. A reader has to reconstruct both."
+    },
+    {
+     "quote": "Figure 5 tracks the stem over time by growth ring.",
+     "why": "The three figure sentences say what each figure is organised by and not what it shows; the findings the research record took from them, bubbles in frozen vessels and embolism after thaw that comes sooner in wider vessels, are neither confirmed nor denied in the explanation or the note."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the typeset article at the publisher and the authors' archived manuscript, and cites the introduction, methods, results with Figures 5 to 7, discussion and conclusion; it quotes 'Longitudinal observation of the vessels showed that this decrease in embolism was induced by the entry of ice into air-filled vessels.' It found 'Supports'. Its note says the paper reports ice in previously air-filled silver birch vessels and discusses air seeding through pits as a possible route of spread; the images locate ice and gas within vessel lumens; and they do not trace gas from an identified donor to a recipient or compare the fates of water-filled vessels by the starting state of their neighbours. The explanation agrees with the note and adds that the fraction of air-filled vessels fell during freezing, that longitudinal images showed ice and gas mixed in some lumens, what Figures 5, 6 and 7 are organised by, and the caution about the phase of what crossed the wall. It does not address the imaging resolution, freezing rate or timing of bubbles and embolism that the research record also cited."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant hydraulics researcher interpreting X-ray microtomography of freeze–thaw embolism in birch",
+  "text": "This unit reviews how a source check explained itself. The question under study: during slow freezing of silver birch stems, can a vessel that is already gas-filled take up gas released from the sap of a water-filled neighbour and so lower that neighbour's risk of embolism on thaw? The research record cited Charra-Vaskou and co-authors (Journal of Experimental Botany 2023) as the nearest prior: the same species and the imaging the question needs. It claimed that birch branches were frozen and imaged by synchrotron and bench micro-CT; that bubbles form during freezing and embolism develops after thaw, sooner in wider vessels; that air-filled conduits are treated as a possible source of air for spread; that ice was seen entering air-filled vessels; and that the paper does not sort water-filled vessels by the state of their neighbour or follow gas from one vessel to the next. The checker read the published article and the archived manuscript and returned 'Supports'. By its record, the authors followed a stem through freezing and thawing, and the fraction of vessels scored as air-filled fell as the stem froze. The paper attributes that fall to ice entering air-filled vessels, on the evidence of longitudinal images, and some lumens held a mixture of ice and gas; one figure shows ice protruding into gas voids. The checker adds a caution that bears directly on the question. Finding ice in a vessel that was air-filled is consistent with liquid sap being pushed in and freezing there, and the images cannot tell whether what crossed the wall between vessels was liquid or ice. Either way the content of an old gas-filled vessel changes during freezing for a reason that is not gas uptake, which is exactly what makes the question's proposed gas transfer hard to isolate by volume. On spread, the authors discuss air seeding through pits across successive freeze-thaw cycles as a possibility. The checker points out that testing it would need an identified source vessel and gas followed into a connected neighbour, and that the counts and images reported do not do that; results are organised by growth ring over time and by vessel diameter, not by pairs of neighbours. So the two things the question most needs, the fate of a water-filled vessel as a function of its neighbour's state and a trace of gas between vessels, are absent from this paper, as the research record said. The checker's record does not mention the timing of bubbles and embolism, the voxel sizes or the freezing rate, so I cannot say from it whether those details of the research record were checked. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and its caution about what crossed the wall is valuable, but it does not name the paper, the claim or the verdict, lists figures without their results, and compresses its main point, so I marked it partly clear and faithful."
+ }
+}
