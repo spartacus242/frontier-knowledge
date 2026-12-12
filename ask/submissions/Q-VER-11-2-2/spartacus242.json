@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-2-2",
+  "handle": "spartacus242",
+  "statement_sha256": "9ae20eba0f653a41505f942609cdefbf551e96fe184844d4d94703f2f132d733",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1692992,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A xylem hydraulics specialist evaluating the destination of gas released during conifer freezing",
+    "text": "The investigators measured CO₂ leaving short stem sections on three Scots pine and three Norway spruce saplings. They also sampled a bark patch on one mature Scots pine through repeated field freezes. A model separated the laboratory burst from respiration and estimated that the burst accounted for 27–96% of the CO₂ present before freezing. In the proposed mechanism, ice concentrates dissolved gas ahead of the freezing front. Gas can then diffuse from the sap into air spaces between conduits, leaving less available for bubbles. Some CO₂ may remain in those spaces until thaw. Each cuvette combined fluxes across many conduits. The measurements therefore leave open whether gas passed into an already embolized neighbour and whether its departure protected the water-filled conduit from embolism."
+  },
+  "started": "2026-12-12T07:45:15Z",
+  "finished": "2026-12-12T07:47:22Z",
+  "maintainer_trial": true,
+  "access_route": "Publisher's full text at https://academic.oup.com/aob/article/114/8/1711/209090 and open article PDF at https://academic.oup.com/aob/article-pdf/114/8/1711/17069468/mcu190.pdf.",
+  "locus": "Laboratory and field Methods, pp. 1712–1714; Table 1 and Figs. 1–3 (measured stem-surface CO₂ flux and model estimates); Discussion, pp. 1716–1717, especially the subsection on bubble formation during freezing.",
+  "opened": true,
+  "quote": "diffusion of the dissolved gases out from the conduit to air spaces inside the stem and bubble nucleation.",
+  "finding": "Partly",
+  "note": "The source proposes the gas-escape mechanism described in the record. Its cuvettes sampled a length of sapling stem or a bark patch on a mature tree. The CO₂ burst was measured at the surface. The route through air spaces, and the corresponding reduction in gas available for bubbles, were inferred. Escape to the atmosphere does not exclude temporary storage within the stem or transfer to an adjacent embolized conduit.",
+  "citation": {
+    "id": "doi:10.1093/aob/mcu190",
+    "first_author": "Lintunen",
+    "year": 2014,
+    "title": "Bursts of CO2 released during freezing offer a new perspective on avoidance of winter embolism in trees"
+  }
+}
