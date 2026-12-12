@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-1-1",
+  "handle": "spartacus242",
+  "statement_sha256": "900c962286f1a963a3e74f0e04f6c224687596f8d8b0278b1a27f91816fba602",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1780269,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant circadian physiologist evaluating the evidence for tissue-specific control of night-time starch use",
+    "text": "Under constant light, disrupting the vascular clock changed the rhythm of TOC1 expression in both the vasculature and the mesophyll of Arabidopsis cotyledons. When the mesophyll clock was disrupted, vascular TOC1 continued to oscillate. Those reciprocal observations establish the direction of influence under the conditions tested. The paper also reports tissue differences in the timing of gene expression. It did not set a defined phase offset between two functioning clocks. Under long days, the authors measured FLOWERING LOCUS T expression and counted leaves when the first flower opened. Their analysis of a starch box concerned a promoter sequence. Whether a phase difference between these clocks changes how much starch is consumed during the night remains open."
+  },
+  "started": "2026-12-12T05:45:13Z",
+  "finished": "2026-12-12T05:47:57Z",
+  "maintainer_trial": true,
+  "access_route": "Full author manuscript via Universitat Politècnica de València's RiuNet repository, including Methods and figure legends: https://riunet.upv.es/server/api/core/bitstreams/6852be08-36d7-4d6d-86cf-773a9772de1e/content",
+  "locus": "Fig. 1 and tissue-isolation Methods (cotyledons); Fig. 4b–d and accompanying Results (clock perturbations, FT and flowering); Extended Data Figs. 5d–e and 6 (expression phase and promoter motifs).",
+  "opened": true,
+  "quote": "Thus, at least in this condition, asymmetric dominance of the vasculature clock over the mesophyll clock was revealed.",
+  "finding": "Supports",
+  "note": "The authors perturbed each tissue clock in turn and observed expression rhythms in both. They did not impose a defined phase difference between functioning clocks. The tissue assays used cotyledons, and flowering was scored in whole plants. The starch box in Extended Data Fig. 6 is a DNA motif. The paper reports no measurement of starch content or its decline overnight.",
+  "citation": {
+    "id": "doi:10.1038/nature13919",
+    "first_author": "Endo",
+    "year": 2014,
+    "title": "Tissue-specific clocks in Arabidopsis show asymmetric coupling"
+  }
+}
