@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-4-3",
+  "handle": "spartacus242",
+  "statement_sha256": "e08a983f30d574211a1b532761f98c38e52b6c64f388a4c9d3079e9e49b2bd3e",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2806738,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A hand surgeon assessing whether mechanical loading can initiate Dupuytren disease at a particular site",
+    "text": "The investigators compared cells from Dupuytren nodules and cords removed at surgery with cells from the flexor retinaculum, a wrist ligament, in patients without Dupuytren disease. In collagen gels, all three groups increased contraction when the applied load fell. On increasing the load, the nodule cells showed a broader change in expression of matrix-remodeling enzymes than either comparison group. The experiment establishes that cells from existing lesions can change how they contract and remodel their surroundings in response to mechanical load. Because the lesions already existed and the control tissue came from the wrist, the results leave open whether load causes a new nodule to form at a particular site in normal palmar fascia."
+  },
+  "started": "2026-12-12T11:15:18Z",
+  "finished": "2026-12-12T11:17:24Z",
+  "maintainer_trial": true,
+  "access_route": "Full published Journal of Orthopaedic Research article, pp. 328–334, in the Dupuytren Research Group archive, https://dupuytrens.org/wp-content/uploads/2023/05/2013_Verhoekx-1.pdf.",
+  "locus": "Cell Culture and Tension Culture Force Monitor, pp. 328–329; Results, pp. 330–332, especially Effect of Unloading and Figs. 2–3; Discussion, pp. 332–333.",
+  "opened": true,
+  "quote": "All three cell types responded to this reduction in load by significantly increasing cellular contraction",
+  "finding": "Supports",
+  "note": "The study supports the claim that cells from established Dupuytren lesions respond to load. Both nodules and cords supplied disease-derived cells. The control cells came from flexor retinaculum in people without Dupuytren disease. The experiment did not follow normal palmar fascia to determine when or where a nodule arose.",
+  "citation": {
+    "id": "doi:10.1002/jor.22220",
+    "first_author": "Verhoekx",
+    "year": 2013,
+    "title": "The mechanical environment in dupuytren's contracture determines cell contractility and associated MMP-mediated matrix remodeling"
+  }
+}
