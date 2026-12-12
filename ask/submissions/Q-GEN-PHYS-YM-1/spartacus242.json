@@ -1,0 +1,221 @@
+{
+  "unit": "Q-GEN-PHYS-YM-1",
+  "handle": "spartacus242",
+  "statement_sha256": "5106d62de05efcd5271f0b3f7e2cc5d2572c62d299218e45f378310eab9bffd6",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex desktop with three fresh contributor sessions",
+  "fresh_context": true,
+  "tokens": 9009830,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A mathematical physicist or lattice gauge theorist familiar with spectral measures and finite-volume spectroscopy",
+    "text": "A mass gap requires a positive lower bound on every physical excitation above the vacuum. I looked for smaller questions that pick out one measurable consequence or one step in controlling a limit. In SU(3), the trace spectral moment asks how much low-mass weight could hide beneath a visible glueball pole. The thermal subtraction asks which activation energy survives after the scalar’s independently measured response to the vacuum angle cancels its ideal-gas contribution. In a strong-coupling SU(2) box the twist costs a known surface energy in the vacuum. The question is whether a wrapping surface still affects the excitation after subtracting that vacuum. In G₂, two different screened sources provide three ways to test for exchange of the same scalar. The rectangular SU(2) compactification asks whether lifting a flux degeneracy changes the size or existence of a weakly bound neutral pair. Each supplies a falsifiable rate, inequality or residue relation. The limiting assumptions differ substantially. A correlator can miss a state with negligible overlap, strong bare coupling does not control the four-dimensional continuum limit, and a compactified binding estimate need not persist as the compact directions grow. The seed papers and ledger search motivate the five questions. Their novelty remains for independent literature and adversarial review."
+  },
+  "started": "2026-12-12T19:45:26Z",
+  "finished": "2026-12-12T19:53:06Z",
+  "candidates": [
+    {
+      "headline": "How much scalar spectral weight can lie below the observed glueball?",
+      "question": "In the zero-temperature continuum SU(3) Yang–Mills vacuum at θ = 0, does the lightest observed scalar glueball pole contribute more than half the inverse-cubic moment of the connected stress-tensor trace spectral measure?",
+      "alternatives": [
+        "Let dρ(s) be the connected Källén–Lehmann measure of Θ = Tᵐₘ in invariant mass squared s, and let Z be the atom at the measured scalar mass squared M². Is ∫_{[0,∞)∖{M²}} s⁻³ dρ(s) < Z/M⁶?",
+        "Would removing the observed scalar pole reduce this positive dispersive moment by more than the entire remaining contribution, counting an infrared divergence as a negative answer?"
+      ],
+      "domain": "Physics - spectral theory of Yang–Mills fields",
+      "motivation": "The dispersive trace sum rule gives a way to integrate all scalar states with a weight that emphasizes low masses. Independent lattice matrix elements give access to the weight of the particular glueball pole. Their ratio asks how much of that infrared response the glueball actually carries.",
+      "presuppositions": [
+        "Use one infinite-volume continuum vacuum of four-dimensional pure SU(3) with a positive connected spectral measure and a stable scalar pole of nonzero trace residue. The connected correlator removes the vacuum atom.",
+        "Use the same renormalized trace operator for the pole and the full measure. Local contact polynomials have no dispersive weight. A massless physical atom or a divergent remainder makes the strict inequality false."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the trace of the stress tensor distributes positive spectral weight over invariant masses.",
+        "deletion_test": "The spectral weights are matrix elements in the vacuum and continue to define the inequality in the absence of any literature.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "would bound",
+          "how": "A positive answer bounds ρ([0,ε²]) by Z(ε/M)⁶ for every 0 < ε < M. This constrains possible hidden low-energy scalar weight while leaving the mass threshold itself and other channels open."
+        }
+      ],
+      "possible_approach": "Determine M and its pole residue independently. Bound the full moment using the contact-subtracted dispersive sum rule or its separated-point Euclidean representation. Control the short-distance tail and the infrared remainder when comparing twice the pole moment with the total.",
+      "sources": [
+        {
+          "id": "arxiv:1703.01239",
+          "first_author": "Prochazka",
+          "year": 2017,
+          "title": "On the Flow of Box R Weyl-Anomaly"
+        },
+        {
+          "id": "arxiv:0808.3151",
+          "first_author": "Meyer",
+          "year": 2008,
+          "title": "Glueball matrix elements: a lattice calculation and applications"
+        }
+      ]
+    },
+    {
+      "headline": "Does subtracting the scalar thermal response expose the tensor mass?",
+      "question": "In four-dimensional continuum pure SU(3) at θ = 0, does the residual R(T) = χₜ(T) − χₜ(0) − [m₀″(0)/m₀(0)] I(T) decay at low temperature with exponential rate equal to the lightest tensor glueball mass?",
+      "alternatives": [
+        "Is −lim_{T→0} T log(|R(T)|/m₀⁴) = m₂, where m₀ and m₂ are independently measured scalar and tensor pole masses at θ = 0?",
+        "After cancelling the lightest scalar contribution to the thermal shift in topological susceptibility using the trace anomaly, is the leading surviving activation energy the tensor mass?"
+      ],
+      "domain": "Physics - thermodynamics and topology of gauge theories",
+      "motivation": "A free relativistic species has pressure T⁴F(m/T), so its trace anomaly I equals −m∂ₘP. If its mass is even in θ, its contribution to the susceptibility shift is −m″∂ₘP. The scalar contribution therefore cancels with a coefficient determined at zero temperature. Existing mass-curvature and glueball-gas studies motivate testing what survives in the interacting theory.",
+      "presuppositions": [
+        "χₜ(T) is the second θ derivative of the free-energy density. At θ = 0 use P(T) = f(0,0) − f(T,0) and I(T) = T dP/dT − 4P. Derivatives of m₀ are with respect to θ.",
+        "Take infinite spatial volume and the continuum limit at fixed T before cooling. Assume a CP-invariant vacuum smooth near θ = 0 and identifiable positive scalar and tensor masses. The lightest scalar has an independently determined curvature.",
+        "An identically zero low-temperature residual has infinite rate. A different rate or absence of a limit falsifies the proposed equality."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which excitations carry the thermal response to topological angle once the scalar contribution cancels.",
+        "deletion_test": "The pressure, vacuum-angle sensitivity and spectrum are properties of the equilibrium theory. Their limiting relation would survive removal of every measurement protocol.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "evidence",
+          "how": "Identifying a second mass scale in this bulk response would cross-check the scalar and tensor spectrum using independent thermodynamic data. Softer states with a cancelling response can remain invisible."
+        }
+      ],
+      "possible_approach": "Measure the scalar curvature independently of thermal data. Compare the residual slope with the tensor mass while propagating the uncertainty in the subtraction. A tiny curvature error restores a scalar exponential at sufficiently small T. Check for a vanishing tensor coefficient and for lower multiparticle contributions.",
+      "sources": [
+        {
+          "id": "arxiv:2402.03096",
+          "first_author": "Bonanno",
+          "year": 2024,
+          "title": "The θ-dependence of the Yang-Mills spectrum from analytic continuation"
+        },
+        {
+          "id": "doi:10.1140/epjc/s10052-023-11557-0",
+          "first_author": "Trotti",
+          "year": 2023,
+          "title": "Thermodynamics of the glueball resonance gas"
+        }
+      ]
+    },
+    {
+      "headline": "Can a winding sheet shift a scalar excitation after vacuum subtraction?",
+      "question": "For every sufficiently small fixed Wilson coupling parameter β > 0 in four-dimensional SU(2) lattice gauge theory, is the area exponent of the scalar gap difference between cubic magnetic twists (1,1,1) and (0,0,0) equal to the fundamental string tension?",
+      "alternatives": [
+        "In lattice units on an infinite time lattice and a spatial box of n³ sites, does −lim_{n→∞} n⁻² log |M₁₁₁(n) − M₀₀₀(n)| = σ_F(β)?",
+        "Does the twist-dependent part of the lowest neutral cubic-scalar excitation above its own vacuum survive with the same area cost as a fundamental sheet wrapping the box?"
+      ],
+      "domain": "Physics - strong-coupling lattice gauge theory",
+      "motivation": "Münster derived the fundamental string-tension coefficient for the vacuum vortex free energy in the strong-coupling expansion. That calculation supplies the cost of a wrapping sheet. In an excitation energy, a sheet far from the scalar insertion also appears in the vacuum energy and cancels. Twisted-box glueball simulations provide a separate spectral observable to compare.",
+      "presuppositions": [
+        "Set the lattice spacing to one, with infinite lattice time at each n, no matter, and isotropic plaquette coupling β in the convergence region near zero.",
+        "The three bits specify the spatial magnetic fluxes through the coordinate planes. M is the lowest nonvacuum transfer energy above the vacuum in the zero-momentum, zero-electric-flux, parity-even trivial cubic representation. Equal twist bits preserve cubic symmetry.",
+        "σ_F is the infinite-lattice planar fundamental Wilson-loop string tension at this same β. Assign −log 0 = +∞. The large-n rate and noncancellation are being tested."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how magnetic boundary conditions affect the energy required to excite a neutral scalar above the vacuum.",
+        "deletion_test": "The transfer eigenvalues and Wilson-loop area cost are defined directly by the lattice action and boundary conditions.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "method",
+          "how": "An equality would quantify the finite-size error produced by magnetic twisting in one controlled neutral-gap calculation. A different rate would identify a limit of using the vacuum sheet cost to control an excited sector."
+        }
+      ],
+      "possible_approach": "In a convergent transfer-matrix or polymer expansion isolate connected wrapping surfaces meeting the scalar excitation. An upper bound on their absolute sum gives only one side of the rate. Show a surviving contribution at the predicted rate after both vacuum and flux-sector subtractions, or exhibit a cancellation.",
+      "sources": [
+        {
+          "id": "doi:10.1016/0550-3213(81)90153-X",
+          "first_author": "Münster",
+          "year": 1981,
+          "title": "High-temperature expansions for the free energy of vortices and the string tension in lattice gauge theories"
+        },
+        {
+          "id": "doi:10.1016/0550-3213(89)90272-1",
+          "first_author": "Stephenson",
+          "year": 1989,
+          "title": "Glueball masses and the string tension in SU(2) lattice gauge theory with twisted boundary conditions"
+        }
+      ]
+    },
+    {
+      "headline": "Which glueball mediates the residual force in centerless G₂?",
+      "question": "In the zero-temperature four-dimensional continuum pure G₂ theory, do the spin-averaged residual static potentials between gluon-screened sources in representations R,S ∈ {7,14} have a common leading term −g_R g_S exp(−mₛr)/(4πr), with both couplings nonzero and mₛ the independently measured lightest vacuum scalar mass?",
+      "alternatives": [
+        "After subtracting isolated screening-cloud energies, do all three potentials have a nonzero Yukawa tail at the scalar pole mass and a rank-one matrix of leading residues?",
+        "If C_RS = −lim_{r→∞} 4πr exp(mₛr) U_RS(r), are the limits finite with C₇₇ and C₁₄,₁₄ positive and C₇,₁₄² = C₇₇ C₁₄,₁₄?"
+      ],
+      "domain": "Physics - screening and mass generation in exceptional gauge groups",
+      "motivation": "Both representations can be screened by gluons despite their different screening clouds. String breaking for both has been resolved in three-dimensional simulations. Four-dimensional intermediate-distance string tensions and general spectral arguments for forces between color singlets leave open what dominates the long-distance force in these three channels.",
+      "presuppositions": [
+        "Use a θ = 0 vacuum, infinite volume, and fixed physical separation in taking the continuum limit. Assume identifiable isolated lowest screening multiplets and a lightest massive scalar vacuum pole.",
+        "U_RS is the centroid of the energy levels tending to the product of those two multiplets, weighted by degeneracy, minus the two isolated source energies in the same regularization. Take r large after this subtraction. This average resolves the ambiguity from spin splittings.",
+        "The couplings are real constants independent of r. Both the identity of the leading exchange and its nonzero coupling to each type of source are part of the question."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the particle mediating long-range interactions between two species of screened color sources.",
+        "deletion_test": "The energy shift between two screened sources is a property of the theory at fixed separation, regardless of how one infers it.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "evidence",
+          "how": "A common positive vacuum mass in all three forces would connect local scalar spectroscopy to screening in a compact simple group with trivial center. A different leading exchange would identify an infrared sector that the static-force argument has to account for."
+        }
+      ],
+      "possible_approach": "Resolve screened levels with source-cloud operators and extract their centroids. Determine the scalar mass separately from vacuum correlators. Fit the three large-distance shifts jointly and test the residue determinant, both diagonal amplitudes, and competing threshold tails.",
+      "sources": [
+        {
+          "id": "arxiv:1006.2305",
+          "first_author": "Wellegehausen",
+          "year": 2010,
+          "title": "Casimir Scaling and String Breaking in G(2) Gluodynamics"
+        },
+        {
+          "id": "doi:10.1103/PhysRevD.92.096007",
+          "first_author": "Giordano",
+          "year": 2015,
+          "title": "Remarks on the static dipole-dipole potential at large distances"
+        }
+      ]
+    },
+    {
+      "headline": "Does a rectangular torus change the weak binding power?",
+      "question": "For continuum pure SU(2) on ℝ² × T² at θ = 0 with one unit of magnetic flux through a rectangular torus of sides L and L/2, does the lightest center-neutral scalar bound state at the lowest two-torelon threshold have binding B(L) satisfying 0 < lim_{LΛ→0} L B(L)/g_MSbar(1/L)⁸ < ∞?",
+      "alternatives": [
+        "After the continuum limit at fixed L, does lifting the square-torus flux-channel degeneracy leave a binding energy proportional to the eighth power of the running coupling divided by L?",
+        "With B set to zero if this scalar pole is absent, does its dimensionless binding divided by g_MSbar(1/L)⁸ tend to a strictly positive finite constant as both compact circumferences shrink at fixed ratio 2:1?"
+      ],
+      "domain": "Physics - weak-coupling compactification of gauge theories",
+      "motivation": "Misumi finds binding on a square twisted lattice torus at fixed lattice width. Two different winding-flux channels there have equal free thresholds. A rectangle separates their thresholds already in the free spectrum. Virtual transitions then compete with elastic corrections in the lower channel, and the sign of the effective interaction matters for binding in the one remaining spatial direction.",
+      "presuppositions": [
+        "Euclidean time and one spatial coordinate are noncompact. Λ is the Yang–Mills scale and g_MSbar is the four-dimensional coupling in the modified minimal subtraction scheme. First take the continuum limit at each fixed physical L.",
+        "The torelon is the lightest stable excitation carrying winding electric flux. Measure its interacting pole mass m_t at each L. In the even scalar sector at zero total momentum use the lowest isolated neutral pole coupled to a pair of these light torelons below their threshold, defining B = 2m_t − M_pole. Put B = 0 if no such bound state exists.",
+        "Fix the 2:1 aspect ratio as L shrinks. No assumption is made about the sign or order of the first surviving contact interaction."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the binding energy of a pair of winding-flux excitations when the two compact spatial directions have different lengths.",
+        "deletion_test": "The pole and its separation from the two-particle threshold follow from the Hamiltonian with the prescribed geometry and flux.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-YM",
+          "relation": "method",
+          "how": "This tests exactly which part of weak-coupling neutral binding survives changing the compact geometry and removing the lattice cutoff. It provides a controlled checkpoint for attempts to continue a gap from small compact dimensions to large ones."
+        }
+      ],
+      "possible_approach": "Match the lower-channel scattering amplitude after integrating out the heavier flux pair, including direct terms and physical mass renormalization at the same order. In one spatial dimension a weak attractive contact interaction produces binding quadratic in its strength. Compare the resulting pole with the interacting threshold and check uniformity as the lattice spacing vanishes.",
+      "sources": [
+        {
+          "id": "arxiv:2612.00849",
+          "first_author": "Misumi",
+          "year": 2026,
+          "title": "Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on R² × T² with 't Hooft flux"
+        }
+      ]
+    }
+  ]
+}
