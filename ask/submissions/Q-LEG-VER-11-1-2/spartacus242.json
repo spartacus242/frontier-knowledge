@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-11-1-2",
+ "handle": "spartacus242",
+ "statement_sha256": "6fb532ab2b93f581cf07697ccb52457f2e2892cb12844812218f92d12708e173",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T14:18:00Z",
+ "finished": "2026-12-12T14:18:56Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Figure 2D tests whether starch use follows the external light cycle or stays near a daily rhythm.",
+     "why": "The explanation begins at a figure without naming the paper, the mutant or the claim being checked, and it never gives the verdict 'Supports'. 'The triple mutant' in the third sentence is identified only by the record's quote field as lhy cca1 elf3."
+    },
+    {
+     "quote": "An eleven-hour difference in the light cycle shifted the projection by only 3.6 hours.",
+     "why": "The inference is left unstated. The reader has to see for themselves that if exhaustion tracked the imposed cycle the projected time would move by about the full eleven hours, and that a shift of 3.6 hours therefore means timing stays near 24 hours. It is also not said that these are extrapolated times, the wild-type values are not given for comparison, and whether the mutant matches wild type cannot be judged."
+    },
+    {
+     "quote": "Aligning transcript measurements to dawn or dusk did not impose opposing phases in two tissues.",
+     "why": "It is not clear why aligning transcripts to dawn or dusk would be expected to bear on tissue phases. The note says the same thing more directly: starch and transcripts were measured without resolving tissues, and no phase difference between two tissues was imposed."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the article in PubMed Central and the publisher's PDF and cites Figures 1, 2D, 3 and 4, a paragraph of the discussion and three parts of the methods; it quotes 'Rather unexpectedly, lhy cca1 elf3 retained the ability to pace starch mobilization to close to dawn.' It found 'Supports'. Its note says the mutations are inherited and affect the whole plant, that starch and transcript measurements did not resolve clock function by tissue or impose a phase difference between tissues, and that the study leaves open both the tissue source of the timing signal and its molecular basis. The explanation agrees with the note and adds the method and numbers of Figure 2D: the early night decline of starch was fitted and extrapolated to exhaustion, giving 22.6, 24.6 and 26.2 hours after the previous dawn in 17, 24 and 28 hour cycles, and timing was less precise after an unexpectedly early dusk. Its last sentence, that substantial timing function survives clock disruption with its tissue of origin unresolved, matches the note. It does not mention the photoperiods and irradiances that the research record also cited, so the record does not show whether those were checked."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant circadian physiologist assessing whether a particular tissue supplies the timing signal for overnight starch use",
+  "text": "This unit reviews how a source check explained itself. The question under study: when phloem companion cells and mesophyll cells in one mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll runs out of its overnight starch? The research record cited Moraes and co-authors (Plant Physiology 2022) to show that the timing of starch use can survive severe disruption of the clock, which is what leaves the location of the timer open. It claimed that wild-type plants and the triple mutant lhy cca1 elf3 were harvested across light-dark cycles; that leaf starch, its rate of mobilization and an estimated time of exhaustion were measured over three photoperiods, three irradiances, cycles of 17, 24 and 28 hours and a sudden early dusk; that exhaustion stays close to dawn in the mutant; and that the disruption is in the whole plant, with no tissue distinguished and no two phases set against each other. The checker read the full article and returned 'Supports'. By its record, the test in Figure 2D asks whether starch use follows the imposed light cycle or keeps to about a day. The authors fitted the decline of starch early in the night and extrapolated to the time at which it would run out. In the triple mutant that projected time was 22.6, 24.6 and 26.2 hours after the previous dawn in cycles of 17, 24 and 28 hours. The cycle length changes by eleven hours across these conditions and the projected exhaustion by only 3.6 hours, so the mutant does not simply follow the lights; it still times starch use to roughly 24 hours. After an unexpectedly early dusk its timing was less precise. The authors' own summary, quoted by the checker, is that the mutant 'retained the ability to pace starch mobilization to close to dawn'. The mutations are present throughout the plant and starch was measured in bulk samples, so nothing in the study separates one tissue from another, and no phase difference between tissues was created. For the question this means that a timer for starch survives the loss of much of the known clock, and that this paper cannot say whether that timer sits in the veins, in the mesophyll or elsewhere, or what it is made of. The checker's record does not give wild-type values or mention the photoperiod and irradiance experiments, so I cannot say from it how those parts of the research record fared. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and gives the key numbers, but it does not name the paper, the mutant, the claim or the verdict, and it leaves the reasoning from the numbers to the reader, so I marked it partly clear and faithful."
+ }
+}
