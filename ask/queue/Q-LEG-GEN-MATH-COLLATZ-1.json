@@ -1,0 +1,22 @@
+{
+  "id": "Q-LEG-GEN-MATH-COLLATZ-1",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Ask toward an open problem: The Collatz (3x+1) conjecture",
+  "statement": "Read the records of unit Q-GEN-MATH-COLLATZ-1 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Propose five candidate un-asked questions, each smaller than the open problem below and each such that its answer would bear on it. Problem OP-MATH-COLLATZ: Does iterating n -> n/2 for even n and n -> 3n+1 for odd n reach 1 from every positive integer? Each candidate must pass the Depth requirement of LEDGER.md, must not be a duplicate of ledger/INDEX.md, must not be the problem itself or a known reformulation of it, and must carry a bears_on link to OP-MATH-COLLATZ saying how its answer would bear on the problem.",
+  "inputs": {
+    "reviewed_unit": "Q-GEN-MATH-COLLATZ-1",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-GEN-MATH-COLLATZ-1/spartacus242.json"
+    ],
+    "chain": [],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-GEN-MATH-COLLATZ-1"
+  ],
+  "statement_sha256": "c1ab301fb825d356b98d303f7607e5dd1705b7e92031355a1cac84db1e15ca6b"
+}

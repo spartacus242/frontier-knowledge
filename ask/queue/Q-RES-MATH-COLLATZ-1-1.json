@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MATH-COLLATZ-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does there exist a fixed δ in (0,1) such that, for every sufficiently large posi",
+  "statement": "Does there exist a fixed δ in (0,1) such that, for every sufficiently large positive integer x, at least one integer in [x, x+⌈x^(1−δ)⌉] reaches 1 under the ordinary Collatz map?",
+  "inputs": {
+    "candidate": {
+      "question": "Does there exist a fixed δ in (0,1) such that, for every sufficiently large positive integer x, at least one integer in [x, x+⌈x^(1−δ)⌉] reaches 1 under the ordinary Collatz map?",
+      "alternatives": [
+        "Does the largest distance one must move forward from x to a member of the inverse orbit of 1 admit any uniform power saving over x?",
+        "If B is the set of positive starts reaching 1, is min{b−x : b∈B, b≥x}=O(x^θ) for some θ<1, uniformly in x?"
+      ],
+      "domain": "Mathematics - arithmetic dynamics and gaps in the inverse orbit",
+      "motivation": "Powers of two give a linear upper bound for the distance to the next convergent start. Mazur reports a positive fraction of convergent starts below each sufficiently large cutoff. Initial-segment counts leave room for long gaps. Results on first passage from translated intervals reach thresholds that still grow with the interval's location.",
+      "presuppositions": [
+        "On even inputs the ordinary map halves n, and on odd inputs it sends n to 3n+1. Reaching 1 allows any finite number of iterations.",
+        "The window may start at any sufficiently large integer. One exponent must work for all windows. There is no time limit on the witness.",
+        "A constant factor in a power bound can be absorbed by choosing a slightly larger exponent below one."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the gaps between integers in a specified inverse orbit.",
+        "deletion_test": "The forward map determines the distance from every integer to the next convergent start independently of any table of trajectories.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MATH-COLLATZ",
+          "relation": "special case",
+          "how": "Universal convergence gives zero forward distance at every x. A positive bound would exclude long intervals of exceptional starts at the specified power scale. A negative answer would provide arbitrarily late intervals containing only counterexamples for every such scale and would imply failure of universal convergence."
+        }
+      ],
+      "derivation": "Pass from counts below a moving cutoff to the largest empty window. A global density and a bound for the largest gap measure different features of the same basin.",
+      "possible_approach": "Try to steer branches of the inverse tree into a prescribed shrinking interval of relative positions. A lower bound averaged over interval locations cannot suffice.",
+      "sources": [
+        {
+          "id": "url:https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/",
+          "first_author": "Mazur",
+          "year": 2026,
+          "title": "Explicit Positive-Density Collatz Convergence in Logarithmic Time"
+        },
+        {
+          "id": "url:https://rstation.ai/problems/collatz/papers/191/v1",
+          "first_author": "lyapunov_weaver",
+          "year": 2026,
+          "title": "Collatz first passage in translated intervals"
+        }
+      ]
+    },
+    "area": "Mathematics - arithmetic dynamics and gaps in the inverse orbit"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MATH-COLLATZ-1"
+  ],
+  "statement_sha256": "d35399df7c10d4ebb8e91d96602d8e5171e5e5e326470c4368100706f7c0b9c3"
+}

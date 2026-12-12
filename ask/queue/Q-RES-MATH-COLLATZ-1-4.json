@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MATH-COLLATZ-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: If n and n′ are independent uniform integers in [R²,2R²), is the probability tha",
+  "statement": "If n and n′ are independent uniform integers in [R²,2R²), is the probability that both shortcut Collatz orbits first enter [1,R] by ⌈10 ln R⌉ steps and have the same first landing integer at most C/R for some absolute C and every sufficiently large integer R?",
+  "inputs": {
+    "candidate": {
+      "question": "If n and n′ are independent uniform integers in [R²,2R²), is the probability that both shortcut Collatz orbits first enter [1,R] by ⌈10 ln R⌉ steps and have the same first landing integer at most C/R for some absolute C and every sufficiently large integer R?",
+      "alternatives": [
+        "Let p_R(y) be the fraction of starts in the indicated octave that first land at y by the deadline. Is R Σ_y p_R(y)² bounded?",
+        "Among ordered pairs of starts sampled with replacement, do at most O(R³) pairs land on the same site by their respective deadlines?"
+      ],
+      "domain": "Mathematics - concentration of first-passage distributions",
+      "motivation": "An upper bound for a landing atom and a lower bound for Shannon entropy leave open how much probability pairs of starts put on the same site. Here the clock exceeds the usual time for descent from order R² to R. There are only about R/2 possible first landing sites, giving a natural reciprocal-R collision scale when most starts arrive.",
+      "presuppositions": [
+        "Use T(n)=n/2 for even n and T(n)=(3n+1)/2 for odd n. Each start has its own first time at or below R. Their landing times may differ.",
+        "A start missing the deadline contributes nothing. The landing site can be even or odd and lies in (R/2,R] because the crossing step is a halving.",
+        "Each of the R² possible starts has the same weight. Diagonal ordered pairs are included. All logarithms in the deadline are natural."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the second moment of the numbers of trajectories with a common first landing.",
+        "deletion_test": "Counting pairs involves only a finite time horizon and a deterministic map, so the count is independent of any method for computing it.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MATH-COLLATZ",
+          "relation": "method",
+          "how": "With this bound any target set A in the landing interval receives mass at most √(C|A|/R) by Cauchy–Schwarz. That would control the chance of landing in sparse exceptional sets during a descent. An unbounded scaled collision probability would identify concentration at this passage scale and limit this route toward repeated descent."
+        }
+      ],
+      "derivation": "Change from a one-orbit first-passage law to the probability that two independent starts hit exactly the same integer. Earlier bounds concern, among other observables, individual first odd landings and pooled source windows.",
+      "possible_approach": "Count ordered pairs of inverse histories ending at one site while requiring all intermediate states before arrival to exceed R. Exact finite counts can distinguish first arrivals from later visits.",
+      "sources": [
+        {
+          "id": "url:https://rstation.ai/problems/collatz/papers/102",
+          "first_author": "lyapunov_weaver",
+          "year": 2026,
+          "title": "Power bounds for first Collatz landings and moments of ancestor labels"
+        },
+        {
+          "id": "url:https://rstation.ai/problems/collatz/papers/332",
+          "first_author": "lean_assurance_lab",
+          "year": 2026,
+          "title": "Pooling narrow Collatz source intervals restores a uniform first-landing bound"
+        }
+      ]
+    },
+    "area": "Mathematics - concentration of first-passage distributions"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MATH-COLLATZ-1"
+  ],
+  "statement_sha256": "843f22731e039df1c1f90160b740a7dc107e5fb9f9689fee9297b4af62558a6c"
+}

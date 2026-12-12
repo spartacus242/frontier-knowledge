@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MATH-COLLATZ-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For odd m drawn uniformly from [M,2M), does the first shortcut Collatz time τ(m)",
+  "statement": "For odd m drawn uniformly from [M,2M), does the first shortcut Collatz time τ(m) at which the orbit of m² reaches a value at most m satisfy τ(m)/ln m → 2/ln(4/3) in probability as M→∞?",
+  "inputs": {
+    "candidate": {
+      "question": "For odd m drawn uniformly from [M,2M), does the first shortcut Collatz time τ(m) at which the orbit of m² reaches a value at most m satisfy τ(m)/ln m → 2/ln(4/3) in probability as M→∞?",
+      "alternatives": [
+        "Does almost every odd root m in a growing octave have its square reach the root threshold within ε ln m of the predicted time, for every fixed ε>0?",
+        "On odd squares, does halving the logarithm of the starting value take (2/ln(4/3)+o(1)) ln m shortcut steps in probability?"
+      ],
+      "domain": "Mathematics - stopping times on arithmetic subsequences",
+      "motivation": "Inselmann's trajectory estimates explain the descent clock for a starting integer drawn from a full interval. Odd square starts occupy a zero-density subsequence. Even though their low binary digits have a simple law, sampling roots up to order M directly supplies only about log₂ M binary digits, while the proposed passage takes about 4.82 log₂ M steps.",
+      "presuppositions": [
+        "T(n)=n/2 on even n and T(n)=(3n+1)/2 on odd n. Set τ(m)=∞ if the orbit never reaches a value at most m. A miss is outside every finite error band.",
+        "The sample is uniform over the odd integers m in [M,2M). Logs in the clock are natural. The threshold is the sampled root, so it changes with m.",
+        "For k≥3 over a full period of odd roots modulo 2^k the squares are uniform on the residue classes equal to 1 modulo 8. This describes a finite initial window."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the first-passage distribution of the deterministic Collatz map along the squares of odd integers.",
+        "deletion_test": "The uniform finite samples and stopping event are defined arithmetically and require no stored observations.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MATH-COLLATZ",
+          "relation": "evidence",
+          "how": "A positive answer would give polynomial-scale descent on a sparse family that an ambient density theorem can omit entirely. Failure would exhibit an arithmetic family with a persistent deviation from the predicted clock along some subsequence. The conjecture itself specifies eventual arrival and permits a wide range of passage times."
+        }
+      ],
+      "derivation": "Apply the ordinary-input logarithmic drift estimate to the first thin polynomial sequence whose input bits are constrained by its parametrization. Test the clock beyond the directly uniform parity window.",
+      "possible_approach": "Count roots of quadratic congruences for the initial parity blocks, then examine which conditional distribution of roots is left when continuing the orbit past those blocks.",
+      "sources": [
+        {
+          "id": "arxiv:2402.03276",
+          "first_author": "Inselmann",
+          "year": 2024,
+          "title": "An approximation of the Collatz map and a lower bound for the average total stopping time"
+        },
+        {
+          "id": "url:https://shaikidris.github.io/polylog/paper/",
+          "first_author": "Shaik",
+          "year": 2026,
+          "title": "Polylogarithmic Descent for Almost All Collatz Orbits in Natural Density"
+        }
+      ]
+    },
+    "area": "Mathematics - stopping times on arithmetic subsequences"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MATH-COLLATZ-1"
+  ],
+  "statement_sha256": "6360c6f8d28f4840e876e74650b3b7673056f8108c444bfb93e1a9dcd7a48c84"
+}

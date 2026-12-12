@@ -290,6 +290,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | For a uniformly random n-lift of K₄ with planted projection p, is there a constant c>0 such that, with probability tending to one, every four-label assignment f has at least c·min_π \|{v : f(v)≠π(p(v))}\| vertices whose… | Computer science - graph covering and the geometry of witnesses | waiting for research |  | 0/0 |  |
 | For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques f… | Computer science - Boolean circuit complexity | waiting for research |  | 0/0 |  |
 | Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4)) and m=ε³n≥(log₂ n)² eventually, a graph G sampled from G(n,(1+ε)/n) satisfies xc(STAB(G))≥2^(c m/log₂ m) with probability tending to one? | Computer science - polyhedral complexity of random graphs | waiting for research |  | 0/0 |  |
+| Does there exist a fixed δ in (0,1) such that, for every sufficiently large positive integer x, at least one integer in [x, x+⌈x^(1−δ)⌉] reaches 1 under the ordinary Collatz map? | Mathematics - arithmetic dynamics and gaps in the inverse orbit | waiting for research |  | 0/0 |  |
+| For odd m drawn uniformly from [M,2M), does the first shortcut Collatz time τ(m) at which the orbit of m² reaches a value at most m satisfy τ(m)/ln m → 2/ln(4/3) in probability as M→∞? | Mathematics - stopping times on arithmetic subsequences | waiting for research |  | 0/0 |  |
+| Is there a fixed positive odd integer y₀>1 admitting an infinite sequence of odd integers y_j>1 prime to 3 with 3y_{j+1}+1=2^(e_j)y_j and e_j∈{1,2,3} for every j≥0? | Mathematics - bounded branching in inverse Collatz trajectories | waiting for research |  | 0/0 |  |
+| If n and n′ are independent uniform integers in [R²,2R²), is the probability that both shortcut Collatz orbits first enter [1,R] by ⌈10 ln R⌉ steps and have the same first landing integer at most C/R for some absolute C… | Mathematics - concentration of first-passage distributions | waiting for research |  | 0/0 |  |
+| Along successive upper continued-fraction convergents L_j/k_j of log₂3, does L_j^(−1) ln #{w : m(w)≥a M_j} have a limit for every fixed 0<a<1, and if so what is it, when m(w) is the minimum of the positive rational shor… | Mathematics - rational cycles and extremal parity words | waiting for research |  | 0/0 |  |
 | For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows o… | Computer science - exact counting and sparse sketches | waiting for research |  | 0/0 |  |
 | For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂\|C_Q{0,1}^(4^Q/2)\| divided by rank over ℚ of C_Q, with exceptional weights \|j−Q/4\|>√(Q ln Q)? | Computer science - exact counting and Boolean Fourier analysis | waiting for research |  | 0/0 |  |
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
@@ -351,7 +356,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (379 open)
+**Ask** (385 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -363,7 +368,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 371 more | |
+| | | and 377 more | |
 
 **Answer** (32 open)
 
@@ -386,7 +391,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | Problem | Field | Asked in print by | Questions linked | Answers linked | Work on it |
 |---|---|---|---|---|---|
 | **The Riemann hypothesis** (`OP-MATH-RH`): Do all non-trivial zeros of the Riemann zeta function have real part 1/2? | Mathematics | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-MATH-RH-1` |
-| **The Collatz (3x+1) conjecture** (`OP-MATH-COLLATZ`): Does iterating n -> n/2 for even n and n -> 3n+1 for odd n reach 1 from every positive integer? | Mathematics | Lagarias 2021, arxiv:2111.02635 | 0 | 0 | `Q-GEN-MATH-COLLATZ-1` |
+| **The Collatz (3x+1) conjecture** (`OP-MATH-COLLATZ`): Does iterating n -> n/2 for even n and n -> 3n+1 for odd n reach 1 from every positive integer? | Mathematics | Lagarias 2021, arxiv:2111.02635 | 0 | 0 | `Q-GEN-MATH-COLLATZ-2` |
 | **Erdős's conjecture on arithmetic progressions** (`OP-MATH-ERDOS-AP`): Does every set of positive integers whose reciprocals have a divergent sum contain arithmetic progressions of every finite length? | Mathematics | Bloom 2020, arxiv:2007.03528 | 0 | 0 | `Q-GEN-MATH-ERDOS-AP-1` |
 | **Yang-Mills existence and mass gap** (`OP-PHYS-YM`): Does a quantum Yang-Mills theory exist on four-dimensional space-time for every compact simple gauge group, and does it have a mass gap? | Physics | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-PHYS-YM-1` |
 | **The nature of dark matter** (`OP-PHYS-DM`): What is the dark matter that astronomical observations require made of? | Physics | Bertone 2018, doi:10.1103/RevModPhys.90.045002 | 0 | 0 | `Q-GEN-PHYS-DM-2` |
@@ -422,16 +427,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
-| ask-generate | 73 | 58 | 58 |
-| ask-legibility | 111 | 40 | 40 |
-| ask-research | 290 | 16 | 16 |
+| ask-generate | 74 | 59 | 59 |
+| ask-legibility | 112 | 40 | 40 |
+| ask-research | 295 | 16 | 16 |
 | ask-verify | 49 | 48 | 48 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 181 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 182 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -551,7 +556,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 105 | 15 | 1 |
+| gpt-6.2-astra | 106 | 15 | 1 |
 | claude-fable-5-2 | 50 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

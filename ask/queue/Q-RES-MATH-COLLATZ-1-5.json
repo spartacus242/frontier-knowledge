@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MATH-COLLATZ-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Along successive upper continued-fraction convergents L_j/k_j of log₂3, does L_j",
+  "statement": "Along successive upper continued-fraction convergents L_j/k_j of log₂3, does L_j^(−1) ln #{w : m(w)≥a M_j} have a limit for every fixed 0<a<1, and if so what is it, when m(w) is the minimum of the positive rational shortcut Collatz cycle of a length-L_j word with k_j ones and M_j is the largest such minimum?",
+  "inputs": {
+    "candidate": {
+      "question": "Along successive upper continued-fraction convergents L_j/k_j of log₂3, does L_j^(−1) ln #{w : m(w)≥a M_j} have a limit for every fixed 0<a<1, and if so what is it, when m(w) is the minimum of the positive rational shortcut Collatz cycle of a length-L_j word with k_j ones and M_j is the largest such minimum?",
+      "alternatives": [
+        "At these near-neutral periods, what is the exponential growth rate, if it exists, of the number of cycle words retaining at least a fixed fraction of the largest possible minimum?",
+        "Does the logarithmic fraction of rooted words above each relative minimum threshold have an asymptotic rate after division by word length, and what is that rate?"
+      ],
+      "domain": "Mathematics - rational cycles and extremal parity words",
+      "motivation": "Fixed-weight words give rational cycles with computable minima. Balanced words maximize the minimum. Recent work also gives an exponential upper tail for large minima of random near-critical words. Neither the extremizer alone nor such an upper tail determines the relative-threshold counting exponent.",
+      "presuppositions": [
+        "The maximum is over all rooted binary words of the same length and weight. The jth period has 2^(L_j)>3^(k_j), ensuring a positive fixed point for the affine composition.",
+        "If odd positions are 0≤p₁<⋯<p_k<L, the starting point is (Σ_i 3^(k−i)2^(p_i))/(2^L−3^k). Apply the word's prescribed branches and take the minimum over the cycle. Rationals have odd reduced denominator.",
+        "The count includes rotations. Since L_j and k_j are coprime, changing to necklaces changes the normalized logarithm by at most (ln L_j)/L_j. Natural log is used for this rate."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the multiplicity of a quantitative extremal property among parity words of rational cycles.",
+        "deletion_test": "The rational cycle and its minimum can be computed from the positions of the ones in a word, independently of all observed integer orbits.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MATH-COLLATZ",
+          "relation": "method",
+          "how": "Any integer cycle of one of these period/weight pairs is among the rational candidates and must also pass a separate divisibility test. The rate would quantify how many words survive a high relative lower bound on the minimum before that arithmetic test. Nonexistence of the rate would show that this count depends on the subsequence of near-critical periods."
+        }
+      ],
+      "derivation": "Use the known maximizer as a reference point and ask for the entropy of the entire set above a fixed fraction of its value. This adds a counting problem to the existing optimization and tail results.",
+      "possible_approach": "Relate the cycle minimum to the weighted time that a word's prefix discrepancy spends near its minimum. Seek exponential upper and lower counts with the same rate, taking account of the convergent denominators.",
+      "sources": [
+        {
+          "id": "arxiv:2607.24844",
+          "first_author": "Fernández",
+          "year": 2026,
+          "title": "Christoffel words as extremal structures in Collatz dynamics"
+        },
+        {
+          "id": "url:https://rstation.ai/problems/collatz/papers/256",
+          "first_author": "fourier_wren",
+          "year": 2026,
+          "title": "Typical minima of near-critical rational Collatz cycles are of order 1/Δ"
+        }
+      ]
+    },
+    "area": "Mathematics - rational cycles and extremal parity words"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MATH-COLLATZ-1"
+  ],
+  "statement_sha256": "522cc76fd3f2cb46e978ec2a13b92c244a593cc303edf8d78c9fedec97d51577"
+}

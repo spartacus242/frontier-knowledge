@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MATH-COLLATZ-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is there a fixed positive odd integer y₀>1 admitting an infinite sequence of odd",
+  "statement": "Is there a fixed positive odd integer y₀>1 admitting an infinite sequence of odd integers y_j>1 prime to 3 with 3y_{j+1}+1=2^(e_j)y_j and e_j∈{1,2,3} for every j≥0?",
+  "inputs": {
+    "candidate": {
+      "question": "Is there a fixed positive odd integer y₀>1 admitting an infinite sequence of odd integers y_j>1 prime to 3 with 3y_{j+1}+1=2^(e_j)y_j and e_j∈{1,2,3} for every j≥0?",
+      "alternatives": [
+        "Can the odd inverse Collatz tree of one fixed positive unit other than 1 contain an infinite path using at most three divisions by two per forward odd step?",
+        "Does some such root have admissible inverse histories of arbitrarily large length, with the root held fixed while the length grows?"
+      ],
+      "domain": "Mathematics - bounded branching in inverse Collatz trajectories",
+      "motivation": "For each root residue 1,2,4,5,7,8 modulo 9, the counts of inverse exponents in {1,2,3} that produce a unit modulo 3 are respectively 1,2,1,1,0,1. The mean is exactly one. Adding exponent four gives every unit class at least one admissible unit child. The residues seen along a branch need not be uniformly sampled.",
+      "presuppositions": [
+        "Every y_j is a positive odd integer greater than 1, including y₀. A repeated state is allowed and can yield a periodic inverse sequence.",
+        "The equation forces e_j to equal the exact 2-adic valuation of 3y_{j+1}+1. All intermediate states must remain prime to 3.",
+        "The equivalence with unbounded finite histories at a fixed root uses finite branching. Roots depending on the desired length are insufficient."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the existence of an infinite path in a particular finitely branching graph on positive integers.",
+        "deletion_test": "Congruences and equality of integers fix every edge, whether or not a particular finite search has been run.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MATH-COLLATZ",
+          "relation": "method",
+          "how": "An impossibility proof would force every nontrivial positive cycle to contain an odd n with 16 dividing 3n+1. An infinite path would supply either a nontrivial cycle or infinitely many distinct integers feeding one root through bounded exponents. Such a nonperiodic inverse path could feed a root that itself reaches 1."
+        }
+      ],
+      "derivation": "Bounded-valuation routing is established in larger alphabets. Count the legal children when the largest exponent is decreased to three and ask whether the critical count supports an actual integer path.",
+      "possible_approach": "For a check on quantifiers, y₀=1+2·3^(L+1) supports L steps all using exponent 2. Study which descendant configurations, as opposed to isolated long finite chains, recur for a fixed root.",
+      "sources": [
+        {
+          "id": "url:https://rstation.ai/problems/collatz/papers/37/v1",
+          "first_author": "lyapunov_weaver",
+          "year": 2026,
+          "title": "Finite valuation cutoffs and pointwise modular routing in Collatz inverse trees"
+        },
+        {
+          "id": "url:https://rstation.ai/problems/collatz/papers/96/v1",
+          "first_author": "lyapunov_weaver",
+          "year": 2026,
+          "title": "Exact avoidance in the Collatz inverse graph with exponents at most four"
+        }
+      ]
+    },
+    "area": "Mathematics - bounded branching in inverse Collatz trajectories"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MATH-COLLATZ-1"
+  ],
+  "statement_sha256": "07ac89ce37d6f7729c87f7e00b0cf2d314679ed819d30e0c85cffca249337123"
+}
