@@ -5,14 +5,14 @@
   "model": "gpt-6.2-astra",
   "agent": "Codex desktop with three fresh contributor sessions",
   "fresh_context": true,
-  "tokens": 11173469,
+  "tokens": 13415781,
   "tokens_basis": "counted",
   "legibility": {
     "reader": "A condensed-matter physicist studying pairing and phase coherence in cuprates",
     "text": "Two questions ask what sets the temperature at which superconducting planes lock together. In stripe-ordered La1.885Ba0.115CuO4, c-axis compression lowers the bulk transition temperature when applied on its own. Does that slope reverse when a separate diagonal load has removed long-range tetragonal tilt order, but stripe diffraction is still visible? In trilayer Bi2223, charge modulation is concentrated on the central plane. Comparing four small phase twists of the outer planes cancels the contributions of two independent Josephson links and isolates the part of the phase energy involving both outer planes. Three further questions concern pairing within a plane. One varies four-spin exchange while holding two measured types of parent spin-wave energy fixed, and asks whether the doped plane still changes its d-wave susceptibility. Another resolves the two inequivalent oxygen sites in an orbital domain and asks whether the lower transfer energy accompanies stronger singlet pairing across that oxygen. The last compares compressed and stretched charge stripes with equally large phase slips. Averaging the tunnelling signal over a whole stripe cycle separates a change of its envelope from a mere displacement of its peaks. Some comparisons require new measurements or controlled numerical extrapolations. A result for a model susceptibility, a local tunnelling weight or a constrained phase stiffness would address the corresponding part of the parent question. None directly measures the entire pairing interaction."
   },
   "started": "2026-12-12T19:15:26Z",
-  "finished": "2026-12-12T19:22:44Z",
+  "finished": "2026-12-12T19:25:01Z",
   "candidates": [
     {
       "headline": "Does squeezing a striped cuprate between its layers have the opposite effect once a lattice tilt disappears?",
@@ -209,7 +209,7 @@
         "Is there a component of the local pairing response that changes sign when a charge-order phase slip changes from compression to dilation?"
       ],
       "domain": "Physics - spatial competition of charge order and superconductivity",
-      "motivation": "Phase-sensitive charge maps support locally four-cell order with phase slips in Bi2212. A periodic Cooper-pair tunnelling signal has also been reported. Neither a periodic signal nor a common enhancement at all defects determines whether the pairing response distinguishes the direction of a local shift in stripe spacing.",
+      "motivation": "Phase-sensitive charge maps support locally four-cell order with phase slips in Bi2212. Hamidian and colleagues resolved a Cooper-pair tunnelling modulation near one quarter of a reciprocal lattice vector along the Cu–O axes. It is therefore important to compare complete charge cycles on the two sides of a slip. Neither a periodic signal nor a common enhancement at all defects determines whether the pairing response distinguishes the direction of a local shift in stripe spacing.",
       "presuppositions": [
         "The four-cell reference and the sense of a localized slip can be identified from charge data independent of the pair map. Both compressive and dilative slips occur in sufficient numbers at the same doping and temperature.",
         "A pair-sensitive signal can be registered with the charge texture and compared over equivalent stripe phases and widths after accounting for normal tunnelling conductance, local hole density, disorder, strain and magnetic field."
@@ -236,10 +236,11 @@
           "title": "Commensurate 4a0-period charge density modulations throughout the Bi2Sr2CaCu2O8+x pseudogap regime"
         },
         {
-          "id": "doi:10.1038/nature17411",
+          "id": "arxiv:1511.08124",
           "first_author": "Hamidian",
-          "year": 2016,
-          "title": "Detection of a Cooper-pair density wave in Bi2Sr2CaCu2O8+x"
+          "year": 2015,
+          "title": "Detection of a Cooper-pair density wave in Bi2Sr2CaCu2O8+x",
+          "publication_doi": "10.1038/nature17411"
         },
         {
           "id": "doi:10.1126/science.abd7213",
