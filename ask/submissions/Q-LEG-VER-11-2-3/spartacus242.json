@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-2-3",
+  "handle": "spartacus242",
+  "statement_sha256": "a55b57c700189f0ef48bb48d8932b45f350076ba46455ab06563349265cd89f7",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-12T22:17:53Z",
+  "finished": "2026-12-12T22:18:52Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "It does not specify a gas compartment across the wall, its pressure, or the rate at which such a compartment takes up gas.",
+          "why": "This sentence carries the reason for the verdict 'Partly', but the explanation never names the claim under check or the verdict. A reader has to work out alone that the research record said the paper models gas transport inside one conduit and leaves out diffusion to a neighbouring gas space, and that this sentence partly confirms it while the sentence before it qualifies it."
+        },
+        {
+          "quote": "The authors allow solute to move across the conduit wall and explain that a wall that reflected solute would increase the predicted concentration.",
+          "why": "It is not said that this is the point where the research record falls short. The record's note is plainer: the one-dimensional calculation permits solute to diffuse out through the wall, without naming where it goes. 'Solute' is also left unexplained; the reader should be told whether it means the dissolved gas, since the whole question is about gas."
+        },
+        {
+          "quote": "That air-seeding mechanism leaves open the proposed transfer in the opposite direction.",
+          "why": "'The proposed transfer' is not introduced anywhere in the text. It is the question's idea that a freezing conduit could lose dissolved gas to an already embolized neighbour. 'Leaves open' also needs one more clause: the paper neither supports nor excludes that transfer, it only treats the neighbour as a source of air."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, finding and note. It describes the paper accurately but never states the claim being checked or the verdict, so the reader cannot tell which sentences confirm the research record and which correct it."
+    }
+  ],
+  "legibility": {
+    "reader": "A plant hydraulics researcher assessing whether a freezing conduit can lose dissolved gas to a neighbouring embolized vessel",
+    "text": "This unit checked one citation in the research record on a birch freezing question. The question asks whether a vessel that already holds gas (an old embolus) can act as a sink for the dissolved gas that an advancing ice front pushes ahead of it in a neighbouring water-filled vessel. The research record cited Sevanto and co-authors (2012), a theoretical paper, and said two things about it: that it models gas transport inside a single freezing conduit, with diffusion out to a neighbouring gas space not part of the model, and that it treats embolized neighbours only as a source of air by seeding through pits. The checker opened the full article on the publisher's site and returned 'Partly'. What it confirms: the paper calculates how dissolved gas accumulates in the liquid ahead of a moving ice front, with the balance between freezing speed and diffusion setting the concentration profile and the predicted chance of a bubble forming; and the paper discusses gas entering a water-filled conduit through a pit from an air-filled neighbour. What it qualifies: the paper's calculation does not treat the conduit wall as a barrier. The quoted passage reads 'the cell walls do not form a barrier for solute diffusion out of the cells', and the authors note that a reflecting wall would raise the predicted concentration. So loss through the wall is permitted in the model, which the research record's wording ('diffusion out ... is not part of the model') does not convey. What the paper still does not do, according to the check: it does not say where the solute that leaves goes, and it does not describe a gas-filled compartment on the other side of the wall, its pressure, or how fast it would take gas up. The transfer the question proposes, from a freezing conduit into an embolized neighbour, is therefore neither modelled nor ruled out by this source. The check located its reading in the introduction (air seeding), equations 10 to 16 and the calculations section (transport and boundary assumptions), figure 1 and the discussion. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
