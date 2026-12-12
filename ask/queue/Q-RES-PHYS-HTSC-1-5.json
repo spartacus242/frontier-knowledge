@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-PHYS-HTSC-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In underdoped superconducting Bi2Sr2CaCu2O8+δ, does cycle-averaged local Cooper-",
+  "statement": "In underdoped superconducting Bi2Sr2CaCu2O8+δ, does cycle-averaged local Cooper-pair tunnelling weight at an isolated compressive π/2 slip of the four-cell charge modulation differ from that at a dilative slip of equal magnitude, relative to matched nearby domain interiors?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does Cooper pairing distinguish a compressed charge stripe from a stretched one?",
+      "question": "In underdoped superconducting Bi2Sr2CaCu2O8+δ, does cycle-averaged local Cooper-pair tunnelling weight at an isolated compressive π/2 slip of the four-cell charge modulation differ from that at a dilative slip of equal magnitude, relative to matched nearby domain interiors?",
+      "alternatives": [
+        "At equal loss of charge-order amplitude, do locally crowded and locally separated charge crests affect the condensate-sensitive tunnelling signal differently?",
+        "Is there a component of the local pairing response that changes sign when a charge-order phase slip changes from compression to dilation?"
+      ],
+      "domain": "Physics - spatial competition of charge order and superconductivity",
+      "motivation": "Phase-sensitive charge maps support locally four-cell order with phase slips in Bi2212. Hamidian and colleagues resolved a Cooper-pair tunnelling modulation near one quarter of a reciprocal lattice vector along the Cu–O axes. It is therefore important to compare complete charge cycles on the two sides of a slip. Neither a periodic signal nor a common enhancement at all defects determines whether the pairing response distinguishes the direction of a local shift in stripe spacing.",
+      "presuppositions": [
+        "The four-cell reference and the sense of a localized slip can be identified from charge data independent of the pair map. Both compressive and dilative slips occur in sufficient numbers at the same doping and temperature.",
+        "A pair-sensitive signal can be registered with the charge texture and compared over equivalent stripe phases and widths after accounting for normal tunnelling conductance, local hole density, disorder, strain and magnetic field."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether the strength of condensate-sensitive pair tunnelling depends on the sense in which a charge stripe loses registry with the atomic lattice.",
+        "deletion_test": "The local charge crests crowd together or spread apart at a slip, and the local response to a weak pair probe would be defined even in the absence of an image.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "An effect odd under compression versus dilation would require a description of local pairing to track more than the loss of charge-order amplitude at a defect. A bound near zero would still allow both defects to enhance or suppress pairing equally."
+        }
+      ],
+      "derivation": "Exchange two defects with the same size of phase jump and opposite changes in local stripe spacing. This tests a symmetry of the coupling to pairing that a usual defect-versus-bulk comparison discards.",
+      "possible_approach": "Work below Tc at negligible field. Classify slips by crest crowding or separation along the charge modulation and reject unresolved sign assignments. For each class subtract a wall-free comparison with equivalent local stripe-phase coverage from the normal-resistance-corrected pair weight averaged over a complete local cycle. Compare those two contrasts with uncertainty clustered by domain and specimen. Match charge amplitude, defect width, orientation, smooth hole density and dopant environment. A tunnelling contrast alone would not identify the microscopic binding interaction.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1614247113",
+          "first_author": "Mesaros",
+          "year": 2016,
+          "title": "Commensurate 4a0-period charge density modulations throughout the Bi2Sr2CaCu2O8+x pseudogap regime"
+        },
+        {
+          "id": "arxiv:1511.08124",
+          "first_author": "Hamidian",
+          "year": 2015,
+          "title": "Detection of a Cooper-pair density wave in Bi2Sr2CaCu2O8+x",
+          "publication_doi": "10.1038/nature17411"
+        },
+        {
+          "id": "doi:10.1126/science.abd7213",
+          "first_author": "Wandel",
+          "year": 2022,
+          "title": "Enhanced charge density wave coherence in a light-quenched, high-temperature superconductor"
+        }
+      ]
+    },
+    "area": "Physics - spatial competition of charge order and superconductivity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-HTSC-1"
+  ],
+  "statement_sha256": "dc097ce8afed3f81a9193682b32d701724526b5d8e119b9cdc77ce1456bdb25b"
+}

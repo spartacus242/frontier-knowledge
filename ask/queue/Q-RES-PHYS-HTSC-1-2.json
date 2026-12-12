@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-PHYS-HTSC-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In the projected square-lattice model specified here at one-eighth hole doping, ",
+  "statement": "In the projected square-lattice model specified here at one-eighth hole doping, what is the first-order change in the uniform d-wave pair susceptibility when four-spin plaquette exchange is increased while the two zone-boundary magnon energies of the undoped parent are held fixed?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can four-spin exchange change electron pairing while two parent spin-wave energies stay fixed?",
+      "question": "In the projected square-lattice model specified here at one-eighth hole doping, what is the first-order change in the uniform d-wave pair susceptibility when four-spin plaquette exchange is increased while the two zone-boundary magnon energies of the undoped parent are held fixed?",
+      "alternatives": [
+        "Can two infinitesimally different magnetic Hamiltonians with matched parent magnon energies produce different responses to a d-wave pair field after doping?",
+        "Does transferring exchange weight from two-spin terms into a four-spin plaquette term strengthen or weaken the d-wave pair response along the specified matched-energy path?"
+      ],
+      "domain": "Physics - quantum many-body theory of cuprates",
+      "motivation": "Neutron measurements on La2CuO4 show zone-boundary dispersion consistent with appreciable cyclic exchange. Ring exchange has also been studied in doped two-leg ladders. A square-plane comparison with the two parent energies matched would test what those magnetic benchmarks leave undetermined about pairing.",
+      "presuppositions": [
+        "The parent stays in its antiferromagnetic phase for infinitesimal coupling changes, with identifiable magnon peaks at (π,0) and (π/2,π/2) in inverse lattice-spacing units.",
+        "The two parent peak energies have a nonsingular local Jacobian with respect to the nearest- and diagonal-neighbour exchanges J1 and J2. The doped system has a finite static response at the selected normal-state temperature."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the sensitivity of pairing correlations to independent spin interactions in a doped copper-oxide plane model.",
+        "deletion_test": "The constrained thermodynamic response is determined by the Hamiltonian, density and temperature even if every numerical spectrum is deleted.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "A nonzero response would demonstrate in a cuprate model that matching two standard magnetic energy scales leaves room for different pairing strengths. An uncertainty bound near zero would constrain this particular route by which four-spin exchange could matter."
+        }
+      ],
+      "derivation": "Invert the assumption that tuning cyclic exchange must also change the selected magnon benchmarks. Vary two ordinary exchange constants to compensate, then look for the remaining effect in the doped pair response.",
+      "possible_approach": "Use nearest/diagonal projected hopping t and −0.2t and exchange Jb(Si·Sj−ni nj/4) on corresponding bonds, with J1=0.35t, J2=0 initially. Label a plaquette 1–2–3–4 in cyclic order and add K[(S1·S2)(S3·S4)+(S1·S4)(S2·S3)−(S1·S3)(S2·S4)] on each plaquette. Adjust J1,J2 at K=0 to hold both zero-temperature parent magnon energies fixed to first order, without retuning hoppings. At fixed hole density and kBT=0.15t, χd is the imaginary-time integral of the zero-momentum nearest-neighbour singlet pair correlator per site, using +1 on x bonds and −1 on y bonds. Evaluate the derivative of tχd with respect to K/t by combining the three partial derivatives along the calibrated path. Extrapolate finite-size trends and propagate the matching uncertainty. An ill-conditioned Jacobian limits the comparison. Two matched peaks do not fix the whole spin spectrum, and this finite-temperature response is not a direct Tc measurement.",
+      "sources": [
+        {
+          "id": "arxiv:cond-mat/0006384",
+          "first_author": "Coldea",
+          "year": 2000,
+          "title": "Spin Waves and Electronic Interactions in La2CuO4",
+          "publication_doi": "10.1103/PhysRevLett.86.5377"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.72.014523",
+          "first_author": "Roux",
+          "year": 2005,
+          "title": "Doped two-leg ladder with ring exchange: Exact diagonalization and density matrix renormalization group computations"
+        },
+        {
+          "id": "doi:10.1038/s41535-019-0169-9",
+          "first_author": "Maier",
+          "year": 2019,
+          "title": "Pairfield fluctuations of a 2D Hubbard model"
+        }
+      ]
+    },
+    "area": "Physics - quantum many-body theory of cuprates"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-HTSC-1"
+  ],
+  "statement_sha256": "5fe183e6ac230992b8da04139e58f6066817e3a8e1553998b3d8f261d4acdb4d"
+}

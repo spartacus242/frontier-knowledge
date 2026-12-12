@@ -1,0 +1,68 @@
+{
+  "id": "Q-RES-PHYS-HTSC-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Across oppositely oriented orbital domains in superconducting Bi2Sr2CaCu2O8+x ne",
+  "statement": "Across oppositely oriented orbital domains in superconducting Bi2Sr2CaCu2O8+x near 0.17 holes per planar Cu, what signed change in the relative magnitudes of x- and y-directed Cu–Cu singlet pair amplitudes accompanies the splitting of the two bridging-oxygen charge-transfer energies at matched mean transfer energy, planar hole density and strain?",
+  "inputs": {
+    "candidate": {
+      "headline": "Within a copper-oxide unit cell, is pairing stronger across the oxygen with the lower charge-transfer energy?",
+      "question": "Across oppositely oriented orbital domains in superconducting Bi2Sr2CaCu2O8+x near 0.17 holes per planar Cu, what signed change in the relative magnitudes of x- and y-directed Cu–Cu singlet pair amplitudes accompanies the splitting of the two bridging-oxygen charge-transfer energies at matched mean transfer energy, planar hole density and strain?",
+      "alternatives": [
+        "When the lower-energy oxygen changes from the x to the y direction across orbital domains, does the stronger Cu–Cu bond pair amplitude rotate with it?",
+        "What is the signed domain-interior slope of the normalized difference in the two bond pair magnitudes against the x-minus-y oxygen energy difference once their scalar backgrounds are matched?"
+      ],
+      "domain": "Physics - electronic structure and pairing in copper oxides",
+      "motivation": "Wang and colleagues resolved oppositely oriented domains in the oxygen charge-transfer energy splitting. Other work related a cell-scale charge-transfer modulation to pair tunnelling, and three-band calculations already predict unequal bond magnitudes under nematic order. None of those observations fixes the sign or size of the conditional bond-specific relation in those domains.",
+      "presuppositions": [
+        "The two crystallographic axes, local strain and the sublattice-resolved charge-transfer energies can be registered in domain interiors with overlapping mean energies and hole densities.",
+        "The nearest-neighbour amplitudes refer to singlets in the same Cu-centred orbital convention. Comparing a local tunnelling signal with these amplitudes requires independent control of orbital matrix elements, tip symmetry and intra-cell interference."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the directional preference of singlet pairs in a copper-oxide unit cell whose two bridging oxygens have different transfer energies.",
+        "deletion_test": "The two oxygen environments and the relative pair magnitudes along their bonds would exist even if the tunnelling maps and theory papers were lost.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "If the stronger singlet bond consistently follows the lower transfer energy, a pairing model must account for that directional relation as well as the cell-average trend. A null would bound how well the local bridging-oxygen splitting predicts pairing."
+        }
+      ],
+      "derivation": "The measured domains exchange the identities of the two oxygen sites. Use that exchange as a sign test for the relation between bond pairing and the oxygen energies. Taking absolute pair magnitudes removes the sign reversal intrinsic to d-wave symmetry.",
+      "possible_approach": "Within each registered region define A=(|Fx|−|Fy|)/(|Fx|+|Fy|) and δε=εx−εy, with opposite bonds along each axis averaged equally. Compare the conditional slope of A against δε at low temperature in matched interiors of both orientations. Use a bond-sensitive calculation or a validated tunnelling forward model for the same orbital basis. A signal above an oxygen atom alone is insufficient to assign a bond amplitude. A slope cannot separate all kinetic and interaction effects, but its sign, magnitude or upper bound can test specific models.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41563-024-01817-z",
+          "first_author": "Wang",
+          "year": 2024,
+          "title": "Discovery of orbital ordering in Bi2Sr2CaCu2O8+x"
+        },
+        {
+          "id": "doi:10.1073/pnas.2207449119",
+          "first_author": "O’Mahony",
+          "year": 2022,
+          "title": "On the electron pairing mechanism of copper-oxide high temperature superconductivity"
+        },
+        {
+          "id": "doi:10.1140/epjb/e2020-10290-3",
+          "first_author": "Zegrodnik",
+          "year": 2020,
+          "title": "Superconductivity and intra-unit-cell electronic nematic phase in the three-band model of cuprates"
+        },
+        {
+          "id": "arxiv:2611.04815",
+          "first_author": "Yao",
+          "year": 2026,
+          "title": "Intra-unit-cell Josephson scanning tunneling spectroscopy of the cuprate Bi1.2Pb0.8Sr2CaCu2O8+δ"
+        }
+      ]
+    },
+    "area": "Physics - electronic structure and pairing in copper oxides"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-HTSC-1"
+  ],
+  "statement_sha256": "978226823a42993fb0e174459a57e635789fb5f305857ca57e2f723c340f2d68"
+}

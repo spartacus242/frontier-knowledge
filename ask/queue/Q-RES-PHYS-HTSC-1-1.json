@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-PHYS-HTSC-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In La1.885Ba0.115CuO4, does the low-load c-axis compression slope of the bulk su",
+  "statement": "In La1.885Ba0.115CuO4, does the low-load c-axis compression slope of the bulk superconducting transition temperature change from negative to positive across the loss of long-range low-temperature tetragonal tilt order under independently held diagonal in-plane compression, while charge stripes remain detectable?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does squeezing a striped cuprate between its layers have the opposite effect once a lattice tilt disappears?",
+      "question": "In La1.885Ba0.115CuO4, does the low-load c-axis compression slope of the bulk superconducting transition temperature change from negative to positive across the loss of long-range low-temperature tetragonal tilt order under independently held diagonal in-plane compression, while charge stripes remain detectable?",
+      "alternatives": [
+        "With charge stripes still present, can removing their tetragonal lattice environment change the sign of the response of bulk Tc to pressure perpendicular to the copper-oxide planes?",
+        "How does the incremental c-axis stress coefficient of three-dimensional Tc differ on the two sides of the tilt-order boundary reached by compressing at 45 degrees to the Cu–O bonds?"
+      ],
+      "domain": "Physics - experimental superconductivity and lattice response",
+      "motivation": "Islam and colleagues found that c-axis compression alone depresses three-dimensional Tc in this compound. Thomarat and colleagues found that diagonal in-plane compression can suppress the low-temperature tetragonal diffraction peak while a charge-order peak survives. The separately measured one-axis responses leave the c-axis slope in that stripe-bearing, tilt-suppressed state undetermined.",
+      "presuppositions": [
+        "Reversible ranges of in-plane loading exist on both sides with independently characterized tilt and charge diffraction signals near the transition. Loss of a bulk diffraction peak sets a limit on long-range order and allows local tilts.",
+        "A small c-axis increment can be imposed at fixed in-plane stress and comparable composition without damaging the sample. Structural phase fractions, transverse strains and the bulk transition are independently resolved."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the onset of bulk phase coherence responds to shortening the layer separation in two stripe-bearing lattice states.",
+        "deletion_test": "Each state has its own stress-dependent equilibrium transition temperature regardless of whether diffraction or magnetometry was used to identify it.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "A reversal would implicate the stripe-bearing lattice state in determining whether interplane compression helps or frustrates three-dimensional coherence. A negative slope that survives the loss of long-range tilt order would limit explanations that require that order."
+        }
+      ],
+      "derivation": "Combine a known negative out-of-plane slope with the separately established ability to remove long-range tilt order while retaining charge stripes. The mixed response cannot be read from either individual stress axis.",
+      "possible_approach": "Use compression-positive stresses. Determine the one-sided slope dTc,3D/dσc at zero added c-axis load at several fixed diagonal loads. Use a single bulk criterion throughout, check both loading directions for hysteresis, and record stripe intensity and structural phase fractions. Estimate each slope and its interval so a weaker negative response is distinguishable from a reversal. Correlation with loss of a diffraction peak does not identify a unique microscopic coupling.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s42005-025-02215-w",
+          "first_author": "Islam",
+          "year": 2025,
+          "title": "Contrasting c-axis and in-plane uniaxial stress effects on superconductivity and stripe order in La1.885Ba0.115CuO4"
+        },
+        {
+          "id": "doi:10.1038/s42005-024-01760-0",
+          "first_author": "Thomarat",
+          "year": 2024,
+          "title": "Tuning of charge order by uniaxial stress in a cuprate superconductor"
+        }
+      ]
+    },
+    "area": "Physics - experimental superconductivity and lattice response"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-HTSC-1"
+  ],
+  "statement_sha256": "40e3945fa682e7664f63b1f97b0e8cde3da390021273ba689181f306d5b7f59b"
+}

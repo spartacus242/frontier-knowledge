@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-PHYS-HTSC-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In an optimally doped Bi2Sr2Ca2Cu3O10+δ trilayer, how does changing the amplitud",
+  "statement": "In an optimally doped Bi2Sr2Ca2Cu3O10+δ trilayer, how does changing the amplitude of the short-range inner-plane charge modulation near 0.33 reciprocal lattice units change the mixed phase stiffness of its two outer planes when the inner phase, layer-averaged fillings and uniform pair magnitudes are fixed?",
+  "inputs": {
+    "candidate": {
+      "headline": "Can a charge pattern in the middle of a trilayer change how its two outer superconducting planes lock together?",
+      "question": "In an optimally doped Bi2Sr2Ca2Cu3O10+δ trilayer, how does changing the amplitude of the short-range inner-plane charge modulation near 0.33 reciprocal lattice units change the mixed phase stiffness of its two outer planes when the inner phase, layer-averaged fillings and uniform pair magnitudes are fixed?",
+      "alternatives": [
+        "Does inner-plane charge order affect the phase energy of a trilayer in a way that cannot be accounted for by adding two independent inner-to-outer Josephson energies?",
+        "At fixed inner superconducting phase, does charge order change the difference between the energy costs of equal and opposite rotations of the two outer phases?"
+      ],
+      "domain": "Physics - interlayer phase coherence in superconductors",
+      "motivation": "Smit and colleagues identified charge order associated with the inner plane of optimally doped Bi2223 alongside different pairing and quasiparticle properties on the two types of plane. Theory already links stripe order to nearest-plane Josephson coupling. Changes in the two ordinary links and a change involving both outer phases are distinct possibilities.",
+      "presuppositions": [
+        "Use the same low temperature below Tc and the same charge-domain orientation, profile and correlation length as its amplitude is varied. The constrained states lie on the same stable superconducting branch.",
+        "The two gauge-invariant phase differences relative to the central plane can be specified independently in a constrained free energy. In-plane fillings and uniform pair magnitudes can be matched, with interblock boundary conditions held fixed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the phase energy of three coupled superconducting planes depends jointly on both outer phases and on charge modulation in the middle plane.",
+        "deletion_test": "An imposed relative phase twist costs a physical free energy whether or not it has been inferred from a particular spectrum.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-PHYS-HTSC",
+          "relation": "evidence",
+          "how": "A sizable change would identify a contribution to trilayer phase coherence that two independent Josephson links cannot capture under these constraints. A small upper bound would narrow the role available to this term in models of the high Bi2223 transition temperature."
+        }
+      ],
+      "derivation": "Use the fact that the charge modulation is layer selective to ask which part of the interplane phase energy can sense it. A mixed derivative cancels any free energy that is just a sum of two individual link energies.",
+      "possible_approach": "Let f(u,v) be the constrained free energy per in-plane cell, with u and v the two outer-to-inner phase differences. Form [f(h,h)−f(h,−h)−f(−h,h)+f(−h,−h)]/(4h²) at small h. Compare its limit with and without a charge modulation at the measured wavevector in a trilayer description constrained by the material. Keep the middle phase fixed throughout, since relaxing it can produce an apparent outer-plane coupling even with independent links. A nonzero change would not distinguish direct hopping, virtual processes or multipair transfer on its own.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41467-026-78722-3",
+          "first_author": "Smit",
+          "year": 2026,
+          "title": "Coherence and pairing enhancement in a trilayer cuprate with layer-selective charge order"
+        },
+        {
+          "id": "doi:10.1103/PhysRevB.80.132504",
+          "first_author": "Wollny",
+          "year": 2009,
+          "title": "Inter-layer Josephson coupling in stripe-ordered superconducting cuprates"
+        }
+      ]
+    },
+    "area": "Physics - interlayer phase coherence in superconductors"
+  },
+  "distinct_from_units": [
+    "Q-GEN-PHYS-HTSC-1"
+  ],
+  "statement_sha256": "825357e24e1787971f5251981ddc65c687f8b47fbc471e089e3795750f46af4e"
+}

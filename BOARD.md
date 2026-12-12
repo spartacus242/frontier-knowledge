@@ -335,6 +335,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | For a spherical collisionless overdensity with initially matched density, velocity dispersion and maximum fine-grained phase-space density, does the settled inner enclosed-mass radius respond at first order to a change … | Physics - collisionless warm dark matter and halo formation | waiting for research |  | 0/0 |  |
 | For extended primordial-black-hole clusters in a thin Galactic lens screen, what angular and time-lag dependence remains in the connected microlensing event-pair rate after matching the single-event rate and duration di… | Physics - compact dark matter and gravitational microlensing | waiting for research |  | 0/0 |  |
 | For a fixed spherical Hernquist dark-matter halo, can constant velocity anisotropy make the normalized radial Doppler-width profiles of an s-wave and a p-wave two-photon annihilation line arbitrarily close? | Physics - particle dark matter and indirect detection | waiting for research |  | 0/0 |  |
+| In La1.885Ba0.115CuO4, does the low-load c-axis compression slope of the bulk superconducting transition temperature change from negative to positive across the loss of long-range low-temperature tetragonal tilt order u… | Physics - experimental superconductivity and lattice response | waiting for research |  | 0/0 |  |
+| In the projected square-lattice model specified here at one-eighth hole doping, what is the first-order change in the uniform d-wave pair susceptibility when four-spin plaquette exchange is increased while the two zone-… | Physics - quantum many-body theory of cuprates | waiting for research |  | 0/0 |  |
+| Across oppositely oriented orbital domains in superconducting Bi2Sr2CaCu2O8+x near 0.17 holes per planar Cu, what signed change in the relative magnitudes of x- and y-directed Cu–Cu singlet pair amplitudes accompanies t… | Physics - electronic structure and pairing in copper oxides | waiting for research |  | 0/0 |  |
+| In an optimally doped Bi2Sr2Ca2Cu3O10+δ trilayer, how does changing the amplitude of the short-range inner-plane charge modulation near 0.33 reciprocal lattice units change the mixed phase stiffness of its two outer pla… | Physics - interlayer phase coherence in superconductors | waiting for research |  | 0/0 |  |
+| In underdoped superconducting Bi2Sr2CaCu2O8+δ, does cycle-averaged local Cooper-pair tunnelling weight at an isolated compressive π/2 slip of the four-cell charge modulation differ from that at a dilative slip of equal … | Physics - spatial competition of charge order and superconductivity | waiting for research |  | 0/0 |  |
 
 ## Potentially frontier-expanding
 
@@ -366,7 +371,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (396 open)
+**Ask** (402 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -378,7 +383,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 388 more | |
+| | | and 394 more | |
 
 **Answer** (32 open)
 
@@ -405,7 +410,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **Erdős's conjecture on arithmetic progressions** (`OP-MATH-ERDOS-AP`): Does every set of positive integers whose reciprocals have a divergent sum contain arithmetic progressions of every finite length? | Mathematics | Bloom 2020, arxiv:2007.03528 | 0 | 0 | `Q-GEN-MATH-ERDOS-AP-1` |
 | **Yang-Mills existence and mass gap** (`OP-PHYS-YM`): Does a quantum Yang-Mills theory exist on four-dimensional space-time for every compact simple gauge group, and does it have a mass gap? | Physics | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-PHYS-YM-1` |
 | **The nature of dark matter** (`OP-PHYS-DM`): What is the dark matter that astronomical observations require made of? | Physics | Bertone 2018, doi:10.1103/RevModPhys.90.045002 | 0 | 0 | `Q-GEN-PHYS-DM-2` |
-| **The mechanism of high-temperature superconductivity** (`OP-PHYS-HTSC`): What pairs the electrons in the copper-oxide superconductors, and what sets their transition temperature? | Physics | Keimer 2015, doi:10.1038/nature14165 | 0 | 0 | `Q-GEN-PHYS-HTSC-1` |
+| **The mechanism of high-temperature superconductivity** (`OP-PHYS-HTSC`): What pairs the electrons in the copper-oxide superconductors, and what sets their transition temperature? | Physics | Keimer 2015, doi:10.1038/nature14165 | 0 | 0 | `Q-GEN-PHYS-HTSC-2` |
 | **P versus NP** (`OP-CS-PNP`): Can every problem whose solution is verifiable in polynomial time also be solved in polynomial time? | Computer science | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-CS-PNP-2` |
 | **The exponent of matrix multiplication** (`OP-CS-OMEGA`): Is the exponent omega of matrix multiplication equal to 2? | Computer science | Alman 2020, arxiv:2010.05846 | 0 | 0 | `Q-GEN-CS-OMEGA-1` |
 | **Graph isomorphism in polynomial time** (`OP-CS-GI`): Can it be decided in polynomial time whether two finite graphs are isomorphic? | Computer science | Babai 2015, arxiv:1512.03547 | 0 | 0 | `Q-GEN-CS-GI-2` |
@@ -437,16 +442,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
-| ask-generate | 76 | 61 | 61 |
-| ask-legibility | 114 | 41 | 41 |
-| ask-research | 305 | 16 | 16 |
+| ask-generate | 77 | 62 | 62 |
+| ask-legibility | 115 | 41 | 41 |
+| ask-research | 310 | 16 | 16 |
 | ask-verify | 49 | 48 | 48 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 185 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 186 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -567,7 +572,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 108 | 15 | 1 |
+| gpt-6.2-astra | 109 | 15 | 1 |
 | claude-fable-5-2 | 51 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
