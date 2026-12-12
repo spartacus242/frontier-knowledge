@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MED-PETO-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Across adult mammalian species, does the co-occurrence of independent primary ma",
+  "statement": "Across adult mammalian species, does the co-occurrence of independent primary malignancies in different organs of the same animal increase with adult body mass relative to the co-occurrence expected from each organ's own age- and sex-specific prevalence?",
+  "inputs": {
+    "candidate": {
+      "headline": "In larger mammals, are separate primary cancers more concentrated in the same individuals?",
+      "question": "Across adult mammalian species, does the co-occurrence of independent primary malignancies in different organs of the same animal increase with adult body mass relative to the co-occurrence expected from each organ's own age- and sex-specific prevalence?",
+      "alternatives": [
+        "After accounting for each organ's prevalence, do malignancies in distinct organs cluster in individual animals more strongly in larger mammalian species?",
+        "For mammals examined at comparable life stages, does body size predict excess pairs of organs with unrelated primary cancers beyond the number expected if the organ risks were independent?"
+      ],
+      "domain": "Medicine - comparative cancer epidemiology",
+      "motivation": "Priester found that some tumour-site pairs in dogs occurred more often than a random-distribution model suggested. Comparative species surveys also estimate malignancy prevalence. A species can have the same fraction of affected animals as another yet have several primary tumours concentrated in fewer individuals, with different implications for the number of origins per host.",
+      "presuppositions": [
+        "Animal-level observations include negative examinations of a prespecified common set of organs and can distinguish independent primaries from metastases or direct extension.",
+        "There are enough animals with two primaries for informative comparisons. Comparable necropsy completeness, life stage, shared exposures and causes of death can be assessed without conditioning on the discovery of a first tumour."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how independent primary cancers are distributed among individuals and organs in mammalian species of different sizes.",
+        "deletion_test": "Two distinct organs either developed independent primaries in the same animal or they did not, whether the animal entered a registry or not.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-PETO",
+          "relation": "evidence",
+          "how": "Concentrating additional primary cancers in already affected individuals could weaken the association of size with the proportion of animals having any malignancy, even as the number of independent tumours per host rises."
+        }
+      ],
+      "derivation": "Priester observed excess co-occurrence of particular tumour sites in domestic dogs. Extending that observation across species after fixing each organ's marginal prevalence tests whether the dependence among organs itself varies with host size.",
+      "possible_approach": "For each common organ pair, compare both-primary prevalence with the product of the two organ prevalences within age and sex strata. Standardize over the same organ pairs and life stages in every species before estimating the trend with adult mass. Account for phylogeny, rare events, shared husbandry and selection into necropsy. Unexpected accidental deaths could provide a sensitivity analysis. This estimates clustering among examined animals and cannot by itself attribute it to genetics, exposures or an organ-to-organ effect.",
+      "sources": [
+        {
+          "id": "doi:10.1002/1097-0142(197710)40:4+<1845::aid-cncr2820400812>3.0.co;2-8",
+          "first_author": "Priester",
+          "year": 1977,
+          "title": "Multiple primary tumors in domestic animals. A preliminary view with particular emphasis on tumors in dogs"
+        },
+        {
+          "id": "doi:10.1158/2159-8290.CD-24-0573",
+          "first_author": "Compton",
+          "year": 2025,
+          "title": "Cancer Prevalence across Vertebrates"
+        }
+      ]
+    },
+    "area": "Medicine - comparative cancer epidemiology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-PETO-1"
+  ],
+  "statement_sha256": "3c363c4c72ef9d50c3c5ba235c6725cb2142525ec9b232f780b788002bde049c"
+}

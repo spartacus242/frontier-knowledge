@@ -1,0 +1,63 @@
+{
+  "id": "Q-RES-MED-PETO-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Across annually casting male deer species, does the overlap between the bone-for",
+  "statement": "Across annually casting male deer species, does the overlap between the bone-forming lineages contributing to successive antlers from the same permanent pedicle decrease with mature antler mass, after accounting for how concentrated lineage contributions are within each antler?",
+  "inputs": {
+    "candidate": {
+      "headline": "Do larger antlers repeatedly draw on the same bone-forming lineages?",
+      "question": "Across annually casting male deer species, does the overlap between the bone-forming lineages contributing to successive antlers from the same permanent pedicle decrease with mature antler mass, after accounting for how concentrated lineage contributions are within each antler?",
+      "alternatives": [
+        "When more antler tissue regrows each year, how much of it is supplied by the same persistent lineages as in the preceding year?",
+        "Across deer species, does increasing mature antler mass shift annual regrowth toward a different set of surviving progenitor lineages from one season to the next?"
+      ],
+      "domain": "Medicine - comparative oncology of tissue regeneration",
+      "motivation": "A living pedicle supplies successive antlers, each of which can grow rapidly and is then cast. Casting can remove terminal tissue even if the same few progenitor families continue to supply each year's growth. Prior work has explicitly proposed that shedding removes potentially neoplastic cells. The histories of the surviving families distinguish an additional possibility.",
+      "presuppositions": [
+        "Known mature individuals can be linked to the correct sides and years of successive antlers, with mass measured on a comparable basis.",
+        "Naturally occurring lineage markers can distinguish adult pedicle-restricted families from germline or early body-wide variants and reveal their contributions to bone-forming tissue. Recovery of enough DNA for individual identification alone does not establish this.",
+        "Species with a useful range of antler masses and multiple informative phylogenetic contrasts can be observed. Age, body mass, injured pedicles and lineage-resolution differences can be addressed."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about which of a deer's enduring bone-forming lineages supply repeated episodes of organ regrowth.",
+        "deletion_test": "Each year's antler would have been made by particular descendants of cells in the living base even if no antlers had been saved.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-PETO",
+          "relation": "evidence",
+          "how": "A heavy antler may require many cell divisions in a season. If large antlers repeatedly use different progenitor families, that growth entails less repeated expansion of any one potentially altered family across years than its mass alone suggests."
+        }
+      ],
+      "derivation": "The permanent pedicle survives a cycle that removes the antler. Following the symmetry between successive regrowth cycles down to cellular ancestry asks whether repeated organ production preserves the identities and shares of its contributors.",
+      "possible_approach": "For two consecutive antlers, form vectors of bone-forming lineage shares. Estimate their dot product divided by the product of their Euclidean lengths. A value of one means identical shares and a value of zero means disjoint contributors. Use matched spatial coverage and within-year replicates, assess uncertainty from unresolved lineages, and compare within-pedicle overlap across species at mature ages. Absence from one sample does not establish that its founder died.",
+      "sources": [
+        {
+          "id": "doi:10.1002/ar.a.20148",
+          "first_author": "Li",
+          "year": 2005,
+          "title": "Histological examination of antler regeneration in red deer (Cervus elaphus)"
+        },
+        {
+          "id": "doi:10.1038/s41418-023-01231-z",
+          "first_author": "Li",
+          "year": 2023,
+          "title": "Deer antlers: the fastest growing tissue with least cancer occurrence"
+        },
+        {
+          "id": "doi:10.1007/s10344-023-01646-6",
+          "first_author": "Bils",
+          "year": 2023,
+          "title": "Variation of antlers in individual red deer (Cervus elaphus) stags: repeatability, age and side effects"
+        }
+      ]
+    },
+    "area": "Medicine - comparative oncology of tissue regeneration"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-PETO-1"
+  ],
+  "statement_sha256": "9715250e406cc906c48192a4f3e1bd30cdf6a1a6e1bcd496f863e69b3836ebfc"
+}

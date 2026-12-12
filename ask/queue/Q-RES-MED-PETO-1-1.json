@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MED-PETO-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In homologous colonic segments from young-adult mice, rats, dogs and humans, how",
+  "statement": "In homologous colonic segments from young-adult mice, rats, dogs and humans, how does the number of crypts sharing a founder with a randomly chosen crypt scale with the segment's total crypt number, when founders are defined at the local onset of crypt formation?",
+  "inputs": {
+    "candidate": {
+      "headline": "How far does one early colon cell’s lineage reach in mammals with larger colons?",
+      "question": "In homologous colonic segments from young-adult mice, rats, dogs and humans, how does the number of crypts sharing a founder with a randomly chosen crypt scale with the segment's total crypt number, when founders are defined at the local onset of crypt formation?",
+      "alternatives": [
+        "In a larger colon, does one surviving founder supply more adult crypts, or does the tissue mainly recruit more founders when crypt formation begins?",
+        "How many adult crypts would share a neutral change inherited by a randomly chosen adult crypt from its epithelial ancestor at the onset of crypt formation?"
+      ],
+      "domain": "Medicine - developmental origins of colorectal cancer",
+      "motivation": "Coorens and colleagues reconstructed patches of adult human colonic crypts with shared developmental ancestry. A pool of a million adult crypts might therefore represent very different numbers of independent opportunities for a second change, depending on how many already share an early change.",
+      "presuppositions": [
+        "A homologous colon segment and corresponding local stage of crypt formation can be identified in each species. The stage can fall on different sides of birth.",
+        "Developmental lineages can be distinguished from fields formed by later crypt splitting. There is enough spatial coverage to bound the size of partially observed fields and enough information to distinguish founders at the chosen stage."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how early growth distributes young-adult colonic crypts among the descendants of distinct epithelial founders.",
+        "deletion_test": "The cells that gave rise to a young adult's crypts would have the same ancestors even if no observer had reconstructed those relationships.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-PETO",
+          "relation": "evidence",
+          "how": "If a founder's contribution expands with organ size, a change acquired before crypt formation can be carried into more independently renewing units in a larger colon. This modifies the opportunities for a later change without assuming a particular cancer rate."
+        }
+      ],
+      "derivation": "Coorens and colleagues mapped developmental ancestry across the human colon. Pattern continuation asks how the reach of one founder changes over a range of organ sizes rather than assuming that adding crypts always adds independent origins.",
+      "possible_approach": "Estimate the total number of crypts in a homologous region. If a founder contributes n of its N adult crypt lineages, a uniformly drawn crypt selects that founder with probability n/N. The expected field size is the sum of n²/N over founders. Use comparable spatial lineage maps, bound the effect of mixed or unresolved crypts, and compare the log slope against N with phylogenetic uncertainty. A four-species comparison has limited power to generalize. Mapping a neutral lineage provides evidence about shared ancestry, not the fate of every selected mutation.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-021-03790-y",
+          "first_author": "Coorens",
+          "year": 2021,
+          "title": "Extensive phylogenies of human development inferred from somatic mutations"
+        },
+        {
+          "id": "doi:10.1098/rstb.2014.0222",
+          "first_author": "Caulin",
+          "year": 2015,
+          "title": "Solutions to Peto’s paradox revealed by mathematical modelling and cross-species cancer gene analysis"
+        }
+      ]
+    },
+    "area": "Medicine - developmental origins of colorectal cancer"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-PETO-1"
+  ],
+  "statement_sha256": "c6c0b9afae0b206f5722cf52a2606c18f8ed3b840a9f09715f81e5b18997780e"
+}

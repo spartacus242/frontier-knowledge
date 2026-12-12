@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-MED-PETO-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Across adult female felid species with untreated invasive mammary carcinoma, doe",
+  "statement": "Across adult female felid species with untreated invasive mammary carcinoma, does the density of tumour colonies outside pulmonary blood vessels decline with species adult mass at a comparable density of tumour emboli inside pulmonary blood vessels?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does the lung harbour fewer established mammary tumour colonies in larger cats given similar vascular tumour burden?",
+      "question": "Across adult female felid species with untreated invasive mammary carcinoma, does the density of tumour colonies outside pulmonary blood vessels decline with species adult mass at a comparable density of tumour emboli inside pulmonary blood vessels?",
+      "alternatives": [
+        "In a large and a small felid with comparable pulmonary vascular tumour burden, how does the number of established mammary tumour deposits per unit lung volume differ?",
+        "Does species size predict how the two lung compartments are occupied by mammary carcinoma once the primary tumour burden, subtype and grade are comparable?"
+      ],
+      "domain": "Medicine - comparative cancer pathology",
+      "motivation": "Mammary carcinomas occur and metastasize in zoo felids. An animal can have tumour cells in lung vessels or established colonies in lung tissue, and an overall metastasis indicator combines the two observations. These compartments can be compared without assuming that malignancy prevalence and cancer mortality have the same relationship to body size.",
+      "presuppositions": [
+        "Lung sections from adequately sampled, comparable untreated cases can distinguish intravascular tumour emboli from separate colonies in the parenchyma and establish their mammary origin.",
+        "Comparable vascular densities, primary tumour burdens, carcinoma subtypes and grades occur across species. Sampling coverage, age, reproductive history and prior contraceptive exposure are known sufficiently well for comparison."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the anatomical distribution of naturally disseminated mammary tumour cells in the lungs of larger and smaller feline hosts.",
+        "deletion_test": "The number of emboli and tissue colonies in a given lung would be a property of that disease at that time even without a pathology report.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-PETO",
+          "relation": "evidence",
+          "how": "A negative conditional association would locate one size-related difference after tumour cells reach a distant organ. It offers a possible contributor to differences between the scaling of malignancy prevalence and of lethal disease."
+        }
+      ],
+      "derivation": "Comparative pathology documents metastasis in felids, and comparative epidemiology separates malignancy prevalence from mortality. Resolving the metastatic endpoint into two anatomically distinct compartments gives a specific test of where host size enters this part of disease history.",
+      "possible_approach": "Use systematic necropsy lung samples to estimate the numbers of distinct extravascular colonies and intravascular emboli per unit lung volume. Include animals with no tissue colonies and restrict comparisons to the range of vascular burdens shared by the species. Estimate the mass association across related species with uncertainty. A snapshot cannot recover the cumulative number of arriving cells, time since dissemination or a per-cell seeding probability.",
+      "sources": [
+        {
+          "id": "doi:10.1354/vp.44-3-320",
+          "first_author": "McAloose",
+          "year": 2007,
+          "title": "Histologic Features of Mammary Carcinomas in Zoo Felids Treated with Melengestrol Acetate (MGA) Contraceptives"
+        },
+        {
+          "id": "doi:10.1098/rsos.250840",
+          "first_author": "Dujon",
+          "year": 2025,
+          "title": "Towards a more robust comparative oncology: a Bayesian reanalysis of Peto’s paradox and discussion of comparative cancer risk studies in vertebrates"
+        }
+      ]
+    },
+    "area": "Medicine - comparative cancer pathology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-PETO-1"
+  ],
+  "statement_sha256": "588e63c40fcee9280d424e75ed01296edffe18786bd6851a2c0521a0af0ea7fc"
+}

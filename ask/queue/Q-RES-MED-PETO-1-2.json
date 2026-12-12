@@ -1,0 +1,62 @@
+{
+  "id": "Q-RES-MED-PETO-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In adult Daurian ground squirrels, how does the mean daily increase in somatic s",
+  "statement": "In adult Daurian ground squirrels, how does the mean daily increase in somatic single-base substitutions per normal colonic stem-cell genome over a complete hibernation season, including natural arousals, compare with the increase over the active season?",
+  "inputs": {
+    "candidate": {
+      "headline": "Does a winter spent hibernating add as much to intestinal mutation burden as a summer spent active?",
+      "question": "In adult Daurian ground squirrels, how does the mean daily increase in somatic single-base substitutions per normal colonic stem-cell genome over a complete hibernation season, including natural arousals, compare with the increase over the active season?",
+      "alternatives": [
+        "Which part of the annual gain in mutations in surviving adult colonic stem cells occurs between entry into hibernation and emergence?",
+        "Does one calendar day in the hibernation season carry the same net increase in colonic stem-cell mutation burden as one day of the active season?"
+      ],
+      "domain": "Medicine - comparative somatic ageing and carcinogenesis",
+      "motivation": "Mammalian crypts accumulate substitutions at different rates per year. Daurian ground squirrels undergo marked seasonal changes in colonic crypt structure, and hibernating marmots show season-dependent epigenetic ageing. Neither a change in tissue structure nor a methylation clock measures a change in DNA sequence.",
+      "presuppositions": [
+        "Seasonal transitions and age cohorts are known. Comparable, histologically normal stem-cell populations can be distinguished in the same colon segment at entry, emergence and the following entry.",
+        "Seasonal sampling, long-term survival and turnover can affect which lineages are observed. The genome fraction and the sensitivity for somatic substitutions are comparable across time points."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the calendar-time distribution of the mutations retained in an adult mammal's renewing intestine.",
+        "deletion_test": "Mutations carried through a winter and through the following summer would still contribute to the surviving tissue independently of any sequencing or clock.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-PETO",
+          "relation": "evidence",
+          "how": "A lower winter increment would show how added years of life can add fewer mutations than a full year of active tissue renewal implies. A comparable increment would limit that explanation for the intestine of this hibernator."
+        }
+      ],
+      "derivation": "Cagan and colleagues established a relationship between lifespan and annual mutation accumulation in mammalian crypts. Splitting the annual clock into two naturally contrasting phases tests one biological assumption behind the calendar-year average.",
+      "possible_approach": "Use samples from known-age adults in the same population and birth cohorts around the boundaries of multiple natural seasons. Compare changes in the mean single-cell burden per callable genome, divided by observed days in each interval, with the animal as the sampling unit. Include interbout arousals in winter. Short intervals may yield bounds only. The estimand is net accumulation among surviving stem cells, so clearance and replacement of lineages can contribute alongside mutation production.",
+      "sources": [
+        {
+          "id": "doi:10.1038/s41586-022-04618-z",
+          "first_author": "Cagan",
+          "year": 2022,
+          "title": "Somatic mutation rates scale with lifespan across mammals"
+        },
+        {
+          "id": "doi:10.3390/ijms23169026",
+          "first_author": "Miao",
+          "year": 2022,
+          "title": "Dynamic Changes in Colonic Structure and Protein Expression Suggest Regulatory Mechanisms of Colonic Barrier Function in Torpor–Arousal Cycles of the Daurian Ground Squirrel"
+        },
+        {
+          "id": "doi:10.1038/s41559-022-01679-1",
+          "first_author": "Pinho",
+          "year": 2022,
+          "title": "Hibernation slows epigenetic ageing in yellow-bellied marmots"
+        }
+      ]
+    },
+    "area": "Medicine - comparative somatic ageing and carcinogenesis"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-PETO-1"
+  ],
+  "statement_sha256": "3872eac368ab87767a13fcf864ec416ce5cdc460eee2ff637f411fda8bd03946"
+}
