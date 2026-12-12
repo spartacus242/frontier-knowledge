@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-1-3",
+  "handle": "spartacus242",
+  "statement_sha256": "7e3b1a79de7df5a580eec22f1ebc2684a818d7a73d6729875dba0fa5a15b4e58",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1406920,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant circadian physiologist assessing whether local sugar exposure can set the phase of a tissue clock",
+    "text": "Clock reporter peaks occurred at different times across the seedling under a common light–dark cycle. In constant light the cotyledon, hypocotyl, middle of the root and root tip also differed in how long a cycle took. Greenwood and colleagues then supplied sucrose continuously to the upper millimeter of a detached root in darkness. The period shortened more there than with the mannitol control, and the reporter peaks in that region and the middle of the root moved farther apart. A faster clock accumulates a lead over successive cycles. This accounts for the observed change in relative peak timing without requiring a sudden jump in phase. The experiment leaves open whether a brief sugar pulse can set a new phase at a fixed clock speed. Its reporter readout also leaves open which leaf cell type controls starch use."
+  },
+  "started": "2026-12-12T06:45:14Z",
+  "finished": "2026-12-12T06:47:26Z",
+  "maintainer_trial": true,
+  "access_route": "Open full text on the PLOS Biology publisher website, https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000407, including figures, Methods and the S18 Fig record.",
+  "locus": "Results, Figs. 2B–I, 6 and 7D–H; Fig. 7 title and adjoining paragraphs; S18 Fig; Methods, Luciferase imaging and Organ-level analysis of period and phase.",
+  "opened": true,
+  "quote": "Photosynthetic sugar can drive spatial waves of clock gene expression by altering periods locally.",
+  "finding": "Partly",
+  "note": "The paper supports timing differences among seedling regions and a local effect of sucrose on clock period. Interpreting 'reset locally' as an acute phase reset goes beyond the experiment. The authors followed organs and regions within a root. They did not compare phloem companion cells with leaf mesophyll or assay starch.",
+  "citation": {
+    "id": "doi:10.1371/journal.pbio.3000407",
+    "first_author": "Greenwood",
+    "year": 2019,
+    "title": "Coordinated circadian timing through the integration of local inputs in Arabidopsis thaliana"
+  }
+}
