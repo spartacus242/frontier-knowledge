@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-4-2",
+  "handle": "spartacus242",
+  "statement_sha256": "7129e28d4441f415f9dfbe5d142c53eb234dbd3e7db042bde6baf83d6c717d4e",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 3325513,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A hand surgeon or biomechanist assessing whether local strain predicts the first appearance of a Dupuytren nodule",
+    "text": "The authors followed 247 participants and measured nodules and cords at visits three to six months apart. They measured the area of round nodules with a loop and estimated the area of other lesions from their dimensions. The published trajectories show change in disease area by finger. An increase for one finger could reflect enlargement of an existing cord or the appearance of a separate nodule. Those results cannot identify where a new focus arose within the palm. Joint angles measured with a goniometer describe loss of extension, and interview responses describe vibration exposure. Neither measures tissue strain at a future nodule site. The study was observational, and the report does not establish that every participant remained untreated between visits."
+  },
+  "started": "2026-12-12T10:45:18Z",
+  "finished": "2026-12-12T10:47:39Z",
+  "maintainer_trial": true,
+  "access_route": "Full publisher-version PDF in the University of Groningen repository, https://pure.rug.nl/ws/portalfiles/portal/102904603/Clusters_in_Short_term_Disease_Course_in_Participants_With_Primary.pdf.",
+  "locus": "Methods, pp. 355–357 and Fig. 1 (cohort and measurements); Results, p. 357 and Table 2 (measurements per ray); Figs. 2–3, pp. 358–359 (finger-specific changes).",
+  "opened": true,
+  "quote": "Table 2 shows the median surface area and TPED per ray for measurements 1 to 4.",
+  "finding": "Partly",
+  "note": "The prospective study reports disease area and joint extension deficit by finger ray. The authors describe a natural-course cohort but do not document treatment status throughout follow-up for every participant. They do not report tissue strain or map where a new lesion first appeared. This paper alone cannot rank other study designs.",
+  "citation": {
+    "id": "doi:10.1016/j.jhsa.2015.10.027",
+    "first_author": "Lanting",
+    "year": 2016,
+    "title": "Clusters in Short-term Disease Course in Participants With Primary Dupuytren Disease"
+  }
+}
