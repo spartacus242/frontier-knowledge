@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-5-3",
+ "handle": "spartacus242",
+ "statement_sha256": "49c1584797dfd258bdd6c7aea820bbcc0d560530c0fc896ab2d62f2a50f03023",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T10:17:43Z",
+ "finished": "2026-12-12T10:18:49Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Figure 3 separates two meanings of directional memory.",
+     "why": "The two meanings are not named in that sentence. The reader has to work out from the next two sentences that one is the direction of the steady shear used to prepare the sample and the other is the direction of the last training stroke, and the note's phrase about the final stroke writing a direction is needed to be sure."
+    },
+    {
+     "quote": "At training amplitudes of 0.6 and 1.4, the measured viscosity still depended on the original shear direction, and its strain derivative showed a peak near the trained amplitude.",
+     "why": "The paper, the claim under check and the verdict are never stated. The verdict is 'Partly', and the explanation does not say which part of the research record's description fails. The note suggests it without saying so: the sample is 30% particles by volume and the authors distinguish it from the dilute limit, while the research record called it a dilute suspension."
+    },
+    {
+     "quote": "These observations leave open how a pressure-confined contact network responds to a change of shear plane.",
+     "why": "The sentence gives the limit of the source without the two facts behind it, both of which are in the note: direction here is the sense of shear in one geometry, not a second plane, and structure is inferred from viscosity, not from contacts."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened version 2 of the arXiv paper in HTML and PDF, noting that it was first posted in 2025 and revised under the cited title in 2026, and cites the experiments and Figure 2, Figures 3 and 4 and the discussion; it quotes 'The subsequent rise corresponds to a new memory of the final direction of training'. It found 'Partly'. Its note says the experiments support coexistence, competition and loss of the initial shear direction; stronger training can write the direction of the final stroke; the suspension contains 30% particles by volume and the authors distinguish it from the dilute limit; direction is the sense of shear in a single geometry; viscosity is the structural probe; and ranking the paper against others needs more than this source. The explanation agrees with the note and adds the amplitudes: both memories visible at 0.6 and 1.4, the preparation signal nearly gone by 1.8, a minimum near 1.6 followed by a rise, and the amplitude peak fading above 1.6. It omits the volume fraction and the reason for 'Partly'."
+  }
+ ],
+ "legibility": {
+  "reader": "A soft-matter researcher assessing whether suspension rheology provides a precedent for a cross-plane memory test in a confined granular packing",
+  "text": "This unit reviews how a source check explained itself. The question under study is whether, in a frictional granular packing trained by repeated shear at one amplitude in one plane, a single shear cycle in a perpendicular plane erases the memory of that amplitude before it erases the contact fabric left by training. The research record cited Padamata and Keim (arXiv 2510.11825) as the nearest prior in logic: two memories, one of direction and one of amplitude, followed together. It claimed that the system is a non-Brownian suspension of spheres at 30% volume fraction in a concentric-cylinder cell; that viscosity during readout gives an asymmetry for direction and a feature at the training strain for amplitude; that the two memories compete and the directional one is erased at large training amplitude; that direction means the sense of shear in one plane; that structure is inferred from viscosity; and, in passing, that it is a dilute suspension. The checker read version 2 of the paper and returned 'Partly'. By its record, a rheometer sheared neutrally buoyant spheres between concentric cylinders, and clockwise and counterclockwise rotation reverse a single shear coordinate. After oscillatory training at amplitudes of 0.6 and 1.4 the viscosity still depended on the direction of the earlier steady shear, and its derivative with strain peaked near the trained amplitude, so both memories were present together. Directional memory has two senses in the paper. In the readout that isolates the direction of the preparing shear, the signal was almost gone by a training amplitude of 1.8. When training always ended on a stroke in a fixed direction, the signal fell to a minimum near 1.6 and then rose again, because the last stroke writes a new direction. Above about 1.6 the amplitude peak also faded. So large training does not simply erase direction, as the research record put it: it removes the memory of the preparation and can replace it with the direction of the final stroke. The record does not say in so many words why the verdict is 'Partly'; its note points to the word dilute, and I take that, together with the point about the final stroke, to be the reason. The sample is 30% particles by volume, the authors use dilute only for comparison and distinguish their sample from the dilute limit, so the research record's description of it as dilute should be dropped. The rest stands: direction is the sense of shear in one geometry and not a second plane, anisotropy of structure is inferred from bulk viscosity, and the authors propose measuring pair correlations in future. The source therefore shows that directional and amplitude memories can coexist and compete in a suspension, and says nothing on how a contact network held under pressure responds to a change of shear plane. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and precise about amplitudes, but it does not name the paper or the claim, does not state the verdict or its reason, and leaves the two senses of direction to be inferred, so I marked it partly clear and faithful."
+ }
+}
