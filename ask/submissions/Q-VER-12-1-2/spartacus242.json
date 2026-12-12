@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-12-1-2",
+  "handle": "spartacus242",
+  "statement_sha256": "977cec5442f1010b9186d24adb7803dd1c339cdd3d916dced76970e6b0fb6298",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1563660,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A fungal ecologist comparing evidence for directional regrowth",
+    "text": "Figure 6a measures the fraction of new growth on the formerly bait-facing side of the original wood block, seven days after transfer. With bait added on day 14, Pholiota brunnescens favored that side (p < 0.01), while Phanerochaete velutina showed no statistically detectable preference (ten blocks each). In the day-98 treatment only two blocks per species regrew. Both P. velutina observations lay near one, leaving too few observations to draw a conclusion for that treatment. Each species was represented by one strain. Figure 1 shows one bait at the colony margin on open soil. Dividing the image into two halves captures a side preference but gives no exit angle for a cord. The design therefore leaves a preference for the former connection side indistinguishable from a response to the bearing of the former bait."
+  },
+  "started": "2026-12-12T13:45:21Z",
+  "finished": "2026-12-12T13:47:41Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full published article via the publisher, https://www.mdpi.com/2309-608X/7/8/654 (doi:10.3390/jof7080654).",
+  "locus": "Methods 2.2-2.4 and Fig. 1. Results, Figs. 3, 4 and 6a. Discussion 4.2.",
+  "quote": "The hyphal coverage ratio of the bait-side of the P. brunnescens inoculum was significantly larger than 0.5",
+  "finding": "Partly",
+  "note": "This follow-up retested directional regrowth. The early-bait result supports the reported contrast for the strains tested. The study cannot establish absence across conditions in Phanerochaete velutina or the straightness of individual cords."
+}
