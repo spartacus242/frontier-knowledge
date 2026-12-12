@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-3-3",
+  "handle": "spartacus242",
+  "statement_sha256": "d3418398fe69583eaedeca8ef335d8699e74069f7c7398e0a65b93741c0f1be3",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2563765,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A retinal imaging researcher evaluating whether proximity between lesions alters the speed of the facing borders",
+    "text": "Across 12 studies, the pooled effective radius grew by 0.199 mm/year in multifocal eyes and 0.136 mm/year in unifocal eyes. Effective radius is the radius of a circle with the same area as all lesions in an eye combined. To account for the extra border length in multifocal eyes, the authors divided the multifocal radius by the square root of two. Two equal circles have that much more perimeter than one circle with the same combined area. The resulting curves aligned, supporting perimeter as a possible explanation. The authors lacked individual lesion counts and shape factors, so the scaling was a geometric approximation. More edge advancing at the same average speed is consistent with the result. Pooled area cannot reveal whether a short section facing a nearby lesion advances faster than the rest of the edge."
+  },
+  "started": "2026-12-12T09:45:17Z",
+  "finished": "2026-12-12T09:47:32Z",
+  "maintainer_trial": true,
+  "access_route": "Full author manuscript in PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC7483721/.",
+  "locus": "Results, Figs. 5B and 6 (effective-radius growth), Fig. 10B–C (rescaling), and Fig. 13A (area growth at the same baseline area); Discussion, Fig. 14 (idealized perimeter ratio); Quality of the Evidence and Study Limitations.",
+  "opened": true,
+  "quote": "we were unable to investigate the impact of variations in configurations.",
+  "finding": "Partly",
+  "note": "The 46.3% contrast was for growth of the effective radius computed from total atrophic area per eye. The authors reported that the curves overlapped after scaling the multifocal radius by a theoretical perimeter ratio. Perimeters were not measured for each eye and no local bridge analysis was performed.",
+  "citation": {
+    "id": "doi:10.1016/j.oret.2020.03.020",
+    "first_author": "Shen",
+    "year": 2020,
+    "title": "Progression of Unifocal versus Multifocal Geographic Atrophy in Age-Related Macular Degeneration: A Systematic Review and Meta-analysis"
+  }
+}
