@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-12-1-3",
+  "handle": "spartacus242",
+  "statement_sha256": "af6ba2a7d2112dfdc64398fb25de8b3c5693ad4462f7cde5089484a250158105",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1513362,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A biophysicist or fungal ecologist comparing mechanisms of directional memory",
+    "text": "Figure 1 follows a slime mold as it turns toward food. At 310 minutes a ring of thick tubes still marks the food site. Figure 2 maps changes in the relative diameters of 2,165 tube segments during the first 45 minutes. Together these observations identify a spatial pattern in the living network that outlasts the initial stimulus. Figure 5 relates the response of pre-existing thick tubes to the time needed for flow to reach them. This gives the wood-block question a specific example of how structure can carry information. The experiment followed an intact slime mold on agar. It cannot determine what information remains in fungal tissue inside wood once the cords outside have been removed."
+  },
+  "started": "2026-12-12T14:15:21Z",
+  "finished": "2026-12-12T14:17:24Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Published PNAS article, doi:10.1073/pnas.2007815118. Full text from the authors' institution: https://www.bpm.ph.tum.de/wp-content/uploads/2023/07/2021-PNAS-Memory-Hierarchy-Alim-Kramar.pdf",
+  "locus": "Abstract, p. 1. Results, Fig. 1 (p. 2), Fig. 2A-B (p. 3) and Fig. 5A-B (p. 5).",
+  "quote": "We find that the network-like body plan of the organism itself serves to encode the location of a nutrient source.",
+  "finding": "Partly",
+  "note": "The paper supports the proposed physical carrier in the slime mold Physarum polycephalum. The living tubes form the organism itself. Calling a network external makes sense relative to the wood block in the comparison, but equivalence between the two systems was not tested."
+}
