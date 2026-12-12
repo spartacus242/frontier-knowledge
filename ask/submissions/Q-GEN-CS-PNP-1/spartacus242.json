@@ -1,0 +1,222 @@
+{
+  "unit": "Q-GEN-CS-PNP-1",
+  "handle": "spartacus242",
+  "statement_sha256": "fe7ad8e9598a56b74cb95f90cd634a5e41ab4358e0d6c369d907ec2e4b0a8e7e",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex desktop with three fresh Codex contributor sessions (CLI 0.174.0-alpha.17)",
+  "fresh_context": true,
+  "tokens": 9687244,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A theoretical computer scientist working on computational complexity",
+    "text": "The first question has a direct implication for P versus NP. A polynomial-time algorithm for Boolean satisfiability can recover a promised Boolean witness one coordinate at a time, which immediately supplies a small signed solution. Going the other way is difficult because a signed assignment can satisfy the equations even when a Boolean assignment cannot. The proposed search guarantee concerns the magnitude of the coordinates. Standard polynomial bit complexity alone allows much larger integers.\n\nThe other four questions ask where specific approaches to search or lower bounds work. In the parity system, pairing occurrences makes a graph refutation available, and identifying variables then gives a refutation of the original system. The question asks whether a short proof always has such an explanation. In the graph cover, every exact witness satisfies every local check. The proposed bound measures what approximate checks reveal. In the clique question the overlap of witness bits is large but has a fixed form, one bit per vertex. In the stable-set question the difficulty is transferring a lower bound through a random kernel whose edge subdivisions change the parity of cycles.\n\nWe checked the ledger index and searched the neighboring literature on signed promise constraints, Tseitin proofs, frozen cover colorings, local-oracle circuits and sparse random stable-set polytopes. The references identify the nearest results we found. An independent search may still find an equivalent statement under different terminology. The circuit and polyhedral questions concern specific computational models, and the graph-cover claim concerns a planted distribution. Their implications depend on these restrictions."
+  },
+  "started": "2026-12-12T16:15:23Z",
+  "finished": "2026-12-12T16:25:23Z",
+  "candidates": [
+    {
+      "question": "Is there a constant c and a deterministic polynomial-time algorithm that, for every n-variable instance of positive 1-in-3-SAT promised to have a Boolean solution, assigns integers z_v with |z_v| ≤ (n+1)^c and z_u + z_v + z_w = 1 on every input triple (u,v,w)?",
+      "alternatives": [
+        "Can one find an exact signed-integer solution with O(log(n+1)) bits per variable when a hidden zero-one solution exists?",
+        "On the same promise, can one efficiently find integers 0 ≤ a_v ≤ D with a_u+a_v+a_w=D on all triples, for a common positive, polynomially bounded D congruent to 1 modulo 3?"
+      ],
+      "domain": "Computer science - promise constraint satisfaction",
+      "motivation": "Barto's integer relaxation keeps the ternary equations and permits signed values. Integer linear algebra can find a solution in polynomial bit complexity. That guarantee still permits individual values exponentially large in n. The Boolean promise already guarantees the existence of small values, so finding them is the issue.",
+      "presuppositions": [
+        "Inputs list positive triples of distinct variables explicitly. A Boolean solution puts exactly one 1 in each triple and is withheld from the algorithm.",
+        "Time is measured in the ordinary bit model. One algorithm and one exponent c must work for all promised inputs. The bound is on absolute value.",
+        "For the denominator formulation, a bound M on |z_v| allows a_v=z_v+M and D=3M+1. In reverse, subtract (D−1)/3 from each numerator."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the complexity of finding a short lattice point in a system of ternary equations under a Boolean feasibility promise.",
+        "deletion_test": "The equations, lattice and input-output relation determine the search problem independently of any archive or implementation.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "If P=NP, polynomial-time prefix queries recover a Boolean solution and hence meet the bound. A negative answer therefore implies P≠NP. A positive answer gives a bounded intermediate witness for positive 1-in-3-SAT. Checking a signed solution by itself can also succeed on Boolean-infeasible instances."
+        }
+      ],
+      "derivation": "Barto's infinite-domain algorithm supplies the seed. Measuring the magnitude needed by a uniform search procedure places a growing domain between a fixed finite target and arbitrary integers.",
+      "possible_approach": "Examine whether the kernel lattice admits a reduction of a particular integer solution to small coordinates that uses the Boolean promise. A hardness reduction would have to rule out all signed solutions the algorithm is allowed to return.",
+      "sources": [
+        {
+          "id": "doi:10.1109/LICS.2019.8785671",
+          "first_author": "Barto",
+          "year": 2019,
+          "title": "Promises Make Finite (Constraint Satisfaction) Problems Infinitary"
+        }
+      ]
+    },
+    {
+      "question": "Does a universal C exist such that every row-minimally inconsistent Boolean parity system of arity at most three, with each variable in two or four rows, admits a pairing of each variable's occurrences whose graph on the rows has treewidth at most C log₂(2+N+S), where N is the length of its canonical CNF and S its shortest unrestricted resolution refutation in clause lines?",
+      "alternatives": [
+        "Can a short clause refutation of such a system always be explained by a graph of logarithmic treewidth after splitting four-occurrence variables into two edge variables?",
+        "Across this class, is the minimum treewidth over occurrence pairings bounded by a constant times the logarithm of the combined input and optimal proof lengths?"
+      ],
+      "domain": "Computer science - propositional proof complexity",
+      "motivation": "A graph Tseitin contradiction has a parity equation at each vertex and one variable per edge. Known resolution lower bounds there depend exponentially on treewidth. A fourth occurrence is the first new even degree for which there is a choice of how to pair equal occurrences.",
+      "presuppositions": [
+        "Equations are over F₂ with distinct variables within a row. Deleting any one row restores consistency. The canonical CNF has one clause for each forbidden local assignment.",
+        "A pairing joins two row vertices by an edge for every pair of occurrences of the same variable. Parallel edges are allowed. Four occurrences can be paired in any of three ways.",
+        "S counts lines in a DAG-like resolution refutation. N is the total literal count plus the number of clauses. The constants and logarithm are uniform across inputs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relationship between minimum refutation length and the smallest attainable treewidth in a sparse parity contradiction.",
+        "deletion_test": "Both minima range over explicitly defined finite combinatorial objects and survive the loss of all proof logs.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "A low-width pairing gives a short graph refutation that can be projected back by identifying split variables. The converse would supply a structural certificate of short proofs and a target for proof search. Failure would expose a power of general clause reasoning that every fixed graph split misses. Finding short resolution proofs for arbitrary formulas is NP-hard."
+        }
+      ],
+      "derivation": "The resolution bound for graph Tseitin formulas suggests reversing the variable-splitting operation and asking which short proofs survive it.",
+      "possible_approach": "Compare cut structure across all pairings to the variables shared by derived parity constraints. Small row-minimal instances allow exact enumeration of pairings and may reveal where the two measures diverge.",
+      "sources": [
+        {
+          "id": "url:https://eccc.weizmann.ac.il/report/2026/332/",
+          "first_author": "Itsykson",
+          "year": 2026,
+          "title": "Resolution Is Automatable on Tseitin Formulas"
+        },
+        {
+          "id": "arxiv:1904.02991",
+          "first_author": "Atserias",
+          "year": 2019,
+          "title": "Automating Resolution is NP-Hard"
+        }
+      ]
+    },
+    {
+      "question": "For a uniformly random n-lift of K₄ with planted projection p, is there a constant c>0 such that, with probability tending to one, every four-label assignment f has at least c·min_π |{v : f(v)≠π(p(v))}| vertices whose closed neighborhood fails to contain all four labels, where π ranges over permutations of the labels?",
+      "alternatives": [
+        "On a typical lift, do t failed neighborhood checks imply that changing O(t) vertex labels recovers the planted projection up to a global permutation?",
+        "With high probability, is the ratio of failed checks to distance from the nearest relabeling of the planted cover bounded away from zero simultaneously for every assignment at positive distance?"
+      ],
+      "domain": "Computer science - graph covering and the geometry of witnesses",
+      "motivation": "A cover of K₄ has four labels and is cubic, so the center and its three neighbors show all four labels. This gives a local test for an exact covering map. The question asks how much information its failures contain about distance to the hidden map.",
+      "presuppositions": [
+        "There are four fibers of n vertices. Choose the six perfect matchings between pairs of fibers independently and uniformly.",
+        "Count vertices once per failed closed-neighborhood constraint and use unnormalized vertex Hamming distance. The labels f may be unbalanced and may depend on the entire sampled graph.",
+        "The statement concerns the planted distribution and permits any single global permutation when measuring distance."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the rigidity of approximate locally bijective maps on a random graph.",
+        "deletion_test": "The random-lift distribution, local constraints and distance define the probability without reference to a collection of experimental graphs.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "Recognizing K₄ covers is NP-complete. A positive result would certify that a nearly valid witness on these planted instances is close to the hidden partition, including uniqueness at zero defects. A negative result would rule out this constant-factor route from local check scores to robust recovery."
+        }
+      ],
+      "derivation": "Work on detecting planted lifts gives the distribution. Replacing a test of which distribution generated the graph by a test of every candidate labeling asks a different identifiability question.",
+      "possible_approach": "First bound the expansion needed to control exchanges of two labels, then consider assignments that mix several permutations and can conceal defects along their interfaces.",
+      "sources": [
+        {
+          "id": "arxiv:1108.0064",
+          "first_author": "Bílka",
+          "year": 2011,
+          "title": "On the Complexity of Planar Covering of Small Graphs"
+        },
+        {
+          "id": "arxiv:2404.17012",
+          "first_author": "Kunisky",
+          "year": 2024,
+          "title": "Computational hardness of detecting graph lifts and certifying lift-monotone properties of random regular graphs"
+        }
+      ]
+    },
+    {
+      "question": "For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques from the annotated complete (k−1)-partite graphs has at least n^(c√k) gates?",
+      "alternatives": [
+        "If one bit per vertex reveals membership in the positive clique, can admissible vertex exclusions on the negative instances ever beat the n^Ω(√k) circuit-size bound?",
+        "Does the clique-versus-coloring lower-bound scale survive when an oracle rectangle is allowed for each vertex and its positive side consists exactly of cliques containing that vertex?"
+      ],
+      "domain": "Computer science - Boolean circuit complexity",
+      "motivation": "Existing local-oracle lower bounds can control how many positive oracle sets contain the same clique. Vertex membership produces a constrained kind of overlap: every positive occurrence belongs to exactly k membership sets.",
+      "presuppositions": [
+        "Positive inputs are (E(K_S),1_S) for all k-subsets S of [n], with vertices outside S isolated. For every complete (k−1)-partite H on [n] with nonempty classes, the negative input is (E(H),1_{[n]∖B(H)}), where the second vector is the indicator of the complement of B(H).",
+        "B maps each such graph to a subset of its vertices. Its locality is Pr[S∩B(H)≠∅] for independent uniform S and H, with H induced by a uniform surjection from [n] to [k−1]. The locality bound restricts only B, while correctness is required on every positive and every negative input.",
+        "For each B, the circuit may depend on B and uses AND and OR gates on edge and annotation bits with no negations. The gate count excludes the computation of B."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum size of a monotone separator for two sets of annotated graphs when admissible annotations may be chosen to help it.",
+        "deletion_test": "All maps, truth tables and circuits in the quantifiers are defined by finite sets and the stated probability distribution.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "A lower bound would show that even this explicit access to clique-membership information leaves a large monotone cost for a promise version of CLIQUE. Failure would give a specific correlated form of assistance that beats this benchmark. Both outcomes locate a boundary of a lower-bound method for an NP-complete problem."
+        }
+      ],
+      "derivation": "The local-oracle clique bound supplies the seed. Fixing the positive sides to natural vertex-incidence sets removes the bounded-overlap assumption while retaining a strong restriction on the shapes of the oracle sets.",
+      "possible_approach": "Adapt clique-indicator approximation to vertex sets deleted as a function of the coloring, or construct an admissible deletion map and a circuit that exploits its correlations.",
+      "sources": [
+        {
+          "id": "url:https://www.dcs.warwick.ac.uk/~igorcarb/documents/papers/KO18.pdf",
+          "first_author": "Krajíček",
+          "year": 2018,
+          "title": "On monotone circuits with local oracles and clique lower bounds"
+        }
+      ]
+    },
+    {
+      "question": "Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4)) and m=ε³n≥(log₂ n)² eventually, a graph G sampled from G(n,(1+ε)/n) satisfies xc(STAB(G))≥2^(c m/log₂ m) with probability tending to one?",
+      "alternatives": [
+        "Just after the giant component emerges, do typical graphs at these densities need an exact stable-set linear formulation of size exponential in the order of the kernel divided by its logarithm?",
+        "Even if a formulation is chosen after seeing the graph, can one rule out lifts with fewer than 2^(c m/log₂ m) inequalities with high probability throughout this regime?"
+      ],
+      "domain": "Computer science - polyhedral complexity of random graphs",
+      "motivation": "In this window the giant component is described by a roughly cubic kernel on order m vertices, with edges replaced by paths and trees attached. Some specially constructed bounded-degree graphs have stable-set extension complexity exponential in their order divided by its logarithm. A subdivision can change the stable-set polytope substantially.",
+      "presuppositions": [
+        "G has independent edges with the stated probability. STAB(G) is the convex hull of all independent-set incidence vectors.",
+        "xc counts inequalities in the smallest real polyhedron projecting exactly onto STAB(G), with equations free. The formulation may depend on G and must support all vertex weights.",
+        "The probability statement is for each admissible sequence, with the same c. The lower cutoff makes the proposed bound superpolynomial in the original graph order."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the convex hull of independent sets can be represented as a random graph acquires a growing kernel.",
+        "deletion_test": "Sampling the finite graph and taking the minimum over exact polyhedral lifts defines the probability independently of any stored sample or solver.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "Independent-set witnesses are efficiently checkable. A positive answer gives a typical family that defeats polynomial-size exact linear formulations already near the emergence of the giant. Failure shows that the proposed worst-case scale need not hold with high probability at every such density. This tests linear formulations, a restricted approach to an NP-complete problem."
+        }
+      ],
+      "derivation": "The structural description of the young giant and worst-case bounds for sparse graphs suggest testing whether the random kernel retains that complexity after subdivision.",
+      "possible_approach": "Seek a hard slack submatrix surviving the random parity of the subdivision lengths, or exploit that parity to build smaller lifts. Even-length replacement of every edge can make a graph bipartite, so kernel expansion alone is insufficient.",
+      "sources": [
+        {
+          "id": "doi:10.1002/rsa.20342",
+          "first_author": "Ding",
+          "year": 2011,
+          "title": "Anatomy of a young giant component in the random graph"
+        },
+        {
+          "id": "arxiv:1604.07062",
+          "first_author": "Göös",
+          "year": 2016,
+          "title": "Extension Complexity of Independent Set Polytopes"
+        },
+        {
+          "id": "doi:10.4230/LIPIcs.APPROX-RANDOM.2014.515",
+          "first_author": "Braun",
+          "year": 2014,
+          "title": "Average Case Polyhedral Complexity of the Maximum Stable Set Problem"
+        }
+      ]
+    }
+  ]
+}
