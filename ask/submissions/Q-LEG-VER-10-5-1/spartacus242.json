@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-5-1",
+ "handle": "spartacus242",
+ "statement_sha256": "6c1ff5c44fa0f02b11c1c9989b28d25675efc1721864af6bc787885ee3a98cb5",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T06:17:51Z",
+ "finished": "2026-12-12T06:19:11Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "After five training cycles of fixed amplitude, the readout amplitude increased over five cycles.",
+     "why": "The explanation starts inside the experiment without saying which paper, which system or which quantity. The system (small two-dimensional packings of low-friction hydrogel spheres), the measured quantity (particle displacement from the trained configuration against readout amplitude) and the meaning of a cusp at the training strain are needed to read the sentences that follow, and some of them are only in the note."
+    },
+    {
+     "quote": "Figure 5 shows no clear cusp when the readout uses the other direction.",
+     "why": "'The other direction' is not defined. The paper's two shear modes, SA and SB, appear only in the quote field of the record. The explanation also does not state the claim being checked or the verdict 'Supports'."
+    },
+    {
+     "quote": "Comparing this paper’s proximity with other studies is outside a one-source check.",
+     "why": "This refers to the research record's judgement that the paper is the nearest prior, without saying so. A reader who has not seen that record cannot tell what proximity is meant or why it is set aside."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the published Soft Matter article as a PDF from the publisher, cites Figures 2 to 6 on pages 4891 to 4893, and quotes the sentence that introduces training along SA with readout along SB. It found 'Supports'. Its note says that Figure 5 uses the second shear direction for a series of readout cycles, that Figure 6 uses both directions in training, that neither experiment follows one cross-direction perturbation with a test along the original direction, and that the observations are particle positions and box shape in small packings of low-friction hydrogel spheres, with no contact forces, no contact map and no measured cross-direction erasure threshold. The explanation agrees with the note and adds a distinction the note lacks, between failing to detect a memory in the other direction and measuring its loss, and the remark that calling large-amplitude readout destructive gives no threshold. It omits the system, the absence of contact measurements and the verdict."
+  }
+ ],
+ "legibility": {
+  "reader": "An experimental physicist studying granular packings under cyclic shear",
+  "text": "This unit reviews how a source check explained itself. The question under study is whether, in a frictional granular packing trained by repeated shear at one amplitude in one plane, a single shear cycle in a perpendicular plane erases the memory of that amplitude before it erases the contact fabric left by training. The research record named Lindeman's paper in Soft Matter (2025) as the nearest prior and claimed the following: small two-dimensional packings of low-friction hydrogel spheres were trained by identical shear cycles; a readout of increasing amplitude along the training mode shows a cusp in particle displacement at the training strain; a readout along the second, nearly orthogonal mode shows none; the order of mixed cycles matters; and the paper has no single erasing cycle of varied amplitude followed by a readout along the first mode, no contact measurement and no erasure threshold. The checker read the published article and returned 'Supports'. By its record, Figure 5 trains along one shear mode, SA, and reads out along the other, SB, with a series of readout cycles, and no clear cusp appears. Figure 6 trains with both modes, and changing their order changes the result of a common readout, which shows sensitivity to loading history. Neither experiment applies one cross-direction perturbation and then tests along the original direction. What is observed is particle positions and the shape of the box; there are no contact forces and no contact map. The checker's explanation makes one point that matters for the question. Seeing no cusp when reading along SB shows that the memory is not detected in that direction; it does not show that the memory along SA has been lost, because the experiment stops without returning to SA. So the paper establishes that the memory is specific to direction, and leaves open what a transverse cycle does to it. The checker also notes that describing large-amplitude readout as destructive, as is customary, supplies no number for how large a single transverse cycle must be. It declines to judge whether this paper is closer to the question than other studies, since it checked one source. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and its central distinction is useful, but it does not name the paper, the system, the two modes, the claim or the verdict, so I marked it partly clear and faithful."
+ }
+}
