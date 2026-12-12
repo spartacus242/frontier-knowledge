@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-11-5-3",
+  "handle": "spartacus242",
+  "statement_sha256": "5a209d110040fbd1128e4c5a0f0166cff6b05fb81e9dc993e59f7f4dc701f822",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1452886,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental physicist studying sheet mechanics and spatial statistics",
+    "text": "I checked which cells the authors colored in Fig. 9. Each ridge intersection generates a Voronoi cell comprising the points closer to that intersection than to any other. Its boundary can cross a physical facet. Figure 8 gives area distributions for both constructions. Those histograms discard position, while the four maps in Fig. 9 preserve it and let the authors observe that similar-sized Voronoi cells appear together. They do not report a numerical correlation between neighboring cell areas. I also checked two measurements that might be confused with a spatial ridge-length statistic. Figures 2-3 concern lengths of individual network links. The scale analysis in Fig. 11 uses height profiles to characterize roughness. Neither measurement sums the length of all ridge segments inside a sampling window and follows that sum as the window grows. These distinctions support the narrower description of the experiment and leave the ranking against other studies outside the evidence supplied by this source."
+  },
+  "started": "2026-12-12T12:45:19Z",
+  "finished": "2026-12-12T12:48:17Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full primary paper, arXiv:cond-mat/0703020v2, https://arxiv.org/pdf/cond-mat/0703020 .",
+  "locus": "Experimental Procedure, p. 1 and Table I, p. 2. Ridge Detection and Ridge length, pp. 3-4, Figs. 2-3. Geometrical Properties and Voronoi networks, pp. 6-7, Figs. 8-9. Roughness, pp. 7-8, Fig. 11.",
+  "quote": "There is a clear trend for sections of small (large) size to group with other small (large) sized sections.",
+  "finding": "Partly",
+  "note": "The Fig. 9 caption reports visible grouping by size in Voronoi cells constructed around ridge intersections. The paper also studies physical facets bounded by ridges. The experiment describes hand-crumpling and unfolding each measured sheet, consistent with a single cycle, although it gives no explicit cycle count. The authors analyze the ridge network and individual link lengths. I found no measurement of total ridge length within successively larger windows. The comparative claim that this is the nearest study cannot be verified from this paper alone."
+}
