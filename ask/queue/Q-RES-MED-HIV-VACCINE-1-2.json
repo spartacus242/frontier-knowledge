@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-MED-HIV-VACCINE-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: At comparable pre-vaccination anti-polyethylene glycol IgM concentrations, is th",
+  "statement": "At comparable pre-vaccination anti-polyethylene glycol IgM concentrations, is the capacity of that IgM to activate classical complement higher in HIV-negative recipients who subsequently develop delayed hives recurring for at least six weeks after an investigational HIV mRNA vaccine than in symptom-free recipients of the same regimen?",
+  "inputs": {
+    "candidate": {
+      "question": "At comparable pre-vaccination anti-polyethylene glycol IgM concentrations, is the capacity of that IgM to activate classical complement higher in HIV-negative recipients who subsequently develop delayed hives recurring for at least six weeks after an investigational HIV mRNA vaccine than in symptom-free recipients of the same regimen?",
+      "alternatives": [
+        "Does the complement-activating activity of pre-existing anti-PEG IgM distinguish chronic delayed hives cases from symptom-free recipients matched for the amount of that IgM?",
+        "Within one preventive vaccine regimen, do later chronic urticaria cases have greater pre-dose complement activation attributable to anti-PEG IgM than controls with comparable antibody concentrations?"
+      ],
+      "domain": "Medicine - vaccine safety and clinical allergy",
+      "motivation": "Delayed and persistent hives affected participants in HVTN 302. A subsequent two-trial preprint examined anti-PEG antibody concentrations. Healthy-donor work also implicates complement activation by such antibodies. The same concentration may have different functional consequences in different people.",
+      "presuppositions": [
+        "Both comparison groups received the same PEG-containing regimen and had comparable follow-up for delayed and recurrent hives.",
+        "Pre-dose specimens and adjudicated symptom histories exist in sufficient numbers. A functional measurement can distinguish classical-pathway activation attributable to anti-PEG IgM under comparable complement conditions."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about a pre-existing functional difference in host antibodies between people who later experience persistent hives and matched symptom-free recipients.",
+        "deletion_test": "The antibody activity and the participants' eventual clinical histories would still exist if the trial records and publications disappeared.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-HIV-VACCINE",
+          "relation": "evidence",
+          "how": "Persistent hives can prevent participants from completing a vaccine series. Knowing whether an underlying pre-dose host characteristic accompanies that reaction bears on how broadly a repeated-dose regimen could be tolerated."
+        }
+      ],
+      "derivation": "Separate antibody quantity from activity, and isolate the chronic clinical phenotype. The two-trial biomarker analysis and the healthy-donor complement study motivate different parts of this comparison.",
+      "possible_approach": "Compare archived baseline samples against prospectively recorded clinical histories within regimen. Adjust or match for pre-dose anti-PEG IgM concentration and account for trial if combining evidence. Report the adjusted functional difference and an interval wide enough to reflect the small number of chronic cases. An association alone would not establish causality or justify clinical screening.",
+      "sources": [
+        {
+          "id": "doi:10.7326/annals-24-02701",
+          "first_author": "Riddler",
+          "year": 2025,
+          "title": "High Frequency of Chronic Urticaria Following an Investigational HIV-1 BG505 MD39.3 Trimer mRNA Vaccine in a Phase 1, Randomized, Open-Label Clinical Trial (HVTN 302)"
+        },
+        {
+          "id": "doi:10.64898/2026.12.03.26369586",
+          "first_author": "deCamp",
+          "year": 2026,
+          "title": "Analysis of Immunologic Biomarkers of Urticaria in Two HIV mRNA Vaccine Trials"
+        },
+        {
+          "id": "doi:10.1016/j.jconrel.2021.11.042",
+          "first_author": "Estapé Senti",
+          "year": 2022,
+          "title": "Anti-PEG antibodies compromise the integrity of PEGylated lipid-based nanoparticles via complement"
+        }
+      ]
+    },
+    "area": "Medicine - vaccine safety and clinical allergy"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-HIV-VACCINE-1"
+  ],
+  "statement_sha256": "e8266060f08862ccd66ebf1540bb17bfdfc81ccc0606eab09f47eea5bedb2762"
+}

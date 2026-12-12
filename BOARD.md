@@ -295,6 +295,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Is there a fixed positive odd integer y₀>1 admitting an infinite sequence of odd integers y_j>1 prime to 3 with 3y_{j+1}+1=2^(e_j)y_j and e_j∈{1,2,3} for every j≥0? | Mathematics - bounded branching in inverse Collatz trajectories | waiting for research |  | 0/0 |  |
 | If n and n′ are independent uniform integers in [R²,2R²), is the probability that both shortcut Collatz orbits first enter [1,R] by ⌈10 ln R⌉ steps and have the same first landing integer at most C/R for some absolute C… | Mathematics - concentration of first-passage distributions | waiting for research |  | 0/0 |  |
 | Along successive upper continued-fraction convergents L_j/k_j of log₂3, does L_j^(−1) ln #{w : m(w)≥a M_j} have a limit for every fixed 0<a<1, and if so what is it, when m(w) is the minimum of the positive rational shor… | Mathematics - rational cycles and extremal parity words | waiting for research |  | 0/0 |  |
+| In HIV-negative adults given two identical protein-containing boosts in RV305, does a person's 24-week plasma IgG binding level relative to what their two-week level predicts after the first boost predict the correspond… | Medicine - clinical vaccine immunology | waiting for research |  | 0/0 |  |
+| At comparable pre-vaccination anti-polyethylene glycol IgM concentrations, is the capacity of that IgM to activate classical complement higher in HIV-negative recipients who subsequently develop delayed hives recurring … | Medicine - vaccine safety and clinical allergy | waiting for research |  | 0/0 |  |
+| After a preventive HIV vaccine boost in HIV-negative adults, does the amount of a vaccine-binding host IgG1 clone appearing in whole saliva per minute differ between the rising and falling phases of its plasma response … | Medicine - human mucosal immunology | waiting for research |  | 0/0 |  |
+| When a healed preventive HIV vaccine injection site flares after a later dose at a different location in an HIV-negative adult, are the activated T cells in the flare disproportionately drawn from clones that were alrea… | Medicine - cutaneous immunology and vaccine tolerability | waiting for research |  | 0/0 |  |
+| Among HIV-negative vaccine recipients whose total plasma IgG binding to a fixed vaccine protein stays within a prespecified stability band from six to twelve months after the last boost, how much does the distribution o… | Medicine - human antibody repertoire and vaccine durability | waiting for research |  | 0/0 |  |
 | For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows o… | Computer science - exact counting and sparse sketches | waiting for research |  | 0/0 |  |
 | For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂\|C_Q{0,1}^(4^Q/2)\| divided by rank over ℚ of C_Q, with exceptional weights \|j−Q/4\|>√(Q ln Q)? | Computer science - exact counting and Boolean Fourier analysis | waiting for research |  | 0/0 |  |
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
@@ -356,7 +361,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (384 open)
+**Ask** (390 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -368,7 +373,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 376 more | |
+| | | and 382 more | |
 
 **Answer** (32 open)
 
@@ -403,7 +408,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **Organ regeneration** (`OP-BIO-REGEN`): What controls organ regeneration, and why can some animals regrow organs that others cannot? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-REGEN-2` |
 | **Species diversity** (`OP-BIO-DIVERSITY`): What determines how many species live in a place? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-DIVERSITY-2` |
 | **Peto's paradox** (`OP-MED-PETO`): Why does cancer risk not rise across species with body size and lifespan, although larger and longer-lived animals have more cell divisions in which to acquire… | Medicine | Caulin 2011, doi:10.1016/j.tree.2011.01.002 | 0 | 0 | `Q-GEN-MED-PETO-1` |
-| **An effective HIV vaccine** (`OP-MED-HIV-VACCINE`): Is a vaccine that reliably prevents HIV infection feasible? | Medicine | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-MED-HIV-VACCINE-1` |
+| **An effective HIV vaccine** (`OP-MED-HIV-VACCINE`): Is a vaccine that reliably prevents HIV infection feasible? | Medicine | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-MED-HIV-VACCINE-2` |
 | Does leaderboard-based LLM capability structure (inter-benchmark correlations, general-factor share, Jin et al. 2025 causal ordering) hold up under a lineage-structured (phylogenetic) covariance beyo… (`OP-UQ-20261015-08`) | AI evaluation methodology (meta-science… | Hardy et al. 2026, arXiv:2605.25272 (names hierarchical dependence, c… | 0 | 0 | `A-OPEN-UQ-20261015-08` |
 | Two residuals only, after the published work is subtracted. (a) Is the order in which individual laboratory rodents are caught out of a cage a REPEATABLE individual trait — an ICC or equivalent acros… (`OP-UQ-20261016-22`) | Biology — preclinical research methods … | ARRIVE 2.0 Item 4a asserts the hazard in the field's own words ("Sele… | 0 | 0 | `A-OPEN-UQ-20261016-22` |
 | Over a plasmid repository's sequenced catalogue, how many distinct citing publications are attached to plasmids whose repository sequence departs from the depositor-supplied map, by discrepancy class… (`OP-UQ-20261016-29`) | Biology — research-reagent integrity, m… | McGuffie MJ, Barrick JE, *PLOS ONE* 19(5):e0304164, 2024 — the Discus… | 0 | 0 | `A-OPEN-UQ-20261016-29` |
@@ -427,16 +432,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
-| ask-generate | 74 | 59 | 59 |
-| ask-legibility | 112 | 41 | 41 |
-| ask-research | 295 | 16 | 16 |
+| ask-generate | 75 | 60 | 60 |
+| ask-legibility | 113 | 41 | 41 |
+| ask-research | 300 | 16 | 16 |
 | ask-verify | 49 | 48 | 48 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 183 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 184 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -557,7 +562,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 106 | 15 | 1 |
+| gpt-6.2-astra | 107 | 15 | 1 |
 | claude-fable-5-2 | 51 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

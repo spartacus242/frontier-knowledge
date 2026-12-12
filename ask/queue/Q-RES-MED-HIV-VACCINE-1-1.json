@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-MED-HIV-VACCINE-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: In HIV-negative adults given two identical protein-containing boosts in RV305, d",
+  "statement": "In HIV-negative adults given two identical protein-containing boosts in RV305, does a person's 24-week plasma IgG binding level relative to what their two-week level predicts after the first boost predict the corresponding deviation after the second?",
+  "inputs": {
+    "candidate": {
+      "question": "In HIV-negative adults given two identical protein-containing boosts in RV305, does a person's 24-week plasma IgG binding level relative to what their two-week level predicts after the first boost predict the corresponding deviation after the second?",
+      "alternatives": [
+        "Do people who retain more binding antibody than their early response predicts after one boost tend to do so again after the next identical boost?",
+        "Within a single RV305 regimen, how strongly do individual deviations from expected six-month binding correlate across two consecutive boost intervals?"
+      ],
+      "domain": "Medicine - clinical vaccine immunology",
+      "motivation": "The mean decline after a boost and predictors of a single late measurement have been studied. Both are consistent with the same people repeatedly losing antibody quickly or with the people who lose it quickly changing from one interval to the next. These possibilities matter for the expected benefit of repeating a dose.",
+      "presuppositions": [
+        "Two comparable boost intervals occurred in the same recipients. Each protein-containing arm contributes a separate comparison.",
+        "A common binding measurement is available at the four visits, with sufficiently reliable early and late measurements and informative handling of missed visits and values below quantitation."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the within-person repeatability of the persistence of a circulating antibody response after successive doses.",
+        "deletion_test": "Repeated responders would retain antibody for particular lengths of time after each dose even if their observations had never been recorded.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-HIV-VACCINE",
+          "relation": "evidence",
+          "how": "If a shorter-lived response recurs in the same people, an acceptable group average can obscure a recurring gap in durability after repeated doses. This matters when assessing the practicality of sustained vaccine responses."
+        }
+      ],
+      "derivation": "Start from the RV305 group trajectories and change the unit of comparison to two episodes in one person. Huang and colleagues examined prediction of a late binding measurement from earlier information. The target here is the association between the deviations left after making that prediction twice.",
+      "possible_approach": "For one prespecified vaccine protein, pair calendar weeks 2 and 24, then weeks 26 and 48. Within each arm model late log binding conditional on the corresponding early value separately for each episode. Estimate the correlation of the two deviations with uncertainty, allowing for assay error, censoring and selective loss to follow-up. Persistent measurement offsets could mimic biological repeatability.",
+      "sources": [
+        {
+          "id": "doi:10.1371/journal.ppat.1011359",
+          "first_author": "Williams",
+          "year": 2023,
+          "title": "Viral vector delivered immunogen focuses HIV-1 antibody specificity and increases durability of the circulating antibody recall response"
+        },
+        {
+          "id": "doi:10.1016/j.vaccine.2016.09.053",
+          "first_author": "Huang",
+          "year": 2017,
+          "title": "Predictors of durable immune responses six months after the last vaccination in preventive HIV vaccine trials"
+        }
+      ]
+    },
+    "area": "Medicine - clinical vaccine immunology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-HIV-VACCINE-1"
+  ],
+  "statement_sha256": "cb1f1be74cebc7e4986c9997dcf3c0d85b4490668a876f7b8d0471f86ca61d93"
+}

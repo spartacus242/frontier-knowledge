@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-MED-HIV-VACCINE-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Among HIV-negative vaccine recipients whose total plasma IgG binding to a fixed ",
+  "statement": "Among HIV-negative vaccine recipients whose total plasma IgG binding to a fixed vaccine protein stays within a prespecified stability band from six to twelve months after the last boost, how much does the distribution of that circulating antibody across host B-cell families change?",
+  "inputs": {
+    "candidate": {
+      "question": "Among HIV-negative vaccine recipients whose total plasma IgG binding to a fixed vaccine protein stays within a prespecified stability band from six to twelve months after the last boost, how much does the distribution of that circulating antibody across host B-cell families change?",
+      "alternatives": [
+        "At nearly unchanged total antigen-binding IgG, what fraction of the circulating antibody distribution would have to be reassigned among host lineages to account for the change over six months?",
+        "How different are the six- and twelve-month shares of the same binding-antibody pool contributed by each B-cell family in recipients whose total binding antibody remains stable?"
+      ],
+      "domain": "Medicine - human antibody repertoire and vaccine durability",
+      "motivation": "A stable total allows either persistent contributions from the same antibody families or a redistribution among families. Circulating antibody proteins and the memory B cells found in blood can give different pictures of the response. The amount of redistribution underneath a stable total bears on the biological meaning of durability.",
+      "presuppositions": [
+        "Paired plasma samples are available at six and twelve months after the last boost, without intervening vaccination. The assay precision supports an a priori stability band and some recipients satisfy it.",
+        "A family consists of descendants of a common B-cell ancestor. Enough of the binding-antibody protein at both time points can be assigned to families on a common scale to bound any redistribution."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the persistence of the family composition of a circulating antibody pool whose total concentration stays approximately constant.",
+        "deletion_test": "Individual families would still supply particular fractions of the circulating binding antibodies at the two dates if no sequence or assay records survived.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-HIV-VACCINE",
+          "relation": "evidence",
+          "how": "If the contributors to a stable binding response change substantially, a stable total would be weak evidence that the original antibody population persists. The result would sharpen the biological interpretation of a durability claim for a preventive vaccine."
+        }
+      ],
+      "derivation": "Join the human serum-protein repertoire question raised by Lavinder and colleagues to the repeated observations of vaccine-induced B-cell families in delayed-boost studies. Measuring antibody mass per family asks a different question from counting the memory cells sampled from blood.",
+      "possible_approach": "Define each family's share of the entire binding IgG mass at each visit. Within a recipient calculate half the sum of the absolute changes in these shares and report the median and its uncertainty among qualifying recipients. Bound the result over plausible assignments of unresolved mass. This measures redistribution, without identifying the cellular source, the lifespan of those cells or the reason for change.",
+      "sources": [
+        {
+          "id": "doi:10.1073/pnas.1317793111",
+          "first_author": "Lavinder",
+          "year": 2014,
+          "title": "Identification and characterization of the constituent human serum antibodies elicited by vaccination"
+        },
+        {
+          "id": "doi:10.1172/jci.insight.131437",
+          "first_author": "Easterhoff",
+          "year": 2020,
+          "title": "HIV vaccine delayed boosting increases Env variable region 2–specific antibody effector functions"
+        },
+        {
+          "id": "doi:10.1371/journal.ppat.1011359",
+          "first_author": "Williams",
+          "year": 2023,
+          "title": "Viral vector delivered immunogen focuses HIV-1 antibody specificity and increases durability of the circulating antibody recall response"
+        }
+      ]
+    },
+    "area": "Medicine - human antibody repertoire and vaccine durability"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-HIV-VACCINE-1"
+  ],
+  "statement_sha256": "81ae07270423492bc690d45273250a7d7554433778cc06d6d58595e19cb0e81e"
+}

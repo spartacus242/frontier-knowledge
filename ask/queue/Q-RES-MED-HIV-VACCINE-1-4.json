@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-MED-HIV-VACCINE-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: When a healed preventive HIV vaccine injection site flares after a later dose at",
+  "statement": "When a healed preventive HIV vaccine injection site flares after a later dose at a different location in an HIV-negative adult, are the activated T cells in the flare disproportionately drawn from clones that were already enriched at the healed site before the later dose?",
+  "inputs": {
+    "candidate": {
+      "question": "When a healed preventive HIV vaccine injection site flares after a later dose at a different location in an HIV-negative adult, are the activated T cells in the flare disproportionately drawn from clones that were already enriched at the healed site before the later dose?",
+      "alternatives": [
+        "Do host T-cell clones that marked an old injection site before a distant boost account for more activated cells in its subsequent flare than frequency-matched control clones?",
+        "Does pre-boost local T-cell enrichment relative to uninjected skin and blood predict which host clones predominate in a delayed flare at the old site?"
+      ],
+      "domain": "Medicine - cutaneous immunology and vaccine tolerability",
+      "motivation": "The DP6-001 trial documented inflammation at earlier injection sites after a later dose elsewhere. Human evidence from fixed drug eruptions makes a persistent local T-cell population plausible, but the recurrence of inflammation at one location alone does not identify the cells involved in a vaccine-site flare.",
+      "presuppositions": [
+        "A clinically documented flare occurs after the old site had healed and the next injection was given elsewhere.",
+        "Suitable consented samples exist from the healed site, uninjected skin and blood before the booster and from the later flare. Baseline local enrichment and later activation can be assessed with adequate sensitivity."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the prior anatomical distribution of the T-cell clones that participate in a recurrent injection-site reaction.",
+        "deletion_test": "The old site either harbored an unusual concentration of those cell families or it did not, independently of whether anyone sampled it.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-HIV-VACCINE",
+          "relation": "evidence",
+          "how": "Reactivation of inflammation at an old site can add to the burden of repeated vaccination even when injection sites are rotated. Establishing how the participating cells relate to prior local immunity would clarify the basis of this tolerability constraint."
+        }
+      ],
+      "derivation": "Anatomical recurrence in a human vaccine trial suggests one question about the history of the cells present. Work in fixed drug eruption supplies an analogy about local T cells, without establishing that the two reactions share a cause.",
+      "possible_approach": "In appropriately documented cases with available tissue, estimate the share of activated flare cells attributable to clones enriched at the healed site relative to paired uninjected skin and blood. Compare with control clones matched for pre-boost abundance. Account for finite sampling in all compartments. Finding the same clone at both times cannot establish continuous residence of individual cells.",
+      "sources": [
+        {
+          "id": "doi:10.1016/j.vaccine.2008.05.090",
+          "first_author": "Kennedy",
+          "year": 2008,
+          "title": "The safety and tolerability of an HIV-1 DNA prime–protein boost vaccine (DP6-001) in healthy adult volunteers"
+        },
+        {
+          "id": "doi:10.1016/S0002-9440(10)64410-0",
+          "first_author": "Mizukawa",
+          "year": 2002,
+          "title": "Direct Evidence for Interferon-γ Production by Effector-Memory-Type Intraepidermal T Cells Residing at an Effector Site of Immunopathology in Fixed Drug Eruption"
+        }
+      ]
+    },
+    "area": "Medicine - cutaneous immunology and vaccine tolerability"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-HIV-VACCINE-1"
+  ],
+  "statement_sha256": "b52126f021ba207e775fe7b73dedc7639c94b9771b5e7b5d7880798cdc34ee77"
+}

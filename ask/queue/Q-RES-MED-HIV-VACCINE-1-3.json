@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-MED-HIV-VACCINE-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: After a preventive HIV vaccine boost in HIV-negative adults, does the amount of ",
+  "statement": "After a preventive HIV vaccine boost in HIV-negative adults, does the amount of a vaccine-binding host IgG1 clone appearing in whole saliva per minute differ between the rising and falling phases of its plasma response when the plasma concentration of that same clone is equal?",
+  "inputs": {
+    "candidate": {
+      "question": "After a preventive HIV vaccine boost in HIV-negative adults, does the amount of a vaccine-binding host IgG1 clone appearing in whole saliva per minute differ between the rising and falling phases of its plasma response when the plasma concentration of that same clone is equal?",
+      "alternatives": [
+        "At the same circulating concentration of one host antibody clone, does salivary output depend on whether the plasma response is increasing or decreasing?",
+        "When plasma levels of a vaccine-binding IgG1 clone cross the same midpoint twice after a boost, how does its salivary output at the second crossing compare with its output at the first?"
+      ],
+      "domain": "Medicine - human mucosal immunology",
+      "motivation": "Studies found vaccine-binding antibodies in saliva and examined associations between blood and mucosal measurements. A correlation across participants at a single visit can coexist with a delay within each person. Matching the circulating concentration on opposite sides of the same response peak poses a direct test of that possibility.",
+      "presuppositions": [
+        "The same host antibody clone can be recognized in plasma and saliva. The pre-boost concentration and a subsequent peak are distinguishable, with both midpoint crossings bracketed before another dose.",
+        "Paired samples provide interpretable saliva flow and comparable collection conditions. Plasma eligibility can be established independently of detecting the clone in saliva."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the dependence of a host antibody's salivary output on the recent trajectory of its concentration in blood.",
+        "deletion_test": "The concentration trajectory and amount of antibody leaving the mouth over an interval are physiological quantities in each recipient regardless of how they are recorded.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-MED-HIV-VACCINE",
+          "relation": "evidence",
+          "how": "Knowing whether blood levels correspond to different salivary antibody outputs at different times would qualify the use of blood durability as evidence for persistence in one directly accessible mucosal compartment."
+        }
+      ],
+      "derivation": "Use the difference between the two passages through the same plasma concentration to remove between-person variation and avoid conflating a changing mix of antibodies with a change in a particular clone.",
+      "possible_approach": "For each eligible clone compare whole-saliva concentration multiplied by flow at the rising and falling crossings of the midpoint between pre-boost and peak plasma concentration. Estimate a paired difference and average participants equally. Bound the contribution of measurements below quantitation. The answer concerns whole saliva and would not distinguish delayed transport from local antibody production.",
+      "sources": [
+        {
+          "id": "doi:10.1097/00126334-199208000-00008",
+          "first_author": "Vasudevachari",
+          "year": 1992,
+          "title": "Envelope-specific antibodies in the saliva of individuals vaccinated with recombinant HIV-1 gp160"
+        },
+        {
+          "id": "doi:10.1038/s41541-021-00305-8",
+          "first_author": "Seaton",
+          "year": 2021,
+          "title": "Meta-analysis of HIV-1 vaccine elicited mucosal antibodies in humans"
+        }
+      ]
+    },
+    "area": "Medicine - human mucosal immunology"
+  },
+  "distinct_from_units": [
+    "Q-GEN-MED-HIV-VACCINE-1"
+  ],
+  "statement_sha256": "adb16f22287b5e11684a767e41bdac308840c02cd384804c58864b82016b10fd"
+}
