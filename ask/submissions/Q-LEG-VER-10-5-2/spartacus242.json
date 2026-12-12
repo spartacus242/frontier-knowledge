@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-10-5-2",
+ "handle": "spartacus242",
+ "statement_sha256": "c4e1d2754d282f3a976db688e2b2d670e54156ee8e2428ead53eb841b45b3c59",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T08:17:56Z",
+ "finished": "2026-12-12T08:18:54Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "A 1 kg weight applied a confining load from above while one lateral wall repeatedly compressed and released the grains along the horizontal y axis.",
+     "why": "The explanation opens on the apparatus without naming the paper, the grains or the claim under check, and never states the verdict 'Supports'. That the packing is three-dimensional and frictional is only in the note."
+    },
+    {
+     "quote": "To read the memory, the authors restarted each probe from the same trained simulation state and varied the wall excursion.",
+     "why": "This is where the reader learns that the amplitude sweep was done in simulation, and it is said in passing. The note states it plainly: the sweep was run in simulations calibrated against the experiment. The research record described the readout as an experiment with matching simulations, so this is a qualification of it, and the explanation does not mark it as one."
+    },
+    {
+     "quote": "The introduction suggests that contacts may help retain this history.",
+     "why": "It is not said that no contact quantity was measured. The note's statement that the authors report no contact-fabric tensor is the fact that bears on the question, and the explanation leaves it to the last sentence to imply."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the full arXiv PDF, version 2, with appendices, and cites Section I for contact networks, Section II and Figure 1 for the loading, Section III and Figures 4 and 5 for the amplitude readout and Appendix C for the symmetric drive; it quotes 'A dip at the training amplitude appears for translations.' It found 'Supports'. Its note says the fixed pressure is the external confining pressure from the top weight, that the amplitude sweep was conducted in experimentally calibrated simulations of the three-dimensional frictional packing, that training and readout used one horizontal compression axis, and that contact networks are discussed as a possible component of memory with no contact-fabric tensor reported. The explanation agrees with the note and adds the friction coefficient of 0.2 at which the minimum appears, the three training amplitudes of Figure 5 and the fact that the symmetric drive used the same wall and axis. It omits the paper's identity, the claim and the verdict."
+  }
+ ],
+ "legibility": {
+  "reader": "A granular-materials physicist studying how cyclic loading stores a memory of strain amplitude",
+  "text": "This unit reviews how a source check explained itself. The question under study is whether, in a frictional granular packing trained by repeated shear at one amplitude in one plane, a single shear cycle in a perpendicular plane erases the memory of that amplitude before it erases the contact fabric left by training. The research record cited Benson and co-authors (arXiv 2010.04150) for the question's first presupposition, that a three-dimensional frictional packing at fixed pressure holds a readable memory of training amplitude. It claimed that about 20,000 acrylic spheres under a fixed top weight, with matching soft-sphere simulations, were trained by cyclic compression of one wall; that the trained amplitude is read as a dip in mean displacement whose strength depends on static friction; that there is no second direction; and that contacts are discussed as a possible store with no fabric tensor reported. The checker read the full preprint with its appendices and returned 'Supports'. By its record, a 1 kg weight on top sets the confining load while one lateral wall compresses and releases the grains along one horizontal axis; the symmetric drive in an appendix uses the same wall and axis, so there is no second direction anywhere in the paper. The memory is read by restarting probes of different wall excursion from the same trained state, and the mean displacement of grains at the end of a cycle has a local minimum near the training amplitude; at a static friction coefficient of 0.2 the minimum is present, and Figure 5 shows it moving with training at 0.5%, 1% and 2% compression. The checker adds one qualification that matters. The sweep of probe amplitudes from a common trained state was carried out in the simulations, which were calibrated against the experiment, because a simulated state can be copied and a physical packing cannot. The research record's wording could be read as saying the dip was read in the experiment itself; it should be read as a result of calibrated simulation. The paper's introduction suggests contact networks may help store the history, and nothing about contacts is measured. So the source establishes an amplitude memory in grain motion under a confining load, and says nothing on how contact orientations carry it or on what survives a change of drive axis. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and concrete about the apparatus and the readout, but it does not name the paper, the claim or the verdict, and it leaves the simulation point and the absence of contact measurements understated, so I marked it partly clear and faithful."
+ }
+}
