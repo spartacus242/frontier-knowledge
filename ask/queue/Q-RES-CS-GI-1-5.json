@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-CS-GI-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Do there exist a constant c with 0 < c < 1 and infinitely many orders n for whic",
+  "statement": "Do there exist a constant c with 0 < c < 1 and infinitely many orders n for which two nonisomorphic unweighted simple graphs on n vertices, both with n distinct adjacency eigenvalues, remain indistinguishable by stable floor(cn)-dimensional Weisfeiler–Leman refinement?",
+  "inputs": {
+    "candidate": {
+      "question": "Do there exist a constant c with 0 < c < 1 and infinitely many orders n for which two nonisomorphic unweighted simple graphs on n vertices, both with n distinct adjacency eigenvalues, remain indistinguishable by stable floor(cn)-dimensional Weisfeiler–Leman refinement?",
+      "alternatives": [
+        "Can simple adjacency spectrum coexist with a linear lower bound, in the final number of vertices, on the tuple dimension needed to separate two uncolored graphs?",
+        "Does the maximum separating dimension for pairs of nonisomorphic n-vertex simple-spectrum graphs have a positive limit superior after division by n?"
+      ],
+      "domain": "Computer science - graph spectra and limits of combinatorial isomorphism tests",
+      "motivation": "There are unweighted simple-spectrum examples at every fixed refinement dimension. A related linear lower bound uses a weighted or multigraph encoding. A construction that adds many vertices to distinguish eigenvalues can make the required dimension small relative to the final order.",
+      "presuppositions": [
+        "Both graphs are finite, loopless, undirected and uncolored, and have 0–1 adjacency matrices with no repeated eigenvalue.",
+        "Dimension is measured by standard tuple refinement to stability and n is the order after all graph constructions.",
+        "For the alternative extremal formulation, the maximum is zero if no nonisomorphic pair exists at order n."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the extremal tuple dimension of graphs subject to a spectral constraint.",
+        "deletion_test": "The adjacency eigenvalues and stable tuple colors of two graphs depend only on their edge sets, including in the absence of any published algorithm.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "A positive answer would isolate a linear limitation of refinement on a class that already has polynomial-time isomorphism algorithms. A negative answer would prove a sublinear bound on the separating dimension for this class, without establishing a constant bound or a new polynomial-time algorithm."
+        }
+      ],
+      "derivation": "Limits. Replace 'larger than every fixed dimension' by a bound relative to the number of vertices in the finished, unweighted graphs.",
+      "seed_source": {
+        "id": "arxiv:2610.09042",
+        "first_author": "Maehara",
+        "year": 2026,
+        "title": "Distinguishing graphs with simple spectrum by homomorphism counts"
+      },
+      "what_counts_as_an_answer": "Supply a simple-spectrum pair family and prove a lower bound linear in final graph order, or prove an o(n) upper bound uniform over all nonisomorphic pairs with the promise. For constructions based on parity gadgets, both the indistinguishability proof and the vertex cost of enforcing distinct eigenvalues matter.",
+      "novelty_limit": "Unbounded dimension does not determine its rate of growth. The lower bound sought is about one family of tests and would be compatible with the known polynomial-time algorithms under a simple-spectrum promise.",
+      "closest_result": {
+        "id": "arxiv:2605.23446",
+        "first_author": "Hordan",
+        "year": 2026,
+        "title": "Weisfeiler-Leman Is Incomplete on Simple Spectrum Graphs, so Canonicalize Them"
+      }
+    },
+    "area": "Computer science - graph spectra and limits of combinatorial isomorphism tests"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-GI-1"
+  ],
+  "statement_sha256": "9773405e2be819325d831b1bafef4ceabf48c439a8ee34a3a3e6d4253b425e67"
+}

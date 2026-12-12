@@ -1,0 +1,61 @@
+{
+  "id": "Q-RES-CS-GI-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is there an absolute k such that k-dimensional Weisfeiler–Leman refinement ident",
+  "statement": "Is there an absolute k such that k-dimensional Weisfeiler–Leman refinement identifies every simple undirected circulant on p^a q^b vertices, for distinct primes p and q and positive integers a and b, against every finite simple graph?",
+  "inputs": {
+    "candidate": {
+      "question": "Is there an absolute k such that k-dimensional Weisfeiler–Leman refinement identifies every simple undirected circulant on p^a q^b vertices, for distinct primes p and q and positive integers a and b, against every finite simple graph?",
+      "alternatives": [
+        "Is absolute Weisfeiler–Leman dimension bounded on undirected circulants whose orders have exactly two distinct prime divisors?",
+        "Can a fixed tuple dimension separate every circulant of order p^a q^b from every nonisomorphic simple graph, including graphs that are not circulants?"
+      ],
+      "domain": "Computer science - graph identification and finite model theory",
+      "motivation": "Three-dimensional refinement identifies prime-power circulants. For two prime divisors, a known bound against other circulants grows with the exponents. It leaves open whether an absolute bound works against arbitrary comparison graphs.",
+      "presuppositions": [
+        "A circulant is a Cayley graph on the cyclic group with an inverse-closed connection set excluding zero. No cyclic order or generating set is supplied.",
+        "Only one input graph has the promise. Graphs are identified by comparing stable k-tuple color multiplicities with consistent color names.",
+        "The same k must work for all choices of both primes and exponents."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how much information bounded-size vertex tuples preserve about adjacency in cyclic graphs with two prime divisors.",
+        "deletion_test": "The cyclic adjacencies and the indistinguishability relation on finite graphs would be the same if the literature and all implementations disappeared.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "A uniform bound gives one polynomial-time refinement test whenever one graph meets this arithmetic promise. An unbounded family would identify a limit of this method even though circulants admit other isomorphism algorithms."
+        }
+      ],
+      "derivation": "Empty cell. Add a second prime to the prime-power identification theorem and allow arbitrary exponents, preserving the original one-sided comparison.",
+      "seed_source": {
+        "id": "doi:10.5802/alco.315",
+        "first_author": "Ponomarenko",
+        "year": 2023,
+        "title": "On the WL-dimension of circulant graphs of prime power order"
+      },
+      "closest_result": {
+        "id": "arxiv:2406.15822",
+        "first_author": "Wu",
+        "year": 2024,
+        "title": "On the Weisfeiler-Leman dimension of circulant graphs"
+      },
+      "lower_bound_source": {
+        "id": "doi:10.37236/14534",
+        "first_author": "Wu",
+        "year": 2026,
+        "title": "A Lower Bound for the Weisfeiler-Leman Dimension of Circulant Graphs"
+      },
+      "what_counts_as_an_answer": "Prove one bound independent of p, q, a and b, or give, for every k, a promised circulant and a nonisomorphic graph indistinguishable by k-WL. One possible approach tests whether cyclic prime-power sections can be consistently matched over their two-dimensional subgroup lattice.",
+      "novelty_limit": "The relative upper bound counts prime factors with multiplicity. The known lower-bound construction uses more than two distinct primes. Neither yields the absolute two-prime statement."
+    },
+    "area": "Computer science - graph identification and finite model theory"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-GI-1"
+  ],
+  "statement_sha256": "8fcc84a5f70c709793d004c84e9f32280a37bfcd3f8c4b59bb6e8055e3039c6d"
+}

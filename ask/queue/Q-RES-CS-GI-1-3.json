@@ -1,0 +1,49 @@
+{
+  "id": "Q-RES-CS-GI-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For v = 2^m − 1 and m ≥ 4, is there a deterministic v^{O(1)}-time isomorphism te",
+  "statement": "For v = 2^m − 1 and m ≥ 4, is there a deterministic v^{O(1)}-time isomorphism test for the point–block incidence graphs of Steiner triple systems whose block incidence vectors have rank v − m + 1 over the two-element field?",
+  "inputs": {
+    "candidate": {
+      "question": "For v = 2^m − 1 and m ≥ 4, is there a deterministic v^{O(1)}-time isomorphism test for the point–block incidence graphs of Steiner triple systems whose block incidence vectors have rank v − m + 1 over the two-element field?",
+      "alternatives": [
+        "At the first binary rank above the minimum for this order, can two explicitly listed Steiner triple systems be tested for isomorphism in polynomial time?",
+        "If the orthogonal complement of the triple-vector span on 2^m − 1 points has dimension m − 1, can a point relabeling between two block sets be recognized in 2^{O(m)} time?"
+      ],
+      "domain": "Computer science - isomorphism of finite incidence structures",
+      "motivation": "At minimum binary rank there is only the projective design up to isomorphism. One rank higher, the number of isomorphism types grows exponentially. The dual code gives coordinates up to an unknown change of basis, so equality of the codes alone cannot decide whether the triple sets match.",
+      "presuppositions": [
+        "Every unordered pair of distinct points belongs to exactly one triple. A block vector has a 1 in the three point positions of its triple.",
+        "Both inputs have the stated rank; no coordinates or correspondence are supplied. The incidence graph has one vertex per point and one per block, joined by incidence.",
+        "The exponent is independent of m. For m ≥ 4 the point degree (v − 1)/2 is different from the block degree 3."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the complexity of identifying finite triple systems under an arbitrary relabeling of their points.",
+        "deletion_test": "Rank, incidence, permitted bijections and the asymptotic cost of computing equivalence are properties of the mathematical problem irrespective of catalogues or software.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "special case",
+          "how": "A polynomial test would resolve GI on an infinite family of simple incidence graphs with many distinct isomorphism types. The different point and block degrees make the reduction exact without giving the algorithm a labeling or a partition."
+        }
+      ],
+      "derivation": "Pattern continuation. Move from the unique minimum-rank design to the first stratum containing exponentially many distinct types.",
+      "seed_source": {
+        "id": "doi:10.1006/jcta.2000.3161",
+        "first_author": "Tonchev",
+        "year": 2001,
+        "title": "A Mass Formula for Steiner Triple Systems STS(2ⁿ−1) of 2-Rank 2ⁿ−n"
+      },
+      "what_counts_as_an_answer": "Give a uniform polynomial-time decision algorithm and a proof for all promised inputs, or establish a lower bound ruling one out. A route to investigate is whether invariants of the triple choices modulo swaps inside the coordinate fibers can avoid enumerating the full group of changes of basis.",
+      "novelty_limit": "Enumeration and counting results concern precisely this rank. A mass formula and equivalence of the block spans do not give a polynomial-time decision procedure on a pair of systems. Failure of one invariant would only rule out that approach."
+    },
+    "area": "Computer science - isomorphism of finite incidence structures"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-GI-1"
+  ],
+  "statement_sha256": "f15b356912bb4dfdde0b00d8a8eae269c38f5a780af88c2d190467b2d8e808a7"
+}

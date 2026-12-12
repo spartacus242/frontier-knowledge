@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-CS-GI-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Can a deterministic algorithm compute the lexicographically least adjacency word",
+  "statement": "Can a deterministic algorithm compute the lexicographically least adjacency word among all minimum-width linear rank layouts of an n-vertex simple graph in f(k)n^C bit operations, for some computable f and absolute C, where k is the graph's linear rank-width?",
+  "inputs": {
+    "candidate": {
+      "question": "Can a deterministic algorithm compute the lexicographically least adjacency word among all minimum-width linear rank layouts of an n-vertex simple graph in f(k)n^C bit operations, for some computable f and absolute C, where k is the graph's linear rank-width?",
+      "alternatives": [
+        "Is computing this specified canonical adjacency word fixed-parameter tractable in linear rank-width?",
+        "Given only a graph, can one optimize its adjacency encoding over all layouts attaining minimum binary cut-rank width with a polynomial exponent independent of that width?"
+      ],
+      "domain": "Computer science - parameterized canonization and graph decompositions",
+      "motivation": "An optimal linear rank layout can already be found in fixed-parameter time. Two isomorphic inputs may receive different optimal layouts. Minimizing the adjacency word over tied layouts would remove the ambiguity, but finding one optimal layout does not perform that minimization.",
+      "presuppositions": [
+        "For an ordering v1,...,vn, use the maximum binary matrix rank of adjacency across its prefix cuts as the width. Linear rank-width is the minimum over all orderings.",
+        "For j from 2 through n, append the bits for adjacency of vj to v1,...,v(j−1), in that order; compare words with 0 before 1. Output n alongside the word, including when it is empty.",
+        "No layout is supplied. A unique output word is required; multiple orders may realize the same word."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the computational complexity of an invariant extremum over graph layouts defined by adjacency and binary rank.",
+        "deletion_test": "The optimal width and least word remain determined by the graph, and the existence of a uniform algorithm is independent of which algorithms have been written down.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "Equality of graph orders and these exact words decides isomorphism. The requested running time would give a uniform parameterized isomorphism test. Hardness for this particular extremum would only constrain this route to canonization."
+        }
+      ],
+      "derivation": "Symmetry and its breaking. Replace arbitrary choices in a minimum-width ordering by an extremum whose value agrees across all relabelings.",
+      "seed_source": {
+        "id": "arxiv:1507.02184",
+        "first_author": "Jeong",
+        "year": 2015,
+        "title": "The \"art of trellis decoding\" is fixed-parameter tractable"
+      },
+      "closest_result": {
+        "id": "arxiv:1901.10330",
+        "first_author": "Grohe",
+        "year": 2019,
+        "title": "Canonisation and Definability for Graphs of Bounded Rank Width"
+      },
+      "what_counts_as_an_answer": "Prove a single algorithm computes the specified minimum with the stated running time, or rule out such a bound. An approach is to ask which partial optimal layouts can be merged in a dynamic program while preserving the least extendible adjacency prefix. A conditional hardness result must name its assumption.",
+      "novelty_limit": "Known construction of one optimal layout and known canonization at each fixed rank-width do not by themselves establish a uniform bound for this specified word."
+    },
+    "area": "Computer science - parameterized canonization and graph decompositions"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-GI-1"
+  ],
+  "statement_sha256": "95825d9cd0f6254fc2cd544ba8d35005732e621da0a5403f672f5408515e3d48"
+}

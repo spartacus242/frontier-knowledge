@@ -1,0 +1,55 @@
+{
+  "id": "Q-RES-CS-GI-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: As even n tends to infinity, does stable two-dimensional Weisfeiler–Leman refine",
+  "statement": "As even n tends to infinity, does stable two-dimensional Weisfeiler–Leman refinement distinguish every vertex of H △ R with probability 1 − o(1), uniformly over deterministic simple graphs H on [n], when R is an independent, uniformly random simple cubic graph on [n]?",
+  "inputs": {
+    "candidate": {
+      "question": "As even n tends to infinity, does stable two-dimensional Weisfeiler–Leman refinement distinguish every vertex of H △ R with probability 1 − o(1), uniformly over deterministic simple graphs H on [n], when R is an independent, uniformly random simple cubic graph on [n]?",
+      "alternatives": [
+        "Does the maximum over hosts of the probability of a repeated diagonal pair color tend to zero after toggling the edges of a uniformly random cubic graph?",
+        "For every sequence of fixed hosts of increasing even order, do the stable diagonal 2-WL colors canonically label their vertices after exactly three incident pairs per vertex are toggled at random in this model?"
+      ],
+      "domain": "Computer science - smoothed analysis of graph isomorphism",
+      "motivation": "Random cubic graphs alone typically have distinct distance profiles. Perturbation results for arbitrary hosts use independently chosen edges or extra canonical-labeling steps. A cubic perturbation gives every vertex the same number of toggles and removes independence among these choices.",
+      "presuppositions": [
+        "The host H is chosen before R. Symmetric difference toggles all 3n/2 edges of R, and the algorithm sees only the resulting uncolored graph.",
+        "Pair refinement starts from equality, adjacency and nonadjacency and updates a pair using the multiset of paired colors through each intermediate vertex.",
+        "Distinguishing every vertex means that all diagonal pairs (v,v) have different stable colors. Uniformity requires the maximum failure probability over H to tend to zero."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how often an isomorphism-invariant partition separates the vertices of a perturbed graph.",
+        "deletion_test": "The distribution of a uniform cubic graph, edge toggling and the stable partition determine the probability without any code or publication.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-GI",
+          "relation": "method",
+          "how": "A positive result gives a polynomial-time canonical vertex order on typical perturbed instances of every fixed host. A negative result identifies hosts where this particular inexpensive refinement cannot supply such an order. Independent perturbations do not decide isomorphism of the original hosts."
+        }
+      ],
+      "derivation": "Presupposition inversion. Begin with the distinct vertex profiles of a typical cubic graph and toggle its edges on an arbitrary fixed background.",
+      "seed_source": {
+        "id": "doi:10.1016/S0304-0208(08)73545-X",
+        "first_author": "Bollobás",
+        "year": 1982,
+        "title": "Distinguishing Vertices of Random Graphs"
+      },
+      "closest_result": {
+        "id": "arxiv:2410.06095",
+        "first_author": "Anastos",
+        "year": 2024,
+        "title": "Smoothed analysis for graph isomorphism"
+      },
+      "what_counts_as_an_answer": "Bound the worst-host probability of a diagonal color collision by o(1), or exhibit a sequence of hosts and an infinite subsequence with collision probability bounded below. Degree-preserving switches in the random cubic graph give one route to analyzing the dependent toggles.",
+      "novelty_limit": "Cubic inputs with an empty host and independent-edge perturbations are close precedents. Fixing the perturbation degree does not fix the resulting graph's degree. The claim asks what unassisted pair refinement detects."
+    },
+    "area": "Computer science - smoothed analysis of graph isomorphism"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-GI-1"
+  ],
+  "statement_sha256": "0c6aaafddb29ea088645c99ddc014bfba51180254f6008d9b7b54f29e6fa1ca8"
+}

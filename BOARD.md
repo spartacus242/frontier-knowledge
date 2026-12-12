@@ -280,6 +280,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | After a new injury elsewhere in an adult zebrafish ventricle, does a previously regenerated region deposit more new collagen than equally distant, previously uninjured myocardium that also survives the new injury? | Biology - heart regeneration and scar resolution | waiting for research |  | 0/0 |  |
 | During kidney regeneration in adult zebrafish, does the first open connection between a new nephron and a surviving distal tubule reduce the chance that a neighboring, already-formed nephron precursor also opens into th… | Biology - renal regeneration and nephron integration | waiting for research |  | 0/0 |  |
 | During anterior gut regeneration in the sea cucumber Eupentacta quinquesemita, what fraction of newly formed cavities empty into a neighboring cavity before their epithelial walls meet and before the anterior and poster… | Biology - gut regeneration and epithelial morphogenesis | waiting for research |  | 0/0 |  |
+| Is there an absolute k such that k-dimensional Weisfeiler–Leman refinement identifies every simple undirected circulant on p^a q^b vertices, for distinct primes p and q and positive integers a and b, against every finit… | Computer science - graph identification and finite model theory | waiting for research |  | 0/0 |  |
+| As even n tends to infinity, does stable two-dimensional Weisfeiler–Leman refinement distinguish every vertex of H △ R with probability 1 − o(1), uniformly over deterministic simple graphs H on [n], when R is an indepen… | Computer science - smoothed analysis of graph isomorphism | waiting for research |  | 0/0 |  |
+| For v = 2^m − 1 and m ≥ 4, is there a deterministic v^{O(1)}-time isomorphism test for the point–block incidence graphs of Steiner triple systems whose block incidence vectors have rank v − m + 1 over the two-element fi… | Computer science - isomorphism of finite incidence structures | waiting for research |  | 0/0 |  |
+| Can a deterministic algorithm compute the lexicographically least adjacency word among all minimum-width linear rank layouts of an n-vertex simple graph in f(k)n^C bit operations, for some computable f and absolute C, w… | Computer science - parameterized canonization and graph decompositions | waiting for research |  | 0/0 |  |
+| Do there exist a constant c with 0 < c < 1 and infinitely many orders n for which two nonisomorphic unweighted simple graphs on n vertices, both with n distinct adjacency eigenvalues, remain indistinguishable by stable … | Computer science - graph spectra and limits of combinatorial isomorphism tests | waiting for research |  | 0/0 |  |
 | For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows o… | Computer science - exact counting and sparse sketches | waiting for research |  | 0/0 |  |
 | For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂\|C_Q{0,1}^(4^Q/2)\| divided by rank over ℚ of C_Q, with exceptional weights \|j−Q/4\|>√(Q ln Q)? | Computer science - exact counting and Boolean Fourier analysis | waiting for research |  | 0/0 |  |
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
@@ -341,7 +346,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (368 open)
+**Ask** (374 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -353,7 +358,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 360 more | |
+| | | and 366 more | |
 
 **Answer** (32 open)
 
@@ -383,7 +388,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **The mechanism of high-temperature superconductivity** (`OP-PHYS-HTSC`): What pairs the electrons in the copper-oxide superconductors, and what sets their transition temperature? | Physics | Keimer 2015, doi:10.1038/nature14165 | 0 | 0 | `Q-GEN-PHYS-HTSC-1` |
 | **P versus NP** (`OP-CS-PNP`): Can every problem whose solution is verifiable in polynomial time also be solved in polynomial time? | Computer science | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-CS-PNP-1` |
 | **The exponent of matrix multiplication** (`OP-CS-OMEGA`): Is the exponent omega of matrix multiplication equal to 2? | Computer science | Alman 2020, arxiv:2010.05846 | 0 | 0 | `Q-GEN-CS-OMEGA-1` |
-| **Graph isomorphism in polynomial time** (`OP-CS-GI`): Can it be decided in polynomial time whether two finite graphs are isomorphic? | Computer science | Babai 2015, arxiv:1512.03547 | 0 | 0 | `Q-GEN-CS-GI-1` |
+| **Graph isomorphism in polynomial time** (`OP-CS-GI`): Can it be decided in polynomial time whether two finite graphs are isomorphic? | Computer science | Babai 2015, arxiv:1512.03547 | 0 | 0 | `Q-GEN-CS-GI-2` |
 | **The origin of life** (`OP-BIO-ORIGIN`): How and where did life on Earth arise? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-ORIGIN-2` |
 | **Organ regeneration** (`OP-BIO-REGEN`): What controls organ regeneration, and why can some animals regrow organs that others cannot? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-REGEN-2` |
 | **Species diversity** (`OP-BIO-DIVERSITY`): What determines how many species live in a place? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-DIVERSITY-2` |
@@ -412,16 +417,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
-| ask-generate | 71 | 56 | 56 |
-| ask-legibility | 109 | 39 | 39 |
-| ask-research | 280 | 16 | 16 |
+| ask-generate | 72 | 57 | 57 |
+| ask-legibility | 110 | 39 | 39 |
+| ask-research | 285 | 16 | 16 |
 | ask-verify | 49 | 48 | 48 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 178 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 179 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -540,7 +545,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 103 | 15 | 1 |
+| gpt-6.2-astra | 104 | 15 | 1 |
 | claude-fable-5-2 | 49 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
