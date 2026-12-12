@@ -1,0 +1,126 @@
+{
+ "unit": "Q-RES-12-1",
+ "handle": "spartacus242",
+ "statement_sha256": "2d751cc349c049ce028161a9c86ea2bc8a5fb5a431793a8d4421ea9115c8fd87",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 130000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T04:17:56Z",
+ "finished": "2026-12-12T04:20:12Z",
+ "gate0": {
+  "canonical": "When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block?",
+  "presuppositions": [
+   "A wood-decay fungus growing from a wood block regrows, after all outside mycelium is removed and the block is moved to fresh soil, preferentially from the side that had been connected to a food source; that is, the directional regrowth effect is real and repeatable.",
+   "The fungus can be made to reach food by a route whose first segment leaves the block in one direction while the food lies in another, with the exit position and first segment held the same across treatments.",
+   "Regrowth direction can be measured against landmarks on the block, with blocks that fail to regrow counted, and with cues from the food other than the mycelial connection excluded or monitored."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about fungal colonies: whether a surviving piece of a mycelium carries the direction of a distant resource or only the direction in which its cords left it.",
+   "deletion_test": "Yes. The block regrows in some direction whether or not anyone records it or calls it memory.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Replicate inoculum blocks of one fungus, each leaving through the same face, reaching equal wood either straight ahead or by detours that end on opposite sides (mirrored), with matched routes that end without food as controls. After a fixed colonisation time, each block is cleaned, placed at random orientation on fresh soil and imaged; the signed angle of early outgrowth relative to marks on the block is the measure, with non-regrowing blocks reported. A shift toward the former food bearing that changes sign between mirrored treatments with the same exit answers yes. Outgrowth aligned with the exit face in every treatment answers no, and bounds how much distal direction is kept.",
+  "presupposition_status": "(1) Weakly supported; this is the main risk. Fukasawa, Savoury and Boddy grew Phanerochaete velutina from beech blocks of three sizes to baits of six sizes (18 combinations, 10 replicates each), cleaned the inoculum after 48 days and moved it to fresh soil. About 67% of inocula regrew. Regrowth was significantly greater on the bait side in only two of the 18 combinations, and the authors write that it is not appropriate to say the mycelium remembered the direction of the bait, because bait effects and differences in soil area could not be separated and there was no control without bait; they suggest a carry-over of more mycelium on the bait side. In a second study, Fukasawa and Kaga found regrowth mainly from the bait-facing side in Pholiota brunnescens but not in P. velutina, and concluded the evidence for directional memory was limited. (2) Not established. In both studies the bait was placed on open soil at the growing margin; no detour or barrier was used, and whether cords can be steered along a set path with a fixed first segment was not seen in what I read. (3) Partly supported. The transfer to fresh soil removes trails left in the old soil, as the authors note; angular measurement against block landmarks was not used, the published measure being hyphal cover on the bait half against the other half."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Fukasawa Savoury Boddy \"Ecological memory and relocation decisions in fungal mycelial networks\" ISME Journal",
+    "returned": "the article in PMC and in the Cardiff repository with its figures"
+   },
+   {
+    "query": "Phanerochaete velutina mycelium directional memory regrowth inoculum block bait direction detour obstacle route",
+    "returned": "the same article, Fukasawa and Kaga 2021 on timing of resource addition, an essay on fungal memory and minimal cognition (not opened)"
+   },
+   {
+    "query": "fungal mycelial network spatial memory polarity translocation within wood block asymmetric biomass regrowth direction cord-forming fungi",
+    "returned": "the same two articles, the essay, a news piece on fungal cognition"
+   },
+   {
+    "query": "Fukasawa fungal mycelium memory spatial recognition shape arrangement wood blocks Phanerochaete velutina network 2024",
+    "returned": "press releases and news on the 2024 Fungal Ecology paper on circle and cross arrangements of blocks"
+   },
+   {
+    "query": "does regrowth direction of wood-decay fungus inoculum retain bearing of bait after detour route versus exit direction of cord",
+    "returned": "the Fukasawa articles again and a review report; no detour experiment"
+   },
+   {
+    "query": "mycelial cords obstacle barrier maze foraging cord-forming basidiomycete route around barrier to wood resource soil microcosm",
+    "returned": "a paper on wood resource size and hyphal outgrowth of P. velutina, a 2023 cell biology paper and a 2020 Scientific Reports paper (none opened); none found by title that routes cords around a barrier to test memory"
+   },
+   {
+    "query": "Physarum slime mold memory of food direction encoded in tube diameter network after food removal Kramar Alim",
+    "returned": "Kramar and Alim 2021 in PMC, press coverage"
+   },
+   {
+    "query": "Phanerochaete velutina nitrogen carbon translocation polarity inoculum bait reallocation within inoculum wood block side asymmetry colonisation",
+    "returned": "older papers on phosphorus and nitrogen partitioning in P. velutina cord systems (not opened), the Fukasawa article"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1038/s41396-019-0536-3",
+     "first_author": "Fukasawa",
+     "year": 2020,
+     "title": "Ecological memory and relocation decisions in fungal mycelial networks: responses to quantity and location of new resources"
+    },
+    "unit_of_analysis": "180 soil trays with Phanerochaete velutina growing from a beech inoculum block to a bait block, 18 size combinations",
+    "endpoint": "share of hyphal cover on the former bait side of the inoculum after transfer to fresh soil",
+    "comparator": "bait side against opposite side, across inoculum and bait volumes",
+    "estimand": "whether regrowth favours the side previously connected to bait and what predicts it",
+    "difference": "The study the candidate starts from. The route to bait was straight over open soil, so the side the cords left from, the side with more mycelium and the bearing of the bait coincide; the effect was significant in two of 18 combinations and there was no control without bait."
+   },
+   {
+    "citation": {
+     "id": "doi:10.3390/jof7080654",
+     "first_author": "Fukasawa",
+     "year": 2021,
+     "title": "Timing of Resource Addition Affects the Migration Behavior of Wood Decomposer Fungal Mycelia"
+    },
+    "unit_of_analysis": "soil dishes with three cord-forming fungi, bait added at 14 or 98 days, 10 replicates per group",
+    "endpoint": "regrowth from inoculum and bait after transfer to fresh soil, including its side",
+    "comparator": "early against late bait addition, and the three species",
+    "estimand": "how timing changes migration to the bait and whether direction of regrowth is kept",
+    "difference": "A replication attempt of the directional effect: present in Pholiota brunnescens, absent in P. velutina. Again a straight route, with no separation of exit direction from bait bearing."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1073/pnas.2007815118",
+     "first_author": "Kramar",
+     "year": 2021,
+     "title": "Encoding memory in tube diameter hierarchy of living flow network"
+    },
+    "unit_of_analysis": "networks of the slime mold Physarum polycephalum given a local nutrient stimulus",
+    "endpoint": "tube diameters across the network over time",
+    "comparator": "tubes near against far from the stimulus, before and after",
+    "estimand": "how the location of a nutrient is stored in the pattern of tube diameters and persists",
+    "difference": "A worked case of where directional information sits in a brainless network: in the tubes themselves. It is a different organism, and the memory is in the external network, which is exactly what the candidate removes; it bears on what a physical carrier could be, not on whether a wood block keeps a bearing."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "If regrowth follows the former bearing of the food when the exit is held fixed, a fragment of a colony keeps information about a place it is no longer connected to, beyond the imprint of its first cord; if regrowth follows the exit, the reported directional memory reduces to where the mycelium was densest in the block. Either result settles what the earlier studies could not separate.",
+  "audience": "Fungal ecologists working on cord-forming decomposers, researchers on memory and decision-making in organisms without nervous systems, and modellers of adaptive transport networks.",
+  "fecundity": "The same crossing for bait size, for time since disconnection, for species that showed the effect more clearly, for the bait block as the fragment, and for sectioning the inoculum to map where hyphae and resources sit inside it.",
+  "anchoring": "Anchored in three opened sources: the original directional regrowth result and its authors' cautions (Fukasawa 2020), a partial replication across species (Fukasawa 2021), and a physical carrier of nutrient-location memory in another network-forming organism (Kramar). Steering cords along detours has no anchor in what I read."
+ },
+ "solving_method": {
+  "method": "First re-establish the straight-route effect with the control the original authors say was missing, a route without bait, in the species where it was clearest in what I read (Pholiota brunnescens), using angular outgrowth against marks on randomly oriented blocks. Then add barriers on the soil surface so that cords leave through one face and reach equal baits on mirrored sides, and compare regrowth angles; sectioning some blocks to measure where the mycelium sits inside gives the competing explanation directly.",
+  "needs": "a laboratory (soil microcosms, sterilised wood blocks, cultures of cord-forming fungi, time-lapse imaging over weeks, enough replicates to absorb the roughly one third of blocks that do not regrow)",
+  "first_result": "With straight routes, the distribution of regrowth angles with bait against without bait. If the two do not differ, there is no directional effect to dissect and the detour experiment should not be run.",
+  "ai_progress": "no",
+  "ai_progress_note": "The work is weeks of culture and imaging. An agent could at most reanalyse published images for angular outgrowth if the authors share them, and compute the replicate numbers needed given the regrowth rate and effect size reported."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A fungal ecologist who works with cord-forming wood decomposers in soil microcosms.",
+  "text": "The candidate asks whether a wood block from which a decay fungus grew out and found food keeps the direction of that food, as shown by where it regrows after being cleaned and moved, once the direction in which the cords left the block is controlled by making the fungus reach the food by a detour. I ran eight searches and opened four papers and one press page. Fukasawa, Savoury and Boddy (2020) is the origin: Phanerochaete velutina grew from an inoculum block to a bait over open soil, the inoculum was cleaned and moved to fresh soil, and regrowth was compared between the former bait side and the other side. About two thirds of blocks regrew; the bait side was significantly favoured in two of 18 size combinations; and the authors themselves say it is not appropriate to conclude that the mycelium remembered the direction, since there was no control without bait and soil area differed between sides. Fukasawa and Kaga (2021) found bait-side regrowth in Pholiota brunnescens but not in P. velutina. Kramar and Alim (2021) show, in a slime mold, nutrient location stored in the diameters of the network's tubes. The press page for the 2024 study of block arrangements reports no memory experiment. I found no experiment with a detour, a barrier or mirrored routes, so the specific question is new and I grade novelty High. The larger concern is the first presupposition: the effect to be dissected is weak and inconsistent in the species the candidate's alternative names, so a detour experiment in P. velutina could return nothing because there was nothing to split. I therefore recommend proceeding only in the order given in the method: confirm a straight-route effect against a no-bait control first, in the species where it is clearest, then add detours. Whether cords can be guided so that the exit is fixed while the endpoint varies is untested in what I read."
+ }
+}
