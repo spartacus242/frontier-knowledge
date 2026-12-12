@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-10-5-1",
+  "handle": "spartacus242",
+  "statement_sha256": "aa594b6c8a10e8295782d2ba004e60aa6b818695fba715660d18c605ce89dd70",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 5401272,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental physicist studying granular packings under cyclic shear",
+    "text": "The distinction is between failing to detect a memory and measuring its loss. After five training cycles of fixed amplitude, the readout amplitude increased over five cycles. Figure 5 shows no clear cusp when the readout uses the other direction. The experiment ends without testing whether the cusp would still appear in the original direction. In Figure 6, changing the sequence of two shear modes during training changes the result of a common readout. This is evidence for sensitivity to loading history. The customary description of large-amplitude readout as destructive supplies no numerical threshold for the proposed single-cycle test. Comparing this paper’s proximity with other studies is outside a one-source check."
+  },
+  "started": "2026-12-12T04:15:12Z",
+  "finished": "2026-12-12T04:18:38Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full published Soft Matter article, Royal Society of Chemistry PDF, https://pubs.rsc.org/en/content/articlepdf/2025/sm/d5sm00470e.",
+  "locus": "Results, Figures 2–6, pp. 4891–4893. The quoted phrase appears in the paragraph introducing Figure 5. Methods and conclusions describe the packing, image analysis and limits of readout.",
+  "quote": "with training performed along SA and readout performed along SB as shown in Fig. 5(a) and (b).",
+  "finding": "Supports",
+  "note": "Figure 5 uses the second shear direction for a series of readout cycles. Figure 6 uses both directions in training. Neither experiment follows one cross-direction perturbation with a test along the original training direction. The reported observations include particle positions and box shape for small packings of low-friction hydrogel spheres. They do not include contact forces, a contact map, or a measured cross-direction erasure threshold.",
+  "citation": {
+    "id": "doi:10.1039/d5sm00470e",
+    "first_author": "Lindeman",
+    "year": 2025,
+    "title": "Multi-dimensional memory in low-friction granular materials"
+  }
+}
