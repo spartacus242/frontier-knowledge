@@ -1,0 +1,205 @@
+{
+  "unit": "Q-GEN-BIO-REGEN-1",
+  "handle": "spartacus242",
+  "statement_sha256": "93efacd7509bfec9ca71b2b1721e849669fc74a947f46fe769cff308703df500",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 8336135,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A comparative regeneration biologist evaluating bounded questions for independent literature review",
+    "text": "These five questions separate events that can look identical at a single endpoint. An axolotl iris that already produced a lens may have a different developmental deadline from an untouched iris. A zebrafish that regains a sensory organ may still lose some of the normal output of the cells that rebuilt it. In the heart, a later injury elsewhere can reveal a response retained at the healed site without destroying it again. In the kidney, counting new precursors can miss competition for open connections to the surviving tubules. In the sea cucumber, the disappearance of a gut cavity does not by itself show how it disappeared. Each question specifies a comparison that would distinguish these possibilities, including an informative negative outcome. The seed papers establish the starting observations. I found no matching question in the ledger index, and the preliminary source searches leave novelty for independent review. The kidney question has a practical prerequisite: two eligible neighboring precursors must occur on the same adult tubule often enough to study."
+  },
+  "started": "2026-12-12T14:45:22Z",
+  "finished": "2026-12-12T14:52:55Z",
+  "candidates": [
+    {
+      "question": "After the usual window for lens regeneration closes in the axolotl, does an eye that replaced its lens as a hatchling retain the ability to form a second lens from its iris?",
+      "alternatives": [
+        "Can two eyes of the same older axolotl differ in lens-forming ability because only one regenerated early in life?",
+        "Does an early episode of lens replacement extend the period during which that iris can make a complete lens?"
+      ],
+      "domain": "Biology - sensory organ regeneration and development",
+      "motivation": "An axolotl iris can replace the lens early after hatching, but previously uninjured eyes lose that ability as development proceeds. An age series of first injuries leaves open whether an iris that has already made a lens follows the same timetable.",
+      "presuppositions": [
+        "A complete first replacement can be distinguished from surviving lens material.",
+        "A later replacement can be identified as an organized lens of iris origin.",
+        "Local eye maturation and possible effects on the opposite eye can be assessed independently."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether past regeneration changes the lifetime of lens-forming competence in a living iris.",
+        "deletion_test": "An iris has or lacks the capacity to make a second lens after its host matures even if no one has ever documented its first replacement.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Renewed lens formation restricted to previously regenerating eyes would show that local history can extend competence within one genotype. Failure in both groups would put a bound on how much prior regeneration can overcome the developmental restriction."
+        }
+      ],
+      "derivation": "Presupposition inversion. Remove the assumption that the age limit found in previously uninjured eyes also describes an iris that has already replaced its lens.",
+      "seed_source": {
+        "id": "doi:10.1186/1741-7007-10-103",
+        "first_author": "Suetsugu-Maki",
+        "year": 2012,
+        "title": "Lens regeneration in axolotl: new evidence of developmental plasticity"
+      },
+      "what_counts_as_an_answer": "Compare late iris-derived lens formation in eyes assigned to early lens loss or sham treatment, with uninjured animals as a separate reference. Confirm the first replacement, account for paired eyes, and check whether any apparent extension persists at comparable stages of eye maturation.",
+      "novelty_limit": "Repeated lens regeneration in adult newts and the age limit for first regeneration in axolotls are prior results. The proposed comparison asks whether a previous replacement carries competence through the axolotl's own developmental transition."
+    },
+    {
+      "question": "When a larval zebrafish replaces an entire lateral-line sensory organ, does recruiting nearby progenitor cells reduce the number of additional sensory organs those cells later supply in the same body segment?",
+      "alternatives": [
+        "Does rebuilding one lost neuromast leave fewer locally derived intercalary neuromasts as the fish grows?",
+        "Can the same local progenitor pool supply both a replacement neuromast and the usual complement of new organs between its neighbors?"
+      ],
+      "domain": "Biology - sensory organ regeneration and postembryonic development",
+      "motivation": "Cells between neuromasts, the organs that detect water motion, contribute both to growth of the lateral line and to replacement of a whole lost organ. Some descendants remain between organs after replacement. Their persistence leaves open how much organ-forming capacity remains during subsequent development.",
+      "presuppositions": [
+        "The replacement organ can be distinguished from a surviving remnant.",
+        "Organs formed between pre-existing neuromasts by the local lineage can be distinguished from organs deposited or budded by other lineages.",
+        "Corresponding segments can be compared at matched developmental stages long enough to distinguish delay from lasting loss."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how a local population of sensory progenitors divides its output between repair and normal organ production.",
+        "deletion_test": "A growing fish still allocates cells to its sensory organs after organ loss whether or not its lineages have been observed.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "A deficit in later organs attributable to allocation of the same cells would identify a developmental cost of replacing an organ. Preserved local output from the same clones would demonstrate reserve capacity, while recruitment of different clones would show compensation."
+        }
+      ],
+      "derivation": "Limits. Follow a population with two established roles through the point where the second role could expose a cost of performing the first.",
+      "seed_source": {
+        "id": "doi:10.1186/s12915-016-0249-2",
+        "first_author": "Sánchez",
+        "year": 2016,
+        "title": "Mechanosensory organ regeneration in zebrafish depends on a population of multipotent progenitor cells kept latent by Schwann cells"
+      },
+      "what_counts_as_an_answer": "Trace the same local clones through loss of one primary neuromast, its regrowth and formation of juvenile intercalary organs. Compare local lineage output and total organ counts at homologous sites, controlling for damage to neighboring nerves and glia. Score rescue by other lineages separately.",
+      "novelty_limit": "The progenitors' two roles and their short-term persistence after repair are established. The proposed endpoint is their later organ output, including whether a neighboring lineage masks a loss."
+    },
+    {
+      "question": "After a new injury elsewhere in an adult zebrafish ventricle, does a previously regenerated region deposit more new collagen than equally distant, previously uninjured myocardium that also survives the new injury?",
+      "alternatives": [
+        "Can a second ventricular wound selectively restart collagen deposition at the site of a resolved scar outside the new wound?",
+        "Does local injury history change how otherwise viable heart tissue responds to damage elsewhere in the same ventricle?"
+      ],
+      "domain": "Biology - heart regeneration and scar resolution",
+      "motivation": "Descendants of fibroblasts activated by injury persist after zebrafish heart muscle regenerates. Repeated injury at the same site can leave more collagen, but it also damages that site again. A remote second injury separates local tissue history from a second local loss of muscle.",
+      "presuppositions": [
+        "The original region can reach a defined state of scar resolution.",
+        "Previously injured and comparison regions can be matched for distance, tissue compartment, survival and perfusion after the second injury.",
+        "Newly deposited collagen can be distinguished from matrix left by the first injury."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about whether a recovered region of heart muscle responds differently to a later injury elsewhere in the heart.",
+        "deletion_test": "Regenerated myocardium will deposit or withhold new matrix in response to another wound independently of any published record.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Selective deposition would show that tissue can retain a fibrotic response after apparent regeneration. Similar deposition with a tight uncertainty bound would weaken this explanation for recurrent scarring when the old site escapes a second injury."
+        }
+      ],
+      "derivation": "Remove direct re-injury from the repeated-wound comparison. The previously injured and uninjured regions now share a later insult elsewhere.",
+      "seed_source": {
+        "id": "doi:10.1073/pnas.1716713115",
+        "first_author": "Sánchez-Iranzo",
+        "year": 2018,
+        "title": "Transient fibrosis resolves via fibroblast inactivation in the regenerating zebrafish heart"
+      },
+      "closest_prior": {
+        "id": "doi:10.1038/s41598-020-68200-1",
+        "first_author": "Bise",
+        "year": 2020,
+        "title": "Multiple cryoinjuries modulate the efficiency of zebrafish heart regeneration"
+      },
+      "what_counts_as_an_answer": "Compare the change in newly deposited collagen at the healed site and a matched viable region following a separate injury. Include recovered animals without a second injury, vary site locations, and distinguish a regional response from the stronger claim that a particular cell lineage remembers its history.",
+      "novelty_limit": "Directly injuring the previously regenerated region has already been studied. The question concerns collagen made in a recently challenged heart at a healed site outside the new lesion."
+    },
+    {
+      "question": "During kidney regeneration in adult zebrafish, does the first open connection between a new nephron and a surviving distal tubule reduce the chance that a neighboring, already-formed nephron precursor also opens into that tubule?",
+      "alternatives": [
+        "Do surviving distal tubules become locally less receptive to a second nephron after a nearby nephron connects?",
+        "If two nephron precursors already occupy separate sites on the same tubule, does opening one outlet suppress completion of the other?"
+      ],
+      "domain": "Biology - renal regeneration and nephron integration",
+      "motivation": "A new nephron needs a continuous passage into the surviving kidney. Work on how a single nephron opens into a distal tubule leaves a separate question about whether two already assembled precursors compete for outlets along that tubule.",
+      "presuppositions": [
+        "Two distinct precursors can occur at separate sites on one surviving adult tubule often enough for comparison. This is a prerequisite to test.",
+        "Opening of a lumen can be distinguished from contact between two epithelia.",
+        "Local tubule injury, available surface, precursor maturity and separation can be compared across pairs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the first functional connection changes the fate of another developing kidney unit on a shared tubule.",
+        "deletion_test": "Two precursors in a living kidney will or will not gain continuous outlets irrespective of whether renal anatomy has ever been studied.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Suppression would place a limit on replacement of functional kidney units in the surviving recipient tissue even when multiple precursors form. A precise null would bound the size of that limit at the separations and maturity stages examined."
+        }
+      ],
+      "derivation": "Limits. After progenitors have assembled, ask whether the next step is constrained by another unit's successful connection to the same recipient.",
+      "seed_source": {
+        "id": "doi:10.1242/dev.205074",
+        "first_author": "Kamei",
+        "year": 2026,
+        "title": "Reciprocal inhibition of Wnt signaling pathways pattern the interconnection of epithelial tubules in the regenerating zebrafish kidney"
+      },
+      "closest_prior": {
+        "id": "doi:10.1038/nature09669",
+        "first_author": "Diep",
+        "year": 2011,
+        "title": "Identification of adult nephron progenitors capable of kidney regeneration in zebrafish"
+      },
+      "what_counts_as_an_answer": "Establish how often adjacent precursors occur on one adult tubule and track each to an open lumen. Compare like pairs across branches. An association with connection order alone cannot establish inhibition: that requires separating the timing of the first connection from shared tubule health and the second precursor's maturity.",
+      "novelty_limit": "An earlier larval study removed an aggregate and observed neighboring nephron development. That result concerns precursor formation in a developing kidney rather than competition for continuous outlets in a regenerating adult kidney."
+    },
+    {
+      "question": "During anterior gut regeneration in the sea cucumber Eupentacta quinquesemita, what fraction of newly formed cavities empty into a neighboring cavity before their epithelial walls meet and before the anterior and posterior gut tubes connect?",
+      "alternatives": [
+        "How often does an early anterior gut cavity disappear by draining into a separate neighbor?",
+        "Before the two gut rudiments connect, how much of the fall in cavity number comes from fluid transfer between separate cavities?"
+      ],
+      "domain": "Biology - gut regeneration and epithelial morphogenesis",
+      "motivation": "Fixed sections of the rebuilding gut show many small cavities followed by fewer, larger ones. The authors describe their fusion. Fluid transfer between cavities could also lower their number while their epithelial boundaries remain separate.",
+      "presuppositions": [
+        "Distinct epithelial-lined cavities appear in the anterior rudiment before the gut reconnects.",
+        "Individual cavities can be followed from appearance to merger, loss or gut reconnection.",
+        "Fluid entering a neighbor can be distinguished from leakage, independent fluid secretion and an undetected brief opening between cavities."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how separate cavities become one digestive passage in a regenerating adult gut.",
+        "deletion_test": "Cavities form and lose or retain fluid in living animals regardless of whether anyone records their fates.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-BIO-REGEN",
+          "relation": "evidence",
+          "how": "Frequent transfer would identify fluid redistribution as a contributor to rebuilding a digestive tube. A small upper bound would limit that explanation and increase the importance of accounting for wall fusion or other cavity fates."
+        }
+      ],
+      "derivation": "Presupposition inversion. A falling count of cavities across fixed specimens does not uniquely imply that each disappearing cavity physically merged with another.",
+      "seed_source": {
+        "id": "doi:10.1186/s40851-019-0133-3",
+        "first_author": "Okada",
+        "year": 2019,
+        "title": "Regeneration of the digestive tract of an anterior-eviscerating sea cucumber, Eupentacta quinquesemita, and the involvement of mesenchymal–epithelial transition in digestive tube formation"
+      },
+      "what_counts_as_an_answer": "Follow a cohort of newly formed cavities in three dimensions to the specified endpoint. Score transfer only when loss from one cavity is accompanied by entry into a separate neighbor and continuous boundaries are resolved. Report unresolved fates and a fraction or bound accounting for clustering by animal.",
+      "novelty_limit": "The seed paper already asks how cavities merge. The proposed quantity concerns disappearance before contact. Fluid redistribution is known in other developmental systems, so the open comparison is specific to the regenerating adult gut."
+    }
+  ]
+}
