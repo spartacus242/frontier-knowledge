@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-11-2-2",
+ "handle": "spartacus242",
+ "statement_sha256": "6d31982672e307077ea01bb4eb64b093f2b9720da3ac5ca568b10158a3c3ec92",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T20:17:39Z",
+ "finished": "2026-12-12T20:18:38Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "A model separated the laboratory burst from respiration and estimated that the burst accounted for 27–96% of the CO₂ present before freezing.",
+     "why": "The paper, the claim under check and the verdict are not given; the verdict is 'Partly' and the explanation does not say what falls short. The research record's figure of about 71% on average is neither confirmed nor corrected; only the range appears, and 'the CO₂ present before freezing' is not said to be the stem's content as estimated by the model."
+    },
+    {
+     "quote": "Each cuvette combined fluxes across many conduits.",
+     "why": "This sentence carries the limitation and is very short. It means the measurement is a flux at the surface of a stem section or bark patch, summed over all the conduits beneath, so it cannot show where gas from any one conduit went. The note says this more fully: the route through air spaces and the reduction in gas available for bubbles were inferred, not measured."
+    },
+    {
+     "quote": "In the proposed mechanism, ice concentrates dissolved gas ahead of the freezing front.",
+     "why": "The explanation does not mark the step from measurement to mechanism. A reader should be told here that what follows is the authors' proposal, which the surface flux is consistent with, and that it is the proposal, not the measurement, that the research record relied on."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the publisher's full text and PDF and cites the laboratory and field methods, Table 1 and Figures 1 to 3 and the discussion subsection on bubble formation; it quotes 'diffusion of the dissolved gases out from the conduit to air spaces inside the stem and bubble nucleation.' It found 'Partly'. Its note says the source proposes the gas-escape mechanism the research record described; the cuvettes sampled a length of sapling stem or a bark patch on a mature tree; the burst was measured at the surface; the route through air spaces and the reduction in gas for bubbles were inferred; and escape to the atmosphere does not exclude temporary storage in the stem or transfer to an adjacent embolized conduit. The explanation agrees with the note and adds the species and numbers of plants, the repeated field freezes, the use of a model to separate the burst from respiration, the range of 27 to 96%, and that some CO₂ may stay in the air spaces until thaw. It omits the verdict and does not say which statements of the research record it qualifies."
+  }
+ ],
+ "legibility": {
+  "reader": "A xylem hydraulics specialist evaluating the destination of gas released during conifer freezing",
+  "text": "This unit reviews how a source check explained itself. The question under study: during slow freezing of silver birch stems, can a vessel that is already gas-filled take up gas released from the sap of a water-filled neighbour and so lower that neighbour's risk of embolism on thaw? The research record cited Lintunen and co-authors (Annals of Botany 2014) for the mechanism the question redirects: gas pushed ahead of an ice front leaves conduits for nearby air. It claimed that CO₂ efflux was measured during freezing in three Scots pine and three Norway spruce saplings and one mature pine in the field; that the burst was on average about 71% of the stem's CO₂; that the authors propose gas leaves conduits for air spaces between them and then the stem, leaving less to form bubbles; and that the study is whole-stem, in conifers, with the air between conduits and the atmosphere as the sink and not a neighbouring embolized vessel. The checker read the full article and returned 'Partly'. By its record, CO₂ leaving the stem was measured in cuvettes on short stem sections of the six saplings and on a bark patch of one mature Scots pine through repeated freezes in the field. A model separated the burst at freezing from respiration and put the laboratory burst at 27 to 96% of the CO₂ present before freezing. The mechanism is the authors' proposal: ice concentrates dissolved gas ahead of the freezing front, gas diffuses from sap into air spaces between conduits, less remains to form bubbles, and some CO₂ may stay in those spaces until thaw. As I read the note, 'Partly' rests on the difference between what was measured and what was inferred. What was measured is a flux at the stem surface, from a section or patch, summed over many conduits. The path through air spaces, and the reduction in gas available for bubbles, are inferences from that flux. The research record presented them close to findings and called the sink the air spaces and the atmosphere 'not a neighbouring embolized vessel'. The checker's correction is that the data cannot rule that out: gas reaching the surface says nothing about whether some of it paused in, or passed through, an adjacent embolized conduit. For the question this cuts in its favour as an open matter. The source shows that a large share of dissolved CO₂ leaves freezing conifer xylem, does not show where it goes on the way, and does not show that its departure protects the conduit it left. The checker's record gives the range of the burst and not the mean, so I cannot confirm the figure of 71% from it. I read the checker's record in full and did not reopen the paper in this unit. The explanation is accurate to the record and complete on the methods, but it does not name the paper, the claim or the verdict, and it does not separate measurement from proposal as plainly as the note does, so I marked it partly clear and faithful."
+ }
+}
