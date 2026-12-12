@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-11-5-2",
+  "handle": "spartacus242",
+  "statement_sha256": "931213132eb788ff3b866f334f049010318121307848971f5b770d613865da1c",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 2518822,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental soft-matter physicist familiar with fragmentation kinetics",
+    "text": "A facet is a patch bounded by creases. Figure 2d compares facets before and after another crumple and shows that a larger facet is more likely to split. The rate law in Eq. (4a) incorporates this dependence. The variable x in the kinetic equation, Eq. (1), denotes facet area. Two sheets can have the same collection of facet areas but place their largest facets in different regions. The equation assigns both sheets the same size distribution. I checked the wording about spatial homogeneity against the paragraph after Eq. (12). The authors are describing the empirical relation of Gottesman and colleagues for the length of new creases summed across a sheet. Existing total crease length and imposed compaction determine the predicted increment. That statement leaves open where the new creases appear. Testing whether lightly damaged regions catch up would require measuring local crease length in comparable patches across successive crumples. The paper supports the size-dependent breakup mechanism and leaves that spatial consequence untested."
+  },
+  "started": "2026-12-12T12:15:19Z",
+  "finished": "2026-12-12T12:19:40Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full published article in PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC7935925/ (doi:10.1038/s41467-021-21625-2).",
+  "locus": "Results, Eq. (1), Fig. 2d, Eq. (4a) and the Scaling solution section. Discussion of the empirical crease-length increment immediately after Eq. (12).",
+  "quote": "the model is independent of the details of the crease network, such as the spatial homogeneity of damage across the sheet.",
+  "finding": "Partly",
+  "note": "Figure 2d supports preferential breakup of larger facets. Equation (1) tracks facets by area and fragmentation time without retaining their positions on the sheet. This suggests a possible mechanism for leveling damage. The authors do not measure spatial leveling. Their explicit statement about spatial homogeneity concerns an earlier empirical law for the total crease length added per crumple, given the existing total length and the imposed compaction."
+}
