@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-CS-PNP-1-1",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Is there a constant c and a deterministic polynomial-time algorithm that, for ev",
+  "statement": "Is there a constant c and a deterministic polynomial-time algorithm that, for every n-variable instance of positive 1-in-3-SAT promised to have a Boolean solution, assigns integers z_v with |z_v| ≤ (n+1)^c and z_u + z_v + z_w = 1 on every input triple (u,v,w)?",
+  "inputs": {
+    "candidate": {
+      "question": "Is there a constant c and a deterministic polynomial-time algorithm that, for every n-variable instance of positive 1-in-3-SAT promised to have a Boolean solution, assigns integers z_v with |z_v| ≤ (n+1)^c and z_u + z_v + z_w = 1 on every input triple (u,v,w)?",
+      "alternatives": [
+        "Can one find an exact signed-integer solution with O(log(n+1)) bits per variable when a hidden zero-one solution exists?",
+        "On the same promise, can one efficiently find integers 0 ≤ a_v ≤ D with a_u+a_v+a_w=D on all triples, for a common positive, polynomially bounded D congruent to 1 modulo 3?"
+      ],
+      "domain": "Computer science - promise constraint satisfaction",
+      "motivation": "Barto's integer relaxation keeps the ternary equations and permits signed values. Integer linear algebra can find a solution in polynomial bit complexity. That guarantee still permits individual values exponentially large in n. The Boolean promise already guarantees the existence of small values, so finding them is the issue.",
+      "presuppositions": [
+        "Inputs list positive triples of distinct variables explicitly. A Boolean solution puts exactly one 1 in each triple and is withheld from the algorithm.",
+        "Time is measured in the ordinary bit model. One algorithm and one exponent c must work for all promised inputs. The bound is on absolute value.",
+        "For the denominator formulation, a bound M on |z_v| allows a_v=z_v+M and D=3M+1. In reverse, subtract (D−1)/3 from each numerator."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the complexity of finding a short lattice point in a system of ternary equations under a Boolean feasibility promise.",
+        "deletion_test": "The equations, lattice and input-output relation determine the search problem independently of any archive or implementation.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "If P=NP, polynomial-time prefix queries recover a Boolean solution and hence meet the bound. A negative answer therefore implies P≠NP. A positive answer gives a bounded intermediate witness for positive 1-in-3-SAT. Checking a signed solution by itself can also succeed on Boolean-infeasible instances."
+        }
+      ],
+      "derivation": "Barto's infinite-domain algorithm supplies the seed. Measuring the magnitude needed by a uniform search procedure places a growing domain between a fixed finite target and arbitrary integers.",
+      "possible_approach": "Examine whether the kernel lattice admits a reduction of a particular integer solution to small coordinates that uses the Boolean promise. A hardness reduction would have to rule out all signed solutions the algorithm is allowed to return.",
+      "sources": [
+        {
+          "id": "doi:10.1109/LICS.2019.8785671",
+          "first_author": "Barto",
+          "year": 2019,
+          "title": "Promises Make Finite (Constraint Satisfaction) Problems Infinitary"
+        }
+      ]
+    },
+    "area": "Computer science - promise constraint satisfaction"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-PNP-1"
+  ],
+  "statement_sha256": "8c9f6a2de9fbf562353178a4f59789390a58d3191a4a57bb4a9efbb8541253fa"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-CS-PNP-1-3",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For a uniformly random n-lift of K₄ with planted projection p, is there a consta",
+  "statement": "For a uniformly random n-lift of K₄ with planted projection p, is there a constant c>0 such that, with probability tending to one, every four-label assignment f has at least c·min_π |{v : f(v)≠π(p(v))}| vertices whose closed neighborhood fails to contain all four labels, where π ranges over permutations of the labels?",
+  "inputs": {
+    "candidate": {
+      "question": "For a uniformly random n-lift of K₄ with planted projection p, is there a constant c>0 such that, with probability tending to one, every four-label assignment f has at least c·min_π |{v : f(v)≠π(p(v))}| vertices whose closed neighborhood fails to contain all four labels, where π ranges over permutations of the labels?",
+      "alternatives": [
+        "On a typical lift, do t failed neighborhood checks imply that changing O(t) vertex labels recovers the planted projection up to a global permutation?",
+        "With high probability, is the ratio of failed checks to distance from the nearest relabeling of the planted cover bounded away from zero simultaneously for every assignment at positive distance?"
+      ],
+      "domain": "Computer science - graph covering and the geometry of witnesses",
+      "motivation": "A cover of K₄ has four labels and is cubic, so the center and its three neighbors show all four labels. This gives a local test for an exact covering map. The question asks how much information its failures contain about distance to the hidden map.",
+      "presuppositions": [
+        "There are four fibers of n vertices. Choose the six perfect matchings between pairs of fibers independently and uniformly.",
+        "Count vertices once per failed closed-neighborhood constraint and use unnormalized vertex Hamming distance. The labels f may be unbalanced and may depend on the entire sampled graph.",
+        "The statement concerns the planted distribution and permits any single global permutation when measuring distance."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the rigidity of approximate locally bijective maps on a random graph.",
+        "deletion_test": "The random-lift distribution, local constraints and distance define the probability without reference to a collection of experimental graphs.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "Recognizing K₄ covers is NP-complete. A positive result would certify that a nearly valid witness on these planted instances is close to the hidden partition, including uniqueness at zero defects. A negative result would rule out this constant-factor route from local check scores to robust recovery."
+        }
+      ],
+      "derivation": "Work on detecting planted lifts gives the distribution. Replacing a test of which distribution generated the graph by a test of every candidate labeling asks a different identifiability question.",
+      "possible_approach": "First bound the expansion needed to control exchanges of two labels, then consider assignments that mix several permutations and can conceal defects along their interfaces.",
+      "sources": [
+        {
+          "id": "arxiv:1108.0064",
+          "first_author": "Bílka",
+          "year": 2011,
+          "title": "On the Complexity of Planar Covering of Small Graphs"
+        },
+        {
+          "id": "arxiv:2404.17012",
+          "first_author": "Kunisky",
+          "year": 2024,
+          "title": "Computational hardness of detecting graph lifts and certifying lift-monotone properties of random regular graphs"
+        }
+      ]
+    },
+    "area": "Computer science - graph covering and the geometry of witnesses"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-PNP-1"
+  ],
+  "statement_sha256": "be0060abd5c438c07579e7f6cf5b55c13594d28d574386e15dd61769fc8c6c1c"
+}

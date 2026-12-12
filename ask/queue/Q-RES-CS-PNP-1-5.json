@@ -1,0 +1,62 @@
+{
+  "id": "Q-RES-CS-PNP-1-5",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4",
+  "statement": "Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4)) and m=ε³n≥(log₂ n)² eventually, a graph G sampled from G(n,(1+ε)/n) satisfies xc(STAB(G))≥2^(c m/log₂ m) with probability tending to one?",
+  "inputs": {
+    "candidate": {
+      "question": "Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4)) and m=ε³n≥(log₂ n)² eventually, a graph G sampled from G(n,(1+ε)/n) satisfies xc(STAB(G))≥2^(c m/log₂ m) with probability tending to one?",
+      "alternatives": [
+        "Just after the giant component emerges, do typical graphs at these densities need an exact stable-set linear formulation of size exponential in the order of the kernel divided by its logarithm?",
+        "Even if a formulation is chosen after seeing the graph, can one rule out lifts with fewer than 2^(c m/log₂ m) inequalities with high probability throughout this regime?"
+      ],
+      "domain": "Computer science - polyhedral complexity of random graphs",
+      "motivation": "In this window the giant component is described by a roughly cubic kernel on order m vertices, with edges replaced by paths and trees attached. Some specially constructed bounded-degree graphs have stable-set extension complexity exponential in their order divided by its logarithm. A subdivision can change the stable-set polytope substantially.",
+      "presuppositions": [
+        "G has independent edges with the stated probability. STAB(G) is the convex hull of all independent-set incidence vectors.",
+        "xc counts inequalities in the smallest real polyhedron projecting exactly onto STAB(G), with equations free. The formulation may depend on G and must support all vertex weights.",
+        "The probability statement is for each admissible sequence, with the same c. The lower cutoff makes the proposed bound superpolynomial in the original graph order."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about how the convex hull of independent sets can be represented as a random graph acquires a growing kernel.",
+        "deletion_test": "Sampling the finite graph and taking the minimum over exact polyhedral lifts defines the probability independently of any stored sample or solver.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "Independent-set witnesses are efficiently checkable. A positive answer gives a typical family that defeats polynomial-size exact linear formulations already near the emergence of the giant. Failure shows that the proposed worst-case scale need not hold with high probability at every such density. This tests linear formulations, a restricted approach to an NP-complete problem."
+        }
+      ],
+      "derivation": "The structural description of the young giant and worst-case bounds for sparse graphs suggest testing whether the random kernel retains that complexity after subdivision.",
+      "possible_approach": "Seek a hard slack submatrix surviving the random parity of the subdivision lengths, or exploit that parity to build smaller lifts. Even-length replacement of every edge can make a graph bipartite, so kernel expansion alone is insufficient.",
+      "sources": [
+        {
+          "id": "doi:10.1002/rsa.20342",
+          "first_author": "Ding",
+          "year": 2011,
+          "title": "Anatomy of a young giant component in the random graph"
+        },
+        {
+          "id": "arxiv:1604.07062",
+          "first_author": "Göös",
+          "year": 2016,
+          "title": "Extension Complexity of Independent Set Polytopes"
+        },
+        {
+          "id": "doi:10.4230/LIPIcs.APPROX-RANDOM.2014.515",
+          "first_author": "Braun",
+          "year": 2014,
+          "title": "Average Case Polyhedral Complexity of the Maximum Stable Set Problem"
+        }
+      ]
+    },
+    "area": "Computer science - polyhedral complexity of random graphs"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-PNP-1"
+  ],
+  "statement_sha256": "24f241476a92f53b17315d5b9db6ae141ffacda7a0c67d76b68a010859cdd97b"
+}

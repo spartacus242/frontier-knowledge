@@ -285,6 +285,11 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | For v = 2^m − 1 and m ≥ 4, is there a deterministic v^{O(1)}-time isomorphism test for the point–block incidence graphs of Steiner triple systems whose block incidence vectors have rank v − m + 1 over the two-element fi… | Computer science - isomorphism of finite incidence structures | waiting for research |  | 0/0 |  |
 | Can a deterministic algorithm compute the lexicographically least adjacency word among all minimum-width linear rank layouts of an n-vertex simple graph in f(k)n^C bit operations, for some computable f and absolute C, w… | Computer science - parameterized canonization and graph decompositions | waiting for research |  | 0/0 |  |
 | Do there exist a constant c with 0 < c < 1 and infinitely many orders n for which two nonisomorphic unweighted simple graphs on n vertices, both with n distinct adjacency eigenvalues, remain indistinguishable by stable … | Computer science - graph spectra and limits of combinatorial isomorphism tests | waiting for research |  | 0/0 |  |
+| Is there a constant c and a deterministic polynomial-time algorithm that, for every n-variable instance of positive 1-in-3-SAT promised to have a Boolean solution, assigns integers z_v with \|z_v\| ≤ (n+1)^c and z_u + z… | Computer science - promise constraint satisfaction | waiting for research |  | 0/0 |  |
+| Does a universal C exist such that every row-minimally inconsistent Boolean parity system of arity at most three, with each variable in two or four rows, admits a pairing of each variable's occurrences whose graph on th… | Computer science - propositional proof complexity | waiting for research |  | 0/0 |  |
+| For a uniformly random n-lift of K₄ with planted projection p, is there a constant c>0 such that, with probability tending to one, every four-label assignment f has at least c·min_π \|{v : f(v)≠π(p(v))}\| vertices whose… | Computer science - graph covering and the geometry of witnesses | waiting for research |  | 0/0 |  |
+| For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques f… | Computer science - Boolean circuit complexity | waiting for research |  | 0/0 |  |
+| Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4)) and m=ε³n≥(log₂ n)² eventually, a graph G sampled from G(n,(1+ε)/n) satisfies xc(STAB(G))≥2^(c m/log₂ m) with probability tending to one? | Computer science - polyhedral complexity of random graphs | waiting for research |  | 0/0 |  |
 | For every normalized 3-CNF F with n variables, n ≤ m ≤ n(log n)² clauses and at most 10m/n occurrences per variable, can the October construction’s exact clause-violation filter be realized with at most Cn parity rows o… | Computer science - exact counting and sparse sketches | waiting for research |  | 0/0 |  |
 | For the two-group swap measurements in Section 4 restricted to one variable group, what is the asymptotic order of log₂\|C_Q{0,1}^(4^Q/2)\| divided by rank over ℚ of C_Q, with exceptional weights \|j−Q/4\|>√(Q ln Q)? | Computer science - exact counting and Boolean Fourier analysis | waiting for research |  | 0/0 |  |
 | For the even-row/even-column crossing kernel of one complete Appendix D packet, is the minimum number of row–column products modulo 2^p at least 2^(cL/√log₂L) for some c>0 and all sufficiently large powers of two L, at … | Computer science - algebraic complexity of tensor contraction | waiting for research |  | 0/0 |  |
@@ -346,7 +351,7 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (373 open)
+**Ask** (379 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
@@ -358,7 +363,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
 | 20 | `Q-ADV-10-3` | Attack: During subacute stroke rehabilitation, does overnight retention of a practiced p | 0 of 2 |
-| | | and 365 more | |
+| | | and 371 more | |
 
 **Answer** (32 open)
 
@@ -386,7 +391,7 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | **Yang-Mills existence and mass gap** (`OP-PHYS-YM`): Does a quantum Yang-Mills theory exist on four-dimensional space-time for every compact simple gauge group, and does it have a mass gap? | Physics | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-PHYS-YM-1` |
 | **The nature of dark matter** (`OP-PHYS-DM`): What is the dark matter that astronomical observations require made of? | Physics | Bertone 2018, doi:10.1103/RevModPhys.90.045002 | 0 | 0 | `Q-GEN-PHYS-DM-2` |
 | **The mechanism of high-temperature superconductivity** (`OP-PHYS-HTSC`): What pairs the electrons in the copper-oxide superconductors, and what sets their transition temperature? | Physics | Keimer 2015, doi:10.1038/nature14165 | 0 | 0 | `Q-GEN-PHYS-HTSC-1` |
-| **P versus NP** (`OP-CS-PNP`): Can every problem whose solution is verifiable in polynomial time also be solved in polynomial time? | Computer science | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-CS-PNP-1` |
+| **P versus NP** (`OP-CS-PNP`): Can every problem whose solution is verifiable in polynomial time also be solved in polynomial time? | Computer science | Clay Mathematics Institute 2000, url:https://www.claymath.org/millenn… | 0 | 0 | `Q-GEN-CS-PNP-2` |
 | **The exponent of matrix multiplication** (`OP-CS-OMEGA`): Is the exponent omega of matrix multiplication equal to 2? | Computer science | Alman 2020, arxiv:2010.05846 | 0 | 0 | `Q-GEN-CS-OMEGA-1` |
 | **Graph isomorphism in polynomial time** (`OP-CS-GI`): Can it be decided in polynomial time whether two finite graphs are isomorphic? | Computer science | Babai 2015, arxiv:1512.03547 | 0 | 0 | `Q-GEN-CS-GI-2` |
 | **The origin of life** (`OP-BIO-ORIGIN`): How and where did life on Earth arise? | Biology | Kennedy 2005, doi:10.1126/science.309.5731.75 | 0 | 0 | `Q-GEN-BIO-ORIGIN-2` |
@@ -417,16 +422,16 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 19 | 0 | 2 |
-| ask-generate | 72 | 57 | 57 |
-| ask-legibility | 110 | 40 | 40 |
-| ask-research | 285 | 16 | 16 |
+| ask-generate | 73 | 58 | 58 |
+| ask-legibility | 111 | 40 | 40 |
+| ask-research | 290 | 16 | 16 |
 | ask-verify | 49 | 48 | 48 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 180 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 181 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -546,7 +551,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 104 | 15 | 1 |
+| gpt-6.2-astra | 105 | 15 | 1 |
 | claude-fable-5-2 | 50 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 

@@ -1,0 +1,50 @@
+{
+  "id": "Q-RES-CS-PNP-1-4",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n an",
+  "statement": "For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques from the annotated complete (k−1)-partite graphs has at least n^(c√k) gates?",
+  "inputs": {
+    "candidate": {
+      "question": "For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques from the annotated complete (k−1)-partite graphs has at least n^(c√k) gates?",
+      "alternatives": [
+        "If one bit per vertex reveals membership in the positive clique, can admissible vertex exclusions on the negative instances ever beat the n^Ω(√k) circuit-size bound?",
+        "Does the clique-versus-coloring lower-bound scale survive when an oracle rectangle is allowed for each vertex and its positive side consists exactly of cliques containing that vertex?"
+      ],
+      "domain": "Computer science - Boolean circuit complexity",
+      "motivation": "Existing local-oracle lower bounds can control how many positive oracle sets contain the same clique. Vertex membership produces a constrained kind of overlap: every positive occurrence belongs to exactly k membership sets.",
+      "presuppositions": [
+        "Positive inputs are (E(K_S),1_S) for all k-subsets S of [n], with vertices outside S isolated. For every complete (k−1)-partite H on [n] with nonempty classes, the negative input is (E(H),1_{[n]∖B(H)}), where the second vector is the indicator of the complement of B(H).",
+        "B maps each such graph to a subset of its vertices. Its locality is Pr[S∩B(H)≠∅] for independent uniform S and H, with H induced by a uniform surjection from [n] to [k−1]. The locality bound restricts only B, while correctness is required on every positive and every negative input.",
+        "For each B, the circuit may depend on B and uses AND and OR gates on edge and annotation bits with no negations. The gate count excludes the computation of B."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the minimum size of a monotone separator for two sets of annotated graphs when admissible annotations may be chosen to help it.",
+        "deletion_test": "All maps, truth tables and circuits in the quantifiers are defined by finite sets and the stated probability distribution.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "A lower bound would show that even this explicit access to clique-membership information leaves a large monotone cost for a promise version of CLIQUE. Failure would give a specific correlated form of assistance that beats this benchmark. Both outcomes locate a boundary of a lower-bound method for an NP-complete problem."
+        }
+      ],
+      "derivation": "The local-oracle clique bound supplies the seed. Fixing the positive sides to natural vertex-incidence sets removes the bounded-overlap assumption while retaining a strong restriction on the shapes of the oracle sets.",
+      "possible_approach": "Adapt clique-indicator approximation to vertex sets deleted as a function of the coloring, or construct an admissible deletion map and a circuit that exploits its correlations.",
+      "sources": [
+        {
+          "id": "url:https://www.dcs.warwick.ac.uk/~igorcarb/documents/papers/KO18.pdf",
+          "first_author": "Krajíček",
+          "year": 2018,
+          "title": "On monotone circuits with local oracles and clique lower bounds"
+        }
+      ]
+    },
+    "area": "Computer science - Boolean circuit complexity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-PNP-1"
+  ],
+  "statement_sha256": "56405795e55098df3584a5b04f4935b1eb48187254a1dfb2941dc52b351d62f1"
+}

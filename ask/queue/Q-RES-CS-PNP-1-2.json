@@ -1,0 +1,56 @@
+{
+  "id": "Q-RES-CS-PNP-1-2",
+  "type": "ask-research",
+  "replicas": 1,
+  "title": "Research: Does a universal C exist such that every row-minimally inconsistent Boolean pari",
+  "statement": "Does a universal C exist such that every row-minimally inconsistent Boolean parity system of arity at most three, with each variable in two or four rows, admits a pairing of each variable's occurrences whose graph on the rows has treewidth at most C log₂(2+N+S), where N is the length of its canonical CNF and S its shortest unrestricted resolution refutation in clause lines?",
+  "inputs": {
+    "candidate": {
+      "question": "Does a universal C exist such that every row-minimally inconsistent Boolean parity system of arity at most three, with each variable in two or four rows, admits a pairing of each variable's occurrences whose graph on the rows has treewidth at most C log₂(2+N+S), where N is the length of its canonical CNF and S its shortest unrestricted resolution refutation in clause lines?",
+      "alternatives": [
+        "Can a short clause refutation of such a system always be explained by a graph of logarithmic treewidth after splitting four-occurrence variables into two edge variables?",
+        "Across this class, is the minimum treewidth over occurrence pairings bounded by a constant times the logarithm of the combined input and optimal proof lengths?"
+      ],
+      "domain": "Computer science - propositional proof complexity",
+      "motivation": "A graph Tseitin contradiction has a parity equation at each vertex and one variable per edge. Known resolution lower bounds there depend exponentially on treewidth. A fourth occurrence is the first new even degree for which there is a choice of how to pair equal occurrences.",
+      "presuppositions": [
+        "Equations are over F₂ with distinct variables within a row. Deleting any one row restores consistency. The canonical CNF has one clause for each forbidden local assignment.",
+        "A pairing joins two row vertices by an edge for every pair of occurrences of the same variable. Parallel edges are allowed. Four occurrences can be paired in any of three ways.",
+        "S counts lines in a DAG-like resolution refutation. N is the total literal count plus the number of clauses. The constants and logarithm are uniform across inputs."
+      ],
+      "depth": {
+        "object_test": "The answer would be a fact about the relationship between minimum refutation length and the smallest attainable treewidth in a sparse parity contradiction.",
+        "deletion_test": "Both minima range over explicitly defined finite combinatorial objects and survive the loss of all proof logs.",
+        "result": "Pass"
+      },
+      "bears_on": [
+        {
+          "problem": "OP-CS-PNP",
+          "relation": "method",
+          "how": "A low-width pairing gives a short graph refutation that can be projected back by identifying split variables. The converse would supply a structural certificate of short proofs and a target for proof search. Failure would expose a power of general clause reasoning that every fixed graph split misses. Finding short resolution proofs for arbitrary formulas is NP-hard."
+        }
+      ],
+      "derivation": "The resolution bound for graph Tseitin formulas suggests reversing the variable-splitting operation and asking which short proofs survive it.",
+      "possible_approach": "Compare cut structure across all pairings to the variables shared by derived parity constraints. Small row-minimal instances allow exact enumeration of pairings and may reveal where the two measures diverge.",
+      "sources": [
+        {
+          "id": "url:https://eccc.weizmann.ac.il/report/2026/332/",
+          "first_author": "Itsykson",
+          "year": 2026,
+          "title": "Resolution Is Automatable on Tseitin Formulas"
+        },
+        {
+          "id": "arxiv:1904.02991",
+          "first_author": "Atserias",
+          "year": 2019,
+          "title": "Automating Resolution is NP-Hard"
+        }
+      ]
+    },
+    "area": "Computer science - propositional proof complexity"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-PNP-1"
+  ],
+  "statement_sha256": "af69e3785cb5f9cfdf21c0b8436dbb81ba25200f40016b8fccbe9d37874c7cb0"
+}
