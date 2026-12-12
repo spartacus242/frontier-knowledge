@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-11-2-3",
+  "handle": "spartacus242",
+  "statement_sha256": "4b6bfc2df8f596b3b648c5a876f0e00fc945d4487179881180225cc3aa0a280f",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1904842,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A plant hydraulics researcher assessing whether a freezing conduit can lose dissolved gas to a neighbouring embolized vessel",
+    "text": "In the model, an advancing ice front concentrates dissolved gas in the remaining sap. The competition between freezing and diffusion sets the concentration profile in the liquid and affects the predicted probability of bubble formation. The authors allow solute to move across the conduit wall and explain that a wall that reflected solute would increase the predicted concentration. Equation 16 gives the concentration in the liquid ahead of the ice front. It does not specify a gas compartment across the wall, its pressure, or the rate at which such a compartment takes up gas. The paper separately discusses gas entering a water-filled conduit through a pit from an air-filled neighbour. That air-seeding mechanism leaves open the proposed transfer in the opposite direction."
+  },
+  "started": "2026-12-12T08:15:15Z",
+  "finished": "2026-12-12T08:17:14Z",
+  "maintainer_trial": true,
+  "access_route": "Open full article and PDF on the Frontiers in Plant Science publisher website, https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2012.00107/full.",
+  "locus": "Introduction, p. 1 (air seeding through pits); Materials and Methods, pp. 3–4, Eqs. 10–16 and Calculations (transport and boundary assumptions); Fig. 1; Discussion, p. 9 (adjacent conduits and ice-trapped gas).",
+  "opened": true,
+  "quote": "the cell walls do not form a barrier for solute diffusion out of the cells",
+  "finding": "Partly",
+  "note": "The paper calculates gas accumulation ahead of a moving ice front and discusses air seeding from a neighbouring conduit. Its one-dimensional calculation permits solute to diffuse out through the wall. It neither identifies the destination of that solute nor calculates uptake by a particular gas-filled neighbour.",
+  "citation": {
+    "id": "doi:10.3389/fpls.2012.00107",
+    "first_author": "Sevanto",
+    "year": 2012,
+    "title": "Freeze/Thaw-Induced Embolism: Probability of Critical Bubble Formation Depends on Speed of Ice Formation"
+  }
+}
