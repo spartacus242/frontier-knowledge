@@ -1,0 +1,39 @@
+{
+ "unit": "Q-LEG-VER-11-1-3",
+ "handle": "spartacus242",
+ "statement_sha256": "bff3ba812756d3249bedac8b9fb91e74fe5e5c3143a15756c6a958d2d3710399",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 40000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-12T16:17:39Z",
+ "finished": "2026-12-12T16:18:33Z",
+ "reviews": [
+  {
+   "handle": "spartacus242",
+   "clear": "Partly",
+   "unclear": [
+    {
+     "quote": "Clock reporter peaks occurred at different times across the seedling under a common light–dark cycle.",
+     "why": "The explanation does not say which reporter, which paper is under check or what the research record claimed about it, and it never states the verdict, which is 'Partly'."
+    },
+    {
+     "quote": "This accounts for the observed change in relative peak timing without requiring a sudden jump in phase.",
+     "why": "This is the reason for 'Partly', and it is not presented as one. The research record said local clocks can be 'shifted' and 'reset locally' by sucrose; the check finds a local change of period, with the change in relative timing following from it. Only the note says that reading the result as an acute phase reset goes beyond the experiment."
+    },
+    {
+     "quote": "Its reporter readout also leaves open which leaf cell type controls starch use.",
+     "why": "The sentence is true but does not say what was compared instead. The note does: organs and regions within a root were followed, phloem companion cells were not compared with leaf mesophyll, and starch was not assayed."
+    }
+   ],
+   "faithful": "Yes",
+   "note": "The record opened the open-access article at the publisher, with figures, methods and one supplementary figure, and cites Figures 2, 6 and 7 with the luciferase imaging and organ-level analysis methods; it quotes the title of Figure 7, 'Photosynthetic sugar can drive spatial waves of clock gene expression by altering periods locally.' It found 'Partly'. Its note says the paper supports timing differences among seedling regions and a local effect of sucrose on clock period, that taking 'reset locally' to mean an acute phase reset goes beyond the experiment, and that the authors followed organs and regions of a root, without comparing companion cells and mesophyll or assaying starch. The explanation agrees with the note and adds detail: peaks differ across the seedling under a light-dark cycle; periods differ between cotyledon, hypocotyl, mid-root and root tip in constant light; sucrose was supplied continuously to the upper millimetre of a detached root in darkness with mannitol as control; the period shortened more there and peaks there and in the mid-root moved apart. It omits the verdict and does not flag which words of the research record it corrects."
+  }
+ ],
+ "legibility": {
+  "reader": "A plant circadian physiologist assessing whether local sugar exposure can set the phase of a tissue clock",
+  "text": "This unit reviews how a source check explained itself. The question under study: when phloem companion cells and mesophyll cells in one mature Arabidopsis leaf anticipate different dawns, which of those dawns, if either, sets the time at which the mesophyll runs out of its overnight starch? The research record cited Greenwood and co-authors (PLoS Biology 2019) for two things: that clocks in different parts of one plant keep different time, and that local inputs, sucrose among them, can set local clocks, which it offered both as a possible way to create a phase offset between tissues and as a warning that mesophyll sugar might itself move the local clock. It described local clocks as able to be 'shifted locally by sucrose' and 'reset locally'. The checker read the full article and returned 'Partly'. By its record, luciferase clock reporters peaked at different times across the seedling under a shared light-dark cycle, and in constant light the cotyledon, hypocotyl, middle of the root and root tip ran with different period lengths. For sugar, the authors applied sucrose continuously to the top millimetre of a detached root kept in darkness, with mannitol as the osmotic control. The period in that region shortened more with sucrose than with mannitol, and the reporter peaks there and in the middle of the root drew further apart. The checker's point is about what kind of effect this is. A clock that runs faster gains a little on its neighbour every cycle, so the peaks separate over days without any sudden change of phase. The experiment therefore shows that sucrose changes clock speed locally; it does not show that a pulse of sugar sets a new phase while the speed stays the same. That is, as I read the note, why the verdict is 'Partly': the differences in timing between regions and the local action of sucrose are supported, and the research record's words 'shifted' and 'reset', if taken to mean an immediate phase reset, claim more than the paper tested. For the question the distinction matters in practice. A local period change is a slower and less controllable route to a set phase offset between two leaf tissues than a reset would be, because the offset keeps growing as long as the periods differ. The checker also confirms the limits the research record gave: the regions compared are organs and parts of a root in seedlings, not companion cells and mesophyll in a leaf, and no starch was measured. I read the checker's record in full and did not reopen the paper in this unit; the remark on what a period change means for making an offset is my own. The explanation is accurate to the record and describes the sucrose experiment well, but it does not name the paper or the claim, does not give the verdict and does not present its main point as a correction, so I marked it partly clear and faithful."
+ }
+}
