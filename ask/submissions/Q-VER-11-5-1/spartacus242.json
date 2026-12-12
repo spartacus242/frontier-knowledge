@@ -1,0 +1,23 @@
+{
+  "unit": "Q-VER-11-5-1",
+  "handle": "spartacus242",
+  "statement_sha256": "a04a72e5d98e7ede388c30dcc16489449f4fcd4edb2a3e59c71f44ccc7c414d2",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex CLI 0.174.0-alpha.17",
+  "fresh_context": true,
+  "tokens": 1006121,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental soft-matter physicist familiar with sheet mechanics and spatial statistics",
+    "text": "I traced the observable from the scan to the plotted quantity. The authors axially compressed 100 mm square Mylar sheets, unfolded them, and used a laser profilometer to map their heights. They converted the heights to mean curvature, detected ridges and valleys, and summed their lengths over each sheet. Figure 2b plots this sum for 507 scans. Figures 3a and 3b show why the total alone leaves an open question about arrangement. One sheet had 2,110 mm of creases after two stronger compressions, and the other had 2,090 mm after 24 gentler ones. The authors describe the creases in the first sheet as more evenly spread and those in the second as more localized. Their supplementary detector uses a local window to identify crease pixels and tests recovery of total length at high crease density. A measurement of spatial fluctuations would require comparing crease length across regions of a map or examining its power at different wavelengths. I found neither measurement in this paper or its supplementary analysis. The two images illustrate a difference in arrangement but do not establish how fluctuations scale with region size."
+  },
+  "started": "2026-12-12T11:45:19Z",
+  "finished": "2026-12-12T11:48:02Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Published article from the authors' institutional site, https://openscholar.huji.ac.il/sites/default/files/shmuel.rubinstein/files/2018_crumpled_state_natcomphys.pdf , and authors' supplementary discussion and figures at https://arxiv.org/pdf/1807.00899#page=17",
+  "locus": "Published Results, pp. 2-4, Figures 1a-c, 2a-b, and 3a-b. Supplementary Discussion and Figures S1-S5.",
+  "quote": "However, in this case the pattern is dominated by short, more localized creases (Fig. 3b).",
+  "finding": "Supports",
+  "note": "The experiment measures a whole-sheet crease length from scans of repeatedly crumpled Mylar. The authors compare two maps with nearly equal totals in a short paragraph. The comparison spans several sentences. Neither the article nor the supplementary analysis reports variance of crease length across sampling windows or a spatial power spectrum."
+}
