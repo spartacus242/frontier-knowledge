@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-5-1",
+  "handle": "spartacus242",
+  "statement_sha256": "cc403d1b3e6ac0e222570c0f52decbe0ab8b051d2ef2664732d576d4d8d75dd7",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T12:17:54Z",
+  "finished": "2026-12-13T12:18:41Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I traced the observable from the scan to the plotted quantity.",
+          "why": "The explanation opens with the method of the check and never says what was being checked or what the verdict was. The claim, from the research record, is that the paper establishes the material, the crease mapping and a whole-sheet total, describes spatial distribution only briefly for two examples, and reports no window variance or spectrum. The verdict is 'Supports'. A reader needs both before the details."
+        },
+        {
+          "quote": "Their supplementary detector uses a local window to identify crease pixels and tests recovery of total length at high crease density.",
+          "why": "It is not said why this matters. I take the point to be that the detection method was validated only for the total length, not for where creases lie, so a spatial statistic built on these maps would need its own validation; but that is my reading and the explanation should state its purpose. 'Supplementary detector' is also an odd phrase for the crease-detection procedure described in the supplement."
+        },
+        {
+          "quote": "One sheet had 2,110 mm of creases after two stronger compressions, and the other had 2,090 mm after 24 gentler ones.",
+          "why": "'Stronger' and 'gentler' are not quantified. The research record speaks of crumpling in a cylinder to set gaps and of a compaction ratio; the reader should be given the gap or compaction for each of the two sheets, since the comparison only works if the two protocols are known."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note, and is one of the more detailed in this series. It does not state the claim being checked or the verdict, and leaves the relevance of the detector validation unexplained."
+    }
+  ],
+  "legibility": {
+    "reader": "An experimental soft-matter physicist familiar with sheet mechanics and spatial statistics",
+    "text": "This unit checked one citation in the research record on a question about crumpled Mylar: in the uniform interior of a sheet that has been crumpled and reopened many times, does the variance of the total crease length inside a disk grow more slowly than the disk's area as the disk gets larger (that is, is the crease-length density hyperuniform)? The research record cited Gottesman and colleagues (2018) as the paper that establishes the material, the way creases are mapped, and the whole-sheet total crease length that the question takes as given. It added that the paper describes the spatial distribution only in a sentence, for two examples, and reports no variance across windows and no spectrum. The checker opened the published article from the authors' institutional site and the supplementary material on arXiv, and returned 'Supports'. It followed the measurement from scan to plot: 100 mm square Mylar sheets were compressed axially, unfolded, and their height mapped with a laser profilometer; heights were converted to mean curvature, ridges and valleys were detected, and their lengths summed over each sheet. Figure 2b plots that sum for 507 scans. So the quantity the paper reports is one number per sheet, as the research record said. On spatial arrangement, Figures 3a and 3b compare two sheets with nearly the same total, 2,110 mm after two stronger compressions and 2,090 mm after 24 gentler ones. The authors describe the creases of the first as more evenly spread and of the second as more localised; the quoted sentence is 'However, in this case the pattern is dominated by short, more localized creases (Fig. 3b).' The check notes that this comparison runs over several sentences of a short paragraph, a small correction to the research record's 'a sentence'. What is absent, confirmed from both article and supplement: no comparison of crease length across regions of a map, and no power spectrum. The two images show that sheets with equal totals can differ in arrangement, which is why the question is open, but they do not say how fluctuations scale with region size. The supplement's crease detection was tested for recovering total length at high crease density. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
