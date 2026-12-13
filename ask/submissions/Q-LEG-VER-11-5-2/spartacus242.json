@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-5-2",
+  "handle": "spartacus242",
+  "statement_sha256": "7df4a94423e2b8d547ec0c55056cf5b083e743c5a429249854ca54c67c57e4bf",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T14:17:49Z",
+  "finished": "2026-12-13T14:18:35Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I checked the wording about spatial homogeneity against the paragraph after Eq. (12).",
+          "why": "The reader has not been told whose wording this is or what it said. It is the research record's sentence that the authors say their model is independent of the spatial homogeneity of damage. The explanation never states that claim or the verdict 'Partly', so the correction that follows (the authors' remark is about an earlier empirical law for total new crease length, not about their fragmentation model) arrives without the thing it corrects."
+        },
+        {
+          "quote": "Testing whether lightly damaged regions catch up would require measuring local crease length in comparable patches across successive crumples.",
+          "why": "'Catch up' is introduced without preparation. The idea, from the research record, is that if larger facets break more often then less creased regions gain creases faster and damage evens out across the sheet. The explanation should state that proposed consequence before saying how it would be tested, and say that it is the research record's inference and not the paper's."
+        },
+        {
+          "quote": "The rate law in Eq. (4a) incorporates this dependence.",
+          "why": "The form of the dependence is not given. The research record says the breakup rate rises as the square root of facet area; the explanation neither confirms nor corrects that exponent, so the reader cannot tell whether that part of the research record was checked."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. The two-sheets example for why Eq. (1) carries no positions is clear. It does not state the claim being checked or the verdict, and uses 'catch up' without introducing the levelling idea."
+    }
+  ],
+  "legibility": {
+    "reader": "An experimental soft-matter physicist familiar with fragmentation kinetics",
+    "text": "This unit checked one citation in the research record on a question about crumpled Mylar: whether, in the uniform interior of a repeatedly crumpled sheet, the variance of crease length inside a disk grows more slowly than the disk's area. The research record cited Andrejevic and colleagues (2021) and said three things: the paper gives a mechanism that could even out damage, because larger facets break more often; it is a model of the distribution of facet sizes with no spatial coordinates; and the authors say the model is independent of the spatial homogeneity of damage. The checker opened the full article on PubMed Central and returned 'Partly'. A facet is a patch of sheet bounded by creases. Confirmed: Figure 2d compares facets before and after one more crumple and shows that a larger facet is more likely to split, and the rate law of Eq. (4a) builds that in. Also confirmed: the kinetic equation, Eq. (1), follows facets by area and fragmentation time only. Two sheets with the same set of facet areas, but with their large facets in different places, are the same object to this equation, so the model holds no positions. Qualified: the sentence about spatial homogeneity is real, 'the model is independent of the details of the crease network, such as the spatial homogeneity of damage across the sheet', but the check places it in the paragraph after Eq. (12), where the authors are discussing the earlier empirical law of Gottesman and colleagues. That law predicts how much total crease length one more crumple adds, given the existing total and the compaction imposed. So the remark concerns a whole-sheet total, and says nothing about where the new creases fall. The research record attached it to the fragmentation model in general, which reads more into it than the passage supports. The check also marks the 'evening out' as an inference: preferential breakup of large facets suggests a possible levelling mechanism, but the authors did not measure any spatial levelling. Testing it would mean measuring crease length in comparable patches of the same sheet over successive crumples. The check does not comment on the research record's square-root dependence of breakup rate on area. I did not reopen the paper; this explanation rests on the checker's record and on the research record it checked."
+  }
+}
