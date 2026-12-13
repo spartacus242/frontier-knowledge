@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-1-1",
+  "handle": "spartacus242",
+  "statement_sha256": "b3b60563d9ba350cd10ad3c7b2dd6e371d378c125f2cf2fc10f476568001d087",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T18:17:54Z",
+  "finished": "2026-12-13T18:18:40Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "A cord that curves and one that runs straight can contribute to the same bait-side coverage score.",
+          "why": "This is where the check qualifies the research record, and the explanation does not say so. The research record said the route to bait was straight over open soil, so that exit side, the side with more mycelium and the bait's bearing coincide. The check's note is that open soil allowed a direct route but the study scored coverage on each side and did not record where each cord left the block or whether its path was straight. Neither the claim nor the verdict 'Partly' is stated."
+        },
+        {
+          "quote": "Pre-bait images showed no initial preference, but all groups subsequently received bait and the bait side had more soil available.",
+          "why": "Two different limits are packed into one sentence without saying what each implies. 'All groups received bait' is the missing control without bait that the research record pointed to. 'The bait side had more soil available' is a new point: an asymmetry in the tray that could by itself produce more growth on that side. The reader should be told that the second is the checker's addition and where in the paper it is seen."
+        },
+        {
+          "quote": "Figure 1 shows how the authors divided each image through the original wood block.",
+          "why": "The explanation opens on a figure without saying what organism, what experiment or what was being scored. A reader needs first: a wood-decay fungus grows from a wood block across soil to a second block (the bait), the first block is then moved alone to fresh soil, and regrowth is scored as coverage on the half facing the old bait against the other half."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. Its closing two sentences state the upshot well. It does not describe the experiment before discussing its figures, and does not state the claim being checked or the verdict."
+    }
+  ],
+  "legibility": {
+    "reader": "A fungal ecologist interpreting directional regrowth experiments",
+    "text": "This unit checked one citation in the research record on a question about wood-decay fungi: when a fungus reaches food by a detour, does regrowth from its original block, once isolated, keep the bearing of the food after allowing for the direction in which the fungus left the block? The research record cited Fukasawa and colleagues (2020) as the study the question starts from. It said that in that study the route to the bait was straight over open soil, so the side the cords left from, the side with more mycelium and the bearing of the bait all coincide; that the effect was significant in two of 18 combinations; and that there was no control without bait. The checker opened the full article on PubMed Central and returned 'Partly'. In the experiment a fungus grew from a wood block across soil to a second block, the bait, and the first block was then moved to fresh soil. Each image was divided by a line through the original block, and fungal coverage on the former bait side was compared with the other side. Confirmed: Figure 6 tests which side regrew more, and two of the 18 planned combinations of block sizes showed a significant bias to the former bait side; two combinations had no regrowth to score. Across treatments, coverage on the bait side before transfer also predicted coverage after it. The authors' own summary is 'there was memory of the predominant direction in which the mycelium developed.' Confirmed too: every group received bait, so there is no bait-free control. Qualified: the research record's 'straight route' is more than the paper shows. The soil was open, so a direct route was possible, but the study measured coverage by side and did not record where each cord left the block or whether its path was straight; a curved cord and a straight one can give the same score. The coincidence of exit side and bait bearing is therefore plausible but not documented. The check adds that the bait side had more soil available, another reason that side might carry more growth. Its conclusion: the observations support persistence of a growth direction and leave unresolved what the former bait location itself contributes, which is the question's starting point. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
