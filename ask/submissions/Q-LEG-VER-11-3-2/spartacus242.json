@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-3-2",
+  "handle": "spartacus242",
+  "statement_sha256": "07d94d3f7b9e7c9019f1e1c0d361264f2724a6a888f084dd0935af9f8dc2bdb0",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T02:17:41Z",
+  "finished": "2026-12-13T02:18:26Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "Using that model as a baseline for a neighbour effect is a proposed application.",
+          "why": "The sentence does not say who proposed it. It was the research record, which called the model the natural null for the question; the paper's authors did not. Without that, a reader may think the paper itself suggests the use. The explanation also never states the claim under check or the verdict 'Partly', so the reader cannot tell this is where the research record falls short."
+        },
+        {
+          "quote": "Two observed contours therefore yielded many local estimates that share the same geometry.",
+          "why": "The consequence is left unstated. The record's note gives it: the local speeds are inferred from the same pair of contours and may be spatially correlated, so they are not independent measurements. The reader should be told that this matters for any test that treats nearby border points as separate observations."
+        },
+        {
+          "quote": "The researchers excluded 6,514 of 94,870 modeled points because their paths were involved in merging within or between foci.",
+          "why": "This is the fact that bears most directly on the question, and the explanation does not draw the link: the points removed are the ones where two margins meet, which is the region the question is about. The number of eyes and patients and the imaging method are also missing, so the reader cannot judge the size of the study."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. It describes the model well but does not state the claim being checked or the verdict, and leaves the reader to infer which points confirm the research record and which qualify it."
+    }
+  ],
+  "legibility": {
+    "reader": "A retinal imaging researcher choosing a comparison model for growth at a lesion border facing another focus of atrophy",
+    "text": "This unit checked one citation in the research record on a question about geographic atrophy: whether two facing lesion margins, away from the fovea, speed up as the strip of surviving retina between them narrows. The research record cited Moult and colleagues (2021) for a growth model that gives every point on a lesion margin its own speed, called that model the natural null for the question, and said plainly that it had read only the abstract and record page, where closeness to another lesion is not among the variables the speeds were conditioned on. The checker opened the full article on PubMed Central and returned 'Partly'. Confirmed from the full text: the authors traced atrophy borders on scans taken about a year apart and fitted a model that carries the first contour to the second by moving it outward, letting concave stretches advance faster than convex ones. Each retained margin point gets a speed, the length of its modelled path divided by the time between scans. The speeds were then averaged by kernel regression conditioned on four things, in the paper's words 'margin eccentricity, margin angle, growth angle, and fundus position'. Distance or orientation to a separate lesion is not one of them, so the research record's reading of the abstract holds for the whole paper. Three qualifications. First, using the model as a null for a neighbour effect is the research record's proposal; the authors did not test or suggest it. Second, the speeds are not independent measurements: all of them are inferred from one pair of contours through the same geometric model, so neighbouring points may be correlated. Third, the authors excluded 6,514 of 94,870 modelled points because their paths took part in merging within or between foci. Those are the places where margins meet, so the model as published gives no speed exactly where the question would need one closest to contact. (The link to the question in that last sentence is my reading, not the checker's.) I did not reopen the paper; this explanation rests on the checker's record and on the research record it checked."
+  }
+}
