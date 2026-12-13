@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-3-3",
+  "handle": "spartacus242",
+  "statement_sha256": "4dfe0a9c4846b6b204c840c6c07f20d475cb3b26d36e3a2c16cb6a4fa17c8055",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T04:17:32Z",
+  "finished": "2026-12-13T04:18:17Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "To account for the extra border length in multifocal eyes, the authors divided the multifocal radius by the square root of two.",
+          "why": "This is the correction to the research record, and the explanation does not present it as one. The research record said the difference disappeared 'once total perimeter was accounted for'; the check found that perimeter was not measured in any eye and the adjustment was one fixed theoretical factor. The explanation never states the claim under check or the verdict 'Partly', so the reader cannot see that this sentence is why the verdict is not full support."
+        },
+        {
+          "quote": "The resulting curves aligned, supporting perimeter as a possible explanation.",
+          "why": "'Curves' are not introduced: curves of what against what. From the record's locus they appear to be effective radius over time for the two groups, but the explanation should say so. 'Aligned' also carries no measure of how closely, and the reader is not told whether the paper gives one."
+        },
+        {
+          "quote": "Across 12 studies, the pooled effective radius grew by 0.199 mm/year in multifocal eyes and 0.136 mm/year in unifocal eyes.",
+          "why": "The research record's figure was 'about 46% faster' and the note speaks of a '46.3% contrast', but the explanation gives only the two rates and leaves the reader to divide them to see that the figure is confirmed. The number of eyes behind the pooled rates is also missing."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. Its account of the square-root-of-two rescaling is the clearest part. It does not state the claim being checked or the verdict, and gives the two rates without the 46% figure the research record used."
+    }
+  ],
+  "legibility": {
+    "reader": "A retinal imaging researcher evaluating whether proximity between lesions alters the speed of the facing borders",
+    "text": "This unit checked one citation in the research record on a question about geographic atrophy: whether two facing lesion margins, away from the fovea, speed up as the retina between them narrows. The research record cited the meta-analysis by Shen and colleagues (2020) as bearing on the null expectation. It said that multifocal atrophy grew about 46% faster than unifocal atrophy, that the difference disappeared once total perimeter was accounted for, that this is what independently advancing fronts would predict, and that a whole-eye average can neither show nor exclude a local excess in narrow bridges. The checker opened the full author manuscript on PubMed Central and returned 'Partly'. Confirmed: across 12 studies the pooled effective radius grew by 0.199 mm per year in multifocal eyes and 0.136 mm per year in unifocal eyes, a contrast of 46.3%. The effective radius is the radius of a circle with the same area as all the lesions of an eye taken together, so it is a whole-eye quantity. Also confirmed: no analysis looked at a strip of retina between two lesions, and pooled area cannot say whether a short stretch of border facing a neighbour moves faster than the rest. The authors' own words on the limit are that they 'were unable to investigate the impact of variations in configurations.' Qualified: 'accounted for' overstates what was done. Perimeter was not measured in any eye. The authors lacked lesion counts and shape factors for individual eyes, so they divided the multifocal radius by the square root of two, the factor by which two equal circles have more perimeter than one circle of the same total area. After that single theoretical rescaling the two groups' curves overlapped. The result is therefore consistent with more border advancing at the same average speed, and the authors offer perimeter as a possible explanation, but it rests on an idealised two-lesion geometry and not on measured border lengths. The check located this in the results figures on effective-radius growth and rescaling, the discussion figure on the idealised perimeter ratio, and the limitations section. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
