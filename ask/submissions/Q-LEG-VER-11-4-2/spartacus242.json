@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-4-2",
+  "handle": "spartacus242",
+  "statement_sha256": "ea7f8c8121ccbde1fadedcd355742ef7d98691549316c09b5199f0e720b6325a",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T08:17:52Z",
+  "finished": "2026-12-13T08:18:37Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "The study was observational, and the report does not establish that every participant remained untreated between visits.",
+          "why": "This is one of the two corrections to the research record, which called the study 'a prospective, untreated cohort', and the explanation does not say it is a correction. The claim under check and the verdict 'Partly' are never stated. The second correction in the record's note, that the paper alone cannot rank other study designs and so cannot back the label 'the nearest in design', is missing from the explanation altogether."
+        },
+        {
+          "quote": "An increase for one finger could reflect enlargement of an existing cord or the appearance of a separate nodule.",
+          "why": "It is not clear whether this is something the paper says or the checker's own reasoning about the area measure. The reader should be told which, because it decides whether the paper could in principle be re-analysed for new foci or whether the published figures simply do not separate the two cases."
+        },
+        {
+          "quote": "Joint angles measured with a goniometer describe loss of extension, and interview responses describe vibration exposure.",
+          "why": "Vibration exposure appears without any earlier mention and without saying why it is relevant. It seems to be listed as the nearest thing to a mechanical variable in the study, to show that none of them is tissue strain, but the explanation leaves that step to the reader. The paper's summary measure of extension deficit, 'TPED' in the record's quote, is also not named or expanded."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's locus and note as far as it goes. It omits the note's last point about ranking study designs, and does not state the claim being checked or the verdict."
+    }
+  ],
+  "legibility": {
+    "reader": "A hand surgeon or biomechanist assessing whether local strain predicts the first appearance of a Dupuytren nodule",
+    "text": "This unit checked one citation in the research record on a question about Dupuytren's disease: whether new nodules in a ray next to a diseased finger start where the diseased finger strains the shared fascia. The research record cited Lanting and colleagues (2016) as the nearest study in design. It described a prospective, untreated cohort of 247 participants with primary disease examined every three to six months, with the surface area of nodules and cords and the passive extension deficit recorded per finger, and said the study records the amount of disease per finger and not mapped sites, has no mechanical measurement, and does not report where new disease first appears. The checker opened the publisher's PDF from the University of Groningen repository and returned 'Partly'. Confirmed: 247 participants were followed with visits three to six months apart. Round nodules were measured with a loop and the area of other lesions was estimated from their dimensions; joint angles were taken with a goniometer. Results are given per finger ray; the quoted sentence is 'Table 2 shows the median surface area and TPED per ray for measurements 1 to 4.' Also confirmed: nothing in the study measures strain in the tissue (the goniometer gives loss of extension, and vibration exposure was only asked about at interview), and the published per-finger areas do not show where in the palm a new focus arose. A rise in one finger's area could be an existing cord enlarging or a separate nodule appearing; the figures do not distinguish them. Qualified, on two points. First, 'untreated': the authors describe a natural-course cohort, but the report does not document that every participant stayed untreated through follow-up, so the word is stronger than the source. Second, 'the nearest in design': one paper cannot establish its own rank among study designs, so that label is the researcher's judgement. For the question this means the cohort shows that per-finger follow-up at short intervals is feasible, and that the two things the question needs, a map of where each new nodule appears and a measure of strain at that place beforehand, were not collected. That last sentence is my summary, not the checker's. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
