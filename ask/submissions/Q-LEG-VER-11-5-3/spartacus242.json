@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-5-3",
+  "handle": "spartacus242",
+  "statement_sha256": "7581632a4dee98891708fde854c2d4a0a9dd6b7b4c80f32b837e24cfbc07c13a",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T16:17:46Z",
+  "finished": "2026-12-13T16:18:31Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I checked which cells the authors colored in Fig. 9.",
+          "why": "The explanation starts inside the check without saying what was being checked or the verdict. The research record said this paper notes that small cells group with small and large with large, that it concerns paper crumpled once by hand, and that it does not measure ridge length in windows of growing size; the verdict is 'Partly'. A reader also needs to be told why it matters which cells are coloured: the grouping is observed for Voronoi cells, a geometric construction, and not for the physical facets."
+        },
+        {
+          "quote": "These distinctions support the narrower description of the experiment and leave the ranking against other studies outside the evidence supplied by this source.",
+          "why": "'The narrower description' and 'the ranking' are not identified. From the note, the narrower description is that the paper analyses the ridge network and individual link lengths with no windowed total, and the ranking is the research record's label 'the nearest study of spatial arrangement'. The explanation also drops a point the note makes: the paper gives no explicit count of crumpling cycles, so 'crumpled once' is consistent with the procedure but not stated."
+        },
+        {
+          "quote": "Figure 8 gives area distributions for both constructions.",
+          "why": "'Both constructions' has only one antecedent in the text, the Voronoi cell. The second, the physical facet bounded by ridges, is mentioned only in passing in the sentence before ('can cross a physical facet') and is never defined as a construction the authors measured."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note, except that it leaves out the note's point about the missing cycle count. It does not state the claim being checked or the verdict, and its last sentence refers to things it has not named."
+    }
+  ],
+  "legibility": {
+    "reader": "An experimental physicist studying sheet mechanics and spatial statistics",
+    "text": "This unit checked one citation in the research record on a question about crumpled Mylar: whether the variance of crease length inside a disk grows more slowly than the disk's area. The research record cited Andresen and colleagues (2007), a study of hand-crumpled paper scanned by laser profilometry, as the nearest study of how ridges are arranged in space. It said the paper notes that small cells group with small and large with large, that it concerns paper crumpled once by hand and treats the pattern as a network, and that it does not measure ridge length in windows of growing size. The checker opened the full paper on arXiv (version 2) and returned 'Partly'. Confirmed: the paper analyses the ridges as a network. Figures 2 and 3 concern the lengths of individual links between ridge intersections, and Figure 11 uses height profiles to characterise roughness. Neither adds up all ridge length inside a sampling window and follows that sum as the window grows, so the statistic the question asks about is absent, as the research record said. The grouping remark is also there; the caption of Figure 9 reads 'There is a clear trend for sections of small (large) size to group with other small (large) sized sections.' Qualified, on three points. First, the cells in Figure 9 are Voronoi cells: each ridge intersection is given the region of points closer to it than to any other intersection. Such a cell is a geometric construction whose boundary can cut across a physical facet (a patch bounded by ridges). The paper measures both, and Figure 8 gives area distributions for both, but the grouping is observed for the Voronoi cells, and only by eye on four maps; no numerical correlation between neighbouring cell areas is reported. The research record's plain word 'cells' hides that. Second, 'crumpled once': the procedure describes crumpling each sheet by hand and unfolding it, which fits a single cycle, but the paper states no cycle count. Third, 'the nearest study' is a comparison across the literature that one paper cannot confirm. I did not reopen the paper; this explanation rests on the checker's record and on the research record it checked."
+  }
+}
