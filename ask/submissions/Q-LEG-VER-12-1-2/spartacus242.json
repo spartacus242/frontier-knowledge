@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-1-2",
+  "handle": "spartacus242",
+  "statement_sha256": "69c2c5946beb7a52384beee400d3eefa69b6a9f7cb3d89e64379ec4514ba7a48",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T20:17:51Z",
+  "finished": "2026-12-13T20:18:37Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "Both P. velutina observations lay near one, leaving too few observations to draw a conclusion for that treatment.",
+          "why": "This sentence is the main correction to the research record, which said the directional effect was 'absent in P. velutina', and the explanation does not say so. Two late-bait blocks that both regrew almost wholly on the bait side point the other way from 'absent', and the note concludes the study cannot establish absence across conditions. The claim and the verdict 'Partly' are never stated. 'Near one' also needs its unit: a fraction of new growth of about 1.0 on the former bait side."
+        },
+        {
+          "quote": "Each species was represented by one strain.",
+          "why": "The sentence stands alone with no consequence drawn. I take it to mean that the contrast between the two fungi is a contrast between two strains and may not hold for the species; the note's phrase 'for the strains tested' suggests the same. The explanation should say this. The research record also listed three cord-forming fungi, and the explanation does not say what happened to the third."
+        },
+        {
+          "quote": "The design therefore leaves a preference for the former connection side indistinguishable from a response to the bearing of the former bait.",
+          "why": "The conclusion is right but the step before it is compressed. The reader needs to be told that with one bait placed at the colony margin on open soil, the side where the cords connected and the compass bearing of the bait are the same half of the image, which is why a two-half score cannot separate them. The research record's stronger wording, 'a straight route', is what this replaces, and that is not said."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. It gives numbers and the measure, which helps. It does not state the claim being checked or the verdict, and leaves the one-strain remark and the late-treatment result without their consequence."
+    }
+  ],
+  "legibility": {
+    "reader": "A fungal ecologist comparing evidence for directional regrowth",
+    "text": "This unit checked one citation in the research record on a question about wood-decay fungi: when a fungus reaches food by a detour, does regrowth from its original block keep the bearing of the food after allowing for the direction in which it left the block? The research record cited Fukasawa and Kaga's follow-up (2021) as a replication attempt of the directional effect. It said the effect was present in Pholiota brunnescens and absent in Phanerochaete velutina, and that the route was again straight, with no separation of exit direction from bait bearing. The checker opened the full article on the publisher's site and returned 'Partly'. The measure, in Figure 6a, is the fraction of new growth on the side of the original wood block that had faced the bait, scored seven days after the block was moved to fresh soil; 0.5 means no preference. Confirmed for the early treatment, where bait was added on day 14 with ten blocks per fungus: Pholiota brunnescens favoured the former bait side (p below 0.01; the paper's words are 'The hyphal coverage ratio of the bait-side of the P. brunnescens inoculum was significantly larger than 0.5'), while Phanerochaete velutina showed no detectable preference. So the contrast the research record reported is there. Qualified, in three ways. First, 'absent' is too strong for P. velutina. In the late treatment, bait added on day 98, only two blocks per fungus regrew, and both P. velutina blocks had nearly all their new growth on the former bait side. Two blocks decide nothing, but they do not support absence either; the study shows no detectable effect in one condition, not absence across conditions. Second, each fungus was one strain, so the contrast is between two strains. Third, 'a straight route' is not documented: Figure 1 shows a single bait at the colony margin on open soil, and scoring two halves of an image gives a side preference but no exit angle for any cord. The research record's last point is confirmed in substance: this design cannot tell a preference for the side where the fungus had been connected from a response to the bearing of the bait, which is the distinction the question asks for. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
