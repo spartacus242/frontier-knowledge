@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-4-1",
+  "handle": "spartacus242",
+  "statement_sha256": "3474cbac765a773c5fbc6fafe253436a95b508118ded1bcef1cfdbfd13cad963",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T06:17:33Z",
+  "finished": "2026-12-13T06:18:17Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "The paper also shows sheets affected by Dupuytren's disease during surgery, including one continuous with a digital cord.",
+          "why": "This is the one place where the check corrects the research record, and the explanation does not say so. The research record called the paper 'anatomy of normal hands'; the check found that it also includes operative observations of diseased sheets. Without the claim under check or the verdict 'Partly' being stated, a reader cannot tell that this sentence is the reason the verdict is not full support."
+        },
+        {
+          "quote": "They traced two fibrous sheets that meet just beyond the point where the common digital artery divides.",
+          "why": "The sheets are not named. The paper's term, given in its title and in the record's quote as 'PSS', is the palmodigital spiralling sheet, and a hand surgeon would look for that name. The sentence also does not say that the two sheets belong to the two neighbouring fingers, which is the point of the finding."
+        },
+        {
+          "quote": "Three additional preserved hands allowed the authors to observe how sheet tension changed as finger joints moved.",
+          "why": "The sentence does not say what was observed or how: which joints, in which direction tension rose, and whether tension was judged by eye or measured. That matters here because the question is about strain, and the record's note says strain transmission to a neighbour was not measured."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. It reads easily but omits the paper's name for the structure, and does not state the claim being checked or the verdict."
+    }
+  ],
+  "legibility": {
+    "reader": "A hand surgeon evaluating whether fascial continuity could account for disease appearing in an adjacent finger",
+    "text": "This unit checked one citation in the research record on a question about Dupuytren's disease: whether new nodules in a ray next to a diseased finger start at the place where the diseased finger strains the shared fascia. The research record cited Malsagova and colleagues (2019) as the source for a physical connection between neighbouring rays. It said the paper describes the fascial fibres at the junction of palm and finger and where those of adjacent fingers meet, that it is anatomy of normal hands, and that no strain was transmitted from a diseased ray and no nodule was followed. The checker opened the full article (publisher version, from the University of Groningen repository) and returned 'Partly'. Confirmed: in 13 fresh-frozen hands without signs of the disease the authors dissected the middle and ring fingers and traced a fibrous sheet for each finger, which the paper names the palmodigital spiralling sheet. The sheets of two neighbouring fingers meet just beyond the division of the common digital artery; in the paper's words they 'converge, run together for a short distance, and diverge again', each then attaching to its own finger. Three further preserved hands were used to watch how tension in the sheet changed as the finger joints were moved. So the anatomical continuity between adjacent fingers that the research record relied on is directly supported. Also confirmed: the authors did not measure strain passing from a diseased finger to its neighbour, and did not follow the formation of any new nodule. Qualified: the paper is not only normal anatomy. It also shows sheets affected by the disease at operation, including one continuous with a cord in the finger, and its discussion relates the junction of the two sheets to cords that span two fingers. The research record's phrase 'anatomy of normal hands' therefore understates the paper, though its own comparator line does mention cords found at operation. What the source leaves open is the question itself: an anatomical route exists, but whether loading a diseased finger strains the neighbour through it, and whether such strain comes before a nodule, is not addressed. I did not reopen the paper; this explanation rests on the checker's record and on the research record it checked."
+  }
+}
