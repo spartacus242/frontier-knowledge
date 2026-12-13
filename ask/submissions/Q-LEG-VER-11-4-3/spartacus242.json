@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-4-3",
+  "handle": "spartacus242",
+  "statement_sha256": "2b6428e693a917ce6996f3358e6c812c37a24964f9b07ba2ff38d3ad021920dd",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T10:17:32Z",
+  "finished": "2026-12-13T10:18:19Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "On increasing the load, the nodule cells showed a broader change in expression of matrix-remodeling enzymes than either comparison group.",
+          "why": "'A broader change' is not defined: more enzymes changing, larger changes, or both, and in which direction. The enzymes are not named either; the paper's title speaks of MMP-mediated remodelling, and a reader would expect to be told which metalloproteinases or inhibitors moved. As written the sentence cannot be checked against the paper's figures."
+        },
+        {
+          "quote": "In collagen gels, all three groups increased contraction when the applied load fell.",
+          "why": "The apparatus and the size of the load change are not given. The record's locus names a tension culture force monitor; the explanation should say that the cells sit in a gel held under measured tension, and that 'load fell' means the experimenters reduced that tension. Without this a hand surgeon cannot picture what 'unloading' corresponds to in a hand."
+        },
+        {
+          "quote": "The experiment establishes that cells from existing lesions can change how they contract and remodel their surroundings in response to mechanical load.",
+          "why": "This is the claim that was checked, with the verdict 'Supports', but the explanation says neither. The reader is not told that the research record made exactly this limited claim, nor that the research record had read only the abstract and the check now confirms it from the full text. 'Establishes' is also strong for one in-vitro study; the note's word is 'supports'."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. Its last sentence, on why wrist control tissue and existing lesions leave the question open, is clear. It does not state the claim being checked or the verdict, and 'a broader change' is too vague to verify."
+    }
+  ],
+  "legibility": {
+    "reader": "A hand surgeon assessing whether mechanical loading can initiate Dupuytren disease at a particular site",
+    "text": "This unit checked one citation in the research record on a question about Dupuytren's disease: whether new nodules in a ray next to a diseased finger start where the diseased finger strains the shared fascia. The research record cited Verhoekx and colleagues (2013) for the biological half of that mechanism. It said the study shows that cells from diseased tissue respond to load, that the cells already come from nodules, so whether load starts disease in normal fascia, and where, is outside the study, and it stated that it had read only the repository record and abstract. The checker opened the full article (Journal of Orthopaedic Research, pages 328 to 334, from the Dupuytren Research Group archive) and returned 'Supports'. From the full text: cells were grown from Dupuytren nodules and cords removed at operation, and control cells from the flexor retinaculum, a ligament at the wrist, of patients without the disease. The cells were seeded in collagen gels in a tension culture force monitor, a device that holds the gel under tension and records the force the cells generate. When the applied load was reduced, in the paper's words 'All three cell types responded to this reduction in load by significantly increasing cellular contraction'. When the load was increased, the nodule cells changed their expression of matrix-remodelling enzymes more broadly than the cord or control cells did. So the research record's limited claim holds, and it holds on the full text and not only on the abstract. The check adds two details the research record did not have. Both nodules and cords supplied the disease-derived cells, so the comparison is among three sources. And the control tissue is from the wrist, not from normal palmar fascia, so the study has no cells from the tissue in which a new nodule would actually arise. The limit the research record stated is confirmed: every diseased sample came from an established lesion, and nothing in the experiment follows normal fascia to see when or where a nodule forms. The study supports 'diseased cells sense load'; it is silent on 'load starts disease at a given place'. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
