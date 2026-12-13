@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-11-3-1",
+  "handle": "spartacus242",
+  "statement_sha256": "6941d508acd97ef25729e46b84fcb666b45240f8f4b9e9da2ff963a1b06c44a1",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-13T00:17:35Z",
+  "finished": "2026-12-13T00:18:28Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "Where two margins merged, the intervening border disappeared and there was no follow-up pixel from which to measure its advance.",
+          "why": "This is the point on which the verdict 'Partly' turns, but the explanation does not say so, and never states the claim under check or the verdict. The research record said merged regions were treated as unmeasurable and removed in a sensitivity analysis. The check's note says something slightly different: a merged interface gave no local rate already in the primary analysis, as a consequence of the measurement, and the sensitivity analysis removed whole eyes. The reader needs that contrast spelled out."
+        },
+        {
+          "quote": "For the sensitivity analysis they repeated the comparison by distance from the fovea after excluding eyes with merging margins (66 eyes) or nonlinear growth (eight eyes).",
+          "why": "The sentence does not say that the unit excluded is the whole eye, not the merged region, which is the correction to the research record. 'Nonlinear growth' is not defined; with only two visits one year apart a reader will ask how nonlinearity was judged, and the explanation does not say what the paper means by it."
+        },
+        {
+          "quote": "None of those variables identifies whether an individual border segment faces another lesion.",
+          "why": "This confirms part of the research record (a border facing another lesion was not a variable), but the explanation does not tell the reader it is a confirmation. It also leaves out the last sentence of the record's note, that the paper alone cannot establish its rank among other methods, which answers the research record's label 'the nearest in method'."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's locus, quote and note. It describes the study's method accurately but never states the claim being checked or the verdict, and it omits the note's point about the paper's rank among methods."
+    }
+  ],
+  "legibility": {
+    "reader": "A retinal imaging researcher evaluating whether a neighbouring lesion affects local geographic atrophy expansion",
+    "text": "This unit checked one citation in the research record on a question about geographic atrophy, the patchy loss of outer retina in late age-related macular degeneration. The question asks whether, when two lesions lie close together away from the fovea, their two facing margins advance faster as the strip of surviving retina between them narrows. The research record cited Shen and colleagues (2021) as the nearest study in method and said: multifocal eyes were included by taking the union of the lesions; regions where margins merged were treated as unmeasurable and removed in a sensitivity analysis; and whether a border faces another lesion was not a variable. The checker opened the full article on PubMed Central and the journal PDF and returned 'Partly'. According to its record, the study aligned colour photographs taken one year apart for 237 eyes, combined into one mask per visit the lesions present at both visits in multifocal eyes, and measured for each border pixel at follow-up the shortest distance back to the baseline border. Confirmed: lesions were combined, and no analysis classified a border segment by whether it faced another lesion; the variables examined were distance from the fovea, macular quadrant and whether the eye was multifocal. Qualified, in two ways. First, where two margins merged during the year there is no follow-up border pixel left between them, so that interface gave no local rate in the primary analysis already; this follows from how the rate is measured and is not a separate decision to remove a region. Second, the sensitivity analysis removed whole eyes, 66 with merging margins and eight with nonlinear growth, and then repeated the comparison by distance from the fovea; border expansion still increased with distance from the fovea. The quoted words are 'after removing eyes with GA margins that merged or had nonlinear growth.' Finally, the check says the paper alone cannot establish its rank among other methods, so the research record's label 'the nearest in method' is the researcher's judgement and not something this source can support. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
