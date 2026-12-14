@@ -1,0 +1,127 @@
+{
+ "unit": "Q-RES-12-3",
+ "handle": "spartacus242",
+ "statement_sha256": "087c8477cd0f925eaf434c3e2563f79254f57f18630e9e333693414f1401e450",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 130000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-14T08:17:34Z",
+ "finished": "2026-12-14T08:19:27Z",
+ "gate0": {
+  "canonical": "In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft?",
+  "presuppositions": [
+   "Angioid streaks behave mechanically as cracks in a brittle layer, so that a new streak can change the load on the membrane beside it.",
+   "The appearance of a streak can be dated on serial images, and a separate new break can be told apart from an extension, a branch or an older break that was not visible before.",
+   "Separate, roughly parallel breaks beside an existing streak occur often enough, in enough eyes, for a rate to be estimated.",
+   "Matched comparison strips in the same eye exist, with similar distance from the optic disc, calcification and image quality."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the eye in this disease: whether one break in calcified Bruch's membrane changes where the next break forms.",
+   "deletion_test": "Yes. The membrane breaks where it breaks whether or not anyone images or maps it.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "A registered series of images per eye in which each new streak is dated. Before later events are judged, strips of intact membrane are defined beside the new shaft and at matched places in the same eye. The measure is the rate of separate new breaks, within a stated distance and angle of parallel, per area of intact membrane and time, in the flank strips after onset, against the same strips before onset and the matched strips, with elongation and branching scored apart. A lower rate in the flanks that appears only after onset and fades with distance answers yes. An equal rate, or a deficit already present before onset, answers no or points to a fixed spatial pattern.",
+  "presupposition_status": "(1) Assumed, not tested. The clinical literature describes streaks as crack-like breaks of a calcified, brittle membrane (the Cureus case report states it; Risseeuw and colleagues write that streaks are believed to result from mechanical stress). I found no mechanical model or measurement of load near a streak. (2) Partly supported. Risseeuw and colleagues identified lengthening and new or branching streaks between visits on near-infrared and other images, but grouped new and branching together and graded only the longest streak. Marchese and colleagues saw undulations become breaks on tomography, which suggests a break can precede its visibility as a streak. (3) Doubtful; the main risk. In 156 eyes over 254 patient-years, new or branching streaks appeared in 12 eyes. Separate parallel breaks beside a dated new streak would be a subset of an already small number. (4) Not examined in what I read."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Risseeuw \"The Natural History of Bruch's Membrane Calcification in Pseudoxanthoma Elasticum\" Ophthalmology Science",
+    "returned": "the article in PMC, index records of it, and a 2024 Ophthalmology Science paper on Bruch's membrane calcification (not opened)"
+   },
+   {
+    "query": "Marchese \"Optical coherence tomography analysis of evolution of Bruch's membrane features in angioid streaks\" Eye 2017",
+    "returned": "the record in the Catanzaro university repository, PubMed, and several later papers on angioid streaks imaging (not opened)"
+   },
+   {
+    "query": "angioid streaks spatial distribution parallel streaks spacing biomechanics Bruch's membrane fracture stress shielding crack pattern",
+    "returned": "general reference pages on angioid streaks and a 2024 review on diagnosis and management (none opened); nothing on spacing or shielding by title"
+   },
+   {
+    "query": "angioid streaks longitudinal progression new streaks incidence length increase pseudoxanthoma elasticum near-infrared reflectance follow-up",
+    "returned": "Risseeuw 2021 again, a registered study on progression of changes in pseudoxanthoma elasticum (not opened), an epidemiology cohort, and the Utrecht record of Risseeuw 2020 on streak extent and macular degeneration"
+   },
+   {
+    "query": "finite element model angioid streaks Bruch's membrane calcification brittle fracture stress optic nerve head extraocular muscles traction",
+    "returned": "papers on the mechanics of the Bruch's membrane-choroid complex and of the optic nerve head, and theses on eye models (none opened); none on angioid streaks by title"
+   },
+   {
+    "query": "angioid streaks automated segmentation quantification longitudinal registration deep learning pseudoxanthoma elasticum",
+    "returned": "Risseeuw 2021 again, papers on choroidal thickness, and a 2021 case report in Cureus; no tool for segmenting streaks found by title"
+   },
+   {
+    "query": "crack spacing stress shadow parallel cracks brittle film on compliant substrate minimum spacing shielding biological tissue Bruch's membrane",
+    "returned": "materials papers and patents on cracking of thin films and a review of fracture patterns (none opened); nothing applying crack spacing to Bruch's membrane by title"
+   },
+   {
+    "query": "do new angioid streaks form adjacent or parallel to existing streaks? pattern radial circumferential interconnecting peripapillary ring morphology classification",
+    "returned": "reference pages, the record of Mansour 1993 'Evolution of angioid streaks', and papers already seen"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1016/j.xops.2020.100001",
+     "first_author": "Risseeuw",
+     "year": 2021,
+     "title": "The Natural History of Bruch’s Membrane Calcification in Pseudoxanthoma Elasticum"
+    },
+    "unit_of_analysis": "120 patients under 50 years with pseudoxanthoma elasticum; 156 eyes of 78 patients followed for a median of 41 months",
+    "endpoint": "length of the longest angioid streak by zone of distance from the optic disc, and whether streaks lengthened or new or branching streaks appeared",
+    "comparator": "age groups, and first against last visit",
+    "estimand": "how calcification and streaks advance with age and over follow-up",
+    "difference": "In my judgement the nearest longitudinal data. Streaks lengthened in 27 of 156 eyes and new or branching streaks appeared in 12, over 254 patient-years. Only the longest streak per eye was graded; new and branching streaks were counted together; and where a new streak lay relative to existing ones was not analysed."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1038/eye.2017.112",
+     "first_author": "Marchese",
+     "year": 2017,
+     "title": "Optical coherence tomography analysis of evolution of Bruch’s membrane features in angioid streaks"
+    },
+    "unit_of_analysis": "32 eyes of 16 patients with angioid streaks and earlier optical coherence tomography scans at least 3 months old",
+    "endpoint": "undulations and breaks of Bruch's membrane on tomography, and their change",
+    "comparator": "earlier against current scans",
+    "estimand": "whether undulations precede breaks, and where new vessels grow",
+    "difference": "It shows that a precursor of a break can be seen: undulations progressed to breaks in 5 eyes. It concerns the step from undulation to break at one place, mostly near the optic nerve head, not the effect of one break on the chance of another beside it. I read the repository abstract, not the full text."
+   },
+   {
+    "citation": {
+     "id": "doi:10.7759/cureus.15720",
+     "first_author": "Mandura",
+     "year": 2021,
+     "title": "Angioid Streaks in Pseudoxanthoma Elasticum"
+    },
+    "unit_of_analysis": "one 27-year-old woman, seen once",
+    "endpoint": "description of the fundus",
+    "comparator": "none",
+    "estimand": "none; a case report with a summary of the accepted mechanism",
+    "difference": "The weakest of the three, included because no closer third source was found. It states the mechanical premise the candidate rests on, streaks as crack-like dehiscence of a calcified and brittle membrane, and describes a network branching radially from the optic disc. It has no follow-up and no spatial measurement."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "A yes would mean that existing streaks shape where the membrane fails next, so that a map of streaks carries information about future breaks and about where new vessels may later grow. A no would leave distance from the disc and calcification as the main guides.",
+  "audience": "Retinal specialists who follow patients with pseudoxanthoma elasticum, and researchers in the mechanics of the eye.",
+  "fecundity": "The same registered data would give the rate of elongation at streak tips, the spacing of streaks, and whether breaks cluster with undulations, none of which I found measured.",
+  "anchoring": "Anchored in two clinical studies that document new, branching and lengthening streaks and the progression of undulations to breaks."
+ },
+ "solving_method": {
+  "method": "Pool and register serial near-infrared and tomography images from several centres, date each new break, and compare rates of separate parallel breaks in predefined flank strips with matched strips in the same eye, before and after onset.",
+  "needs": "Image archives from centres that follow these patients over years, agreement on definitions of a separate parallel break, graders blind to the hypothesis, and enough eyes to yield events.",
+  "first_result": "A count of how many dated new streaks, and how many later separate breaks near them, the existing archives contain; this decides whether the comparison is feasible.",
+  "ai_progress": "partly",
+  "ai_progress_note": "Image registration and detection of new breaks are tasks an AI system could do if given the archives; the archives are clinical data not available to it, and the judgement of events needs clinical graders."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "An ophthalmologist who knows retinal imaging but not fracture mechanics",
+  "text": "Angioid streaks are breaks in Bruch's membrane, a thin layer beneath the retina. In pseudoxanthoma elasticum the membrane calcifies and becomes brittle, and streaks spread outward from the optic disc. The question borrows an idea from the fracture of brittle layers: once a crack opens, the material on either side of it is partly unloaded, so a second crack running alongside is less likely there for a time. It asks whether a new streak lowers the later rate of separate, roughly parallel breaks right beside its shaft, compared with matched places in the same eye and with the same strips before the streak appeared. I ran eight searches and opened six pages. The nearest longitudinal study is by Risseeuw and colleagues (2021): 156 eyes followed for a median of 41 months, 254 patient-years in all. Streaks lengthened in 27 eyes and new or branching streaks appeared in 12. Only the longest streak in each eye was graded, new and branching streaks were counted as one category, and the position of a new streak relative to old ones was not examined. Marchese and colleagues (2017, abstract only) saw undulations of the membrane turn into breaks in 5 of 32 eyes, which concerns how one break begins. A 2021 case report states the usual mechanical account, a crack-like split in a brittle membrane, without measurement. A cross-sectional study by Risseeuw (2020) graded streak extent by distance from the disc in 301 patients, and the abstract of Mansour's 1993 review of photographs of 111 subjects says streaks grow in length and width; neither page gave a spatial analysis, and I did not have a DOI for either from what I read, so they are not listed as priors. I found no study of the spacing of streaks, no mechanical model of streak formation, and no analysis of where a new break falls relative to an existing one. Novelty is High on that basis, with the limit that eight searches cannot show absence. The main risk is the number of events. If new or branching streaks appear in about 12 eyes per 254 patient-years, and separate parallel breaks beside a dated new streak are a small part of those, a single centre will see very few. The candidate's own method, pooling registered images across centres, is the way to get enough, and the first thing to learn is how many qualifying events existing archives hold. A second risk is detection: a streak may exist on tomography before it shows on reflectance images, so 'new' may mean 'newly visible'. I recommend Proceed with those two cautions. An AI system could help with image registration and event detection if archives were made available; it cannot produce the answer from published text."
+ }
+}
