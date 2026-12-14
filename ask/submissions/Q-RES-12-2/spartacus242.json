@@ -1,0 +1,127 @@
+{
+ "unit": "Q-RES-12-2",
+ "handle": "spartacus242",
+ "statement_sha256": "459dd4e230b99ed76e4e34632dd9aa79b9ae6cfaeb30ed8740d4ecd2a63717f7",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 140000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-14T00:17:31Z",
+ "finished": "2026-12-14T00:20:05Z",
+ "gate0": {
+  "canonical": "Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster?",
+  "presuppositions": [
+   "A Hydra tissue ring with no defect in its actin fibre orientation, and no surviving head organizer, can be made, kept alive and imaged over its whole surface.",
+   "A Wnt3 signal can be applied to one region for a limited time and then removed, so that later organizer activity is the tissue's own.",
+   "Lasting head-organizer activity can be shown by a functional test, such as recruitment of host cells into a second axis after grafting, without the test itself creating an aster or a wound response that explains the result.",
+   "Asters can be detected reliably enough that 'no detectable aster' has a stated lower limit of size and lifetime."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about regenerating animal tissue: whether the instructive organizer state can be established before the muscle fibres form a radial focus.",
+   "deletion_test": "Yes. The tissue acquires organizer function before, with or after the aster whether or not anyone images the fibres or performs a graft.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "Defect-free rings, imaged continuously over the whole surface with a fibre label, receive a local Wnt3 stimulus for a fixed time and are then washed. In the intact ring, native Wnt3 expression at the stimulated patch is followed after washout. Patches taken during a verified aster-free interval are grafted to a marked host at a fixed position, beside sham-treated patches and patches with an established aster; the measure is the share of host-derived tissue in any second axis, with the donor's fibres followed through the transfer. Persistent native Wnt3 and host recruitment from aster-free patches, above sham, answers yes. If every patch that induces has formed an aster first, or only patches with asters induce, the answer is no at the resolution tested.",
+  "presupposition_status": "(1) Supported in part. Ravichandran and colleagues report toroids with no actin defects that kept their shape for 60 hours and did not regenerate; the number of such toroids is not given in what I read, and whether they retain any organizer tissue was not tested. (2) Not established. In Ferenc and colleagues Wnt3 came from a constitutive transgene expressed across the ectoderm; in the Perros preprint a Wnt-activating drug was applied to the whole tissue continuously, with lethality at the higher dose; I saw no local or washed-out stimulus in what I read. (3) Supported for the assay, open for the confound. Grafting with marked hosts distinguishes induction from self-differentiation (the Development organizer page), and Ferenc and colleagues used grafts of Wnt3-overexpressing tissue; none of the sources tracked fibres through a graft. (4) Partly supported. Fibre defects are imaged routinely in these papers; a stated detection limit for a small or short-lived aster was not seen in what I read."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Ravichandran \"Topology changes of Hydra define actin orientation defects as organizers of morphogenesis\" Science Advances 2025",
+    "returned": "the article on PubMed and PMC, its bioRxiv preprint, the Geneva repository copy, and Maroudas-Sacks 2021 in Nature Physics"
+   },
+   {
+    "query": "Hydra regeneration Wnt3 head organizer establishment precedes +1 aster topological defect actin fibres timing",
+    "returned": "Maroudas-Sacks 2025 on strain focusing (PMC and bioRxiv), Ravichandran 2025, a 2022 Scientific Reports paper and an eScholarship thesis (last two not opened)"
+   },
+   {
+    "query": "Hydra tissue toroid ring defect-free regeneration failure Wnt alsterpaullone rescue organizer",
+    "returned": "Ravichandran 2025, Ferenc 2021 in PMC, Ferenc's Basel dissertation and several Development papers on the organizer (not opened); no report of Wnt activation in a toroid"
+   },
+   {
+    "query": "Hydra head organizer transplantation assay time course acquisition of inductive capacity regenerating tip hours after bisection MacWilliams",
+    "returned": "the Development page 'Characterization of the head organizer in hydra', older PNAS and Munich repository papers (not opened)"
+   },
+   {
+    "query": "Hydra regeneration live Wnt3 reporter and actin fiber +1 defect simultaneous imaging which appears first",
+    "returned": "papers on axis polarity under constraints and in tissue fragments (not opened) and the bioRxiv preprint 'Wnt signaling modulates tissue mechanics, actin order, and regeneration in Hydra vulgaris'; nothing found by title that images both together in regenerating tissue"
+   },
+   {
+    "query": "Broun Bode 2002 \"Characterization of the head organizer in hydra\" Development organizer formation time after decapitation inductive capacity",
+    "returned": "the Development article page and the 2005 paper 'Formation of the head organizer in hydra involves the canonical Wnt pathway' (second not opened)"
+   },
+   {
+    "query": "Hydra transient Wnt activation alsterpaullone pulse washout ectopic organizer persistence body column graft secondary axis",
+    "returned": "the 2005 Development paper, a 2011 PMC paper on Wnt in Hydra, a 2024 preprint on the Wnt/beta-catenin/TCF/Sp5/Zic4 network and a 2014 paper on induction of a secondary axis (none opened)"
+   },
+   {
+    "query": "Hydra aster topological defect necessary for head formation? head forms without +1 defect, organizer independent of actin nematic order",
+    "returned": "Ravichandran 2025 again, the 2020 preprint of Maroudas-Sacks 2021, and an arXiv review 'Actin driven morphogenesis in hydra' (not opened)"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.1126/sciadv.adr9855",
+     "first_author": "Ravichandran",
+     "year": 2025,
+     "title": "Topology changes of Hydra define actin orientation defects as organizers of morphogenesis"
+    },
+    "unit_of_analysis": "regenerating Hydra tissue compressed under agarose, forming spheroids and toroids with or without defects in the actin fibre orientation",
+    "endpoint": "whether the tissue regenerates a head and foot, and the pattern of actin fibre defects",
+    "comparator": "toroids without defects against toroids and spheroids with defects",
+    "estimand": "whether defects in actin orientation are needed for regeneration",
+    "difference": "It supplies the defect-free ring the candidate needs: toroids with no actin defects kept their shape for 60 hours and did not regenerate. In what I read it reports no Wnt stimulation of a toroid, no Wnt3 or organizer marker in defect-free toroids, no grafting, and no timing of Wnt3 against aster formation; the authors write that how the defects are coupled to the Wnt organizer remains to be explored."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1126/sciadv.abj6897",
+     "first_author": "Ferenc",
+     "year": 2021,
+     "title": "Mechanical oscillations orchestrate axial patterning through Wnt activation in Hydra"
+    },
+    "unit_of_analysis": "regenerating Hydra tissue spheroids in normal and isotonic medium, wild type and Wnt3-overexpressing",
+    "endpoint": "Wnt3 reporter expression and head regeneration; ectopic heads after grafting",
+    "comparator": "inflating against non-inflating spheroids, and Wnt3-overexpressing against control tissue",
+    "estimand": "whether stretching is needed to sustain Wnt3 and whether Wnt3 alone suffices for the organizer",
+    "difference": "It shows the biochemical half: Wnt3 overexpression lets spheroids regenerate without inflation, and grafted Wnt3-overexpressing body-column tissue induces ectopic heads in wild-type hosts. The Wnt3 supply was a constitutive transgene, not a transient or local signal, the tissue was a spheroid, and actin fibre defects were not examined."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1242/dev.204514",
+     "first_author": "Maroudas-Sacks",
+     "year": 2025,
+     "title": "Mechanical strain focusing at topological defect sites in regenerating Hydra"
+    },
+    "unit_of_analysis": "regenerating Hydra tissue spheroids imaged with a fluorescent actin label during the first day",
+    "endpoint": "cell-area strain during stretching events, rupture sites, and the formation of actin foci and defects",
+    "comparator": "actin foci against the rest of the tissue; a Wnt inhibitor and isotonic medium against untreated",
+    "estimand": "where strain concentrates and how that relates to the future head site",
+    "difference": "In my judgement the nearest on ordering. It proposes a loop in which strain at actin foci raises a morphogen that in turn stabilises the aster, and says neither is simply upstream of the other. The morphogen is modelled, not measured, during regeneration; Wnt expression was shown only in mature animals; and no organizer assay by grafting was done. I read the bioRxiv preprint of this article, not the journal version."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "A yes would separate two requirements that current work treats together: committing tissue to the organizer state, and building the fibre focus that the head then forms around. A no would support the view that the aster, or the strain it focuses, is part of how the organizer state is fixed.",
+  "audience": "Developmental biologists working on Hydra regeneration and axis formation, and physicists modelling tissues as active nematic materials.",
+  "fecundity": "The same design asks the converse (an aster without organizer activity), the minimum duration of signal for commitment, and whether the ordering differs between head and foot.",
+  "anchoring": "Anchored in three recent papers: defect-free toroids that fail to regenerate, Wnt3 overexpression rescuing regeneration without inflation, and a proposed loop between strain focusing and signalling."
+ },
+ "solving_method": {
+  "method": "Live imaging of the fibre field over the whole ring combined with a local, time-limited Wnt3 stimulus, a reporter of native Wnt3, and grafting to marked hosts with sham and aster-bearing controls.",
+  "needs": "A Hydra laboratory with a fibre-labelled line and a Wnt3 reporter line, the compression method that yields defect-free toroids, a way to deliver Wnt3 locally and remove it, and grafting skill.",
+  "first_result": "Whether a local stimulus on a defect-free ring produces native Wnt3 expression that outlasts washout while no aster is detected at that patch.",
+  "ai_progress": "no",
+  "ai_progress_note": "The answer depends on new experiments on living tissue; an AI system can help with design and image analysis only."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A developmental biologist who knows regeneration but does not work on Hydra",
+  "text": "The question is about freshwater Hydra, a small animal that can regrow a head from a piece of its body. Two things mark the place where a new head forms. One is biochemical: a small group of cells, the head organizer, that makes the signal Wnt3 and can instruct neighbouring tissue to build a head axis; the classical test is to graft the tissue into another animal and see whether host cells are recruited into a second axis. The other is structural: the muscle fibres of the body wall run in parallel, and at the head they converge on a point, an aster. The question asks which comes first: can a patch of tissue become a lasting organizer after a short Wnt3 signal while its fibres still show no aster? I ran eight searches and opened five sources. Three matter most. Ravichandran and colleagues (2025) made ring-shaped pieces of tissue (toroids); those with no fibre defects kept their shape for 60 hours and did not regenerate. That gives the question its starting material, but the paper, in what I read, does not stimulate Wnt in a toroid, does not look for Wnt3 in defect-free toroids and does no grafting; its authors say the link between the defects and the Wnt organizer remains to be explored. Ferenc and colleagues (2021) showed that tissue overexpressing Wnt3 regenerates even when it cannot inflate, and that such tissue grafted into a normal animal induces heads; but the Wnt3 was permanently switched on in the whole outer layer, the tissue was a sphere, and fibres were not examined. Maroudas-Sacks and colleagues (2025, read as preprint) propose that strain at fibre foci and a head signal reinforce each other, with neither simply first; the signal there is modelled, not measured. I also opened a 2025 preprint (first author Perros) that bathes tissue spheres continuously in a Wnt-activating drug and measures stiffness and fibre order, with no washout, no aster timing and no grafts; and a Development article page on the head organizer, reached by searching for Broun and Bode 2002, which describes the grafting test with marked hosts. That page did not display its own title or authors, so I do not cite it as a prior. I found no study that applies a transient Wnt signal to a defect-free ring, and none that tests organizer activity by grafting while tracking the fibres. Novelty is High on that basis, with the usual limit that eight searches cannot prove absence. I recommend Proceed, with three cautions. Defect-free toroids are reported as rare products of compression, and their number is not given in what I read. No source I read shows a local, temporary Wnt3 stimulus in Hydra; the drug and the transgene used so far act everywhere and continuously. And cutting a graft from the ring wounds it, which may itself create a fibre defect; the candidate's own test names this risk. The answer needs laboratory work; an AI system cannot make progress on it beyond design."
+ }
+}
