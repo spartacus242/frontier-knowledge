@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-4-1",
+  "handle": "spartacus242",
+  "statement_sha256": "91f0a2596b1a03141eb2d5342bd0a2d76c9942dd08c61e48ffee491ffc9b524f",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex desktop, with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 1890929,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A vascular physiologist familiar with laser-Doppler measurements of finger perfusion",
+    "text": "The primary Raynaud's result appears in the text on page 45. Figures 1 and 2 compare healthy participants with patients who had scleroderma. I checked the primary cases against the cooling protocol because a prolonged reduction alone cannot establish that a second stimulus can switch flow back. The investigators held the room at 24 °C and recorded the response after cooling. The relevant reference level was each patient's own flow before cooling. The anesthetic control on page 44 tested reflexes in a healthy finger. The observations therefore document slow recovery over a limited interval and leave open whether flow could be switched between two persistent states under the same conditions."
+  },
+  "started": "2026-12-14T16:46:29Z",
+  "finished": "2026-12-14T16:48:36Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read the full five-page scan in the publisher's Acta Dermato-Venereologica archive, https://medicaljournalssweden.se/actadv/article/download/7841/11317.",
+  "locus": "Page 44, Materials and Methods, Experimental conditions and Experimental protocol 1 and 2c. Page 45, Results, paragraph beginning 'In 2 patients'.",
+  "quote": "During an observation period of 20 min, no tendency to return to previous blood flow levels was observed.",
+  "finding": "Supports",
+  "note": "In two patients with primary Raynaud's and persistently cold hands, fingertip flow showed no tendency to regain its pre-cooling level during 20 minutes after direct cooling. Indirect cooling reduced flow to 20% of baseline, with no separate recovery duration given. The cooling experiment describes neither an active warming pulse nor a sham after cooling.",
+  "citation": {
+    "id": "doi:10.2340/00015555634347",
+    "first_author": "Kristensen",
+    "year": 1983,
+    "title": "Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon"
+  }
+}
