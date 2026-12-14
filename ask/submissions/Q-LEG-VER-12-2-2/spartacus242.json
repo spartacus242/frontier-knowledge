@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-2-2",
+  "handle": "spartacus242",
+  "statement_sha256": "6698e287b034ad2486841206b8d1f981d1d5a9ad8b7ba297ac8364660466db02",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T04:17:29Z",
+  "finished": "2026-12-14T04:18:16Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "The location of the Wnt3 source matters here.",
+          "why": "This opens the one correction to the research record, and the reader is not told that. The research record said the Wnt3 supply was 'not a transient or local signal' and that 'the tissue was a spheroid', as if that held for the whole paper. The check finds this true of the rescue experiment but not of the graft, where a ring of transgenic tissue sat at one place in a normal host. The verdict 'Partly' is never stated, so a reader may take 'Both observations support the research record' as the conclusion."
+        },
+        {
+          "quote": "Figure 6D asks a different question.",
+          "why": "The question is not said. From the following sentence it is whether tissue that makes Wnt3 can induce a head when placed in a normal animal, as opposed to whether Wnt3 lets a spheroid regenerate without inflation. The result is also given without its numbers, which the note has: 13 of 14 Wnt3 grafts showed an ectopic head at day 5, and all 14 control grafts were assimilated."
+        },
+        {
+          "quote": "The paper therefore supplies evidence about a sustained local source in the transplant assay while leaving open the effects of a brief Wnt3 signal.",
+          "why": "'Local' is carrying a qualification the note makes and the explanation drops: the authors did not measure how far the transgenic Wnt3 reached in the host. The source was placed locally; the range of its signal is unknown. The sentence should also say that 'sustained' is because the transgene is always on, which is why nothing here bears on a transient stimulus."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note, and separates the two experiments well. It does not state the verdict, gives no counts for the graft result, and drops the note's caveat that the spatial range of the grafted Wnt3 was not measured."
+    }
+  ],
+  "legibility": {
+    "reader": "A developmental biologist assessing what these experiments establish about Wnt3 and Hydra head regeneration",
+    "text": "This unit checked one citation in the research record on a question about Hydra regeneration: can a region of a tissue ring become a lasting head organizer after a transient Wnt3 signal while its muscle fibres still show no aster? The research record cited Ferenc and colleagues (2021) for the biochemical half. It said that Wnt3 overexpression lets spheroids regenerate without inflation, that grafted Wnt3-overexpressing body-column tissue induces ectopic heads in normal hosts, and, as limits, that the Wnt3 came from a constitutive transgene and was not a transient or local signal, that the tissue was a spheroid, and that actin fibre defects were not examined. The checker opened the article in the PubMed Central archive, including the full-text XML, Figure 6 and the supplementary captions, and returned 'Partly'. Both main results are confirmed. In the rescue experiment, spheroids made from a line that expresses Wnt3 throughout the outer tissue layer regenerated in isotonic medium, which suppresses the usual cycles of inflation; the score there is the emergence of tentacles (Fig. 6G). In the separate graft experiment, a ring of body column from that line was placed between the two halves of a normal animal, in the paper's words 'thus sandwiching the transplant between the host body halves'. At day 5, 13 of 14 Wnt3 grafts showed an ectopic head and all 14 control grafts had been absorbed into the host (Fig. 6D). Qualified: the research record's limits were written as if they covered both experiments. 'Not local' and 'a spheroid' describe the rescue experiment only. In the graft the transgenic tissue occupied one place in the host, so the source of extra Wnt3 was localised, although the authors did not measure how far its signal spread. What remains true of both is that the supply was sustained, since the transgene is always on; neither experiment gave a short pulse of Wnt3. Also confirmed: neither experiment tracked defects in the orientation of actin fibres; the discussion only cites earlier work on them. For the question, this paper therefore shows that a sustained, localised Wnt3 source can induce a head, and says nothing about a brief signal or about asters. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
