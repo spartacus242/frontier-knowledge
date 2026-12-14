@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-5-2",
+  "handle": "spartacus242",
+  "statement_sha256": "bbd3d4c05815c412cc881f6520652d37050852da7817e501570b1a14d389440e",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex desktop with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 3433646,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental fluid dynamicist studying helicity in localized turbulence",
+    "text": "Helicity density is the dot product of the local velocity and vorticity. Its integral over a blob can be small even when there are substantial regions of both signs. I checked the two quantities separately. In main Fig. 5b, two arrangements of four right-handed and four left-handed rings supply zero nominal helicity per injection cycle. The authors integrate over a sphere of radius 60 mm and plot the result against forcing phase. Both balanced curves lie near zero. The experiment has finite spatial resolution, so the plot supports approximate cancellation. Supplementary Fig. 47a shows how cancellation can occur in a different configuration. The blob driven by eight planar rings contains patches of both signs. Fig. 47b shows predominantly negative helicity in a shell for eight left-handed rings. These are maps of the time-averaged local density. I found no such map for the four-plus-four case. The supplement's two-point velocity correlations do not establish a two-point correlation of helicity density. I also found no time series measuring the growth of an established blob after injection ceased. The single-collision observations track outgoing rings, and the concluding discussion proposes decay and the influence of helicity as research topics without explicitly linking them."
+  },
+  "started": "2026-12-14T23:16:36Z",
+  "finished": "2026-12-14T23:22:45Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Published Nature Physics article via the authors' copy at https://irvinelab.uchicago.edu/papers/s41567-023-02052-0.pdf and the publisher's final Supplementary Information at https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41567-023-02052-0/MediaObjects/41567_2023_2052_MOESM1_ESM.pdf",
+  "locus": "Main Fig. 5b and concluding paragraph, p. 1198. Supplementary Information, section XI B, Fig. 47a,b (printed p. 71), section XI B.1 and Fig. 48. See also supplementary section VII A for the two-point velocity correlations and main Fig. 2 for the forcing protocol.",
+  "quote": "Temporally averaged helicity fields of the non-helical and helical turbulent blobs respectively",
+  "finding": "Partly",
+  "note": "Supplementary Fig. 47a,b explicitly maps local helicity density in driven blobs made with eight planar or eight left-handed rings. Neither map is for the balanced mixture. Two four-right/four-left configurations have nominally zero net input per cycle and measured blob helicity near zero in Fig. 5b. I found no two-point helicity-density correlation or measurement of spreading after forcing stops. The conclusion lists decay away from boundaries and the role of helicity in turbulence as separate research directions.",
+  "citation": {
+    "id": "doi:10.1038/s41567-023-02052-0",
+    "first_author": "Matsuzawa",
+    "year": 2023,
+    "title": "Creation of an isolated turbulent blob fed by vortex rings"
+  }
+}
