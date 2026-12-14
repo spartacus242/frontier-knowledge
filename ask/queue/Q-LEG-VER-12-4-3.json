@@ -1,0 +1,25 @@
+{
+  "id": "Q-LEG-VER-12-4-3",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Verify a source: Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular d",
+  "statement": "Read the records of unit Q-VER-12-4-3 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Open doi:10.1007/s10787-025-01792-0 (Fardoun 2025, \"Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular dysfunction\") and check whether it says what research unit Q-RES-12-4 says it says.",
+  "inputs": {
+    "reviewed_unit": "Q-VER-12-4-3",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-VER-12-4-3/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-12",
+      "Q-RES-12-4"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-VER-12-4-3"
+  ],
+  "statement_sha256": "9fc3d856d91202bbe5b404bcb24a8b554570bd7eb4a7b2971f3debab62c0bd09"
+}
