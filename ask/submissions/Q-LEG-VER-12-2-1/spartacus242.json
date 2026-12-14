@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-2-1",
+  "handle": "spartacus242",
+  "statement_sha256": "3e6ed88a94726d5e1759c6fcddbde67be968c42b5805c0ff327aab70a7933a42",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T02:17:32Z",
+  "finished": "2026-12-14T02:18:26Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I checked which tissues each observation came from.",
+          "why": "The explanation begins with the method and gives the claim only in its last sentence, without restating it. A reader should be told first what the research record said: that toroids with no actin defects kept their shape for 60 hours and did not regenerate, and that the paper reports no Wnt stimulation of a toroid, no Wnt3 or organizer marker in defect-free toroids, no grafting and no timing of Wnt3 against aster formation."
+        },
+        {
+          "quote": "That is the basis for the 60-hour claim.",
+          "why": "The claim has not been stated at this point, so 'the 60-hour claim' has nothing to refer to. The explanation also leaves out two details from the record's note that a reader would want here: the 60 hours are counted from release of compression, and the defect-free rings later disintegrated before day 12 after dissection, so 'did not regenerate' ends in the death of the tissue, not in a stable ring."
+        },
+        {
+          "quote": "The Wnt3 result in supplementary Figure S1D comes from a different group of animals.",
+          "why": "'A different group of animals' is not identified until the next sentence, and then only as animals with 'additional heads'. The note is plainer: the Wnt3 RNA was measured in the extra heads of two-headed animals. The explanation should also say what 'ring' and 'defect-free' mean for this paper, a torus of tissue whose actin fibres show no orientation defect, since the term toroid never appears."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note and states its verdict in its last sentence. It refers to a claim it has not yet stated, and omits the later disintegration of the rings and the starting point of the 60 hours."
+    }
+  ],
+  "legibility": {
+    "reader": "A developmental biologist studying actin organization and head regeneration in Hydra",
+    "text": "This unit checked one citation in the research record on a question about Hydra regeneration: can a region of a tissue ring become a lasting head organizer after a transient Wnt3 signal while its muscle fibres still show no aster? The research record cited Ravichandran and colleagues (2025) as the source of the defect-free ring the question needs. It said that toroids (rings of tissue) with no defects in the orientation of their actin fibres kept their shape for 60 hours and did not regenerate, and that, in what the researcher read, the paper reports no Wnt stimulation of a toroid, no Wnt3 or organizer marker in defect-free toroids, no grafting, and no timing of Wnt3 against aster formation; the authors leave the coupling between the defects and the Wnt organizer open. The checker opened the published article on PubMed Central, its full-text XML, and the captions of the supplementary figures and movies, and returned 'Supports'. It sorted each observation by the tissue it came from. Figure 3D shows the orientation of actin fibres around the ring. Figure 3E and movie S8 follow the ring after compression is released: in the paper's words, 'The toroids retained their shape over 60 hours after release and did not break symmetry in their actin order nor regenerate'. The 60 hours run from release of compression. The check adds that these rings later disintegrated before day 12 after dissection. On Wnt3, the only measurement in the paper is in supplementary Figure S1D, and it is from other animals: Wnt3 RNA was detected in the additional heads of two-headed animals, to confirm that those heads had fully differentiated. That says nothing about whether Wnt3 was present in a defect-free ring, or whether it appears before an aster. The check went through paper and supplement and found none of the four things the research record said were absent: Wnt stimulation of a toroid, an organizer marker in defect-free rings, a graft, or a comparison of Wnt3 onset with aster formation. The discussion states that the coupling to the Wnt organizer is left open. So the research record's 'not seen in what I read' is upgraded by this check to 'not in the paper or its supplement', and Wnt activity in defect-free rings remains undetermined. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
