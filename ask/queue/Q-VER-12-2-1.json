@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-2-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Topology changes of Hydra define actin orientation defects as organizers of morp",
+  "statement": "Open doi:10.1126/sciadv.adr9855 (Ravichandran 2025, \"Topology changes of Hydra define actin orientation defects as organizers of morphogenesis\") and check whether it says what research unit Q-RES-12-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1126/sciadv.adr9855",
+      "first_author": "Ravichandran",
+      "year": 2025,
+      "title": "Topology changes of Hydra define actin orientation defects as organizers of morphogenesis"
+    },
+    "claim_in_record": "It supplies the defect-free ring the candidate needs: toroids with no actin defects kept their shape for 60 hours and did not regenerate. In what I read it reports no Wnt stimulation of a toroid, no Wnt3 or organizer marker in defect-free toroids, no grafting, and no timing of Wnt3 against aster formation; the authors write that how the defects are coupled to the Wnt organizer remains to be explored.",
+    "research_unit": "Q-RES-12-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-2"
+  ],
+  "statement_sha256": "df60990a9227b4bb7d298d5fce44254e491295973ea5162ac47530c6f6b0b709"
+}

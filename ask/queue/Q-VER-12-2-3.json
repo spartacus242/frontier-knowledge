@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-2-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Mechanical strain focusing at topological defect sites in regenerating Hydra",
+  "statement": "Open doi:10.1242/dev.204514 (Maroudas-Sacks 2025, \"Mechanical strain focusing at topological defect sites in regenerating Hydra\") and check whether it says what research unit Q-RES-12-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1242/dev.204514",
+      "first_author": "Maroudas-Sacks",
+      "year": 2025,
+      "title": "Mechanical strain focusing at topological defect sites in regenerating Hydra"
+    },
+    "claim_in_record": "In my judgement the nearest on ordering. It proposes a loop in which strain at actin foci raises a morphogen that in turn stabilises the aster, and says neither is simply upstream of the other. The morphogen is modelled, not measured, during regeneration; Wnt expression was shown only in mature animals; and no organizer assay by grafting was done. I read the bioRxiv preprint of this article, not the journal version.",
+    "research_unit": "Q-RES-12-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-2"
+  ],
+  "statement_sha256": "197fed27354fe904642749e68a15d327133111f1c1a6cfc99d5787990e8ba985"
+}

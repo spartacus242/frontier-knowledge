@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-2-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Mechanical oscillations orchestrate axial patterning through Wnt activation in H",
+  "statement": "Open doi:10.1126/sciadv.abj6897 (Ferenc 2021, \"Mechanical oscillations orchestrate axial patterning through Wnt activation in Hydra\") and check whether it says what research unit Q-RES-12-2 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1126/sciadv.abj6897",
+      "first_author": "Ferenc",
+      "year": 2021,
+      "title": "Mechanical oscillations orchestrate axial patterning through Wnt activation in Hydra"
+    },
+    "claim_in_record": "It shows the biochemical half: Wnt3 overexpression lets spheroids regenerate without inflation, and grafted Wnt3-overexpressing body-column tissue induces ectopic heads in wild-type hosts. The Wnt3 supply was a constitutive transgene, not a transient or local signal, the tissue was a spheroid, and actin fibre defects were not examined.",
+    "research_unit": "Q-RES-12-2"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-2"
+  ],
+  "statement_sha256": "5386e20ea8d542f93693807c9a38a1a76d8971e40f7992ff0832088069ecdbce"
+}

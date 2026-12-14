@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-12-2",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer ",
+  "statement": "Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster?",
+  "inputs": {
+    "research_unit": "Q-RES-12-2"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12",
+    "Q-RES-12-2"
+  ],
+  "statement_sha256": "459dd4e230b99ed76e4e34632dd9aa79b9ae6cfaeb30ed8740d4ecd2a63717f7"
+}
