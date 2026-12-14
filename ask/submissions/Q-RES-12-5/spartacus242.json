@@ -1,0 +1,127 @@
+{
+  "unit": "Q-RES-12-5",
+  "handle": "spartacus242",
+  "statement_sha256": "a7295fd8412b79f138ca213d4c862064028c55b620eb722264fb00fc3c9f1ab3",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 130000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T22:17:45Z",
+  "finished": "2026-12-14T22:19:54Z",
+  "gate0": {
+    "canonical": "When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy field and characteristic eddy size?",
+    "presuppositions": [
+      "Two isolated patches with zero net helicity can be prepared so that regions of like-sign helicity density extend over measurably different distances at switch-off.",
+      "The patches can be matched in energy profile, integral scale, anisotropy, mean flow and net impulse closely enough that a difference in outward energy flux is not explained by those.",
+      "Helicity density and its two-point covariance can be measured in three dimensions with resolved vorticity.",
+      "There is an interval after the last rings arrive and before the walls matter in which transport and dissipation can be separated."
+    ],
+    "depth": {
+      "object_test": "The answer would be a fact about fluid motion: whether the spatial arrangement of handedness, at zero total, changes how fast turbulent energy moves into still fluid.",
+      "deletion_test": "Yes. A turbulent patch spreads and decays at some rate whether or not anyone measures it or has a closure model for it.",
+      "result": "Pass"
+    }
+  },
+  "gate1": {
+    "what_counts_as_an_answer": "Two or more ensembles of patches, in a tank or in simulation, with net helicity indistinguishable from zero and a measured difference in the correlation range of helicity density at comparable rms amplitude, matched in radial energy profile and integral scale. The radial energy flux and energy profiles after switch-off, with dissipation estimated independently, then show whether the transport coefficient fitted in one ensemble predicts the other without refitting. A flux difference beyond the uncertainty answers yes for that regime; a matched null bounds the effect; failure to produce distinct helicity correlations leaves the question open.",
+    "presupposition_status": "(1) Unproven. Matsuzawa and colleagues (2023) made two balanced mixtures of left- and right-handed rings, but in what I read only total helicity was measured, so whether the fluid keeps different helicity patterns is not shown. (2) Partly supported: the same group matched blob energy and size across ring sets under forcing; matching of spectra and anisotropy across the two mixtures was not seen in what I read. (3) Unproven in experiment: the 2023 paper says its vorticity was not fully resolved, and the 2026 paper uses planar velocimetry. It is available in simulation. (4) Supported: the 2026 paper describes an expansion stage before the blob reaches the walls."
+  },
+  "gate2": {
+    "queries": [
+      {
+        "query": "Matsuzawa Irvine \"blob of turbulence\" nonlinear diffusion decay spreading quiescent fluid",
+        "returned": "the arXiv versions of the 2026 spreading paper (2505.22737), institutional records and two university news pages"
+      },
+      {
+        "query": "helicity effect on turbulent diffusion of kinetic energy inhomogeneous turbulence spreading front helical vs non-helical",
+        "returned": "papers on helicity and turbulent diffusivity of scalars and magnetic fields (Brandenburg and colleagues), Inagaki and Hamba on pressure diffusion, Yokoi and Brandenburg on inhomogeneous helicity; none on a spreading non-rotating patch"
+      },
+      {
+        "query": "zero net helicity turbulence helicity correlation length energy transfer \"helicity fluctuations\" spatial scale decay",
+        "returned": "papers on the joint cascade of energy and helicity in homogeneous turbulence, on decay in rotating flows, and on turbulence with zero and nonzero helicity; none on real-space spreading"
+      },
+      {
+        "query": "turbulent patch spreading quiescent fluid oscillating grid helicity inhomogeneous helical turbulence energy flux Yokoi",
+        "returned": "Yokoi and Brandenburg (arXiv 1511.08983), Inagaki and Hamba (arXiv 1805.10849), and related rotating-turbulence papers"
+      },
+      {
+        "query": "Matsuzawa \"Creation of an isolated turbulent blob fed by vortex rings\" helicity ring arrangement helical loops arXiv",
+        "returned": "the arXiv and journal copies of the 2023 paper, conference abstracts from the same group, and a university news page"
+      },
+      {
+        "query": "turbulent non-turbulent interface entrainment rate helical turbulence direct numerical simulation helicity effect shearless mixing layer",
+        "returned": "papers on turbulent/non-turbulent interfaces in jets, boundary layers and shear-free fronts; no title mentions helicity"
+      },
+      {
+        "query": "local helicity density correlation length regions of like-sign helicity turbulence \"depression of nonlinearity\" energy transfer spatial structure",
+        "returned": "papers on helicity flux relations, helicity and rotation, and helicity-constrained decay in homogeneous turbulence; none ties the spatial range of like-sign helicity to real-space energy transport"
+      },
+      {
+        "query": "decaying turbulence localized initial condition helical versus non-helical spreading rate energy simulation \"turbulent cloud\" OR \"turbulent spot\" helicity",
+        "returned": "Teitelbaum and Mininni on free decay with helicity and rotation, and papers on decaying magnetohydrodynamic turbulence; none with a localized initial patch and varied helicity structure"
+      }
+    ],
+    "nearest_priors": [
+      {
+        "citation": {
+          "id": "doi:10.1073/pnas.2526858123",
+          "first_author": "Matsuzawa",
+          "year": 2026,
+          "title": "Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent fluid"
+        },
+        "unit_of_analysis": "one preparation of a turbulent blob in a water tank, made by eight converging vortex-ring generators; an ensemble of 21 runs (read in the arXiv version, 2505.22737)",
+        "endpoint": "turbulent energy in two-dimensional velocimetry slices, its spatial spread and decay after forcing stops, and the integral length",
+        "comparator": "a nonlinear diffusion model with diffusivity c0 times length times root energy; also grid-stirred turbulence and two blob sizes",
+        "estimand": "the transport coefficient c0 (about 1.2) and dissipation coefficient (about 0.88) that reproduce the spreading and decay",
+        "difference": "Gives the transport law the candidate would test, in one preparation. In what I read, helicity and ring handedness are not measured or varied during spreading, and velocimetry is planar, so helicity density is not available."
+      },
+      {
+        "citation": {
+          "id": "doi:10.1038/s41567-023-02052-0",
+          "first_author": "Matsuzawa",
+          "year": 2023,
+          "title": "Creation of an isolated turbulent blob fed by vortex rings"
+        },
+        "unit_of_analysis": "steadily forced blobs made from five ring sets: eight right-handed, eight left-handed, eight planar, and two mixtures of four right-handed with four left-handed helical rings (read in the arXiv version, 2211.00771)",
+        "endpoint": "total helicity integrated over a sphere of about the blob radius, with blob energy and size",
+        "comparator": "ring sets of different net helicity",
+        "estimand": "how much of the injected helicity the blob holds, and its sign",
+        "difference": "Shows that balanced mixtures give zero total helicity under forcing. In what I read it reports no local helicity density, no spatial correlation of helicity, and no spreading after switch-off; it names the role of helicity in decay as future work."
+      },
+      {
+        "citation": {
+          "id": "arxiv:1805.10849",
+          "first_author": "Inagaki",
+          "year": 2018,
+          "title": "Energy transport due to pressure diffusion enhanced by helicity and system rotation in inhomogeneous turbulence"
+        },
+        "unit_of_analysis": "direct numerical simulation of a freely decaying turbulent layer confined near one plane, in a frame rotating about the direction of inhomogeneity",
+        "endpoint": "the energy flux carried by pressure fluctuations out of the layer",
+        "comparator": "gradient diffusion by eddy viscosity; rotating against non-rotating",
+        "estimand": "the part of the outward energy flux that follows the local turbulent helicity times the rotation rate",
+        "difference": "In my judgement the nearest result on helicity and real-space energy transport out of a turbulent region. The helicity term is proportional to the rotation rate, so it vanishes in the candidate's non-rotating tank, and the helicity there is of one sign on each side of the layer, not a mixture whose patch size is varied."
+      }
+    ],
+    "novelty": "High"
+  },
+  "gate3": {
+    "consequence": "A yes would mean that a transport law built only on energy and eddy size is incomplete for inhomogeneous turbulence, and that a statistic invisible in total helicity must enter it. A matched null would support using that law across preparations.",
+    "audience": "Experimental and computational fluid dynamicists who study turbulent transport, entrainment and closure models.",
+    "fecundity": "The same ensembles give the lifetime of helicity patterns after switch-off, the pressure and turbulent parts of the flux separately, and a test with net helicity added.",
+    "anchoring": "Anchored in the 2023 and 2026 vortex-ring blob experiments and in simulations that link helicity to energy transport under rotation."
+  },
+  "solving_method": {
+    "method": "First, direct numerical simulation of localized patches built from the same energy spectrum and envelope with helicity density of zero mean and two different correlation ranges, followed after release, with the full radial energy budget. Then the tank experiment with volumetric velocimetry and the two balanced ring layouts, permuted between generators.",
+    "needs": "A pseudo-spectral or similar solver at moderate resolution with ensembles of initial fields; for the experiment, a vortex-ring tank with helical masks and three-dimensional velocimetry that resolves vorticity.",
+    "first_result": "Whether, in simulation, two matched patches with different helicity correlation range show radial energy fluxes that differ by more than the spread between realisations.",
+    "ai_progress": "partly",
+    "ai_progress_note": "An AI system could write and run the simulation ensemble and the budget analysis on available computing. The laboratory test needs the tank and new measurements."
+  },
+  "recommended": "Proceed",
+  "legibility": {
+    "reader": "A fluid dynamicist who works on turbulence and is not a specialist in helicity",
+    "text": "A blob of turbulence made in the middle of a water tank spreads into the still water around it once the forcing stops. A 2026 paper describes that spreading with a diffusion law in which the rate depends only on the local turbulent energy and the size of the largest eddies. The question asks whether something else matters: the size of the regions in which the swirling motion has the same handedness, in a blob whose left- and right-handed motion cancels overall. I ran eight searches and opened six sources, two of them only as abstract pages. The 2026 spreading paper, read as its preprint, fits one transport coefficient to one way of making the blob, and in what I read handedness is not measured or changed there. The same group's 2023 paper did build blobs from two different balanced mixtures of left- and right-handed rings, but in what I read it measured only the total handedness under steady forcing, not its local pattern and not the spreading. A 2018 simulation by Inagaki and Hamba found that handedness does carry energy out of a turbulent layer, but only through a term proportional to the rotation of the whole system, which is absent here. A 2008 simulation by Teitelbaum and Mininni, which is not one of my three priors, found that without rotation net handedness delays but does not change the decay law in uniform turbulence. I found no study that varies the patch size of handedness at zero total and looks at spreading, so I rate novelty High. My own reservations are these. Theory read here gives no mechanism without rotation, so a null result is a likely outcome; it would still bound the effect. The first presupposition is unproven: nobody has shown, in what I read, that the two ring mixtures leave different handedness patterns in the fluid, and measuring that needs three-dimensional velocity fields with resolved vorticity, where the 2023 paper says its vorticity was under-resolved. I recommend proceeding, with a simulation of matched patches as the cheap first step."
+  }
+}
