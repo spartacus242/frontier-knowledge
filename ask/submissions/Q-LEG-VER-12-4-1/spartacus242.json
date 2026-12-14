@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-4-1",
+  "handle": "spartacus242",
+  "statement_sha256": "fab6a7afaf7c25c51a25fd9d986fd609d229f0657ebfa1cd708718bcf171eb68",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T18:17:51Z",
+  "finished": "2026-12-14T18:18:39Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "The primary Raynaud's result appears in the text on page 45.",
+          "why": "The result itself is not given anywhere in the explanation. The note has it: in two patients with primary Raynaud's and persistently cold hands, fingertip flow showed no tendency to regain its level from before cooling during 20 minutes after direct cooling. The number of patients (two) and the length of observation (20 minutes) are the facts a reader most needs, and the claim under check and the verdict 'Supports' are also unstated."
+        },
+        {
+          "quote": "The anesthetic control on page 44 tested reflexes in a healthy finger.",
+          "why": "An anaesthetic control appears with no introduction and no stated relevance. I take the point to be that this control was done in a healthy subject and so says nothing about whether the prolonged low flow in the patients is local or reflex in origin, but the explanation should say what was anaesthetised, what was found, and why it is mentioned."
+        },
+        {
+          "quote": "The relevant reference level was each patient's own flow before cooling.",
+          "why": "It is not said what this reference is relevant to or what the alternative would be. The meaning seems to be that 'did not return' is judged against the same finger's flow before cooling and not against healthy subjects, which matters because these patients had persistently cold hands and so may have started low. That consequence is left to the reader."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's locus and note and ends with the right conclusion. It leaves out the result itself, two patients and 20 minutes, which the note and quote carry, and mentions an anaesthetic control and a reference level without saying why."
+    }
+  ],
+  "legibility": {
+    "reader": "A vascular physiologist familiar with laser-Doppler measurements of finger perfusion",
+    "text": "This unit checked one citation in the research record on a question about primary Raynaud phenomenon: at one fixed background, can a brief local change of temperature switch a finger in either direction between two long-lived blood-flow states? The research record cited Kristensen and colleagues (1983), having read only the abstract. It said that in primary Raynaud's flow stayed low for a more prolonged period after cooling; that this is one direction only, from normal to low, with recovery left to happen by itself; and that no opposite pulse was given to restore flow and no sham shows the low state holding. The checker read the full five-page scan in the publisher's archive and returned 'Supports'. The full text makes the abstract's statement concrete. The room was held at 24 degrees. In two patients with primary Raynaud's and persistently cold hands, fingertip flow was followed after direct cooling of the finger, and in the paper's words 'During an observation period of 20 min, no tendency to return to previous blood flow levels was observed.' The comparison is with each patient's own flow before cooling. Indirect cooling, of another part of the body, lowered flow to 20 per cent of baseline; no separate recovery time is given for that. The figures in the paper compare healthy subjects with patients who had scleroderma, so the primary Raynaud's result rests on the text alone. The limits the research record stated are confirmed from the full text: the cooling experiment contains no active warming pulse and no sham period after cooling. A control with local anaesthetic is described in the methods, but it tested reflexes in a healthy finger and does not bear on the patients. What a reader should take from this: the evidence that low flow persists is two patients watched for 20 minutes. That documents slow or absent recovery over a limited interval. It does not show that the finger's own temperature had recovered in that time, and it cannot show whether flow could have been switched back by a second stimulus, which is what the question asks. The point about finger temperature is mine; the checker's record does not mention it. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
