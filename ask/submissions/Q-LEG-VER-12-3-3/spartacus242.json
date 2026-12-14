@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-3-3",
+  "handle": "spartacus242",
+  "statement_sha256": "06f5e5c0d4cdfc7c120b48f7149693e78f3ee38f69bcc207c5d1e3ce9069c5c2",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T14:17:42Z",
+  "finished": "2026-12-14T14:18:30Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "The case documents its appearance in both eyes.",
+          "why": "'Its' has no clear antecedent; the nearest noun is 'mineralized Bruch's membrane' and the intended one seems to be the branching pattern of streaks. More generally the explanation never says what was being checked or the verdict. The research record said this case report states the mechanical premise, streaks as crack-like dehiscence of a calcified and brittle membrane, describes a network branching radially from the disc, and has no follow-up and no spatial measurement; the verdict is 'Supports'."
+        },
+        {
+          "quote": "The seven-year history concerns the patient's skin lesions, for which she had received dermatology follow-up.",
+          "why": "A seven-year history is mentioned here for the first time, with no reason given. The purpose appears to be to head off a misreading: the report does contain a period of years, but it is the history of the skin disease, not follow-up of the eyes, so the research record's 'seen once' and 'no follow-up' hold for the retina. The explanation should say that."
+        },
+        {
+          "quote": "The discussion explains how the branching pattern fits breaks in mineralized Bruch's membrane.",
+          "why": "The explanation given in the discussion is not reported, so the reader cannot judge it. The one sentence that carries the mechanical premise is the record's quote, about a crack-like dehiscence of a calcified and brittle membrane, and it should appear here, with a note that it is a statement of the accepted view in a case report and not a measurement."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. It is accurate sentence by sentence but does not state the claim being checked or the verdict, and introduces the seven-year history without saying why it matters."
+    }
+  ],
+  "legibility": {
+    "reader": "An ophthalmologist studying angioid streaks",
+    "text": "This unit checked one citation in the research record on a question about pseudoxanthoma elasticum: does a new angioid streak (a break in Bruch's membrane) lower the later rate of separate, roughly parallel breaks right beside it? The research record cited a case report by Mandura and Radi (2021), and called it the weakest of its three sources, included because no closer third source was found. It said the report states the mechanical premise the question rests on, streaks as crack-like dehiscence of a calcified and brittle membrane; that it describes a network branching radially from the optic disc; that the patient was one 27-year-old woman seen once; and that it has no follow-up and no spatial measurement. The checker read the full report as a PDF from PubMed Central and returned 'Supports'. The mechanical statement is there in the report's words: 'They are often bilateral and consist of visible, irregular, linear, crack-like dehiscence of the calcified and brittle Bruch membrane.' Figure 1 shows the right and left eyes of the one patient at the screening visit, with streaks in both eyes radiating from the optic disc; the authors describe where the streaks run relative to the disc and the macula. They give no lengths and no distances between streaks. On follow-up, the check clears up a possible confusion. The report mentions a history of seven years, but that is the history of the patient's skin lesions, for which she had been followed by dermatologists. For the eyes there is one examination; the authors advise repeat examinations and report no later image or observation, so nothing in the report shows when or where a further streak formed. The research record's 'seen once' is therefore right as far as the retina is concerned. Two cautions about weight. The quoted sentence is a statement of the accepted view in the introduction of a case report, not a measurement of brittleness or load, so it supports the claim that the literature describes streaks this way and no more. And the check notes that the ranking of this citation among sources came from the research record's own search and is not something the report can confirm. I did not reopen the report; this explanation rests on the checker's record."
+  }
+}
