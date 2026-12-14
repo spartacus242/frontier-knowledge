@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-2-3",
+  "handle": "spartacus242",
+  "statement_sha256": "a5910f870557506a238621e52460e0000fba13180f4eac98e3d5c6501dc5d96d",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T06:17:29Z",
+  "finished": "2026-12-14T06:18:16Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I compared the specimens, the labels being imaged and the source of each figure.",
+          "why": "The explanation starts with its method and never says what was being checked or the verdict. The research record said the paper proposes a loop in which strain at actin foci raises a morphogen that stabilises the aster, with neither simply upstream; that the morphogen is modelled and not measured during regeneration; that Wnt expression was shown only in mature animals; and that no grafting was done. The verdict is 'Supports'. It also matters, and is not said, that the researcher had read the preprint and this check confirms the description against the published journal version."
+        },
+        {
+          "quote": "Figure 7 supplies that connection as a model in which strain and fiber alignment reinforce one another through a morphogen gradient.",
+          "why": "'That connection' has no clear antecedent; it is the missing link between a local rise in Wnt3 and the first radial defect. The sentence should say plainly that the link exists only in a simulation, and that the 'morphogen' of the model is a stand-in that the authors do not identify by measurement with Wnt3 in regenerating tissue."
+        },
+        {
+          "quote": "In the regenerating fragments in Figure 6B, the label tracks actin fibers as the researchers perturb Wnt signaling.",
+          "why": "The perturbation and its result are not given. The reader should be told which way Wnt signalling was pushed and what happened to the fibres, since this is the paper's only experimental tie between Wnt and the aster in regenerating tissue. From the research I can add only that a Wnt inhibitor was used; the explanation itself gives the reader nothing to go on."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. Sorting figures by specimen and label is the right way to show what was measured and what was modelled. It does not state the claim being checked or the verdict, and does not say what the Wnt perturbation was or did."
+    }
+  ],
+  "legibility": {
+    "reader": "A developmental biologist studying the timing of mechanical and biochemical signals in Hydra head regeneration",
+    "text": "This unit checked one citation in the research record on a question about Hydra regeneration: can a region of a tissue ring become a lasting head organizer after a transient Wnt3 signal while its muscle fibres still show no aster (a point on which the fibres converge)? The research record cited Maroudas-Sacks and colleagues (2025) as, in the researcher's judgement, the nearest work on the order of the two events. It said the paper proposes a loop in which strain at actin foci raises a morphogen that in turn stabilises the aster, with neither simply upstream of the other; that the morphogen is modelled and not measured during regeneration; that Wnt expression was shown only in mature animals; and that no organizer assay by grafting was done. The researcher had read the bioRxiv preprint, not the journal version. The checker opened the published article in Development, with its supplement, against the PubMed Central copy, and returned 'Supports'. It sorted the figures by specimen and by what was labelled. Figures 2 to 4 show repeated stretching and rupture at actin foci in regenerating fragments: that is measured deformation. Figure 6A shows a Wnt3 reporter at a radial fibre defect, but in the fixed, intact head of a mature animal. Figure 6B is in regenerating fragments, but the label there follows actin fibres while Wnt signalling is perturbed; it shows the fibres respond to the perturbation and cannot date a local rise of Wnt3 against the first radial defect. Figure 7 is a model: its concentration field is simulated. The authors' own wording is 'Specifically, we suggest a closed-loop feedback in which the strain localized at the actin foci induces morphogen production.' They decline to fix an upstream order, and the grafting results in the text are cited from earlier studies. So each part of the research record's description holds for the published version, which matters because it was written from the preprint. The time course the question needs, Wnt3 and fibres followed together in one regenerating piece, is not in this paper: a mature head and a simulation do not supply it. The check sets aside two things as outside its finding: what the researcher had or had not read, and the ranking of this paper as 'nearest'. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
