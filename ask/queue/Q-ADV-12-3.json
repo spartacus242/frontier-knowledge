@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-12-3",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak ",
+  "statement": "In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft?",
+  "inputs": {
+    "research_unit": "Q-RES-12-3"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12",
+    "Q-RES-12-3"
+  ],
+  "statement_sha256": "087c8477cd0f925eaf434c3e2563f79254f57f18630e9e333693414f1401e450"
+}

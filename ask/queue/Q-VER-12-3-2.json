@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-3-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Optical coherence tomography analysis of evolution of Bruch’s membrane features ",
+  "statement": "Open doi:10.1038/eye.2017.112 (Marchese 2017, \"Optical coherence tomography analysis of evolution of Bruch’s membrane features in angioid streaks\") and check whether it says what research unit Q-RES-12-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1038/eye.2017.112",
+      "first_author": "Marchese",
+      "year": 2017,
+      "title": "Optical coherence tomography analysis of evolution of Bruch’s membrane features in angioid streaks"
+    },
+    "claim_in_record": "It shows that a precursor of a break can be seen: undulations progressed to breaks in 5 eyes. It concerns the step from undulation to break at one place, mostly near the optic nerve head, not the effect of one break on the chance of another beside it. I read the repository abstract, not the full text.",
+    "research_unit": "Q-RES-12-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-3"
+  ],
+  "statement_sha256": "ae3dae748622e1b6b195c11b56ed19882c7084d42209f2044fac6d7063961dda"
+}

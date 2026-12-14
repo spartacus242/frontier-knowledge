@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-3-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: The Natural History of Bruch’s Membrane Calcification in Pseudoxanthoma Elasticu",
+  "statement": "Open doi:10.1016/j.xops.2020.100001 (Risseeuw 2021, \"The Natural History of Bruch’s Membrane Calcification in Pseudoxanthoma Elasticum\") and check whether it says what research unit Q-RES-12-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1016/j.xops.2020.100001",
+      "first_author": "Risseeuw",
+      "year": 2021,
+      "title": "The Natural History of Bruch’s Membrane Calcification in Pseudoxanthoma Elasticum"
+    },
+    "claim_in_record": "In my judgement the nearest longitudinal data. Streaks lengthened in 27 of 156 eyes and new or branching streaks appeared in 12, over 254 patient-years. Only the longest streak per eye was graded; new and branching streaks were counted together; and where a new streak lay relative to existing ones was not analysed.",
+    "research_unit": "Q-RES-12-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-3"
+  ],
+  "statement_sha256": "9a738f098fdc0c95c2ddcefc7366a7c4a5ff73bc23cd97f2380b999873e058e4"
+}

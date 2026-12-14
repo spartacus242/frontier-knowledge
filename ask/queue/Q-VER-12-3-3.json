@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-3-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Angioid Streaks in Pseudoxanthoma Elasticum",
+  "statement": "Open doi:10.7759/cureus.15720 (Mandura 2021, \"Angioid Streaks in Pseudoxanthoma Elasticum\") and check whether it says what research unit Q-RES-12-3 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.7759/cureus.15720",
+      "first_author": "Mandura",
+      "year": 2021,
+      "title": "Angioid Streaks in Pseudoxanthoma Elasticum"
+    },
+    "claim_in_record": "The weakest of the three, included because no closer third source was found. It states the mechanical premise the candidate rests on, streaks as crack-like dehiscence of a calcified and brittle membrane, and describes a network branching radially from the optic disc. It has no follow-up and no spatial measurement.",
+    "research_unit": "Q-RES-12-3"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-3"
+  ],
+  "statement_sha256": "63dd57aa106b4448abea3fafd65a27051a4046b8877ebeda179315b333235090"
+}
