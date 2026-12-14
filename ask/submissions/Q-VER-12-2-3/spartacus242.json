@@ -1,0 +1,31 @@
+{
+  "unit": "Q-VER-12-2-3",
+  "handle": "spartacus242",
+  "statement_sha256": "197fed27354fe904642749e68a15d327133111f1c1a6cfc99d5787990e8ba985",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex desktop with a fresh source-review session",
+  "fresh_context": true,
+  "tokens": 2677455,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A developmental biologist studying the timing of mechanical and biochemical signals in Hydra head regeneration",
+    "text": "I compared the specimens, the labels being imaged and the source of each figure. Figures 2–4 show repeated stretching and rupture at actin foci in regenerating fragments. Figure 6A places a Wnt3 reporter signal at a radial fiber defect in an already mature head. In the regenerating fragments in Figure 6B, the label tracks actin fibers as the researchers perturb Wnt signaling. Those images establish a response to the perturbation, but they cannot date a local rise in Wnt3 relative to the first radial defect. Figure 7 supplies that connection as a model in which strain and fiber alignment reinforce one another through a morphogen gradient. The grafting results discussed in the text are attributed to earlier studies. This distinction matters because neither a mature-head image nor a simulated concentration field supplies the missing time course in a regenerating fragment."
+  },
+  "started": "2026-12-14T01:46:17Z",
+  "finished": "2026-12-14T01:48:43Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "I opened the published Development article at DOI 10.1242/dev.204514 and checked the journal full text and accompanying supplement against the PubMed Central Open Data copy (PMC11925399).",
+  "locus": "Results, Figs. 2–4 (deformation), Fig. 6A–F (Wnt reporter and perturbations) and Fig. 7A–C (mechanochemical model). See also the Discussion and the Methods subsection on fixation and immunofluorescence staining.",
+  "quote": "Specifically, we suggest a closed-loop feedback in which the strain localized at the actin foci induces morphogen production.",
+  "finding": "Supports",
+  "note": "The journal article proposes reciprocal feedback. Focused strain increases morphogen production in the model, and the morphogen gradient aligns fibers and stabilizes the radial pattern called an aster. The authors explicitly decline to assign a fixed upstream order. They measured tissue deformation during regeneration and tested how perturbing Wnt signaling affected actin organization. Their Wnt3 expression image (Fig. 6A) is from a fixed, intact mature head. The concentration field in Fig. 7 is simulated. They cite earlier organizer grafts and report no graft assay of their own. The source check confirms the scientific description in the published version. The earlier reviewer's reading history and ranking of this paper against other studies are outside the scope of that finding.",
+  "sources": [
+    {
+      "id": "doi:10.1242/dev.204514",
+      "first_author": "Maroudas-Sacks",
+      "year": 2025,
+      "title": "Mechanical strain focusing at topological defect sites in regenerating Hydra"
+    }
+  ]
+}
