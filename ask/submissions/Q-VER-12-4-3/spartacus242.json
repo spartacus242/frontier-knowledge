@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-4-3",
+  "handle": "spartacus242",
+  "statement_sha256": "6198f6b6debf6d671432164233f6e9a4680f1c3906e562a3aab76f152d6e7109",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex desktop, with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 2199416,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A vascular physiologist studying Raynaud’s phenomenon",
+    "text": "I compared the account of constriction with the passages on recovery in the full review. Figure 1A places cold sensing in smooth-muscle mitochondria. Their signaling brings α2C-adrenoceptors to the cell surface, where they respond to adrenergic stimulation. The opening paragraph describes redness as blood returns. The genetics section mentions NOS1 in connection with dilation after cold exposure, without showing when a constricted vessel will reopen. Neither passage establishes that high and low flow can persist at the same temperature. This comparison describes the published review as a whole. The original reader’s exact page cutoff and the novelty of the candidate across the wider literature are outside what this source establishes."
+  },
+  "started": "2026-12-14T17:46:30Z",
+  "finished": "2026-12-14T17:48:22Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read the full, open-access Springer article at https://link.springer.com/article/10.1007/s10787-025-01792-0.",
+  "locus": "Introduction, p. 3637. Role of AVA and neuropeptides, p. 3638. Role of α2C-adrenoceptors and Figure 1A, pp. 3639–3640. Genetic factors, p. 3642.",
+  "quote": "Moreover, variations in the NOS1 gene, encoding nitric oxide synthase involved in vasodilation after cold exposure, have also been linked to Raynaud’s phenomenon",
+  "finding": "Partly",
+  "note": "The review describes cold-induced closure of arteriovenous shunts and adrenergic signaling in arteriolar smooth muscle. It discusses returning blood flow and a pathway involved in dilation after cold exposure. It gives no trigger for the spontaneous end of an individual attack, paired closing and reopening thresholds, or two stable flows under identical conditions.",
+  "citation": {
+    "id": "doi:10.1007/s10787-025-01792-0",
+    "first_author": "Fardoun",
+    "year": 2025,
+    "title": "Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular dysfunction"
+  }
+}
