@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-5-1",
+  "handle": "spartacus242",
+  "statement_sha256": "3464605992016b6fe9c9ec4f39d2f056ef4f1e4dd8319afe7b5a2e5e2d0536ad",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex desktop, with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 2883425,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An experimental fluid dynamicist evaluating helicity measurements",
+    "text": "I checked which observations went into the front measurement and which other velocity records the authors acquired. Figure 5 averages ten small-blob runs. The two velocity components measured in a plane are insufficient to calculate local helicity density, the dot product of velocity and its curl. Table S6 also lists one three-dimensional particle-tracking run for each blob size. Movie S15 follows the small blob as it spreads and decays. The paper supplies a transport law for energy and leaves helicity during spreading unreported. Whether the volumetric records have enough spatial resolution to estimate helicity reliably would require a separate data check."
+  },
+  "started": "2026-12-14T22:46:36Z",
+  "finished": "2026-12-14T22:48:58Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Published PNAS article at https://pmc.ncbi.nlm.nih.gov/articles/PMC12913001/ and the coauthor-hosted published article with its supporting information at https://guava.physics.ucsd.edu/~nigel/REPRINTS/2026/Matsuzawa%20decay%20and%20spread%20of%20turbulence%20PNAS%202026.pdf.",
+  "locus": "Main article, Equation 4, Figure 1B, Figure 5A–C and Movie S15 legend. Supporting information §4B, p. 13, and Table S6, p. 50, datasets 1–4.",
+  "quote": "The third captured the expansion process of turbulent blobs in 3D using particle tracking velocimetry (PTV)",
+  "finding": "Partly",
+  "note": "Equation 4 models nonlinear transport and dissipation of turbulent kinetic energy. Figure 5 tests the advancing front of a small blob. The ring apparatus can tune helicity, but I found no spreading comparison by ring handedness or reported helicity density. Both small and large blobs had separate three-dimensional tracking runs.",
+  "citation": {
+    "id": "doi:10.1073/pnas.2526858123",
+    "first_author": "Matsuzawa",
+    "year": 2026,
+    "title": "Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent fluid"
+  }
+}
