@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-3-2",
+  "handle": "spartacus242",
+  "statement_sha256": "ae3dae748622e1b6b195c11b56ed19882c7084d42209f2044fac6d7063961dda",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex (codex-cli 0.177.4), with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 1171025,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A retinal specialist familiar with optical coherence tomography",
+    "text": "I compared the eye counts in Table 1 with the paired scans in Figure 3c–d. In five of 32 eyes, a later scan through the same section showed a break at the peak or edge of an earlier bend in Bruch’s membrane. Five is a count of eyes. The study gives no denominator of individual bends followed. Figure 3a–b illustrates a separate finding involving large gaps in the membrane. Neither those images nor the longitudinal observations estimate how the position of an existing break affects the chance of a second break nearby."
+  },
+  "started": "2026-12-14T09:16:23Z",
+  "finished": "2026-12-14T09:18:25Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read the full article in PubMed Central at https://pmc.ncbi.nlm.nih.gov/articles/PMC5684453/.",
+  "locus": "Results, Table 1 and Figure 3c–d. Figure 1 and the Results describe the distribution of undulations.",
+  "quote": "In 5 eyes (15.6%), we observed a progression of BM undulations into BM breaks using previous OCT scans of the same section as references",
+  "finding": "Partly",
+  "note": "Repeat scans support the five-eye count and the sequence at one site. The location needs qualification. The authors describe undulations in general as common around the optic disc and also seen beneath fibrovascular tissue. They give no location breakdown for the five eyes with documented progression.",
+  "citation": {
+    "id": "doi:10.1038/eye.2017.112",
+    "first_author": "Marchese",
+    "year": 2017,
+    "title": "Optical coherence tomography analysis of evolution of Bruch’s membrane features in angioid streaks"
+  }
+}
