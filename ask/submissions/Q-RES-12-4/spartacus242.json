@@ -1,0 +1,127 @@
+{
+ "unit": "Q-RES-12-4",
+ "handle": "spartacus242",
+ "statement_sha256": "88ab380fafe784f10082e3fcec5c5ee72f0419218bae423198db02667b22d4f8",
+ "model": "claude-fable-5-2",
+ "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+ "fresh_context": true,
+ "maintainer_trial": true,
+ "tokens": 140000,
+ "tokens_basis": "estimated",
+ "started": "2026-12-14T16:17:49Z",
+ "finished": "2026-12-14T16:20:14Z",
+ "gate0": {
+  "canonical": "In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition?",
+  "presuppositions": [
+   "In primary Raynaud phenomenon a finger can remain in markedly low flow after the local cooling that caused it has ended and the tissue temperature has returned to its starting value.",
+   "A brief local warming can restore flow that then stays restored after the warming ends, under the same ambient and systemic conditions in which the low state had persisted.",
+   "Ambient temperature, core temperature, arterial pressure and sympathetic state can be held steady enough, and checked in an untreated finger, that a change in the treated finger can be attributed to the local pulse.",
+   "Provoking and reversing low flow repeatedly in patients is safe and acceptable under clinical supervision."
+  ],
+  "depth": {
+   "object_test": "The answer would be a fact about the diseased finger's circulation: whether low flow is a self-maintaining local state or a response that follows the stimulus and decays.",
+   "deletion_test": "Yes. The finger's vessels stay closed or reopen under given conditions whether or not flow is being recorded.",
+   "result": "Pass"
+  }
+ },
+ "gate1": {
+  "what_counts_as_an_answer": "In each patient, on one finger, at a fixed room temperature and with core temperature, blood pressure and an untreated finger monitored: a brief local cooling, a brief local warming and sham pulses in randomised order, with flow and tissue temperature recorded continuously. Two flow plateaus that each outlast the measured time for finger temperature to settle, each reversed by the opposite pulse, and each kept through a sham period, answer yes, with the observed duration as a lower bound on state lifetime. Flow that returns along one path at the pace of tissue temperature, whatever the pulse, answers no. Unaffected controls show whether the behaviour is specific to the disease.",
+  "presupposition_status": "(1) Partly supported. Kristensen and colleagues report that flow stayed low for a more prolonged period after cooling in primary Raynaud's; the abstract does not say whether tissue temperature had recovered, so persistence beyond thermal lag is not shown. (2) Not established. Lau and colleagues found that flow after whole-body rewarming matched controls but was slower to start; the warming was sustained, not a pulse, and nothing I read tests whether restored flow persists after a brief warming ends. (3) Not examined in what I read; the studies changed whole-body or local temperature and held it. (4) Open. One laser Doppler study I opened did not perform the cooling test because of the patients' symptoms, which suggests that repeated provocation may be hard to justify or tolerate."
+ },
+ "gate2": {
+  "queries": [
+   {
+    "query": "Raynaud phenomenon digital artery critical closing pressure bistable vasospasm local cooling threshold closure reopening hysteresis",
+    "returned": "records of older papers on digital blood pressure after local cooling (not opened), reference pages, and two narrative reviews"
+   },
+   {
+    "query": "Engelhart Seibold \"The Effect of Local Temperature Versus Sympathetic Tone on Digital Perfusion in Raynaud's Phenomenon\" Angiology 1990",
+    "returned": "an index page that did not contain the article, the record of Lau 1995 on body warming, cooling and rewarming, and older papers on thermoregulation in Raynaud's (not opened); I could not open Engelhart and Seibold itself"
+   },
+   {
+    "query": "primary Raynaud finger blood flow recovery after local cold challenge hysteresis rewarming laser Doppler delayed reperfusion time course",
+    "returned": "Mosdosi 2018 on adolescents, Maga 2016 on postocclusive hyperaemia, a 2020 case report on finger flow after cold challenge, and older papers (not opened)"
+   },
+   {
+    "query": "bistability skin blood flow arteriovenous anastomoses finger two states vasoconstricted vasodilated switching thermoneutral zone",
+    "returned": "papers on vasomotion in acral skin and on cold-induced vasodilatation of the finger (not opened); nothing on bistability in Raynaud's by title"
+   },
+   {
+    "query": "Raynaud attack termination mechanism why does vasospasm persist after rewarming alpha2C adrenoceptor cold local persistence duration of attack experimental",
+    "returned": "narrative reviews of mechanisms (Fardoun 2016 and 2025) and a reference chapter"
+   },
+   {
+    "query": "mathematical model digital artery vasospasm Raynaud multiple steady states bifurcation smooth muscle tone temperature transmural pressure",
+    "returned": "reviews already seen and papers on pressure-induced tone in other arteries (not opened); no model of Raynaud's with multiple steady states found by title"
+   },
+   {
+    "query": "Kristensen \"Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon\" 1983",
+    "returned": "the article's abstract page at Acta Dermato-Venereologica with its DOI, and index records"
+   },
+   {
+    "query": "brief local warming pulse terminates Raynaud attack finger flow remains restored after warming removed; brief local cooling triggers sustained closure within-subject crossover",
+    "returned": "reference pages, older thermoregulation papers and a 1985 paper on the hunting reaction in Raynaud's disease (not opened); no crossover of opposite brief pulses found by title"
+   }
+  ],
+  "nearest_priors": [
+   {
+    "citation": {
+     "id": "doi:10.2340/00015555634347",
+     "first_author": "Kristensen",
+     "year": 1983,
+     "title": "Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon"
+    },
+    "unit_of_analysis": "fingers of normal subjects and of patients with primary or secondary Raynaud's phenomenon; numbers not given in the abstract",
+    "endpoint": "finger blood flow recorded continuously by laser-Doppler flowmeter",
+    "comparator": "patients against normals, after direct or indirect cooling and during manoeuvres such as deep breathing and Valsalva",
+    "estimand": "how flow responds to cooling and how long it stays reduced",
+    "difference": "It reports that in primary Raynaud's flow stayed low for a more prolonged period after cooling. That is one direction only, from normal to low, with recovery left to happen by itself; no opposite pulse was given to restore flow and no sham shows the low state holding at a fixed background. I read the abstract page, not the full text."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1177/000331979504600101",
+     "first_author": "Lau",
+     "year": 1995,
+     "title": "Digital blood flow response to body warming, cooling, and rewarming in patients with Raynaud's phenomenon"
+    },
+    "unit_of_analysis": "21 healthy controls and 56 patients with Raynaud's phenomenon, of whom 7 had the primary form",
+    "endpoint": "digital blood flow by laser Doppler at 40 degrees, at 12 degrees and after rewarming to 40 degrees, with times to 25, 50 and 75 per cent of the full effect",
+    "comparator": "patient groups against controls",
+    "estimand": "size and speed of vasoconstriction on cooling and of vasodilatation on rewarming",
+    "difference": "It shows a lag: in primary Raynaud's, flow after rewarming matched controls but took longer to begin rising. The temperature was changed for the whole body and held, not pulsed locally and removed, so it describes slow recovery under a sustained stimulus and cannot separate one slowly relaxing state from two stable ones. Abstract only."
+   },
+   {
+    "citation": {
+     "id": "doi:10.1007/s10787-025-01792-0",
+     "first_author": "Fardoun",
+     "year": 2025,
+     "title": "Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular dysfunction"
+    },
+    "unit_of_analysis": "none; a narrative review",
+    "endpoint": "none",
+    "comparator": "none",
+    "estimand": "none; a summary of proposed mechanisms of cold-induced constriction",
+    "difference": "Included as the current account of mechanism against which the candidate is new. In the part I read (the first 100,000 characters of a longer page) it explains attacks through cold-sensitive receptors on vessel muscle and through shunt vessels, and does not discuss two stable flow states, a difference between closing and reopening conditions, or what ends an attack."
+   }
+  ],
+  "novelty": "High"
+ },
+ "gate3": {
+  "consequence": "A yes would mean that the length of an attack is set by a local state that must be switched off, not only by how long the cold lasts, and would point treatment and self-care toward a brief, well-timed local stimulus. A no would support the usual picture of a response that tracks temperature with a lag.",
+  "audience": "Vascular physiologists and rheumatologists who study and treat Raynaud phenomenon.",
+  "fecundity": "The same protocol gives the lifetime of each state, the size of pulse needed in each direction, and whether the secondary forms of the disease differ.",
+  "anchoring": "Anchored in older laser-Doppler studies showing prolonged low flow after cooling and delayed vasodilatation on rewarming in primary Raynaud's."
+ },
+ "solving_method": {
+  "method": "A supervised within-finger crossover of brief opposite local temperature pulses and shams at a fixed background, with continuous flow and tissue temperature recording and comparison against a single-state relaxation model.",
+  "needs": "A clinical physiology laboratory with a temperature-controlled room, a local thermal stimulator for one finger, laser Doppler or similar flow measurement on treated and untreated fingers, patients with primary Raynaud phenomenon and controls, and ethical approval.",
+  "first_result": "Whether, in a few patients, low flow after a brief local cooling outlasts the recovery of finger temperature while a sham-treated finger stays unchanged.",
+  "ai_progress": "no",
+  "ai_progress_note": "The answer requires new measurements in patients. An AI system could help fit the single-state and two-state models to recorded time courses."
+ },
+ "recommended": "Proceed",
+ "legibility": {
+  "reader": "A rheumatologist who treats Raynaud phenomenon and is not a specialist in dynamical systems",
+  "text": "In primary Raynaud phenomenon the fingers go white or blue in the cold because their small arteries clamp down. The question asks whether the low-flow condition is a state the finger can stay in by itself: at one fixed room temperature and one steady state of the body, can a brief local cooling leave a finger in lasting low flow, and can a brief local warming put it back into lasting normal flow, with the finger keeping whichever state it was last put in? Engineers call this bistability. The alternative is a single state that is pushed down by cold and drifts back along one path. I ran eight searches and opened seven pages. Two old physiological studies bear on it; I read their abstracts only. Kristensen and colleagues (1983) recorded finger flow continuously and found that in primary Raynaud's it stayed low for longer after cooling than in normal subjects. Lau and colleagues (1995) warmed, cooled and rewarmed the whole body; in the 7 patients with the primary form, flow after rewarming reached the level of controls but was slower to start rising. Both show persistence or lag in one direction under a stimulus that is held or allowed to fade. Neither gives a short pulse in each direction against the same background, and neither has a sham period showing that the low state holds when nothing is done. A slow single-state recovery would produce the same observations. The other pages did not help directly: two studies that used heating or brief occlusion and avoided cooling (one says the cooling test could not be done because of symptoms), a case report abstract, and two narrative reviews. The 2025 review, in the part I read, explains attacks by cold-sensitive receptors and shunt vessels and does not mention two stable states or what ends an attack. I could not open Engelhart and Seibold (1990), which the question's author cites for cooling and warming cycles with arterial and capillary measurements; it may be closer than what I read. I found no mathematical model of Raynaud's with more than one steady state. Novelty is High on that basis, with two limits: eight searches cannot show absence, and the older physiological literature, where such an experiment would most likely sit, is poorly indexed and I read abstracts only. I recommend Proceed. The cautions are practical. Provoking attacks in patients needs ethical approval and supervision, and one study I opened chose not to cool at all. The experiment must also measure how long the finger's own temperature takes to settle after a pulse, because a state that lasts no longer than that is thermal lag and not a second state. The answer needs a clinical physiology laboratory; an AI system cannot produce it."
+ }
+}
