@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-3-2",
+  "handle": "spartacus242",
+  "statement_sha256": "514d8b09faeae5628e22325431c0e2b4b3ce0d81ec7b9e1ce377a1f435666db8",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T12:17:41Z",
+  "finished": "2026-12-14T12:18:29Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "I compared the eye counts in Table 1 with the paired scans in Figure 3c–d.",
+          "why": "The explanation starts with the method and never gives the claim under check or the verdict 'Partly'. The research record said undulations progressed to breaks in 5 eyes, that the paper concerns the step from undulation to break at one place, 'mostly near the optic nerve head', and not the effect of one break on another beside it. The one correction in the record's note, that no location is given for the five eyes that progressed, does not appear in the explanation at all."
+        },
+        {
+          "quote": "Five is a count of eyes.",
+          "why": "The point of the sentence is left to the next one and still not drawn out. It is that a rate per undulation cannot be computed: the paper does not say how many undulations were followed, so '5 of 32 eyes' is not a risk for any one bend. The explanation should say so, and should use the paper's term 'undulation' alongside 'bend' so the reader can match it to the source."
+        },
+        {
+          "quote": "Figure 3a–b illustrates a separate finding involving large gaps in the membrane.",
+          "why": "The finding is not described, nor why it is mentioned. If the purpose is to warn the reader not to confuse those panels with the progression from undulation to break shown in panels c and d, the explanation should say that; as written the sentence raises a question it does not answer."
+        }
+      ],
+      "faithful": "Unsure",
+      "note": "I mark faithfulness Unsure because the explanation leaves out the one point on which the record's verdict of 'Partly' rests, the missing location breakdown for the five eyes. Everything it does say agrees with the record's quote, locus and note. It also does not state the claim being checked or the verdict."
+    }
+  ],
+  "legibility": {
+    "reader": "A retinal specialist familiar with optical coherence tomography",
+    "text": "This unit checked one citation in the research record on a question about pseudoxanthoma elasticum: does a new angioid streak (a break in Bruch's membrane) lower the later rate of separate, roughly parallel breaks right beside it? The research record cited Marchese and colleagues (2017) for evidence that a precursor of a break can be seen. It said that undulations of the membrane progressed to breaks in 5 eyes; that the paper concerns the step from undulation to break at one place, mostly near the optic nerve head; and that it does not address the effect of one break on the chance of another beside it. The researcher had read only an abstract. The checker read the full article on PubMed Central and returned 'Partly'. Confirmed: the count and the sequence. The paper's words are 'In 5 eyes (15.6%), we observed a progression of BM undulations into BM breaks using previous OCT scans of the same section as references'. Table 1 gives the eye counts and Figure 3, panels c and d, shows paired scans through the same section in which a later scan has a break at the peak or edge of an earlier undulation. So the same site was imaged twice and the order, undulation first and break later, is documented. Confirmed also: nothing in the images or the follow-up estimates how an existing break changes the chance of a second break nearby. Qualified, on location. The research record attached 'mostly near the optic nerve head' to the progression. The paper says that of undulations in general, which it describes as common around the optic disc and also seen beneath fibrovascular tissue. For the five eyes in which an undulation became a break, it gives no breakdown by location. So where those five events happened is not known from this source. The check adds a limit the research record did not state: five is a number of eyes out of 32, and the paper gives no count of individual undulations followed, so no rate per undulation can be derived. It also notes that panels a and b of Figure 3 show a different finding, large gaps in the membrane, which should not be read as part of the progression evidence. I did not reopen the paper; this explanation rests on the checker's record and on the research record it checked."
+  }
+}
