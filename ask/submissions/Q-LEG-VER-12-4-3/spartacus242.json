@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-4-3",
+  "handle": "spartacus242",
+  "statement_sha256": "9fc3d856d91202bbe5b404bcb24a8b554570bd7eb4a7b2971f3debab62c0bd09",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T20:17:40Z",
+  "finished": "2026-12-14T20:18:30Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "Their signaling brings α2C-adrenoceptors to the cell surface, where they respond to adrenergic stimulation.",
+          "why": "The text does not name the signal that the mitochondria send, and \"they\" could be the receptors or the mitochondria. A physiologist would want the messenger named and the pronoun fixed."
+        },
+        {
+          "quote": "Neither passage establishes that high and low flow can persist at the same temperature.",
+          "why": "\"Neither\" points at two passages, but the sentences before it describe three or four places in the review (Figure 1A, the opening paragraph, the genetics section). The reader cannot tell which two are meant, or whether the statement covers the whole review."
+        },
+        {
+          "quote": "The original reader’s exact page cutoff and the novelty of the candidate across the wider literature are outside what this source establishes.",
+          "why": "\"The original reader\" and \"page cutoff\" are never introduced. Only someone who has seen the research record, which said how far into the review it had read, can tell what is being set aside here."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation matches the record: same review, same sections (introduction, α2C-adrenoceptors with Figure 1A, genetics), and the same gap, that the review gives no condition under which two flows hold at one temperature. It leaves out two things the record states: the verdict itself (Partly) and the cold-induced closure of arteriovenous shunts. It names mitochondria as the cold sensor, which the record's note does not mention, though the record's locus does list Figure 1A."
+    }
+  ],
+  "legibility": {
+    "reader": "A vascular physiologist studying Raynaud’s phenomenon",
+    "text": "This unit checked one source of an earlier research record on a question about Raynaud attacks: whether a finger can sit in either a high-flow or a low-flow state at the same skin temperature. The source is a 2025 review by Fardoun and colleagues. The checker opened the full open-access article and read four places: the introduction, the section on arteriovenous shunts and neuropeptides, the section on α2C-adrenoceptors with Figure 1A, and the section on genetics. Its verdict is Partly. According to the check, the review does describe how cold closes the shunts and drives adrenergic constriction of arteriolar smooth muscle, and it mentions blood returning and a NOS1 variant tied to dilation after cold. The check found no statement of what ends a single attack, no separate thresholds for closing and reopening, and no claim of two stable flows under identical conditions. I did not reopen the review; this is a reading of the check as written."
+  }
+}
