@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-5-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent",
+  "statement": "Open doi:10.1073/pnas.2526858123 (Matsuzawa 2026, \"Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent fluid\") and check whether it says what research unit Q-RES-12-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1073/pnas.2526858123",
+      "first_author": "Matsuzawa",
+      "year": 2026,
+      "title": "Nonlinear diffusion and decay of a blob of turbulence spreading into a quiescent fluid"
+    },
+    "claim_in_record": "Gives the transport law the candidate would test, in one preparation. In what I read, helicity and ring handedness are not measured or varied during spreading, and velocimetry is planar, so helicity density is not available.",
+    "research_unit": "Q-RES-12-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-5"
+  ],
+  "statement_sha256": "3464605992016b6fe9c9ec4f39d2f056ef4f1e4dd8319afe7b5a2e5e2d0536ad"
+}

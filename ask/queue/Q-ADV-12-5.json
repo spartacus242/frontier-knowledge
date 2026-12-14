@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-12-5",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: When an isolated turbulent patch with zero net helicity spreads into still water",
+  "statement": "When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy field and characteristic eddy size?",
+  "inputs": {
+    "research_unit": "Q-RES-12-5"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12",
+    "Q-RES-12-5"
+  ],
+  "statement_sha256": "a7295fd8412b79f138ca213d4c862064028c55b620eb722264fb00fc3c9f1ab3"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-5-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Energy transport due to pressure diffusion enhanced by helicity and system rotat",
+  "statement": "Open arxiv:1805.10849 (Inagaki 2018, \"Energy transport due to pressure diffusion enhanced by helicity and system rotation in inhomogeneous turbulence\") and check whether it says what research unit Q-RES-12-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "arxiv:1805.10849",
+      "first_author": "Inagaki",
+      "year": 2018,
+      "title": "Energy transport due to pressure diffusion enhanced by helicity and system rotation in inhomogeneous turbulence"
+    },
+    "claim_in_record": "In my judgement the nearest result on helicity and real-space energy transport out of a turbulent region. The helicity term is proportional to the rotation rate, so it vanishes in the candidate's non-rotating tank, and the helicity there is of one sign on each side of the layer, not a mixture whose patch size is varied.",
+    "research_unit": "Q-RES-12-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-5"
+  ],
+  "statement_sha256": "a59ac7c7f1ce6793d01922f4a0e1d55b4d2daa032def0bd09fee6ab6147c35e4"
+}

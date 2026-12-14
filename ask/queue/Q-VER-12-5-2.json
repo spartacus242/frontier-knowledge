@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-5-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Creation of an isolated turbulent blob fed by vortex rings",
+  "statement": "Open doi:10.1038/s41567-023-02052-0 (Matsuzawa 2023, \"Creation of an isolated turbulent blob fed by vortex rings\") and check whether it says what research unit Q-RES-12-5 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1038/s41567-023-02052-0",
+      "first_author": "Matsuzawa",
+      "year": 2023,
+      "title": "Creation of an isolated turbulent blob fed by vortex rings"
+    },
+    "claim_in_record": "Shows that balanced mixtures give zero total helicity under forcing. In what I read it reports no local helicity density, no spatial correlation of helicity, and no spreading after switch-off; it names the role of helicity in decay as future work.",
+    "research_unit": "Q-RES-12-5"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-5"
+  ],
+  "statement_sha256": "bbd3d4c05815c412cc881f6520652d37050852da7817e501570b1a14d389440e"
+}

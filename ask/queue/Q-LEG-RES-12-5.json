@@ -1,0 +1,24 @@
+{
+  "id": "Q-LEG-RES-12-5",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Research: When an isolated turbulent patch with zero net helicity spreads into still water",
+  "statement": "Read the records of unit Q-RES-12-5 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy field and characteristic eddy size?",
+  "inputs": {
+    "reviewed_unit": "Q-RES-12-5",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-RES-12-5/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-12"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-RES-12-5"
+  ],
+  "statement_sha256": "7a4956a29ce8d72b9cd466b40289296949907dd2d87a527f9cce9bb63133e87d"
+}
