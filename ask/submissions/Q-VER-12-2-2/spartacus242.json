@@ -1,0 +1,31 @@
+{
+  "unit": "Q-VER-12-2-2",
+  "handle": "spartacus242",
+  "statement_sha256": "5386e20ea8d542f93693807c9a38a1a76d8971e40f7992ff0832088069ecdbce",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex desktop with a fresh source-review session",
+  "fresh_context": true,
+  "tokens": 2393841,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A developmental biologist assessing what these experiments establish about Wnt3 and Hydra head regeneration",
+    "text": "I checked the specimen and the endpoint for each part of the claim. The donor line expressed Wnt3 throughout the outer tissue layer. When researchers made spheroids from that line, tentacles appeared even when the medium suppressed the usual inflation cycles. Figure 6D asks a different question. A ring from the donor body column was grafted into a wild-type animal, and the authors scored an additional head five days later. Both observations support the research record. The location of the Wnt3 source matters here. Expression was widespread across the transgenic donor tissue, but the graft occupied one place in the host. The paper therefore supplies evidence about a sustained local source in the transplant assay while leaving open the effects of a brief Wnt3 signal. The Discussion cites earlier work on actin fibres. These two experiments did not track defects in fibre orientation."
+  },
+  "started": "2026-12-14T01:16:17Z",
+  "finished": "2026-12-14T01:19:01Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "I opened Ferenc et al. (2021), DOI 10.1126/sciadv.abj6897, in the PubMed Central Open Data archive (PMC8664257). I checked the full-text XML, the published Figure 6 on PDF page 8 and the supplementary captions.",
+  "locus": "Results subsection on rescue by Wnt3 expression, Fig. 6A–B, D–G (published PDF p. 8), Methods subsection on transplantation experiments and supplementary Fig. S1F–G.",
+  "quote": "The head half of the recipient was then added, thus sandwiching the transplant between the host body halves.",
+  "finding": "Partly",
+  "note": "Both principal outcomes are supported. Spheroids from the Wnt3-overexpressing line regenerated under isotonic conditions that suppress osmotic inflation during the assay. Fig. 6G scores tentacle emergence. In the separate transplant assay, 13 of 14 Wnt3 grafts showed the ectopic-head phenotype at day 5, and all 14 control grafts were assimilated (Fig. 6D). The qualifier about a nonlocal signal in a spheroid is accurate for how Wnt3 was supplied in the rescue experiment. It does not describe the graft experiment. There the donor tissue was a body-column ring placed between two parts of a wild-type host, so the source of transgenic Wnt3 was localized within the recipient. The authors did not measure its spatial range there. Neither assay applied a transient Wnt3 pulse or directly examined defects in actin-fibre orientation.",
+  "sources": [
+    {
+      "id": "doi:10.1126/sciadv.abj6897",
+      "first_author": "Ferenc",
+      "year": 2021,
+      "title": "Mechanical oscillations orchestrate axial patterning through Wnt activation in Hydra"
+    }
+  ]
+}
