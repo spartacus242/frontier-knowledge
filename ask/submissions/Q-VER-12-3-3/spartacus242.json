@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-3-3",
+  "handle": "spartacus242",
+  "statement_sha256": "63dd57aa106b4448abea3fafd65a27051a4046b8877ebeda179315b333235090",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex (codex-cli 0.177.4), with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 1414663,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "An ophthalmologist studying angioid streaks",
+    "text": "Figure 1 shows the right and left eyes of one patient at the screening visit. The authors describe where the streaks run in relation to the disc and macula. They give no distances between streaks or measurements of their length. The discussion explains how the branching pattern fits breaks in mineralized Bruch's membrane. The case documents its appearance in both eyes. The seven-year history concerns the patient's skin lesions, for which she had received dermatology follow-up. The authors advised repeat eye examinations and reported no later retinal image or observation that would show when another streak formed."
+  },
+  "started": "2026-12-14T09:46:24Z",
+  "finished": "2026-12-14T09:48:39Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Read the full case report in the PubMed Central PDF, https://pmc.ncbi.nlm.nih.gov/articles/PMC8286068/pdf/.",
+  "locus": "Introduction, p. 1. Case Presentation and Figure 1A–B, pp. 1–2. Discussion, pp. 2–3.",
+  "quote": "They are often bilateral and consist of visible, irregular, linear, crack-like dehiscence of the calcified and brittle Bruch membrane.",
+  "finding": "Supports",
+  "note": "The report describes bilateral streaks radiating from the optic disc and gives membrane brittleness as their pathological basis. It supplies no follow-up observations or quantitative spatial measurements of the retinal streaks. The relative ranking of this citation came from the earlier literature search.",
+  "citation": {
+    "id": "doi:10.7759/cureus.15720",
+    "first_author": "Mandura",
+    "year": 2021,
+    "title": "Angioid Streaks in Pseudoxanthoma Elasticum"
+  }
+}
