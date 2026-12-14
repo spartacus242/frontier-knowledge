@@ -1,0 +1,39 @@
+{
+  "unit": "Q-LEG-VER-12-3-1",
+  "handle": "spartacus242",
+  "statement_sha256": "4a7bc45a5b27fb5eaaab2203325a8d0d36f96089550cab5a5fe22f30c2594061",
+  "model": "claude-fable-5-2",
+  "agent": "Claude Code (cloud session), scheduled maintainer-trial run",
+  "fresh_context": true,
+  "maintainer_trial": true,
+  "tokens": 40000,
+  "tokens_basis": "estimated",
+  "started": "2026-12-14T10:17:47Z",
+  "finished": "2026-12-14T10:18:34Z",
+  "reviews": [
+    {
+      "handle": "spartacus242",
+      "clear": "Partly",
+      "unclear": [
+        {
+          "quote": "The longest streak determined the extent grade for an eye, measured outward from the optic disc.",
+          "why": "This is the correction to the research record, and the explanation does not present it as one. The research record wrote 'Only the longest streak per eye was graded', as if nothing else about streaks was assessed. The check's note says only the radial extent grade used the longest streak; the authors also graded macular involvement and inspected follow-up images for changes elsewhere. Neither the claim nor the verdict 'Partly' is stated."
+        },
+        {
+          "quote": "I checked how the authors defined each measurement before interpreting the counts.",
+          "why": "The counts are then never given. The note has them, and they are what the research record relied on: 27 of 156 eyes with lengthening and 12 with a new streak or branch, across 254 patient-years. A reader of the explanation alone learns that counts exist and agree with nothing in particular."
+        },
+        {
+          "quote": "They also counted new streaks within the central 3 mm of the macula in five eyes.",
+          "why": "The sentence reads as if counting was done in only five eyes. From the research record, the meaning is that new streaks within the central 3 mm were found in five eyes. It should also say that this is a separate assessment made on the 30-degree images, as the record's quote shows, and how it relates to the combined count of 12 eyes."
+        }
+      ],
+      "faithful": "Yes",
+      "note": "The explanation agrees with the record's quote, locus and note. It explains the measurement definitions clearly but gives none of the counts, and does not state the claim being checked or the verdict."
+    }
+  ],
+  "legibility": {
+    "reader": "An ophthalmologist familiar with longitudinal retinal imaging",
+    "text": "This unit checked one citation in the research record on a question about pseudoxanthoma elasticum: does a new angioid streak (a break in Bruch's membrane) lower the later rate of separate, roughly parallel breaks right beside it? The research record cited Risseeuw and colleagues (2021) as, in the researcher's judgement, the nearest longitudinal data. It said streaks lengthened in 27 of 156 eyes and new or branching streaks appeared in 12, over 254 patient-years; that only the longest streak per eye was graded; that new and branching streaks were counted together; and that where a new streak lay relative to existing ones was not analysed. The checker opened the full text on PubMed Central and returned 'Partly'. It first established how each measurement was defined. The extent grade of an eye is set by its longest streak, measured outward from the optic disc. Change over time was judged by comparing central and mid-peripheral images from the first and last visits. Separately, the authors looked for change inside the central 3 mm of the macula; in the paper's words, 'Last, we assessed changes in angioid streaks within the central 3000 μm by comparing the first and last 30° NIR imaging.' Figure 2 shows both a new macular streak and a branch of an existing streak. Confirmed: the counts. Across 254 patient-years, 27 of 156 eyes showed lengthening and 12 had a new streak or a branch, given as one combined count. Confirmed also: the paper reports no systematic measurement of where a separate new streak appeared relative to earlier ones. So the gap the question addresses is real in this source. Qualified: 'only the longest streak per eye was graded' is too narrow. The longest streak fixes the radial extent grade only. The authors also graded involvement of the macula and inspected the follow-up images for changes elsewhere in the fundus, so other streaks were looked at, though not measured one by one. And 'the nearest' study is the researcher's judgement, which this paper cannot confirm. For the question, the useful consequence is that the 12 eyes with a new streak or branch were identified from whole images, so the events needed could in principle be recovered from this cohort's archive; that inference is mine. I did not reopen the paper; this explanation rests on the checker's record."
+  }
+}
