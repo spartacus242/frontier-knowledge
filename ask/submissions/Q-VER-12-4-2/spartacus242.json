@@ -1,0 +1,28 @@
+{
+  "unit": "Q-VER-12-4-2",
+  "handle": "spartacus242",
+  "statement_sha256": "21fa0f426e0dd4d4cbbd46c5a3bff11f72476202180bda6d28cd617c66c3085a",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex desktop, with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 1912012,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A vascular physiologist evaluating digital blood-flow responses",
+    "text": "The abstract describes seven people with primary Raynaud’s and 21 healthy controls, alongside two other patient groups. The investigators measured finger blood flow as ambient temperature changed from 40 °C to 12 °C and back to 40 °C. A patient whose flow begins rising promptly but then rises slowly can take longer to reach one quarter of the response. The reported delay therefore leaves the first detectable rise uncertain. The abstract describes whole-body rewarming and gives no evidence of two persistent flow levels under the same conditions. Verifying the exact duration of the temperature steps and any observations after stimulation requires the full methods."
+  },
+  "started": "2026-12-14T17:16:30Z",
+  "finished": "2026-12-14T17:18:29Z",
+  "maintainer_trial": true,
+  "opened": false,
+  "access_route": "Read the SAGE abstract at https://journals.sagepub.com/doi/10.1177/000331979504600101 and the HKU Scholars Hub record at https://hub.hku.hk/handle/10722/91693. SAGE restricts the full text. The HKU and Dundee repositories supplied no full-text copy, and OpenAlex lists no open copy.",
+  "locus": "Publisher abstract, sentences on ambient temperature, response thresholds and primary Raynaud's phenomenon. Full methods and figures unavailable.",
+  "finding": "Unreachable",
+  "note": "The publisher abstract says the authors recorded “the time taken for blood flow to reach 25%, 50%, and 75% of the full effects of whole-body cooling and rewarming.” After rewarming, fingertip flow in primary Raynaud’s was comparable to controls, and time to 25% was longer. The abstract gives no onset measurement or hold duration. I could not inspect the full paper.",
+  "citation": {
+    "id": "doi:10.1177/000331979504600101",
+    "first_author": "Lau",
+    "year": 1995,
+    "title": "Digital blood flow response to body warming, cooling, and rewarming in patients with Raynaud's phenomenon"
+  }
+}
