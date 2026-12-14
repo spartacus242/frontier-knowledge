@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-4-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Digital blood flow response to body warming, cooling, and rewarming in patients ",
+  "statement": "Open doi:10.1177/000331979504600101 (Lau 1995, \"Digital blood flow response to body warming, cooling, and rewarming in patients with Raynaud's phenomenon\") and check whether it says what research unit Q-RES-12-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1177/000331979504600101",
+      "first_author": "Lau",
+      "year": 1995,
+      "title": "Digital blood flow response to body warming, cooling, and rewarming in patients with Raynaud's phenomenon"
+    },
+    "claim_in_record": "It shows a lag: in primary Raynaud's, flow after rewarming matched controls but took longer to begin rising. The temperature was changed for the whole body and held, not pulsed locally and removed, so it describes slow recovery under a sustained stimulus and cannot separate one slowly relaxing state from two stable ones. Abstract only.",
+    "research_unit": "Q-RES-12-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-4"
+  ],
+  "statement_sha256": "21fa0f426e0dd4d4cbbd46c5a3bff11f72476202180bda6d28cd617c66c3085a"
+}

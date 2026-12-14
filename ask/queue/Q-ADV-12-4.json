@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-12-4",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: In primary Raynaud phenomenon, can a brief change in local temperature switch th",
+  "statement": "In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition?",
+  "inputs": {
+    "research_unit": "Q-RES-12-4"
+  },
+  "distinct_from_units": [
+    "Q-GEN-12",
+    "Q-RES-12-4"
+  ],
+  "statement_sha256": "88ab380fafe784f10082e3fcec5c5ee72f0419218bae423198db02667b22d4f8"
+}

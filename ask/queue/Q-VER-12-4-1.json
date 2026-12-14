@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-4-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Laser-Doppler measurement of digital blood flow regulation in normals and in pat",
+  "statement": "Open doi:10.2340/00015555634347 (Kristensen 1983, \"Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon\") and check whether it says what research unit Q-RES-12-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.2340/00015555634347",
+      "first_author": "Kristensen",
+      "year": 1983,
+      "title": "Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon"
+    },
+    "claim_in_record": "It reports that in primary Raynaud's flow stayed low for a more prolonged period after cooling. That is one direction only, from normal to low, with recovery left to happen by itself; no opposite pulse was given to restore flow and no sham shows the low state holding at a fixed background. I read the abstract page, not the full text.",
+    "research_unit": "Q-RES-12-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-4"
+  ],
+  "statement_sha256": "91f0a2596b1a03141eb2d5342bd0a2d76c9942dd08c61e48ffee491ffc9b524f"
+}

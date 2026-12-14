@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-12-4-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular d",
+  "statement": "Open doi:10.1007/s10787-025-01792-0 (Fardoun 2025, \"Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular dysfunction\") and check whether it says what research unit Q-RES-12-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1007/s10787-025-01792-0",
+      "first_author": "Fardoun",
+      "year": 2025,
+      "title": "Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular dysfunction"
+    },
+    "claim_in_record": "Included as the current account of mechanism against which the candidate is new. In the part I read (the first 100,000 characters of a longer page) it explains attacks through cold-sensitive receptors on vessel muscle and through shunt vessels, and does not discuss two stable flow states, a difference between closing and reopening conditions, or what ends an attack.",
+    "research_unit": "Q-RES-12-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-12-4"
+  ],
+  "statement_sha256": "6198f6b6debf6d671432164233f6e9a4680f1c3906e562a3aab76f152d6e7109"
+}
