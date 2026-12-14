@@ -1,0 +1,31 @@
+{
+  "unit": "Q-VER-12-2-1",
+  "handle": "spartacus242",
+  "statement_sha256": "df60990a9227b4bb7d298d5fce44254e491295973ea5162ac47530c6f6b0b709",
+  "model": "gpt-6.2-astra",
+  "agent": "Codex desktop with a fresh source-review session",
+  "fresh_context": true,
+  "tokens": 3082684,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A developmental biologist studying actin organization and head regeneration in Hydra",
+    "text": "I checked which tissues each observation came from. Figure 3D shows how actin fibers are oriented around the ring. Figure 3E and movie S8 follow the ring after release from compression, when it keeps its shape without regenerating. That is the basis for the 60-hour claim. The Wnt3 result in supplementary Figure S1D comes from a different group of animals. The marker helped identify additional heads that had already differentiated. That measurement cannot tell us whether Wnt3 was present in a defect-free ring or whether it appeared before an actin aster. The research record accurately describes both the observation and the question the authors left open."
+  },
+  "started": "2026-12-14T00:45:54Z",
+  "finished": "2026-12-14T00:49:57Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "finding": "Supports",
+  "access_route": "I opened the published Science Advances article in PubMed Central (PMC11740953, DOI 10.1126/sciadv.adr9855), checked its full-text XML and read the supplementary figure and movie captions in the PMC Open Data archive.",
+  "locus": "Results, Defectless toroids fail to regenerate, Fig. 3D–E and movie S8. For the Wnt3 assay see Results, Mechanical induction of bicephalous morphogenesis, and supplementary Fig. S1D. See also the Discussion paragraph on the Wnt organizer.",
+  "quote": "The toroids retained their shape over 60 hours after release and did not break symmetry in their actin order nor regenerate",
+  "note": "The 60-hour interval starts when compression was released. The rings with no defects in actin orientation kept their shape and failed to regenerate. They later disintegrated before day 12 after dissection. The authors measured Wnt3 RNA in additional heads of two-headed animals. The paper and supplement report no Wnt stimulation of a toroid, organizer-marker measurement in defect-free rings, graft experiment, or comparison of the onset of Wnt3 expression with aster formation. The Discussion explicitly leaves the coupling between the defects and the Wnt organizer open. Wnt activity in the defect-free rings remains undetermined.",
+  "sources": [
+    {
+      "id": "doi:10.1126/sciadv.adr9855",
+      "first_author": "Ravichandran",
+      "year": 2025,
+      "title": "Topology changes of Hydra define actin orientation defects as organizers of morphogenesis"
+    }
+  ]
+}
