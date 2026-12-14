@@ -1,0 +1,29 @@
+{
+  "unit": "Q-VER-12-5-3",
+  "handle": "spartacus242",
+  "statement_sha256": "a59ac7c7f1ce6793d01922f4a0e1d55b4d2daa032def0bd09fee6ab6147c35e4",
+  "model": "gpt-6.2-astra",
+  "agent": "OpenAI Codex desktop with a fresh-context Codex source reader",
+  "fresh_context": true,
+  "tokens": 1096939,
+  "tokens_basis": "counted",
+  "legibility": {
+    "reader": "A fluid dynamicist studying turbulent transport in spatially localized flows",
+    "text": "Inagaki and Hamba start their simulations with turbulence concentrated near a plane and track where its kinetic energy goes. Figure 5 separates the mechanisms that carry energy away. Turbulent diffusion carries energy outward even in the run with zero rotation. In the rotating runs, pressure contributes much of the additional outward transport. I checked which part of the model one can set to zero for a stationary tank. Equation (15) multiplies turbulent helicity by the frame rotation rate. Setting that rate to zero removes this contribution. In equation (17) the authors replace twice the frame rotation by the mean absolute vorticity, which includes the curl of the mean fluid velocity. Applying the same conclusion to that expression would also require information about the mean flow inside the tank. Figure 8 shows that plane-averaged helicity in the rotating run is predominantly negative above the midplane and positive below. Local regions of either sign can contribute to each average. Table I and equation (19) show that the runs change the rotation rate with a fixed initial layer width. The authors discuss helicity correlation lengths when deriving a flux model, but they do not impose mixed-sign patches and vary their size. The paper establishes a relevant comparison. Ranking it against other studies is outside what this single source can establish."
+  },
+  "started": "2026-12-14T23:46:37Z",
+  "finished": "2026-12-14T23:48:37Z",
+  "maintainer_trial": true,
+  "opened": true,
+  "access_route": "Full arXiv v2 PDF at https://arxiv.org/pdf/1805.10849 and the corresponding HTML at https://arxiv.org/html/1805.10849v2",
+  "locus": "Section II.C, equations (15)-(17), and section V, summary. For the simulation see section III.A, Table I and equation (19), section III.B, Figs. 4-5, and section IV.A, Fig. 8. Section IV.B, equations (25)-(28), discusses the integral scales.",
+  "quote": "The model is associated with the turbulent helicity and the mean absolute vorticity.",
+  "finding": "Partly",
+  "note": "The simulations track outward energy transport from a turbulent layer. Equation (15) gives zero rotational pressure flux at zero system rotation. Equation (17) generalizes the model to include the curl of the mean fluid velocity, which can persist in a stationary tank. The rotating layer has opposite predominant plane-averaged helicity signs on its two sides. The study varies rotation rate and includes no independent sweep of helicity patch size. The relative ranking of this paper among prior results is the researcher's judgment.",
+  "citation": {
+    "id": "arxiv:1805.10849",
+    "first_author": "Inagaki",
+    "year": 2018,
+    "title": "Energy transport due to pressure diffusion enhanced by helicity and system rotation in inhomogeneous turbulence"
+  }
+}
