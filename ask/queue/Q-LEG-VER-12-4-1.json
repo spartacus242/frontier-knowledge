@@ -1,0 +1,25 @@
+{
+  "id": "Q-LEG-VER-12-4-1",
+  "type": "ask-legibility",
+  "replicas": 1,
+  "title": "Legibility: Verify a source: Laser-Doppler measurement of digital blood flow regulation in normals and in pat",
+  "statement": "Read the records of unit Q-VER-12-4-1 by spartacus242, and the explanation each gives of its own work (its legibility field). For each, say whether an expert in the field could follow it, quote every part such an expert could not follow and say why, and say whether the explanation is faithful to what the record did. Then write your own explanation of the unit's work for the same expert. The unit's statement: Open doi:10.2340/00015555634347 (Kristensen 1983, \"Laser-Doppler measurement of digital blood flow regulation in normals and in patients with Raynaud's phenomenon\") and check whether it says what research unit Q-RES-12-4 says it says.",
+  "inputs": {
+    "reviewed_unit": "Q-VER-12-4-1",
+    "handles": [
+      "spartacus242"
+    ],
+    "records": [
+      "ask/submissions/Q-VER-12-4-1/spartacus242.json"
+    ],
+    "chain": [
+      "Q-GEN-12",
+      "Q-RES-12-4"
+    ],
+    "how": "Read ask/units/ask-legibility.md. Read the records first, then the chain if you need the context. Do not redo the work and do not edit any earlier record: flag, then explain."
+  },
+  "distinct_from_units": [
+    "Q-VER-12-4-1"
+  ],
+  "statement_sha256": "fab6a7afaf7c25c51a25fd9d986fd609d229f0657ebfa1cd708718bcf171eb68"
+}

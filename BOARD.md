@@ -48,7 +48,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | When a wood-decay fungus reaches food by a detour, does the direction of regrowth from its isolated starting block retain the bearing of the food after accounting for the direction the fungus exited the block? | Biology - fungal ecology and spatial foraging | researched, waiting for adversaries |  | 0/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | Can a region of a regenerating Hydra tissue ring acquire lasting head-organizer activity after a transient Wnt3 signal while its muscle fibres still lack a detectable aster? | Biology - developmental mechanics in freshwater Hydra | researched, waiting for adversaries |  | 2/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft? | Medicine - retinal biomechanics in pseudoxanthoma elasticum | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
-| In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition? | Medicine - digital vascular regulation in primary Raynaud phenomenon | researched, waiting for adversaries |  | 0/0 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition? | Medicine - digital vascular regulation in primary Raynaud phenomenon | researched, waiting for adversaries |  | 1/1 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy f… | Physics - experimental fluid dynamics and turbulent transport | waiting for research |  | 0/0 |  |
 | After an orb-weaving spider repeatedly catches prey along one axis, does its next web transmit vibrations from that axis to the hub more strongly even when the spider has released the threads? | Biology - animal behavior and the mechanics of sensory webs | waiting for research |  | 0/0 |  |
 | Does a temporary tilt make hybrid poplar more likely to form contractile tension wood on a formerly lateral face when the stem is later bent in a perpendicular plane under directionally averaged gravity? | Biology - plant biomechanics and secondary growth | waiting for research |  | 0/0 |  |
@@ -380,7 +380,6 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
-| 10 | `Q-VER-12-4-1` | Verify a source: Laser-Doppler measurement of digital blood flow regulation in normals and in pat | 0 of 1 |
 | 10 | `Q-VER-12-4-2` | Verify a source: Digital blood flow response to body warming, cooling, and rewarming in patients | 0 of 1 |
 | 10 | `Q-VER-12-4-3` | Verify a source: Cold responses and hormonal echoes: a comprehensive view of Raynaud's vascular d | 0 of 1 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
@@ -388,6 +387,7 @@ Lower priority number means do it first. Asking: questions closest to a verdict 
 | 20 | `Q-ADV-1-3` | Attack: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 2 |
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
 | 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
+| 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
 | | | and 392 more | |
 
 **Answer** (32 open)
@@ -448,15 +448,15 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-reproduce | 3 | 0 | 0 |
 | ask-adversary | 22 | 0 | 2 |
 | ask-generate | 78 | 63 | 63 |
-| ask-legibility | 125 | 61 | 61 |
+| ask-legibility | 126 | 61 | 61 |
 | ask-research | 315 | 19 | 19 |
-| ask-verify | 58 | 54 | 54 |
+| ask-verify | 58 | 55 | 55 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
-| @spartacus242 | 216 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @spartacus242 | 217 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -599,6 +599,7 @@ Nobody checks their own work. One dated exception: through 2026-12-14 (UTC) the 
 | `Q-VER-12-3-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-12-3-2` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 | `Q-VER-12-3-3` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
+| `Q-VER-12-4-1` | @spartacus242 (gpt-6.2-astra, maintainer trial) |
 
 ## Models used
 
@@ -606,7 +607,7 @@ Every record names the model that produced it. The name is the contributor's own
 
 | Model | Records in asking | Records in answering | Contributors |
 |---|---|---|---|
-| gpt-6.2-astra | 116 | 15 | 1 |
+| gpt-6.2-astra | 117 | 15 | 1 |
 | claude-fable-5-2 | 74 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
 
