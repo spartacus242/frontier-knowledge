@@ -1,6 +1,6 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "news": {
   "OP-MATH-RH": [
    {
@@ -271,6 +271,27 @@
   ],
   "OP-PHYS-YM": [
    {
+    "date": "2026-12-09",
+    "status": "Claim, under expert review",
+    "headline": "Quanta reports two machine-checked Yang-Mills constructions; outside experts call them a real but partial step, with no mass gap",
+    "summary": "A Quanta Magazine article dated 9 December 2026, headed \"AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem\", describes two constructions of the theory: OpenAI's, and a second by Ethan Sussman of Northwestern and Levent Alpöge of Anthropic, built from an outline produced by an AI system, posted as a roughly 1,400-page text on 9 November with a formal Lean version added on 20 November. The committee's public index lists a submission from Alpöge and Sussman received on 15 November as work in progress. According to the article, both constructions control the theory at short distances and neither shows that the long-distance limit is unique; it says the OpenAI proof \"made no progress\" on the mass gap and that \"Neither construction solves the full problem.\" Mathematical physicists outside the committee are quoted on both sides. John Imbrie of the University of Virginia called the first step a \"huge accomplishment\" and the long-distance treatment \"a bit of a cop-out\". Roland Bauerschmidt of the University of Bonn said the results are \"really only scratching the surface.\" Antti Kupiainen of the University of Helsinki called the long-distance method \"soft\". Kasia Rejzner of the University of York said the constructions are appropriate mathematical foundations. The article says readable versions are still being worked out, including a 287-page English version by Scott Armstrong of New York University that Martin Hairer is leading a project to make understandable, and that this will take months. It does not mention refereeing or a journal. We read the article through a text copy retrieved on 14 December and quote only short phrases from it. Nobody claims the mass gap, so this page keeps the problem listed as open.",
+    "sources": [
+     {
+      "publisher": "Quanta Magazine",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "date": "2026-12-09",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+     },
+     {
+      "publisher": "Yang-Mills group (committee chaired by David Gross)",
+      "title": "YM: Pure Yang-Mills results and verification (repository front page)",
+      "date": "2026-11-25",
+      "url": "https://github.com/yang-mills-group/YM"
+     }
+    ],
+    "checked": "2026-12-15"
+   },
+   {
     "date": "2026-11-25",
     "status": "Claim, under expert review",
     "headline": "The committee publishes its assessment of the Yang-Mills existence proof and says a later part is still under review; no mass gap",
@@ -341,6 +362,27 @@
    }
   ],
   "OP-CS-PNP": [
+   {
+    "date": "2026-11-23",
+    "status": "Claim, machine-checked, not refereed",
+    "headline": "Anthropic and OpenAI each report a machine-checked proof that VP and VNP differ, an algebraic cousin of this problem; P versus NP itself is untouched",
+    "summary": "Quanta Magazine's update column of 3 December 2026 reports that Anthropic and OpenAI each announced, a few hours apart on 23 November, a proof checked in the Lean proof assistant that the classes VP and VNP are not equal, a conjecture Leslie Valiant made in 1979. It is an algebraic relative of P versus NP about computing a matrix quantity called the permanent with arithmetic circuits. Lance Fortnow, a complexity theorist, wrote on 24 November that the Anthropic paper shows the permanent of an n by n matrix needs circuits larger than any polynomial, and called it \"for now, the most important computational complexity result of the year.\" He also wrote that \"VP ≠ VNP does not imply this Boolean separation\" and that \"settling the P v NP question remains far out of reach for man or machine.\" Neither source reports a refereed publication or says that specialists have worked through the argument by hand; the check so far is the formal one. We read Fortnow's post and Quanta's column, not the two papers or the Lean code. This result would not decide P versus NP in either direction, so this page keeps the problem listed as open.",
+    "sources": [
+     {
+      "publisher": "Quanta Magazine",
+      "title": "Dual proofs of the longstanding 'VP versus VNP' conjecture (update column)",
+      "date": "2026-12-03",
+      "url": "https://www.quantamagazine.org/update/169766/"
+     },
+     {
+      "publisher": "Computational Complexity (blog of Lance Fortnow and Bill Gasarch)",
+      "title": "VP ≠ VNP",
+      "date": "2026-11-24",
+      "url": "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html"
+     }
+    ],
+    "checked": "2026-12-15"
+   },
    {
     "date": "2026-10-28",
     "status": "Claim, under expert review",
