@@ -1,8 +1,35 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-15",
+ "checked": "2026-12-17",
  "news": {
   "OP-MATH-RH": [
+   {
+    "date": "2026-12-04",
+    "status": "Progress report",
+    "headline": "Efforts to make the machine proof readable by people are under way; no human review of it is complete",
+    "summary": "Three preprints describe attempts to turn the formally checked proof into something mathematicians can read and audit. A paper dated 4 December 2026 by Ahmad Hassanat of Mutah University sets up the \"Riemann Proof Atlas\", which splits the readable Lean edition of the proof into 803 review units and counts a unit as covered after two independent approvals. By the paper's own account no expert review had been completed when it was written: every unit stood at zero approvals, and the paper says the project makes no statement that the hypothesis is established. A preprint from Zhou Ziheng, Demetri Terzopoulos and Ying Nian Wu of UCLA reports an AI-driven pipeline that rewrote the Lean proof as a 650-word roadmap, a 113-theorem breakdown and a 164-page journal-style text; the authors say the roadmap is not yet tested with readers and that correctness rests on the original formal check, not on their text. A note dated 30 November by Olga Holtz of UC Berkeley offers a short conditional derivation: the hypothesis would follow from one inequality about sums over primes, which the note leaves unproven and which is carried by the machine proof. None of the three is a refereed publication and none reports a gap in the formal proof. We read all three preprints through text copies retrieved on 15 December; the UCLA preprint carries no date. The checking status of the claim is unchanged.",
+    "sources": [
+     {
+      "publisher": "arXiv (Ahmad Hassanat, Mutah University)",
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/pdf/2612.08225"
+     },
+     {
+      "publisher": "arXiv (Zhou Ziheng, Demetri Terzopoulos, Ying Nian Wu, UCLA)",
+      "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis (undated preprint, read 15 December 2026)",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/pdf/2612.13303"
+     },
+     {
+      "publisher": "arXiv (Olga Holtz, UC Berkeley)",
+      "title": "The Riemann Hypothesis for Humans",
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/pdf/2612.03144"
+     }
+    ],
+    "checked": "2026-12-17"
+   },
    {
     "date": "2026-12-04",
     "status": "Claim, machine-checked, not refereed",
