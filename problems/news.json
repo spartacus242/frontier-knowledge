@@ -1,8 +1,29 @@
 {
  "about": "Latest info on open problems, shown on the site's Open questions page. One list per problem id (an id that `python3 verify/problems.py` lists), newest first. Rules are in problems/README.md under 'Latest info': every item reports what was claimed or published, by whom, and how far it has been checked, with at least one source a reader can open. Nothing here changes a problem's status, and nothing is called solved or proved before the mathematical or scientific community has accepted it.",
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "news": {
   "OP-MATH-RH": [
+   {
+    "date": "2026-12-12",
+    "status": "Claim, machine-checked, not refereed",
+    "headline": "OpenAI posts a second, separate machine-checked proof that covers the Riemann hypothesis; an outside mathematician's replay passes",
+    "summary": "On 12 December 2026 OpenAI added twelve manuscripts to its public mathematics repository. One, of roughly 150 pages, claims the extended Riemann hypothesis for the Dedekind zeta functions of all number fields, of which the ordinary Riemann hypothesis is the simplest case. OpenAI describes these as raw outputs of an internal model, not finished papers. Andrew Sutherland of MIT replayed the accompanying Lean proof and reports on his own page, last updated 14 December, that every check passed: a build with no network access, several independent proof checkers, and a comparison of the final theorems against a fixed challenge file, with the Riemann hypothesis statement being the standard library's own definition. His page also says what the checks leave open: whether the formal statements say what the manuscripts claim is \"a separate question, not settled by these checks.\" The Decoder reports that the mathematician Abhishek Saha wrote that the proof leans on two other AI-generated papers of more than 100 and 200 pages, and described it as \"a psychedelic dream conjured up by a superhuman AI\". No refereed publication or prize-body statement on this manuscript has appeared. This is a second formal proof from a different company, reached by a different route from the 20 November claim, and like that one it has passed machine checking and has not been read through and accepted by mathematicians. We read Sutherland's page and The Decoder's report through text copies retrieved on 19 December; we did not open OpenAI's repository or the manuscript.",
+    "sources": [
+     {
+      "publisher": "Andrew Sutherland, MIT",
+      "title": "Replay of the OpenAI extended Riemann hypothesis Lean proof (checks page)",
+      "date": "2026-12-14",
+      "url": "https://math.mit.edu/~drew/erh/"
+     },
+     {
+      "publisher": "The Decoder",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "date": "2026-12-13",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+     }
+    ],
+    "checked": "2026-12-20"
+   },
    {
     "date": "2026-12-05",
     "status": "Progress report",
