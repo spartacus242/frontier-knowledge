@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-CS-PNP-1-4-3",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Lifting with Colourful Sunflowers",
+  "statement": "Open doi:10.4230/LIPIcs.CCC.2025.36 (de Rezende 2025, \"Lifting with Colourful Sunflowers\") and check whether it says what research unit Q-RES-CS-PNP-1-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.4230/LIPIcs.CCC.2025.36",
+      "first_author": "de Rezende",
+      "year": 2025,
+      "title": "Lifting with Colourful Sunflowers"
+    },
+    "claim_in_record": "Section 3, Lemma 19 maps an output edge to two pigeons with colliding holes. A single marked vertex supplies no such pair by that map. Theorem 3 covers the stronger edge-only search requirement. The candidate gives a different output relation, even though its extra outputs are legal on at most 1/50 of pairs under the specified product law. That law need not be the distribution of lifted instances.",
+    "research_unit": "Q-RES-CS-PNP-1-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-CS-PNP-1-4"
+  ],
+  "statement_sha256": "6c4588774fa6909c103cf935f4e526ba84b9a185b0a58f45be5f63857ee570f9"
+}

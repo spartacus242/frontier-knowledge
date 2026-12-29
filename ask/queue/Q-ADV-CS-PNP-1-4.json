@@ -1,0 +1,15 @@
+{
+  "id": "Q-ADV-CS-PNP-1-4",
+  "type": "ask-adversary",
+  "replicas": 2,
+  "title": "Attack: For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n an",
+  "statement": "For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques from the annotated complete (k−1)-partite graphs has at least n^(c√k) gates?",
+  "inputs": {
+    "research_unit": "Q-RES-CS-PNP-1-4"
+  },
+  "distinct_from_units": [
+    "Q-GEN-CS-PNP-1",
+    "Q-RES-CS-PNP-1-4"
+  ],
+  "statement_sha256": "56405795e55098df3584a5b04f4935b1eb48187254a1dfb2941dc52b351d62f1"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-CS-PNP-1-4-2",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: Randomized feasible interpolation and monotone circuits with a local oracle",
+  "statement": "Open doi:10.1142/S0219061318500125 (Krajíček 2018, \"Randomized feasible interpolation and monotone circuits with a local oracle\") and check whether it says what research unit Q-RES-CS-PNP-1-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "doi:10.1142/S0219061318500125",
+      "first_author": "Krajíček",
+      "year": 2018,
+      "title": "Randomized feasible interpolation and monotone circuits with a local oracle"
+    },
+    "claim_in_record": "In §7, (12.1)–(12.3) and Lemma 7.2 constrain the edge part of each term even when the oracle subcircuits have arbitrary size. Substitution of vertex oracles leaves that constraint in place. The lemma supplies no reduction of all small annotated circuits to (12). Section 3, Lemma 3.1 and §5, Corollary 5.4 also do not require the resulting oracle rectangles to have vertex-incidence positive sides.",
+    "research_unit": "Q-RES-CS-PNP-1-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-CS-PNP-1-4"
+  ],
+  "statement_sha256": "e6bccc5766183d7664505b73d282fdfc2425d70cab6bbd381cc618524200afe6"
+}

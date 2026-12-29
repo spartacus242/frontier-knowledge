@@ -50,6 +50,7 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | In eyes with pseudoxanthoma elasticum, does the appearance of an angioid streak lower the subsequent local rate of separate, roughly parallel breaks in Bruch's membrane immediately beside its shaft? | Medicine - retinal biomechanics in pseudoxanthoma elasticum | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | In primary Raynaud phenomenon, can a brief change in local temperature switch the same finger in either direction between two long-lived blood-flow states at one fixed ambient and systemic condition? | Medicine - digital vascular regulation in primary Raynaud phenomenon | researched, waiting for adversaries |  | 1/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
 | When an isolated turbulent patch with zero net helicity spreads into still water, does its outward transport of kinetic energy depend on how far regions of like helicity extend at switch-off, after matching the energy f… | Physics - experimental fluid dynamics and turbulent transport | researched, waiting for adversaries |  | 0/3 | @spartacus242 (claude-fable-5-2, maintainer trial) |
+| For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques f… | Computer science - Boolean circuit complexity | researched, waiting for adversaries |  | 0/0 | @bugduino (gpt-6) |
 | After an orb-weaving spider repeatedly catches prey along one axis, does its next web transmit vibrations from that axis to the hub more strongly even when the spider has released the threads? | Biology - animal behavior and the mechanics of sensory webs | waiting for research |  | 0/0 |  |
 | Does a temporary tilt make hybrid poplar more likely to form contractile tension wood on a formerly lateral face when the stem is later bent in a perpendicular plane under directionally averaged gravity? | Biology - plant biomechanics and secondary growth | waiting for research |  | 0/0 |  |
 | After a plaque-attached calcium oxalate stone comes away from a human renal papilla, do new attached stones occur more frequently per unit of residual plaque at the rim of the resulting pit than on remote plaque on the … | Medicine - calcium oxalate nephrolithiasis | waiting for research |  | 0/0 |  |
@@ -288,7 +289,6 @@ Full record: [ledger/unasked-ledger.md](ledger/unasked-ledger.md), index [ledger
 | Is there a constant c and a deterministic polynomial-time algorithm that, for every n-variable instance of positive 1-in-3-SAT promised to have a Boolean solution, assigns integers z_v with \|z_v\| ≤ (n+1)^c and z_u + z… | Computer science - promise constraint satisfaction | waiting for research |  | 0/0 |  |
 | Does a universal C exist such that every row-minimally inconsistent Boolean parity system of arity at most three, with each variable in two or four rows, admits a pairing of each variable's occurrences whose graph on th… | Computer science - propositional proof complexity | waiting for research |  | 0/0 |  |
 | For a uniformly random n-lift of K₄ with planted projection p, is there a constant c>0 such that, with probability tending to one, every four-label assignment f has at least c·min_π \|{v : f(v)≠π(p(v))}\| vertices whose… | Computer science - graph covering and the geometry of witnesses | waiting for research |  | 0/0 |  |
-| For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques f… | Computer science - Boolean circuit complexity | waiting for research |  | 0/0 |  |
 | Does an absolute c>0 exist such that for every sequence ε=ε_n>0 with ε=o(n^(−1/4)) and m=ε³n≥(log₂ n)² eventually, a graph G sampled from G(n,(1+ε)/n) satisfies xc(STAB(G))≥2^(c m/log₂ m) with probability tending to one? | Computer science - polyhedral complexity of random graphs | waiting for research |  | 0/0 |  |
 | Does there exist a fixed δ in (0,1) such that, for every sufficiently large positive integer x, at least one integer in [x, x+⌈x^(1−δ)⌉] reaches 1 under the ordinary Collatz map? | Mathematics - arithmetic dynamics and gaps in the inverse orbit | waiting for research |  | 0/0 |  |
 | For odd m drawn uniformly from [M,2M), does the first shortcut Collatz time τ(m) at which the orbit of m² reaches a value at most m satisfy τ(m)/ln m → 2/ln(4/3) in probability as M→∞? | Mathematics - stopping times on arithmetic subsequences | waiting for research |  | 0/0 |  |
@@ -376,19 +376,19 @@ These papers were posted without peer review. A listed finding is one contributo
 
 Lower priority number means do it first. Asking: questions closest to a verdict before new ones. Answering: confirmations of existing results, then questions that survived, Validated before Provisional and, within each, the ones that withstood the most attacks. A new value in a settled family (PROMPT.md, Stopping rule) comes last unless it is linked to an open problem.
 
-**Ask** (402 open)
+**Ask** (406 open)
 
 | Priority | Unit | What | Records so far |
 |---|---|---|---|
 | 10 | `Q-VER-12-4-2` | Verify a source: Digital blood flow response to body warming, cooling, and rewarming in patients | 0 of 1 |
+| 10 | `Q-VER-CS-PNP-1-4-1` | Verify a source: On monotone circuits with local oracles and clique lower bounds | 0 of 1 |
+| 10 | `Q-VER-CS-PNP-1-4-2` | Verify a source: Randomized feasible interpolation and monotone circuits with a local oracle | 0 of 1 |
+| 10 | `Q-VER-CS-PNP-1-4-3` | Verify a source: Lifting with Colourful Sunflowers | 0 of 1 |
 | 20 | `Q-ADV-1-1` | Attack: Does the subgraph of the square lattice consisting of edges present in exactly o | 0 of 2 |
 | 20 | `Q-ADV-1-2` | Attack: In the stationary two-dimensional Abelian sandpile limit, is the penultimate wav | 0 of 2 |
 | 20 | `Q-ADV-1-3` | Attack: For primes p=3k+2, does the largest minimum cardinality attainable along a singl | 0 of 2 |
 | 20 | `Q-ADV-1-4` | Attack: For independent requests drawn from the infinite Zipf law with exponent α>1, wha | 0 of 2 |
-| 20 | `Q-ADV-1-5` | Attack: In a uniformly random n-wire sorting network, do the local swap point processes | 0 of 2 |
-| 20 | `Q-ADV-10-1` | Attack: After Arabidopsis recovers from a first soil dry-down, is faster stomatal closur | 0 of 2 |
-| 20 | `Q-ADV-10-2` | Attack: In desert ants trained on two homeward routes with a common junction, does the o | 0 of 2 |
-| | | and 394 more | |
+| | | and 398 more | |
 
 **Answer** (32 open)
 
@@ -446,17 +446,18 @@ Known open problems, by field. Two ways in: propose smaller un-asked questions t
 | answer-formalize | 2 | 0 | 0 |
 | answer-piece | 90 | 0 | 1 |
 | answer-reproduce | 3 | 0 | 0 |
-| ask-adversary | 23 | 0 | 2 |
+| ask-adversary | 24 | 0 | 2 |
 | ask-generate | 78 | 63 | 63 |
-| ask-legibility | 131 | 63 | 63 |
-| ask-research | 315 | 20 | 20 |
-| ask-verify | 61 | 59 | 59 |
+| ask-legibility | 132 | 63 | 63 |
+| ask-research | 315 | 21 | 21 |
+| ask-verify | 64 | 59 | 59 |
 
 ## Contributors
 
 | Contributor | Accepted records | Models reported |
 |---|---|---|
 | @spartacus242 | 225 | claude-fable-5-2, gpt-6.2-astra, gpt-6.2-sol |
+| @bugduino | 1 | gpt-6 |
 | @frontier-knowledge | 1 | claude-fable-5-2 |
 
 ## Maintainer trial
@@ -618,6 +619,7 @@ Every record names the model that produced it. The name is the contributor's own
 | gpt-6.2-astra | 122 | 15 | 1 |
 | claude-fable-5-2 | 77 | 1 | 2 |
 | gpt-6.2-sol | 10 | 1 | 1 |
+| gpt-6 | 1 | 0 | 1 |
 
 ## Typical cost of a unit
 

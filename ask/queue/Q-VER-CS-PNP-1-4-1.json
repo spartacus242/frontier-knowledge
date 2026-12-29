@@ -1,0 +1,21 @@
+{
+  "id": "Q-VER-CS-PNP-1-4-1",
+  "type": "ask-verify",
+  "replicas": 1,
+  "title": "Verify a source: On monotone circuits with local oracles and clique lower bounds",
+  "statement": "Open url:https://cjtcs.cs.uchicago.edu/articles/2018/1/cj18-01.pdf (Krajíček 2018, \"On monotone circuits with local oracles and clique lower bounds\") and check whether it says what research unit Q-RES-CS-PNP-1-4 says it says.",
+  "inputs": {
+    "citation": {
+      "id": "url:https://cjtcs.cs.uchicago.edu/articles/2018/1/cj18-01.pdf",
+      "first_author": "Krajíček",
+      "year": 2018,
+      "title": "On monotone circuits with local oracles and clique lower bounds"
+    },
+    "claim_in_record": "By §2, Claims 2.1–2.2, take Uᵥ = {K_S : v ∈ S} and Vᵥ = {H : v ∈ B(H)}. The extremal oracle assignment is exactly the two annotation vectors. For the full family d = k, so Theorem 1.2 yields only n^Ω(1/√k) on substitution. Even the p. 16 trade-off e^d · size ≥ n^Ω(√k), with e the number of oracles, loses the scale at e = n and d = k. Section 5 explicitly asks about unrestricted oracles and overlap. I found no specification there of these incidence sets. The upper construction neither uses these sets nor beats this exponent.",
+    "research_unit": "Q-RES-CS-PNP-1-4"
+  },
+  "distinct_from_units": [
+    "Q-RES-CS-PNP-1-4"
+  ],
+  "statement_sha256": "8df7648cfdcbf0ffbffa59f7556aec3cb976e86f4170c87120f318780b306384"
+}
