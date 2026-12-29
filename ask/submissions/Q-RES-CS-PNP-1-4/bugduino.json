@@ -1,0 +1,344 @@
+{
+  "unit": "Q-RES-CS-PNP-1-4",
+  "handle": "bugduino",
+  "statement_sha256": "56405795e55098df3584a5b04f4935b1eb48187254a1dfb2941dc52b351d62f1",
+  "model": "gpt-6",
+  "agent": "OpenAI Codex desktop (local codex-cli 0.130.0)",
+  "fresh_context": true,
+  "tokens": 130000,
+  "tokens_basis": "estimated",
+  "legibility": {
+    "reader": "A circuit complexity researcher familiar with monotone separation and the Karchmer–Wigderson relation",
+    "text": "The main risk is rediscovering a question about local oracles in different notation. I checked the journal definitions against both halves of the promise. Index a rectangle by a vertex v. Its rows are cliques containing v and its columns are graphs H with v in B(H). Their union has exactly the probability used by the question. On positive inputs the given bits are the smallest allowed by these rectangles, and on negatives they are the largest. Claims 2.1–2.2 of Krajíček and Oliveira make this an exact test of correctness for those oracles.\n\nThe distinction comes from fixing the rows. A clique is in k of them. Theorem 1.2 loses a factor d in the exponent for overlap d, and the proof after (4.2) pays for many choices of active oracles. Substituting d = k leaves an exponent of order 1/√k in the guarantee, far below the required √k. The matching construction partitions cliques according to a chosen subset. It does not show that the supplied marks achieve a saving. Krajíček’s separate Lemma 7.2 allows very general oracle computations, but only alongside small clique tests in a particular form.\n\nI also checked the stronger ordinary clique–colouring bound of de Rezende and Vinyals. Their Lemma 19 extracts a collision from the endpoints of a missing edge. With the new coordinates a legal answer can instead be one vertex of S ∩ B(H). The low probability of this event under the question’s law gives no license to ignore those pairs in an exact reduction.\n\nThe closest objection is §5 of the first paper. It expressly raises the power of overlap in general. I found no formulation there fixing the rows to membership, and a saving from arbitrary rectangles need not use those rows. This narrow distinction warrants independent scrutiny. My recommendation concerns the question’s novelty and significance only."
+  },
+  "started": "2026-12-29T09:46:47Z",
+  "finished": "2026-12-29T09:58:45Z",
+  "usage_note": "No per-session meter was available. Roughly 100,000 tokens of tool output plus 30,000 for instructions, reasoning and generated text for this unit. I did not count retransmission of unchanged context. The version identifies the installed CLI.",
+  "gate0": {
+    "domain": "Computer science - Boolean circuit complexity",
+    "headline": "Does the monotone clique lower bound survive when marks reveal clique membership and can exclude vertices on the colouring side?",
+    "headline_provenance": "I supplied this plain-language summary. The frozen input has a canonical question and two alternatives but no separate ranked headline. The comparison is to the clique lower-bound scale under low locality.",
+    "canonical": "For k=⌊n^(1/4)⌋, does there exist c>0 such that, for all sufficiently large n and every mark map B of locality at most 1/50 as defined below, every fan-in-two monotone circuit separating the vertex-annotated k-cliques from the annotated complete (k−1)-partite graphs has at least n^(c√k) gates?",
+    "alternatives": [
+      "If one bit per vertex reveals membership in the positive clique, can admissible vertex exclusions on the negative instances ever beat the n^Ω(√k) circuit-size bound?",
+      "Does the clique-versus-coloring lower-bound scale survive when an oracle rectangle is allowed for each vertex and its positive side consists exactly of cliques containing that vertex?"
+    ],
+    "motivation": "A vertex belongs to many possible cliques, and each clique activates exactly k membership bits. This fixes the shape of the positive oracle sets while allowing their overlap to grow. Can a choice of correlated exclusions on the other side exploit that overlap?",
+    "depth": {
+      "object_test": "The answer would be a fact about the minimum size of monotone circuits on an annotated graph promise.",
+      "deletion_test": "If the literature vanished, graphs, maps and circuits would still fix the answer.",
+      "terminal_estimand": "Does a uniform n^(c√k) lower bound survive the best admissible annotations?",
+      "clauses": "Matches none of (a)–(e) because the property is intrinsic to computation. Each case consists of n, a map B and a separator.",
+      "result": "Pass"
+    },
+    "presuppositions": [
+      "Positive inputs are (E(K_S),1_S) for all k-subsets S of [n], with vertices outside S isolated. For every complete (k−1)-partite H on [n] with nonempty classes, the negative input is (E(H),1_{[n]∖B(H)}), where the second vector is the indicator of the complement of B(H).",
+      "B maps each such graph to a subset of its vertices. Its locality is Pr[S∩B(H)≠∅] for independent uniform S and H, with H induced by a uniform surjection from [n] to [k−1]. The locality bound restricts only B, while correctness is required on every positive and every negative input.",
+      "For each B, the circuit may depend on B and uses AND and OR gates on edge and annotation bits with no negations. The gate count excludes the computation of B.",
+      "For each sufficiently large integer n, k = ⌊n^(1/4)⌋. Vertices are labelled, graphs are simple and undirected and a circuit is a finite DAG with fan-in two and unrestricted fan-out. The same positive constant c must work across n, B and circuits."
+    ]
+  },
+  "gate1": {
+    "what_counts_as_an_answer": "An affirmative answer requires a proof of one c > 0 and n₀ such that for every n ≥ n₀ and admissible B every correct separator uses at least n^(c√k) gates. A negative answer requires that for every c > 0 and every N there be an n ≥ N with an admissible B and a correct circuit strictly below that bound. Equivalently, exhibit or prove existence of a sequence n → ∞ with log(size)/(√k log n) → 0. The sequence need not cover every n. A single upper bound n^(a√k) with fixed a > 0, finite tests or high-probability correctness would be insufficient.",
+    "reformulation": "None. The frozen question is a yes/no statement with a specified threshold and both sides testable by proof.",
+    "presupposition_status": "1. Established by definition. Every k-subset generates a positive. All partitions into exactly k−1 nonempty classes generate negatives, and some two of any k vertices share a class. Thus the edge promises are disjoint. 2. Established by definition. Enumerate surjections independently of S. Each labelled graph arises from (k−1)! renamings of its classes. B depends on that graph alone. Its empty choice has locality zero. 3. Established by the model. B is uncharged and may vary with n. A monotone separator always exists by taking the OR over k-sets of the AND of their internal edges, using binary trees. 4. These are size and graph conventions, with k ≥ 5 and k < n eventually. Counting the input vertices of a circuit as well as gates adds at most binom(n,2)+n+2 after sharing, immaterial at the proposed scale. No empirical or contested premise is needed.",
+    "scope": "All maps from the specified negative graphs into the power set of [n] are eligible if Pr[S ∩ B(H) ≠ ∅] ≤ 1/50. This joint event is measured under a product law. It places neither a separate cap on every |B(H)| nor a tolerance for errors by the separator."
+  },
+  "gate2": {
+    "ledger_check": "Scanned all 240 entries in ledger/INDEX.md at c7a1b6fad3f7998c6414f6d4c2392fa140e9822d, including domain and question fields. Checked clique, partite, colour/color, monotone, oracle, circuit, graph, approximation, rectangles, interpolation, annotation and related terms. The colouring hit concerned van der Waerden numbers. No near-duplicate identified in that index.",
+    "search_scope": "2026-12-29 UTC. Queries 1–26 are web or literature searches (6, 14 and 18 used arXiv literature search). The last three are additional OpenAlex cited-by screens. Query 1 was the title test, 2 and 3 the plain headline. I looked for upper as well as lower bounds, then checked proof complexity, communication complexity, graph deletion and older test-graph terminology. The order here groups the forward citations at the end.",
+    "queries": [
+      {
+        "query": "Monotone Circuit Lower Bounds for Vertex-Annotated Clique versus Coloring with Local Oracles",
+        "returned": "Obvious title. The nearest hit was the 2018 local-oracle paper (prior 1). Theorem 1.2 and §5 separate its overlap hypothesis from its unrestricted question."
+      },
+      {
+        "query": "Do marks showing which vertices belong to a clique let small monotone circuits distinguish it from a colorable graph?",
+        "returned": "Plain headline. Results included lifting, clique approximation and cutting planes. Prior 3 reduces to finding an edge, without the vertex output."
+      },
+      {
+        "query": "Can revealing clique membership and excluding a few vertices in each coloring beat monotone circuit lower bounds?",
+        "returned": "Plain headline in terms of allowed exclusions. Results included formalizations of ordinary clique bounds and the lifting paper, not a rule for marking each negative graph."
+      },
+      {
+        "query": "\"monotone circuits with local oracles\" clique lower bounds locality unrestricted 2026",
+        "returned": "The 2018 journal and author copies describe the same restricted result. Its §5 asks about general overlap."
+      },
+      {
+        "query": "clique coloring lower bounds \"local oracles\" approximation method CLO Krajicek Oliveira beyond overlap restrictions new results",
+        "returned": "The stronger search for removal of the overlap assumption led back to the same theorem and its discussion, with no printed incidence case identified."
+      },
+      {
+        "query": "clique \"local oracles\" monotone circuits randomized feasible interpolation protocols errors lower bounds",
+        "returned": "The arXiv literature search returned both local-oracle papers and a random-resolution disjunction paper. The latter reviews the replacement of error rectangles by oracles in §2.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://arxiv.org/pdf/2609.10602",
+            "first_author": "Papamakarios",
+            "year": 2026,
+            "title": "Feasible disjunction for random resolution",
+            "read_level": "§2, p. 3, discussion of static error and interpolation."
+          }
+        ]
+      },
+      {
+        "query": "clique vs coloring monotone circuits lower bounds with errors rectangles on pairs Karchmer Wigderson communication 2025 2026",
+        "returned": "Communication vocabulary found clique approximation, a communication game and the lifting result. I checked the output map in prior 3, Lemma 19."
+      },
+      {
+        "query": "“monotone CLOs” lower bounds locality clique rectangles 2026 OR 2025 OR 2024",
+        "returned": "An open-problems listing concerns general separation of NP sets. Other results concerned ordinary clique or limited negations."
+      },
+      {
+        "query": "“local oracle” clique coloring “monotone” feasible interpolation Krajíček circuit lower bounds 2026 -oliveira",
+        "returned": "The journal text of prior 2 and a separate random-resolution interpolation paper surfaced. The latter's §3 restricts to a subproduct of instances.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://lmcs.episciences.org/3120/pdf",
+            "first_author": "Krajíček",
+            "year": 2017,
+            "title": "A feasible interpolation for random resolution",
+            "read_level": "§3, Lemma 3.3 and proof of Theorem 1.1. The ordinary problem is restricted to subsets on each side."
+          }
+        ]
+      },
+      {
+        "query": "vertex membership inputs clique monotone circuit \"vertex variables\" k-clique approximation extra variables clique coloring sunflower lower bound",
+        "returned": "Search for extra vertex variables returned lifting and work on graph colouring encodings. I found no assertion for these mark bits."
+      },
+      {
+        "query": "Razborov Alon Boppana monotone network clique chromatic number approximation method test graphs negative test graphs 1985 1987",
+        "returned": "Historical test-graph vocabulary led to the ordinary edge-variable bound in §3 of the 1987 paper and expositions of approximation.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://web.math.princeton.edu/~nalon/PDFS/Publications/The%20monotone%20circuit%20complexity%20of%20Boolean%20functions.pdf",
+            "first_author": "Alon",
+            "year": 1987,
+            "title": "The monotone circuit complexity of Boolean functions",
+            "read_level": "§3, lattice construction and Theorem 3.11. Used for historical scope only."
+          }
+        ]
+      },
+      {
+        "query": "site:eccc.weizmann.ac.il \"clique\" \"local oracles\" monotone lower bounds clique colouring approximation method 2026",
+        "returned": "ECCC results discuss the oracle barrier and randomized proof interpolation. I followed up the thesis and proof-complexity reports via author or university copies."
+      },
+      {
+        "query": "clique colouring lifting monotone circuits error rectangles \"pigeonhole\" with advice partial function restrictions lower bound 2026",
+        "returned": "The pigeonhole and lifting route again returned prior 3. Its reduction needs a pair witnessing a colour collision."
+      },
+      {
+        "query": "\"clique\" \"monotone\" \"locality\" local oracles overlap Krajíček Oliveira approximation function 2026 upper bounds small circuits clique",
+        "returned": "The arXiv search for small constructions returned the two local-oracle papers and a different use of locality in hardness magnification. Prior 1, Lemma 4.1 selects a subset per clique."
+      },
+      {
+        "query": "\"clique\" \"monotone\" coloring with errors sunflower negative tests removal of vertices robust clique colouring circuit lower bounds",
+        "returned": "Sunflower results include random-graph tests and clique versus colouring. I checked the distinction between those negative distributions.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://drops.dagstuhl.de/storage/00lipics/lipics-vol339-ccc2025/LIPIcs.CCC.2025.4/LIPIcs.CCC.2025.4.pdf",
+            "first_author": "Błasiok",
+            "year": 2025,
+            "title": "Hardness of Clique Approximation for Monotone Circuits",
+            "read_level": "Definitions 1–2 and Theorem 3. The negative test is a random graph."
+          }
+        ]
+      },
+      {
+        "query": "\"Randomized feasible interpolation and monotone circuits with a local oracle\" Krajicek DOI clique lower bound problem",
+        "returned": "The author-hosted journal PDF of prior 2 places the restricted result at (12) and Lemma 7.2. The preceding generalization is speculative."
+      },
+      {
+        "query": "\"clique\" \"local oracles\" rectangles monotone structure -Oliveira circuit lower bounds Yao fusion approximation \"CLO\"",
+        "returned": "Fusion and rectangle terms led to prior 1, including its suggestion in §5, and a comparison of interpolation protocols."
+      },
+      {
+        "query": "\"clique\" \"lower bounds\" approximate monotone circuits Karchmer Wigderson \"errors\" rectangles small locality flexible inputs graph coloring advice 2026",
+        "returned": "The arXiv search surfaced the local-oracle framework, random resolution and work on depth and communication. No matching size bound for vertex rectangles surfaced."
+      },
+      {
+        "query": "\"On Protocols for Monotone Feasible Interpolation\" \"oracle\" clique coloring error Krajicek extension",
+        "returned": "Follow-up on protocols. The accessible preprint, §§1.1–1.2 and Theorems 1–2, compares equality and inequality protocols and cites randomized interpolation as a different approach.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://arxiv.org/pdf/2201.05662",
+            "first_author": "Folwarczný",
+            "year": 2022,
+            "title": "On Protocols for Monotone Feasible Interpolation",
+            "read_level": "Preprint §§1.1–1.2 and Theorems 1–2. ACM PDF returned 403."
+          }
+        ]
+      },
+      {
+        "query": "\"monotone circuits\" \"local oracles\" positive inputs vertices membership clique bounded overlap sunflower OR clique-coloring OR cliques -site:github.com",
+        "returned": "The bounded-overlap search returned prior 1 and a thesis treatment of the ordinary test distributions, with no further vertex-specific theorem identified."
+      },
+      {
+        "query": "Bruno Cavalar sunflower theorems computational complexity thesis clique filetype:pdf local oracle upper bounds clique monotone",
+        "returned": "Recovered the thesis and conference summary. The thesis §7.1 discusses prior 1, then changes the negative distribution to an Erdős–Rényi graph.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://www.ime.usp.br/~brunopc/files/mscthesis.pdf",
+            "first_author": "Cavalar",
+            "year": 2020,
+            "title": "Sunflower theorems in monotone circuit complexity",
+            "read_level": "Author copy, §7.1. ECCC served an unavailable page and the thesis repository timed out."
+          },
+          {
+            "id": "url:https://repositorio.usp.br/directbitstream/1fbf35c7-7181-4c34-bcb1-749b3d896938/3057141.pdf",
+            "first_author": "Cavalar",
+            "year": 2021,
+            "title": "Sunflower Theorems in Monotone Circuit Complexity",
+            "read_level": "Final comparison before the references. SBC returned HTML instead of the PDF."
+          }
+        ]
+      },
+      {
+        "query": "Khaniki \"On Proof Complexity of Resolution over Polynomial Calculus\" random protocols monotone circuits lower bound pdf proof",
+        "returned": "The 2020 report on resolution over polynomial calculus, p. 3, describes the oracle bound as restricted and questions its sufficiency for proof lower bounds.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://iuuk.mff.cuni.cz/~koucky/EPAC/papers/TechRep-Khaniki-ECCC-TR20-034.pdf",
+            "first_author": "Khaniki",
+            "year": 2020,
+            "title": "On Proof complexity of Resolution over Polynomial Calculus",
+            "read_level": "Report 34, p. 3. The ACM PDF returned 403 and ECCC revision 3 served an unavailable page. Only the report is used."
+          }
+        ]
+      },
+      {
+        "query": "site:arxiv.org \"Monotone Circuit Lower Bounds from Robust Sunflowers\" clique",
+        "returned": "The robust-sunflower preprint uses an Erdős–Rényi negative distribution in Definition 3.5. Its clique theorem addresses the ordinary function.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://arxiv.org/pdf/2012.03883",
+            "first_author": "Cavalar",
+            "year": 2022,
+            "title": "Monotone Circuit Lower Bounds from Robust Sunflowers",
+            "read_level": "Preprint v2, Definition 3.5 and Theorem 3.23. The Springer PDF returned 503 and Warwick timed out."
+          }
+        ]
+      },
+      {
+        "query": "monotone circuit lower bounds clique vs colouring \"isolated vertices\" almost complete multipartite graphs deleting vertices robust separation",
+        "returned": "Searching for isolated vertices found uses for the positive examples and work on graph detection and approximation, without a corresponding exclusion rule on negative examples."
+      },
+      {
+        "query": "monotone clique lower bound \"deletions\" multipartite graphs adversarially deleted vertices negative test graphs approximation Razborov partial coloring density",
+        "returned": "The deletion vocabulary mainly returned graph editing and partial colouring algorithms, plus lectures on standard monotone lower bounds."
+      },
+      {
+        "query": "monotone clique coloring \"partial\" robustness Karchmer Wigderson communication game output vertex instead of edge pigeonhole errors rectangle DAG",
+        "returned": "The alternate-output search returned rectangle DAGs and the lifting paper. The reduction in Lemma 19 decodes two pigeons from an edge."
+      },
+      {
+        "query": "https://api.openalex.org/works?filter=cites:W2609258665&per_page=100",
+        "returned": "Citations to prior 1 included many book chapters, proof-system papers and sunflower work. I followed up the protocol, resolution and sunflower leads. This was a title screen, not 29 independent studies.",
+        "screened_full_texts": [
+          {
+            "id": "url:https://drops.dagstuhl.de/storage/00lipics/lipics-vol151-itcs2020/LIPIcs.ITCS.2020.19/LIPIcs.ITCS.2020.19.pdf",
+            "first_author": "Part",
+            "year": 2020,
+            "title": "Resolution with Counting: Dag-Like Lower Bounds and Different Moduli",
+            "read_level": "Introduction and §1.1, scope of the proof systems and the large-characteristic result."
+          }
+        ]
+      },
+      {
+        "query": "https://api.openalex.org/works?filter=cites:W2950615397&per_page=100",
+        "returned": "Citations to prior 2 included prior 1 and work on resolution, parity, protocols and disjunction. No title singled out vertex marks."
+      },
+      {
+        "query": "https://api.openalex.org/works?filter=cites:W6910469628&per_page=100",
+        "returned": "Citations to prior 3 included negation, lifting, pigeonhole and read restrictions. No title identified a theorem about the annotated promise."
+      }
+    ],
+    "target_comparison": {
+      "unit_of_analysis": "A Boolean separator for the two full sets of labelled, annotated boundary graphs at fixed n and B.",
+      "endpoint": "Accept every positive and reject every negative. Only the choice of B is distributionally constrained.",
+      "comparator": "The n^Ω(√k) scale with bounded positive overlap, now tested with one membership set per vertex and unrestricted dependence of B on H.",
+      "estimand": "Whether the liminf of log(size)/(√k log n), taking the minimum over B and correct circuits at each n, is strictly positive."
+    },
+    "nearest_priors": [
+      {
+        "citation": {
+          "id": "url:https://cjtcs.cs.uchicago.edu/articles/2018/1/cj18-01.pdf",
+          "first_author": "Krajíček",
+          "year": 2018,
+          "title": "On monotone circuits with local oracles and clique lower bounds"
+        },
+        "read_level": "Journal full text, pp. 3–8 and 11–17. Checked the printed exponent on p. 4. DOI 10.4086/cjtcs.2018.001 is printed on the journal contents page. Crossref returned an empty title, so the identifier here is the publisher PDF.",
+        "unit_of_analysis": "A binary monotone circuit with local oracles (CLO) on isolated k-cliques and complete (k−1)-partite graphs with nonempty classes. Each oracle has a positive set Uᵢ and a negative set Vᵢ. Section 2 uses the same product distribution as here.",
+        "endpoint": "Theorem 1.2 gives size n^Ω(√k/d) for 5 ≤ k ≤ n^(1/4), locality ≤ 1/16 and positive overlap at most d. Corollary 1.3 gives the matching scale at constant overlap and locality 1/50. Section 5 asks about dropping the restriction.",
+        "comparator": "Arbitrary rectangles subject to A_d versus the disjoint positive blocks of the upper construction. Lemma 4.1 selects the lexicographically first ℓ-subset of each clique. The candidate fixes one incidence set per vertex instead.",
+        "estimand": "The dependence of minimum total node count on k, locality and maximum positive multiplicity d. Here the desired exponent is proportional to √k for every admissible B, with gates counted.",
+        "difference": "By §2, Claims 2.1–2.2, take Uᵥ = {K_S : v ∈ S} and Vᵥ = {H : v ∈ B(H)}. The extremal oracle assignment is exactly the two annotation vectors. For the full family d = k, so Theorem 1.2 yields only n^Ω(1/√k) on substitution. Even the p. 16 trade-off e^d · size ≥ n^Ω(√k), with e the number of oracles, loses the scale at e = n and d = k. Section 5 explicitly asks about unrestricted oracles and overlap. I found no specification there of these incidence sets. The upper construction neither uses these sets nor beats this exponent.",
+        "evidence": "On p. 16, §5, first paragraph under Monotone circuit complexity, the authors write “it is conceivable that smaller circuits can be designed by increasing the overlap between the sets”. Lemma 4.3 and the union bound following (4.2) on p. 15 show where d matters."
+      },
+      {
+        "citation": {
+          "id": "doi:10.1142/S0219061318500125",
+          "first_author": "Krajíček",
+          "year": 2018,
+          "title": "Randomized feasible interpolation and monotone circuits with a local oracle"
+        },
+        "read_level": "Author-hosted journal PDF, §§3, 5 and 7, especially (12) and Lemmas 7.2–7.4, pp. 22–24. Also consulted arXiv:1611.08680v4. The DOI landing page was inaccessible in the web tool.",
+        "full_text": "https://www.karlin.mff.cuni.cz/~krajicek/rand-jml.pdf",
+        "unit_of_analysis": "CLOs for graphs containing an ω-clique versus ξ-colourable graphs. Section 7 examines minimal positives and maximal negatives and allows general oracle rectangles. Our boundary graphs correspond to ω = k and ξ = k−1.",
+        "endpoint": "Lemma 7.2 excludes exact separation at locality ≤ 1/16 by circuits of form (12). Lemma 7.4 gives a dichotomy of errors for the reduced form. The broader extension raised after Theorem 7.1 is speculative.",
+        "comparator": "The expression is an arbitrary OR of small clique tests, each conjoined with a monotone function of the oracle inputs alone. Here arbitrary fan-in-two AND/OR circuits may interleave edge and annotation bits at every depth.",
+        "estimand": "Nonexistence within that syntactic class for 4 ≤ ξ < ω and |Xᵢ| ≤ ⌊√ξ⌋, regardless of term count. The candidate asks for a quantitative gate lower bound without the syntactic restriction.",
+        "difference": "In §7, (12.1)–(12.3) and Lemma 7.2 constrain the edge part of each term even when the oracle subcircuits have arbitrary size. Substitution of vertex oracles leaves that constraint in place. The lemma supplies no reduction of all small annotated circuits to (12). Section 3, Lemma 3.1 and §5, Corollary 5.4 also do not require the resulting oracle rectangles to have vertex-incidence positive sides."
+      },
+      {
+        "citation": {
+          "id": "doi:10.4230/LIPIcs.CCC.2025.36",
+          "first_author": "de Rezende",
+          "year": 2025,
+          "title": "Lifting with Colourful Sunflowers"
+        },
+        "read_level": "Published CCC paper, Theorem 3, §3 especially Lemma 19 on p. 36:10, and the restatement and proof on pp. 36:13–14. Checked the discussion preceding Theorem 10.",
+        "full_text": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol339-ccc2025/LIPIcs.CCC.2025.36/LIPIcs.CCC.2025.36.pdf",
+        "unit_of_analysis": "Monotone Boolean circuits on edge variables distinguishing graphs containing a k-clique from q-colourable graphs, q < k. The proof uses a lifted pigeonhole search problem.",
+        "endpoint": "Theorem 3 gives (n/(A k q log k log n))^Ω(q) for a universal A. At q = k−1 and k = ⌊n^(1/4)⌋ the denominator is O(n^(1/2) log² n), giving n^Ω(k) in that model.",
+        "comparator": "The ordinary monotone Karchmer–Wigderson search relation must return an edge in the clique missing from the coloured graph. For the candidate it may also return a vertex in S ∩ B(H).",
+        "estimand": "Minimum ordinary monotone circuit size, equivalently rectangle-DAG size for the edge search problem. Here size is minimized with the additional mark coordinates available and B free within its locality limit.",
+        "difference": "Section 3, Lemma 19 maps an output edge to two pigeons with colliding holes. A single marked vertex supplies no such pair by that map. Theorem 3 covers the stronger edge-only search requirement. The candidate gives a different output relation, even though its extra outputs are legal on at most 1/50 of pairs under the specified product law. That law need not be the distribution of lifted instances."
+      }
+    ],
+    "transfer_argument": "My comparison using prior 1, §2. For each v the oracle is forced to 1 on Uᵥ and 0 on Vᵥ. The extremal choice is zero on all remaining positives and one on all remaining negatives. These are precisely the vectors 1_S and 1_{[n]∖B(H)}. It is allowed by Claim 2.1, and any other permitted assignment only increases positive bits and decreases negative bits, so Claim 2.2 gives the same correctness test. The union of rectangles is exactly the event S ∩ B(H) ≠ ∅. Thus changing the vocabulary to fixed bits adds no novelty. The substantive restriction is on which rectangles can occur. The unrestricted minimum could be smaller by using positive sets of a completely different shape. Conversely, success for incidence sets alone would leave those shapes untouched. No transfer in either of those directions is provided by the printed results.",
+    "novelty": "Medium",
+    "headline_novelty": "Medium",
+    "headline_assessment": "Prior 1 asks whether more overlap can help. The headline fixes exactly what is revealed about the clique. The authors leave the shape of the positive sets free. I found no printed question specifically asking whether this membership information suffices, so I would retain the headline, narrowly. Deleting the membership condition would leave an already asked question.",
+    "operational_assessment": "The parameters follow prior 1 closely. Even at identical k and locality, the full vertex family has multiplicity k and the published upper construction uses different oracle sets. Priors 2 and 3 respectively restrict how inputs combine or remove the marking inputs. I found no prior explicitly posing this test or proving a theorem that directly applies at its scale.",
+    "under_asked": "No raising source for the membership-specific question identified. The unrestricted question is an explicit research problem in prior 1, §5. I do not claim that broader problem as under-asked.",
+    "independence": "Priors 1 and 2 share Krajíček and related restricted-form arguments. They are one line of work. Prior 3 supplies an independent comparison. Multiple versions of a paper count once.",
+    "sources_not_read_past_abstract": "None among the three closest priors. All three comparisons use theorem and proof text. The other full-text checks are identified in the query log. I screened citation lists by title and did not read every item in them, in particular the book chapters. No unread item supports a novelty judgment.",
+    "search_limits": "No exhaustive absence claim. I inspected the formal hypotheses, examples, constructions and open questions, then searched the three texts for vertex, membership, marks, annotations and oracle language and repeated focused searches for vertex incidence, cliques containing a vertex and membership oracles. Terminology outside these sources and unpublished work could evade this search.",
+    "reason_for_silence": "My inference is that unrestricted rectangles are natural in randomized interpolation, while edge inputs alone are natural in lifting. Neither formulation singles out the positive information associated to each vertex."
+  },
+  "gate3": {
+    "consequence": "An affirmative result would establish robustness of the lower-bound scale for incidence sets with growing overlap. A negative result would give low-locality CLOs below that scale along a subsequence, refuting a uniform bound of that strength even for unrestricted rectangles at these parameters. Their size could still be superpolynomial.",
+    "audience": "Circuit lower-bound researchers could distinguish what depends on overlap from what depends on the shape of the positive sets. Communication complexity researchers would get the same size question for rectangle DAGs in which a marked vertex is a legal alternative to an edge. A counterexample would tell proof theorists seeking this scale via interpolation to use more than the locality of their rectangles.",
+    "fecundity": "If the bound survives, which larger families of positive sets admit the same guarantee, for example incidence of small subsets? If it fails, how small can locality be while preserving the saving, and can the saving hold at every large n?",
+    "anchoring": "Prior 1, §5 poses the unrestricted CLO problem. Prior 2, Corollary 5.4 links certain short refutations to small CLOs, without forcing vertex sets. Neither outcome here gives a proof-size lower bound by itself. Prior 3, §3 supplies the circuit and communication correspondence.",
+    "ambition": {
+      "score": 2,
+      "provenance": "Independent assessment under the field-level rubric. No ranker score or consequence sentences were supplied by the frozen unit.",
+      "if_yes": "If yes, the clique lower bound extends to a rectangle-DAG search problem in which a single vertex can certify success on designated pairs despite the growing positive overlap.",
+      "if_no": "If no, even vertex membership can defeat this scale, ruling out a lower bound of this strength based on locality alone for the general interpolation model on these inputs.",
+      "rationale": "This tests a limit shared by circuit size and communication search. The extra coordinates allow a vertex to replace a collision witness on a prescribed set of pairs. The impact on proof complexity is conditional on which rectangles interpolation produces."
+    },
+    "link_review": "Dropped OP-CS-PNP (proposed relation method). Prior 1, Remark 2.3 observes that counting edges with a negation separates the bare promises, and prior 3 discusses a polynomial-time extension before Theorem 10. An unrestricted algorithm may ignore all marks. Neither outcome entails a tool needed to decide P versus NP, nor does it test general algorithms for CLIQUE. I found no closer defensible link in the registry."
+  },
+  "bears_on": [],
+  "recommended": "Proceed",
+  "strongest_remaining_objection": "The membership version might be judged a routine specialization of prior 1, §5. The most useful check is whether a published result already allows these vertex-specific outputs or converts arbitrary low-locality rectangles to this shape at the required cost. I found neither in the checked arguments.",
+  "solving_method": {
+    "method": "Krajíček and Oliveira (prior 1, §4, Lemmas 4.2–4.5) approximate circuits after fixing oracles. My suggestion is to seek a joint approximation for vertex-incidence sets that avoids the union bound over all active sets.",
+    "needs": "A proof with uniform error estimates under the specified product law.",
+    "first_result": "A bound at the requested scale for all B with |B(H)| ≤ ⌊n/(100k)⌋ pointwise would exclude uniformly sparse, colouring-dependent deletions as counterexamples.",
+    "ai_progress": "partly",
+    "ai_progress_note": "An agent could check candidate counting lemmas on small partitions and audit their quantifiers. Finite tests cannot establish the asymptotic bound."
+  }
+}
